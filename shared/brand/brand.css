@@ -1,0 +1,16 @@
+/* The Teaching Cove — colour tokens (from teachingcove.com logo + site) */
+:root {
+  --cove-blue:   #1BBBE2;  /* logo shell, primary buttons */
+  --cove-sky:    #51BBDB;  /* secondary, hovers */
+  --cove-foam:   #A8E3F2;  /* light fills, cards */
+  --cove-mist:   #EAF8FC;  /* page tint */
+  --deep-sea:    #075384;  /* headings, dark text on light */
+  --navy-sea:    #0B3A5C;  /* dark mode background */
+  --sand:        #D9B48F;  /* warm accent (rocks in site photo) */
+  --sand-light:  #F4E6D6;
+  --ink:         #313131;  /* body text */
+  --success:     #00B887;  /* correct answers (green) */
+  --gold:        #F2B544;  /* leaderboard #1, stars */
+  --try-again:   #F28C38;  /* wrong answers: soft orange, never red */
+  --white:       #FFFFFF;
+}
