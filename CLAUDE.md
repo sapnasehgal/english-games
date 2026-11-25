@@ -61,3 +61,21 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
   (must also be enforced in Supabase; teacher can rename any student). Test with the node snippet before changing lists
 - Sound effects: ON by default, with a mute button on every screen; mute choice remembered per device
 - Site name (provisional): "The Teaching Cove: English Games"
+
+## The Cove world (approved concept, Nov 25 2026)
+Cast in `shared/characters.js` (SVG, drawn & checked): Pebble (hermit crab mascot, shells = unlockable rewards),
+Inspector Otto (otter detective), Marina (seal pop star), Gus (seagull pilot), Tilly (sea turtle, memory).
+To fix: Gus's goggles sit on his face above his eyes; move goggles up onto the cap.
+
+## The 6 games (from Dr. Sapna) → planned designs
+1. Irregular past (past simple, past perfect, participles, regular -ed) → DETECTIVE game: "The Lighthouse Mystery" with Inspector Otto. Search scenes for clues, complete clue sentences, catch suspects' grammar "lies", order the timeline (past perfect). Multiplayer: Partner puzzle (each detective holds half the clues) + Teams
+2. Vocabulary Hangman → "Sandcastle Rescue" with Pebble: wrong letters = a wave washes part of the castle away (no hanging imagery). Multiplayer: Duel + Live Classroom
+3. Pop songs & lyrics on a theme → "Cove Sound Stage" with Marina. NO real lyrics (copyright): use song titles/artists, original lyrics we write, teacher plays real songs in class. Ask Dr. Sapna what "on the theme" means
+4. History Race, London & New York, British vs American foods/landmarks → "Gus's Big City Race": runner through London then NYC; BrE/AmE words (chips/fries), foods, landmarks + history facts. Multiplayer: Ghost Race + live race
+5. Obstacle race with verbs/tenses (original, Stumble-style genre, NOT a copy) → "Splash Dash": crabs race over floating platforms in the bay, jump onto the correct verb-form tiles, wrong tile = splash. Multiplayer: real-time race, vs bots in solo
+6. Memory game → "Tilly's Tide Pools": flip shells to match pairs (base/past, word/picture, BrE/AmE, word/definition). Multiplayer: Pass & Play + online turn-based duel
+
+## NEXT STEPS (resume here)
+- Build `index.html` as the illustrated Cove world map hub (6 locations, level picker A2/B1/B2, sound toggle, login placeholder)
+- Suggested build order: Tide Pools → Sandcastle → Sound Stage → Lighthouse Mystery → City Race → Splash Dash
+- Dr. Sapna still needs to create the Supabase account (walk her through it)
