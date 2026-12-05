@@ -1,0 +1,14 @@
+[
+  {"type":"verb","front":"arise","back":"arisen","hint":"past participle"},
+  {"type":"verb","front":"forgive","back":"forgiven","hint":"past participle"},
+  {"type":"verb","front":"withhold","back":"withheld","hint":"past participle"},
+  {"type":"verb","front":"undertake","back":"undertaken","hint":"past participle"},
+  {"type":"word","front":"ebb","back":"movement of tide away from land","hint":"definition"},
+  {"type":"word","front":"estuary","back":"where a river meets the sea","hint":"definition"},
+  {"type":"word","front":"marine","back":"connected with the sea","hint":"definition"},
+  {"type":"word","front":"lagoon","back":"shallow water by a coast","hint":"definition"},
+  {"type":"variant","front":"aubergine","back":"eggplant","hint":"British / American"},
+  {"type":"variant","front":"courgette","back":"zucchini","hint":"British / American"},
+  {"type":"variant","front":"petrol","back":"gasoline","hint":"British / American"},
+  {"type":"variant","front":"timetable","back":"schedule","hint":"British / American"}
+]

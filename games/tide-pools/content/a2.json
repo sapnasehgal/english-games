@@ -1,0 +1,14 @@
+[
+  {"type":"verb","front":"go","back":"went","hint":"past simple"},
+  {"type":"verb","front":"eat","back":"ate","hint":"past simple"},
+  {"type":"verb","front":"see","back":"saw","hint":"past simple"},
+  {"type":"verb","front":"come","back":"came","hint":"past simple"},
+  {"type":"word","front":"boat","back":"a small ship","hint":"transport"},
+  {"type":"word","front":"beach","back":"sand beside the sea","hint":"place"},
+  {"type":"word","front":"shell","back":"a hard covering","hint":"object"},
+  {"type":"word","front":"turtle","back":"an animal with a shell","hint":"animal"},
+  {"type":"variant","front":"chips","back":"French fries","hint":"British / American"},
+  {"type":"variant","front":"lift","back":"elevator","hint":"British / American"},
+  {"type":"variant","front":"biscuit","back":"cookie","hint":"British / American"},
+  {"type":"variant","front":"torch","back":"flashlight","hint":"British / American"}
+]

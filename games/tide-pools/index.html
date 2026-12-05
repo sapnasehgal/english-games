@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tess's Tide Pools</title>
+<link rel="stylesheet" href="../../shared/brand/brand.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Nunito,"Trebuchet MS",system-ui,sans-serif;color:#313131;background:#eaf8fc}.top{height:78px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #dceef3}.brand{display:flex;align-items:center;gap:10px;color:#075384;font-weight:900}.brand img{width:168px;height:58px;object-fit:contain}.actions{display:flex;gap:8px}.button{border:0;border-radius:999px;padding:10px 15px;background:#075384;color:#fff;font-weight:900}.button.light{background:#eaf8fc;color:#075384}.game{min-height:calc(100vh - 78px);padding:18px;display:grid;grid-template-columns:220px 1fr 220px;gap:18px;background:linear-gradient(180deg,#9eddef 0 58%,#38a9c9 58%)}.panel,.scoreboard{border:1px solid rgba(7,83,132,.12);border-radius:20px;background:rgba(255,255,255,.94);padding:16px}.panel h2{margin:0 0 12px;color:#075384;font-size:18px}.mode{width:100%;margin-bottom:8px}.active{background:#1bbbe2}.level-row{display:flex;gap:5px}.level-row button{flex:1;height:38px;border:0;border-radius:10px;background:#eaf8fc;color:#075384;font-weight:900}.level-row button.active{background:#075384;color:#fff}.board-wrap{position:relative}.turn{height:40px;text-align:center;color:#075384;font-weight:900}.board{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.card{position:relative;aspect-ratio:4/5;border:0;padding:0;border-radius:14px;background:transparent;perspective:700px}.inner{position:absolute;inset:0;transition:transform .35s;transform-style:preserve-3d}.card.open .inner,.card.matched .inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;display:grid;place-items:center;padding:8px;border-radius:14px;backface-visibility:hidden;border:3px solid #fff;box-shadow:0 7px 15px rgba(7,83,132,.14)}.back{font-size:28px;background:linear-gradient(135deg,#a8e3f2,#51bbdb);color:#075384}.front{display:flex;flex-direction:column;transform:rotateY(180deg);background:#fff;color:#075384;text-align:center;font-size:15px;font-weight:900}.front small{display:block;margin-top:5px;color:#55717d;font-size:10px}.card.matched .face{border-color:#00b887}.card.wrong .face{border-color:#f28c38}.scoreboard h2{margin:0 0 12px;color:#075384}.player{display:flex;justify-content:space-between;padding:10px;border-radius:12px;margin-bottom:8px;background:#eaf8fc}.player.active{background:#075384;color:#fff}.stats{font-size:13px;color:#55717d;margin-top:14px}.tess{width:150px;margin:10px auto 0}.modal{position:fixed;inset:0;display:none;place-items:center;padding:20px;background:rgba(7,83,132,.48);z-index:20}.modal.open{display:grid}.dialog{width:min(420px,100%);border-radius:24px;background:#fff;padding:28px;text-align:center}.dialog h1{color:#075384;margin-top:0}.dialog p{color:#55717d}.dialog .button{margin:5px}
+.intro-modal{position:fixed;z-index:30;inset:78px 0 0;display:grid;place-items:center;padding:20px;background:linear-gradient(180deg,rgba(158,221,239,.96),rgba(56,169,201,.96));backdrop-filter:blur(4px)}
+.intro-modal.hidden{display:none}.intro-card{width:min(760px,96vw);min-height:420px;display:grid;grid-template-columns:260px 1fr;align-items:center;gap:24px;padding:28px;border-radius:28px;background:rgba(255,255,255,.96);border:1px solid rgba(7,83,132,.12);box-shadow:0 24px 60px rgba(7,83,132,.24)}
+.intro-tess{width:240px}.intro-copy h1{margin:0 0 8px;color:#075384;font-size:34px}.intro-copy p{line-height:1.55;color:#55717d}.intro-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.intro-options button{height:44px;border:1px solid #d6edf4;border-radius:12px;background:#eaf8fc;color:#075384;font-weight:900}.intro-options button.active{background:#075384;color:#fff}
+.card-art{height:48px;width:48px;margin:0 auto 5px;display:grid;place-items:center;border-radius:50%;background:#eaf8fc;font-size:32px}
+@media(max-width:900px){.game{grid-template-columns:1fr}.panel{display:flex;gap:12px;align-items:center}.panel h2{display:none}.mode{width:auto}.level-row{margin-left:auto}.scoreboard{order:3}.tess{display:none}.board{grid-template-columns:repeat(4,1fr)}}@media(max-width:600px){.intro-modal{inset:68px 0 0}.intro-card{grid-template-columns:1fr;text-align:center;padding:16px}.intro-tess{width:150px;margin:auto}.intro-copy h1{font-size:26px}.brand img{width:124px;height:48px}.brand span{display:none}}@media(max-width:560px){.top{height:68px}.brand span{display:none}.game{min-height:calc(100vh - 68px);padding:10px}.panel{padding:8px}.button{padding:9px 10px}.board{gap:6px}.front{font-size:12px}.back{font-size:22px}.scoreboard{padding:10px}.game{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><img src="../../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span>Tess's Tide Pools</span></div><div class="actions"><button class="button light" id="sound" aria-label="Toggle sound">Sound on</button><button class="button" id="home">Home</button></div></header>
+<main class="game">
+<aside class="panel"><h2>Play mode</h2><div><button class="button mode active" data-mode="solo">Solo</button><button class="button light mode" data-mode="pass">Pass & Play</button></div><h2 style="margin-top:14px">Level</h2><div class="level-row"><button data-level="A2" class="active">A2</button><button data-level="B1">B1</button><button data-level="B2">B2</button></div></aside>
+<section class="board-wrap"><div class="turn" id="turn">Find the matching pairs</div><div class="board" id="board"></div></section>
+<aside class="scoreboard"><h2>Scores</h2><div id="players"></div><div class="stats" id="stats">0 pairs · 0 moves</div><div class="tess" id="tess"></div></aside>
+</main>
+<div class="modal" id="result"><div class="dialog"><h1 id="resultTitle">Tide complete!</h1><p id="resultText"></p><button class="button" id="again">Play again</button><button class="button light" id="levels">Choose level</button></div></div>
+<div class="intro-modal" id="welcome"><div class="intro-card"><div class="intro-tess" id="tessIntro"></div><div class="intro-copy"><h1>Welcome to Tess's Tide Pools!</h1><p>Find every matching pair with Tess. Match the word, picture, or meaning and collect shells as you play.</p><strong>Choose a way to play</strong><div class="intro-options"><button class="button" id="soloStart">Solo</button><button class="button light" id="passStart">Pass & Play</button><button class="button light" id="levelsStart">Choose Level</button></div></div></div></div>
+<script src="../../shared/characters.js"></script>
+<script>
+const icons = {go:'🏃',eat:'🍽️',see:'👀',come:'👋',swim:'🏊',know:'💡',write:'✏️',build:'🏗️',arise:'🌅',forgive:'🤝',withhold:'✋',undertake:'🧭',boat:'⛵',beach:'🏖️',shell:'🐚',turtle:'🐢',chips:'🍟',lift:'🛗',biscuit:'🍪',torch:'🔦',shore:'🌊',tide:'🌊',current:'〰️',coast:'🏝️',trainers:'👟',flat:'🏠',holiday:'🏖️',nappy:'🧷',estuary:'🏞️',marine:'🐬',lagoon:'💧',ebb:'↘️',aubergine:'🍆',courgette:'🥒',petrol:'⛽',timetable:'📅'};
+function cardIcon(text) { const key=String(text).toLowerCase().replace(/[^a-z]/g,''); return icons[key] || '🐚'; }
+
+let level = localStorage.getItem('cove-level') || 'A2';
+let mode = 'solo', pairs = [], openCards = [], locked = false;
+let moves = 0, matched = 0, active = 0, scores = [0, 0], sound = true;
+let audioContext = null;
+
+const board = document.getElementById('board');
+const players = document.getElementById('players');
+const stats = document.getElementById('stats');
+const turn = document.getElementById('turn');
+const result = document.getElementById('result');
+const welcome = document.getElementById('welcome');
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+async function load() {
+  locked = true;
+  board.innerHTML = '';
+  try {
+    const response = await fetch(`content/${level.toLowerCase()}.json`);
+    if (!response.ok) throw new Error(`Could not load ${level} content`);
+    pairs = await response.json();
+  } catch (error) {
+    board.innerHTML = '<div class="dialog"><h2>Cards could not load</h2><p>Open this page through the local Cove server.</p></div>';
+    locked = false;
+    return;
+  }
+
+  const cards = [];
+  pairs.forEach((pair, index) => {
+    const icon = cardIcon(pair.front);
+    cards.push({ id:index, text:pair.front, detail:pair.hint, icon });
+    cards.push({ id:index, text:pair.back, detail:'Match', icon });
+  });
+
+  shuffle(cards).forEach((card) => {
+    const element = document.createElement('button');
+    element.type = 'button';
+    element.className = 'card';
+    element.dataset.id = card.id;
+    element.setAttribute('aria-label','Hidden shell card');
+    element.innerHTML = `<span class="inner"><span class="face back">🐚</span><span class="face front"><span class="card-art">${card.icon}</span><span>${card.text}</span><small>${card.detail}</small></span></span>`;
+    element.addEventListener('click', () => flip(element));
+    board.appendChild(element);
+  });
+  resetStats();
+}
+
+function resetStats() {
+  openCards = [];
+  locked = false;
+  moves = 0;
+  matched = 0;
+  active = 0;
+  scores = [0, 0];
+  turn.textContent = mode === 'solo' ? 'Find the matching pairs' : 'Player 1: find a pair';
+  renderPlayers();
+  stats.textContent = '0 pairs · 0 moves';
+}
+
+function flip(card) {
+  if (locked || card.classList.contains('open') || card.classList.contains('matched')) return;
+  card.classList.add('open');
+  openCards.push(card);
+  if (openCards.length < 2) return;
+
+  locked = true;
+  moves += 1;
+  const [first, second] = openCards;
+  if (first.dataset.id === second.dataset.id) {
+    window.setTimeout(() => {
+      first.classList.add('matched');
+      second.classList.add('matched');
+      scores[active] += 10;
+      matched += 1;
+      stats.textContent = `${matched} pairs · ${moves} moves`;
+      beep(true);
+      renderPlayers();
+      openCards = [];
+      locked = false;
+      if (matched === pairs.length) finish();
+    }, 350);
+  } else {
+    window.setTimeout(() => {
+      first.classList.add('wrong');
+      second.classList.add('wrong');
+    }, 250);
+    window.setTimeout(() => {
+      first.classList.remove('open', 'wrong');
+      second.classList.remove('open', 'wrong');
+      openCards = [];
+      locked = false;
+      if (mode === 'pass') {
+        active = active === 0 ? 1 : 0;
+        turn.textContent = `Player ${active + 1}: find a pair`;
+      }
+      renderPlayers();
+    }, 850);
+  }
+}
+
+function renderPlayers() {
+  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  players.innerHTML = names.map((name, index) =>
+    `<div class="player ${index === active ? 'active' : ''}"><span>${name}</span><strong>${scores[index]}</strong></div>`
+  ).join('');
+}
+
+function ensureAudio() {
+  if (!audioContext) {
+    const Audio = window.AudioContext || window.webkitAudioContext;
+    if (Audio) audioContext = new Audio();
+  }
+  if (audioContext && audioContext.state === 'suspended') audioContext.resume();
+  return audioContext;
+}
+
+function beep(good) {
+  if (!sound) return;
+  const context = ensureAudio();
+  if (!context) return;
+  const oscillator = context.createOscillator();
+  const gain = context.createGain();
+  oscillator.frequency.value = good ? 620 : 220;
+  oscillator.type = 'sine';
+  gain.gain.setValueAtTime(0.035, context.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001, context.currentTime + 0.14);
+  oscillator.connect(gain);
+  gain.connect(context.destination);
+  oscillator.start();
+  oscillator.stop(context.currentTime + 0.15);
+}
+
+function finish() {
+  const title = mode === 'solo' ? 'Tide complete!' : (scores[0] === scores[1] ? 'A tie!' : `Player ${scores[0] > scores[1] ? 1 : 2} wins!`);
+  document.getElementById('resultTitle').textContent = title;
+  document.getElementById('resultText').textContent = `You found ${matched} pairs in ${moves} moves.`;
+  result.classList.add('open');
+  beep(true);
+}
+
+document.querySelectorAll('[data-mode]').forEach((button) => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('[data-mode]').forEach((item) => item.className = 'button light mode');
+    button.className = 'button mode active';
+    mode = button.dataset.mode;
+    ensureAudio();
+    load();
+  });
+});
+
+document.querySelectorAll('[data-level]').forEach((button) => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('[data-level]').forEach((item) => item.classList.remove('active'));
+    button.classList.add('active');
+    level = button.dataset.level;
+    localStorage.setItem('cove-level', level);
+    ensureAudio();
+    load();
+  });
+});
+
+document.querySelectorAll('[data-level]').forEach((button) => button.classList.toggle('active', button.dataset.level === level));
+document.getElementById('again').addEventListener('click', () => { result.classList.remove('open'); load(); });
+document.getElementById('levels').addEventListener('click', () => result.classList.remove('open'));
+document.getElementById('home').addEventListener('click', () => { location.href = '../../index.html'; });
+
+document.getElementById('sound').addEventListener('click', (event) => {
+  sound = !sound;
+  event.target.textContent = sound ? 'Sound on' : 'Sound off';
+  if (sound) { ensureAudio(); beep(true); }
+});
+
+document.getElementById('soloStart').addEventListener('click', () => {
+  mode = 'solo';
+  document.getElementById('welcome').classList.add('hidden');
+  load();
+});
+
+document.getElementById('passStart').addEventListener('click', () => {
+  mode = 'pass';
+  document.getElementById('welcome').classList.add('hidden');
+  load();
+});
+
+document.getElementById('levelsStart').addEventListener('click', () => {
+  document.getElementById('welcome').classList.add('hidden');
+});
+
+if (window.Cove) {
+  document.getElementById('tess').innerHTML = Cove.chars.tess();
+  document.getElementById('tessIntro').innerHTML = Cove.chars.tess();
+}
+load();
+</script>
+</body></html>

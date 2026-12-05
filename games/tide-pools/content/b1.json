@@ -1,0 +1,14 @@
+[
+  {"type":"verb","front":"swim","back":"swum","hint":"past participle"},
+  {"type":"verb","front":"know","back":"known","hint":"past participle"},
+  {"type":"verb","front":"write","back":"written","hint":"past participle"},
+  {"type":"verb","front":"build","back":"built","hint":"past participle"},
+  {"type":"word","front":"shore","back":"land beside the sea","hint":"definition"},
+  {"type":"word","front":"tide","back":"regular sea level change","hint":"definition"},
+  {"type":"word","front":"current","back":"moving water","hint":"definition"},
+  {"type":"word","front":"coast","back":"the edge of land by the sea","hint":"definition"},
+  {"type":"variant","front":"trainers","back":"sneakers","hint":"British / American"},
+  {"type":"variant","front":"flat","back":"apartment","hint":"British / American"},
+  {"type":"variant","front":"holiday","back":"vacation","hint":"British / American"},
+  {"type":"variant","front":"nappy","back":"diaper","hint":"British / American"}
+]

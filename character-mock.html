@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Teaching Cove — Character Mock</title>
+  <link rel="stylesheet" href="shared/brand/brand.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255,255,255,.85) 0 2px, transparent 3px),
+        linear-gradient(180deg, var(--cove-mist), #D8F2FA 70%, #B6E3ED);
+      background-size: 28px 28px, auto;
+    }
+    .page { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 32px 0 48px; }
+    .header { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 64px; height: 64px; object-fit: contain; }
+    .brand h1 { margin: 0; color: var(--deep-sea); font-size: clamp(20px, 3vw, 34px); }
+    .brand p { margin: 4px 0 0; color: #55717D; font-weight: 800; }
+    .sheet-label { padding: 8px 14px; border: 1px solid rgba(7,83,132,.12); border-radius: 999px; background: rgba(255,255,255,.78); color: var(--deep-sea); font-size: 13px; font-weight: 900; }
+
+    .focus {
+      display: grid;
+      grid-template-columns: minmax(280px, .85fr) minmax(320px, 1.15fr);
+      min-height: 420px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(7,83,132,.10);
+      border-radius: 28px;
+      background: rgba(255,255,255,.92);
+      box-shadow: 0 18px 50px rgba(7,83,132,.12);
+    }
+    .character-stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 420px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 87%, #E8CFA8 0 31%, transparent 31.5%),
+        linear-gradient(180deg, #C8EDF6 0 58%, #69CDE8 58% 72%, #126D96 72%);
+    }
+    .character-stage::after { content:""; position:absolute; width:250px; height:18px; bottom:62px; border-radius:50%; background:rgba(7,83,132,.12); }
+    .character-stage .char { position: relative; z-index: 2; width: min(330px, 82%); filter: drop-shadow(0 14px 10px rgba(7,83,132,.16)); }
+    .focus-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 56px); }
+    .focus-copy .eyebrow { color: var(--cove-sky); font-size: 13px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+    .focus-copy h2 { margin: 8px 0 10px; color: var(--deep-sea); font-size: clamp(38px, 6vw, 64px); line-height: .95; }
+    .focus-copy .species { margin: 0 0 20px; color: #55717D; font-size: 16px; font-weight: 900; }
+    .focus-copy .role { max-width: 520px; margin: 0 0 24px; font-size: clamp(17px, 2vw, 21px); line-height: 1.55; }
+    .traits { display: flex; flex-wrap: wrap; gap: 8px; }
+    .trait { padding: 9px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); font-size: 13px; font-weight: 900; }
+
+    .cast-title { margin: 18px 0 12px; color: var(--deep-sea); font-size: 20px; }
+    .cast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .cast-card { min-width: 0; padding: 12px 12px 16px; border: 1px solid rgba(7,83,132,.10); border-radius: 20px; background: rgba(255,255,255,.84); text-align: center; }
+    .cast-card .portrait { height: 150px; display: grid; place-items: center; border-radius: 14px; background: var(--cove-mist); }
+    .cast-card .portrait .char { width: 130px; height: 130px; }
+    .cast-card h3 { margin: 10px 0 3px; color: var(--deep-sea); font-size: 15px; }
+    .cast-card p { margin: 0; color: #55717D; font-size: 12px; line-height: 1.35; }
+
+    @media (max-width: 780px) {
+      .header { align-items: flex-start; }
+      .sheet-label { display: none; }
+      .focus { grid-template-columns: 1fr; }
+      .character-stage { min-height: 340px; }
+      .cast { grid-template-columns: repeat(2, 1fr); }
+      .cast-card:last-child { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="brand">
+        <img src="shared/brand/shell-mark.png" alt="The Teaching Cove shell mark">
+        <div>
+          <h1>Character world</h1>
+          <p>Visual direction for the six-game suite</p>
+        </div>
+      </div>
+      <div class="sheet-label">First character study · Tess</div>
+    </header>
+
+    <section class="focus">
+      <div class="character-stage" id="tilly-stage"></div>
+      <div class="focus-copy">
+        <div class="eyebrow">Memory guide</div>
+        <h2>Tess</h2>
+        <p class="species">Sea turtle · 100 years old · Girl</p>
+        <p class="role">A warm, gentle expert who helps players notice, remember and revisit. Tess is not fast or competitive—she makes careful thinking feel calm and rewarding.</p>
+        <div class="traits">
+          <span class="trait">Calm</span>
+          <span class="trait">Knowledgeable</span>
+          <span class="trait">Patient</span>
+          <span class="trait">Soft mint shell</span>
+          <span class="trait">Round glasses</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="cast-title">The Cove cast</h2>
+    <section class="cast" id="cast"></section>
+  </main>
+
+  <script src="shared/characters.js"></script>
+  <script>
+    document.getElementById("tilly-stage").innerHTML = Cove.chars.tess();
+
+    const order = ["tilly", "marina", "gus", "otto", "pebble", "finn"];
+    document.getElementById("cast").innerHTML = order.map((id) => {
+      const character = Cove.cast.find((item) => item.id === id);
+      return `<article class="cast-card">
+        <div class="portrait">${Cove.chars[id]()}</div>
+        <h3>${character.name}</h3>
+        <p>${character.role}</p>
+      </article>`;
+    }).join("");
+  </script>
+</body>
+</html>
