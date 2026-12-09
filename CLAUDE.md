@@ -89,8 +89,20 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 - Menu: shows the real character drawings; three games unlocked; becomes a 2-column grid on phones
 - C1 level ADDED Dec 9 at Dr. Sapna's request: every game now has A2/B1/B2/C1 (c1.json per game). New games must include C1 too
 
+## World map (approved Dec 9, 2026)
+Replace the island menu with an illustrated, stylised world map (not a realistic atlas; same soft sea colours).
+- The Cove = home island in the centre: Tess + Henry (Tide Pools, Sandcastle Rescue)
+- Sadie: London <-> New York (Big City Race). Otto: France, a Brittany lighthouse (Lighthouse Mystery is set there).
+  Finn: Australia, Sydney Harbour (Splash Dash). Samantha: Seoul (Cove Sound Stage = her world tour)
+- Characters stand at their place; tap = open game; dotted flight paths from the Cove
+- Phones: swipe/pan the map or show it as a scrollable list of places
+- STAGE 1 (build next): fixed locations + light "where are they now" (e.g. Sadie in London some days, NYC others; status line like "Otto is in France investigating…"). No login needed
+- STAGE 2 (after Supabase): student passport with stamps per place played; characters travel as students progress
+
 ## NEXT STEPS (resume here)
 - Dr. Sapna to play-test both games and check the ES/CA hints in Sandcastle Rescue
+- DONE Dec 9: World map stage 1 is the menu (index.html + shared/world-map.js: continent outlines, places, badge positions, status lines). Sadie: London on even days of the year, New York on odd days. Cards show each place's local time
+- When a game is built: remove `locked: true` and add `href` for that character in shared/world-map.js
 - Next game: Cove Sound Stage (ask Dr. Sapna what "on the theme" means first)
 - Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer
 - Dec 9 work (polish, Sandcastle Rescue) not yet committed or pushed to github.com/sapnasehgal/english-games
