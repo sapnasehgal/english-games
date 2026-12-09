@@ -124,6 +124,22 @@
       text-shadow:0 2px rgba(255,255,255,.8);
     }
 
+    .map-credit {
+      position:absolute;
+      z-index:5;
+      left:50%;
+      top:clamp(58px, 7.4vw, 72px);
+      transform:translateX(-50%);
+      margin:0;
+      padding:4px 14px;
+      border-radius:999px;
+      background:rgba(255,255,255,.7);
+      color:var(--deep-sea);
+      font-size:14px;
+      font-weight:800;
+      white-space:nowrap;
+    }
+
     .location {
       position:absolute;
       z-index:8;
@@ -247,6 +263,7 @@
       }
       .map-title { position:static; transform:none; grid-column:1 / -1; width:auto; max-width:none; }
       .location { position:static; }
+      .map-credit { position:static; transform:none; grid-column:1 / -1; margin-top:-12px; font-size:12px; white-space:normal; text-align:center; }
       .character { display:none; }
       .location { width:106px; }
       .location-icon { width:78px; height:78px; font-size:38px; }
@@ -289,6 +306,7 @@
   <main class="world">
     <div class="island">
       <h1 class="map-title">Choose your next adventure</h1>
+      <p class="map-credit">© 2026 Sapna Sehgal · The Teaching Cove</p>
 
       <button class="location tilly" type="button" data-href="games/tide-pools/index.html" aria-label="Play Tess's Tide Pools">
         <span class="location-icon" data-char="tess">🐢</span><strong>Tess's Tide Pools</strong><small>Memory · A2–B2</small><span class="play-tag">Play</span>
