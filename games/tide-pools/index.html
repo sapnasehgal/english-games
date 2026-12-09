@@ -89,6 +89,17 @@
   .progress span { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--success); transition: width .35s ease; }
 
   @media (max-width: 1020px) { .board { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 560px; } }
+  @media (max-width: 640px) {
+    .card { aspect-ratio: 1 / 1; }
+    .front { padding: 4px; gap: 2px; }
+    .front .art { font-size: 18px; }
+    .front .word { font-size: 12px; }
+    .front .tag { font-size: 9px; padding: 1px 6px; }
+    .back img { width: 50%; }
+    .card.matched .front::after { display: none; }
+    .prompt-bar { min-height: 40px; padding: 8px 16px; margin-bottom: 10px; }
+    .progress { margin-bottom: 10px; }
+  }
 </style>
 </head>
 <body>
