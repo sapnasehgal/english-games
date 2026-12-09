@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Sadie's Big City Race · The Teaching Cove</title>
+<link rel="stylesheet" href="../../shared/brand/brand.css">
+<link rel="stylesheet" href="../../shared/cove-game.css">
+<style>
+  .play { max-width: 780px; margin: 0 auto; }
+
+  /* Route map */
+  .route {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    border: 4px solid rgba(255,255,255,.9);
+    box-shadow: var(--shadow);
+    background: #fff;
+  }
+  .route svg { display: block; width: 100%; height: auto; }
+  .marker {
+    position: absolute;
+    width: 10%;
+    max-width: 78px;
+    aspect-ratio: 1;
+    transform: translate(-50%, -62%);
+    transition: left .9s cubic-bezier(.45,.05,.3,1), top .9s cubic-bezier(.45,.05,.3,1);
+    z-index: 2;
+  }
+  .marker svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 4px 4px rgba(7,83,132,.25)); }
+  .marker .tag {
+    position: absolute;
+    right: -4px; top: 0;
+    width: 22px; height: 22px;
+    display: grid; place-items: center;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: var(--deep-sea);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 900;
+    white-space: nowrap;
+  }
+  .marker.p2 .tag { background: var(--cove-blue); }
+  .marker.p2 { transform: translate(-50%, -8%); }
+  .marker.fly { animation: wobble .9s ease; }
+  @keyframes wobble { 30% { rotate: -8deg; } 70% { rotate: 6deg; } }
+  .city-label {
+    position: absolute;
+    bottom: 8px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.92);
+    color: var(--deep-sea);
+    font-size: 12px;
+    font-weight: 900;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Question card */
+  .question {
+    margin-top: 14px;
+    padding: 20px;
+    border-radius: var(--radius);
+    background: rgba(255,255,255,.97);
+    box-shadow: var(--shadow);
+  }
+  .chips { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .chip { padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); font-size: 12px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; }
+  .chip.city { background: var(--deep-sea); color: #fff; }
+  .q-text { margin: 0 0 16px; color: var(--deep-sea); font-size: clamp(18px, 2.3vw, 23px); font-weight: 900; line-height: 1.3; }
+  .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .option {
+    display: flex; align-items: center; gap: 12px;
+    min-height: 58px;
+    padding: 10px 14px;
+    border: 2px solid var(--cove-foam);
+    border-radius: 14px;
+    background: var(--white);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 800;
+    text-align: left;
+    transition: border-color .15s ease, background .15s ease, transform .15s ease;
+  }
+  .option:hover:not(:disabled) { border-color: var(--cove-blue); transform: translateY(-1px); }
+  .option .letter {
+    flex: 0 0 30px; height: 30px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    background: var(--cove-mist);
+    color: var(--deep-sea);
+    font-size: 14px;
+    font-weight: 900;
+  }
+  .option:disabled { cursor: default; }
+  .option.right { border-color: var(--success); background: #EEFAF5; }
+  .option.right .letter { background: var(--success); color: #fff; }
+  .option.oops { border-color: var(--try-again); background: #FFF5EC; }
+  .option.oops .letter { background: var(--try-again); color: #fff; }
+  .option.dim { opacity: .55; }
+
+  .feedback {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--cove-mist);
+    animation: rise .25s ease;
+  }
+  .feedback.good { border-left: 6px solid var(--success); }
+  .feedback.try { border-left: 6px solid var(--try-again); }
+  .feedback .msg { flex: 1; min-width: 220px; }
+  .feedback h3 { margin: 0 0 3px; color: var(--deep-sea); font-size: 17px; }
+  .feedback p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+
+  @media (max-width: 640px) {
+    .options { grid-template-columns: 1fr; }
+    .option { min-height: 50px; font-size: 15px; }
+    .question { padding: 16px; }
+    .marker .tag { width: 18px; height: 18px; font-size: 10px; right: -6px; }
+  }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="../../index.html" aria-label="Back to The Teaching Cove games">
+    <img src="../../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">Sadie's Big City Race<small>London to New York quiz</small></span>
+  </a>
+  <div class="cove-actions">
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="../../index.html">Home</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="cove-layout">
+    <aside class="side left">
+      <div class="panel">
+        <p class="label">Play mode</p>
+        <div class="segmented stretch">
+          <button type="button" data-mode="solo">Solo</button>
+          <button type="button" data-mode="pass">Pass &amp; Play</button>
+        </div>
+        <p class="label">Level</p>
+        <div class="segmented stretch">
+          <button type="button" data-level="A2">A2</button>
+          <button type="button" data-level="B1">B1</button>
+          <button type="button" data-level="B2">B2</button>
+        </div>
+        <button class="btn ghost" id="restart" type="button" style="width:100%">New race</button>
+      </div>
+      <div class="panel">
+        <p class="label">How to play</p>
+        <p>Answer questions about London and New York: British and American words, food, places and history. Every right answer flies Sadie one stop closer to New York.</p>
+      </div>
+    </aside>
+
+    <section class="play">
+      <div class="prompt-bar" id="turn" aria-live="polite">Fly Sadie from London to New York!</div>
+
+      <div class="route" id="route">
+        <svg viewBox="0 0 1000 260" aria-hidden="true">
+          <defs>
+            <linearGradient id="raceSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4F1FA"/><stop offset="1" stop-color="#A8E3F2"/></linearGradient>
+            <linearGradient id="raceSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DB6D4"/><stop offset="1" stop-color="#1C86B0"/></linearGradient>
+          </defs>
+          <rect width="1000" height="260" fill="url(#raceSky)"/>
+          <g fill="#fff" opacity=".85"><ellipse cx="470" cy="46" rx="40" ry="11"/><ellipse cx="500" cy="38" rx="24" ry="12"/><ellipse cx="760" cy="30" rx="28" ry="8"/></g>
+          <rect y="214" width="1000" height="46" fill="url(#raceSea)"/>
+          <path d="M380 226 q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0" stroke="#fff" stroke-width="2.5" fill="none" opacity=".5"/>
+
+          <!-- London skyline -->
+          <g fill="#0B5C8C" opacity=".88">
+            <circle cx="70" cy="168" r="44" fill="none" stroke="#0B5C8C" stroke-width="5"/>
+            <g stroke="#0B5C8C" stroke-width="2.5"><line x1="70" y1="124" x2="70" y2="212"/><line x1="26" y1="168" x2="114" y2="168"/><line x1="39" y1="137" x2="101" y2="199"/><line x1="101" y1="137" x2="39" y2="199"/></g>
+            <path d="M58 214 l12 -46 l12 46z"/>
+            <rect x="140" y="110" width="26" height="104"/>
+            <rect x="136" y="100" width="34" height="14"/>
+            <path d="M140 100 l13 -34 l13 34z"/>
+            <circle cx="153" cy="124" r="8" fill="#D4F1FA"/>
+            <rect x="120" y="170" width="70" height="44"/>
+            <rect x="220" y="138" width="20" height="76"/><path d="M216 138 l14 -20 l14 20z"/>
+            <rect x="300" y="138" width="20" height="76"/><path d="M296 138 l14 -20 l14 20z"/>
+            <rect x="240" y="150" width="60" height="7"/>
+            <path d="M200 196 Q260 168 340 196 L340 202 Q260 176 200 202Z"/>
+            <rect x="196" y="196" width="148" height="18"/>
+          </g>
+
+          <!-- New York skyline -->
+          <g fill="#0B5C8C" opacity=".88">
+            <rect x="640" y="150" width="24" height="64"/>
+            <path d="M646 150 l6 -18 l6 18z"/>
+            <rect x="648" y="104" width="8" height="30"/>
+            <path d="M644 104 l8 -16 l8 16z"/>
+            <rect x="657" y="86" width="4" height="22" transform="rotate(20 659 97)"/>
+            <rect x="700" y="132" width="40" height="82"/>
+            <rect x="745" y="112" width="34" height="102"/>
+            <rect x="790" y="100" width="50" height="114"/>
+            <rect x="800" y="78" width="30" height="24"/>
+            <rect x="808" y="58" width="14" height="22"/>
+            <rect x="813" y="32" width="4" height="28"/>
+            <rect x="850" y="140" width="38" height="74"/>
+            <rect x="895" y="118" width="30" height="96"/>
+            <path d="M895 118 l15 -22 l15 22z"/>
+            <rect x="932" y="150" width="50" height="64"/>
+          </g>
+          <path id="routePath" d="" stroke="#075384" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" fill="none" opacity=".55"/>
+          <g id="stops"></g>
+        </svg>
+        <span class="city-label" style="left:12px">London</span>
+        <span class="city-label" style="right:12px">New York</span>
+      </div>
+
+      <div class="question" id="questionCard">
+        <div class="chips"><span class="chip city" id="cityChip">London</span><span class="chip" id="topicChip">Topic</span></div>
+        <p class="q-text" id="qText">Loading questions…</p>
+        <div class="options" id="options"></div>
+        <div class="feedback" id="feedback" hidden>
+          <div class="msg"><h3 id="fbTitle"></h3><p id="fbText"></p></div>
+          <button class="btn primary big" id="nextBtn" type="button">Next question</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side right">
+      <div class="panel">
+        <p class="label">Points</p>
+        <div id="players"></div>
+        <div class="stat-line"><span>Stop</span><b id="stopStat">0 / 10</b></div>
+        <div class="stat-line"><span>Questions</span><b id="askedStat">0</b></div>
+        <div class="stat-line"><span>Streak</span><b id="streakStat">0</b></div>
+        <div class="mascot" id="sadieSide"></div>
+      </div>
+      <div class="panel">
+        <p class="label">Bonus points</p>
+        <p>+5 if you answer within 12 seconds. +5 for every 5 right answers in a row. +30 for a perfect race (no wrong answers).</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<div class="overlay open" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="dialog welcome">
+    <div class="mascot" id="sadieIntro"></div>
+    <div>
+      <h1 id="welcomeTitle">Sadie's Big City Race</h1>
+      <ul class="how">
+        <li>Captain Sadie is flying from London to New York.</li>
+        <li>Answer questions about British and American English, food, places and history.</li>
+        <li>Every right answer is one stop closer. Reach New York in 10 stops!</li>
+      </ul>
+      <div class="choose">
+        <p class="label" style="margin:0">Level</p>
+        <div class="segmented">
+          <button type="button" data-level="A2">A2</button>
+          <button type="button" data-level="B1">B1</button>
+          <button type="button" data-level="B2">B2</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn primary big" id="soloStart" type="button">Play solo</button>
+        <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="result" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+  <div class="dialog">
+    <h1 id="resultTitle">Welcome to New York!</h1>
+    <p id="resultText"></p>
+    <div id="resultPoints"></div>
+    <div class="actions">
+      <button class="btn primary" id="again" type="button">Race again</button>
+      <button class="btn ghost" id="changeLevel" type="button">Change level</button>
+    </div>
+  </div>
+</div>
+
+<script src="../../shared/characters.js"></script>
+<script src="../../shared/cove-kit.js"></script>
+<script>
+const STOPS = 10;
+const HALFWAY = 5; // stops 0–4 are London questions, 5+ are New York questions
+const LETTERS = ['A', 'B', 'C', 'D'];
+
+let level = Cove.level.get();
+let mode = 'solo';
+let pools = { london: [], nyc: [] }, bank = [];
+let players = [], active = 0, asked = 0, current = null, answered = true, finished = false;
+
+const $ = (id) => document.getElementById(id);
+
+/* ---------- Route drawing ---------- */
+const stopPoint = (i) => ({ x: 60 + i * 88, y: 112 - 32 * Math.sin(Math.PI * i / STOPS) });
+(function drawRoute() {
+  const pts = Array.from({ length: STOPS + 1 }, (_, i) => stopPoint(i));
+  $('routePath').setAttribute('d', 'M' + pts.map((p) => `${p.x} ${p.y}`).join(' L'));
+  $('stops').innerHTML = pts.map((p, i) =>
+    `<circle cx="${p.x}" cy="${p.y}" r="${i === 0 || i === STOPS ? 9 : 6}" fill="${i === STOPS ? '#F2B544' : '#fff'}" stroke="#075384" stroke-width="3" data-stop="${i}"/>`).join('');
+})();
+
+function placeMarkers() {
+  players.forEach((p, i) => {
+    const pt = stopPoint(p.pos);
+    p.el.style.left = (pt.x / 1000 * 100) + '%';
+    p.el.style.top = (pt.y / 260 * 100) + '%';
+  });
+  const furthest = Math.max(0, ...players.map((p) => p.pos));
+  document.querySelectorAll('#stops circle').forEach((c) => {
+    const i = +c.dataset.stop;
+    if (i > 0 && i < STOPS) c.setAttribute('fill', i <= furthest ? '#00B887' : '#fff');
+  });
+}
+
+/* ---------- Game flow ---------- */
+function syncButtons() {
+  document.querySelectorAll('[data-level]').forEach((b) => b.classList.toggle('active', b.dataset.level === level));
+  document.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
+}
+
+function drawQuestion(city) {
+  if (!pools[city].length) pools[city] = Cove.shuffle(bank.filter((q) => q.city === city));
+  return pools[city].pop();
+}
+
+async function newRace() {
+  syncButtons();
+  $('qText').textContent = 'Loading questions…';
+  try {
+    const response = await fetch(`content/${level.toLowerCase()}.json`);
+    if (!response.ok) throw new Error();
+    bank = await response.json();
+  } catch (e) {
+    $('qText').textContent = 'The questions could not load. Please open the game from the website (not as a file on your computer).';
+    return;
+  }
+  pools = { london: [], nyc: [] };
+  document.querySelectorAll('.marker').forEach((m) => m.remove());
+  const count = mode === 'solo' ? 1 : 2;
+  players = Array.from({ length: count }, (_, i) => {
+    const el = document.createElement('div');
+    el.className = 'marker' + (i === 1 ? ' p2' : '');
+    el.innerHTML = (Cove.chars ? Cove.chars.sadie() : '') + (count > 1 ? `<span class="tag">${i + 1}</span>` : '');
+    $('route').appendChild(el);
+    return { pos: 0, el, wrongs: 0, score: new Cove.Score({ game: 'city-race', level, speedWindowMs: 12000, counts: mode === 'solo' }) };
+  });
+  active = 0; asked = 0; finished = false;
+  placeMarkers();
+  nextQuestion();
+}
+
+function nextQuestion() {
+  const p = players[active];
+  current = drawQuestion(p.pos < HALFWAY ? 'london' : 'nyc');
+  answered = false;
+  asked += 1;
+  $('cityChip').textContent = current.city === 'london' ? 'London' : 'New York';
+  $('topicChip').textContent = current.topic;
+  $('qText').textContent = current.question;
+  const options = Cove.shuffle([current.answer, ...current.wrong]);
+  $('options').innerHTML = options.map((o, i) =>
+    `<button type="button" class="option" data-value="${o.replace(/"/g, '&quot;')}"><span class="letter">${LETTERS[i]}</span><span>${o}</span></button>`).join('');
+  $('options').querySelectorAll('.option').forEach((b) => b.addEventListener('click', () => choose(b)));
+  $('feedback').hidden = true;
+  $('turn').textContent = mode === 'solo'
+    ? `Stop ${p.pos} of ${STOPS}: answer to fly on!`
+    : `Player ${active + 1}, your question!`;
+  p.score.startClock();
+  render();
+}
+
+function choose(button) {
+  if (answered) return;
+  answered = true;
+  Cove.sound.unlock();
+  const p = players[active];
+  const right = button.dataset.value === current.answer;
+  $('options').querySelectorAll('.option').forEach((b) => {
+    b.disabled = true;
+    if (b.dataset.value === current.answer) b.classList.add('right');
+    else if (b === button) b.classList.add('oops');
+    else b.classList.add('dim');
+  });
+
+  if (right) {
+    const earned = p.score.correct();
+    p.pos += 1;
+    Cove.sound.play('good');
+    Cove.popPoints(button, earned.labels.join('  '), earned.labels.length > 1);
+    p.el.classList.remove('fly'); void p.el.offsetWidth; p.el.classList.add('fly');
+    placeMarkers();
+  } else {
+    p.score.wrong();
+    p.wrongs += 1;
+    Cove.sound.play('try');
+  }
+
+  const done = p.pos >= STOPS;
+  const fb = $('feedback');
+  fb.className = 'feedback ' + (right ? 'good' : 'try');
+  $('fbTitle').textContent = right ? (done ? 'You made it to New York!' : 'Right! Sadie flies on.') : `Nice try! The answer is: ${current.answer}`;
+  $('fbText').textContent = current.fact;
+  $('nextBtn').textContent = done ? 'See results' : (mode === 'pass' ? `Player ${(active === 0 ? 2 : 1)}'s turn` : 'Next question');
+  fb.hidden = false;
+  if (done) finished = true;
+  render();
+  $('nextBtn').focus({ preventScroll: true });
+}
+
+function next() {
+  if (!answered) return;
+  if (finished) return finish();
+  if (mode === 'pass') active = active === 0 ? 1 : 0;
+  nextQuestion();
+}
+
+function render() {
+  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  $('players').innerHTML = names.map((name, i) =>
+    `<div class="player-row ${i === active ? 'active' : ''}"><span>${name}</span><strong>${players[i] ? players[i].score.total : 0}</strong></div>`).join('');
+  const p = players[active];
+  $('stopStat').textContent = `${p ? p.pos : 0} / ${STOPS}`;
+  $('askedStat').textContent = asked;
+  $('streakStat').textContent = p ? p.score.streak : 0;
+}
+
+function finish() {
+  Cove.sound.play('win');
+  if (mode === 'solo') {
+    const p = players[0];
+    const perfect = p.wrongs === 0;
+    const b = p.score.finish({ perfect });
+    $('resultTitle').textContent = perfect ? 'Perfect flight!' : 'Welcome to New York!';
+    $('resultText').textContent = `Sadie landed after ${asked} questions${perfect ? ' with no wrong answers' : ''}.`;
+    $('resultPoints').innerHTML = Cove.breakdownHTML(b) + `<p class="note">Best at ${level}: ${b.best} points · saved on this device</p>`;
+  } else {
+    const winner = players[active];
+    const results = players.map((p) => p.score.finish());
+    $('resultTitle').textContent = `Player ${active + 1} wins the race!`;
+    $('resultText').textContent = `Player ${active + 1} reached New York first.`;
+    $('resultPoints').innerHTML = `<div class="breakdown"><div><span>Player 1 · stop ${players[0].pos}</span><b>${results[0].total}</b></div><div><span>Player 2 · stop ${players[1].pos}</span><b>${results[1].total}</b></div></div>`;
+  }
+  $('result').classList.add('open');
+}
+
+function start(newMode) {
+  mode = newMode;
+  Cove.sound.unlock();
+  $('welcome').classList.remove('open');
+  newRace();
+}
+
+/* ---------- Events ---------- */
+document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+  level = b.dataset.level;
+  Cove.level.set(level);
+  Cove.sound.play('tap');
+  if ($('welcome').classList.contains('open')) syncButtons(); else newRace();
+}));
+document.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.mode; Cove.sound.play('tap'); newRace(); }));
+$('soloStart').addEventListener('click', () => start('solo'));
+$('passStart').addEventListener('click', () => start('pass'));
+$('restart').addEventListener('click', newRace);
+$('nextBtn').addEventListener('click', next);
+$('again').addEventListener('click', () => { $('result').classList.remove('open'); newRace(); });
+$('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
+
+document.addEventListener('keydown', (e) => {
+  if (document.querySelector('.overlay.open') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const n = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
+  if (!answered && n >= 0 && e.key.length === 1) {
+    const b = $('options').children[n];
+    if (b) choose(b);
+  } else if (e.key === 'Enter' && answered && !$('feedback').hidden) {
+    e.preventDefault();
+    next();
+  }
+});
+
+Cove.sound.bindButton($('sound'));
+if (Cove.chars) {
+  $('sadieSide').innerHTML = Cove.chars.sadie();
+  $('sadieIntro').innerHTML = Cove.chars.sadie();
+}
+syncButtons();
+newRace();
+</script>
+</body>
+</html>

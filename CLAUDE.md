@@ -85,7 +85,9 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 ## Status
 - Game 1 Tess's Tide Pools: done for Solo + Pass & Play (A2/B1/B2, sounds, mute, points). Only the pairs' first card has a picture, so students match the language, not the emoji. Online duel waits for Supabase
 - Game 2 Henry's Sandcastle Rescue: done for Solo + Pass & Play. 24 words per level (8 per round), 6 waves per word, ES/CA hint (hint = no speed bonus). Duel + Live Classroom wait for Supabase
-- Menu: shows the real character drawings; two games unlocked; becomes a 2-column grid on phones
+- Game 4 Sadie's Big City Race (built 3rd, Dec 9): quiz race London → New York, 10 stops, 24 questions per level (12 London, 12 NYC: BrE/AmE words, food, landmarks, history), facts shown after each answer. Solo + Pass & Play (first to New York wins). Ghost race / live race wait for Supabase
+- Menu: shows the real character drawings; three games unlocked; becomes a 2-column grid on phones
+- C1 level: Dr. Sapna asked about it (Dec 9). Easy to add: a C1 button + a c1.json per game. Not started; she should review C1 content before students see it
 
 ## NEXT STEPS (resume here)
 - Dr. Sapna to play-test both games and check the ES/CA hints in Sandcastle Rescue
