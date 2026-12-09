@@ -76,7 +76,19 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 5. Obstacle race with verbs/tenses (original, Stumble-style genre, NOT a copy) → "Finn's Splash Dash": crabs race over floating platforms in the bay, jump onto the correct verb-form tiles, wrong tile = splash. Multiplayer: real-time race, vs bots in solo
 6. Memory game → "Tess's Tide Pools": flip shells to match pairs (base/past, word/picture, BrE/AmE, word/definition). Multiplayer: Pass & Play + online turn-based duel
 
+## Shared building blocks (Dec 9, 2026)
+- `shared/cove-game.css`: common look for every game page (header, panels, buttons, dialogs, footer). Font: Nunito via jsdelivr @fontsource-variable/nunito@5.1.0
+- `shared/cove-kit.js`: `Cove.sound` (sounds + remembered mute button), `Cove.Score` (the shared points scale incl. daily bonus and anti-grinding, saved in localStorage until Supabase), `Cove.popPoints`, `Cove.shuffle`, `Cove.level`
+- Every page has the footer: "© 2026 Sapna Sehgal · The Teaching Cove"
+- Games read content with fetch(), so test through a web server or GitHub Pages (opening the file directly won't load the words)
+
+## Status
+- Game 1 Tess's Tide Pools: done for Solo + Pass & Play (A2/B1/B2, sounds, mute, points). Only the pairs' first card has a picture, so students match the language, not the emoji. Online duel waits for Supabase
+- Game 2 Henry's Sandcastle Rescue: done for Solo + Pass & Play. 24 words per level (8 per round), 6 waves per word, ES/CA hint (hint = no speed bonus). Duel + Live Classroom wait for Supabase
+- Menu: shows the real character drawings; two games unlocked; becomes a 2-column grid on phones
+
 ## NEXT STEPS (resume here)
-- Build `index.html` as the illustrated Cove world map hub (6 locations, level picker A2/B1/B2, sound toggle, login placeholder)
-- Suggested build order: Tide Pools → Sandcastle → Sound Stage → Lighthouse Mystery → City Race → Splash Dash
-- Dr. Sapna still needs to create the Supabase account (walk her through it)
+- Dr. Sapna to play-test both games and check the ES/CA hints in Sandcastle Rescue
+- Next game: Cove Sound Stage (ask Dr. Sapna what "on the theme" means first)
+- Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer
+- Dec 9 work (polish, Sandcastle Rescue) not yet committed or pushed to github.com/sapnasehgal/english-games

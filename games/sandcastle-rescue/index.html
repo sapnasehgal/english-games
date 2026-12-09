@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Henry's Sandcastle Rescue · The Teaching Cove</title>
+<link rel="stylesheet" href="../../shared/brand/brand.css">
+<link rel="stylesheet" href="../../shared/cove-game.css">
+<style>
+  .play { max-width: 760px; margin: 0 auto; }
+
+  /* Beach scene */
+  .scene {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    background: #fff;
+    border: 4px solid rgba(255,255,255,.9);
+  }
+  .scene svg.beach { display: block; width: 100%; height: auto; }
+  .part { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .7s cubic-bezier(.5,0,.6,1), opacity .7s ease; }
+  .part.washed { transform: translateY(18px) scaleY(.2); opacity: 0; }
+  .wave { transform: translateX(-110%); }
+  .wave.go { animation: sweep 1.15s cubic-bezier(.45,.05,.55,.95); }
+  @keyframes sweep { 0% { transform: translateX(-110%); } 55% { transform: translateX(-10%); } 100% { transform: translateX(110%); } }
+  .flag-cloth { transform-box: fill-box; transform-origin: 0 50%; animation: flutter 1.6s ease-in-out infinite; }
+  @keyframes flutter { 50% { transform: scaleX(.85) skewY(4deg); } }
+  .henry {
+    position: absolute;
+    left: 3%;
+    bottom: 2%;
+    width: 22%;
+    transition: transform .3s ease;
+  }
+  .henry svg { width: 100%; height: auto; display: block; }
+  .henry.cheer { animation: hop .5s ease 3; }
+  @keyframes hop { 50% { transform: translateY(-14px); } }
+  .parts-left {
+    position: absolute;
+    top: 12px; right: 12px;
+    display: flex; gap: 5px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.9);
+    box-shadow: var(--shadow-sm);
+  }
+  .parts-left i { width: 12px; height: 12px; border-radius: 50%; background: var(--sand); box-shadow: inset 0 -2px 0 rgba(0,0,0,.1); transition: background .3s ease, transform .3s ease; }
+  .parts-left i.gone { background: var(--cove-foam); transform: scale(.75); }
+
+  /* Clue + word */
+  .clue {
+    margin: 14px 0 0;
+    padding: 14px 18px;
+    border-radius: var(--radius);
+    background: rgba(255,255,255,.96);
+    box-shadow: var(--shadow-sm);
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  }
+  .topic { padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); font-size: 12px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; }
+  .clue-text { flex: 1; min-width: 200px; color: var(--deep-sea); font-weight: 800; font-size: clamp(15px, 1.8vw, 18px); }
+  .hint-btn { height: 36px; padding: 0 14px; font-size: 13px; }
+  .translation { width: 100%; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .translation b { color: var(--deep-sea); }
+
+  .slots { display: flex; justify-content: center; flex-wrap: wrap; gap: clamp(4px, 1vw, 8px); margin: 18px 0; }
+  .slot {
+    width: clamp(26px, 5.4vw, 46px);
+    height: clamp(36px, 6.6vw, 56px);
+    display: grid; place-items: center;
+    border-radius: 10px;
+    background: rgba(255,255,255,.92);
+    border-bottom: 4px solid var(--cove-blue);
+    color: var(--deep-sea);
+    font-size: clamp(18px, 3.4vw, 30px);
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+  .slot.show { animation: pop .3s ease; }
+  .slot.missed { color: var(--try-again); border-bottom-color: var(--try-again); }
+  .slot.solved { border-bottom-color: var(--success); }
+  @keyframes pop { 50% { transform: scale(1.18); } }
+
+  /* Keyboard */
+  .keyboard { display: grid; gap: 7px; }
+  .krow { display: flex; justify-content: center; gap: clamp(4px, .8vw, 7px); }
+  .key {
+    width: clamp(28px, 6.6vw, 54px);
+    height: clamp(42px, 6vw, 52px);
+    border: 0;
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--deep-sea);
+    font-weight: 900;
+    font-size: clamp(15px, 2vw, 19px);
+    box-shadow: 0 3px 0 rgba(7, 83, 132, .18);
+    transition: transform .1s ease, background .2s ease;
+  }
+  .key:hover:not(:disabled) { transform: translateY(-2px); }
+  .key:active:not(:disabled) { transform: translateY(1px); box-shadow: 0 1px 0 rgba(7, 83, 132, .18); }
+  .key.hit { background: var(--success); color: var(--white); }
+  .key.miss { background: #FDE3CC; color: #B8621C; }
+  .key:disabled { cursor: default; box-shadow: none; }
+
+  /* Between-words card */
+  .word-done {
+    margin-top: 18px;
+    padding: 18px 20px;
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+    animation: rise .25s ease;
+  }
+  .word-done .msg { flex: 1; min-width: 220px; }
+  .word-done h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 20px; }
+  .word-done p { margin: 0; color: var(--muted); }
+  .word-done.saved { border-left: 6px solid var(--success); }
+  .word-done.lost { border-left: 6px solid var(--try-again); }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="../../index.html" aria-label="Back to The Teaching Cove games">
+    <img src="../../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">Henry's Sandcastle Rescue<small>Vocabulary game</small></span>
+  </a>
+  <div class="cove-actions">
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="../../index.html">Home</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="cove-layout">
+    <aside class="side left">
+      <div class="panel">
+        <p class="label">Play mode</p>
+        <div class="segmented stretch">
+          <button type="button" data-mode="solo">Solo</button>
+          <button type="button" data-mode="pass">Pass &amp; Play</button>
+        </div>
+        <p class="label">Level</p>
+        <div class="segmented stretch">
+          <button type="button" data-level="A2">A2</button>
+          <button type="button" data-level="B1">B1</button>
+          <button type="button" data-level="B2">B2</button>
+        </div>
+        <button class="btn ghost" id="restart" type="button" style="width:100%">New game</button>
+      </div>
+      <div class="panel">
+        <p class="label">How to play</p>
+        <p>Read the clue and guess the word one letter at a time. Each wrong letter lets a wave wash away part of Henry's castle.</p>
+      </div>
+    </aside>
+
+    <section class="play">
+      <div class="prompt-bar" id="turn" aria-live="polite">Save Henry's sandcastle!</div>
+
+      <div class="scene">
+        <svg class="beach" viewBox="0 0 600 300" role="img" aria-label="Henry's sandcastle on the beach">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4F1FA"/><stop offset="1" stop-color="#A8E3F2"/></linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DB6D4"/><stop offset="1" stop-color="#1BBBE2"/></linearGradient>
+            <linearGradient id="sandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E6D6"/><stop offset="1" stop-color="#E8CFA8"/></linearGradient>
+            <linearGradient id="castle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EBCB9F"/><stop offset="1" stop-color="#D9B48F"/></linearGradient>
+            <pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#C99C6E" opacity=".35"/><circle cx="10" cy="10" r=".9" fill="#C99C6E" opacity=".3"/></pattern>
+          </defs>
+          <rect width="600" height="300" fill="url(#sky)"/>
+          <circle cx="510" cy="58" r="30" fill="#FFE7A3"/><circle cx="510" cy="58" r="44" fill="#FFE7A3" opacity=".25"/>
+          <g fill="#fff" opacity=".9"><ellipse cx="110" cy="52" rx="34" ry="11"/><ellipse cx="134" cy="44" rx="22" ry="12"/><ellipse cx="330" cy="36" rx="26" ry="8"/></g>
+          <path d="M0 132 Q75 124 150 132 T300 132 T450 132 T600 132 V200 H0Z" fill="url(#sea)"/>
+          <path d="M0 150 Q40 146 80 150 T160 150" stroke="#fff" stroke-width="2" fill="none" opacity=".45"/>
+          <path d="M380 165 Q420 161 460 165 T540 165" stroke="#fff" stroke-width="2" fill="none" opacity=".45"/>
+          <path d="M0 178 Q100 168 200 176 T400 174 T600 178 V300 H0Z" fill="url(#sandG)"/>
+          <path d="M0 178 Q100 168 200 176 T400 174 T600 178 V300 H0Z" fill="url(#grain)"/>
+          <path d="M0 179 Q100 169 200 177 T400 175 T600 179" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+
+          <g id="castleGroup">
+            <!-- 6: base mound -->
+            <g class="part" data-part="5"><ellipse cx="330" cy="268" rx="150" ry="16" fill="#D9B48F"/><ellipse cx="330" cy="264" rx="140" ry="11" fill="#E8C9A0"/></g>
+            <!-- 5: front wall with gate -->
+            <g class="part" data-part="4">
+              <path d="M222 266 V212 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h12 V266Z" fill="url(#castle)"/>
+              <path d="M310 266 v-26 a20 20 0 0 1 40 0 v26Z" fill="#B98B5E"/>
+              <rect x="222" y="212" width="216" height="54" fill="url(#grain)"/>
+            </g>
+            <!-- 4: central keep -->
+            <g class="part" data-part="3">
+              <path d="M290 214 V136 h10 v-12 h12 v12 h12 v-12 h12 v12 h12 v-12 h12 v12 h10 V214Z" fill="url(#castle)"/>
+              <rect x="320" y="160" width="20" height="26" rx="10" fill="#B98B5E"/>
+              <rect x="290" y="136" width="80" height="78" fill="url(#grain)"/>
+            </g>
+            <!-- 3: right tower -->
+            <g class="part" data-part="2">
+              <path d="M412 214 V156 h8 v-10 h10 v10 h8 v-10 h10 v10 h8 v-10 h10 v10 h4 V214Z" fill="url(#castle)"/>
+              <rect x="432" y="172" width="12" height="18" rx="6" fill="#B98B5E"/>
+            </g>
+            <!-- 2: left tower -->
+            <g class="part" data-part="1">
+              <path d="M200 214 V156 h8 v-10 h10 v10 h8 v-10 h10 v10 h8 v-10 h10 v10 h4 V214Z" fill="url(#castle)"/>
+              <rect x="222" y="172" width="12" height="18" rx="6" fill="#B98B5E"/>
+            </g>
+            <!-- 1: flag -->
+            <g class="part" data-part="0">
+              <rect x="328" y="84" width="3" height="42" rx="1.5" fill="#8A6A4A"/>
+              <path class="flag-cloth" d="M331 86 L362 94 L331 104Z" fill="#1BBBE2"/>
+            </g>
+            <!-- shells decorating the sand -->
+            <g fill="#fff" opacity=".9"><circle cx="470" cy="272" r="4"/><circle cx="182" cy="276" r="3"/><circle cx="520" cy="250" r="3"/></g>
+          </g>
+
+          <g class="wave" id="wave">
+            <path d="M-40 300 V170 Q40 120 120 150 Q170 170 210 140 Q250 112 300 150 Q340 178 390 146 Q440 116 500 150 Q560 180 640 150 V300Z" fill="#1BBBE2" opacity=".88"/>
+            <path d="M-40 176 Q40 126 120 156 Q170 176 210 146 Q250 118 300 156 Q340 184 390 152 Q440 122 500 156 Q560 186 640 156" stroke="#fff" stroke-width="7" fill="none" opacity=".85"/>
+          </g>
+        </svg>
+        <div class="henry" id="henry"></div>
+        <div class="parts-left" id="partsLeft" aria-label="Castle parts left"></div>
+      </div>
+
+      <div class="clue">
+        <span class="topic" id="topic">Topic</span>
+        <span class="clue-text" id="clue">Loading words…</span>
+        <button class="btn ghost hint-btn" id="hintBtn" type="button" title="Show the word in Spanish and Catalan">ES / CA hint</button>
+        <div class="translation" id="translation" hidden></div>
+      </div>
+
+      <div class="slots" id="slots" aria-live="polite"></div>
+      <div class="keyboard" id="keyboard"></div>
+      <div class="word-done" id="wordDone" hidden>
+        <div class="msg"><h2 id="doneTitle"></h2><p id="doneText"></p></div>
+        <button class="btn primary big" id="nextBtn" type="button">Next word</button>
+      </div>
+    </section>
+
+    <aside class="side right">
+      <div class="panel">
+        <p class="label">Points</p>
+        <div id="players"></div>
+        <div class="stat-line"><span>Word</span><b id="wordStat">1 / 8</b></div>
+        <div class="stat-line"><span>Castles saved</span><b id="savedStat">0</b></div>
+        <div class="stat-line"><span>Streak</span><b id="streakStat">0</b></div>
+        <div class="mascot" id="henrySide"></div>
+      </div>
+      <div class="panel">
+        <p class="label">Bonus points</p>
+        <p>+5 if you save the castle within 30 seconds (no hint). +5 for every 5 castles in a row. +30 if you save all 8.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<div class="overlay open" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="dialog welcome">
+    <div class="mascot" id="henryIntro"></div>
+    <div>
+      <h1 id="welcomeTitle">Henry's Sandcastle Rescue</h1>
+      <ul class="how">
+        <li>Read the clue and guess the word, one letter at a time.</li>
+        <li>Each wrong letter sends a wave. Six waves and the castle is gone!</li>
+        <li>Save 8 castles. Stuck? Use the Spanish/Catalan hint.</li>
+      </ul>
+      <div class="choose">
+        <p class="label" style="margin:0">Level</p>
+        <div class="segmented">
+          <button type="button" data-level="A2">A2</button>
+          <button type="button" data-level="B1">B1</button>
+          <button type="button" data-level="B2">B2</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn primary big" id="soloStart" type="button">Play solo</button>
+        <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="result" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+  <div class="dialog">
+    <h1 id="resultTitle">Round complete!</h1>
+    <p id="resultText"></p>
+    <div id="resultPoints"></div>
+    <div class="actions">
+      <button class="btn primary" id="again" type="button">Play again</button>
+      <button class="btn ghost" id="changeLevel" type="button">Change level</button>
+    </div>
+  </div>
+</div>
+
+<script src="../../shared/characters.js"></script>
+<script src="../../shared/cove-kit.js"></script>
+<script>
+const WORDS_PER_ROUND = 8;
+const MAX_WAVES = 6;
+const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+
+let level = Cove.level.get();
+let mode = 'solo';
+let bank = [], round = [], index = 0, current = null;
+let guessed = new Set(), waves = 0, wordOver = true, saved = 0, active = 0, scores = [];
+
+const $ = (id) => document.getElementById(id);
+
+function syncButtons() {
+  document.querySelectorAll('[data-level]').forEach((b) => b.classList.toggle('active', b.dataset.level === level));
+  document.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
+}
+
+function buildKeyboard() {
+  $('keyboard').innerHTML = ROWS.map((row) =>
+    `<div class="krow">${[...row].map((l) => `<button type="button" class="key" data-key="${l}" aria-label="${l.toUpperCase()}">${l.toUpperCase()}</button>`).join('')}</div>`).join('');
+  $('keyboard').querySelectorAll('.key').forEach((k) => k.addEventListener('click', () => guess(k.dataset.key)));
+}
+
+async function newGame() {
+  syncButtons();
+  $('clue').textContent = 'Loading words…';
+  try {
+    const response = await fetch(`content/${level.toLowerCase()}.json`);
+    if (!response.ok) throw new Error();
+    bank = await response.json();
+  } catch (e) {
+    $('clue').textContent = 'The words could not load. Please open the game from the website (not as a file on your computer).';
+    return;
+  }
+  round = Cove.shuffle(bank).slice(0, WORDS_PER_ROUND);
+  index = 0; saved = 0; active = 0;
+  const players = mode === 'solo' ? 1 : 2;
+  scores = Array.from({ length: players }, () => new Cove.Score({ game: 'sandcastle-rescue', level, speedWindowMs: 30000, counts: mode === 'solo' }));
+  startWord();
+}
+
+function startWord() {
+  current = round[index];
+  guessed = new Set();
+  waves = 0;
+  wordOver = false;
+  if (mode === 'pass') active = index % 2;
+  scores[active].startClock();
+  current.hintUsed = false;
+
+  document.querySelectorAll('.part').forEach((p) => p.classList.remove('washed'));
+  $('topic').textContent = current.topic;
+  $('clue').textContent = current.clue;
+  $('translation').hidden = true;
+  $('translation').innerHTML = `Spanish: <b>${current.es}</b> &nbsp;·&nbsp; Catalan: <b>${current.ca}</b>`;
+  $('hintBtn').hidden = false;
+  $('wordDone').hidden = true;
+  $('keyboard').hidden = false;
+  buildKeyboard();
+  $('slots').innerHTML = [...current.word].map(() => '<span class="slot"></span>').join('');
+  $('turn').textContent = mode === 'solo'
+    ? `Word ${index + 1} of ${round.length}: save the castle!`
+    : `Player ${active + 1}: word ${index + 1} of ${round.length}`;
+  render();
+}
+
+function guess(letter) {
+  if (wordOver || guessed.has(letter)) return;
+  Cove.sound.unlock();
+  guessed.add(letter);
+  const key = document.querySelector(`.key[data-key="${letter}"]`);
+  key.disabled = true;
+
+  if (current.word.includes(letter)) {
+    key.classList.add('hit');
+    Cove.sound.play('flip');
+    [...current.word].forEach((l, i) => {
+      if (l === letter) {
+        const slot = $('slots').children[i];
+        slot.textContent = l;
+        slot.classList.add('show');
+      }
+    });
+    if ([...current.word].every((l) => guessed.has(l))) wordSaved();
+  } else {
+    key.classList.add('miss');
+    waves += 1;
+    sendWave(waves - 1);
+    if (waves >= MAX_WAVES) setTimeout(wordLost, 900);
+  }
+  render();
+}
+
+function sendWave(partIndex) {
+  Cove.sound.play('wave');
+  const wave = $('wave');
+  wave.classList.remove('go');
+  void wave.getBoundingClientRect();
+  wave.classList.add('go');
+  setTimeout(() => {
+    const part = document.querySelector(`.part[data-part="${partIndex}"]`);
+    if (part) part.classList.add('washed');
+  }, 520);
+}
+
+function wordSaved() {
+  wordOver = true;
+  saved += 1;
+  const earned = scores[active].correct();
+  Cove.sound.play('good');
+  Cove.popPoints($('slots'), earned.labels.join('  '), earned.labels.length > 1);
+  [...$('slots').children].forEach((s) => s.classList.add('solved'));
+  $('henry').classList.remove('cheer'); void $('henry').offsetWidth; $('henry').classList.add('cheer');
+  showDone(true);
+}
+
+function wordLost() {
+  wordOver = true;
+  scores[active].wrong();
+  [...current.word].forEach((l, i) => {
+    const slot = $('slots').children[i];
+    if (!slot.textContent) { slot.textContent = l; slot.classList.add('missed', 'show'); }
+  });
+  showDone(false);
+  render();
+}
+
+function showDone(won) {
+  const last = index === round.length - 1;
+  const box = $('wordDone');
+  box.className = 'word-done ' + (won ? 'saved' : 'lost');
+  $('doneTitle').textContent = won ? 'Castle saved!' : 'The tide took the castle';
+  $('doneText').innerHTML = won
+    ? `<b>${current.word}</b>: ${current.clue.charAt(0).toLowerCase() + current.clue.slice(1)}.`
+    : `Good try! The word was <b>${current.word}</b>. You'll get the next one.`;
+  $('nextBtn').textContent = last ? 'See results' : 'Next word';
+  $('keyboard').hidden = true;
+  $('hintBtn').hidden = true;
+  box.hidden = false;
+  $('nextBtn').focus();
+}
+
+function next() {
+  if (index < round.length - 1) { index += 1; startWord(); }
+  else finish();
+}
+
+function render() {
+  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  $('players').innerHTML = names.map((name, i) =>
+    `<div class="player-row ${i === active ? 'active' : ''}"><span>${name}</span><strong>${scores[i] ? scores[i].total : 0}</strong></div>`).join('');
+  $('wordStat').textContent = `${Math.min(index + 1, round.length)} / ${round.length}`;
+  $('savedStat').textContent = saved;
+  $('streakStat').textContent = scores[active] ? scores[active].streak : 0;
+  $('partsLeft').innerHTML = Array.from({ length: MAX_WAVES }, (_, i) => `<i class="${i < MAX_WAVES - waves ? '' : 'gone'}"></i>`).join('');
+  $('partsLeft').setAttribute('aria-label', `${MAX_WAVES - waves} castle parts left`);
+}
+
+function finish() {
+  Cove.sound.play('win');
+  if (mode === 'solo') {
+    const perfect = saved === round.length;
+    const b = scores[0].finish({ perfect });
+    $('resultTitle').textContent = perfect ? 'Every castle saved!' : 'Round complete!';
+    $('resultText').textContent = `You saved ${saved} of ${round.length} castles.`;
+    $('resultPoints').innerHTML = Cove.breakdownHTML(b) + `<p class="note">Best at ${level}: ${b.best} points · saved on this device</p>`;
+  } else {
+    const [p1, p2] = scores.map((s) => s.finish());
+    $('resultTitle').textContent = p1.total === p2.total ? "It's a tie!" : `Player ${p1.total > p2.total ? 1 : 2} wins!`;
+    $('resultText').textContent = `Together you saved ${saved} of ${round.length} castles.`;
+    $('resultPoints').innerHTML = `<div class="breakdown"><div><span>Player 1</span><b>${p1.total}</b></div><div><span>Player 2</span><b>${p2.total}</b></div></div>`;
+  }
+  $('result').classList.add('open');
+}
+
+function start(newMode) {
+  mode = newMode;
+  Cove.sound.unlock();
+  $('welcome').classList.remove('open');
+  newGame();
+}
+
+/* Events */
+document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+  level = b.dataset.level;
+  Cove.level.set(level);
+  Cove.sound.play('tap');
+  if ($('welcome').classList.contains('open')) syncButtons(); else newGame();
+}));
+document.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.mode; Cove.sound.play('tap'); newGame(); }));
+$('soloStart').addEventListener('click', () => start('solo'));
+$('passStart').addEventListener('click', () => start('pass'));
+$('restart').addEventListener('click', newGame);
+$('nextBtn').addEventListener('click', next);
+$('hintBtn').addEventListener('click', () => {
+  $('translation').hidden = false;
+  $('hintBtn').hidden = true;
+  current.hintUsed = true;
+  scores[active].askedAt = -Infinity; // a hint means no speed bonus for this word
+  Cove.sound.play('tap');
+});
+$('again').addEventListener('click', () => { $('result').classList.remove('open'); newGame(); });
+$('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
+
+document.addEventListener('keydown', (e) => {
+  if (document.querySelector('.overlay.open') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  if (/^[a-z]$/.test(k)) guess(k);
+  else if (e.key === 'Enter' && !$('wordDone').hidden) { e.preventDefault(); next(); }
+});
+
+Cove.sound.bindButton($('sound'));
+if (Cove.chars) {
+  $('henry').innerHTML = Cove.chars.henry({ shell: 'cove' });
+  $('henrySide').innerHTML = Cove.chars.henry({ shell: 'gold' });
+  $('henryIntro').innerHTML = Cove.chars.henry({ shell: 'cove' });
+}
+syncButtons();
+render();
+newGame();
+</script>
+</body>
+</html>

@@ -1,6 +1,9 @@
 # English Teaching Games
 
-Interactive ESL games for students, by Dr. Sapna. Open `index.html` to see all games.
+Interactive ESL games for students, by Dr. Sapna (The Teaching Cove). Open `index.html` to see all games.
 
 ## Games
-_(None yet — coming soon.)_
+- **Tess's Tide Pools** (memory, A2–B2): `games/tide-pools/`
+- **Henry's Sandcastle Rescue** (vocabulary, A2–B2): `games/sandcastle-rescue/`
+
+© 2026 Sapna Sehgal · The Teaching Cove
