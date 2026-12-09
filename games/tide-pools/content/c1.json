@@ -1,0 +1,14 @@
+[
+  {"type": "verb", "front": "forsake", "back": "forsaken", "hint": "past participle"},
+  {"type": "verb", "front": "weave", "back": "woven", "hint": "past participle"},
+  {"type": "verb", "front": "stride", "back": "stridden", "hint": "past participle"},
+  {"type": "verb", "front": "slay", "back": "slain", "hint": "past participle"},
+  {"type": "word", "front": "brackish", "back": "slightly salty water", "hint": "definition"},
+  {"type": "word", "front": "undertow", "back": "current pulling back out to sea", "hint": "definition"},
+  {"type": "word", "front": "littoral", "back": "relating to the shore", "hint": "definition"},
+  {"type": "word", "front": "spume", "back": "foam on breaking waves", "hint": "definition"},
+  {"type": "variant", "front": "estate agent", "back": "realtor", "hint": "British / American"},
+  {"type": "variant", "front": "cot", "back": "crib", "hint": "British / American"},
+  {"type": "variant", "front": "chemist", "back": "drugstore", "hint": "British / American"},
+  {"type": "variant", "front": "full stop", "back": "period", "hint": "British / American"}
+]

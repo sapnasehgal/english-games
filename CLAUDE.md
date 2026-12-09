@@ -32,8 +32,8 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
   - Multiplayer via Supabase Realtime (room codes)
 - Collect minimum student data (GDPR; some students may be minors)
 - Keep everything portable: plain HTML files so the site can later move to a private/paid host
-- Every game has 3 levels: A2, B1, B2 — same game mechanics, different content per level
-  - Content kept separate from game code: `games/<game>/content/a2.json`, `b1.json`, `b2.json`
+- Every game has 4 levels: A2, B1, B2, C1 (C1 added Dec 9) — same game mechanics, different content per level
+  - Content kept separate from game code: `games/<game>/content/a2.json`, `b1.json`, `b2.json`, `c1.json`
   - Progress saved per student, per game, per level
   - Multiplayer rooms are set to one level by the host
 
@@ -87,7 +87,7 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 - Game 2 Henry's Sandcastle Rescue: done for Solo + Pass & Play. 24 words per level (8 per round), 6 waves per word, ES/CA hint (hint = no speed bonus). Duel + Live Classroom wait for Supabase
 - Game 4 Sadie's Big City Race (built 3rd, Dec 9): quiz race London → New York, 10 stops, 24 questions per level (12 London, 12 NYC: BrE/AmE words, food, landmarks, history), facts shown after each answer. Solo + Pass & Play (first to New York wins). Ghost race / live race wait for Supabase
 - Menu: shows the real character drawings; three games unlocked; becomes a 2-column grid on phones
-- C1 level: Dr. Sapna asked about it (Dec 9). Easy to add: a C1 button + a c1.json per game. Not started; she should review C1 content before students see it
+- C1 level ADDED Dec 9 at Dr. Sapna's request: every game now has A2/B1/B2/C1 (c1.json per game). New games must include C1 too
 
 ## NEXT STEPS (resume here)
 - Dr. Sapna to play-test both games and check the ES/CA hints in Sandcastle Rescue
