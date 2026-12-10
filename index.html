@@ -57,6 +57,36 @@
     .icon-button { width: 44px; border-radius: 50%; display: grid; place-items: center; }
     .icon-button svg { width: 22px; height: 22px; }
     .login-button { border-radius: 999px; padding: 0 16px; font-weight: 900; }
+    .passport-button { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+    .passport-button span:empty { display: none; }
+    .passport-button span { min-width: 22px; height: 22px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px; background: var(--deep-sea); color: #fff; font-size: 12px; }
+
+    /* Explore the world */
+    .explore { margin-top: 28px; }
+    .explore h2, .news h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 22px; }
+    .section-sub { margin: 0 0 12px; color: var(--muted); font-weight: 700; }
+    .trips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .trip {
+      position: relative;
+      display: flex; flex-direction: column; gap: 8px;
+      padding: 16px;
+      border-radius: 18px;
+      background: var(--white);
+      box-shadow: 0 6px 18px rgba(7,83,132,.08);
+      border-top: 6px solid var(--c);
+      text-decoration: none;
+      color: inherit;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    a.trip:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(7,83,132,.14); }
+    .trip h3 { margin: 0; color: var(--c); font-size: 18px; }
+    .trip .country { color: var(--muted); font-size: 13px; font-weight: 700; }
+    .trip .dots { display: flex; gap: 5px; }
+    .trip .dots i { flex: 1; height: 24px; display: grid; place-items: center; border-radius: 8px; border: 1.5px dashed #D9C7AE; color: #B9A589; font-size: 11px; font-weight: 900; font-style: normal; }
+    .trip .dots i.got { border: 0; background: var(--c); color: #fff; }
+    .trip .go { margin-top: auto; color: var(--deep-sea); font-size: 13px; font-weight: 900; }
+    .trip.soon { opacity: .6; }
+    .trip.soon .go { color: var(--muted); }
 
     /* ---------- World ---------- */
     .world {
@@ -192,7 +222,8 @@
     .modal input:focus { border-color: var(--cove-blue); }
     .primary-button { width: 100%; height: 48px; border: 0; border-radius: 12px; background: var(--deep-sea); color: var(--white); font-weight: 900; }
 
-    @media (max-width: 1020px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 1020px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trips { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .trips { grid-template-columns: repeat(2, minmax(0, 1fr)); } .passport-button { padding: 0 12px; } }
     @media (max-width: 820px) {
       :root { --header-height: 118px; }
       .topbar { grid-template-columns: 1fr auto; grid-template-rows: 54px 48px; }
@@ -228,6 +259,7 @@
 
     <div class="top-actions">
       <button class="icon-button" id="soundButton" type="button" aria-label="Turn sound off" title="Sound on"></button>
+      <a class="login-button passport-button" href="passport.html">Passport <span id="stampCount"></span></a>
       <button class="login-button" id="loginButton" type="button">Log in</button>
     </div>
   </header>
@@ -288,8 +320,14 @@
       </div>
       <p class="swipe-hint">Swipe the map to explore the world →</p>
 
+      <section class="explore" aria-labelledby="exploreTitle">
+        <h2 id="exploreTitle">Explore the world</h2>
+        <p class="section-sub">Listen and read about each place. Score 80% to earn a passport stamp for your level.</p>
+        <div class="trips" id="trips"></div>
+      </section>
+
       <section class="news" aria-labelledby="newsTitle">
-        <h2 id="newsTitle">Where is everyone today?</h2>
+        <h2 id="newsTitle" style="margin-bottom:12px">Where is everyone today?</h2>
         <div class="places" id="places"></div>
       </section>
     </div>
@@ -309,6 +347,7 @@
   <script src="shared/characters.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/world-map.js"></script>
+  <script src="shared/passport.js"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -428,6 +467,18 @@
     }
     renderCards();
     setInterval(renderCards, 60000);
+
+    // Explore the world: one card per place, with this student's stamps
+    const stamps = Cove.passport.count();
+    document.getElementById("stampCount").textContent = stamps || "";
+    document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
+      const dots = Cove.LEVELS.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
+      const inner = `<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}</div>
+        <span class="go">${p.ready ? "Listen &amp; read →" : "Coming soon"}</span>`;
+      return p.ready
+        ? `<a class="trip" style="--c:${p.color}" href="lessons/index.html?place=${p.id}">${inner}</a>`
+        : `<div class="trip soon" style="--c:${p.color}">${inner}</div>`;
+    }).join("");
 
     // On small screens, start the map centred on the Cove and London
     const scroller = document.getElementById("mapScroll");

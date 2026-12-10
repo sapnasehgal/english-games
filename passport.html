@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>My Passport · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  .wrap { position: relative; z-index: 1; max-width: 980px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); }
+  .book {
+    border-radius: 28px;
+    background: #FFFDF8;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+  .cover {
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    padding: clamp(20px, 3vw, 30px);
+    background: linear-gradient(135deg, #075384, #0B3A5C);
+    color: #fff;
+  }
+  .cover img { width: 76px; height: 76px; object-fit: contain; padding: 10px; border-radius: 50%; background: #fff; }
+  .cover h1 { margin: 0; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: .02em; }
+  .cover p { margin: 4px 0 0; color: var(--cove-foam); font-weight: 700; }
+  .cover .total { margin-left: auto; text-align: center; padding: 10px 18px; border-radius: 18px; background: rgba(255,255,255,.12); }
+  .cover .total b { display: block; font-size: 34px; line-height: 1; }
+  .cover .total span { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--cove-foam); }
+
+  .pages { padding: clamp(14px, 3vw, 30px); display: grid; gap: 18px; }
+  .place {
+    padding: 18px;
+    border-radius: 20px;
+    border: 2px dashed #E7D9C6;
+    background:
+      repeating-linear-gradient(0deg, transparent 0 27px, rgba(217,180,143,.12) 27px 28px),
+      #FFFDF8;
+  }
+  .place-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .place-head h2 { margin: 0; font-size: 22px; }
+  .place-head .country { color: var(--muted); font-weight: 700; }
+  .place-head .go { margin-left: auto; }
+  .stamps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .slot {
+    display: grid; place-items: center; gap: 4px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    text-decoration: none;
+    color: var(--muted);
+    font-weight: 900;
+  }
+  .slot.empty { border: 2px dashed #D9C7AE; background: rgba(255,255,255,.6); font-size: 13px; text-align: center; line-height: 1.2; transition: background .15s ease; }
+  .slot.empty:hover { background: #fff; }
+  .slot.empty b { display: block; font-size: clamp(18px, 3vw, 26px); color: #B9A589; }
+  .slot.got .stamp-art { width: 100%; height: auto; }
+  .slot.got:nth-child(odd) .stamp-art { transform: rotate(-9deg); }
+  .slot.got:nth-child(even) .stamp-art { transform: rotate(7deg); }
+  .soon .stamps { opacity: .5; }
+  .soon-tag { margin-left: auto; padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
+  .note { text-align: center; color: var(--muted); font-size: 13px; margin: 0 0 6px; }
+
+  @media (max-width: 560px) {
+    .stamps { gap: 8px; }
+    .slot.empty { font-size: 10px; }
+    .cover .total { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
+    <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">My Passport<small>Stamps from around the world</small></span>
+  </a>
+  <div class="cove-actions">
+    <a class="btn" href="index.html">Map</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="wrap">
+    <div class="book">
+      <div class="cover">
+        <img src="shared/brand/shell-mark.png" alt="">
+        <div>
+          <h1>Cove Passport</h1>
+          <p>Listen, read and score 80% to earn each stamp.</p>
+        </div>
+        <div class="total"><b id="total">0</b><span>of <span id="max">20</span> stamps</span></div>
+      </div>
+      <div class="pages" id="pages"></div>
+      <p class="note">Your stamps are saved on this device. Student login is coming soon.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<script src="shared/cove-kit.js"></script>
+<script src="shared/passport.js"></script>
+<script>
+document.getElementById('total').textContent = Cove.passport.count();
+document.getElementById('max').textContent = Cove.PLACES.length * Cove.LEVELS.length;
+document.getElementById('pages').innerHTML = Cove.PLACES.map((p) => {
+  const slots = Cove.LEVELS.map((l) => {
+    const s = Cove.passport.get(p.id, l);
+    if (s) return `<div class="slot got" title="${p.name} ${l}: ${s.pct}%">${Cove.stampSVG(p, l, s.date)}</div>`;
+    const href = p.ready ? `lessons/index.html?place=${p.id}&level=${l}` : null;
+    const inner = `<span><b>${l}</b>${p.ready ? 'Start' : ''}</span>`;
+    return href ? `<a class="slot empty" href="${href}" aria-label="Start ${p.name} ${l}">${inner}</a>` : `<div class="slot empty">${inner}</div>`;
+  }).join('');
+  const action = p.ready
+    ? `<a class="btn ghost go" href="lessons/index.html?place=${p.id}">Explore ${p.name}</a>`
+    : `<span class="soon-tag">Coming soon</span>`;
+  return `<section class="place ${p.ready ? '' : 'soon'}">
+    <div class="place-head"><h2 style="color:${p.color}">${p.name}</h2><span class="country">${p.country}</span>${action}</div>
+    <div class="stamps">${slots}</div>
+  </section>`;
+}).join('');
+</script>
+</body>
+</html>

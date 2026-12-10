@@ -1,0 +1,141 @@
+{
+ "place": "london",
+ "level": "B2",
+ "title": "London: Markets and the Great Stink",
+ "listening": {
+  "accent": "en-AU",
+  "speaker": "Jess, an Australian travel podcaster",
+  "script": "G'day, and welcome back to the podcast. I'm in London this week, and today I spent the whole morning at Borough Market, near London Bridge. There's been a market in this area for around a thousand years, which is pretty incredible when you think about it. These days it's mostly famous for food: cheese from all over Britain, fresh bread, oysters, and some of the best coffee I've had outside Melbourne. A tip if you're planning to go: get there early. By midday it gets so crowded you can barely move. In the afternoon, I headed east to Brick Lane, which is known for its curry houses and street art. The area has welcomed immigrant communities for centuries, from French Huguenots in the sixteen hundreds to the Bangladeshi community today, and you can really feel that history in the food and the buildings. Next week, I'm off to Edinburgh, so stay tuned.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where is Borough Market?",
+    "options": [
+     "near London Bridge",
+     "next to Buckingham Palace",
+     "on Brick Lane"
+    ],
+    "explain": "\"Borough Market, near London Bridge.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What advice does Jess give about Borough Market?",
+    "options": [
+     "Arrive early, because it gets very crowded.",
+     "Go in the afternoon, when it is quieter.",
+     "Only buy food you can't get in Australia."
+    ],
+    "explain": "\"Get there early. By midday it gets so crowded you can barely move.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Jess thinks the coffee at Borough Market is better than the coffee in Melbourne.",
+    "answer": "false",
+    "explain": "She says it's some of the best she's had outside Melbourne, so Melbourne's is still better."
+   },
+   {
+    "type": "tfng",
+    "q": "Jess ate a curry on Brick Lane.",
+    "answer": "ng",
+    "explain": "She says the street is known for curry houses, but she never says she ate one."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Great Stink",
+  "paragraphs": [
+   "In the hot summer of 1858, London had a serious problem: the River Thames smelled so terrible that people called it \"the Great Stink\". For centuries, the city's waste had flowed straight into the river, and London's population had grown rapidly to well over two million people. The same river was also a major source of drinking water.",
+   "At the time, many people believed that diseases such as cholera were spread by bad air. In fact, as the doctor John Snow had shown a few years earlier, cholera was spread through dirty water. Thousands of Londoners had died in outbreaks of the disease.",
+   "The smell even reached the Houses of Parliament, which stand beside the river. Politicians reportedly hung curtains soaked in chemicals over the windows to block it out. Finally, they acted quickly and approved an ambitious plan by the engineer Joseph Bazalgette.",
+   "Bazalgette designed a network of sewers to carry waste away from the centre and further east, downstream. Over the following years, workers built around 1,100 miles of street sewers and 82 miles of large main sewers. Bazalgette made the pipes much wider than necessary, because he expected London to keep growing. This decision was remarkably far-sighted: his system is still in use today.",
+   "As part of the project, new embankments were built along the river, including the Victoria Embankment. They hid the sewers, created new roads and gave Londoners pleasant riverside walks. The results were dramatic. London's last major cholera outbreak, in 1866, hit an area that was not yet connected to the new system. More recently, a new \"super sewer\", the Thames Tideway Tunnel, has been built to support Bazalgette's work far into the future."
+  ],
+  "glossary": [
+   {
+    "word": "waste",
+    "meaning": "rubbish and dirty water that people throw away",
+    "es": "residuos",
+    "ca": "residus"
+   },
+   {
+    "word": "outbreaks",
+    "meaning": "times when a disease suddenly spreads",
+    "es": "brotes",
+    "ca": "brots"
+   },
+   {
+    "word": "sewers",
+    "meaning": "underground pipes that carry dirty water away",
+    "es": "alcantarillas",
+    "ca": "clavegueres"
+   },
+   {
+    "word": "far-sighted",
+    "meaning": "planning wisely for the future",
+    "es": "previsor, con visión de futuro",
+    "ca": "previsor, amb visió de futur"
+   },
+   {
+    "word": "embankments",
+    "meaning": "walls of earth or stone built along a river",
+    "es": "muelles, terraplenes",
+    "ca": "molls, terraplens"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was \"the Great Stink\"?",
+    "options": [
+     "the terrible smell of the Thames in 1858",
+     "a disease that spread through London",
+     "a fire near the Houses of Parliament"
+    ],
+    "explain": "The Thames smelled so terrible that people called it the Great Stink."
+   },
+   {
+    "type": "mcq",
+    "q": "According to the text, how was cholera actually spread?",
+    "options": [
+     "through dirty water",
+     "through bad air",
+     "by rats"
+    ],
+    "explain": "John Snow showed that cholera was spread through dirty water."
+   },
+   {
+    "type": "tfng",
+    "q": "Politicians left the Houses of Parliament for the rest of the summer.",
+    "answer": "ng",
+    "explain": "The text says they hung curtains over the windows, not that they left."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Bazalgette make the pipes wider than necessary?",
+    "options": [
+     "He expected the city to keep growing.",
+     "Wider pipes were cheaper to build.",
+     "Parliament asked him to."
+    ],
+    "explain": "\"Because he expected London to keep growing.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Bazalgette's sewers are no longer used.",
+    "answer": "false",
+    "explain": "\"His system is still in use today.\""
+   },
+   {
+    "type": "mcq",
+    "q": "In paragraph 4, what does \"far-sighted\" mean?",
+    "options": [
+     "planning wisely for the future",
+     "able to see things far away",
+     "very expensive"
+    ],
+    "explain": "Here it means he planned well for the future."
+   }
+  ]
+ }
+}

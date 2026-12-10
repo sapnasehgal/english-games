@@ -1,0 +1,134 @@
+{
+ "place": "london",
+ "level": "A2",
+ "title": "Welcome to London",
+ "listening": {
+  "accent": "en-GB",
+  "speaker": "Emma, a tour guide on a London bus",
+  "script": "Hello everyone, and welcome to London! My name is Emma, and I'm your guide today. On our left is the River Thames. It is the longest river in England. In front of us, you can see the Houses of Parliament and the famous clock tower. The big bell inside the tower is called Big Ben. Now look to the right. That's the London Eye. It's a giant wheel, and one ride takes about thirty minutes. After lunch, we're going to visit Buckingham Palace. If we're lucky, we can see the Changing of the Guard. Please stay with the group, and enjoy the tour!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the guide's name?",
+    "options": [
+     "Emma",
+     "Anna",
+     "Ella"
+    ],
+    "explain": "She says: \"My name is Emma.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is Big Ben?",
+    "options": [
+     "a bell",
+     "a tower",
+     "a river"
+    ],
+    "explain": "Big Ben is the big bell inside the clock tower."
+   },
+   {
+    "type": "mcq",
+    "q": "How long is one ride on the London Eye?",
+    "options": [
+     "about 30 minutes",
+     "about 13 minutes",
+     "about 3 hours"
+    ],
+    "explain": "\"One ride takes about thirty minutes.\""
+   },
+   {
+    "type": "tf",
+    "q": "They are going to visit Buckingham Palace before lunch.",
+    "answer": "false",
+    "explain": "They are going after lunch."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Getting Around London",
+  "paragraphs": [
+   "London is the capital city of the United Kingdom. About nine million people live there. It is a very old city. The Romans built the first town here almost two thousand years ago, and they called it Londinium.",
+   "Today, it is easy to travel around London. Many people use the Underground, but Londoners call it \"the Tube\". It opened in 1863, and it was the first underground railway in the world. You can also take a red double-decker bus. From the top floor, you have a great view of the city.",
+   "London has lots of free museums. At the British Museum, you can see things from all over the world. At the Natural History Museum, you can see very big dinosaur skeletons.",
+   "When you are hungry, you can try fish and chips. Or you can have afternoon tea with sandwiches, scones and cakes."
+  ],
+  "glossary": [
+   {
+    "word": "capital",
+    "meaning": "the most important city in a country",
+    "es": "capital",
+    "ca": "capital"
+   },
+   {
+    "word": "railway",
+    "meaning": "trains and the tracks they run on",
+    "es": "ferrocarril",
+    "ca": "ferrocarril"
+   },
+   {
+    "word": "view",
+    "meaning": "what you can see from a place",
+    "es": "vista",
+    "ca": "vista"
+   },
+   {
+    "word": "skeletons",
+    "meaning": "the bones of an animal or person",
+    "es": "esqueletos",
+    "ca": "esquelets"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "About how many people live in London?",
+    "options": [
+     "nine million",
+     "ninety million",
+     "nine thousand"
+    ],
+    "explain": "\"About nine million people live there.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the Romans call London?",
+    "options": [
+     "Londinium",
+     "Londonia",
+     "Lundy"
+    ],
+    "explain": "\"They called it Londinium.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Tube was the first underground railway in the world.",
+    "answer": "true",
+    "explain": "\"It was the first underground railway in the world.\""
+   },
+   {
+    "type": "tf",
+    "q": "You must pay to visit the British Museum.",
+    "answer": "false",
+    "explain": "The text says London has lots of free museums."
+   },
+   {
+    "type": "tf",
+    "q": "From the top of a double-decker bus, you can see the city well.",
+    "answer": "true",
+    "explain": "\"From the top floor, you have a great view of the city.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can you eat at afternoon tea?",
+    "options": [
+     "sandwiches, scones and cakes",
+     "fish and chips",
+     "pizza and pasta"
+    ],
+    "explain": "\"Afternoon tea with sandwiches, scones and cakes.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Explore · The Teaching Cove</title>
+<link rel="stylesheet" href="../shared/brand/brand.css">
+<link rel="stylesheet" href="../shared/cove-game.css">
+<style>
+  .lesson { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: clamp(12px, 2.4vw, 28px); }
+  .card { padding: clamp(18px, 3vw, 28px); border-radius: var(--radius-lg); background: rgba(255,255,255,.97); box-shadow: var(--shadow); }
+  .card + .card { margin-top: 18px; }
+
+  /* Intro */
+  .intro { display: grid; grid-template-columns: 120px 1fr; gap: 22px; align-items: center; }
+  .intro .stamp-preview { width: 120px; opacity: .35; transform: rotate(-8deg); }
+  .intro .stamp-preview.earned { opacity: 1; }
+  .intro h1 { margin: 0 0 4px; color: var(--deep-sea); font-size: clamp(26px, 3.6vw, 36px); line-height: 1.1; }
+  .intro .sub { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
+  .intro-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .steps { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .steps li { padding: 5px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
+  .steps li.now { background: var(--deep-sea); color: #fff; }
+  .steps li.done { background: #E3F6EF; color: #0C7A5A; }
+
+  /* Part headings */
+  .part-label { margin: 0 0 4px; color: var(--cove-blue); font-size: 12px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+  .part h2 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(20px, 2.6vw, 26px); }
+  .part .who { margin: 0 0 16px; color: var(--muted); font-weight: 700; }
+
+  /* Audio player */
+  .player { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px; border-radius: var(--radius); background: var(--cove-mist); }
+  .play-btn { width: 60px; height: 60px; border: 0; border-radius: 50%; background: var(--cove-blue); color: #fff; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(27,187,226,.4); flex: 0 0 auto; }
+  .play-btn svg { width: 26px; height: 26px; }
+  .play-btn.playing { background: var(--deep-sea); }
+  .player .meta { flex: 1; min-width: 160px; }
+  .player .accent { display: inline-block; padding: 3px 10px; border-radius: 999px; background: #fff; color: var(--deep-sea); font-size: 13px; font-weight: 900; }
+  .player .voice-note { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+  .player .plays { color: var(--muted); font-size: 12px; font-weight: 800; }
+  .transcript { margin-top: 14px; padding: 14px 16px; border-left: 4px solid var(--cove-foam); color: var(--ink); line-height: 1.6; background: #FBFEFF; border-radius: 0 12px 12px 0; }
+  .link-btn { border: 0; background: none; padding: 0; color: var(--deep-sea); font-weight: 900; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Reading */
+  .article { margin: 14px 0 8px; font-size: clamp(16px, 1.9vw, 18px); line-height: 1.75; color: #22343C; }
+  .article p { margin: 0 0 14px; }
+  .gloss { border: 0; padding: 0 2px; background: linear-gradient(transparent 60%, rgba(168,227,242,.9) 60%); color: inherit; font: inherit; font-weight: 800; cursor: help; border-radius: 2px; }
+  .gloss:hover { background: rgba(168,227,242,.9); }
+  .gloss-pop {
+    position: absolute; z-index: 30; width: min(300px, calc(100vw - 24px));
+    padding: 14px 16px; border-radius: 14px; background: var(--deep-sea); color: #fff;
+    box-shadow: var(--shadow-lg); font-size: 14px; line-height: 1.45;
+  }
+  .gloss-pop b { display: block; font-size: 16px; margin-bottom: 2px; }
+  .gloss-pop span { display: block; margin-top: 6px; color: var(--cove-foam); font-weight: 700; }
+  .read-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; color: var(--muted); font-size: 13px; font-weight: 700; }
+
+  /* Questions */
+  .questions { margin-top: 20px; display: grid; gap: 16px; }
+  .question { padding: 16px; border-radius: var(--radius); border: 2px solid var(--cove-mist); }
+  .question .qtext { margin: 0 0 10px; color: var(--deep-sea); font-weight: 900; line-height: 1.4; }
+  .question .qtext em { font-style: normal; color: var(--cove-blue); margin-right: 6px; }
+  .choices { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choice {
+    min-height: 44px; padding: 8px 16px; border: 2px solid var(--cove-foam); border-radius: 12px;
+    background: #fff; color: var(--ink); font-weight: 800; text-align: left; line-height: 1.3;
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .choices.stack { flex-direction: column; }
+  .choice:hover:not(:disabled) { border-color: var(--cove-blue); }
+  .choice.picked { border-color: var(--deep-sea); background: var(--cove-mist); }
+  .choice:disabled { cursor: default; }
+  .choice.right { border-color: var(--success); background: #EEFAF5; }
+  .choice.oops { border-color: var(--try-again); background: #FFF5EC; }
+  .question.marked-right { border-color: rgba(0,184,135,.35); }
+  .question.marked-wrong { border-color: rgba(242,140,56,.4); }
+  .explain { margin: 10px 0 0; padding: 8px 12px; border-radius: 10px; background: var(--cove-mist); color: var(--muted); font-size: 14px; }
+  .check-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 18px; }
+  .check-row .hint { color: var(--muted); font-size: 14px; font-weight: 700; }
+  .part-score { font-weight: 900; color: var(--deep-sea); }
+
+  /* Result */
+  .result { text-align: center; }
+  .result .big-stamp { width: 190px; margin: 6px auto 10px; }
+  .result .big-stamp.land { animation: stamp-in .55s cubic-bezier(.2,1.4,.4,1) both; }
+  @keyframes stamp-in { 0% { transform: scale(2.2) rotate(-25deg); opacity: 0; } 100% { transform: scale(1) rotate(-8deg); opacity: 1; } }
+  .result h2 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(22px, 3vw, 30px); }
+  .result p { margin: 0 auto 6px; max-width: 520px; color: var(--muted); line-height: 1.5; }
+  .result .score { font-size: 44px; font-weight: 900; color: var(--deep-sea); line-height: 1; margin: 8px 0; }
+  .result .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+
+  @media (max-width: 640px) {
+    .intro { grid-template-columns: 1fr; text-align: center; }
+    .intro .stamp-preview { width: 100px; margin: 0 auto; }
+    .intro-row { justify-content: center; }
+    .choice { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="../index.html" aria-label="Back to The Teaching Cove map">
+    <img src="../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name" id="headTitle">Explore<small>Listening &amp; reading</small></span>
+  </a>
+  <div class="cove-actions">
+    <a class="btn ghost" href="../passport.html">Passport</a>
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="../index.html">Map</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="lesson">
+    <section class="card intro">
+      <div class="stamp-preview" id="stampPreview"></div>
+      <div>
+        <h1 id="title">Loading…</h1>
+        <p class="sub" id="sub"></p>
+        <div class="intro-row">
+          <div class="segmented" id="levels"></div>
+          <ol class="steps"><li id="step1" class="now">1 Listen</li><li id="step2">2 Read</li><li id="step3">3 Stamp</li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="card part" id="listenPart" hidden>
+      <p class="part-label">Part 1 · Listening</p>
+      <h2>Listen and answer</h2>
+      <p class="who" id="speaker"></p>
+      <div class="player">
+        <button class="play-btn" id="playBtn" type="button" aria-label="Play the recording"></button>
+        <div class="meta">
+          <span class="accent" id="accent"></span>
+          <span class="voice-note" id="voiceNote"></span>
+        </div>
+        <div class="segmented" id="speed">
+          <button type="button" data-rate="0.8">Slower</button>
+          <button type="button" data-rate="1" class="active">Normal</button>
+        </div>
+      </div>
+      <p class="plays" id="plays" style="margin:8px 2px 0">Listen as many times as you like.</p>
+      <div class="questions" id="listenQs"></div>
+      <div class="check-row">
+        <button class="btn primary big" id="checkListen" type="button">Check my answers</button>
+        <span class="hint" id="listenHint">Answer every question first.</span>
+      </div>
+      <div id="transcriptWrap" hidden style="margin-top:14px">
+        <button class="link-btn" id="showTranscript" type="button">Show what they said</button>
+        <div class="transcript" id="transcript" hidden></div>
+      </div>
+    </section>
+
+    <section class="card part" id="readPart" hidden>
+      <p class="part-label">Part 2 · Reading</p>
+      <h2 id="readTitle"></h2>
+      <div class="read-tools">
+        <button class="btn ghost" id="readAloud" type="button">Listen to the text</button>
+        <span>Tap a <span class="gloss" style="cursor:default">highlighted word</span> to see what it means.</span>
+      </div>
+      <div class="article" id="article"></div>
+      <div class="questions" id="readQs"></div>
+      <div class="check-row">
+        <button class="btn primary big" id="checkRead" type="button">Check my answers</button>
+        <span class="hint" id="readHint">Answer every question first.</span>
+      </div>
+    </section>
+
+    <section class="card result" id="resultPart" hidden></section>
+  </div>
+</main>
+
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<div class="gloss-pop" id="glossPop" hidden role="tooltip"></div>
+
+<script src="../shared/cove-kit.js"></script>
+<script src="../shared/cove-speech.js"></script>
+<script src="../shared/passport.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const placeId = params.get('place') || 'london';
+const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
+let level = (params.get('level') || Cove.level.get()).toUpperCase();
+if (!Cove.LEVELS.includes(level)) level = 'A2';
+
+const BASE_RATE = { A2: 0.85, B1: 0.92, B2: 1, C1: 1 };
+const PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+const STOP_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>';
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+let lesson = null, speed = 1, playing = null, listenScore = null, readScore = null, plays = 0;
+
+/* ---------- Loading ---------- */
+async function load() {
+  Cove.speech.stop();
+  setPlaying(null);
+  document.title = `Explore ${place.name} · The Teaching Cove`;
+  $('headTitle').innerHTML = `Explore ${esc(place.name)}<small>Listening &amp; reading</small>`;
+  $('levels').innerHTML = Cove.LEVELS.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
+  $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+    level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
+    history.replaceState(null, '', `?place=${placeId}&level=${level}`);
+    load();
+  }));
+  const earned = Cove.passport.get(place.id, level);
+  $('stampPreview').innerHTML = Cove.stampSVG(place, level, earned && earned.date);
+  $('stampPreview').classList.toggle('earned', !!earned);
+
+  if (!place.ready) {
+    $('title').textContent = `${place.name} is coming soon`;
+    $('sub').textContent = 'This lesson is not ready yet. Try London!';
+    ['listenPart', 'readPart', 'resultPart'].forEach((id) => ($(id).hidden = true));
+    return;
+  }
+  try {
+    const r = await fetch(`content/${place.id}/${level.toLowerCase()}.json`);
+    if (!r.ok) throw new Error();
+    lesson = await r.json();
+  } catch (e) {
+    $('title').textContent = 'The lesson could not load';
+    $('sub').textContent = 'Please open it from the website (not as a file on your computer).';
+    return;
+  }
+  listenScore = readScore = null; plays = 0;
+  $('title').textContent = lesson.title;
+  $('sub').textContent = `${place.name}, ${place.country} · Level ${level} · ${earned ? `Stamp earned (${earned.pct}%)` : `Score ${Cove.PASS_MARK}% or more to earn the ${place.name} ${level} stamp`}`;
+  setSteps(1);
+  renderListening();
+  $('readPart').hidden = true;
+  $('resultPart').hidden = true;
+}
+
+function setSteps(n) {
+  [1, 2, 3].forEach((i) => { $('step' + i).className = i < n ? 'done' : i === n ? 'now' : ''; });
+}
+
+/* ---------- Questions ---------- */
+function renderQuestions(container, questions, startAt) {
+  container.innerHTML = '';
+  questions.forEach((q, i) => {
+    let options;
+    if (q.type === 'mcq') options = Cove.shuffle(q.options.map((text, k) => ({ text, value: String(k) })));
+    else {
+      options = [{ text: 'True', value: 'true' }, { text: 'False', value: 'false' }];
+      if (q.type === 'tfng') options.push({ text: 'Not given', value: 'ng' });
+    }
+    const correct = q.type === 'mcq' ? '0' : q.answer;
+    const el = document.createElement('div');
+    el.className = 'question';
+    el.dataset.correct = correct;
+    const long = options.some((o) => o.text.length > 28);
+    el.innerHTML = `<p class="qtext"><em>${startAt + i}</em>${esc(q.q)}${q.type !== 'mcq' ? ' <span style="color:var(--muted);font-weight:700">(True or false?)</span>' : ''}</p>
+      <div class="choices ${long ? 'stack' : ''}">${options.map((o) => `<button type="button" class="choice" data-value="${o.value}">${esc(o.text)}</button>`).join('')}</div>
+      <p class="explain" hidden>${esc(q.explain)}</p>`;
+    el.querySelectorAll('.choice').forEach((b) => b.addEventListener('click', () => {
+      el.querySelectorAll('.choice').forEach((x) => x.classList.remove('picked'));
+      b.classList.add('picked');
+      el.dataset.picked = b.dataset.value;
+      Cove.sound.play('tap');
+    }));
+    container.appendChild(el);
+  });
+}
+
+function mark(container) {
+  const qs = [...container.querySelectorAll('.question')];
+  if (qs.some((q) => !q.dataset.picked)) return null;
+  let right = 0;
+  qs.forEach((q) => {
+    const ok = q.dataset.picked === q.dataset.correct;
+    if (ok) right++;
+    q.classList.add(ok ? 'marked-right' : 'marked-wrong');
+    q.querySelectorAll('.choice').forEach((b) => {
+      b.disabled = true;
+      if (b.dataset.value === q.dataset.correct) b.classList.add('right');
+      else if (b.dataset.value === q.dataset.picked) b.classList.add('oops');
+    });
+    q.querySelector('.explain').hidden = false;
+  });
+  Cove.sound.play(right === qs.length ? 'good' : 'tap');
+  return { right, total: qs.length };
+}
+
+/* ---------- Part 1: listening ---------- */
+async function renderListening() {
+  const L = lesson.listening;
+  $('listenPart').hidden = false;
+  $('speaker').textContent = `You will hear: ${L.speaker}.`;
+  $('accent').textContent = `🎧 ${Cove.speech.accentName(L.accent)} accent`;
+  $('transcript').textContent = L.script;
+  $('transcript').hidden = true;
+  $('transcriptWrap').hidden = true;
+  $('showTranscript').textContent = 'Show what they said';
+  $('plays').textContent = 'Listen as many times as you like.';
+  $('checkListen').hidden = false;
+  $('listenHint').textContent = 'Answer every question first.';
+  renderQuestions($('listenQs'), L.questions, 1);
+
+  if (!Cove.speech.supported) {
+    $('voiceNote').textContent = "This browser can't read aloud. Read the text instead, or ask your teacher.";
+    $('playBtn').disabled = true;
+    $('transcriptWrap').hidden = false;
+    return;
+  }
+  const { voice, exact } = await Cove.speech.voiceFor(L.accent);
+  $('voiceNote').textContent = voice
+    ? (exact ? `Voice: ${voice.name.replace(/\s*\(.*\)/, '')}` : `No ${Cove.speech.accentName(L.accent)} voice on this device, so a different English voice will read.`)
+    : '';
+}
+
+function setPlaying(which) {
+  playing = which;
+  $('playBtn').innerHTML = which === 'listen' ? STOP_ICON : PLAY_ICON;
+  $('playBtn').classList.toggle('playing', which === 'listen');
+  $('playBtn').setAttribute('aria-label', which === 'listen' ? 'Stop' : 'Play the recording');
+  $('readAloud').textContent = which === 'read' ? 'Stop' : 'Listen to the text';
+}
+
+$('playBtn').addEventListener('click', () => {
+  if (playing === 'listen') { Cove.speech.stop(); setPlaying(null); return; }
+  setPlaying('listen');
+  plays++;
+  $('plays').textContent = plays === 1 ? 'Played once. Listen again if you need to.' : `Played ${plays} times.`;
+  Cove.speech.speak(lesson.listening.script, { lang: lesson.listening.accent, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+});
+$('speed').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+  $('speed').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
+  speed = +b.dataset.rate;
+}));
+$('showTranscript').addEventListener('click', () => {
+  const t = $('transcript');
+  t.hidden = !t.hidden;
+  $('showTranscript').textContent = t.hidden ? 'Show what they said' : 'Hide what they said';
+});
+
+$('checkListen').addEventListener('click', () => {
+  const res = mark($('listenQs'));
+  if (!res) { $('listenHint').textContent = 'Please answer every question first.'; Cove.sound.play('try'); return; }
+  listenScore = res;
+  Cove.speech.stop(); setPlaying(null);
+  $('checkListen').hidden = true;
+  $('listenHint').innerHTML = `<span class="part-score">Listening: ${res.right} / ${res.total}</span>`;
+  $('transcriptWrap').hidden = false;
+  renderReading();
+  setSteps(2);
+  setTimeout(() => $('readPart').scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
+});
+
+/* ---------- Part 2: reading ---------- */
+function renderReading() {
+  const R = lesson.reading;
+  $('readPart').hidden = false;
+  $('readTitle').textContent = R.title;
+  const used = new Set();
+  $('article').innerHTML = R.paragraphs.map((p) => {
+    let html = esc(p);
+    R.glossary.forEach((g, i) => {
+      if (used.has(i)) return;
+      const at = html.indexOf(g.word);
+      if (at >= 0) {
+        used.add(i);
+        html = html.slice(0, at) + `<button type="button" class="gloss" data-i="${i}">${g.word}</button>` + html.slice(at + g.word.length);
+      }
+    });
+    return `<p>${html}</p>`;
+  }).join('');
+  $('article').querySelectorAll('.gloss').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); showGloss(b, R.glossary[b.dataset.i]); }));
+  $('checkRead').hidden = false;
+  $('readHint').textContent = 'Answer every question first.';
+  renderQuestions($('readQs'), R.questions, lesson.listening.questions.length + 1);
+}
+
+function showGloss(anchor, g) {
+  const pop = $('glossPop');
+  pop.innerHTML = `<b>${esc(g.word)}</b>${esc(g.meaning)}<span>ES: ${esc(g.es)} · CA: ${esc(g.ca)}</span>`;
+  pop.hidden = false;
+  const r = anchor.getBoundingClientRect();
+  const w = pop.offsetWidth;
+  pop.style.left = Math.max(12, Math.min(window.scrollX + r.left + r.width / 2 - w / 2, window.scrollX + document.documentElement.clientWidth - w - 12)) + 'px';
+  pop.style.top = window.scrollY + r.bottom + 8 + 'px';
+}
+document.addEventListener('click', (e) => { if (!e.target.closest('#glossPop')) $('glossPop').hidden = true; });
+
+$('readAloud').addEventListener('click', () => {
+  if (playing === 'read') { Cove.speech.stop(); setPlaying(null); return; }
+  if (!Cove.speech.supported) return;
+  setPlaying('read');
+  const R = lesson.reading;
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+});
+
+$('checkRead').addEventListener('click', () => {
+  const res = mark($('readQs'));
+  if (!res) { $('readHint').textContent = 'Please answer every question first.'; Cove.sound.play('try'); return; }
+  readScore = res;
+  Cove.speech.stop(); setPlaying(null);
+  $('checkRead').hidden = true;
+  $('readHint').innerHTML = `<span class="part-score">Reading: ${res.right} / ${res.total}</span>`;
+  showResult();
+});
+
+/* ---------- Result + stamp ---------- */
+function showResult() {
+  const right = listenScore.right + readScore.right;
+  const total = listenScore.total + readScore.total;
+  const pct = Math.round(right / total * 100);
+  const earned = Cove.passport.stamp(place.id, level, pct);
+  const saved = Cove.passport.get(place.id, level);
+  const box = $('resultPart');
+  setSteps(earned ? 4 : 3);
+  if (earned) {
+    Cove.sound.play('win');
+    box.innerHTML = `<div class="big-stamp land">${Cove.stampSVG(place, level, saved.date)}</div>
+      <h2>You earned the ${esc(place.name)} ${level} stamp!</h2>
+      <div class="score">${right} / ${total}</div>
+      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total} · ${pct}%</p>
+      <p class="note">Your stamp is saved in your passport on this device.</p>
+      <div class="actions"><a class="btn primary big" href="../passport.html">See my passport</a><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
+    $('stampPreview').innerHTML = Cove.stampSVG(place, level, saved.date);
+    $('stampPreview').classList.add('earned');
+  } else {
+    const need = Math.ceil(total * Cove.PASS_MARK / 100);
+    box.innerHTML = `<h2>Good effort!</h2>
+      <div class="score">${right} / ${total}</div>
+      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total}. You need ${need} out of ${total} for the stamp. Look at the explanations above, then try again. You can do it!</p>
+      <div class="actions"><button class="btn primary big" id="retry" type="button">Try again</button><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
+    box.querySelector('#retry').addEventListener('click', () => { load(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+  box.hidden = false;
+  setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'center' }), 300);
+}
+
+window.addEventListener('pagehide', () => Cove.speech.stop());
+Cove.sound.bindButton($('sound'));
+load();
+</script>
+</body>
+</html>

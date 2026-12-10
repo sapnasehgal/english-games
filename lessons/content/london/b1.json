@@ -1,0 +1,141 @@
+{
+ "place": "london",
+ "level": "B1",
+ "title": "London's Past",
+ "listening": {
+  "accent": "en-GB",
+  "speaker": "The audio guide at the Monument",
+  "script": "Welcome to the Monument. This tall stone column was built to remember the Great Fire of London. The fire started on the second of September, 1666, in a baker's shop on Pudding Lane. At that time, most houses were made of wood, and the summer had been very dry, so the fire spread quickly. It burned for about four days. More than thirteen thousand houses were destroyed, along with around eighty-seven churches, including the old St Paul's Cathedral. Surprisingly, only a few deaths were recorded. After the fire, London was rebuilt with brick and stone. If you climb the three hundred and eleven steps to the top of the Monument, you'll get a wonderful view of the city.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where did the fire start?",
+    "options": [
+     "in a baker's shop",
+     "in a church",
+     "at the Monument"
+    ],
+    "explain": "\"In a baker's shop on Pudding Lane.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the fire spread so quickly?",
+    "options": [
+     "The houses were wooden and the summer was dry.",
+     "It was a very windy winter.",
+     "It started in many places at once."
+    ],
+    "explain": "Most houses were wooden, and the summer had been very dry."
+   },
+   {
+    "type": "tf",
+    "q": "The fire burned for about four weeks.",
+    "answer": "false",
+    "explain": "It burned for about four days."
+   },
+   {
+    "type": "mcq",
+    "q": "How many steps are there to the top of the Monument?",
+    "options": [
+     "311",
+     "131",
+     "1,311"
+    ],
+    "explain": "\"Climb the three hundred and eleven steps.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Tube: Under the Streets of London",
+  "paragraphs": [
+   "In the 1850s, London's streets were full of horses, carts and people. The traffic was so bad that it could take hours to cross the city. The solution was surprising: build a railway under the ground.",
+   "The first line, the Metropolitan Railway, opened on 10 January 1863. It ran between Paddington and Farringdon, and the trains were pulled by steam engines. The tunnels were often full of smoke, but people loved this new and faster way to travel.",
+   "Later, engineers dug much deeper tunnels in a round shape, like tubes. That is why Londoners call the Underground \"the Tube\". Electric trains arrived in 1890 and made journeys cleaner and more comfortable.",
+   "The Tube has also helped Londoners in difficult times. During the Second World War, thousands of people slept on the platforms of deep stations to stay safe from the bombs.",
+   "Today, the network has 11 lines and more than 270 stations. Its famous map, designed by Harry Beck in 1931, does not show real distances. Instead, it uses straight lines and simple shapes, which makes it much easier to read. Many cities around the world now use the same idea."
+  ],
+  "glossary": [
+   {
+    "word": "traffic",
+    "meaning": "the cars, buses and people moving on roads",
+    "es": "tráfico",
+    "ca": "trànsit"
+   },
+   {
+    "word": "solution",
+    "meaning": "a way to solve a problem",
+    "es": "solución",
+    "ca": "solució"
+   },
+   {
+    "word": "engineers",
+    "meaning": "people who design and build machines, roads and tunnels",
+    "es": "ingenieros",
+    "ca": "enginyers"
+   },
+   {
+    "word": "platforms",
+    "meaning": "the place in a station where you wait for the train",
+    "es": "andenes",
+    "ca": "andanes"
+   },
+   {
+    "word": "network",
+    "meaning": "a system of lines or roads that are connected",
+    "es": "red",
+    "ca": "xarxa"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did London need an underground railway?",
+    "options": [
+     "The streets were very crowded.",
+     "People wanted to see tunnels.",
+     "Horses were not allowed in the city."
+    ],
+    "explain": "Traffic was so bad that it could take hours to cross the city."
+   },
+   {
+    "type": "mcq",
+    "q": "What pulled the first trains?",
+    "options": [
+     "steam engines",
+     "electric engines",
+     "horses"
+    ],
+    "explain": "\"The trains were pulled by steam engines.\""
+   },
+   {
+    "type": "tf",
+    "q": "The first Underground line opened in 1863.",
+    "answer": "true",
+    "explain": "It opened on 10 January 1863."
+   },
+   {
+    "type": "tf",
+    "q": "The Tube got its name from the round shape of its deep tunnels.",
+    "answer": "true",
+    "explain": "The tunnels were round, like tubes."
+   },
+   {
+    "type": "mcq",
+    "q": "How did the Tube help people during the Second World War?",
+    "options": [
+     "People slept in stations to stay safe.",
+     "It carried soldiers to France.",
+     "It made bombs for the army."
+    ],
+    "explain": "Thousands of people slept on the platforms of deep stations."
+   },
+   {
+    "type": "tf",
+    "q": "Harry Beck's map shows the real distances between stations.",
+    "answer": "false",
+    "explain": "His map does not show real distances. That makes it easier to read."
+   }
+  ]
+ }
+}

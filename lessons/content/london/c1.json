@@ -1,0 +1,141 @@
+{
+ "place": "london",
+ "level": "C1",
+ "title": "Hidden London",
+ "listening": {
+  "accent": "en-US",
+  "speaker": "Dan, host of the American podcast History on the Road",
+  "script": "Welcome back to History on the Road. I'm standing on the south bank of the Thames, outside Shakespeare's Globe. Now, here's something a lot of visitors don't realize: this isn't the theater Shakespeare knew. The original Globe was built in 1599. It burned down in 1613, when a cannon fired during a performance of Henry the Eighth set the thatched roof alight. It was rebuilt, only to be closed by the Puritans in 1642 and demolished a couple of years later. What you're looking at opened in 1997, and it exists largely thanks to an American, the actor and director Sam Wanamaker, who spent more than two decades campaigning and raising money for it. Sadly, he died a few years before it was finished. The reconstruction is remarkably faithful. It's built from oak, it has the first thatched roof allowed in London since the Great Fire, and the yard in front of the stage is still open to the sky. So the groundlings, the people with standing tickets, get rained on, just as audiences did four hundred years ago.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What destroyed the first Globe in 1613?",
+    "options": [
+     "A cannon fired during a play set the roof on fire.",
+     "The Great Fire of London.",
+     "The Puritans pulled it down."
+    ],
+    "explain": "A cannon fired during Henry VIII set the thatched roof alight. The Puritans closed the second Globe later."
+   },
+   {
+    "type": "tfng",
+    "q": "Sam Wanamaker was at the opening of the new Globe in 1997.",
+    "answer": "false",
+    "explain": "He died a few years before it was finished."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the speaker's main point about the building?",
+    "options": [
+     "It is a faithful copy, not the original theatre.",
+     "It is the oldest theatre in London.",
+     "It was designed by Shakespeare himself."
+    ],
+    "explain": "\"This isn't the theater Shakespeare knew\", but the reconstruction is remarkably faithful."
+   },
+   {
+    "type": "tfng",
+    "q": "Groundlings pay less for their tickets than people with seats.",
+    "answer": "ng",
+    "explain": "The speaker explains who groundlings are, but says nothing about ticket prices."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Beneath London's Streets: The Lost Rivers",
+  "paragraphs": [
+   "Londoners are used to thinking of the Thames as the city's river. Yet beneath their feet flow dozens of smaller ones, among them the Fleet, the Tyburn, the Westbourne and the Walbrook, which once shaped where people settled, traded and worshipped. Over the centuries, almost all of them have vanished from view.",
+   "Their disappearance was gradual and, for the most part, unsentimental. As the city expanded, these streams became convenient channels for household waste and industrial run-off. The Fleet, which rises on Hampstead Heath and once entered the Thames at Blackfriars, had by the eighteenth century become notorious as little more than an open sewer. Covering it over was seen not as a loss but as a civic improvement, and by the mid-nineteenth century most of the Fleet had been enclosed in brick and absorbed into the sewer network.",
+   "Nevertheless, the rivers have left traces for anyone who knows where to look. Fleet Street takes its name from the river that once ran beside it, and the dip in the road around Farringdon marks its old valley. At Sloane Square Underground station, passengers can still see a large iron pipe above the platforms: it carries the River Westbourne across the railway.",
+   "The Walbrook offers perhaps the most remarkable story. In Roman times it ran through the heart of Londinium, and its waterlogged mud preserved objects that would otherwise have rotted away, including wooden writing tablets and leather shoes. In 1954, during excavations on a bomb-damaged site that was about to be redeveloped, archaeologists uncovered the remains of a Roman temple to the god Mithras on its banks. The temple has since been reconstructed close to where it was found, beneath a modern office building.",
+   "In recent years, there has been growing interest in \"daylighting\": bringing buried rivers back to the surface. Supporters argue that open water reduces flood risk, cools the city and supports wildlife. Critics point to the cost and to the practical difficulty of reopening channels beneath dense urban development. Whether London will ever see its lost rivers again remains an open question, but their names, at least, have never quite disappeared."
+  ],
+  "glossary": [
+   {
+    "word": "unsentimental",
+    "meaning": "not affected by emotion or nostalgia",
+    "es": "sin sentimentalismo",
+    "ca": "sense sentimentalisme"
+   },
+   {
+    "word": "run-off",
+    "meaning": "water or waste that flows off land or out of factories",
+    "es": "escorrentía, vertidos",
+    "ca": "escolament, abocaments"
+   },
+   {
+    "word": "notorious",
+    "meaning": "famous for something bad",
+    "es": "de mala fama",
+    "ca": "de mala fama"
+   },
+   {
+    "word": "waterlogged",
+    "meaning": "completely full of water",
+    "es": "empapado, anegado",
+    "ca": "xop, entollat"
+   },
+   {
+    "word": "daylighting",
+    "meaning": "bringing a buried river back above ground",
+    "es": "recuperación de ríos soterrados",
+    "ca": "recuperació de rius soterrats"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "According to the text, how was covering the Fleet generally seen at the time?",
+    "options": [
+     "as an improvement to the city",
+     "as a sad loss",
+     "as far too expensive"
+    ],
+    "explain": "\"Covering it over was seen not as a loss but as a civic improvement.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The Fleet once flowed into the Thames at Blackfriars.",
+    "answer": "true",
+    "explain": "It \"once entered the Thames at Blackfriars\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What can passengers see at Sloane Square station?",
+    "options": [
+     "a pipe carrying a river over the railway",
+     "Roman remains on the platform",
+     "an open river beside the tracks"
+    ],
+    "explain": "An iron pipe above the platforms carries the River Westbourne."
+   },
+   {
+    "type": "mcq",
+    "q": "Why were Roman objects preserved near the Walbrook?",
+    "options": [
+     "The wet mud stopped them from rotting.",
+     "They were buried under bombed buildings.",
+     "The river was enclosed in brick."
+    ],
+    "explain": "Its waterlogged mud preserved objects that would otherwise have rotted away."
+   },
+   {
+    "type": "tfng",
+    "q": "The temple of Mithras can still be seen in exactly the place where it was found.",
+    "answer": "false",
+    "explain": "It was reconstructed close to where it was found, not in exactly the same place."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's attitude to daylighting?",
+    "options": [
+     "balanced: it presents views for and against",
+     "strongly in favour",
+     "strongly against"
+    ],
+    "explain": "The writer gives the supporters' and the critics' arguments and calls it an open question."
+   }
+  ]
+ }
+}
