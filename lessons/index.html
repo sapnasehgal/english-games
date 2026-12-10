@@ -306,8 +306,9 @@ async function renderListening() {
     return;
   }
   const { voice, exact } = await Cove.speech.voiceFor(L.accent, L.gender);
-  $('voiceNote').textContent = voice
-    ? (exact ? `Voice: ${voice.name.replace(/\s*\(.*\)/, '')}` : `No matching ${Cove.speech.accentName(L.accent)} voice on this device, so a different English voice will read.`)
+  // Show only our character's name (in the line above), never the device's voice name.
+  $('voiceNote').textContent = voice && !exact
+    ? `This device has no matching ${Cove.speech.accentName(L.accent)} voice, so a different English voice will read.`
     : '';
 }
 
