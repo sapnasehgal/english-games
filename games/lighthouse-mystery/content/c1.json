@@ -1,0 +1,122 @@
+{
+ "title": "The Forged Map",
+ "intro": "An old map showing where a famous ship sank was donated to the lighthouse museum. This morning, the curator realised that the map on display is a fake: the real one must have been swapped. Inspector Otto suspects it was done during the night.",
+ "suspects": [
+  {
+   "id": "isla",
+   "name": "Dr Isla Fraser",
+   "role": "the museum curator",
+   "icon": "🏛️"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "role": "an antique dealer",
+   "icon": "🏺"
+  },
+  {
+   "id": "nora",
+   "name": "Nora",
+   "role": "a painter",
+   "icon": "🎨"
+  }
+ ],
+ "clues": [
+  {
+   "spot": "shelf",
+   "label": "The map frame",
+   "sentence": "The frame must ___ recently; the screws are brand new. (open)",
+   "options": [
+    "have been opened",
+    "be opening",
+    "had opened"
+   ],
+   "found": "The frame must have been opened recently; the screws are brand new."
+  },
+  {
+   "spot": "desk",
+   "label": "The ink",
+   "sentence": "This ink can't ___ in 1890; it contains modern chemicals. (use)",
+   "options": [
+    "have been used",
+    "be used",
+    "had used"
+   ],
+   "found": "This ink can't have been used in 1890; it contains modern chemicals."
+  },
+  {
+   "spot": "window",
+   "label": "The paper against the light",
+   "sentence": "The paper must ___ in tea to make it look old. (soak)",
+   "options": [
+    "have been soaked",
+    "have soaked",
+    "soak"
+   ],
+   "found": "The paper must have been soaked in tea to make it look old."
+  },
+  {
+   "spot": "stairs",
+   "label": "The bin by the stairs",
+   "sentence": "Had the receipt not ___ in the bin, we'd never have known. (leave)",
+   "options": [
+    "been left",
+    "left",
+    "leaving"
+   ],
+   "found": "Had the receipt not been left in the bin, we'd never have known: it's for antique-style paper from Callum's Curiosities."
+  },
+  {
+   "spot": "door",
+   "label": "The poster by the door",
+   "sentence": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have ___ back by nine. (drive)",
+   "options": [
+    "driven",
+    "drove",
+    "drive"
+   ],
+   "found": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have driven back by nine."
+  }
+ ],
+ "interviews": [
+  {
+   "suspect": "isla",
+   "statements": [
+    "I'd been working late that night, but I left at eight.",
+    "Had I noticed anything odd, I would have reported it.",
+    "I must have forget to lock my office door."
+   ],
+   "wrong": 2,
+   "fix": "I must have forgotten to lock my office door."
+  },
+  {
+   "suspect": "callum",
+   "statements": [
+    "I couldn't have been there; I was at an auction in Halifax.",
+    "Never I have sold a forged item.",
+    "I haven't set foot in the museum for months."
+   ],
+   "wrong": 1,
+   "fix": "Never have I sold a forged item."
+  },
+  {
+   "suspect": "nora",
+   "statements": [
+    "If I'd known the map was fake, I would have went to the police.",
+    "I was painting at home all evening.",
+    "I'd rather you didn't search my studio, but go ahead."
+   ],
+   "wrong": 0,
+   "fix": "If I'd known the map was fake, I would have gone to the police."
+  }
+ ],
+ "timeline": [
+  "Callum bought antique-style paper for his shop.",
+  "He made a copy of the map and soaked it in tea.",
+  "After the auction had finished, he drove back from Halifax.",
+  "He slipped in through Isla's unlocked office and swapped the maps."
+ ],
+ "culprit": "callum",
+ "solution": "Callum insisted he couldn't have been there because of the auction, but it had finished by 6 p.m., leaving plenty of time to drive back. The receipt for antique-style paper came from his own shop, and Isla had forgotten to lock her office. Had he thrown the receipt away somewhere else, he might have got away with it!",
+ "hint": "Which suspect's alibi doesn't hold up once you check the time on the auction poster?"
+}

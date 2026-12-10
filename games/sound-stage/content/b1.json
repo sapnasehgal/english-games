@@ -1,0 +1,264 @@
+{
+ "songs": [
+  {
+   "title": "Home",
+   "topic": "Home",
+   "grammar": "Present perfect (have / has + past participle)",
+   "lines": [
+    "I've travelled far and I've seen the sea,",
+    "I've ___ in cities as big as can be.",
+    "But nothing ___ ever felt like this,",
+    "The kitchen light and my mother's ___.",
+    "I haven't ___ my old blue door,",
+    "The creaky stairs, the wooden ___.",
+    "Wherever I go, whatever I do,",
+    "Home is the place I've always come back ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "lived",
+      "living",
+      "leaved"
+     ],
+     "why": "Have + past participle: I've lived."
+    },
+    {
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "why": "\"Nothing\" is singular: nothing has ever felt."
+    },
+    {
+     "options": [
+      "kiss",
+      "hug",
+      "face"
+     ],
+     "why": "\"Kiss\" rhymes with \"this\"."
+    },
+    {
+     "options": [
+      "forgotten",
+      "forgot",
+      "forget"
+     ],
+     "why": "Have + past participle: I haven't forgotten."
+    },
+    {
+     "options": [
+      "floor",
+      "ground",
+      "room"
+     ],
+     "why": "\"Floor\" rhymes with \"door\"."
+    },
+    {
+     "options": [
+      "to",
+      "at",
+      "in"
+     ],
+     "why": "\"Come back to\" a place, and \"to\" rhymes with \"do\"."
+    }
+   ]
+  },
+  {
+   "title": "Some Day",
+   "topic": "Dreams",
+   "grammar": "First conditional and will / going to",
+   "lines": [
+    "If I work hard, I ___ find my way,",
+    "If I believe, I'll be fine some ___.",
+    "If it ___ tomorrow, I won't stay in,",
+    "I'll dance in the puddles with a great big grin.",
+    "When I'm older, I'm going ___ fly,",
+    "I'll paint my name across the ___.",
+    "And if you call me, I ___ be there,",
+    "With a song in my heart and the wind in my hair."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "will",
+      "would",
+      "am"
+     ],
+     "why": "First conditional: if + present, will + verb."
+    },
+    {
+     "options": [
+      "day",
+      "week",
+      "year"
+     ],
+     "why": "\"Some day\" means in the future, and \"day\" rhymes with \"way\"."
+    },
+    {
+     "options": [
+      "rains",
+      "will rain",
+      "rained"
+     ],
+     "why": "After \"if\" in the first conditional, use the present simple: if it rains."
+    },
+    {
+     "options": [
+      "to",
+      "for",
+      "at"
+     ],
+     "why": "Going to + verb: I'm going to fly."
+    },
+    {
+     "options": [
+      "sky",
+      "air",
+      "clouds"
+     ],
+     "why": "\"Sky\" rhymes with \"fly\"."
+    },
+    {
+     "options": [
+      "will",
+      "would",
+      "am"
+     ],
+     "why": "If + present, will + verb: I will be there."
+    }
+   ]
+  },
+  {
+   "title": "That Rainy Day",
+   "topic": "Meeting someone",
+   "grammar": "Past continuous and past simple",
+   "lines": [
+    "I ___ walking home when the rain began,",
+    "The street lights flickered, and I ___.",
+    "While the thunder ___ above the town,",
+    "A stranger's umbrella came blowing down.",
+    "We ___ laughing hard as we chased it away,",
+    "And that's how we met on that rainy ___.",
+    "Now every time I hear the rain,",
+    "I ___ that we will meet again."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "was",
+      "were",
+      "am"
+     ],
+     "why": "Past continuous with \"I\": I was walking."
+    },
+    {
+     "options": [
+      "ran",
+      "run",
+      "running"
+     ],
+     "why": "Past simple: I ran. It rhymes with \"began\"."
+    },
+    {
+     "options": [
+      "was rolling",
+      "were rolling",
+      "is rolling"
+     ],
+     "why": "\"While\" + past continuous for the longer action: the thunder was rolling."
+    },
+    {
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "why": "\"We\" + past continuous: we were laughing."
+    },
+    {
+     "options": [
+      "day",
+      "week",
+      "time"
+     ],
+     "why": "\"Day\" rhymes with \"away\"."
+    },
+    {
+     "options": [
+      "hope",
+      "hopes",
+      "hoping"
+     ],
+     "why": "\"I\" + present simple: I hope."
+    }
+   ]
+  },
+  {
+   "title": "We Used To",
+   "topic": "Growing up",
+   "grammar": "Used to",
+   "lines": [
+    "We used to ___ in the park all day,",
+    "Our bikes would fly, we'd shout \"Hooray!\"",
+    "I ___ to be scared of the dark,",
+    "Now I walk the dog at night in the ___.",
+    "You didn't ___ to like the sea,",
+    "Now you swim each morning, as happy as can ___.",
+    "Things change and people grow, it's true,",
+    "But I'm still the same old friend to ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "play",
+      "playing",
+      "played"
+     ],
+     "why": "Used to + infinitive: used to play."
+    },
+    {
+     "options": [
+      "used",
+      "use",
+      "using"
+     ],
+     "why": "Positive past habit: I used to be."
+    },
+    {
+     "options": [
+      "park",
+      "garden",
+      "street"
+     ],
+     "why": "\"Park\" rhymes with \"dark\"."
+    },
+    {
+     "options": [
+      "use",
+      "used",
+      "using"
+     ],
+     "why": "In negatives, \"did\" already shows the past: didn't use to."
+    },
+    {
+     "options": [
+      "be",
+      "is",
+      "being"
+     ],
+     "why": "\"As happy as can be\" is a fixed phrase."
+    },
+    {
+     "options": [
+      "you",
+      "me",
+      "them"
+     ],
+     "why": "\"You\" rhymes with \"true\", and the song is talking to a friend."
+    }
+   ]
+  }
+ ]
+}

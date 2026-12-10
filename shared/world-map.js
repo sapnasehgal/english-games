@@ -85,12 +85,12 @@
         nyc: { place: "New York", country: "USA", tz: "America/New_York", pin: [-74, 40.7], badge: [250, 78],
           status: ["Sadie has landed in New York. She's eating a bagel in Central Park!", "Sadie is flying past the Statue of Liberty.", "Sadie is taking a yellow taxi to Times Square."] },
       } },
-    { id: "otto", name: "Inspector Otto", char: "otto", place: "Brittany", country: "France", tz: "Europe/Paris", pin: [-4.5, 48.4], badge: [432, 118], game: "The Lighthouse Mystery", locked: true,
-      status: ["Otto is in Brittany, searching the old lighthouse for clues.", "Otto found a strange footprint near the lighthouse. Who left it?", "Otto is interviewing the lighthouse keeper."] },
-    { id: "samantha", name: "Samantha", char: "samantha", place: "Seoul", country: "South Korea", tz: "Asia/Seoul", pin: [127, 37.5], badge: [884, 86], game: "Cove Sound Stage", locked: true,
+    { id: "otto", name: "Inspector Otto", char: "otto", place: "Nova Scotia", country: "Canada", tz: "America/Halifax", pin: [-63.9, 44.5], badge: [372, 98], game: "The Lighthouse Mystery", href: "games/lighthouse-mystery/index.html",
+      status: ["Otto is at the lighthouse in Peggy's Cove, Nova Scotia, searching for clues.", "Otto found a strange footprint near the lighthouse. Who left it?", "Otto is interviewing the lighthouse keeper over a cup of hot chocolate."] },
+    { id: "samantha", name: "Samantha", char: "samantha", place: "Seoul", country: "South Korea", tz: "Asia/Seoul", pin: [127, 37.5], badge: [884, 86], game: "Cove Sound Stage", href: "games/sound-stage/index.html",
       status: ["Samantha is rehearsing for her big concert in Seoul.", "Samantha is learning a new dance in Seoul.", "Samantha is writing a new song about the sea."] },
-    { id: "finn", name: "Finn", char: "finn", place: "Sydney", country: "Australia", tz: "Australia/Sydney", pin: [151.2, -33.9], badge: [948, 318], game: "Finn's Splash Dash", locked: true,
-      status: ["Finn is training for Splash Dash on Sydney Harbour.", "Finn is practising his jumps near the Opera House.", "Finn is building floating platforms for the big race."] },
+    { id: "finn", name: "Finn", char: "finn", place: "Singapore", country: "", tz: "Asia/Singapore", pin: [103.8, 1.35], badge: [812, 226], game: "Finn's Splash Dash", href: "games/splash-dash/index.html",
+      status: ["Finn is training for Splash Dash in Marina Bay.", "Finn is practising his jumps near the Singapore Flyer.", "Finn is exploring the giant trees at Gardens by the Bay."] },
   ];
 
   const COVE = { pin: [-38, 18], badges: { tess: [338, 282], henry: [450, 282] } };

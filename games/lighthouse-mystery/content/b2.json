@@ -1,0 +1,122 @@
+{
+ "title": "The Stolen Ship in a Bottle",
+ "intro": "On Saturday morning, a valuable ship in a bottle, which had been in the lighthouse museum for over a hundred years, was stolen. The museum guard is furious. Inspector Otto has three suspects.",
+ "suspects": [
+  {
+   "id": "liam",
+   "name": "Liam",
+   "role": "a fisherman",
+   "icon": "🎣"
+  },
+  {
+   "id": "owen",
+   "name": "Owen",
+   "role": "the café owner",
+   "icon": "☕"
+  },
+  {
+   "id": "grant",
+   "name": "Professor Grant",
+   "role": "a visiting historian",
+   "icon": "🎓"
+  }
+ ],
+ "clues": [
+  {
+   "spot": "shelf",
+   "label": "The display case",
+   "sentence": "The glass case ___ with a small tool. (open)",
+   "options": [
+    "had been opened",
+    "has opened",
+    "was opening"
+   ],
+   "found": "The glass case had been opened with a small tool. The thief came prepared."
+  },
+  {
+   "spot": "desk",
+   "label": "The visitors' book",
+   "sentence": "The last name in the visitors' book ___ at 10:15. (sign)",
+   "options": [
+    "was signed",
+    "signed",
+    "has signing"
+   ],
+   "found": "The last name in the visitors' book was signed at 10:15: \"Prof. A. Grant\"."
+  },
+  {
+   "spot": "door",
+   "label": "The door",
+   "sentence": "By the time the guard arrived, the thief ___. (escape)",
+   "options": [
+    "had escaped",
+    "has escaped",
+    "was escaping"
+   ],
+   "found": "By the time the guard arrived, the thief had escaped."
+  },
+  {
+   "spot": "stairs",
+   "label": "The bin by the stairs",
+   "sentence": "A receipt showed that someone ___ bubble wrap that morning. (buy)",
+   "options": [
+    "had bought",
+    "has bought",
+    "buys"
+   ],
+   "found": "A receipt in the bin showed that someone had bought bubble wrap that morning, perfect for packing something fragile."
+  },
+  {
+   "spot": "window",
+   "label": "The car park",
+   "sentence": "Otto noticed that a car ___ outside since Friday. (park)",
+   "options": [
+    "had been parked",
+    "has parked",
+    "was park"
+   ],
+   "found": "Otto noticed that a car with a \"Collectors' Club\" sticker had been parked outside since Friday."
+  }
+ ],
+ "interviews": [
+  {
+   "suspect": "liam",
+   "statements": [
+    "I had already left for the sea by 6 a.m.",
+    "My boat was seen by the harbour master.",
+    "I didn't knew the ship was valuable."
+   ],
+   "wrong": 2,
+   "fix": "I didn't know the ship was valuable."
+  },
+  {
+   "suspect": "owen",
+   "statements": [
+    "I was told about the theft at lunchtime.",
+    "My café was busy all morning.",
+    "I have been knowing Maggie for years."
+   ],
+   "wrong": 2,
+   "fix": "I have known Maggie for years."
+  },
+  {
+   "suspect": "grant",
+   "statements": [
+    "I had never seen the ship before Saturday.",
+    "I was visiting the museum for my research.",
+    "I told the guard that I have left at ten."
+   ],
+   "wrong": 2,
+   "fix": "I told the guard that I had left at ten."
+  }
+ ],
+ "timeline": [
+  "Professor Grant bought bubble wrap.",
+  "He signed the visitors' book at 10:15.",
+  "He opened the glass case with a small tool.",
+  "By the time the guard arrived, he had escaped."
+ ],
+ "culprit": "grant",
+ "solution": "Professor Grant told the guard he had left at ten, but his name was signed in the visitors' book at 10:15. His car, with its Collectors' Club sticker, had been parked outside since Friday, and someone had bought bubble wrap that morning. He had planned the theft carefully, but not carefully enough!",
+ "hint": "Compare what each suspect said with the times in the clues. Who said he had left before 10:15?"
+}

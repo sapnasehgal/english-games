@@ -86,14 +86,17 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 - Game 1 Tess's Tide Pools: done for Solo + Pass & Play (A2/B1/B2, sounds, mute, points). Only the pairs' first card has a picture, so students match the language, not the emoji. Online duel waits for Supabase
 - Game 2 Henry's Sandcastle Rescue: done for Solo + Pass & Play. 24 words per level (8 per round), 6 waves per word, ES/CA hint (hint = no speed bonus). Duel + Live Classroom wait for Supabase
 - Game 4 Sadie's Big City Race (built 3rd, Dec 9): quiz race London → New York, 10 stops, 24 questions per level (12 London, 12 NYC: BrE/AmE words, food, landmarks, history), facts shown after each answer. Solo + Pass & Play (first to New York wins). Ghost race / live race wait for Supabase
-- Menu: shows the real character drawings; three games unlocked; becomes a 2-column grid on phones
+- Finn's Splash Dash (Dec 10): race 3 bot crabs (Coral, Pip, Sandy) across 10 platforms in Marina Bay, Singapore. 24 verb/tense items per level (first option correct). Wrong = splash + time lost. Solo + Pass & Play (fastest time wins)
+- The Lighthouse Mystery (Dec 10, Inspector Otto, Peggy's Cove): one case per level (content/<level>.json): 5 clue gaps in a lighthouse room, 3 suspect interviews (spot the grammar mistake), 4-event timeline, accuse. A2 telescope / B1 light out / B2 ship in a bottle / C1 forged map. Solo + Pass & Play (players take turns per question)
+- Cove Sound Stage (Dec 10, Samantha in Seoul): Dr. Sapna chose "topic + grammar": every song has a topic and one grammar point; students pick the word that fits meaning, grammar AND rhyme, then "perform" the song (karaoke highlight + WebAudio backing). 4 ORIGINAL songs per level, 2 per show. Solo + Pass & Play (turns per gap)
+- Menu: all six games unlocked on the world map (Dec 10)
 - C1 level ADDED Dec 9 at Dr. Sapna's request: every game now has A2/B1/B2/C1 (c1.json per game). New games must include C1 too
 
 ## World map (approved Dec 9, 2026)
 Replace the island menu with an illustrated, stylised world map (not a realistic atlas; same soft sea colours).
 - The Cove = home island in the centre: Tess + Henry (Tide Pools, Sandcastle Rescue)
-- Sadie: London <-> New York (Big City Race). Otto: France, a Brittany lighthouse (Lighthouse Mystery is set there).
-  Finn: Australia, Sydney Harbour (Splash Dash). Samantha: Seoul (Cove Sound Stage = her world tour)
+- Sadie: London <-> New York (Big City Race). Otto: CANADA, the lighthouse at Peggy's Cove, Nova Scotia (Lighthouse Mystery is set there). Moved from Brittany on Dec 10: Dr. Sapna wants English-speaking places.
+  Finn: SINGAPORE, Marina Bay (Splash Dash). Moved from Sydney on Dec 10 because the Australian voice was poor; English is widely spoken in Singapore. Samantha: Seoul (Cove Sound Stage = her world tour)
 - Characters stand at their place; tap = open game; dotted flight paths from the Cove
 - Phones: swipe/pan the map or show it as a scrollable list of places
 - STAGE 1 (build next): fixed locations + light "where are they now" (e.g. Sadie in London some days, NYC others; status line like "Otto is in France investigating…"). No login needed
@@ -108,9 +111,8 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
     (listening: accent + speaker + script + 4 questions; reading: title + paragraphs + glossary with ES/CA + 6 questions; 10 questions total)
   - Question types: mcq (first option is correct, shuffled on screen), tf, tfng (B2/C1)
   - 80% = stamp (`shared/passport.js`, saved in localStorage until Supabase). Passport page: `passport.html`
-  - Voices: browser speech (`shared/cove-speech.js`), British (en-GB) and American (en-US) ONLY. Dr. Sapna rejected the Australian browser voice (Dec 10: "awful"), so no en-AU, even for Sydney. She will replace voices with her own recordings over time. Each listening has "gender": "female"/"male" (matched by voice name, see cove-speech.js); Emma (A2) must be a woman's voice
-  - London is the pilot (A2 en-GB guide, B1 en-GB audio guide, B2 en-US podcaster, C1 en-US podcaster). Next: New York, Brittany, Seoul, Sydney; set `ready: true` in Cove.PLACES when added
+  - Voices: browser speech (`shared/cove-speech.js`), British (en-GB) and American (en-US) ONLY. Dr. Sapna rejected the Australian browser voice (Dec 10: "awful"), so no en-AU anywhere. She will replace voices with her own recordings over time. Each listening has "gender": "female"/"male" (matched by voice name, see cove-speech.js); Emma (A2) must be a woman's voice
+  - London is the pilot (A2 en-GB guide, B1 en-GB audio guide, B2 en-US podcaster, C1 en-US podcaster). Next: New York, Nova Scotia, Seoul, Singapore. FUTURE places she suggested: Malta, Gibraltar (or other English-speaking places); set `ready: true` in Cove.PLACES when added
   - All texts are original; facts must be checked by Dr. Sapna before students use them
-- Next game: Cove Sound Stage (ask Dr. Sapna what "on the theme" means first)
+- All 6 games built (Dec 10). NEXT: more Explore lessons (New York, Nova Scotia, Seoul, Singapore), British/American voices only. Dr. Sapna should review the new mystery cases and song lyrics
 - Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer
-- Dec 9 work (polish, Sandcastle Rescue) not yet committed or pushed to github.com/sapnasehgal/english-games

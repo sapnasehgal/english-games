@@ -1,0 +1,122 @@
+{
+ "title": "The Missing Telescope",
+ "intro": "Yesterday evening, the old brass telescope disappeared from the top of the lighthouse at Peggy's Cove. Maggie, the lighthouse keeper, is very worried. Can you help Inspector Otto find it?",
+ "suspects": [
+  {
+   "id": "maggie",
+   "name": "Maggie",
+   "role": "the lighthouse keeper",
+   "icon": "🗝️"
+  },
+  {
+   "id": "liam",
+   "name": "Liam",
+   "role": "a fisherman",
+   "icon": "🎣"
+  },
+  {
+   "id": "nora",
+   "name": "Nora",
+   "role": "a painter",
+   "icon": "🎨"
+  }
+ ],
+ "clues": [
+  {
+   "spot": "stairs",
+   "label": "The stairs",
+   "sentence": "Someone ___ sand on the stairs. (leave)",
+   "options": [
+    "left",
+    "leaved",
+    "leaving"
+   ],
+   "found": "Someone left sand on the stairs. They came from the beach!"
+  },
+  {
+   "spot": "window",
+   "label": "The window",
+   "sentence": "Someone ___ the window at the top. (open)",
+   "options": [
+    "opened",
+    "open",
+    "opens"
+   ],
+   "found": "Someone opened the window at the top to look at the sea."
+  },
+  {
+   "spot": "desk",
+   "label": "The desk",
+   "sentence": "A visitor ___ a note: \"Back at 6!\" (write)",
+   "options": [
+    "wrote",
+    "writed",
+    "written"
+   ],
+   "found": "A visitor wrote a note: \"Back at 6!\" There is blue paint on it."
+  },
+  {
+   "spot": "shelf",
+   "label": "The empty shelf",
+   "sentence": "Otto ___ a blue paintbrush next to the shelf. (find)",
+   "options": [
+    "found",
+    "finded",
+    "find"
+   ],
+   "found": "Otto found a blue paintbrush next to the empty shelf."
+  },
+  {
+   "spot": "door",
+   "label": "The door",
+   "sentence": "The door ___ locked at 5 p.m. (be)",
+   "options": [
+    "was",
+    "were",
+    "is"
+   ],
+   "found": "The door was locked at 5 p.m., so the thief came before five."
+  }
+ ],
+ "interviews": [
+  {
+   "suspect": "maggie",
+   "statements": [
+    "I was in the café from 5 to 7.",
+    "I locked the door at five o'clock.",
+    "I didn't saw anyone on the stairs."
+   ],
+   "wrong": 2,
+   "fix": "I didn't see anyone on the stairs."
+  },
+  {
+   "suspect": "liam",
+   "statements": [
+    "I was on my boat all afternoon.",
+    "I catched ten fish yesterday.",
+    "I don't like painting."
+   ],
+   "wrong": 1,
+   "fix": "I caught ten fish yesterday."
+  },
+  {
+   "suspect": "nora",
+   "statements": [
+    "I painted the beach yesterday afternoon.",
+    "I didn't go up the lighthouse.",
+    "I goed home at six."
+   ],
+   "wrong": 2,
+   "fix": "I went home at six."
+  }
+ ],
+ "timeline": [
+  "Nora painted pictures on the beach.",
+  "She climbed the lighthouse stairs at four o'clock.",
+  "She took the telescope to look at the boats.",
+  "She dropped her paintbrush and went home."
+ ],
+ "culprit": "nora",
+ "solution": "Nora said she didn't go up the lighthouse, but Otto found her blue paintbrush next to the shelf, and her note has blue paint on it. She took the telescope to look at the boats. She's sorry, and she's giving it back!",
+ "hint": "Look again at the paintbrush and the note. Who uses paint?"
+}

@@ -1,0 +1,122 @@
+{
+ "title": "The Night the Light Went Out",
+ "intro": "Last night, the lighthouse light went out for one hour. That's dangerous for ships! Maggie, the keeper, says somebody switched it off. Inspector Otto needs your help.",
+ "suspects": [
+  {
+   "id": "owen",
+   "name": "Owen",
+   "role": "the café owner",
+   "icon": "☕"
+  },
+  {
+   "id": "chen",
+   "name": "Ms Chen",
+   "role": "a photographer",
+   "icon": "📷"
+  },
+  {
+   "id": "maggie",
+   "name": "Maggie",
+   "role": "the lighthouse keeper",
+   "icon": "🗝️"
+  }
+ ],
+ "clues": [
+  {
+   "spot": "desk",
+   "label": "The control desk",
+   "sentence": "When the light went out, the radio ___. (play)",
+   "options": [
+    "was playing",
+    "played",
+    "is playing"
+   ],
+   "found": "When the light went out, the radio was playing. Someone was in the control room."
+  },
+  {
+   "spot": "shelf",
+   "label": "The switch panel",
+   "sentence": "Someone ___ the main switch off. (turn)",
+   "options": [
+    "turned",
+    "turns",
+    "turning"
+   ],
+   "found": "Someone turned the main switch off. It didn't break by itself."
+  },
+  {
+   "spot": "stairs",
+   "label": "The stairs",
+   "sentence": "Otto has just ___ a camera lens cap on the stairs. (find)",
+   "options": [
+    "found",
+    "find",
+    "founded"
+   ],
+   "found": "Otto has just found a camera lens cap on the stairs."
+  },
+  {
+   "spot": "window",
+   "label": "The window",
+   "sentence": "While Otto ___ outside, he saw marks from a tripod in the grass. (look)",
+   "options": [
+    "was looking",
+    "looked",
+    "is looking"
+   ],
+   "found": "While Otto was looking outside, he saw marks from a tripod in the grass."
+  },
+  {
+   "spot": "door",
+   "label": "The logbook by the door",
+   "sentence": "At 8:45, Maggie ___ \"Light OK\" in the logbook. (write)",
+   "options": [
+    "wrote",
+    "has wrote",
+    "writed"
+   ],
+   "found": "At 8:45, Maggie wrote \"Light OK\" in the logbook. So the light went out after that."
+  }
+ ],
+ "interviews": [
+  {
+   "suspect": "owen",
+   "statements": [
+    "I was serving hot chocolate in my café all evening.",
+    "I have closed the café at ten.",
+    "Lots of customers were talking about the stars."
+   ],
+   "wrong": 1,
+   "fix": "I closed the café at ten."
+  },
+  {
+   "suspect": "chen",
+   "statements": [
+    "I was taking photos on the beach all evening.",
+    "I have never went inside the lighthouse.",
+    "The sky was very clear last night."
+   ],
+   "wrong": 1,
+   "fix": "I have never been inside the lighthouse."
+  },
+  {
+   "suspect": "maggie",
+   "statements": [
+    "I was sleeping when the light went out.",
+    "I've worked here for twenty years.",
+    "I wake up when the alarm rang."
+   ],
+   "wrong": 2,
+   "fix": "I woke up when the alarm rang."
+  }
+ ],
+ "timeline": [
+  "Maggie wrote \"Light OK\" in the logbook.",
+  "Ms Chen went into the control room.",
+  "She turned off the light to take photos of the stars.",
+  "The alarm rang and Maggie woke up."
+ ],
+ "culprit": "chen",
+ "solution": "Ms Chen said she had never been inside the lighthouse, but Otto found her lens cap on the stairs and tripod marks outside. She switched off the light to take photos of the stars. Ships need that light, so she has promised never to do it again!",
+ "hint": "Look again at the lens cap and the tripod marks. Who uses a camera?"
+}

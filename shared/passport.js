@@ -20,9 +20,9 @@
   Cove.PLACES = [
     { id: "london",   name: "London",   country: "United Kingdom", color: "#075384", ready: true },
     { id: "newyork",  name: "New York", country: "USA",            color: "#0E8FB3", ready: false },
-    { id: "brittany", name: "Brittany", country: "France",         color: "#3EAA85", ready: false },
+    { id: "novascotia", name: "Nova Scotia", country: "Canada",   color: "#3EAA85", ready: false },
     { id: "seoul",    name: "Seoul",    country: "South Korea",    color: "#8E74C8", ready: false },
-    { id: "sydney",   name: "Sydney",   country: "Australia",      color: "#D99A1E", ready: false },
+    { id: "singapore", name: "Singapore", country: "Southeast Asia", color: "#D99A1E", ready: false },
   ];
   Cove.LEVELS = LEVELS;
   Cove.PASS_MARK = PASS;

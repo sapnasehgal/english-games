@@ -1,0 +1,224 @@
+{
+ "songs": [
+  {
+   "title": "My Best Friend",
+   "topic": "Friendship",
+   "grammar": "Present simple (he / she + -s)",
+   "lines": [
+    "My best friend lives across the street,",
+    "She always ___ me with a smile so sweet.",
+    "We walk to school when the sky is grey,",
+    "And she ___ me laugh every day.",
+    "When I feel sad, she knows what to say,",
+    "She ___ my hand and the clouds go away.",
+    "Some friends come and some friends go,",
+    "But she's my best friend, and I ___ it's so."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "greets",
+      "greet",
+      "greeting"
+     ],
+     "why": "\"She\" needs -s in the present simple: she greets."
+    },
+    {
+     "options": [
+      "makes",
+      "make",
+      "making"
+     ],
+     "why": "\"Every day\" = a habit, so present simple with -s: she makes."
+    },
+    {
+     "options": [
+      "holds",
+      "hold",
+      "holding"
+     ],
+     "why": "She + present simple: she holds."
+    },
+    {
+     "options": [
+      "know",
+      "knows",
+      "no"
+     ],
+     "why": "\"I\" has no -s: I know. (\"No\" sounds the same but means something different!)"
+    }
+   ]
+  },
+  {
+   "title": "Summer by the Sea",
+   "topic": "Summer",
+   "grammar": "Present continuous (am / is / are + -ing)",
+   "lines": [
+    "The sun is high, the sky is blue,",
+    "The waves ___ waving hello to you.",
+    "My little brother is playing in the sand,",
+    "He's building a castle with a bucket in his ___.",
+    "Mum is reading under a tree,",
+    "And Dad is swimming far out at ___.",
+    "Everyone's smiling, the day is long,",
+    "And I'm ___ my favourite summer song."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "are",
+      "is",
+      "be"
+     ],
+     "why": "\"The waves\" is plural, so: the waves are waving."
+    },
+    {
+     "options": [
+      "hand",
+      "foot",
+      "hat"
+     ],
+     "why": "\"Hand\" rhymes with \"sand\", and you hold a bucket in your hand."
+    },
+    {
+     "options": [
+      "sea",
+      "beach",
+      "water"
+     ],
+     "why": "\"Sea\" rhymes with \"tree\": out at sea."
+    },
+    {
+     "options": [
+      "singing",
+      "sing",
+      "sang"
+     ],
+     "why": "I'm + -ing: I'm singing (it's happening now)."
+    }
+   ]
+  },
+  {
+   "title": "Yesterday at the Market",
+   "topic": "Shopping",
+   "grammar": "Past simple (regular and irregular)",
+   "lines": [
+    "Yesterday I ___ to the market in town,",
+    "The streets were busy, people walking up and ___.",
+    "I ___ some apples, red and bright,",
+    "And a little lamp to give me ___.",
+    "I met my teacher next to the bread,",
+    "\"How lovely to see you!\" she smiled and said.",
+    "We ___ some tea and talked for hours,",
+    "Then I walked home with a bunch of ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "went",
+      "go",
+      "goed"
+     ],
+     "why": "\"Go\" is irregular. Past simple: went."
+    },
+    {
+     "options": [
+      "down",
+      "in",
+      "around"
+     ],
+     "why": "\"Up and down\" is a fixed phrase, and \"down\" rhymes with \"town\"."
+    },
+    {
+     "options": [
+      "bought",
+      "buyed",
+      "buy"
+     ],
+     "why": "\"Buy\" is irregular. Past simple: bought."
+    },
+    {
+     "options": [
+      "light",
+      "night",
+      "white"
+     ],
+     "why": "A lamp gives you light, and \"light\" rhymes with \"bright\"."
+    },
+    {
+     "options": [
+      "drank",
+      "drinked",
+      "drink"
+     ],
+     "why": "\"Drink\" is irregular. Past simple: drank."
+    },
+    {
+     "options": [
+      "flowers",
+      "flower",
+      "trees"
+     ],
+     "why": "\"A bunch of\" needs a plural, and \"flowers\" rhymes with \"hours\"."
+    }
+   ]
+  },
+  {
+   "title": "In My Dreams",
+   "topic": "Dreams",
+   "grammar": "Can / can't",
+   "lines": [
+    "At night I close my eyes and then,",
+    "I ___ fly above the mountains again.",
+    "I can't swim very well, it's true,",
+    "But in my dreams I ___ with dolphins too.",
+    "I ___ talk to birds up in the trees,",
+    "They sing to me on the summer ___.",
+    "When morning comes, I can't fly away,",
+    "But I ___ dream again another day!"
+   ],
+   "gaps": [
+    {
+     "options": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "why": "After \"I\": can + verb, with no -s and no \"to\"."
+    },
+    {
+     "options": [
+      "swim",
+      "swims",
+      "swimming"
+     ],
+     "why": "\"I\" + present simple: I swim."
+    },
+    {
+     "options": [
+      "can",
+      "cans",
+      "am"
+     ],
+     "why": "Can + verb: I can talk."
+    },
+    {
+     "options": [
+      "breeze",
+      "wind",
+      "rain"
+     ],
+     "why": "\"Breeze\" rhymes with \"trees\"."
+    },
+    {
+     "options": [
+      "can",
+      "can't",
+      "cans"
+     ],
+     "why": "\"But\" shows a contrast: I can't fly in the morning, but I can dream again."
+    }
+   ]
+  }
+ ]
+}
