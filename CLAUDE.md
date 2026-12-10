@@ -108,8 +108,8 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
     (listening: accent + speaker + script + 4 questions; reading: title + paragraphs + glossary with ES/CA + 6 questions; 10 questions total)
   - Question types: mcq (first option is correct, shuffled on screen), tf, tfng (B2/C1)
   - 80% = stamp (`shared/passport.js`, saved in localStorage until Supabase). Passport page: `passport.html`
-  - Voices: browser speech (`shared/cove-speech.js`), mix of accents across lessons (en-GB, en-US, en-AU). Dr. Sapna will replace with her own recordings over time
-  - London is the pilot (A2 en-GB guide, B1 en-GB audio guide, B2 en-AU podcaster, C1 en-US podcaster). Next: New York, Brittany, Seoul, Sydney; set `ready: true` in Cove.PLACES when added
+  - Voices: browser speech (`shared/cove-speech.js`), British (en-GB) and American (en-US) ONLY. Dr. Sapna rejected the Australian browser voice (Dec 10: "awful"), so no en-AU, even for Sydney. She will replace voices with her own recordings over time
+  - London is the pilot (A2 en-GB guide, B1 en-GB audio guide, B2 en-US podcaster, C1 en-US podcaster). Next: New York, Brittany, Seoul, Sydney; set `ready: true` in Cove.PLACES when added
   - All texts are original; facts must be checked by Dr. Sapna before students use them
 - Next game: Cove Sound Stage (ask Dr. Sapna what "on the theme" means first)
 - Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer

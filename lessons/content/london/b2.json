@@ -3,9 +3,9 @@
  "level": "B2",
  "title": "London: Markets and the Great Stink",
  "listening": {
-  "accent": "en-AU",
-  "speaker": "Jess, an Australian travel podcaster",
-  "script": "G'day, and welcome back to the podcast. I'm in London this week, and today I spent the whole morning at Borough Market, near London Bridge. There's been a market in this area for around a thousand years, which is pretty incredible when you think about it. These days it's mostly famous for food: cheese from all over Britain, fresh bread, oysters, and some of the best coffee I've had outside Melbourne. A tip if you're planning to go: get there early. By midday it gets so crowded you can barely move. In the afternoon, I headed east to Brick Lane, which is known for its curry houses and street art. The area has welcomed immigrant communities for centuries, from French Huguenots in the sixteen hundreds to the Bangladeshi community today, and you can really feel that history in the food and the buildings. Next week, I'm off to Edinburgh, so stay tuned.",
+  "accent": "en-US",
+  "speaker": "Jess, an American travel podcaster from Seattle",
+  "script": "Hi everyone, and welcome back to the podcast. I'm in London this week, and today I spent the whole morning at Borough Market, near London Bridge. There's been a market in this area for around a thousand years, which is pretty incredible when you think about it. These days it's mostly famous for food: cheese from all over Britain, fresh bread, oysters, and some of the best coffee I've had outside Seattle. A tip if you're planning to go: get there early. By midday it gets so crowded you can barely move. In the afternoon, I headed east to Brick Lane, which is known for its curry houses and street art. The area has welcomed immigrant communities for centuries, from French Huguenots in the sixteen hundreds to the Bangladeshi community today, and you can really feel that history in the food and the buildings. Next week, I'm off to Edinburgh, so stay tuned.",
   "questions": [
    {
     "type": "mcq",
@@ -23,15 +23,15 @@
     "options": [
      "Arrive early, because it gets very crowded.",
      "Go in the afternoon, when it is quieter.",
-     "Only buy food you can't get in Australia."
+     "Only buy food you can't get in the USA."
     ],
     "explain": "\"Get there early. By midday it gets so crowded you can barely move.\""
    },
    {
     "type": "tfng",
-    "q": "Jess thinks the coffee at Borough Market is better than the coffee in Melbourne.",
+    "q": "Jess thinks the coffee at Borough Market is better than the coffee in Seattle.",
     "answer": "false",
-    "explain": "She says it's some of the best she's had outside Melbourne, so Melbourne's is still better."
+    "explain": "She says it's some of the best she's had outside Seattle, so Seattle's is still better."
    },
    {
     "type": "tfng",
