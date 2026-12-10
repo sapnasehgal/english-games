@@ -14,7 +14,7 @@
   const Cove = (global.Cove = global.Cove || {});
   const synth = global.speechSynthesis;
 
-  const ACCENTS = { "en-GB": "British English", "en-US": "American English", "en-AU": "Australian English" };
+  const ACCENTS = { "en-GB": "British English", "en-US": "American English" }; // British and American only (Australian voice removed at Dr. Sapna's request)
   // Browsers don't say if a voice is a woman's or a man's, so we go by the voice's name.
   const FEMALE = /female|woman|samantha|karen|serena|kate|moira|tessa|fiona|victoria|allison|ava|susan|zira|hazel|libby|sonia|maisie|aria|jenny|michelle|emma|martha|stephanie|shelley|sandy|flo|nicky|zoe|kathy|vicki|catherine|joanna|salli|kimberly|amy|olivia|google us english$/i;
   const MALE = /\bmale\b|daniel|arthur|oliver|fred|alex|\btom\b|aaron|gordon|rishi|ralph|albert|bruce|junior|reed|rocko|eddy|grandpa|ryan|thomas|george|\bguy\b|davis|christopher|eric|roger|steffan|\bmark\b|david|james|evan|nathan|matthew|joey|justin|brian/i;
