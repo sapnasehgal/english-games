@@ -52,6 +52,8 @@
   }
   .lyrics li:nth-child(2n) { margin-left: 18px; }
   .lyrics li.sing { background: #FFF3C4; transform: scale(1.02); }
+  .lyrics .w { border-radius: 5px; padding: 0 1px; transition: background .12s ease; }
+  .lyrics .w.on { background: #F6C453; }
   .gap {
     display: inline-block; min-width: 64px; padding: 0 6px;
     border-bottom: 3px dashed #B9A8E3; color: #8E74C8; text-align: center;
@@ -189,7 +191,7 @@
       <ul class="how">
         <li>Samantha is performing in Seoul tonight, but her new songs have missing words!</li>
         <li>Choose the word that fits the meaning, the grammar and the rhyme.</li>
-        <li>Finish the song, then press play and sing along.</li>
+        <li>Finish the song, then hear Samantha sing it, or sing it yourselves!</li>
       </ul>
       <div class="choose">
         <p class="label" style="margin:0">Level</p>
@@ -222,6 +224,7 @@
 
 <script src="../../shared/characters.js"></script>
 <script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-speech.js"></script>
 <script>
 const SONGS_PER_SHOW = 2;
 const LINE_SECONDS = 2.6;   // how long each line is highlighted when performing
@@ -252,7 +255,7 @@ function render() {
 }
 
 /* ---------- A tiny backing band (WebAudio) ---------- */
-let ctx = null;
+let ctx = null, mix = 1;   // mix = backing volume (quieter while Samantha sings)
 function band() {
   if (!Cove.sound.on) return null;
   try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; }
@@ -264,7 +267,7 @@ function note(freq, at, dur, type = 'triangle', vol = 0.05) {
   const o = c.createOscillator(), g = c.createGain();
   o.type = type; o.frequency.value = freq;
   g.gain.setValueAtTime(0.0001, c.currentTime + at);
-  g.gain.exponentialRampToValueAtTime(vol, c.currentTime + at + 0.02);
+  g.gain.exponentialRampToValueAtTime(vol * mix, c.currentTime + at + 0.02);
   g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + at + dur);
   o.connect(g).connect(c.destination);
   o.start(c.currentTime + at); o.stop(c.currentTime + at + dur + 0.05);
@@ -375,52 +378,133 @@ function answer(btn) {
   $('lyrics').innerHTML = lyricHTML();
   render();
   const done = gapIdx === song().gaps.length;
-  $('pick').insertAdjacentHTML('beforeend', `<div class="next-row"><button class="btn primary" id="cont" type="button">${done ? '🎤 Perform the song' : 'Next word'}</button></div>`);
-  $('cont').addEventListener('click', () => (done ? perform() : askGap()));
+  $('pick').insertAdjacentHTML('beforeend', done ? '' : '<div class="next-row"><button class="btn primary" id="cont" type="button">Next word</button></div>');
+  if (done) { const at = songIdx; setTimeout(() => { if (songIdx === at && filled.length === song().gaps.length) offerPerform(); }, 1200); return; }
+  $('cont').addEventListener('click', askGap);
   $('cont').focus();
 }
 
-function perform() {
+/* ---------- Performing ----------
+ * "Hear Samantha sing": if the song has a recording ("audio" in the song's JSON, with optional
+ * "times" = the second each line starts), we play that. Otherwise the browser voice sings each
+ * line, moving up and down in pitch over the music, and each word lights up as she says it.
+ * "Sing it yourself": music only, one line every few seconds, for the class to sing. */
+const MELODY = [1.15, 1.35, 1.0, 1.25, 1.2, 1.45, 1.05, 1.3];   // voice pitch for each line
+let run = 0, groove = null, recording = null, singVoice = null, utter = null;
+if (Cove.speech && Cove.speech.supported) Cove.speech.voiceFor('en-US', 'female').then((r) => (singVoice = r.voice));
+
+function offerPerform(message) {
+  const canHear = !!(song().audio || (Cove.speech && Cove.speech.supported));
+  const last = songIdx === SONGS_PER_SHOW - 1;
+  $('turn').textContent = message ? 'Bravo!' : 'Song complete! Time to perform.';
+  $('pick').innerHTML = `<p class="why ${message ? 'good' : ''}">${message || 'The song is ready. Do you want to hear Samantha sing it, or sing it yourselves?'}</p>
+    <div class="next-row">
+      ${canHear ? `<button class="btn ${message ? 'ghost' : 'primary'}" id="hear" type="button">🎤 ${message ? 'Hear Samantha again' : 'Hear Samantha sing'}</button>` : ''}
+      <button class="btn ghost" id="karaoke" type="button">Sing it yourself (music only)</button>
+      ${message ? `<button class="btn primary" id="cont" type="button">${last ? 'See your score' : 'Next song'}</button>` : ''}
+    </div>`;
+  if (canHear) $('hear').addEventListener('click', () => perform(true));
+  $('karaoke').addEventListener('click', () => perform(false));
+  if (message) {
+    $('cont').addEventListener('click', () => {
+      stopPerform();
+      if (last) return endShow();
+      songIdx++;
+      startSong();
+    });
+  }
+  ($('cont') || $('hear') || $('karaoke')).focus();
+}
+
+function perform(withVoice) {
+  stopPerform();
+  Cove.sound.unlock();
+  if (!Cove.sound.on) {
+    $('pick').querySelector('.why').className = 'why try';
+    $('pick').querySelector('.why').textContent = 'The sound is off. Turn it on with the speaker button at the top to hear the music.';
+    return;
+  }
+  const myRun = run;
   const lines = [...$('lyrics').children];
-  $('turn').textContent = 'Sing along with Samantha!';
-  $('pick').innerHTML = '<p class="label">Performing… read the words in time with the music!</p>';
+  // Split every line into words so each word can light up as it is sung.
+  lines.forEach((li) => {
+    const text = li.textContent.replace(/\s+/g, ' ').trim();
+    li.dataset.text = text;
+    let c = 0;
+    li.innerHTML = text.split(' ').map((w) => { const span = `<span class="w" data-c="${c}" data-e="${c + w.length}">${esc(w)}</span>`; c += w.length + 1; return span; }).join(' ');
+  });
+  $('turn').textContent = withVoice ? 'Samantha is singing!' : 'Your turn: sing along!';
+  $('pick').innerHTML = `<p class="label">${withVoice ? 'Listen and follow the words…' : 'Sing each line when it lights up!'}</p>
+    <div class="next-row" style="justify-content:flex-start"><button class="btn ghost" id="stopSong" type="button">Stop</button></div>`;
+  $('stopSong').addEventListener('click', () => { stopPerform(); offerPerform(); });
   $('singer').classList.add('dance');
+  const show = (i) => lines.forEach((li, k) => li.classList.toggle('sing', k === i));
+
+  if (withVoice && song().audio) return playRecording(lines, show, myRun);
+
+  // Backing band: one chord every LINE_SECONDS, softer while Samantha sings.
+  mix = withVoice ? 0.55 : 1;
+  let bar = 0;
+  playLine(bar++);
+  groove = setInterval(() => playLine(bar++), LINE_SECONDS * 1000);
+
   let i = 0;
-  const step = () => {
-    lines.forEach((li, k) => li.classList.toggle('sing', k === i));
+  const next = () => {
+    if (myRun !== run) return;
+    show(i);
     if (i === lines.length) return finishSong();
-    playLine(i);
     floatNotes(1);
+    const li = lines[i];
     i++;
-    performing = setTimeout(step, LINE_SECONDS * 1000);
+    if (!withVoice) { performing = setTimeout(next, LINE_SECONDS * 1000); return; }
+    const words = [...li.querySelectorAll('.w')];
+    let moved = false;
+    const go = () => { if (moved) return; moved = true; clearTimeout(performing); performing = setTimeout(next, 300); };
+    utter = new SpeechSynthesisUtterance(li.dataset.text);
+    if (singVoice) { utter.voice = singVoice; utter.lang = singVoice.lang; } else utter.lang = 'en-US';
+    utter.pitch = MELODY[(i - 1) % MELODY.length];
+    utter.rate = 0.85;
+    utter.onboundary = (e) => {
+      if (e.name && e.name !== 'word') return;
+      words.forEach((w) => w.classList.toggle('on', +w.dataset.c <= e.charIndex && e.charIndex < +w.dataset.e));
+    };
+    utter.onend = go;
+    utter.onerror = go;
+    speechSynthesis.speak(utter);
+    performing = setTimeout(go, 9000);   // safety net if a browser never reports the end
   };
-  step();
+  next();
+}
+
+function playRecording(lines, show, myRun) {
+  const s = song();
+  recording = new Audio(s.audio);
+  recording.ontimeupdate = () => {
+    if (myRun !== run) return;
+    const t = recording.currentTime;
+    const k = s.times ? s.times.filter((x) => x <= t).length - 1 : Math.floor(t / (recording.duration / lines.length));
+    show(Math.min(k, lines.length - 1));
+  };
+  recording.onended = () => { if (myRun === run) finishSong(); };
+  recording.play().catch(() => perform(false));
 }
 
 function stopPerform() {
+  run++;
   clearTimeout(performing);
-  performing = null;
+  clearInterval(groove);
+  performing = groove = null;
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  if (recording) { recording.pause(); recording = null; }
   $('singer').classList.remove('dance');
+  if ($('lyrics') && song() && filled.length === song().gaps.length) $('lyrics').innerHTML = lyricHTML();
 }
 
 function finishSong() {
   stopPerform();
   Cove.sound.play('win');
   floatNotes(5);
-  const last = songIdx === SONGS_PER_SHOW - 1;
-  $('pick').innerHTML = `<p class="why good">Bravo! What a performance.</p>
-    <div class="next-row">
-      <button class="btn ghost" id="encore" type="button">Sing it again</button>
-      <button class="btn primary" id="cont" type="button">${last ? 'See your score' : 'Next song'}</button>
-    </div>`;
-  $('encore').addEventListener('click', perform);
-  $('cont').addEventListener('click', () => {
-    stopPerform();
-    if (last) return endShow();
-    songIdx++;
-    startSong();
-  });
-  $('cont').focus();
+  offerPerform('Bravo! What a performance.');
 }
 
 function endShow() {
