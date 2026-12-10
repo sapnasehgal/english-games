@@ -305,9 +305,9 @@ async function renderListening() {
     $('transcriptWrap').hidden = false;
     return;
   }
-  const { voice, exact } = await Cove.speech.voiceFor(L.accent);
+  const { voice, exact } = await Cove.speech.voiceFor(L.accent, L.gender);
   $('voiceNote').textContent = voice
-    ? (exact ? `Voice: ${voice.name.replace(/\s*\(.*\)/, '')}` : `No ${Cove.speech.accentName(L.accent)} voice on this device, so a different English voice will read.`)
+    ? (exact ? `Voice: ${voice.name.replace(/\s*\(.*\)/, '')}` : `No matching ${Cove.speech.accentName(L.accent)} voice on this device, so a different English voice will read.`)
     : '';
 }
 
@@ -324,7 +324,7 @@ $('playBtn').addEventListener('click', () => {
   setPlaying('listen');
   plays++;
   $('plays').textContent = plays === 1 ? 'Played once. Listen again if you need to.' : `Played ${plays} times.`;
-  Cove.speech.speak(lesson.listening.script, { lang: lesson.listening.accent, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(lesson.listening.script, { lang: lesson.listening.accent, gender: lesson.listening.gender, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
 });
 $('speed').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
   $('speed').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
@@ -389,7 +389,7 @@ $('readAloud').addEventListener('click', () => {
   if (!Cove.speech.supported) return;
   setPlaying('read');
   const R = lesson.reading;
-  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
 });
 
 $('checkRead').addEventListener('click', () => {

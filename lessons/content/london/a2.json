@@ -43,7 +43,8 @@
     "answer": "false",
     "explain": "They are going after lunch."
    }
-  ]
+  ],
+  "gender": "female"
  },
  "reading": {
   "accent": "en-GB",

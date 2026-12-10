@@ -39,7 +39,8 @@
     "answer": "ng",
     "explain": "She says the street is known for curry houses, but she never says she ate one."
    }
-  ]
+  ],
+  "gender": "female"
  },
  "reading": {
   "accent": "en-GB",
