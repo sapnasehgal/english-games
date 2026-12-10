@@ -1,0 +1,141 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "title": "Welcome to New York",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Maria, a guide on the Staten Island Ferry",
+  "script": "Hi everyone, I'm Maria, and welcome aboard the Staten Island Ferry! This orange boat is free, so lots of visitors and New Yorkers take it every day. The ride takes about twenty-five minutes. Look out of the windows on the right. Can you see that big green statue? That's the Statue of Liberty. It was a present from France, and it arrived in 1886. Is it green because someone painted it? No! It's made of copper, and copper turns green in the rain and the air. Now look behind us. Those tall buildings are Manhattan. Have your cameras ready!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How much does the ferry cost?",
+    "options": [
+     "nothing, it's free",
+     "one dollar",
+     "twenty-five dollars"
+    ],
+    "explain": "\"This orange boat is free.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How long is the ride?",
+    "options": [
+     "about twenty-five minutes",
+     "about two hours",
+     "about five minutes"
+    ],
+    "explain": "\"The ride takes about twenty-five minutes.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Statue of Liberty was a present from France.",
+    "answer": "true",
+    "explain": "\"It was a present from France.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the statue green?",
+    "options": [
+     "It's made of copper.",
+     "Someone painted it green.",
+     "It's covered in plants."
+    ],
+    "explain": "Copper turns green in the rain and the air."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Central Park",
+  "paragraphs": [
+   "New York is the biggest city in the United States. About eight million people live there, and the city is famous for its very tall buildings. But in the middle of Manhattan, there is a big green space: Central Park.",
+   "The first parts of the park opened in 1858. Two men, Frederick Law Olmsted and Calvert Vaux, designed it. Today, Central Park is bigger than the country of Monaco! Millions of people visit it every year.",
+   "There is a lot to do in the park. You can rent a rowing boat on the lake, visit the small zoo or have a picnic on the grass. In winter, you can go ice skating. In summer, there are free concerts and plays.",
+   "Many New Yorkers live in small apartments without a garden, so the park is like their backyard. They come here to run, walk their dogs, play music or just relax under the trees."
+  ],
+  "glossary": [
+   {
+    "word": "famous",
+    "meaning": "known by a lot of people",
+    "es": "famoso",
+    "ca": "famós"
+   },
+   {
+    "word": "designed",
+    "meaning": "made the plan for something",
+    "es": "diseñaron",
+    "ca": "van dissenyar"
+   },
+   {
+    "word": "rent",
+    "meaning": "pay money to use something for a short time",
+    "es": "alquilar",
+    "ca": "llogar"
+   },
+   {
+    "word": "ice skating",
+    "meaning": "moving on ice with special boots",
+    "es": "patinaje sobre hielo",
+    "ca": "patinatge sobre gel"
+   },
+   {
+    "word": "backyard",
+    "meaning": "the garden behind a house (American English)",
+    "es": "patio trasero",
+    "ca": "pati del darrere"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where is Central Park?",
+    "options": [
+     "in the middle of Manhattan",
+     "next to the airport",
+     "on Staten Island"
+    ],
+    "explain": "\"In the middle of Manhattan, there is a big green space.\""
+   },
+   {
+    "type": "tf",
+    "q": "Central Park opened in 1958.",
+    "answer": "false",
+    "explain": "The first parts opened in 1858."
+   },
+   {
+    "type": "mcq",
+    "q": "Which is true about the size of the park?",
+    "options": [
+     "It's bigger than Monaco.",
+     "It's smaller than a football field.",
+     "It's the same size as New York."
+    ],
+    "explain": "\"Central Park is bigger than the country of Monaco!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can you do in winter?",
+    "options": [
+     "go ice skating",
+     "go to free concerts",
+     "swim in the lake"
+    ],
+    "explain": "\"In winter, you can go ice skating.\""
+   },
+   {
+    "type": "tf",
+    "q": "In summer, some concerts in the park are free.",
+    "answer": "true",
+    "explain": "\"In summer, there are free concerts and plays.\""
+   },
+   {
+    "type": "tf",
+    "q": "Most New Yorkers have big gardens at home.",
+    "answer": "false",
+    "explain": "Many live in small apartments without a garden."
+   }
+  ]
+ }
+}

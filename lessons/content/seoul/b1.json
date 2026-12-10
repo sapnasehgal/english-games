@@ -1,0 +1,146 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "title": "Seoul: High Views and a Clever King",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "The audio guide at N Seoul Tower",
+  "script": "Welcome to N Seoul Tower, on the top of Namsan Mountain, right in the middle of the city. The tower was built as a broadcasting tower around 1970, and it opened to the public in 1980. From the observation deck, you can see almost all of Seoul, from the Han River in the south to the mountains in the north. Hundreds of years ago, this mountain had another important job. Soldiers lit fires on the top as signals to send news across the country. Today, the most popular thing to do here is a little more romantic. Couples write their names on padlocks and lock them to the fences. There are thousands of them! You can walk back down, or take the cable car.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was the tower first built?",
+    "options": [
+     "for broadcasting",
+     "as a hotel",
+     "as a lighthouse"
+    ],
+    "explain": "It \"was built as a broadcasting tower\"."
+   },
+   {
+    "type": "tf",
+    "q": "The public could visit the tower from 1970.",
+    "answer": "false",
+    "explain": "It opened to the public in 1980."
+   },
+   {
+    "type": "mcq",
+    "q": "What did soldiers do on the mountain long ago?",
+    "options": [
+     "They lit fires to send news.",
+     "They built a castle.",
+     "They grew food."
+    ],
+    "explain": "They lit fires on the top as signals."
+   },
+   {
+    "type": "mcq",
+    "q": "What do couples do at the tower?",
+    "options": [
+     "They lock padlocks with their names to the fences.",
+     "They plant trees.",
+     "They throw coins into a fountain."
+    ],
+    "explain": "Couples write their names on padlocks and lock them to the fences."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "King Sejong's Gift: The Korean Alphabet",
+  "paragraphs": [
+   "If you walk through Gwanghwamun Square in the center of Seoul, you will see a huge golden statue of a man sitting on a throne. This is King Sejong the Great, who ruled Korea in the fifteenth century. His face is also on the 10,000-won banknote.",
+   "Before Sejong's time, Koreans wrote using Chinese characters. There were thousands of them, and they took many years to learn, so most ordinary people could not read or write. Only rich and educated men had time to study them.",
+   "Sejong wanted to change this. In 1443, he and a group of scholars created a completely new alphabet, which was presented to the people in 1446. Today it is called Hangeul. It has just 24 basic letters: 14 consonants and 10 vowels.",
+   "What makes Hangeul special is that it was carefully designed. The shapes of the consonants show the position of the mouth and tongue when you make the sound. The letters are then grouped into blocks, with one block for each syllable.",
+   "Sejong said that a clever person could learn it in one morning, and even a slow learner in ten days. Today, South Koreans celebrate Hangeul Day every year on 9 October, and it is a national holiday."
+  ],
+  "glossary": [
+   {
+    "word": "throne",
+    "meaning": "a special chair for a king or queen",
+    "es": "trono",
+    "ca": "tron"
+   },
+   {
+    "word": "ordinary",
+    "meaning": "normal, not special",
+    "es": "corriente",
+    "ca": "corrent"
+   },
+   {
+    "word": "scholars",
+    "meaning": "people who study a subject in great detail",
+    "es": "eruditos",
+    "ca": "erudits"
+   },
+   {
+    "word": "consonants",
+    "meaning": "letter sounds like b, k, m or t",
+    "es": "consonantes",
+    "ca": "consonants"
+   },
+   {
+    "word": "syllable",
+    "meaning": "a part of a word with one vowel sound, like \"ba\" in \"banana\"",
+    "es": "sílaba",
+    "ca": "síl·laba"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where can you see King Sejong's face?",
+    "options": [
+     "on the 10,000-won banknote",
+     "on every Korean coin",
+     "on the Korean flag"
+    ],
+    "explain": "\"His face is also on the 10,000-won banknote.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why couldn't most ordinary people read before Hangeul?",
+    "options": [
+     "Chinese characters took years to learn.",
+     "Books were not allowed.",
+     "There were no schools in Korea."
+    ],
+    "explain": "There were thousands of characters, and they took many years to learn."
+   },
+   {
+    "type": "tf",
+    "q": "Hangeul has 24 basic letters.",
+    "answer": "true",
+    "explain": "14 consonants and 10 vowels."
+   },
+   {
+    "type": "mcq",
+    "q": "What do the shapes of the consonants show?",
+    "options": [
+     "the position of the mouth and tongue",
+     "the shape of Korean mountains",
+     "the number of the letter"
+    ],
+    "explain": "They show the position of the mouth and tongue."
+   },
+   {
+    "type": "tf",
+    "q": "Sejong thought Hangeul would take years to learn.",
+    "answer": "false",
+    "explain": "A clever person could learn it in one morning."
+   },
+   {
+    "type": "mcq",
+    "q": "When is Hangeul Day?",
+    "options": [
+     "on 9 October",
+     "on 1 January",
+     "in 1443"
+    ],
+    "explain": "\"Every year on 9 October.\""
+   }
+  ]
+ }
+}

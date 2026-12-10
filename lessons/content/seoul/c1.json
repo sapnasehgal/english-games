@@ -1,0 +1,138 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "title": "Seoul: From Ruins to Riches",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Tom, a British journalist reporting from Seoul",
+  "script": "Good evening. I'm Tom, and I'm on a bridge over the Han River, looking at one of the most extraordinary skylines in Asia. It's easy to forget that when the Korean War ended in 1953, much of this city lay in ruins, and South Korea was one of the poorest countries in the world. What followed is often called the Miracle on the Han River: decades of breakneck industrial growth, which was driven by exports, heavy state involvement and, it must be said, very long working hours. By the time Seoul hosted the 1988 Olympics, the country was being held up as a model of development. Then, in 1997, the Asian financial crisis hit, and South Korea was forced to accept an enormous international bailout. What happened next has become part of national folklore. Millions of ordinary people queued up to donate their own gold, from wedding rings to medals, to help the country pay its debts. It couldn't solve the crisis on its own, of course, but as a statement of collective will, it was hard to ignore.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was South Korea like in 1953, according to Tom?",
+    "options": [
+     "one of the poorest countries in the world",
+     "already a major exporter",
+     "a rich country damaged by war"
+    ],
+    "explain": "\"South Korea was one of the poorest countries in the world.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Tom suggests that long working hours were one factor behind the country's growth.",
+    "answer": "true",
+    "explain": "\"And, it must be said, very long working hours.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did millions of people do during the 1997 crisis?",
+    "options": [
+     "They donated their own gold.",
+     "They moved abroad.",
+     "They refused to pay taxes."
+    ],
+    "explain": "They queued up to donate their own gold."
+   },
+   {
+    "type": "tfng",
+    "q": "Tom believes the gold donations solved the financial crisis.",
+    "answer": "false",
+    "explain": "\"It couldn't solve the crisis on its own.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Bukchon: Living in a Postcard",
+  "paragraphs": [
+   "Tucked between two royal palaces in the heart of Seoul, Bukchon Hanok Village is one of the few places in the city where hundreds of traditional houses still stand side by side. These hanok, with their curved tiled roofs, wooden frames and inner courtyards, were designed in harmony with nature: ideally facing south, sheltered by hills behind and open to the light in front.",
+   "For much of the twentieth century, hanok were regarded as old-fashioned, cold and inconvenient, and many were demolished to make way for apartment blocks. Only in recent decades has the tide turned. Restored hanok are now highly sought after, and some have been converted into guesthouses, cafés and craft workshops. Owning one has even become something of a status symbol.",
+   "This revival, however, has come at a cost. Bukchon is not an open-air museum but a residential neighborhood, and its narrow lanes were never designed for the millions of visitors who now arrive each year. Residents have long complained of noise from early morning to late at night, litter, tourists peering through windows and even strangers opening their front doors.",
+   "Faced with a shrinking population, as long-term residents moved away, the local district has introduced restrictions on tourist visiting hours in parts of the village, with fines for those who ignore them. Supporters argue that such measures are essential if Bukchon is to remain a living community rather than a stage set. Critics counter that the rules treat the symptoms rather than the cause, and that the real question is how many visitors a historic neighborhood can absorb at all.",
+   "Bukchon's dilemma is hardly unique. From Venice to Barcelona, cities are wrestling with the same problem: how to share their most beautiful places without destroying the very life that makes them worth visiting."
+  ],
+  "glossary": [
+   {
+    "word": "courtyards",
+    "meaning": "open spaces surrounded by the walls of a building",
+    "es": "patios",
+    "ca": "patis"
+   },
+   {
+    "word": "sought after",
+    "meaning": "wanted by many people",
+    "es": "codiciados",
+    "ca": "cobejats"
+   },
+   {
+    "word": "revival",
+    "meaning": "a time when something becomes popular again",
+    "es": "resurgimiento",
+    "ca": "ressorgiment"
+   },
+   {
+    "word": "peering",
+    "meaning": "looking closely, often because it is hard to see",
+    "es": "fisgando",
+    "ca": "tafanejant"
+   },
+   {
+    "word": "dilemma",
+    "meaning": "a difficult situation with no easy solution",
+    "es": "dilema",
+    "ca": "dilema"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How were hanok seen for much of the twentieth century?",
+    "options": [
+     "as old-fashioned and inconvenient",
+     "as valuable historic homes",
+     "as the best homes for big families"
+    ],
+    "explain": "They \"were regarded as old-fashioned, cold and inconvenient\"."
+   },
+   {
+    "type": "tfng",
+    "q": "All the hanok in Bukchon are now museums.",
+    "answer": "false",
+    "explain": "Some have become guesthouses, cafés and workshops, and people still live there."
+   },
+   {
+    "type": "mcq",
+    "q": "Which problem do residents NOT mention in the text?",
+    "options": [
+     "rising house prices",
+     "noise",
+     "strangers opening their doors"
+    ],
+    "explain": "The text lists noise, litter, people peering through windows and strangers opening doors, but not house prices."
+   },
+   {
+    "type": "mcq",
+    "q": "What do critics say about the new restrictions?",
+    "options": [
+     "They deal with symptoms rather than the cause.",
+     "They are too strict on residents.",
+     "They will reduce tourism to zero."
+    ],
+    "explain": "\"The rules treat the symptoms rather than the cause.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The restrictions apply to the whole of Seoul.",
+    "answer": "false",
+    "explain": "They apply \"in parts of the village\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Barcelona has introduced the same visiting hours as Bukchon.",
+    "answer": "ng",
+    "explain": "The text says Barcelona faces a similar problem but doesn't mention its rules."
+   }
+  ]
+ }
+}

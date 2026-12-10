@@ -1,0 +1,146 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "title": "Halifax: Arrivals and a Disaster",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "The audio guide at the Canadian Museum of Immigration at Pier 21, Halifax",
+  "script": "Welcome to Pier 21 in Halifax. From 1928 to 1971, almost one million immigrants arrived in Canada through this building. Most of them came by ship from Europe after a long and difficult journey across the Atlantic. Here they showed their documents, had a medical check and then took the train to their new homes all over the country. But Pier 21 was not only a place of arrivals. During the Second World War, hundreds of thousands of Canadian soldiers left from here to fight in Europe. When the war ended, many of them came back with their new wives and children. Today, the building is a national museum, and visitors can search for their own family's arrival records.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How many immigrants arrived through Pier 21?",
+    "options": [
+     "almost one million",
+     "about ten thousand",
+     "more than ten million"
+    ],
+    "explain": "\"Almost one million immigrants.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where did most of the immigrants come from?",
+    "options": [
+     "Europe",
+     "Asia",
+     "South America"
+    ],
+    "explain": "\"Most of them came by ship from Europe.\""
+   },
+   {
+    "type": "tf",
+    "q": "Soldiers also left from Pier 21 during the Second World War.",
+    "answer": "true",
+    "explain": "Hundreds of thousands of Canadian soldiers left from here."
+   },
+   {
+    "type": "mcq",
+    "q": "What can visitors do at the museum today?",
+    "options": [
+     "look for their family's arrival records",
+     "take a ship to Europe",
+     "get a medical check"
+    ],
+    "explain": "Visitors can search for their own family's arrival records."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Halifax Explosion",
+  "paragraphs": [
+   "On the morning of 6 December 1917, Halifax was a busy port. The First World War was happening, and ships full of soldiers and supplies were sailing in and out of the harbour every day.",
+   "At about 8:45, two ships crashed in a narrow part of the harbour. One of them, the French ship Mont-Blanc, was carrying tonnes of explosives. A fire started on board, and the crew quickly escaped in small boats. Crowds of people stopped to watch the burning ship, not knowing how dangerous it was.",
+   "A railway worker called Vince Coleman understood the danger. Instead of running away, he stayed at his post and sent a telegraph message to stop a passenger train that was coming into the city. He died minutes later, but his message saved hundreds of lives.",
+   "At 9:04, the Mont-Blanc exploded. It was the biggest explosion ever caused by humans before the atomic bomb. About 2,000 people were killed and 9,000 were injured, and a large part of the city was destroyed.",
+   "Help came quickly from the city of Boston, in the United States. Nova Scotians have never forgotten it. Every year since 1971, the province has sent a giant Christmas tree to Boston as a thank-you."
+  ],
+  "glossary": [
+   {
+    "word": "supplies",
+    "meaning": "food, equipment and other things that people need",
+    "es": "suministros",
+    "ca": "subministraments"
+   },
+   {
+    "word": "explosives",
+    "meaning": "things that can explode, like bombs",
+    "es": "explosivos",
+    "ca": "explosius"
+   },
+   {
+    "word": "crew",
+    "meaning": "the people who work on a ship",
+    "es": "tripulación",
+    "ca": "tripulació"
+   },
+   {
+    "word": "telegraph",
+    "meaning": "an old system for sending messages along wires",
+    "es": "telégrafo",
+    "ca": "telègraf"
+   },
+   {
+    "word": "injured",
+    "meaning": "hurt",
+    "es": "heridos",
+    "ca": "ferits"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was Halifax harbour so busy in 1917?",
+    "options": [
+     "because of the First World War",
+     "because of a big festival",
+     "because it was Christmas"
+    ],
+    "explain": "Ships with soldiers and supplies were sailing in and out every day."
+   },
+   {
+    "type": "tf",
+    "q": "The Mont-Blanc was carrying explosives.",
+    "answer": "true",
+    "explain": "It \"was carrying tonnes of explosives\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why didn't people move away from the burning ship?",
+    "options": [
+     "They didn't know it was dangerous.",
+     "The crew told them it was safe.",
+     "The roads were closed."
+    ],
+    "explain": "They stopped to watch, \"not knowing how dangerous it was\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What did Vince Coleman do?",
+    "options": [
+     "He sent a message to stop a train.",
+     "He put out the fire.",
+     "He sailed the ship out of the harbour."
+    ],
+    "explain": "He sent a telegraph message to stop a passenger train."
+   },
+   {
+    "type": "tf",
+    "q": "Vince Coleman survived the explosion.",
+    "answer": "false",
+    "explain": "He died minutes later."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Nova Scotia send a Christmas tree to Boston every year?",
+    "options": [
+     "to thank Boston for its help",
+     "because Boston has no trees",
+     "to remember Vince Coleman"
+    ],
+    "explain": "It's a thank-you for the help Boston sent."
+   }
+  ]
+ }
+}

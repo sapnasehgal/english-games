@@ -114,7 +114,13 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
   - Question types: mcq (first option is correct, shuffled on screen), tf, tfng (B2/C1)
   - 80% = stamp (`shared/passport.js`, saved in localStorage until Supabase). Passport page: `passport.html`
   - Voices: browser speech (`shared/cove-speech.js`), British (en-GB) and American (en-US) ONLY. Dr. Sapna rejected the Australian browser voice (Dec 10: "awful"), so no en-AU anywhere. She will replace voices with her own recordings over time. Each listening has "gender": "female"/"male" (matched by voice name, see cove-speech.js); Emma (A2) must be a woman's voice
-  - London is the pilot (A2 en-GB guide, B1 en-GB audio guide, B2 en-US podcaster, C1 en-US podcaster). Next: New York, Nova Scotia, Seoul, Singapore. FUTURE places she suggested: Malta, Gibraltar (or other English-speaking places); set `ready: true` in Cove.PLACES when added
+  - DONE Dec 10: all 5 places x 4 levels (20 lessons, 20 stamps). Speakers (our names only, never device voice names):
+    London: Emma (A2 GB f), Monument audio guide (B1 GB m), Jess (B2 US f), Dan (C1 US m)
+    New York: Maria ferry guide (A2 US f), Ellis Island audio guide (B1 US m), Hannah British podcaster (B2 GB f), Tom British journalist (C1 GB m)
+    Nova Scotia: Claire Peggy's Cove guide (A2 US f), Pier 21 audio guide (B1 US m), Hannah (B2 GB f), Dan (C1 US m)
+    Seoul: Jiwoo student guide (A2 US f), N Seoul Tower audio guide (B1 GB m), Jess (B2 US f), Tom (C1 GB m)
+    Singapore: Mei food-tour guide (A2 GB f), Botanic Gardens audio guide (B1 GB m), Jess (B2 US f), Dan (C1 US m)
+    Reading spelling: London + Singapore British, New York + Seoul American, Nova Scotia Canadian (voice en-US; no Canadian browser voice) FUTURE places she suggested: Malta, Gibraltar (or other English-speaking places); set `ready: true` in Cove.PLACES when added
   - All texts are original; facts must be checked by Dr. Sapna before students use them
-- All 6 games built (Dec 10). NEXT: more Explore lessons (New York, Nova Scotia, Seoul, Singapore), British/American voices only. Dr. Sapna should review the new mystery cases and song lyrics
+- All 6 games + all 20 Explore lessons built (Dec 10). Dr. Sapna should review the new mystery cases, song lyrics and lesson facts. Later: better singing/voices (recordings), Malta/Gibraltar lessons, Supabase login
 - Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer

@@ -1,0 +1,141 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "title": "Welcome to Peggy's Cove",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Claire, a guide at Peggy's Cove lighthouse",
+  "script": "Good morning, everyone! I'm Claire, and welcome to Peggy's Cove. This is a small fishing village on the Atlantic coast of Nova Scotia, in Canada. Only a few dozen people live here, but thousands of visitors come every summer. Behind me is the lighthouse. It was built in 1915, and it's white with a red top. For many years, it was also a small post office! The big rocks around us are granite, and they are very, very old. Please be careful. The black rocks are wet and slippery, and the waves can be dangerous. Stay on the white rocks and enjoy the view!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What kind of place is Peggy's Cove?",
+    "options": [
+     "a small fishing village",
+     "a big city",
+     "an island in a lake"
+    ],
+    "explain": "\"This is a small fishing village.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When was the lighthouse built?",
+    "options": [
+     "in 1915",
+     "in 1950",
+     "in 1519"
+    ],
+    "explain": "\"It was built in 1915.\""
+   },
+   {
+    "type": "tf",
+    "q": "The lighthouse was once a post office.",
+    "answer": "true",
+    "explain": "\"For many years, it was also a small post office!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why should visitors stay off the black rocks?",
+    "options": [
+     "They are wet and slippery.",
+     "They are very hot.",
+     "They belong to the fishermen."
+    ],
+    "explain": "\"The black rocks are wet and slippery.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Lobster Land",
+  "paragraphs": [
+   "Nova Scotia is a province on the east coast of Canada. It is almost an island, because the sea is all around it except for a small piece of land. Nobody in Nova Scotia lives very far from the ocean.",
+   "Fishing is very important here, and the most famous seafood is lobster. Canada sells lobster to many countries around the world, and a lot of it comes from Nova Scotia.",
+   "Here is a surprising fact: live lobsters are not red! They are usually a dark greenish-brown colour. They only turn red when you cook them.",
+   "In the south-west of the province, the lobster season starts at the end of November, when the weather is cold and the sea is rough. On the first morning, hundreds of boats leave the harbours together, full of lobster traps. Families and friends wave goodbye from the shore. Locals call it \"Dumping Day\", because the fishers drop, or dump, their traps into the sea."
+  ],
+  "glossary": [
+   {
+    "word": "province",
+    "meaning": "a part of a country with its own government, like a region",
+    "es": "provincia",
+    "ca": "província"
+   },
+   {
+    "word": "seafood",
+    "meaning": "fish and other animals from the sea that we eat",
+    "es": "marisco",
+    "ca": "marisc"
+   },
+   {
+    "word": "rough",
+    "meaning": "with big waves, not calm",
+    "es": "agitado",
+    "ca": "agitat"
+   },
+   {
+    "word": "harbours",
+    "meaning": "places where boats stay safe near the land",
+    "es": "puertos",
+    "ca": "ports"
+   },
+   {
+    "word": "traps",
+    "meaning": "boxes that catch animals",
+    "es": "trampas",
+    "ca": "trampes"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where is Nova Scotia?",
+    "options": [
+     "on the east coast of Canada",
+     "on the west coast of the USA",
+     "in the middle of Canada"
+    ],
+    "explain": "\"Nova Scotia is a province on the east coast of Canada.\""
+   },
+   {
+    "type": "tf",
+    "q": "Nova Scotia is completely surrounded by the sea.",
+    "answer": "false",
+    "explain": "The sea is all around it except for a small piece of land."
+   },
+   {
+    "type": "mcq",
+    "q": "What colour are live lobsters?",
+    "options": [
+     "dark greenish-brown",
+     "bright red",
+     "white"
+    ],
+    "explain": "They turn red only when you cook them."
+   },
+   {
+    "type": "tf",
+    "q": "In the south-west, the lobster season starts in summer.",
+    "answer": "false",
+    "explain": "It starts at the end of November."
+   },
+   {
+    "type": "mcq",
+    "q": "What happens on \"Dumping Day\"?",
+    "options": [
+     "Boats leave together to put traps in the sea.",
+     "People throw old boats away.",
+     "Fishers sell all their lobsters."
+    ],
+    "explain": "Hundreds of boats leave together and drop their traps into the sea."
+   },
+   {
+    "type": "tf",
+    "q": "People wave goodbye to the boats from the shore.",
+    "answer": "true",
+    "explain": "\"Families and friends wave goodbye from the shore.\""
+   }
+  ]
+ }
+}

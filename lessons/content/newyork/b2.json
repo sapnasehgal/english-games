@@ -1,0 +1,138 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "title": "New York: Old Tracks, New Ideas",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Hannah, a British travel podcaster",
+  "script": "Hello, and welcome to Hannah Goes Places. I'm Hannah, and today I'm walking along the High Line, a park built on an old railway nine metres above the streets of Manhattan. In the early 1900s, freight trains ran right down the middle of Tenth Avenue, and so many people were hurt that locals called it Death Avenue. So in the 1930s, the tracks were lifted up onto this elevated line. The last train ran in 1980, apparently carrying a load of frozen turkeys. After that, the line was abandoned and wild plants took over. The city nearly knocked it down, but in 1999 two local residents started a campaign to save it. The first section opened as a park in 2009, and the planting was inspired by those wild plants that had grown on the empty tracks.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was Tenth Avenue called Death Avenue?",
+    "options": [
+     "Trains on the street hurt many people.",
+     "It was very dark at night.",
+     "There were many crimes there."
+    ],
+    "explain": "Trains ran down the middle of the avenue, and many people were hurt."
+   },
+   {
+    "type": "mcq",
+    "q": "What happened to the line after 1980?",
+    "options": [
+     "It was abandoned and plants grew on it.",
+     "It became a road for cars.",
+     "It was immediately turned into a park."
+    ],
+    "explain": "\"The line was abandoned and wild plants took over.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The campaign to save the line was started by two local residents.",
+    "answer": "true",
+    "explain": "\"In 1999 two local residents started a campaign to save it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hannah says the High Line is the most popular park in New York.",
+    "answer": "ng",
+    "explain": "She doesn't compare it with other parks."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Grand Central: The Station That Was Saved",
+  "paragraphs": [
+   "Every day, hundreds of thousands of people hurry through Grand Central Terminal in the heart of Manhattan. Most of them barely look up. If they did, they would notice one of the city's strangest details: the ceiling of the main hall is painted with the stars of the zodiac, but the constellations are shown backwards.",
+   "Nobody is completely sure why. Some say the painter simply made a mistake; others claim it shows the sky as it would be seen from outside, looking down. Either way, the ceiling has become one of the most photographed in the world.",
+   "Look closely and you will see something else: a small dark rectangle near one corner. When the ceiling was cleaned in the 1990s, the workers left this patch untouched to show how dirty it had become. The black layer was mostly caused by decades of tobacco smoke.",
+   "The station opened in 1913 and still has more platforms than any other station in the world: forty-four. Yet in the 1960s and 70s, its owners wanted to build an office tower on top of it. The city had just watched its other great station, Pennsylvania Station, being demolished, and many New Yorkers were furious.",
+   "A campaign to protect Grand Central was supported by famous people, including the former First Lady Jacqueline Kennedy Onassis. In 1978, the US Supreme Court ruled that the city had the right to protect it as a landmark. That decision has since helped to save historic buildings all over the country."
+  ],
+  "glossary": [
+   {
+    "word": "barely",
+    "meaning": "almost not at all",
+    "es": "apenas",
+    "ca": "gairebé no"
+   },
+   {
+    "word": "constellations",
+    "meaning": "groups of stars that form a shape",
+    "es": "constelaciones",
+    "ca": "constel·lacions"
+   },
+   {
+    "word": "demolished",
+    "meaning": "completely knocked down",
+    "es": "demolida",
+    "ca": "enderrocada"
+   },
+   {
+    "word": "furious",
+    "meaning": "extremely angry",
+    "es": "furiosos",
+    "ca": "furiosos"
+   },
+   {
+    "word": "landmark",
+    "meaning": "an important building that is protected by law",
+    "es": "monumento protegido",
+    "ca": "monument protegit"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is unusual about the ceiling of the main hall?",
+    "options": [
+     "The constellations are backwards.",
+     "It is made of glass.",
+     "It shows a map of New York."
+    ],
+    "explain": "The zodiac constellations are shown backwards."
+   },
+   {
+    "type": "tfng",
+    "q": "Everyone agrees that the painter made a mistake.",
+    "answer": "false",
+    "explain": "Nobody is sure: some say it was a mistake, others give a different explanation."
+   },
+   {
+    "type": "mcq",
+    "q": "Why was a dark patch left on the ceiling?",
+    "options": [
+     "to show how dirty it had been",
+     "because the workers ran out of time",
+     "to hide a crack"
+    ],
+    "explain": "It shows how dirty the ceiling had become."
+   },
+   {
+    "type": "tfng",
+    "q": "Grand Central has more platforms than any other station in the world.",
+    "answer": "true",
+    "explain": "It has forty-four, more than any other station."
+   },
+   {
+    "type": "mcq",
+    "q": "Why were many New Yorkers angry in the 1960s?",
+    "options": [
+     "Pennsylvania Station had been demolished.",
+     "Grand Central had closed.",
+     "Train tickets had become more expensive."
+    ],
+    "explain": "They had just seen Pennsylvania Station being demolished."
+   },
+   {
+    "type": "tfng",
+    "q": "Jacqueline Kennedy Onassis paid for the repairs to the ceiling.",
+    "answer": "ng",
+    "explain": "The text says she supported the campaign, but not that she paid for any repairs."
+   }
+  ]
+ }
+}

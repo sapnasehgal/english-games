@@ -1,0 +1,137 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "title": "Seoul: A River Returns",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jess, an American travel podcaster from Seattle",
+  "script": "Hi everyone, it's Jess, and welcome back to the podcast. I'm in Seoul this week, and right now I'm sitting with my feet almost in the water of a stream called Cheonggyecheon, which runs for nearly eleven kilometers through downtown. What's amazing is that twenty-five years ago, you couldn't have done this. As the city grew after the Korean War, the stream became polluted and was covered over with concrete, and then, in the 1970s, an elevated highway was built on top of it. In the early 2000s, the city made the bold decision to tear the highway down and bring the stream back. It reopened in 2005, and it's now a favorite place for office workers to eat lunch. Locals tell me that on hot summer days, the area around the stream feels noticeably cooler than the streets nearby.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How long is the Cheonggyecheon stream?",
+    "options": [
+     "nearly eleven kilometers",
+     "about one kilometer",
+     "over a hundred kilometers"
+    ],
+    "explain": "It \"runs for nearly eleven kilometers through downtown\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was built on top of the stream in the 1970s?",
+    "options": [
+     "an elevated highway",
+     "a shopping center",
+     "a railway station"
+    ],
+    "explain": "\"An elevated highway was built on top of it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The stream reopened in 2005.",
+    "answer": "true",
+    "explain": "\"It reopened in 2005.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Jess thinks the restoration project was too expensive.",
+    "answer": "ng",
+    "explain": "She doesn't mention the cost."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Ondol: Why Koreans Love a Warm Floor",
+  "paragraphs": [
+   "If you're invited into a Korean home, one of the first things you'll notice is that everyone takes off their shoes at the door. One of the reasons is a heating system that has shaped Korean daily life for well over a thousand years: ondol, which means \"warm stone\".",
+   "In a traditional house, the fire in the kitchen was used both for cooking and for heating. The hot smoke from the fire didn't go straight up a chimney. Instead, it was directed through channels underneath a floor of flat stones, which were covered with layers of clay and oiled paper. The stones absorbed the heat and released it slowly for hours, warming the room from the ground up.",
+   "Because the floor was the warmest place in the house, Korean life developed close to it. People traditionally sat on cushions rather than chairs, ate at low tables and slept on thick mattresses called yo, which were rolled out at night and put away in the morning. The warmest part of the floor, nearest the fire, was usually offered to guests or older family members as a sign of respect.",
+   "Modern apartments in Seoul no longer use smoke, of course. Today, hot water runs through pipes under the floor instead. But the principle is the same, and most Koreans still wouldn't dream of living without it. Even people who now sleep in beds often say there is nothing better on a freezing winter evening than lying on a warm floor."
+  ],
+  "glossary": [
+   {
+    "word": "channels",
+    "meaning": "long, narrow passages for something to flow through",
+    "es": "conductos",
+    "ca": "conductes"
+   },
+   {
+    "word": "absorbed",
+    "meaning": "took in (heat, water, etc.)",
+    "es": "absorbían",
+    "ca": "absorbien"
+   },
+   {
+    "word": "released",
+    "meaning": "let something go out",
+    "es": "liberaban",
+    "ca": "alliberaven"
+   },
+   {
+    "word": "cushions",
+    "meaning": "soft bags you sit on",
+    "es": "cojines",
+    "ca": "coixins"
+   },
+   {
+    "word": "principle",
+    "meaning": "the basic idea behind how something works",
+    "es": "principio",
+    "ca": "principi"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does \"ondol\" mean?",
+    "options": [
+     "warm stone",
+     "kitchen fire",
+     "low table"
+    ],
+    "explain": "It means \"warm stone\"."
+   },
+   {
+    "type": "mcq",
+    "q": "How did traditional ondol heat a room?",
+    "options": [
+     "Hot smoke passed through channels under the floor.",
+     "A fire burned in the middle of the room.",
+     "Hot water ran through pipes in the walls."
+    ],
+    "explain": "Smoke went through channels under a floor of flat stones."
+   },
+   {
+    "type": "tfng",
+    "q": "The heat from ondol disappeared very quickly.",
+    "answer": "false",
+    "explain": "The stones released the heat slowly for hours."
+   },
+   {
+    "type": "mcq",
+    "q": "Who usually got the warmest part of the floor?",
+    "options": [
+     "guests or older family members",
+     "the youngest children",
+     "the person who cooked"
+    ],
+    "explain": "It was offered to guests or older family members as a sign of respect."
+   },
+   {
+    "type": "tfng",
+    "q": "Modern ondol systems use hot water instead of smoke.",
+    "answer": "true",
+    "explain": "\"Hot water runs through pipes under the floor instead.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most young Koreans now prefer central heating with radiators.",
+    "answer": "ng",
+    "explain": "The text says most Koreans still use ondol, but nothing about young people preferring radiators."
+   }
+  ]
+ }
+}

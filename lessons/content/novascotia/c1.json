@@ -1,0 +1,141 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "title": "Nova Scotia: Exile and Wild Horses",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Dan, host of the American podcast History on the Road",
+  "script": "Welcome back to History on the Road. I'm Dan, and I'm in Grand-Pré, Nova Scotia, looking out over farmland that was reclaimed from the sea more than three hundred years ago. The people who did that were the Acadians, French settlers who arrived in the early sixteen hundreds and built an ingenious system of dykes to drain the salt marshes. By the mid-seventeen hundreds, though, the region was under British control, and the Acadians' refusal to swear an unconditional oath of loyalty made them deeply suspect in the eyes of colonial officials. In 1755, the deportations began. Over the next few years, well over ten thousand Acadians were forced onto ships and scattered across the Atlantic world; thousands died along the way. Some eventually settled in Louisiana, where the word Acadian was gradually worn down to Cajun. It's a story that was largely romanticized by Longfellow's poem Evangeline, but here at Grand-Pré, now a UNESCO site, it's remembered with considerably more honesty.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the Acadians build to create farmland?",
+    "options": [
+     "dykes to drain the marshes",
+     "terraces on the hills",
+     "canals from the rivers"
+    ],
+    "explain": "\"An ingenious system of dykes to drain the salt marshes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why were the Acadians viewed with suspicion?",
+    "options": [
+     "They refused to swear an unconditional oath of loyalty.",
+     "They were trading with pirates.",
+     "They wanted to return to France."
+    ],
+    "explain": "Their refusal to swear an unconditional oath made them suspect."
+   },
+   {
+    "type": "tfng",
+    "q": "The word \"Cajun\" comes from \"Acadian\".",
+    "answer": "true",
+    "explain": "\"The word Acadian was gradually worn down to Cajun.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Dan believes Longfellow's poem gives a fully accurate picture of the deportations.",
+    "answer": "false",
+    "explain": "He says the story was \"largely romanticized\" by the poem."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Sable Island: Horses at the Edge of the Atlantic",
+  "paragraphs": [
+   "Almost three hundred kilometres south-east of Halifax, a thin crescent of sand rises out of the North Atlantic. Sable Island is around forty kilometres long and, at its widest, little more than a kilometre across. There are no trees, no harbour and no permanent population apart from a small team of researchers and staff. Yet it is home to several hundred wild horses. Because wind and waves are constantly reshaping it, the island's outline has had to be redrawn on maps again and again.",
+   "How they got there is not entirely clear. The most widely accepted explanation is that they are descended from horses brought to the island in the eighteenth century, possibly including animals taken from the Acadians during the deportations. Whatever their origin, they have survived for generations without any help from humans, living on the island's tough grasses and digging in the sand for fresh water.",
+   "The island's other reputation is far darker. Shifting sandbars, fierce storms and frequent fog have made the surrounding waters notoriously dangerous, and more than three hundred and fifty shipwrecks have been recorded there. It is no coincidence that Sable Island is known as the \"Graveyard of the Atlantic\". For much of the nineteenth century, a life-saving station operated on the island, and its crews rescued many shipwrecked sailors.",
+   "Today, the horses are protected by law, and nobody is allowed to feed, touch or interfere with them. Since 2013, the island has been a national park reserve, and visiting it is deliberately difficult: travellers need permission, and the trip depends entirely on the weather. Scientists still come regularly, studying everything from the horses' family trees to the grey seals that breed on the beaches in enormous numbers. Some see this as frustrating; others argue that it is precisely what has kept the island, and its horses, so remarkably wild."
+  ],
+  "glossary": [
+   {
+    "word": "crescent",
+    "meaning": "the curved shape of a thin moon",
+    "es": "media luna",
+    "ca": "mitja lluna"
+   },
+   {
+    "word": "descended",
+    "meaning": "coming from a particular group of ancestors",
+    "es": "descendientes",
+    "ca": "descendents"
+   },
+   {
+    "word": "notoriously",
+    "meaning": "well known for something bad",
+    "es": "notoriamente",
+    "ca": "notòriament"
+   },
+   {
+    "word": "interfere",
+    "meaning": "get involved in something in a way that is not wanted",
+    "es": "interferir",
+    "ca": "interferir"
+   },
+   {
+    "word": "deliberately",
+    "meaning": "on purpose, not by accident",
+    "es": "deliberadamente",
+    "ca": "deliberadament"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Who lives on Sable Island permanently?",
+    "options": [
+     "nobody apart from a small team of researchers and staff",
+     "a fishing community",
+     "a few hundred farmers"
+    ],
+    "explain": "There's \"no permanent population apart from a small team of researchers and staff\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Scientists know exactly how the horses arrived on the island.",
+    "answer": "false",
+    "explain": "\"How they got there is not entirely clear.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How do the horses find fresh water?",
+    "options": [
+     "by digging in the sand",
+     "from rain tanks",
+     "from a river in the middle of the island"
+    ],
+    "explain": "They dig in the sand for fresh water."
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the island called the \"Graveyard of the Atlantic\"?",
+    "options": [
+     "Many ships have been wrecked there.",
+     "Many horses have died there.",
+     "It was used as a cemetery for sailors."
+    ],
+    "explain": "More than 350 shipwrecks have been recorded there."
+   },
+   {
+    "type": "tfng",
+    "q": "The life-saving station is still in operation today.",
+    "answer": "ng",
+    "explain": "The text says it operated in the nineteenth century but doesn't say whether it still exists."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the final sentence suggest?",
+    "options": [
+     "Limiting visitors has helped protect the island.",
+     "The rules should be made easier.",
+     "Most visitors are disappointed by the horses."
+    ],
+    "explain": "Some argue that the difficulty of visiting has kept the island so wild."
+   }
+  ]
+ }
+}

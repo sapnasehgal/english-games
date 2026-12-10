@@ -1,0 +1,146 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "title": "Arriving in New York",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "The audio guide at the Ellis Island museum",
+  "script": "Welcome to Ellis Island. Between 1892 and 1954, about twelve million people arrived in the United States through this building. Most of them had crossed the Atlantic Ocean from Europe, often in crowded ships. When they arrived, they climbed the stairs to this Great Hall. Doctors watched them carefully as they walked up, looking for anyone who seemed ill. Then officers asked them questions: What is your name? Where are you going? Do you have a job? For most people, the process took just a few hours. Only about two percent were sent back home. Today, millions of Americans have a relative who first stepped onto American soil right here.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When did Ellis Island receive immigrants?",
+    "options": [
+     "from 1892 to 1954",
+     "from 1854 to 1892",
+     "from 1954 to today"
+    ],
+    "explain": "\"Between 1892 and 1954.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did doctors watch people on the stairs?",
+    "options": [
+     "to look for people who were ill",
+     "to count the children",
+     "to check their tickets"
+    ],
+    "explain": "They were looking for anyone who seemed ill."
+   },
+   {
+    "type": "tf",
+    "q": "Most people spent several weeks on Ellis Island.",
+    "answer": "false",
+    "explain": "For most people, the process took just a few hours."
+   },
+   {
+    "type": "mcq",
+    "q": "What percentage of people were sent back?",
+    "options": [
+     "about two percent",
+     "about twenty percent",
+     "about twelve percent"
+    ],
+    "explain": "\"Only about two percent were sent back home.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Brooklyn Bridge: A Family Story",
+  "paragraphs": [
+   "When the Brooklyn Bridge opened in 1883, it was the longest suspension bridge in the world. It connected Manhattan and Brooklyn, which were two separate cities at the time. Before the bridge, the only way across the East River was by boat.",
+   "The engineer John Roebling designed the bridge, but he never saw it built. In 1869, his foot was crushed in an accident at the river, and he died a few weeks later. His son, Washington Roebling, took over the project.",
+   "Building the bridge was dangerous. Workers dug the foundations inside huge wooden boxes under the river. Many of them became sick when they came back up to the surface too quickly. Washington Roebling became seriously ill himself and had to stay at home.",
+   "This is where his wife, Emily Warren Roebling, became important. She studied engineering and carried his instructions to the workers every day. When the bridge opened, Emily was the first person to cross it by carriage.",
+   "Some people still worried that the bridge was not safe. So in 1884, a circus owner named P. T. Barnum walked twenty-one elephants across it. The bridge did not move, and people finally believed it was strong."
+  ],
+  "glossary": [
+   {
+    "word": "suspension bridge",
+    "meaning": "a bridge that hangs from strong cables",
+    "es": "puente colgante",
+    "ca": "pont penjant"
+   },
+   {
+    "word": "crushed",
+    "meaning": "pressed so hard that it was badly hurt",
+    "es": "aplastado",
+    "ca": "aixafat"
+   },
+   {
+    "word": "foundations",
+    "meaning": "the strong base under a building or bridge",
+    "es": "cimientos",
+    "ca": "fonaments"
+   },
+   {
+    "word": "surface",
+    "meaning": "the top of water or land",
+    "es": "superficie",
+    "ca": "superfície"
+   },
+   {
+    "word": "carriage",
+    "meaning": "a vehicle pulled by horses",
+    "es": "carruaje",
+    "ca": "carruatge"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did people cross the East River before the bridge?",
+    "options": [
+     "by boat",
+     "by train",
+     "through a tunnel"
+    ],
+    "explain": "\"The only way across the East River was by boat.\""
+   },
+   {
+    "type": "tf",
+    "q": "John Roebling saw the finished bridge.",
+    "answer": "false",
+    "explain": "He died in 1869, years before it opened."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did many workers become sick?",
+    "options": [
+     "They came up to the surface too quickly.",
+     "The water was too cold.",
+     "They worked at night."
+    ],
+    "explain": "They became sick when they came back up too quickly."
+   },
+   {
+    "type": "mcq",
+    "q": "What did Emily Warren Roebling do?",
+    "options": [
+     "She carried instructions to the workers.",
+     "She designed the first plan.",
+     "She paid for the bridge."
+    ],
+    "explain": "She carried her husband's instructions to the workers every day."
+   },
+   {
+    "type": "tf",
+    "q": "Emily was the first person to cross the bridge by carriage.",
+    "answer": "true",
+    "explain": "\"Emily was the first person to cross it by carriage.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did P. T. Barnum walk elephants across the bridge?",
+    "options": [
+     "to show it was strong",
+     "to advertise a new zoo",
+     "because the elephants were lost"
+    ],
+    "explain": "People worried it wasn't safe, and the elephants proved it was strong."
+   }
+  ]
+ }
+}

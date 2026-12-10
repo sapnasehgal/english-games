@@ -1,0 +1,138 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "title": "Singapore: An Unexpected Nation",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Dan, host of the American podcast History on the Road",
+  "script": "Welcome back to History on the Road. I'm Dan, and I'm on the bank of the Singapore River, close to where Stamford Raffles landed in 1819. Raffles is often credited with founding modern Singapore, and his statue still stands nearby. But that story needs some qualifying. The island had been a busy trading port, known as Temasek, centuries earlier, and the 1819 agreement was struck with local Malay rulers. Under the British, Singapore grew rapidly as a free port, drawing migrants from China, the Malay world and India. In 1942, its fall to Japan, which Churchill called the worst disaster in British military history, shattered the idea that the empire was invincible. Then came the most unexpected twist of all. Singapore joined Malaysia in 1963, only to be separated from it two years later. On the ninth of August 1965, Prime Minister Lee Kuan Yew announced independence on television and broke down in tears. Few people at the time would have bet on the survival of a tiny island nation with no natural resources.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Dan say the Raffles story \"needs some qualifying\"?",
+    "options": [
+     "The island had a long history before 1819.",
+     "Raffles never actually visited Singapore.",
+     "The statue shows the wrong person."
+    ],
+    "explain": "Singapore had been a trading port centuries earlier, and the agreement was made with local Malay rulers."
+   },
+   {
+    "type": "tfng",
+    "q": "Singapore became a free port under British rule.",
+    "answer": "true",
+    "explain": "\"Under the British, Singapore grew rapidly as a free port.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What effect did the fall of Singapore in 1942 have?",
+    "options": [
+     "It destroyed the belief that the British Empire could not be defeated.",
+     "It made the British Empire stronger in Asia.",
+     "It led immediately to Singapore's independence."
+    ],
+    "explain": "It \"shattered the idea that the empire was invincible\"."
+   },
+   {
+    "type": "tfng",
+    "q": "When Singapore became independent, most people expected it to succeed.",
+    "answer": "false",
+    "explain": "\"Few people at the time would have bet on the survival\" of the new nation."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Home, Singapore-Style",
+  "paragraphs": [
+   "In most big cities, public housing is associated with poverty. In Singapore, it is simply where most people live. Roughly eight in ten residents live in flats built by the Housing and Development Board (HDB), and the vast majority of those households own their homes rather than rent them.",
+   "This was not always the case. When the HDB was set up in 1960, a large part of the population lived in overcrowded shophouses or in kampongs, villages of wooden huts that were vulnerable to fire. A huge blaze at Bukit Ho Swee in 1961 left around 16,000 people homeless almost overnight, and the speed with which new flats were built to rehouse them became a turning point for public confidence in the programme.",
+   "Home ownership was then actively encouraged, particularly by allowing people to use their compulsory retirement savings to buy flats. The reasoning was as much political as economic: a population with a stake in the country, the government argued, would be more committed to its future.",
+   "Perhaps the most distinctive feature of HDB estates is the Ethnic Integration Policy, introduced in 1989. It sets limits on the proportion of Chinese, Malay, Indian and other residents in each block and neighbourhood, so that no area becomes dominated by a single group. Critics argue that it can make it harder for some owners to sell their flats; supporters maintain that it has prevented the ethnic enclaves found in many other multicultural cities.",
+   "Life on the estates also has its own rhythm. The open ground floor of many blocks, known as the void deck, is used for everything from wedding receptions to funerals, while hawker centres, schools and clinics are usually just a short walk away. For many Singaporeans, the estate is not just where they sleep but the centre of their daily life."
+  ],
+  "glossary": [
+   {
+    "word": "vulnerable",
+    "meaning": "easily harmed or damaged",
+    "es": "vulnerables",
+    "ca": "vulnerables"
+   },
+   {
+    "word": "blaze",
+    "meaning": "a large, dangerous fire",
+    "es": "incendio",
+    "ca": "incendi"
+   },
+   {
+    "word": "compulsory",
+    "meaning": "required by law",
+    "es": "obligatorio",
+    "ca": "obligatori"
+   },
+   {
+    "word": "stake",
+    "meaning": "a share or interest in something, so that you care what happens to it",
+    "es": "participación",
+    "ca": "participació"
+   },
+   {
+    "word": "enclaves",
+    "meaning": "areas where one group of people lives separately from others",
+    "es": "enclaves",
+    "ca": "enclavaments"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How is public housing in Singapore different from that in most big cities?",
+    "options": [
+     "Most people live in it, and it isn't linked to poverty.",
+     "It is only for people with low incomes.",
+     "It is mostly rented to foreigners."
+    ],
+    "explain": "\"In Singapore, it is simply where most people live.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was the response to the Bukit Ho Swee fire important?",
+    "options": [
+     "It increased public trust in the housing programme.",
+     "It led to the HDB being set up.",
+     "It caused the government to stop building flats."
+    ],
+    "explain": "The speed of rehousing \"became a turning point for public confidence in the programme\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The government believed home ownership would make people more committed to the country.",
+    "answer": "true",
+    "explain": "A population with a stake in the country would be more committed to its future."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the Ethnic Integration Policy do?",
+    "options": [
+     "It limits the proportion of each ethnic group in a block.",
+     "It requires every family to learn four languages.",
+     "It gives cheaper flats to new immigrants."
+    ],
+    "explain": "It sets limits on the proportion of each group in each block and neighbourhood."
+   },
+   {
+    "type": "tfng",
+    "q": "Everyone agrees the Ethnic Integration Policy has no disadvantages.",
+    "answer": "false",
+    "explain": "Critics say it can make it harder for some owners to sell their flats."
+   },
+   {
+    "type": "tfng",
+    "q": "Void decks are used for weddings and funerals.",
+    "answer": "true",
+    "explain": "They are used \"for everything from wedding receptions to funerals\"."
+   }
+  ]
+ }
+}

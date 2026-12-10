@@ -1,0 +1,138 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "title": "New York: Grids and Ghosts of New Amsterdam",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Tom, a British journalist reporting from New York",
+  "script": "Good evening. I'm Tom, and I'm standing at the corner of Fifth Avenue and Forty-Second Street, which is a good place to talk about why Manhattan looks the way it does. In 1811, city commissioners approved a plan that laid a rigid grid of twelve avenues and a hundred and fifty-five streets over an island that was, at the time, mostly farms, hills and marshes. Critics complained that it ignored the landscape entirely, and they were right: hills were flattened to make it work. The great exception is Broadway, which cuts diagonally across the grid because it's thought to follow a route that was in use long before the plan was drawn. There's a delightful side effect, too. Because the grid is tilted roughly twenty-nine degrees from true north, twice a year the setting sun lines up perfectly with the cross streets. New Yorkers call it Manhattanhenge, and on those evenings, the crowds stop traffic just to take a photograph.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was most of Manhattan like in 1811?",
+    "options": [
+     "mostly farms, hills and marshes",
+     "already full of buildings",
+     "almost entirely forest"
+    ],
+    "explain": "The grid was laid over \"mostly farms, hills and marshes\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Tom agrees with the critics who said the plan ignored the landscape.",
+    "answer": "true",
+    "explain": "\"They were right: hills were flattened to make it work.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why doesn't Broadway follow the grid?",
+    "options": [
+     "It probably follows an older route.",
+     "It was built after the grid.",
+     "It follows the river."
+    ],
+    "explain": "It's thought to follow a route in use long before the plan."
+   },
+   {
+    "type": "tfng",
+    "q": "Manhattanhenge happens four times a year.",
+    "answer": "false",
+    "explain": "It happens twice a year."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Dutch City Under New York",
+  "paragraphs": [
+   "Long before it was New York, the southern tip of Manhattan was New Amsterdam, a small trading post of the Dutch West India Company. Before that, the island was home to the Lenape people, who called it Mannahatta, often translated as \"island of many hills\". The Dutch period lasted only about forty years, yet its traces are surprisingly easy to find if you know where to look.",
+   "Take the famous purchase of 1626, when the Dutch official Peter Minuit is said to have bought Manhattan from the Lenape for goods worth sixty guilders. In the nineteenth century, this was converted into the legendary figure of twenty-four dollars and told as a story of a remarkable bargain. Historians now point out that the two sides almost certainly understood the deal very differently: for the Lenape, it was more likely an agreement to share the land than to give it up forever.",
+   "In 1664, an English fleet sailed into the harbor, and the Dutch, heavily outnumbered, surrendered without a fight. The colony was renamed in honor of the Duke of York, the brother of the English king. The name changed overnight; the culture did not.",
+   "Dutch words slipped into American English and stayed there. \"Cookie\" comes from koekje, \"boss\" from baas, and the \"stoop\", the steps in front of a New York brownstone, from stoep. Brooklyn and Harlem were named after the Dutch towns of Breukelen and Haarlem.",
+   "Even Wall Street owes its name to the Dutch period, although exactly how is still debated. The usual explanation is that it followed the line of a wooden wall built in 1653 to protect the settlement. Others argue that it was named after the Walloons, French-speaking settlers who arrived with the Dutch. Either way, the street that now stands for global finance began as the edge of a small colonial town."
+  ],
+  "glossary": [
+   {
+    "word": "traces",
+    "meaning": "small signs that something existed",
+    "es": "huellas",
+    "ca": "rastres"
+   },
+   {
+    "word": "bargain",
+    "meaning": "something bought for much less than it is worth",
+    "es": "ganga",
+    "ca": "ganga"
+   },
+   {
+    "word": "outnumbered",
+    "meaning": "having fewer people than the other side",
+    "es": "superados en número",
+    "ca": "superats en nombre"
+   },
+   {
+    "word": "surrendered",
+    "meaning": "stopped fighting and accepted defeat",
+    "es": "se rindieron",
+    "ca": "es van rendir"
+   },
+   {
+    "word": "debated",
+    "meaning": "discussed by people who have different opinions",
+    "es": "debatido",
+    "ca": "debatut"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the text say about the figure of twenty-four dollars?",
+    "options": [
+     "It was created long after the purchase.",
+     "It was the exact price paid in 1626.",
+     "It was the Lenape's own estimate."
+    ],
+    "explain": "The sixty guilders were converted into \"twenty-four dollars\" in the nineteenth century."
+   },
+   {
+    "type": "tfng",
+    "q": "According to historians, the Lenape probably saw the deal as permanently giving up the land.",
+    "answer": "false",
+    "explain": "It was more likely an agreement to share the land."
+   },
+   {
+    "type": "mcq",
+    "q": "What happened in 1664?",
+    "options": [
+     "The Dutch surrendered to the English without fighting.",
+     "The Dutch defeated an English fleet.",
+     "The Lenape took back the island."
+    ],
+    "explain": "Heavily outnumbered, the Dutch surrendered without a fight."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"The name changed overnight; the culture did not\" suggest?",
+    "options": [
+     "Dutch influence continued after the English took over.",
+     "The English quickly removed Dutch customs.",
+     "The new name was unpopular."
+    ],
+    "explain": "The next paragraph shows Dutch words and place names that survived."
+   },
+   {
+    "type": "tfng",
+    "q": "The word \"stoop\" comes from Dutch.",
+    "answer": "true",
+    "explain": "It comes from the Dutch word stoep."
+   },
+   {
+    "type": "tfng",
+    "q": "Most historians now agree that Wall Street was named after the Walloons.",
+    "answer": "ng",
+    "explain": "The text says the origin is still debated and gives two theories, but not which one most historians prefer."
+   }
+  ]
+ }
+}

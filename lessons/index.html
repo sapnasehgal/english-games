@@ -211,7 +211,7 @@ async function load() {
 
   if (!place.ready) {
     $('title').textContent = `${place.name} is coming soon`;
-    $('sub').textContent = 'This lesson is not ready yet. Try London!';
+    $('sub').textContent = 'This lesson is not ready yet. Choose another place from the home page.';
     ['listenPart', 'readPart', 'resultPart'].forEach((id) => ($(id).hidden = true));
     return;
   }

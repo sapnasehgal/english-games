@@ -1,0 +1,145 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "title": "Welcome to Singapore",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Mei, a guide on a Singapore food tour",
+  "script": "Hello and welcome, everyone! I'm Mei, and today we're going to eat a lot! We're at a hawker centre. It's a big, open food hall with lots of small stalls. Each stall sells one or two dishes, and the food is cheap and delicious. People from many cultures live in Singapore, so you can find Chinese, Malay and Indian food all in one place. My favourite dish is chicken rice. It's simple, but it's perfect! Here's a local tip: if you see a packet of tissues on a table, someone is saving that seat. Don't sit there! Now, let's find some food. Are you hungry?",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is a hawker centre?",
+    "options": [
+     "an open food hall with small stalls",
+     "an expensive restaurant",
+     "a supermarket"
+    ],
+    "explain": "\"It's a big, open food hall with lots of small stalls.\""
+   },
+   {
+    "type": "tf",
+    "q": "The food at hawker centres is very expensive.",
+    "answer": "false",
+    "explain": "\"The food is cheap and delicious.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is Mei's favourite dish?",
+    "options": [
+     "chicken rice",
+     "fish and chips",
+     "noodle soup"
+    ],
+    "explain": "\"My favourite dish is chicken rice.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does a packet of tissues on a table mean?",
+    "options": [
+     "Someone is saving that seat.",
+     "The table is dirty.",
+     "The food is free."
+    ],
+    "explain": "\"Someone is saving that seat. Don't sit there!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Trees of the Future",
+  "paragraphs": [
+   "Singapore is a small country on an island in Southeast Asia. It is near the equator, so it is hot all year. About six million people live there. Singapore is very modern, but it is also very green. People call it a \"city in a garden\".",
+   "One of the most famous places is Gardens by the Bay. It opened in 2012, next to the sea. The most amazing things there are the Supertrees. There are eighteen of them, and they are between 25 and 50 metres tall. They are not real trees! They are made of steel and concrete, but thousands of real plants grow on them.",
+   "Some of the Supertrees collect energy from the sun. Every evening, there is a free light and music show. Visitors lie on the ground and look up at the colourful lights.",
+   "You can also walk on a bridge high up between two Supertrees. The view of the city is fantastic, but don't look down if you are scared of heights!"
+  ],
+  "glossary": [
+   {
+    "word": "equator",
+    "meaning": "the imaginary line around the middle of the Earth",
+    "es": "ecuador",
+    "ca": "equador"
+   },
+   {
+    "word": "famous",
+    "meaning": "known by a lot of people",
+    "es": "famoso",
+    "ca": "famós"
+   },
+   {
+    "word": "steel",
+    "meaning": "a very strong metal",
+    "es": "acero",
+    "ca": "acer"
+   },
+   {
+    "word": "energy",
+    "meaning": "power, for example from the sun, to make things work",
+    "es": "energía",
+    "ca": "energia"
+   },
+   {
+    "word": "heights",
+    "meaning": "high places",
+    "es": "las alturas",
+    "ca": "les altures"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Singapore hot all year?",
+    "options": [
+     "It is near the equator.",
+     "It is in a desert.",
+     "It has no trees."
+    ],
+    "explain": "\"It is near the equator, so it is hot all year.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do people call Singapore?",
+    "options": [
+     "a city in a garden",
+     "a city of lights",
+     "the lion of the sea"
+    ],
+    "explain": "\"People call it a 'city in a garden'.\""
+   },
+   {
+    "type": "tf",
+    "q": "There are eighteen Supertrees.",
+    "answer": "true",
+    "explain": "\"There are eighteen of them.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Supertrees are real trees.",
+    "answer": "false",
+    "explain": "They are made of steel and concrete, with real plants on them."
+   },
+   {
+    "type": "mcq",
+    "q": "What happens every evening?",
+    "options": [
+     "a free light and music show",
+     "a big market",
+     "a boat race"
+    ],
+    "explain": "\"Every evening, there is a free light and music show.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where can you walk to get a great view?",
+    "options": [
+     "on a bridge between two Supertrees",
+     "on the roof of a hawker centre",
+     "on a beach"
+    ],
+    "explain": "You can walk on a bridge high up between two Supertrees."
+   }
+  ]
+ }
+}

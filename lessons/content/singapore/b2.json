@@ -1,0 +1,138 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "title": "Singapore: Four Languages and Every Drop of Water",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jess, an American travel podcaster from Seattle",
+  "script": "Hi everyone, it's Jess, and I'm in Singapore this week. One thing that really struck me here is the languages. Singapore has four official languages: English, Malay, Mandarin and Tamil, and street signs and announcements often appear in all four. My taxi driver this morning switched between three of them in about five minutes! English is the main language of work and school, but the national anthem is actually sung in Malay. And then there's Singlish, the informal mix of English with words and expressions from Malay, Hokkien and other languages. Someone might say, \"Can lah!\" to mean \"Sure, no problem!\" For years, the government actually ran a campaign encouraging people to speak standard English instead. But plenty of Singaporeans I've talked to say Singlish is a big part of their identity, and they switch between the two depending on who they're talking to.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Which of these is NOT one of Singapore's official languages?",
+    "options": [
+     "Hokkien",
+     "Tamil",
+     "Malay"
+    ],
+    "explain": "The four are English, Malay, Mandarin and Tamil. Hokkien is one of the languages that influenced Singlish."
+   },
+   {
+    "type": "tfng",
+    "q": "The national anthem is sung in English.",
+    "answer": "false",
+    "explain": "\"The national anthem is actually sung in Malay.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"Can lah!\" mean?",
+    "options": [
+     "Sure, no problem!",
+     "Maybe later.",
+     "I can't understand."
+    ],
+    "explain": "It means \"Sure, no problem!\""
+   },
+   {
+    "type": "tfng",
+    "q": "Jess says most Singaporeans want Singlish to disappear.",
+    "answer": "false",
+    "explain": "Many say it is a big part of their identity."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Island That Recycles Its Water",
+  "paragraphs": [
+   "For a country surrounded by sea and soaked by heavy tropical rain, Singapore has a surprising problem: water. The island is small and densely populated, with no large lakes, rivers or underground reserves to rely on. Since independence, making sure there is enough water has been treated not just as an engineering challenge but as a matter of national security.",
+   "Part of the solution has always been to buy water from neighbouring Malaysia, under an agreement that lasts until 2061. But Singapore has worked hard to become less dependent on it, and today speaks of its \"four national taps\".",
+   "The first tap is rainwater. Around two-thirds of the island has been turned into catchment areas, where rain is collected through drains, canals and rivers and stored in reservoirs. A good example is Marina Barrage, a dam built across the mouth of Marina Channel in 2008, which turned the bay into a freshwater reservoir right in the city centre.",
+   "The second tap is imported water from Malaysia. The third is the most famous: NEWater, which is used water from homes and businesses that has been cleaned with advanced filters and ultraviolet light until it is ultra-pure. Most of it is used by factories, which need extremely clean water, but some is added to reservoirs.",
+   "The fourth tap is desalination: removing the salt from seawater. It is reliable, but it uses a lot of energy, so researchers are searching for cheaper methods. When NEWater was introduced in the early 2000s, many people were uneasy about drinking recycled water, so politicians drank it in public to show that it was safe."
+  ],
+  "glossary": [
+   {
+    "word": "densely populated",
+    "meaning": "with a lot of people living in a small area",
+    "es": "densamente poblado",
+    "ca": "densament poblat"
+   },
+   {
+    "word": "reservoirs",
+    "meaning": "artificial lakes for storing water",
+    "es": "embalses",
+    "ca": "embassaments"
+   },
+   {
+    "word": "dam",
+    "meaning": "a wall built to hold back water",
+    "es": "presa",
+    "ca": "presa"
+   },
+   {
+    "word": "desalination",
+    "meaning": "taking the salt out of seawater",
+    "es": "desalinización",
+    "ca": "dessalinització"
+   },
+   {
+    "word": "uneasy",
+    "meaning": "a little worried",
+    "es": "inquietos",
+    "ca": "inquiets"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Singapore have a water problem?",
+    "options": [
+     "It has no large natural water sources.",
+     "It gets very little rain.",
+     "Its water is too salty to drink."
+    ],
+    "explain": "It has no large lakes, rivers or underground reserves."
+   },
+   {
+    "type": "tfng",
+    "q": "Singapore's agreement with Malaysia lasts until 2061.",
+    "answer": "true",
+    "explain": "\"Under an agreement that lasts until 2061.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Marina Barrage create?",
+    "options": [
+     "a freshwater reservoir in the city centre",
+     "a new beach",
+     "a desalination plant"
+    ],
+    "explain": "It turned the bay into a freshwater reservoir."
+   },
+   {
+    "type": "mcq",
+    "q": "Who uses most NEWater?",
+    "options": [
+     "factories",
+     "families for drinking",
+     "farmers"
+    ],
+    "explain": "Most of it is used by factories, which need extremely clean water."
+   },
+   {
+    "type": "tfng",
+    "q": "Desalination is cheap because it uses very little energy.",
+    "answer": "false",
+    "explain": "It uses a lot of energy, so researchers are looking for cheaper methods."
+   },
+   {
+    "type": "tfng",
+    "q": "Today, most Singaporeans refuse to drink NEWater.",
+    "answer": "ng",
+    "explain": "The text says people were uneasy when it was introduced, but not what they think today."
+   }
+  ]
+ }
+}

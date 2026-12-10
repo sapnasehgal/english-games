@@ -1,0 +1,141 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "title": "Welcome to Seoul",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jiwoo, a student guide at Gyeongbokgung Palace",
+  "script": "Hello, everyone! My name is Jiwoo, and I'm a university student here in Seoul. Today I'm your guide at Gyeongbokgung Palace. Kings lived here a long time ago. The palace was first built in 1395! Look around you. Can you see the people in beautiful, colorful clothes? That's called hanbok. It's traditional Korean clothing. Here's a good tip: if you wear hanbok, you can visit the palace for free. In a few minutes, we can watch the changing of the guard at the main gate. The guards wear old uniforms and play drums. And look behind the palace. Those green mountains are part of Seoul too!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Who is Jiwoo?",
+    "options": [
+     "a university student",
+     "a teacher",
+     "a palace guard"
+    ],
+    "explain": "\"I'm a university student here in Seoul.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When was the palace first built?",
+    "options": [
+     "in 1395",
+     "in 1935",
+     "in 1539"
+    ],
+    "explain": "\"The palace was first built in 1395!\""
+   },
+   {
+    "type": "tf",
+    "q": "Hanbok is modern clothing from America.",
+    "answer": "false",
+    "explain": "It's traditional Korean clothing."
+   },
+   {
+    "type": "mcq",
+    "q": "How can you visit the palace for free?",
+    "options": [
+     "by wearing hanbok",
+     "by coming early in the morning",
+     "by bringing a student card"
+    ],
+    "explain": "\"If you wear hanbok, you can visit the palace for free.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Kimchi Time",
+  "paragraphs": [
+   "Seoul is the capital of South Korea. About ten million people live in the city. It has tall buildings, fast trains and lots of very old palaces and temples.",
+   "If you eat a meal in Korea, you will almost always see kimchi on the table. Kimchi is a spicy side dish. People usually make it with cabbage, chili, garlic and salt. They put it in jars, and it changes its taste slowly over weeks or months.",
+   "In late autumn, many Korean families do something special called kimjang. Parents, grandparents, children and neighbors meet and make a lot of kimchi together. It's hard work, but it's also a happy time to talk, laugh and share food. Kimjang is so important that UNESCO added it to its list of world cultural heritage in 2013.",
+   "Many Korean homes even have a special fridge just for kimchi. It keeps the kimchi at the perfect temperature, so it tastes great all winter."
+  ],
+  "glossary": [
+   {
+    "word": "spicy",
+    "meaning": "with a hot, strong taste",
+    "es": "picante",
+    "ca": "picant"
+   },
+   {
+    "word": "side dish",
+    "meaning": "a small plate of food you eat with the main meal",
+    "es": "guarnición",
+    "ca": "acompanyament"
+   },
+   {
+    "word": "jars",
+    "meaning": "glass containers for keeping food",
+    "es": "tarros",
+    "ca": "pots"
+   },
+   {
+    "word": "neighbors",
+    "meaning": "people who live near you (American spelling)",
+    "es": "vecinos",
+    "ca": "veïns"
+   },
+   {
+    "word": "heritage",
+    "meaning": "important traditions from the past",
+    "es": "patrimonio",
+    "ca": "patrimoni"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How many people live in Seoul?",
+    "options": [
+     "about ten million",
+     "about one million",
+     "about a hundred million"
+    ],
+    "explain": "\"About ten million people live in the city.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do people usually make kimchi with?",
+    "options": [
+     "cabbage, chili, garlic and salt",
+     "rice, fish and sugar",
+     "potatoes, milk and cheese"
+    ],
+    "explain": "\"People usually make it with cabbage, chili, garlic and salt.\""
+   },
+   {
+    "type": "tf",
+    "q": "Kimchi is usually a sweet dessert.",
+    "answer": "false",
+    "explain": "It is a spicy side dish."
+   },
+   {
+    "type": "mcq",
+    "q": "When do families make kimjang?",
+    "options": [
+     "in late autumn",
+     "in early spring",
+     "in the middle of summer"
+    ],
+    "explain": "\"In late autumn, many Korean families do something special called kimjang.\""
+   },
+   {
+    "type": "tf",
+    "q": "UNESCO added kimjang to its list in 2013.",
+    "answer": "true",
+    "explain": "\"UNESCO added it to its list of world cultural heritage in 2013.\""
+   },
+   {
+    "type": "tf",
+    "q": "Some Korean homes have a special fridge for kimchi.",
+    "answer": "true",
+    "explain": "\"Many Korean homes even have a special fridge just for kimchi.\""
+   }
+  ]
+ }
+}

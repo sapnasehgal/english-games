@@ -1,0 +1,145 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "title": "Singapore: Gardens and a Legend",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "The audio guide at the Singapore Botanic Gardens",
+  "script": "Welcome to the Singapore Botanic Gardens. The gardens were started in 1859, and in 2015 they became Singapore's first UNESCO World Heritage site. They are more than just a beautiful park. In the late eighteen hundreds, the director of the gardens, Henry Ridley, did experiments here with rubber trees. He found a better way to collect the rubber without killing the tree, and he worked hard to persuade farmers to plant them. Rubber soon became very important for the economy of the region. Don't miss the National Orchid Garden. Orchids are Singapore's national flower, and some of the new types grown here are named after famous visitors, including kings, queens and film stars.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When did the gardens become a UNESCO World Heritage site?",
+    "options": [
+     "in 2015",
+     "in 1859",
+     "in 1915"
+    ],
+    "explain": "\"In 2015 they became Singapore's first UNESCO World Heritage site.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Henry Ridley do?",
+    "options": [
+     "He found a better way to collect rubber.",
+     "He designed the Supertrees.",
+     "He discovered a new orchid in the jungle."
+    ],
+    "explain": "He found a better way to collect the rubber without killing the tree."
+   },
+   {
+    "type": "tf",
+    "q": "Rubber was not important for the region's economy.",
+    "answer": "false",
+    "explain": "Rubber became very important for the economy of the region."
+   },
+   {
+    "type": "mcq",
+    "q": "Who are some new orchids named after?",
+    "options": [
+     "famous visitors",
+     "the gardeners",
+     "Singapore's cities"
+    ],
+    "explain": "Some are named after famous visitors."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Merlion: Half Lion, Half Fish",
+  "paragraphs": [
+   "At Marina Bay, crowds of tourists take photos of a white statue with the head of a lion and the body of a fish. Water pours from its mouth into the bay. This is the Merlion, the best-known symbol of Singapore.",
+   "The Merlion is not an ancient creature from an old story. It was designed in 1964 by a man called Fraser Brunner as a logo for Singapore's tourism board. Each half has a meaning. The fish body represents Singapore's past as a small fishing village, which had the old name Temasek, meaning \"sea town\".",
+   "The lion's head comes from a famous legend. According to the story, a prince called Sang Nila Utama landed on the island hundreds of years ago and saw a strange animal that he believed was a lion. He decided to name the place Singapura, which means \"lion city\". Historians say there were probably never any lions in Singapore, so the animal might have been a tiger.",
+   "The statue was built in 1972 at the mouth of the Singapore River. But in the 1990s, a new bridge was built in front of it, and the Merlion could no longer be seen properly from the bay. So in 2002, the 70-tonne statue was carefully moved to its current position, where it now faces the water once again."
+  ],
+  "glossary": [
+   {
+    "word": "symbol",
+    "meaning": "a picture or thing that represents an idea or place",
+    "es": "símbolo",
+    "ca": "símbol"
+   },
+   {
+    "word": "ancient",
+    "meaning": "very, very old",
+    "es": "antiguo",
+    "ca": "antic"
+   },
+   {
+    "word": "represents",
+    "meaning": "is a sign for something",
+    "es": "representa",
+    "ca": "representa"
+   },
+   {
+    "word": "legend",
+    "meaning": "an old story that may not be true",
+    "es": "leyenda",
+    "ca": "llegenda"
+   },
+   {
+    "word": "properly",
+    "meaning": "correctly; in the right way",
+    "es": "bien",
+    "ca": "bé"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the Merlion look like?",
+    "options": [
+     "a lion's head with a fish's body",
+     "a fish's head with a lion's body",
+     "a lion standing on a boat"
+    ],
+    "explain": "It has the head of a lion and the body of a fish."
+   },
+   {
+    "type": "tf",
+    "q": "The Merlion comes from a very old story.",
+    "answer": "false",
+    "explain": "It was designed in 1964 as a logo for the tourism board."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the fish body represent?",
+    "options": [
+     "Singapore's past as a fishing village",
+     "the prince's favourite food",
+     "the river"
+    ],
+    "explain": "It represents Singapore's past as a small fishing village."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"Singapura\" mean?",
+    "options": [
+     "lion city",
+     "sea town",
+     "fish village"
+    ],
+    "explain": "\"Singapura, which means 'lion city'.\""
+   },
+   {
+    "type": "tf",
+    "q": "Historians are sure there were lions in Singapore.",
+    "answer": "false",
+    "explain": "They say there were probably never any lions there."
+   },
+   {
+    "type": "mcq",
+    "q": "Why was the statue moved in 2002?",
+    "options": [
+     "A new bridge blocked the view of it.",
+     "It was damaged in a storm.",
+     "The river was too dirty."
+    ],
+    "explain": "A new bridge was built in front of it, so it couldn't be seen properly."
+   }
+  ]
+ }
+}

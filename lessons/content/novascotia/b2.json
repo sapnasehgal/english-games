@@ -1,0 +1,138 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "title": "Nova Scotia: Tides and Tall Ships",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Hannah, a British travel podcaster",
+  "script": "Hello, and welcome back to Hannah Goes Places. Right now, I'm standing on the sea floor. Seriously! I'm at Burntcoat Head on the Bay of Fundy, which has the highest tides in the world. In about six hours, the water where I'm standing will be up to sixteen metres deep, which is roughly the height of a five-storey building. The amount of water that flows in and out of the bay with each tide is said to be more than all the world's rivers put together. So you really don't want to get your timing wrong; the guides here are very strict about it. Further up the coast are the Joggins Fossil Cliffs, a UNESCO World Heritage site, where the waves keep revealing fossils of trees and animals that are around three hundred million years old. Every tide, apparently, uncovers something new.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Hannah able to stand on the sea floor?",
+    "options": [
+     "The tide is out.",
+     "She is wearing diving equipment.",
+     "The bay has been drained."
+    ],
+    "explain": "Low tide: in six hours the water will be up to sixteen metres deep there."
+   },
+   {
+    "type": "mcq",
+    "q": "What does she compare the depth of the water to?",
+    "options": [
+     "a five-storey building",
+     "a lighthouse",
+     "a cruise ship"
+    ],
+    "explain": "\"Roughly the height of a five-storey building.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The guides are relaxed about when visitors walk on the sea floor.",
+    "answer": "false",
+    "explain": "\"The guides here are very strict about it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hannah found a fossil herself at Joggins.",
+    "answer": "ng",
+    "explain": "She says the waves reveal fossils, but not that she found one."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Bluenose: The Fishing Boat on the Coin",
+  "paragraphs": [
+   "In the coastal town of Lunenburg, whose colourful old centre is now a UNESCO World Heritage site, shipbuilders launched a schooner in 1921 that would become a national legend. Her name was the Bluenose, a nickname for people from Nova Scotia.",
+   "The Bluenose was built for two reasons. First, she was a working fishing boat that sailed to the Grand Banks, where her crew caught cod. But she was also designed to race. A year earlier, an American schooner had won a new international race for working fishing boats, and Nova Scotians were determined to win the trophy back.",
+   "They did not have to wait long. Under her captain, Angus Walters, the Bluenose won the International Fishermen's Trophy in 1921 and was never beaten in that competition for the next seventeen years. What made her victories even more impressive was that she was not a pure racing yacht but a boat that spent most of the year doing hard, dirty work at sea.",
+   "Her fame grew so much that since 1937 she has appeared on the back of the Canadian ten-cent coin, so almost every Canadian carries her image in their pocket.",
+   "Sadly, the end of her story was not glorious. As steam ships replaced sailing ships, the Bluenose was sold and used to carry cargo in the Caribbean. In 1946, she hit a reef off the coast of Haiti and sank. In 1963, an almost identical copy, the Bluenose II, was launched in Lunenburg, and today she sails as an ambassador for the province."
+  ],
+  "glossary": [
+   {
+    "word": "schooner",
+    "meaning": "a sailing ship with two or more masts",
+    "es": "goleta",
+    "ca": "goleta"
+   },
+   {
+    "word": "determined",
+    "meaning": "wanting to do something very much and not giving up",
+    "es": "decididos",
+    "ca": "decidits"
+   },
+   {
+    "word": "trophy",
+    "meaning": "a prize, often a cup, for the winner",
+    "es": "trofeo",
+    "ca": "trofeu"
+   },
+   {
+    "word": "cargo",
+    "meaning": "goods carried by a ship or plane",
+    "es": "carga",
+    "ca": "càrrega"
+   },
+   {
+    "word": "reef",
+    "meaning": "a line of rocks or coral just under the sea",
+    "es": "arrecife",
+    "ca": "escull"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does \"Bluenose\" refer to?",
+    "options": [
+     "a nickname for people from Nova Scotia",
+     "the colour of the ship",
+     "the name of the captain"
+    ],
+    "explain": "It was \"a nickname for people from Nova Scotia\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Nova Scotians want a fast schooner?",
+    "options": [
+     "to win back a racing trophy from the Americans",
+     "to escape from pirates",
+     "to carry passengers to Europe"
+    ],
+    "explain": "An American schooner had won the race, and they wanted the trophy back."
+   },
+   {
+    "type": "tfng",
+    "q": "The Bluenose was a pure racing yacht that never went fishing.",
+    "answer": "false",
+    "explain": "She was a working fishing boat that also raced."
+   },
+   {
+    "type": "tfng",
+    "q": "The Bluenose stayed undefeated in the competition for seventeen years.",
+    "answer": "true",
+    "explain": "She was never beaten for the next seventeen years."
+   },
+   {
+    "type": "tfng",
+    "q": "Angus Walters was born in Lunenburg.",
+    "answer": "ng",
+    "explain": "The text doesn't say where he was born."
+   },
+   {
+    "type": "mcq",
+    "q": "What happened to the original Bluenose?",
+    "options": [
+     "She sank after hitting a reef near Haiti.",
+     "She is now in a museum in Lunenburg.",
+     "She was destroyed in a race."
+    ],
+    "explain": "In 1946, she hit a reef off Haiti and sank."
+   }
+  ]
+ }
+}
