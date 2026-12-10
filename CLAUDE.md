@@ -103,6 +103,12 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
 - Phones: swipe/pan the map or show it as a scrollable list of places
 - STAGE 1 (build next): fixed locations + light "where are they now" (e.g. Sadie in London some days, NYC others; status line like "Otto is in France investigating…"). No login needed
 - STAGE 2 (after Supabase): student passport with stamps per place played; characters travel as students progress
+- PASSPORT PROFILE PAGE (Dr. Sapna's idea, Dec 10; build after login works):
+  - Name = first name + surname initial; nationality = country picker shown as a flag (optional, can choose more than one); level; languages spoken; "Cove member since"
+  - Fun facts: favourite animal, dream job, favourite food, hobbies, place I'd love to visit. Filled in with level-based sentence starters (A2 "My favourite animal is a ___ because…", C1 "If I could live anywhere…") so it's writing practice
+  - Picture = an AVATAR they design in the Cove style (animal, colours, accessories), NOT a real photo (minors, GDPR; Spain: parental consent under 14). Real photos only later, with consent
+  - Private: only the student and Dr. Sapna see the full profile (Supabase row-level security). Any leaderboard shows only first name + avatar
+  - Avatar maker can be built before login (saved on the device first)
 
 ## NEXT STEPS (resume here)
 - Dr. Sapna to play-test both games and check the ES/CA hints in Sandcastle Rescue
