@@ -56,7 +56,10 @@
     .icon-button, .login-button { height: 44px; border: 1px solid rgba(7,83,132,.14); background: var(--white); color: var(--deep-sea); }
     .icon-button { width: 44px; border-radius: 50%; display: grid; place-items: center; }
     .icon-button svg { width: 22px; height: 22px; }
-    .login-button { border-radius: 999px; padding: 0 16px; font-weight: 900; white-space: nowrap; }
+    .login-button { border-radius: 999px; padding: 0 16px; font-weight: 900; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; line-height: 1; }
+    .profile-button { gap: 8px; min-width: 44px; position: relative; z-index: 30; cursor: pointer; }
+    .header-avatar { width: 30px; height: 30px; flex: 0 0 30px; border-radius: 50%; overflow: hidden; background: #EAF8FC; border: 2px solid var(--cove-foam); }
+    .header-avatar svg { width: 120%; height: auto; margin: -8% 0 0 -10%; display: block; }
     .passport-button { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
     .passport-button span:empty { display: none; }
     .passport-button span { min-width: 22px; height: 22px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px; background: var(--deep-sea); color: #fff; font-size: 12px; }
@@ -65,7 +68,7 @@
     .explore { margin-top: 28px; }
     .explore h2, .news h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 22px; }
     .section-sub { margin: 0 0 12px; color: var(--muted); font-weight: 700; }
-    .trips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .trips { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; }
     .trip {
       position: relative;
       display: flex; flex-direction: column; gap: 8px;
@@ -232,11 +235,43 @@
     .modal input { width: 100%; height: 48px; margin-bottom: 10px; padding: 0 14px; border: 2px solid var(--cove-foam); border-radius: 12px; outline: none; font: inherit; }
     .modal input:focus { border-color: var(--cove-blue); }
     .primary-button { width: 100%; height: 48px; border: 0; border-radius: 12px; background: var(--deep-sea); color: var(--white); font-weight: 900; }
+    .link-button {
+      display: inline-block;
+      padding: 0;
+      margin: 0;
+      border: 0;
+      border-radius: 999px;
+      background: none;
+      color: var(--deep-sea);
+      font-weight: 900;
+      text-decoration: underline;
+      cursor: pointer;
+    }
 
-    @media (max-width: 1020px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trips { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    /* Leaderboard */
+    .leaderboard-section { margin-top: 28px; }
+    .leaderboard-section h2 { margin: 0; color: var(--deep-sea); font-size: 22px; }
+    .leaderboard-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+    .leaderboard-head .link { color: var(--deep-sea); font-size: 13px; font-weight: 900; text-decoration: none; }
+    .leaderboard-board {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+      padding: 14px; border-radius: 22px; background: rgba(255,255,255,.92); box-shadow: 0 6px 18px rgba(7,83,132,.08);
+    }
+    .level-board { min-width: 0; padding: 14px; border-radius: 16px; background: #F4FBFD; border: 2px solid var(--cove-foam); }
+    .level-board-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .level-board-head b { color: var(--deep-sea); font-size: 18px; }
+    .level-board-head span { color: var(--muted); font-size: 11px; font-weight: 900; }
+    .level-score { display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 8px; }
+    .level-score .rank { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--deep-sea); color: #fff; font-weight: 900; }
+    .level-score .name { min-width: 0; color: var(--deep-sea); font-weight: 900; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .level-score .points { color: var(--deep-sea); font-size: 19px; font-weight: 900; text-align: right; }
+    .level-score.empty-score { grid-template-columns: 36px 1fr; }
+    .level-score.empty-score .name { color: var(--muted); font-size: 13px; white-space: normal; }
+
+    @media (max-width: 1020px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trips { grid-template-columns: repeat(3, minmax(0, 1fr)); } .leaderboard-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 820px) { .about { grid-template-columns: 1fr; } }
     @media (max-width: 600px) { .passport-info { grid-template-columns: 64px 1fr; } .mini-stamp svg { width: 64px; } }
-    @media (max-width: 600px) { .trips { grid-template-columns: repeat(2, minmax(0, 1fr)); } .passport-button, .login-button { padding: 0 11px; font-size: 14px; } .top-actions { gap: 6px; } }
+    @media (max-width: 600px) { .trips { grid-template-columns: repeat(2, minmax(0, 1fr)); } .leaderboard-board { grid-template-columns: 1fr; } .passport-button, .login-button { padding: 0 11px; font-size: 14px; } .top-actions { gap: 6px; } }
     @media (max-width: 820px) {
       :root { --header-height: 118px; }
       .topbar { grid-template-columns: 1fr auto; grid-template-rows: 54px 48px; }
@@ -252,6 +287,23 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
+
+    .student-avatar { position: absolute; z-index: 4; width: 5.2%; transform: translate(-50%, -50%); text-align: center; text-decoration: none; }
+    .student-avatar .face { display: block; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #EAF8FC; border: 3px solid #fff; box-shadow: 0 6px 14px rgba(7,83,132,.22); }
+    .student-avatar .face svg { width: 120%; height: auto; margin: -8% 0 0 -10%; display: block; }
+    .student-avatar .student-name { display: block; max-width: 90px; margin: 4px auto 0; padding: 2px 7px; border-radius: 999px; background: #fff; color: var(--deep-sea); font-size: 11px; font-weight: 900; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 3px 8px rgba(7,83,132,.12); }
+
+    a.city.place-link { z-index: 3; pointer-events: auto; cursor: pointer; text-decoration: none; padding: 4px 10px; border: 2px solid var(--cove-blue); background: #fff; box-shadow: 0 4px 10px rgba(7,83,132,.18); transition: transform .15s; }
+    a.city.place-link:hover, a.city.place-link:focus-visible { transform: translate(-50%, -50%) scale(1.08); }
+
+    /* The logged-in student's avatar jumps to the place they choose */
+    .student-avatar.me { z-index: 5; transition: left .8s cubic-bezier(.45,0,.55,1), top .8s cubic-bezier(.45,0,.55,1); }
+    .student-avatar.me.jumping > * { animation: hop .8s ease-in-out; }
+    @keyframes hop { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-70%) scale(1.15); } }
+    .student-avatar.me .face { border-color: #FFC83D; box-shadow: 0 0 0 3px #FFC83D, 0 6px 14px rgba(7,83,132,.3); }
+    .student-avatar.me .student-name { background: #FFC83D; color: #075384; box-shadow: 0 2px 8px rgba(7,83,132,.25); }
+
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
@@ -273,7 +325,9 @@
     <div class="top-actions">
       <button class="icon-button" id="soundButton" type="button" aria-label="Turn sound off" title="Sound on"></button>
       <a class="login-button passport-button" href="passport.html">Passport <span id="stampCount"></span></a>
-      <button class="login-button" id="loginButton" type="button">Log in</button>
+      <a class="login-button" href="leaderboard.html">Leaderboard</a>
+      <button class="login-button profile-button" id="loginButton" type="button"><span class="header-avatar" id="headerAvatar" hidden></span><span id="loginName">Log in</span></button>
+      <button class="login-button" id="logoutButton" type="button" hidden>Log out</button>
     </div>
   </header>
 
@@ -297,8 +351,8 @@
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
           <div>
             <h2>How your passport works</h2>
-            <p>Every place on the map has a listening and reading lesson: London, New York, Nova Scotia, Seoul and Singapore. To start one, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. Score <b>80% or more</b> to earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>.</p>
-            <p>Can you collect all 20 stamps? For now, your stamps are saved on this device. Soon you'll be able to log in and keep them in your own account.</p>
+            <p>Every place on the map has a listening and reading lesson: London, New York, Halifax, Seoul, Singapore, Malta and Gibraltar. To start one, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. Score <b>80% or more</b> to earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>.</p>
+            <p>Complete every available level from A2 up to your profile level at a place to earn its country flag stamp. Your passport always shows the stamps that match your level.</p>
           </div>
         </div>
       </section>
@@ -356,6 +410,15 @@
         <div class="trips" id="trips"></div>
       </section>
 
+      <section class="leaderboard-section" aria-labelledby="leaderboardTitle">
+        <div class="leaderboard-head">
+          <h2 id="leaderboardTitle">Cove leaderboard</h2>
+          <a class="link" href="leaderboard.html">See full leaderboard →</a>
+        </div>
+        <p class="section-sub">This Week · one board for each level</p>
+        <div class="leaderboard-board" id="homeLeaderboard"></div>
+      </section>
+
       <section class="news" aria-labelledby="newsTitle">
         <h2 id="newsTitle" style="margin-bottom:12px">Where is everyone today?</h2>
         <div class="places" id="places"></div>
@@ -368,16 +431,28 @@
   <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
     <div class="modal">
       <h2 id="loginTitle">Welcome to the Cove</h2>
-      <p>Student login is coming soon. Your place will be ready here.</p>
-      <input type="email" aria-label="Email address" placeholder="Email address">
-      <button class="primary-button" id="closeModal" type="button">Got it</button>
+      <p>Log in with the email and password created by Dr. Sapna.</p>
+      <form id="loginForm">
+        <input id="loginEmail" type="email" autocomplete="username" aria-label="Email address" placeholder="Email address" required>
+        <input id="loginPassword" type="password" autocomplete="current-password" aria-label="Password" placeholder="Password" required>
+        <button class="primary-button" type="submit">Log in</button>
+        <button class="link-button" id="forgotPassword" type="button" style="border:0;background:none;margin-top:10px;color:var(--deep-sea);font-weight:900;text-decoration:underline">Forgot my password</button>
+        <p id="loginMessage" style="min-height:20px;margin:10px 0 0"></p>
+      </form>
+      <label style="display:flex;align-items:center;gap:8px;margin:8px 0;color:var(--muted);font-size:14px;font-weight:800">
+        <input id="rememberMe" type="checkbox" checked> Remember me on this device
+      </label>
     </div>
   </div>
 
   <script src="shared/characters.js"></script>
-  <script src="shared/cove-kit.js"></script>
+  <script src="shared/avatar-maker.js"></script>
   <script src="shared/world-map.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+  <script src="shared/supabase-config.js"></script>
+  <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js"></script>
+  <script src="shared/cove-auth.js"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -396,8 +471,103 @@
     if (window.Cove && Cove.sound) Cove.sound.bindButton(document.getElementById("soundButton"));
 
     const modal = document.getElementById("loginModal");
-    document.getElementById("loginButton").addEventListener("click", () => modal.classList.add("open"));
-    document.getElementById("closeModal").addEventListener("click", () => modal.classList.remove("open"));
+    const loginButton = document.getElementById("loginButton");
+
+    const studentAvatarHTML = (avatar) => Cove.Auth ? Cove.Auth.avatarHTML(avatar) : "";
+    const escHTML = (value) => String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    // Logged in? Use the saved copy of the profile first, so the avatar shows at once.
+    function isLoggedIn() {
+      if (!Cove.Auth) return false;
+      return !!(Cove.Auth.state.user || (!Cove.Auth.state.ready && Cove.Auth.cachedProfile()));
+    }
+    function currentProfile() {
+      if (!Cove.Auth) return null;
+      return Cove.Auth.state.profile || (isLoggedIn() ? Cove.Auth.cachedProfile() : null);
+    }
+    function profileLevel() { return currentProfile()?.level || "C1"; }
+
+    function renderAccount() {
+      const name = document.getElementById("loginName");
+      const headerAvatar = document.getElementById("headerAvatar");
+      const logoutButton = document.getElementById("logoutButton");
+      if (isLoggedIn()) {
+        const profile = currentProfile() || {};
+        name.textContent = profile.nickname || "My profile";
+        headerAvatar.hidden = false;
+        headerAvatar.innerHTML = studentAvatarHTML(profile.avatar);
+        loginButton.title = "My profile";
+        logoutButton.hidden = false;
+      } else {
+        name.textContent = "Log in";
+        headerAvatar.hidden = true;
+        headerAvatar.innerHTML = "";
+        loginButton.title = "";
+        logoutButton.hidden = true;
+      }
+    }
+    // Where to go after logging in (only pages of this site)
+    let nextPage = null;
+    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile)\.html$/.test(value) ? value : null);
+    function openLogin(next) {
+      nextPage = safeNext(next);
+      document.getElementById("loginMessage").textContent = nextPage ? "Please log in to play." : "";
+      modal.classList.add("open");
+      setTimeout(() => document.getElementById("loginEmail").focus(), 50);
+    }
+    loginButton.onclick = () => {
+      if (isLoggedIn()) window.location.href = "profile.html";
+      else openLogin(null);
+    };
+    const startParams = new URLSearchParams(location.search);
+    if (startParams.get("login")) {
+      history.replaceState(null, "", location.pathname);
+      openLogin(startParams.get("next"));
+    }
+    // Not logged in? Clicking a game, lesson, passport or leaderboard link opens the login box first
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest("a[href]");
+      if (!link || isLoggedIn()) return;
+      const href = link.getAttribute("href");
+      if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html)/.test(href)) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      openLogin(href);
+    }, true);
+    renderAccount();
+
+    document.getElementById("loginForm").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const button = event.submitter;
+      const message = document.getElementById("loginMessage");
+      button.disabled = true;
+      message.textContent = "Logging in…";
+      try {
+        await Cove.Auth.signIn(document.getElementById("loginEmail").value, document.getElementById("loginPassword").value, document.getElementById("rememberMe").checked);
+        modal.classList.remove("open");
+        message.textContent = "";
+        document.getElementById("loginPassword").value = "";
+        if (nextPage) window.location.href = nextPage;
+      } catch (error) {
+        message.textContent = (error.message || "Login failed.") + " Please check your email and password.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    document.getElementById("forgotPassword").addEventListener("click", async () => {
+      const email = document.getElementById("loginEmail").value;
+      const message = document.getElementById("loginMessage");
+      try {
+        await Cove.Auth.resetPassword(email);
+        message.textContent = "Password reset email sent. Check your inbox.";
+      } catch (error) {
+        message.textContent = error.message || "Could not send the reset email.";
+      }
+    });
+
+    document.getElementById("logoutButton").addEventListener("click", () => Cove.Auth.signOut());
+
     modal.addEventListener("click", (event) => { if (event.target === modal) modal.classList.remove("open"); });
 
     /* ---------- World map ---------- */
@@ -440,10 +610,11 @@
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - lift;
       return `M${a.x} ${a.y} Q${mx} ${my} ${b.x} ${b.y}`;
     };
-    const addPin = (lonlat, label, dx, dy) => {
+    const addPin = (lonlat, label, dx, dy, href) => {
       const p = W.project(...lonlat);
       pins.push(`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#075384" stroke="#fff" stroke-width="2"/>`);
-      if (label) labels.push(`<span class="city" style="${pct(p.x + dx, p.y + dy)}">${label}</span>`);
+      if (label && href) labels.push(`<a class="city place-link" href="${href}" style="${pct(p.x + dx, p.y + dy)}" title="Explore ${label}: listening &amp; reading">${label} 🎧</a>`);
+      else if (label) labels.push(`<span class="city" style="${pct(p.x + dx, p.y + dy)}">${label}</span>`);
       return p;
     };
 
@@ -459,9 +630,11 @@
 
     addPin([-0.1, 51.5], sadieCity === "london" ? "" : "London", 22, -10);
     addPin([-74, 40.7], sadieCity === "nyc" ? "" : "New York", -4, 14);
-    addPin([-63.9, 44.5], "", 0, 0);
     addPin([127, 37.5], "", 0, 0);
     addPin([103.8, 1.35], "", 0, 0);
+    addPin([14.5, 35.9], "Malta", 8, 16, "lessons/index.html?place=malta");
+    addPin([-5.35, 36.14], "Gibraltar", -10, 20, "lessons/index.html?place=gibraltar");
+    addPin([-63.5752, 44.6488], "Halifax", 8, 14);
 
     document.getElementById("routes").innerHTML = routes.join("");
     document.getElementById("pins").innerHTML = pins.join("");
@@ -473,7 +646,7 @@
       return `<${tag} class="who ${p.locked ? "locked" : "open"}" style="${pct(p.badge[0], p.badge[1])}" ${link} title="${p.status}">
         <span class="face">${draw(p.char)}</span>
         <span class="name">${p.home ? p.name : `${p.name.replace("Captain ", "").replace("Inspector ", "")} · ${p.place}`}</span>
-      </${tag}>`;
+      </</tag}>`;
     }).join("");
 
     // "Where is everyone today?" cards
@@ -500,17 +673,42 @@
 
     document.getElementById("miniStamp").innerHTML = Cove.stampSVG(Cove.PLACES[0], "B1");
 
-    // Explore the world: one card per place, with this student's stamps
-    const stamps = Cove.passport.count();
-    document.getElementById("stampCount").textContent = stamps || "";
-    document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
-      const dots = Cove.LEVELS.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
-      const inner = `<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}</div>
-        <span class="go">${p.ready ? "Listen &amp; read →" : "Coming soon"}</span>`;
-      return p.ready
-        ? `<a class="trip" style="--c:${p.color}" href="lessons/index.html?place=${p.id}">${inner}</a>`
-        : `<div class="trip soon" style="--c:${p.color}">${inner}</div>`;
-    }).join("");
+    // Explore the world: one card per place, with only this student's available stamps
+    function renderTrips(targetLevel) {
+      targetLevel = targetLevel || profileLevel();
+      const available = Cove.passport.availableLevels(targetLevel);
+      document.getElementById("stampCount").textContent = Cove.passport.count(targetLevel) || "";
+      document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
+        const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
+        const flag = Cove.passport.countryComplete(p.id, targetLevel);
+        const inner = `<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
+          <span class="go">${p.ready ? "Listen &amp; read →" : "Coming soon"}</span>`;
+        return p.ready
+          ? `<a class="trip" style="--c:${p.color}" href="lessons/index.html?place=${p.id}">${inner}</a>`
+          : `<div class="trip soon" style="--c:${p.color}">${inner}</div>`;
+      }).join("");
+    }
+    renderTrips();
+
+    // A compact leaderboard preview, integrated into the game map page
+    function escLeaderboard(value) {
+      return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+    async function renderHomeLeaderboard() {
+      const boards = await Promise.all(Cove.LEVELS.map(async (level) => {
+        let entries = Cove.Auth?.supabase ? await Cove.Auth.getLeaderboard(level, "week", 3) : [];
+        if (!entries.length) {
+          const local = Cove.Leaderboard.get(level);
+          if (local.week > 0) entries.push({ nickname: local.nickname, points: local.week });
+        }
+        const content = entries.length
+          ? entries.map((entry, i) => `<div class="level-score"><span class="rank">${i + 1}</span><span class="name">${escLeaderboard(entry.nickname)}</span><span class="points">${entry.points}</span></div>`).join("")
+          : `<div class="level-score empty-score"><span class="rank">–</span><span class="name">Play a solo round to start</span></div>`;
+        return `<article class="level-board"><div class="level-board-head"><b>${level}</b><span>This Week</span></div>${content}</article>`;
+      }));
+      document.getElementById("homeLeaderboard").innerHTML = boards.join("");
+    }
+    renderHomeLeaderboard();
 
     // On small screens, start the map centred on the Cove and London
     const scroller = document.getElementById("mapScroll");
@@ -518,6 +716,63 @@
       const mapWidth = document.getElementById("map").offsetWidth;
       if (mapWidth > scroller.clientWidth) scroller.scrollLeft = mapWidth * 0.37 - scroller.clientWidth / 2;
     });
+
+    // Students on the map, around the Cove: you first, then others active in the last month
+    async function renderActiveStudents() {
+      document.querySelectorAll("#people .student-avatar").forEach((el) => el.remove());
+      if (!isLoggedIn()) return;
+      await Cove.Auth.avatarReady();
+      let data = [];
+      if (Cove.Auth.state.user) {
+        const since = new Date(); since.setDate(since.getDate() - 61); // about 2 months
+        const result = await Cove.Auth.supabase
+          .from("public_profiles")
+          .select("id,nickname,avatar,last_active_at")
+          .gte("last_active_at", since.toISOString())
+          .order("last_active_at", { ascending: false })
+          .limit(20);
+        if (!result.error && result.data) data = result.data;
+      }
+      const me = currentProfile();
+      const myId = Cove.Auth.state.user?.id;
+      if (me) data = [{ ...me, id: myId, me: true }, ...data.filter((student) => student.id !== myId)].slice(0, 20);
+      document.querySelectorAll("#people .student-avatar").forEach((el) => el.remove());
+      if (!data.length) return;
+
+      const offsets = [[-62,-44],[62,-44],[-86,16],[86,16],[-45,70],[45,70],[-120,-18],[120,-18],[-135,52],[135,52],[-20,-92],[20,-92],[-170,-50],[170,-50],[-175,20],[175,20],[-95,108],[95,108],[-60,-130],[60,-130]];
+      document.getElementById("people").insertAdjacentHTML("beforeend", data.map((student, i) => {
+        const [dx, dy] = offsets[i];
+        const name = escHTML(student.nickname || "Explorer");
+        const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>';
+        return student.me
+          ? '<a class="student-avatar me" href="profile.html" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' (that\'s you!) · Tap to edit your profile" aria-label="Edit my profile">' + inner + '</a>'
+          : '<span class="student-avatar" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' · played in the last 2 months">' + inner + '</span>';
+      }).join(""));
+    }
+
+    // Whenever the login changes (page load, log in, log out), update everything
+    function refreshForStudent() {
+      renderAccount();
+      renderTrips();
+      renderHomeLeaderboard();
+      renderActiveStudents();
+    }
+    window.addEventListener("cove-auth", refreshForStudent);
+
+    document.getElementById("people").addEventListener("click", (event) => {
+      const target = event.target.closest("a.who.open, a.city.place-link");
+      const me = document.querySelector("#people .student-avatar.me");
+      if (!target || !me || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      event.preventDefault();
+      me.style.left = target.style.left;
+      me.style.top = target.style.top;
+      me.classList.add("jumping");
+      if (Cove.sound) Cove.sound.play("tap");
+      setTimeout(() => { window.location.href = target.href; }, 850);
+    });
+    renderActiveStudents();
+
   </script>
 </body>
 </html>

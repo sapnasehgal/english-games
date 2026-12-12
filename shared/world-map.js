@@ -85,7 +85,7 @@
         nyc: { place: "New York", country: "USA", tz: "America/New_York", pin: [-74, 40.7], badge: [250, 78],
           status: ["Sadie has landed in New York. She's eating a bagel in Central Park!", "Sadie is flying past the Statue of Liberty.", "Sadie is taking a yellow taxi to Times Square."] },
       } },
-    { id: "otto", name: "Inspector Otto", char: "otto", place: "Nova Scotia", country: "Canada", tz: "America/Halifax", pin: [-63.9, 44.5], badge: [372, 98], game: "The Lighthouse Mystery", href: "games/lighthouse-mystery/index.html",
+    { id: "otto", name: "Inspector Otto", char: "otto", place: "Halifax", country: "Nova Scotia, Canada", tz: "America/Halifax", pin: [-63.5752, 44.6488], badge: [372, 98], game: "The Lighthouse Mystery", href: "games/lighthouse-mystery/index.html",
       status: ["Otto is at the lighthouse in Peggy's Cove, Nova Scotia, searching for clues.", "Otto found a strange footprint near the lighthouse. Who left it?", "Otto is interviewing the lighthouse keeper over a cup of hot chocolate."] },
     { id: "samantha", name: "Samantha", char: "samantha", place: "Seoul", country: "South Korea", tz: "Asia/Seoul", pin: [127, 37.5], badge: [884, 86], game: "Cove Sound Stage", href: "games/sound-stage/index.html",
       status: ["Samantha is rehearsing for her big concert in Seoul.", "Samantha is learning a new dance in Seoul.", "Samantha is writing a new song about the sea."] },

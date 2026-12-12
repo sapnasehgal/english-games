@@ -108,7 +108,9 @@
    * Anti-grinding: after 3 rounds of a game in one day, round points count half
    */
   const PROGRESS_KEY = "cove-progress";
-  const today = () => new Date().toISOString().slice(0, 10);
+  const localDate = (d = new Date()) => (d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"))(d);
+  Cove.localDate = localDate;
+  const today = () => localDate();
   const readProgress = () => { try { return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {}; } catch (e) { return {}; } };
 
   class Score {
@@ -166,6 +168,11 @@
         let sum = rows.reduce((n, r) => n + r[1], 0);
         let halved = false;
         if (roundsToday > 3) { sum = Math.round(sum / 2); halved = true; }
+        Cove.Leaderboard.record(this.level, sum);
+        if (Cove.Auth && Cove.Auth.state.user) {
+          Cove.Auth.saveLeaderboard(this.level, sum).catch(() => {});
+          Cove.Auth.saveGameProgress(this.game, this.level, sum).catch(() => {});
+        }
         lv.best = Math.max(lv.best, sum);
         lv.total += sum;
         p.lastPlay = today();
@@ -184,6 +191,46 @@
     const half = b.halved ? '<div><span>Extra rounds today count half</span><b>½</b></div>' : "";
     return `<div class="breakdown">${rows}${half}<div class="total"><span>Total</span><b>${b.total}</b></div></div>`;
   };
+
+  /* ---------------- Local leaderboard ----------------
+   * Saved in this browser until Supabase login is added.
+   * This is a private, device-only leaderboard: it shows one nickname and
+   * never asks for email or full name.
+   */
+  const LEADERBOARD_KEY = "cove-leaderboard";
+  const weekStart = () => {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+    return localDate(d);
+  };
+  const readLeaderboard = () => { try { return JSON.parse(localStorage.getItem(LEADERBOARD_KEY)) || {}; } catch (e) { return {}; } };
+
+  const Leaderboard = {
+    getNickname() { return localStorage.getItem("cove-nickname") || "Explorer"; },
+    setNickname(name) {
+      const clean = String(name || "").trim().replace(/\s+/g, " ");
+      if (clean) localStorage.setItem("cove-nickname", clean.slice(0, 16));
+      return this.getNickname();
+    },
+    record(level, points) {
+      if (!points || points <= 0) return;
+      const board = readLeaderboard();
+      board[level] = board[level] || { allTime: 0, weekKey: weekStart(), week: 0 };
+      const row = board[level];
+      if (row.weekKey !== weekStart()) { row.weekKey = weekStart(); row.week = 0; }
+      row.allTime += points;
+      row.week += points;
+      localStorage.setItem(LEADERBOARD_KEY, JSON.stringify(board));
+    },
+    get(level) {
+      const board = readLeaderboard();
+      const row = board[level] || { allTime: 0, weekKey: weekStart(), week: 0 };
+      const weekly = row.weekKey === weekStart() ? row.week : 0;
+      return { nickname: this.getNickname(), allTime: row.allTime || 0, week: weekly };
+    }
+  };
+  Cove.Leaderboard = Leaderboard;
 
   /* ---------------- Little helpers ---------------- */
   Cove.popPoints = function (element, text, bonus = false) {

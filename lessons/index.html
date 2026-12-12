@@ -106,6 +106,7 @@
   </a>
   <div class="cove-actions">
     <a class="btn ghost" href="../passport.html">Passport</a>
+    <a class="btn ghost" href="../leaderboard.html">Leaderboard</a>
     <button class="btn ghost icon-btn" id="sound" type="button"></button>
     <a class="btn" href="../index.html">Map</a>
   </div>
@@ -178,6 +179,9 @@
 <script src="../shared/cove-kit.js"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="../shared/passport.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="../shared/supabase-config.js"></script>
+<script src="../shared/cove-auth.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -192,6 +196,7 @@ const STOP_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="tru
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 let lesson = null, speed = 1, playing = null, listenScore = null, readScore = null, plays = 0;
+let targetLevel = "C1";
 
 /* ---------- Loading ---------- */
 async function load() {
@@ -199,7 +204,14 @@ async function load() {
   setPlaying(null);
   document.title = `Explore ${place.name} · The Teaching Cove`;
   $('headTitle').innerHTML = `Explore ${esc(place.name)}<small>Listening &amp; reading</small>`;
-  $('levels').innerHTML = Cove.LEVELS.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
+  targetLevel = "C1"; // not logged in: every level is open
+  if (Cove.Auth?.supabase) {
+    await Cove.Auth.refresh();
+    if (Cove.Auth.state.profile?.level) targetLevel = Cove.Auth.state.profile.level;
+  }
+  const availableLevels = Cove.passport.availableLevels(targetLevel);
+  if (!availableLevels.includes(level)) level = targetLevel;
+  $('levels').innerHTML = availableLevels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
     history.replaceState(null, '', `?place=${placeId}&level=${level}`);
@@ -408,14 +420,17 @@ function showResult() {
   const right = listenScore.right + readScore.right;
   const total = listenScore.total + readScore.total;
   const pct = Math.round(right / total * 100);
-  const earned = Cove.passport.stamp(place.id, level, pct);
+  const earned = Cove.passport.stamp(place.id, level, pct, targetLevel);
   const saved = Cove.passport.get(place.id, level);
+  const complete = earned ? Cove.passport.countryComplete(place.id, targetLevel) : null;
+  if (earned && Cove.Auth && Cove.Auth.state.user) Cove.Auth.saveStamp(place.id, level, pct).catch(() => {});
   const box = $('resultPart');
   setSteps(earned ? 4 : 3);
   if (earned) {
     Cove.sound.play('win');
     box.innerHTML = `<div class="big-stamp land">${Cove.stampSVG(place, level, saved.date)}</div>
       <h2>You earned the ${esc(place.name)} ${level} stamp!</h2>
+      ${complete ? `<div class="big-stamp land" style="width:150px">${Cove.flagStampSVG(place, complete.date)}</div><h2>You earned the ${esc(place.flag)} ${esc(place.country)} flag stamp!</h2>` : ''}
       <div class="score">${right} / ${total}</div>
       <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total} · ${pct}%</p>
       <p class="note">Your stamp is saved in your passport on this device.</p>

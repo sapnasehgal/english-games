@@ -1,0 +1,365 @@
+(function (global) {
+  "use strict";
+  const Cove = (global.Cove = global.Cove || {});
+  const clientConfig = global.COVE_SUPABASE;
+
+  let supabase = null;
+  const REMEMBER_KEY = "cove-remember-me";
+
+  function isRemembered() { return localStorage.getItem(REMEMBER_KEY) !== "false"; }
+
+  const sessionStorageAdapter = {
+    getItem(key) { return isRemembered() ? localStorage.getItem(key) : sessionStorage.getItem(key); },
+    setItem(key, value) { if (isRemembered()) localStorage.setItem(key, value); else sessionStorage.setItem(key, value); },
+    removeItem(key) { localStorage.removeItem(key); sessionStorage.removeItem(key); }
+  };
+
+  if (global.supabase && clientConfig) {
+    supabase = global.supabase.createClient(clientConfig.url, clientConfig.publishableKey, {
+      auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storage: sessionStorageAdapter }
+    });
+  }
+
+  const state = { user: null, profile: null, ready: false };
+
+  // Where the site's root folder is (works from games/x/, lessons/ and the root)
+  const ROOT = (function () {
+    const script = global.document && global.document.currentScript;
+    try { return script ? new URL("../", script.src).href : ""; } catch (e) { return ""; }
+  })();
+
+  // A tiny copy of the profile (nickname, avatar, level) so pages can show the
+  // student straight away, before Supabase answers. Cleared on log out.
+  const CACHE_KEY = "cove-profile-cache";
+  function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
+  function writeCache(profile) {
+    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level }));
+    else localStorage.removeItem(CACHE_KEY);
+  }
+
+  // Tell the page that the login state changed: window.addEventListener("cove-auth", ...)
+  function announce() {
+    state.ready = true;
+    if (global.dispatchEvent && global.CustomEvent) global.dispatchEvent(new CustomEvent("cove-auth", { detail: state }));
+  }
+
+  async function withTimeout(promise, ms = 12000) {
+    let timer;
+    return Promise.race([
+      promise,
+      new Promise((_, reject) => { timer = setTimeout(() => reject(new Error("The login request timed out. Please try again.")), ms); })
+    ]).finally(() => clearTimeout(timer));
+  }
+
+  // Load the logged-in student and their profile. Only ONE check runs at a time:
+  // every caller shares it, so checks never block each other.
+  let refreshing = null;
+  function refresh() {
+    if (!supabase) { announce(); return Promise.resolve(state); }
+    if (!refreshing) refreshing = doRefresh().finally(() => { refreshing = null; });
+    return refreshing;
+  }
+
+  async function doRefresh() {
+    let session = null;
+    try {
+      const result = await withTimeout(supabase.auth.getSession(), 10000);
+      session = result.data && result.data.session;
+      state.checked = true;
+    } catch (error) {
+      // A slow network is not the same as being logged out: keep what we had.
+      announce();
+      return state;
+    }
+    const user = session ? session.user : null;
+    state.user = user;
+    if (!user) {
+      state.profile = null;
+      writeCache(null);
+      announce();
+      return state;
+    }
+    try {
+      const result = await withTimeout(supabase.from("profiles").select("*").eq("id", user.id).maybeSingle(), 10000);
+      if (!result.error) { state.profile = result.data || null; writeCache(state.profile); }
+    } catch (error) { /* keep the cached profile */ }
+    try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
+    announce();
+    if (state.profile) {
+      supabase.from("profiles").update({ last_active_at: new Date().toISOString() }).eq("id", user.id).then(() => {}, () => {});
+    }
+    return state;
+  }
+
+  async function signIn(email, password, remember = true) {
+    localStorage.setItem(REMEMBER_KEY, remember ? "true" : "false");
+    if (!supabase) throw new Error("Supabase is not loaded.");
+    const { data, error } = await withTimeout(supabase.auth.signInWithPassword({ email: email.trim(), password }), 12000);
+    if (error) throw error;
+    state.user = data.user;
+    await refresh();
+    return data;
+  }
+
+  async function signOut() {
+    state.user = null;
+    state.profile = null;
+    writeCache(null);
+    localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
+    if (supabase) { try { await supabase.auth.signOut(); } catch (e) { /* still logged out on this device */ } }
+    announce();
+  }
+
+  // The student's avatar as a picture (custom animal or a Cove character)
+  function loadScript(src) {
+    return new Promise((resolve) => {
+      const tag = document.createElement("script");
+      tag.src = src; tag.onload = resolve; tag.onerror = resolve;
+      document.head.appendChild(tag);
+    });
+  }
+  async function avatarReady() {
+    if (!Cove.AvatarMaker) await loadScript(ROOT + "shared/avatar-maker.js");
+    if (!Cove.chars) await loadScript(ROOT + "shared/characters.js");
+  }
+  const DEFAULT_FACE = '<svg viewBox="0 0 200 180"><circle cx="100" cy="90" r="70" fill="#A8E3F2"/><circle cx="100" cy="82" r="44" fill="#FFFDF8"/><circle cx="82" cy="78" r="6" fill="#075384"/><circle cx="118" cy="78" r="6" fill="#075384"/><path d="M82 100q18 14 36 0" fill="none" stroke="#075384" stroke-width="5"/></svg>';
+  function avatarHTML(avatar) {
+    if (avatar && avatar.custom && Cove.AvatarMaker) return Cove.AvatarMaker.draw(avatar.custom);
+    if (avatar && avatar.character && Cove.chars && Cove.chars[avatar.character]) return Cove.chars[avatar.character]();
+    return DEFAULT_FACE;
+  }
+
+  // Avatar (opens My Profile) + Log out, added to the header of every page.
+  // The map page (index.html) has its own buttons, and the profile page has its own Log out.
+  function mountHeader() {
+    const actions = document.querySelector(".cove-header .cove-actions");
+    if (!actions || document.getElementById("loginButton") || document.getElementById("coveAccount")) return;
+    if (!document.getElementById("coveAccountStyle")) {
+      const css = document.createElement("style");
+      css.id = "coveAccountStyle";
+      css.textContent = ".cove-account{display:flex;align-items:center;gap:8px}.cove-account .me{display:inline-flex;align-items:center;gap:8px;text-decoration:none}" +
+        ".cove-account .me-face{width:34px;height:34px;flex:0 0 34px;border-radius:50%;overflow:hidden;background:#EAF8FC;border:2px solid var(--cove-foam,#A8E3F2)}" +
+        ".cove-account .me-face svg{width:120%;height:auto;margin:-8% 0 0 -10%;display:block}" +
+        "@media(max-width:600px){.cove-account .me-name,.cove-account .out-word{display:none}}";
+      document.head.appendChild(css);
+    }
+    const box = document.createElement("div");
+    box.className = "cove-account";
+    box.id = "coveAccount";
+    actions.insertBefore(box, actions.firstChild);
+    const onProfilePage = !!document.getElementById("profileView");
+    function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+    async function draw() {
+      const profile = state.profile || (state.user ? readCache() : null);
+      if (state.user || (!state.ready && readCache())) {
+        const shown = profile || readCache() || {};
+        await avatarReady();
+        box.innerHTML = '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
+          '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span></a>' +
+          (onProfilePage ? "" : '<button class="btn ghost" type="button" data-logout><span class="out-word">Log out</span><span aria-hidden="true" class="out-icon"> ⎋</span></button>');
+        const out = box.querySelector("[data-logout]");
+        if (out) out.onclick = async () => { out.disabled = true; await signOut(); };
+      } else if (state.ready && !onProfilePage) {
+        box.innerHTML = '<a class="btn ghost" href="' + ROOT + 'profile.html">Log in</a>';
+      } else {
+        box.innerHTML = "";
+      }
+    }
+    global.addEventListener("cove-auth", draw);
+    draw();
+  }
+
+  async function saveProfile(profile) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const row = {
+      id: state.user.id,
+      first_name: profile.first_name || null,
+      surname_initial: profile.surname_initial || null,
+      nickname: profile.nickname,
+      level: profile.level,
+      nationality: profile.nationality || [],
+      languages: profile.languages || [],
+      favourite_animal: profile.favourite_animal || null,
+      dream_job: profile.dream_job || null,
+      favourite_food: profile.favourite_food || null,
+      hobbies: profile.hobbies || null,
+      dream_place: profile.dream_place || null,
+      avatar: profile.avatar || {},
+      last_active_at: new Date().toISOString(),
+      updated_at: new Date().toISOString()
+    };
+    const { data, error } = await supabase.from("profiles").upsert(row).select().single();
+    if (error) throw error;
+    state.profile = data;
+    writeCache(data);
+    announce();
+    return data;
+  }
+
+  async function saveStamp(placeId, level, pct) {
+    if (!supabase || !state.user || pct < 80) return false;
+    const row = { user_id: state.user.id, place_id: placeId, level, pct, earned_on: Cove.localDate() };
+    const { error } = await supabase.from("passport_stamps").upsert(row, { onConflict: "user_id,place_id,level" });
+    if (error) throw error;
+    return true;
+  }
+
+  async function saveGameProgress(gameId, level, score) {
+    if (!supabase || !state.user) return;
+    const { data: old } = await supabase
+      .from("game_progress")
+      .select("*")
+      .eq("user_id", state.user.id)
+      .eq("game_id", gameId)
+      .eq("level", level)
+      .maybeSingle();
+    const today = Cove.localDate();
+    const sameDay = old && old.rounds_today_date === today;
+    const row = {
+      user_id: state.user.id,
+      game_id: gameId,
+      level,
+      best_score: Math.max(old ? old.best_score : 0, score),
+      total_score: (old ? old.total_score : 0) + score,
+      rounds: (old ? old.rounds : 0) + 1,
+      rounds_today: sameDay ? (old.rounds_today + 1) : 1,
+      rounds_today_date: today,
+      last_played_at: new Date().toISOString(),
+      updated_at: new Date().toISOString()
+    };
+    await supabase.from("game_progress").upsert(row, { onConflict: "user_id,game_id,level" });
+  }
+
+  async function saveLeaderboard(level, points) {
+    if (!supabase || !state.user || !points) return;
+    const d = new Date(); d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+    const week = Cove.localDate(d);
+    const { data: old } = await supabase
+      .from("leaderboard_scores")
+      .select("*")
+      .eq("user_id", state.user.id)
+      .eq("level", level)
+      .maybeSingle();
+    const sameWeek = old && old.week_start === week;
+    const row = {
+      user_id: state.user.id,
+      level,
+      week_start: week,
+      weekly_points: (sameWeek ? old.weekly_points : 0) + points,
+      all_time_points: (old ? old.all_time_points : 0) + points,
+      updated_at: new Date().toISOString()
+    };
+    await supabase.from("leaderboard_scores").upsert(row, { onConflict: "user_id,level" });
+  }
+
+  async function getLeaderboard(level, period = "week", limit = 20) {
+    if (!supabase || !state.user) return []; // leaderboards are for logged-in students only
+    let query = supabase.from("leaderboard_scores").select("user_id,weekly_points,all_time_points,week_start").eq("level", level);
+    if (period === "week") {
+      const d = new Date(); d.setHours(0, 0, 0, 0);
+      d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+      query = query.eq("week_start", Cove.localDate(d));
+    }
+    query = query.order(period === "week" ? "weekly_points" : "all_time_points", { ascending: false }).limit(limit);
+    const { data: scores, error } = await query;
+    if (error || !scores?.length) return [];
+    const ids = scores.map((row) => row.user_id);
+    const { data: profiles } = await supabase.from("public_profiles").select("id,nickname,avatar").in("id", ids);
+    const publicById = new Map((profiles || []).map((profile) => [profile.id, profile]));
+    return scores.map((row) => {
+      const profile = publicById.get(row.user_id);
+      return { userId: row.user_id, nickname: profile?.nickname || "Explorer", avatar: profile?.avatar || {}, points: period === "week" ? (row.weekly_points || 0) : (row.all_time_points || 0) };
+    }).filter((row) => row.points > 0);
+  }
+
+  async function loadPassportStamps() {
+    if (!supabase || !state.user) return;
+    const { data, error } = await supabase
+      .from("passport_stamps")
+      .select("place_id,level,pct,earned_on")
+      .eq("user_id", state.user.id);
+    if (error || !data) return;
+    let passport = {};
+    data.forEach((stamp) => {
+      passport[stamp.place_id] = passport[stamp.place_id] || {};
+      passport[stamp.place_id][stamp.level] = {
+        pct: stamp.pct || 0,
+        date: stamp.earned_on
+      };
+    });
+    localStorage.setItem("cove-passport", JSON.stringify(passport));
+  }
+
+  async function resetPassword(email) {
+    if (!supabase) throw new Error("Supabase is not loaded.");
+    const clean = email.trim();
+    if (!clean) throw new Error("Enter your email address first.");
+    const path = global.location.pathname.replace(/[^/]*$/, "profile.html");
+    const redirectTo = global.location.origin + path;
+    const { error } = await supabase.auth.resetPasswordForEmail(clean, { redirectTo });
+    if (error) throw error;
+    return true;
+  }
+
+  Cove.Auth = {
+    supabase,
+    state,
+    refresh,
+    signIn,
+    signOut,
+    saveProfile,
+    saveStamp,
+    loadPassportStamps,
+    saveGameProgress,
+    saveLeaderboard,
+    getLeaderboard,
+    resetPassword,
+    avatarHTML,
+    avatarReady,
+    cachedProfile: readCache,
+    root: ROOT
+  };
+
+  // ---------- Login required ----------
+  // The map (index.html) and the profile page are open to everyone; games, lessons,
+  // the passport and the leaderboard need a student login (accounts made by Dr. Sapna).
+  const path = global.location ? global.location.pathname : "";
+  const pageIsOpen = !/\/(games|lessons)\//.test(path) && /(\/|\/index\.html|\/profile\.html)$/.test(path);
+  const needsLogin = global.document && !pageIsOpen;
+  Cove.Auth.needsLogin = !!needsLogin;
+  function goToLogin() {
+    const here = global.location.pathname + global.location.search;
+    const next = here.startsWith(new URL(ROOT).pathname) ? here.slice(new URL(ROOT).pathname.length) : "";
+    global.location.replace(ROOT + "index.html?login=1" + (next ? "&next=" + encodeURIComponent(next) : ""));
+  }
+  if (needsLogin) {
+    // Hide the page until we know who is playing (only when no one was logged in last time)
+    if (!readCache()) {
+      const hide = document.createElement("style");
+      hide.id = "coveGate";
+      hide.textContent = "main,.cove-stage{visibility:hidden}";
+      document.head.appendChild(hide);
+    }
+    global.addEventListener("cove-auth", () => {
+      if (state.user) { const hide = document.getElementById("coveGate"); if (hide) hide.remove(); }
+      else if (state.checked || !supabase) goToLogin();
+    });
+  }
+
+  if (supabase) {
+    // Never call Supabase from inside this callback (it can freeze the login).
+    // Just note the event and check again a moment later.
+    supabase.auth.onAuthStateChange((event) => {
+      if (event === "SIGNED_IN" || event === "SIGNED_OUT" || event === "USER_UPDATED") setTimeout(refresh, 0);
+    });
+    refresh();
+  } else {
+    setTimeout(announce, 0);
+  }
+
+  if (global.document) {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountHeader);
+    else mountHeader();
+  }
+})(typeof window !== "undefined" ? window : globalThis);

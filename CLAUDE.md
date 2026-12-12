@@ -120,7 +120,7 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
   - Question types: mcq (first option is correct, shuffled on screen), tf, tfng (B2/C1)
   - 80% = stamp (`shared/passport.js`, saved in localStorage until Supabase). Passport page: `passport.html`
   - Voices: browser speech (`shared/cove-speech.js`), British (en-GB) and American (en-US) ONLY. Dr. Sapna rejected the Australian browser voice (Dec 10: "awful"), so no en-AU anywhere. She will replace voices with her own recordings over time. Each listening has "gender": "female"/"male" (matched by voice name, see cove-speech.js); Emma (A2) must be a woman's voice
-  - DONE Dec 10: all 5 places x 4 levels (20 lessons, 20 stamps). Speakers (our names only, never device voice names):
+  - DONE Dec 10: all 7 places x 4 levels (28 lessons, 28 level stamps). Completing all levels at one place earns one country flag stamp (35 stamps total). Speakers (our names only, never device voice names):
     London: Emma (A2 GB f), Monument audio guide (B1 GB m), Jess (B2 US f), Dan (C1 US m)
     New York: Maria ferry guide (A2 US f), Ellis Island audio guide (B1 US m), Hannah British podcaster (B2 GB f), Tom British journalist (C1 GB m)
     Nova Scotia: Claire Peggy's Cove guide (A2 US f), Pier 21 audio guide (B1 US m), Hannah (B2 GB f), Dan (C1 US m)
@@ -128,5 +128,13 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
     Singapore: Mei food-tour guide (A2 GB f), Botanic Gardens audio guide (B1 GB m), Jess (B2 US f), Dan (C1 US m)
     Reading spelling: London + Singapore British, New York + Seoul American, Nova Scotia Canadian (voice en-US; no Canadian browser voice) FUTURE places she suggested: Malta, Gibraltar (or other English-speaking places); set `ready: true` in Cove.PLACES when added
   - All texts are original; facts must be checked by Dr. Sapna before students use them
-- All 6 games + all 20 Explore lessons built (Dec 10). Dr. Sapna should review the new mystery cases, song lyrics and lesson facts. Later: better singing/voices (recordings), Malta/Gibraltar lessons, Supabase login
-- Dr. Sapna still needs to create the Supabase account (walk her through it); then login, leaderboards, online multiplayer
+- All 6 games + all 28 Explore lessons built (Dec 10). Dr. Sapna should review the new mystery cases, song lyrics and lesson facts. Later: better singing/voices (recordings), Malta/Gibraltar lessons, Supabase login
+- Dec 10-12 (built partly in another AI chat, reviewed by Claude Dec 12): Supabase project EXISTS (`shared/supabase-config.js`), sign-up disabled, email+password login only.
+  `shared/cove-auth.js` (login, profile, stamps, progress, leaderboard), `profile.html` (profile + avatar maker `shared/avatar-maker.js`), `leaderboard.html`, Malta + Gibraltar lessons (7 places, 28 lessons).
+  Logged-in students see lesson levels only up to their profile level; logged-out = all levels. Dates use the student's local date (`Cove.localDate`).
+  `supabase/migrations/001_initial.sql` has been run. `002_logged_in_only_and_score_limits.sql` (leaderboards logged-in only, max +400 points per save) must be run by Dr. Sapna in the SQL Editor.
+  Google/Apple login buttons removed Dec 12 (not enabled in Supabase; Apple costs $99/yr). Google can be added back if she sets it up.
+  Dec 12 login fix: cove-auth.js runs ONE shared refresh (no Supabase calls inside onAuthStateChange: that froze login and forced double logins), caches nickname/avatar/level in localStorage (`cove-profile-cache`), and fires a `cove-auth` window event; pages re-render on it (never call refresh() from that event = loop).
+  Every page with `.cove-actions` gets avatar (→ profile.html) + Log out automatically (index.html has its own). Map shows students active in the last 2 months around the Cove (nickname labels; the logged-in student has a bright yellow label + ring; it starts at the Cove and hops to the place clicked before the page opens). Malta + Gibraltar map labels link to their lessons (no character there yet) (logged in only). Log out clears this device's passport copy.
+  Passport rule (Dr. Sapna): profile level B1 → sees A2 + B1 stamps; country flag stamp when all levels A2..profile level are done; recomputed live, so raising the level removes it until the new level is done.
+  Still to do: enforce the nickname filter in Supabase, teacher can rename students, emailed one-time code login, online multiplayer
