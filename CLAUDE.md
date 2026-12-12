@@ -44,6 +44,8 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 - Logo: `shared/brand/teaching-cove-logo.jpg` (white background); shell mark (transparent): `shared/brand/shell-mark.png`
 - Wrong answers use soft orange, never red. Feel: calm, sea-side, friendly
 - Fonts: rounded, friendly sans (e.g. Nunito) — the logo is a handwritten script, don't imitate it in UI text
+- Dec 12: titles (h1, h2, game names) use Fredoka (@fontsource-variable/fredoka@5.1.0, `--font-display` in cove-game.css); body text stays Nunito
+- Dec 12: world map water = depth gradient + turquoise coastal shallows (`data-shallows`) + static ripple filter + slow wave glints. Avatar maker: 8 animals (turtle, seal, crab, otter, fish, seagull, penguin, octopus), all use the chosen colour, same face style as the characters, accessories placed per animal
 
 ## Points & leaderboards
 - One leaderboard per level (A2, B1, B2), with tabs: This Week / All Time

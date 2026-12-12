@@ -7,6 +7,7 @@
   <title>The Teaching Cove: English Games</title>
   <link rel="stylesheet" href="shared/brand/brand.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css">
   <style>
     * { box-sizing: border-box; }
     :root { --header-height: 86px; --muted: #557784; --line: rgba(7,83,132,.10); }
@@ -99,6 +100,7 @@
     }
     .world-inner { max-width: 1240px; margin: 0 auto; }
     .world-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    h1, h2, .brand-name { font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", sans-serif; font-weight: 600; }
     .world-head h1 { margin: 0; color: var(--deep-sea); font-size: clamp(24px, 3.2vw, 36px); line-height: 1.1; }
     .world-head p { margin: 4px 0 0; color: var(--muted); font-weight: 700; }
 
@@ -124,6 +126,8 @@
     }
     .map { position: relative; width: 100%; min-width: 860px; aspect-ratio: 1000 / 440; }
     .map > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .surf { animation: surf 5s ease-in-out infinite; }
+    @keyframes surf { 50% { opacity: .25; } }
     .route { stroke-dasharray: 3 9; stroke-linecap: round; animation: travel 2.4s linear infinite; }
     @keyframes travel { to { stroke-dashoffset: -24; } }
 
@@ -361,26 +365,46 @@
         <div class="map" id="map">
           <svg viewBox="0 0 1000 440" role="img" aria-label="Map of the world showing where the Cove characters are today">
             <defs>
+              <!-- Deep water: lighter near the top, deeper blue further out -->
               <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#8FD7EC"/><stop offset="1" stop-color="#3FA9CB"/>
+                <stop offset="0" stop-color="#6CCDE6"/><stop offset=".55" stop-color="#2FA0CA"/><stop offset="1" stop-color="#17749F"/>
               </linearGradient>
-              <pattern id="waves" width="60" height="30" patternUnits="userSpaceOnUse">
-                <path d="M4 16 q6 -5 12 0 t12 0" stroke="#fff" stroke-width="1.4" fill="none" opacity=".28"/>
+              <!-- Sunlight on the water -->
+              <radialGradient id="sunlight" cx=".45" cy=".35" r=".6">
+                <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </radialGradient>
+              <!-- Soft ripples (drawn once, no animation cost) -->
+              <filter id="ripples" x="0" y="0" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency=".006 .045" numOctaves="2" seed="7"/>
+                <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.6 -.82"/>
+              </filter>
+              <!-- Little wave glints that drift slowly -->
+              <pattern id="waves" width="140" height="70" patternUnits="userSpaceOnUse">
+                <path d="M10 22 q7 -4 14 0" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".32"/>
+                <path d="M84 52 q6 -3.5 12 0" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".24"/>
+                <path d="M110 14 q5 -3 10 0" stroke="#fff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".2"/>
+                <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="140 0" dur="40s" repeatCount="indefinite"/>
               </pattern>
               <radialGradient id="coveGlow"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
             </defs>
             <rect width="1000" height="440" fill="url(#ocean)"/>
+            <rect width="1000" height="440" filter="url(#ripples)" opacity=".35"/>
+            <rect width="1000" height="440" fill="url(#sunlight)"/>
             <rect width="1000" height="440" fill="url(#waves)"/>
             <g stroke="#fff" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 6">
               <line x1="0" y1="270.8" x2="1000" y2="270.8"/>
               <line x1="0" y1="135.4" x2="1000" y2="135.4"/>
               <line x1="500" y1="0" x2="500" y2="440"/>
             </g>
-            <path data-land-shadow fill="#0B5C8C" opacity=".18" transform="translate(2 4)"/>
+            <!-- Shallow turquoise water along the coasts -->
+            <path data-shallows fill="none" stroke="#7FE0EA" stroke-width="16" stroke-linejoin="round" opacity=".35"/>
+            <path data-shallows fill="none" stroke="#B5F1F2" stroke-width="7" stroke-linejoin="round" opacity=".55"/>
+            <path data-shallows fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" opacity=".7" class="surf"/>
+            <path data-land-shadow fill="#0B5C8C" opacity=".14" transform="translate(1.5 3)"/>
             <path data-land fill="#F4E6D6" stroke="#D9B48F" stroke-width="1.4" stroke-linejoin="round"/>
-            <path data-seas fill="#6FC6E0" stroke="#D9B48F" stroke-width="1"/>
+            <path data-seas fill="#45B5D6" stroke="#D9B48F" stroke-width="1"/>
 
-            <g fill="#075384" opacity=".32" font-family="inherit" font-style="italic" font-weight="700" font-size="14" text-anchor="middle" letter-spacing="2">
+            <g fill="#fff" opacity=".55" font-family="Fredoka Variable, Fredoka, sans-serif" font-style="normal" font-weight="700" font-size="14" text-anchor="middle" letter-spacing="2">
               <text x="130" y="250">PACIFIC OCEAN</text>
               <text x="470" y="372">ATLANTIC OCEAN</text>
               <text x="690" y="320">INDIAN OCEAN</text>

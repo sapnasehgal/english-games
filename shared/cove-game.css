@@ -3,9 +3,12 @@
  * Load after brand.css. Each game adds only its own board styles.
  */
 @import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css");
 
 :root {
   --font: "Nunito Variable", "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  /* Titles: Fredoka, rounded and playful (body text stays Nunito) */
+  --font-display: "Fredoka Variable", "Fredoka", var(--font);
   --muted: #557784;
   --line: rgba(7, 83, 132, .10);
   --radius-sm: 12px;
@@ -314,3 +317,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--cove-blue); out
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Titles in the playful rounded font */
+h1, h2, .cove-brand .game-name { font-family: var(--font-display); font-weight: 600; letter-spacing: .005em; }
+.cove-brand .game-name small { font-family: var(--font); }

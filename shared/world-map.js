@@ -64,6 +64,7 @@
     const land = Object.values(LAND).map(smoothPath).join(" ");
     const seas = Object.values(SEAS).map(smoothPath).join(" ");
     svg.querySelector("[data-land-shadow]").setAttribute("d", land);
+    svg.querySelectorAll("[data-shallows]").forEach((el) => el.setAttribute("d", land));
     svg.querySelector("[data-land]").setAttribute("d", land);
     svg.querySelector("[data-seas]").setAttribute("d", seas);
   }
