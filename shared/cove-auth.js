@@ -73,6 +73,9 @@
     }
     const user = session ? session.user : null;
     state.user = user;
+    // New accounts start with the temporary password (Cove-1234): the student must
+    // choose their own before playing. Also after a "Forgot my password" email link.
+    state.mustSetPassword = !!user && (!(user.user_metadata && user.user_metadata.password_set) || sessionStorage.getItem("cove-recovery") === "1");
     if (!user) {
       state.profile = null;
       writeCache(null);
@@ -291,6 +294,18 @@
     localStorage.setItem("cove-passport", JSON.stringify(passport));
   }
 
+  // Save the student's own password (at least 8 characters, not the temporary one)
+  async function setPassword(password) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    if (String(password).length < 8) throw new Error("Your password needs at least 8 characters.");
+    if (/^cove-?1234$/i.test(password)) throw new Error("Please choose a new password, not the temporary one.");
+    const { error } = await withTimeout(supabase.auth.updateUser({ password, data: { password_set: true } }), 12000);
+    if (error) throw error;
+    sessionStorage.removeItem("cove-recovery");
+    await refresh();
+    return true;
+  }
+
   async function resetPassword(email) {
     if (!supabase) throw new Error("Supabase is not loaded.");
     const clean = email.trim();
@@ -315,6 +330,7 @@
     saveLeaderboard,
     getLeaderboard,
     resetPassword,
+    setPassword,
     avatarHTML,
     avatarReady,
     cachedProfile: readCache,
@@ -346,6 +362,15 @@
     const next = here.startsWith(new URL(ROOT).pathname) ? here.slice(new URL(ROOT).pathname.length) : "";
     global.location.replace(ROOT + "index.html?login=1" + (next ? "&next=" + encodeURIComponent(next) : ""));
   }
+  // Still on the temporary password? Go to the profile page to choose a new one.
+  if (global.document) {
+    global.addEventListener("cove-auth", () => {
+      if (state.user && state.mustSetPassword && !/\/profile\.html$/.test(global.location.pathname)) {
+        global.location.replace(ROOT + "profile.html");
+      }
+    });
+  }
+
   if (needsLogin) {
     // Hide the page until we know who is playing (only when no one was logged in last time)
     if (!readCache()) {
@@ -364,7 +389,8 @@
     // Never call Supabase from inside this callback (it can freeze the login).
     // Just note the event and check again a moment later.
     supabase.auth.onAuthStateChange((event) => {
-      if (event === "SIGNED_IN" || event === "SIGNED_OUT" || event === "USER_UPDATED") setTimeout(refresh, 0);
+      if (event === "PASSWORD_RECOVERY") sessionStorage.setItem("cove-recovery", "1");
+      if (event === "PASSWORD_RECOVERY" || event === "SIGNED_IN" || event === "SIGNED_OUT" || event === "USER_UPDATED") setTimeout(refresh, 0);
     });
     refresh();
   } else {

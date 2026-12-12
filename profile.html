@@ -15,13 +15,14 @@
 .maker{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:16px;align-items:center;padding:14px;border-radius:18px;background:var(--cove-mist)}
 .avatar-preview{aspect-ratio:200/180;border-radius:18px;overflow:hidden;background:#EAF8FC}.avatar-preview svg{width:100%;height:100%;display:block}
 .maker-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.maker-controls label{display:grid;gap:5px;color:var(--deep-sea);font-size:13px;font-weight:900}.maker-controls select,.maker-controls input[type=color]{height:44px;width:100%;border:2px solid var(--cove-foam);border-radius:12px;background:#fff;padding:4px;font:inherit}
-.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}.message{min-height:20px;color:var(--muted);font-weight:800}.hidden{display:none!important}@media(max-width:650px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.avatar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.maker{grid-template-columns:1fr}.maker-controls{grid-template-columns:1fr}.avatar-preview{max-width:260px;width:100%;margin:0 auto}}
+.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}.message{min-height:20px;color:var(--muted);font-weight:800}.hidden{display:none!important}body.must-set-password #profileView,body.must-set-password #loginView{display:none!important}body.must-set-password #passwordView{display:block!important}@media(max-width:650px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.avatar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.maker{grid-template-columns:1fr}.maker-controls{grid-template-columns:1fr}.avatar-preview{max-width:260px;width:100%;margin:0 auto}}
 </style>
 </head>
 <body>
 <header class="cove-header"><a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">My Cove Profile<small>Student account</small></span></a><div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div></header>
 <main class="cove-stage"><div class="wrap">
 <section class="card login" id="loginView"><h1>Log in</h1><p>Use the email and password created by Dr. Sapna.</p><form id="loginForm"><div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required></div><div class="field" style="margin-top:12px"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div><label style="display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--muted);font-size:14px;font-weight:800"><input id="rememberProfile" type="checkbox" checked> Remember me on this device</label><button class="link-button" id="forgotProfilePassword" type="button" style="border:0;background:none;margin-top:10px;padding:0;color:var(--deep-sea);font-weight:900;text-decoration:underline">Forgot my password</button><div class="actions"><button class="btn primary big" type="submit">Log in</button><span class="message" id="loginMessage"></span></div></form></section>
+<section class="card login hidden" id="passwordView"><h1 id="passwordTitle">Choose your own password</h1><p id="passwordIntro">Welcome to the Cove! Before you start, please choose a new password that only you know.</p><form id="passwordForm"><div class="field"><label for="newPassword">New password (at least 8 characters)</label><input id="newPassword" type="password" autocomplete="new-password" minlength="8" required></div><div class="field" style="margin-top:12px"><label for="newPassword2">Type it again</label><input id="newPassword2" type="password" autocomplete="new-password" minlength="8" required></div><label style="display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--muted);font-size:14px;font-weight:800"><input id="showPasswords" type="checkbox"> Show my password</label><div class="actions"><button class="btn primary big" type="submit">Save my password</button><button class="btn ghost big hidden" id="cancelPassword" type="button">Cancel</button><span class="message" id="passwordMessage"></span></div></form></section>
 <section class="card hidden" id="profileView"><h1>My profile</h1><p>Choose a nickname and a Cove character for your avatar.</p><form id="profileForm"><div class="form-grid">
 <div class="field"><label for="firstName">First name</label><input id="firstName" maxlength="30"></div><div class="field"><label for="surnameInitial">Surname initial</label><input id="surnameInitial" maxlength="1"></div>
 <div class="field full"><label for="nickname">Nickname</label><input id="nickname" maxlength="16" required></div>
@@ -31,7 +32,7 @@
 <div class="field"><label for="food">Favourite food</label><input id="food"></div><div class="field"><label for="dreamPlace">Place I'd love to visit</label><input id="dreamPlace"></div>
 <div class="field full"><label for="hobbies">Hobbies</label><input id="hobbies"></div>
 <div class="field full"><label>Avatar</label><div class="avatar-grid" id="avatarGrid"></div></div>
-<div class="field full"><label>Design your own Cove animal</label><div class="maker"><div class="avatar-preview" id="avatarPreview"></div><div class="maker-controls"><label>Animal<select id="makerAnimal"></select></label><label>Colour<input id="makerColor" type="color" value="#1BBBE2"></label><label>Accessory<select id="makerAccessory"><option value="">None</option><option value="goggles">Goggles</option><option value="cap">Cap</option><option value="shell">Shell</option><option value="crown">Crown</option><option value="bow">Bow</option></select></label></div></div></div></div><div class="actions"><button class="btn primary big" type="submit">Save profile</button><a class="btn ghost big" href="index.html">Back to map</a><button class="btn ghost big" id="logout" type="button">Log out</button><span class="message" id="profileMessage"></span></div></form></section>
+<div class="field full"><label>Design your own Cove animal</label><div class="maker"><div class="avatar-preview" id="avatarPreview"></div><div class="maker-controls"><label>Animal<select id="makerAnimal"></select></label><label>Colour<input id="makerColor" type="color" value="#1BBBE2"></label><label>Accessory<select id="makerAccessory"><option value="">None</option><option value="goggles">Goggles</option><option value="cap">Cap</option><option value="shell">Shell</option><option value="crown">Crown</option><option value="bow">Bow</option></select></label></div></div></div></div><div class="actions"><button class="btn primary big" type="submit">Save profile</button><a class="btn ghost big" href="index.html">Back to map</a><button class="btn ghost big" id="changePassword" type="button">Change my password</button><button class="btn ghost big" id="logout" type="button">Log out</button><span class="message" id="profileMessage"></span></div></form></section>
 </div></main><footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
@@ -55,6 +56,35 @@ async function showProfile(){if(Cove.Auth.state.user){$('loginView').classList.a
 $('profileForm').addEventListener('submit',async e=>{e.preventDefault();const r=checkNickname($('nickname').value);if(!r.ok){$('profileMessage').textContent=r.reason;return}try{await Cove.Auth.saveProfile({first_name:$('firstName').value.trim(),surname_initial:$('surnameInitial').value.trim(),nickname:$('nickname').value.trim(),level:$('level').value,nationality:splitList($('nationality').value),languages:splitList($('languages').value),favourite_animal:$('animal').value.trim(),dream_job:$('job').value.trim(),favourite_food:$('food').value.trim(),hobbies:$('hobbies').value.trim(),dream_place:$('dreamPlace').value.trim(),avatar:{character:selected,custom:selected==='custom'?custom:null}});Cove.level.set($('level').value);Cove.Leaderboard.setNickname($('nickname').value.trim());$('profileMessage').textContent='Profile saved.';Cove.sound.play('good')}catch(err){$('profileMessage').textContent=err.message||'Could not save profile.'}});
 $('logout').onclick=async()=>{await Cove.Auth.signOut();$('profileView').classList.add('hidden');$('loginView').classList.remove('hidden')};Cove.sound.bindButton($('sound'));showProfile();
 $('forgotProfilePassword').addEventListener('click',async()=>{try{await Cove.Auth.resetPassword($('email').value);$('loginMessage').textContent='Password reset email sent. Check your inbox.'}catch(err){$('loginMessage').textContent=err.message||'Could not send the reset email.'}});
+
+/* ---------- Password: must choose one on first login, can change it any time ---------- */
+function applyPasswordState(){
+  const A=Cove.Auth;
+  if(!A.state.user||!A.state.mustSetPassword)return;
+  const recovery=sessionStorage.getItem('cove-recovery')==='1';
+  $('passwordTitle').textContent=recovery?'Choose a new password':'Choose your own password';
+  $('passwordIntro').textContent=recovery?'Type a new password for your Cove account.':'Welcome to the Cove! Before you start, please choose a new password that only you know.';
+  $('cancelPassword').classList.add('hidden');
+  document.body.classList.add('must-set-password');
+  $('loginView').classList.add('hidden');$('profileView').classList.add('hidden');$('passwordView').classList.remove('hidden');
+}
+window.addEventListener('cove-auth',applyPasswordState);
+$('changePassword').onclick=()=>{$('passwordTitle').textContent='Change my password';$('passwordIntro').textContent='Choose a new password that only you know.';$('cancelPassword').classList.remove('hidden');$('profileView').classList.add('hidden');$('passwordView').classList.remove('hidden');$('newPassword').focus()};
+$('cancelPassword').onclick=()=>{$('passwordView').classList.add('hidden');$('profileView').classList.remove('hidden');$('passwordMessage').textContent=''};
+$('showPasswords').onchange=e=>{$('newPassword').type=$('newPassword2').type=e.target.checked?'text':'password'};
+$('passwordForm').addEventListener('submit',async e=>{
+  e.preventDefault();const msg=$('passwordMessage'),button=e.submitter;
+  if($('newPassword').value!==$('newPassword2').value){msg.textContent="The two passwords are different. Please try again.";Cove.sound.play('try');return}
+  button.disabled=true;msg.textContent='Saving…';
+  try{
+    await Cove.Auth.setPassword($('newPassword').value);
+    $('newPassword').value=$('newPassword2').value='';msg.textContent='';
+    document.body.classList.remove('must-set-password');
+    $('passwordView').classList.add('hidden');$('profileView').classList.remove('hidden');
+    $('profileMessage').textContent='Your new password is saved. Remember it for next time!';Cove.sound.play('good');
+  }catch(err){msg.textContent=err.message||'Could not save your password. Please try again.';Cove.sound.play('try')}
+  finally{button.disabled=false}
+});
 </script>
 </body>
 </html>
