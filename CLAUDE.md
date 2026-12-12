@@ -25,6 +25,8 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 ## Decisions (Nov 25, 2026)
 - Set of 6 games; every game has a Solo mode AND a Multiplayer mode
 - Games are public on GitHub Pages; students must log in to play
+  - Dec 12: FREE without login = the map + London & New York (Sadie's Big City Race, London/New York lessons). Everything else needs a login (accounts Dr. Sapna creates in Supabase). Set in `FREE` in shared/cove-auth.js. Later: paywall for the rest (Dr. Sapna's plan)
+  - The gate is in the browser: page files are public on GitHub, but student data is protected by Supabase row-level security
 - Login + progress + multiplayer run on Supabase (free tier)
   - Login: email + password OR emailed one-time code
   - Public sign-up OFF: only students Dr. Sapna invites can log in

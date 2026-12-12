@@ -530,6 +530,7 @@
       if (!link || isLoggedIn()) return;
       const href = link.getAttribute("href");
       if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html)/.test(href)) return;
+      if (Cove.isFreePage && Cove.isFreePage(href)) return; // London + New York are free
       event.preventDefault();
       event.stopImmediatePropagation();
       openLogin(href);

@@ -322,10 +322,23 @@
   };
 
   // ---------- Login required ----------
-  // The map (index.html) and the profile page are open to everyone; games, lessons,
-  // the passport and the leaderboard need a student login (accounts made by Dr. Sapna).
-  const path = global.location ? global.location.pathname : "";
-  const pageIsOpen = !/\/(games|lessons)\//.test(path) && /(\/|\/index\.html|\/profile\.html)$/.test(path);
+  // FREE without a login: the map, the profile page (to log in), and London + New York
+  // (Sadie's Big City Race and the London / New York lessons).
+  // Everything else needs a student login (accounts made by Dr. Sapna).
+  // To change what is free (e.g. for a paywall later), edit FREE here.
+  const FREE = { places: ["london", "newyork"], games: ["city-race"] };
+  Cove.FREE = FREE;
+  // Is this page free? Takes a full URL or a path relative to the site root
+  // (e.g. "lessons/index.html?place=london").
+  Cove.isFreePage = function (link) {
+    const url = new URL(link, ROOT || global.location.href);
+    const p = url.pathname;
+    const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
+    if (game) return FREE.games.includes(game);
+    if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
+    return /(\/|\/index\.html|\/profile\.html)$/.test(p);
+  };
+  const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;
   Cove.Auth.needsLogin = !!needsLogin;
   function goToLogin() {
