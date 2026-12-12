@@ -25,7 +25,7 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 ## Decisions (Nov 25, 2026)
 - Set of 6 games; every game has a Solo mode AND a Multiplayer mode
 - Games are public on GitHub Pages; students must log in to play
-  - Dec 12: FREE without login = the map + London & New York (Sadie's Big City Race, London/New York lessons). Everything else needs a login (accounts Dr. Sapna creates in Supabase). Set in `FREE` in shared/cove-auth.js. Later: paywall for the rest (Dr. Sapna's plan)
+  - Dec 12 (updated): FREE without login = the map + London & New York (Sadie's Big City Race, London/New York lessons), shown with a yellow "Free! Try me!" label on the map, place cards and Explore cards. Everything else needs a login (accounts Dr. Sapna creates in Supabase). Set in `FREE` in shared/cove-auth.js. Later: paywall for the rest (Dr. Sapna's plan)
   - The gate is in the browser: page files are public on GitHub, but student data is protected by Supabase row-level security
 - Login + progress + multiplayer run on Supabase (free tier)
   - Login: email + password OR emailed one-time code
@@ -142,4 +142,5 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
   Every page with `.cove-actions` gets avatar (→ profile.html) + Log out automatically (index.html has its own). Map shows students active in the last 2 months around the Cove (nickname labels; the logged-in student has a bright yellow label + ring; it starts at the Cove and hops to the place clicked before the page opens). Malta + Gibraltar map labels link to their lessons (no character there yet) (logged in only). Log out clears this device's passport copy.
   Passport rule (Dr. Sapna): profile level B1 → sees A2 + B1 stamps; country flag stamp when all levels A2..profile level are done; recomputed live, so raising the level removes it until the new level is done.
   Dec 12 passwords: Dr. Sapna creates each student in Supabase (Add user → Create new user, Auto Confirm) with temporary password Cove-1234. On first login the student must choose their own (user_metadata.password_set; all pages redirect to profile.html until done). "Change my password" on the profile page. Teacher reset: supabase/reset-student-password.sql. Email is only a username; Supabase's built-in email only reaches team members, so "Forgot my password"/invites need a free SMTP service (Resend/Brevo) later. Made-up emails (e.g. name@cove.school) are fine for minors
+  "Suggest our next destination" box (below Explore the world) links to Dr. Sapna's Google Form https://docs.google.com/forms/d/1iqiTrzlUnbb-OMTgG5TpDjCijUqOgkW7dUG3PamQeuI/viewform (created Dec 12 in her Drive; she adds questions, links responses to a Sheet, publishes; don't collect emails)
   Still to do: enforce the nickname filter in Supabase, teacher can rename students, emailed one-time code login, online multiplayer

@@ -70,6 +70,19 @@
     .explore h2, .news h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 22px; }
     .section-sub { margin: 0 0 12px; color: var(--muted); font-weight: 700; }
     .trips { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; }
+    /* "Free! Try me!" label */
+    .free-tag { display: inline-block; padding: 3px 9px; border-radius: 999px; background: #FFC83D; color: #075384; font-size: 11px; font-weight: 900; letter-spacing: .01em; white-space: nowrap; box-shadow: 0 2px 6px rgba(7,83,132,.18); }
+    .who .free-tag { position: absolute; left: 50%; top: -14px; transform: translateX(-50%) rotate(-4deg); z-index: 2; }
+    .trip .free-tag { position: absolute; top: -10px; right: 10px; transform: rotate(3deg); }
+    .place-card .free-tag { margin-left: 8px; vertical-align: middle; }
+    /* Suggest our next destination */
+    .suggest { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 28px; padding: 20px 22px; border-radius: 22px; background: linear-gradient(135deg, #FFF6DF, #FFFDF8); border: 2px dashed #D9B48F; }
+    .suggest .globe { font-size: 40px; line-height: 1; }
+    .suggest div { flex: 1 1 260px; }
+    .suggest h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 22px; }
+    .suggest p { margin: 0; color: var(--muted); }
+    .suggest a.go { display: inline-flex; align-items: center; height: 46px; padding: 0 20px; border-radius: 999px; background: var(--deep-sea); color: #fff; font-weight: 900; text-decoration: none; }
+    .suggest a.go:hover { background: #0B6FA8; }
     .trip {
       position: relative;
       display: flex; flex-direction: column; gap: 8px;
@@ -349,6 +362,7 @@
           <h2>Welcome to The Teaching Cove</h2>
           <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, and <b>Finn</b> the crab.</p>
           <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
+          <p class="free-note"><span class="free-tag">Free! Try me!</span> Places with this label can be played without logging in. To play all the other games and lessons, you need a login from Dr. Sapna.</p>
           <p class="small">Our map is a simple drawing of the world, so it isn't 100% accurate. Some places are moved a little so everyone fits.</p>
         </div>
         <div class="about-card passport-info">
@@ -432,6 +446,15 @@
         <h2 id="exploreTitle">Explore the world</h2>
         <p class="section-sub">Listen and read about each place. Score 80% to earn a passport stamp for your level.</p>
         <div class="trips" id="trips"></div>
+
+        <aside class="suggest" aria-labelledby="suggestTitle">
+          <span class="globe" aria-hidden="true">🧭</span>
+          <div>
+            <h2 id="suggestTitle">Suggest our next destination</h2>
+            <p>Where should the Cove friends go next? Tell us a place you'd love to learn about, and it could be our next lesson!</p>
+          </div>
+          <a class="go" href="https://docs.google.com/forms/d/1iqiTrzlUnbb-OMTgG5TpDjCijUqOgkW7dUG3PamQeuI/viewform" target="_blank" rel="noopener">Suggest a place ↗</a>
+        </aside>
       </section>
 
       <section class="leaderboard-section" aria-labelledby="leaderboardTitle">
@@ -455,7 +478,7 @@
   <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
     <div class="modal">
       <h2 id="loginTitle">Welcome to the Cove</h2>
-      <p>Log in with the email and password created by Dr. Sapna.</p>
+      <p>Log in with the email and password created by Dr. Sapna. Places marked <span class="free-tag">Free! Try me!</span> can be played without a login.</p>
       <form id="loginForm">
         <input id="loginEmail" type="email" autocomplete="username" aria-label="Email address" placeholder="Email address" required>
         <input id="loginPassword" type="password" autocomplete="current-password" aria-label="Password" placeholder="Password" required>
@@ -664,12 +687,17 @@
     document.getElementById("routes").innerHTML = routes.join("");
     document.getElementById("pins").innerHTML = pins.join("");
 
+    // Free to play without a login? (London + New York, set in shared/cove-auth.js)
+    const isFree = (href) => !!(href && Cove.isFreePage && Cove.isFreePage(href));
+    const FREE_TAG = '<span class="free-tag">Free! Try me!</span>';
+
     // Characters on the map
     document.getElementById("people").innerHTML = labels.join("") + today.map((p) => {
       const tag = p.locked ? "div" : "a";
       const link = p.locked ? `aria-label="${p.name} in ${p.place}: ${p.game}, coming soon"` : `href="${p.href}" aria-label="Play ${p.game} with ${p.name}"`;
       return `<${tag} class="who ${p.locked ? "locked" : "open"}" style="${pct(p.badge[0], p.badge[1])}" ${link} title="${p.status}">
         <span class="face">${draw(p.char)}</span>
+        ${!p.locked && isFree(p.href) ? FREE_TAG : ""}
         <span class="name">${p.home ? p.name : `${p.name.replace("Captain ", "").replace("Inspector ", "")} · ${p.place}`}</span>
       </</tag}>`;
     }).join("");
@@ -689,7 +717,7 @@
           : `<a class="play" href="${p.href}">Play ${p.game}</a>`;
         return `<article class="place-card">
           <div class="avatar">${draw(p.char)}</div>
-          <div><h3>${p.name}</h3><p class="where">${where}</p><p class="status">${p.status}</p>${action}</div>
+          <div><h3>${p.name}${!p.locked && isFree(p.href) ? FREE_TAG : ""}</h3><p class="where">${where}</p><p class="status">${p.status}</p>${action}</div>
         </article>`;
       }).join("");
     }
@@ -706,7 +734,7 @@
       document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
         const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
         const flag = Cove.passport.countryComplete(p.id, targetLevel);
-        const inner = `<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
+        const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
           <span class="go">${p.ready ? "Listen &amp; read →" : "Coming soon"}</span>`;
         return p.ready
           ? `<a class="trip" style="--c:${p.color}" href="lessons/index.html?place=${p.id}">${inner}</a>`
