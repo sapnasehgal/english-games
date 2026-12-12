@@ -60,11 +60,40 @@
     return d + "Z";
   }
 
+  // Country borders (Natural Earth, via world-atlas), drawn as soft dashed lines and
+  // clipped to our simplified coastlines. Loaded after the map, so it never slows it down.
+  const BORDERS_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json";
+  const TOPOJSON_URL = "https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js";
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src; s.onload = resolve; s.onerror = reject;
+      document.head.appendChild(s);
+    });
+  }
+  async function drawBorders(svg) {
+    const layer = svg.querySelector("[data-borders]");
+    if (!layer || !global.fetch) return;
+    try {
+      if (!global.topojson) await loadScript(TOPOJSON_URL);
+      const world = await (await fetch(BORDERS_URL)).json();
+      const mesh = global.topojson.mesh(world, world.objects.countries, (a, b) => a !== b);
+      const f = (v) => v.toFixed(1);
+      const d = mesh.coordinates.map((line) => line.map(([lon, lat], i) => {
+        const p = project(lon, lat);
+        return (i ? "L" : "M") + f(p.x) + " " + f(p.y);
+      }).join("")).join(" ");
+      layer.setAttribute("d", d);
+    } catch (e) { /* no borders: the map still works */ }
+  }
+
   function draw(svg) {
     const land = Object.values(LAND).map(smoothPath).join(" ");
     const seas = Object.values(SEAS).map(smoothPath).join(" ");
     svg.querySelector("[data-land-shadow]").setAttribute("d", land);
     svg.querySelectorAll("[data-shallows]").forEach((el) => el.setAttribute("d", land));
+    svg.querySelectorAll("[data-land-clip]").forEach((el) => el.setAttribute("d", land));
+    drawBorders(svg);
     svg.querySelector("[data-land]").setAttribute("d", land);
     svg.querySelector("[data-seas]").setAttribute("d", seas);
   }

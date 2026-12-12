@@ -45,6 +45,7 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 - Wrong answers use soft orange, never red. Feel: calm, sea-side, friendly
 - Fonts: rounded, friendly sans (e.g. Nunito) — the logo is a handwritten script, don't imitate it in UI text
 - Dec 12: titles (h1, h2, game names) use Fredoka (@fontsource-variable/fredoka@5.1.0, `--font-display` in cove-game.css); body text stays Nunito
+- Dec 12: map land = climate colour gradient + soft texture + dashed country borders (world-atlas@2.0.2 countries-110m + topojson-client@3.1.0 from jsdelivr, loaded after the map, clipped to our coastlines). City labels New York, Halifax, Malta, Gibraltar link to their lessons (NY has a Free tag)
 - Dec 12: world map water = depth gradient + turquoise coastal shallows (`data-shallows`) + static ripple filter + slow wave glints. Avatar maker: 8 animals (turtle, seal, crab, otter, fish, seagull, penguin, octopus), all use the chosen colour, same face style as the characters, accessories placed per animal
 
 ## Points & leaderboards
