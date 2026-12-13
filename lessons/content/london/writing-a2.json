@@ -1,0 +1,35 @@
+{
+ "place": "london", "level": "A2",
+ "genre": "Story",
+ "title": "A Surprise in London",
+ "task": "Write a short story called **A Surprise in London**. You are visiting London for one day, and something surprising happens. Write in the **past simple**. Use **First, Then, After that** and **Finally**.",
+ "words": [60, 90],
+ "model": {
+  "title": "The Lost Map",
+  "parts": [
+   { "label": "Beginning", "text": "Last Saturday, I went to London with my cousin Leo. It was sunny and we were very excited.", "note": "The beginning says **when**, **where** and **who**." },
+   { "label": "Problem", "text": "First, we took the Tube to Westminster. Then Leo looked in his bag. Our map wasn't there!", "note": "Something goes wrong. *First* and *Then* show the order." },
+   { "label": "Ending", "text": "After that, a friendly police officer helped us. Finally, we found Big Ben and took a funny photo. What a day!", "note": "The ending solves the problem and says how the writer felt." }
+  ]
+ },
+ "useful": ["First,", "Then", "After that,", "Finally,", "because", "but", "so", "It was…", "I felt…"],
+ "think": [
+  "Who goes to London with you in your story? (a friend, your family, alone…)",
+  "What do you want to see in London? Name one or two places.",
+  "What surprising thing happens? (Something good or something bad?)",
+  "How do you feel at the end? Why?"
+ ],
+ "plan": [
+  { "label": "Beginning", "hint": "When? Where? Who? How was the weather?", "starters": ["Last weekend, I went to London with…", "One day, …", "It was a … day."] },
+  { "label": "Surprise", "hint": "What happened first? What surprising thing happened next?", "starters": ["First, we…", "Then…", "Suddenly, …"] },
+  { "label": "Ending", "hint": "What happened at the end? How did you feel?", "starters": ["After that, …", "Finally, …", "I felt … because…"] }
+ ],
+ "checklist": [
+  "My story has a beginning, a surprise and an ending.",
+  "I used the past simple (for example: *went, saw, was, walked*).",
+  "I used **First, Then, After that** or **Finally**.",
+  "I said how I felt at the end.",
+  "Every sentence starts with a capital letter and ends with a full stop."
+ ],
+ "improve": "Add an adjective to make it more interesting (for example: *a **huge** red bus*, *a **friendly** dog*)."
+}

@@ -1,0 +1,31 @@
+{
+ "place": "newyork", "level": "B1",
+ "title": "Have You Ever Been to New York?",
+ "topic": "Present perfect vs past simple",
+ "explain": [
+  "The **present perfect** (have/has + past participle) connects the past to **now**: experiences (*I've **been** to New York twice*), changes (*The city **has grown***) and recent news (*They've just **opened** a new park*).",
+  "We do **not** say **when** with the present perfect. When we give a finished time (*yesterday, in 2019, last week, ago*), we use the **past simple**: *I **went** there in 2019.*",
+  "Common words: **ever, never, already, yet, just, so far** → present perfect. **yesterday, last…, …ago, in + year, when I was…** → past simple.",
+  "A typical conversation starts with the present perfect and continues with the past simple: *Have you ever **been** to Times Square? Yes, I **went** last summer. It **was** amazing!*"
+ ],
+ "examples": [
+  { "en": "I'**ve never seen** the Statue of Liberty.", "note": "life experience, no time given" },
+  { "en": "My aunt **visited** Ellis Island **last year**.", "note": "finished time → past simple" },
+  { "en": "They'**ve already bought** their tickets.", "note": "already → present perfect" },
+  { "en": "**Have** you **finished** your homework **yet**?", "note": "yet → present perfect question" }
+ ],
+ "es": "Con tiempo terminado (*yesterday, last year, in 2019*) siempre **past simple**: *I went yesterday*, no *I have gone yesterday*.",
+ "ca": "Amb temps acabat (*yesterday, last year, in 2019*) sempre **past simple**: *I went yesterday*, no *I have gone yesterday*.",
+ "questions": [
+  { "type": "mcq", "q": "I ___ to New York three times.", "options": ["have been", "went", "was"], "explain": "Life experience without a time → **have been**." },
+  { "type": "mcq", "q": "We ___ the Empire State Building in 2022.", "options": ["visited", "have visited", "have visit"], "explain": "*in 2022* = finished time → **visited**." },
+  { "type": "gap", "q": "She ___ (just / arrive) at JFK airport. She's waiting for a taxi.", "answer": ["has just arrived", "'s just arrived"], "explain": "*just* = recent news → **has just arrived**." },
+  { "type": "gap", "q": "When ___ you move to Brooklyn?", "answer": ["did"], "explain": "*When* asks about a finished time → past simple: **did** you move." },
+  { "type": "gap", "q": "I can't find my MetroCard. I think I ___ (lose) it.", "answer": ["have lost", "'ve lost"], "explain": "Past action with a result now (no card) → **have lost**." },
+  { "type": "fix", "q": "I have seen a Broadway show last night.", "answer": "I saw a Broadway show last night.", "explain": "*last night* = finished time → past simple: **saw**." },
+  { "type": "fix", "q": "I have visited the Bronx Zoo when I was ten.", "answer": "I visited the Bronx Zoo when I was ten.", "explain": "*when I was ten* = a finished time → past simple: **visited**." },
+  { "type": "mcq", "q": "\"Have you been to Central Park?\" \"Yes, I ___ there on Saturday.\"", "options": ["went", "have gone", "have been"], "explain": "*on Saturday* = a finished time → **went**." },
+  { "type": "order", "words": ["They", "haven't", "seen", "the", "new", "museum", "yet"], "answer": "They haven't seen the new museum yet", "explain": "*yet* goes at the end of negatives and questions." },
+  { "type": "order", "words": ["My", "grandfather", "arrived", "in", "New", "York", "sixty", "years", "ago"], "answer": "My grandfather arrived in New York sixty years ago", "explain": "*ago* → past simple." }
+ ]
+}

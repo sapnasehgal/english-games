@@ -1,0 +1,31 @@
+{
+ "place": "london", "level": "B2",
+ "title": "Before the Great Fire",
+ "topic": "Past perfect simple (had + past participle)",
+ "explain": [
+  "The **past perfect** shows that one past action happened **before** another past action: *When the fire was finally put out, it **had destroyed** most of the city.*",
+  "Form: **had + past participle** (for all persons): *I/you/she/they **had seen**.* Negative: **hadn't**. Question: ***Had** you ever **been**…?*",
+  "It is common with **when, after, before, by the time, already, just, never… before**: ***By the time** we arrived, the tour **had** already **left**.*",
+  "If the order is already clear (with *after* or *before*), the past simple is often fine too, but in narratives the past perfect makes the order clearer."
+ ],
+ "examples": [
+  { "en": "The fire started in a bakery that **had been** busy all day.", "note": "earlier situation" },
+  { "en": "By the time the wind changed, the flames **had reached** St Paul's.", "note": "by the time + past perfect" },
+  { "en": "I **had never seen** such an old building **before** I visited the Tower.", "note": "experience up to a past moment" },
+  { "en": "**Had** you **booked** tickets before you arrived?", "note": "question form" }
+ ],
+ "es": "El **past perfect** equivale al pluscuamperfecto: *had left* = *había salido*.",
+ "ca": "El **past perfect** equival al plusquamperfet: *had left* = *havia sortit*.",
+ "questions": [
+  { "type": "mcq", "q": "When we got to the theatre, the play ___.", "options": ["had already started", "already started", "has already started"], "explain": "The play started **before** we got there → **had already started**." },
+  { "type": "mcq", "q": "She was nervous because she ___ on the Tube before.", "options": ["had never travelled", "never travels", "has never travelled"], "explain": "Experience up to a past moment → **had never travelled**." },
+  { "type": "gap", "q": "By the time the firefighters arrived, the roof ___ (fall) in.", "answer": ["had fallen"], "explain": "The roof fell before they arrived → **had fallen**." },
+  { "type": "gap", "q": "I didn't recognise the street because they ___ (build) a new skyscraper there.", "answer": ["had built"], "explain": "The building happened before I saw the street → **had built**." },
+  { "type": "gap", "q": "Before that visit, ___ you ever seen the Crown Jewels?", "answer": ["had"], "explain": "Past perfect question: **Had** + subject + past participle." },
+  { "type": "fix", "q": "After we had ate, we walked to Trafalgar Square.", "answer": "After we had eaten, we walked to Trafalgar Square.", "accept": ["After we had eaten we walked to Trafalgar Square."], "explain": "Past perfect uses the **past participle**: eat → ate → **eaten**." },
+  { "type": "fix", "q": "When I arrived at the station, the last train has left.", "answer": "When I arrived at the station, the last train had left.", "accept": ["When I arrived at the station the last train had left."], "explain": "Two past actions: the earlier one needs **had left**, not *has left*." },
+  { "type": "mcq", "q": "Which sentence shows that the tour left FIRST?", "options": ["When we arrived, the tour had left.", "When we arrived, the tour left.", "When we arrived, the tour was leaving."], "explain": "**had left** = before we arrived. *The tour left* = after we arrived." },
+  { "type": "order", "words": ["They", "had", "lived", "in", "London", "for", "years", "before", "the", "fire"], "answer": "They had lived in London for years before the fire", "explain": "had + past participle + time phrase." },
+  { "type": "order", "words": ["By", "the", "time", "I", "woke", "up,", "everyone", "had", "gone", "out"], "answer": "By the time I woke up, everyone had gone out", "explain": "*By the time* + past simple, then past perfect for the earlier action." }
+ ]
+}

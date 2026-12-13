@@ -1,0 +1,31 @@
+{
+ "place": "london", "level": "C1",
+ "title": "Stories of the Old City",
+ "topic": "Narrative tenses: past perfect continuous, would and used to",
+ "explain": [
+  "The **past perfect continuous** (had been + -ing) stresses the **duration** of an activity before a past moment, or explains a past result: *She was exhausted because she **had been walking** the streets of Soho all day.*",
+  "**Used to** describes past habits **and** past states: *There **used to be** a market here.* **Would** describes repeated past **actions** only, not states: *Every Sunday, my grandfather **would take** me to the river.* (✗ *There would be a market here.*)",
+  "Narratives often combine tenses: past simple for the main events, past continuous for background, past perfect for earlier events, and *would* for nostalgic habits.",
+  "We don't normally use the past perfect continuous with state verbs: *They **had known** each other for years* (not *had been knowing*)."
+ ],
+ "examples": [
+  { "en": "The streets were wet; it **had been raining** for hours.", "note": "result of an earlier ongoing activity" },
+  { "en": "As a child, I **would spend** every Saturday at the docks.", "note": "repeated past action → would" },
+  { "en": "This warehouse **used to be** a tea factory.", "note": "past state → used to (not would)" },
+  { "en": "They **had been arguing** for weeks before the bridge was finally approved.", "note": "duration before a past event" }
+ ],
+ "es": "*Would* para hábitos del pasado equivale a *solía*, pero solo con acciones: no se usa con estados como *be* o *have* (posesión).",
+ "ca": "*Would* per a hàbits del passat equival a *solia*, però només amb accions: no s'usa amb estats com *be* o *have* (possessió).",
+ "questions": [
+  { "type": "mcq", "q": "Her hands were black because she ___ the old printing press all morning.", "options": ["had been cleaning", "has been cleaning", "was cleaned"], "explain": "A past result (black hands) explained by an earlier ongoing activity → **had been cleaning**." },
+  { "type": "mcq", "q": "Which sentence is NOT correct?", "options": ["There would be a theatre on this corner.", "There used to be a theatre on this corner.", "We would often go to that theatre."], "explain": "**Would** can't describe a past **state** (*there was*); use **used to**." },
+  { "type": "gap", "q": "In the coldest winters, the river ___ (freeze) and people would hold fairs on the ice. (use would)", "answer": ["would freeze"], "explain": "Repeated past event in a nostalgic narrative → **would freeze**." },
+  { "type": "gap", "q": "By the time the bridge opened, engineers ___ (work) on it for eight years. (past perfect continuous)", "answer": ["had been working"], "explain": "Duration up to a past moment → **had been working**." },
+  { "type": "gap", "q": "My grandmother ___ (use) to live above a bakery in Spitalfields.", "answer": ["used"], "explain": "Past state → **used to** live." },
+  { "type": "fix", "q": "They had been knowing each other since school.", "answer": "They had known each other since school.", "explain": "*Know* is a state verb → past perfect simple: **had known**." },
+  { "type": "fix", "q": "When I was young, I would have a red bicycle.", "answer": "When I was young, I used to have a red bicycle.", "accept": ["When I was young, I had a red bicycle.", "When I was young I used to have a red bicycle."], "explain": "*Have* (possession) is a state, so **used to have** (or *had*), not *would have*." },
+  { "type": "mcq", "q": "The detective realised the suspect ___ the truth all along.", "options": ["had been hiding", "was hidden", "would hide"], "explain": "An ongoing activity before the moment of realisation → **had been hiding**." },
+  { "type": "order", "words": ["We", "would", "sit", "by", "the", "canal", "for", "hours"], "answer": "We would sit by the canal for hours", "explain": "*would* + base verb for a repeated past action." },
+  { "type": "order", "words": ["He", "was", "out", "of", "breath", "because", "he", "had", "been", "running"], "answer": "He was out of breath because he had been running", "explain": "Past result + *because* + past perfect continuous cause." }
+ ]
+}

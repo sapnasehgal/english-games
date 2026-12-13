@@ -1,0 +1,38 @@
+{
+ "place": "newyork", "level": "B1",
+ "genre": "Informative article",
+ "title": "A Great Day Out That Costs Nothing",
+ "task": "An online magazine for teenagers in New York is publishing articles called **\"A Great Free Day In…\"**. Write an article about **your town or region**. Explain what young visitors can do for free in the morning, afternoon and evening, and give useful tips.",
+ "words": [120, 160],
+ "model": {
+  "title": "A Great Free Day in New York",
+  "parts": [
+   { "label": "Introduction", "text": "New York has a reputation for being expensive, but some of its best experiences don't cost a cent. Here's how to spend an amazing day in the city with an empty wallet.", "note": "The introduction gets the reader's attention and tells them **what the article is about**." },
+   { "label": "Morning", "text": "Start early with the Staten Island Ferry. It's completely free, and it passes the Statue of Liberty, so you get one of the best views in the city without paying for a tour.", "note": "Each paragraph has **one main idea** (here: the morning). The writer gives a **reason** (*so you get…*)." },
+   { "label": "Afternoon & evening", "text": "In the afternoon, walk the High Line, a park built on an old railway. Later, find a free outdoor concert or film in one of the parks: in summer, there are events almost every night.", "note": "Time words (*In the afternoon, Later*) organise the information clearly." },
+   { "label": "Top tips", "text": "Bring water and comfortable shoes, because you'll walk a lot. And don't forget to check the weather!", "note": "The ending gives **practical advice**. Articles often speak directly to the reader (*you*)." }
+  ]
+ },
+ "useful": ["Start your day…", "In the afternoon,", "Later,", "If you like…, you'll love…", "so", "because", "It's worth…", "Don't miss…", "Make sure you…"],
+ "think": [
+  "What free places or activities are there in your town or region (parks, beaches, viewpoints, markets, free museum days, festivals…)?",
+  "Which of them would a teenager from New York find interesting or different? Why?",
+  "What do local people know that visitors don't (a secret place, the best time to go, something to avoid)?",
+  "What practical tips would a visitor need (transport, weather, what to bring)?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Catch the reader's attention. What makes your town special?", "starters": ["You might think…, but…", "If you're visiting…, you don't need…", "Here's how to…"] },
+  { "label": "Morning", "hint": "One activity and why it's worth doing.", "starters": ["Start your day at…", "It's free, and…", "The best time to go is…"] },
+  { "label": "Afternoon & evening", "hint": "One or two more activities. Use time words.", "starters": ["In the afternoon, …", "Later, …", "If you like…, you'll love…"] },
+  { "label": "Top tips", "hint": "Two or three practical tips to finish.", "starters": ["Make sure you…", "Don't forget…", "My top tip is…"] }
+ ],
+ "checklist": [
+  "The article is about **my** town or region and uses real, specific places.",
+  "Each paragraph has one main idea.",
+  "I used time words to organise the day (*In the morning, Later…*).",
+  "I gave reasons with **because**, **so** or **which means**.",
+  "I spoke directly to the reader (*you*) and gave practical tips.",
+  "My introduction makes people want to read the rest."
+ ],
+ "improve": "Make one sentence more **specific**: replace a general word (*a nice place*) with a name and a detail (*the old harbour, where fishermen sell their catch at 7 a.m.*)."
+}

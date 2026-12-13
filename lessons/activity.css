@@ -1,0 +1,49 @@
+/* Shared look for the Grammar and Writing activity pages (lessons/grammar.html, lessons/writing.html) */
+.lesson { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: clamp(12px, 2.4vw, 28px); }
+.card { padding: clamp(18px, 3vw, 28px); border-radius: var(--radius-lg); background: rgba(255,255,255,.97); box-shadow: var(--shadow); }
+.card + .card { margin-top: 18px; }
+.intro h1 { margin: 0 0 4px; color: var(--deep-sea); font-size: clamp(26px, 3.6vw, 36px); line-height: 1.1; }
+.intro .sub { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
+.intro-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.steps { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; flex-wrap: wrap; }
+.steps li { padding: 5px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
+.steps li.now { background: var(--deep-sea); color: #fff; }
+.steps li.done { background: #E3F6EF; color: #0C7A5A; }
+.part-label { margin: 0 0 4px; color: var(--cove-blue); font-size: 12px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.part h2 { margin: 0 0 8px; color: var(--deep-sea); font-size: clamp(20px, 2.6vw, 26px); }
+.part p { line-height: 1.6; }
+.muted { color: var(--muted); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 18px; }
+.activity-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.activity-links a { padding: 6px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); font-size: 13px; font-weight: 900; text-decoration: none; }
+.activity-links a.here { background: var(--deep-sea); color: #fff; }
+.hint-langs { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: #FFF8EA; color: #6B5233; font-size: 14px; }
+.hint-langs b { color: #8A6236; }
+.feedback { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-weight: 700; line-height: 1.5; }
+.feedback.good { background: #E3F6EF; color: #0C6B50; }
+.feedback.try { background: #FFF1E3; color: #9A5A1A; }
+textarea, .text-input { width: 100%; border: 2px solid var(--cove-foam); border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 16px; line-height: 1.5; background: #fff; color: var(--ink, #1E3440); }
+textarea:focus, .text-input:focus { border-color: var(--cove-blue); outline: none; }
+.empty-note { padding: 30px; text-align: center; color: var(--muted); font-weight: 800; }
+@media (max-width: 600px) { .steps li { padding: 4px 9px; font-size: 11px; } }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice {
+    min-height: 44px; padding: 8px 16px; border: 2px solid var(--cove-foam); border-radius: 12px;
+    background: #fff; color: var(--ink); font-weight: 800; text-align: left; line-height: 1.3;
+    transition: border-color .15s ease, background .15s ease;
+  }
+.choices.stack { flex-direction: column; }
+.choice:hover:not(:disabled) { border-color: var(--cove-blue); }
+.choice:disabled { cursor: default; }
+.choice.right { border-color: var(--success); background: #EEFAF5; }
+.choice.oops { border-color: var(--try-again); background: #FFF5EC; }
+@media (max-width: 600px) { .choice { width: 100%; } }
+
+/* Passport stamp status after an activity (shared by Listen & read, Grammar, Writing) */
+.stamp-status { text-align: center; margin: 12px 0; padding: 12px 14px; border-radius: 16px; background: #F4FBFD; border: 2px solid var(--cove-foam); }
+.stamp-status p { margin: 6px 0; }
+.stamp-status .row { display: flex; flex-wrap: wrap; gap: 8px; }
+.stamp-status .note { color: var(--muted); font-size: 13px; }
+p.stamp-status.note { font-weight: 800; }
+.big-stamp.land { animation: stamp-in .55s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes stamp-in { 0% { transform: scale(2.2) rotate(-25deg); opacity: 0; } 100% { transform: scale(1) rotate(-8deg); opacity: 1; } }

@@ -1,0 +1,31 @@
+{
+ "place": "newyork", "level": "A2",
+ "title": "A Busy Day in New York",
+ "topic": "Present simple vs present continuous",
+ "explain": [
+  "The **present simple** is for habits, routines and facts: *The subway **runs** all night. I **take** the ferry every day.*",
+  "The **present continuous** (am/is/are + -ing) is for actions happening **now** or around now: *Look! The ferry **is leaving**. I'**m staying** with my cousin this week.*",
+  "Time words help: **every day, usually, always, often, never** → present simple. **now, right now, at the moment, today, this week, Look!** → present continuous.",
+  "In the present simple, add **-s** with *he, she, it*: *She **works** in Brooklyn.* Negatives and questions use **do/does**: *He **doesn't live** here. **Does** she **like** pizza?*"
+ ],
+ "examples": [
+  { "en": "Maria **works** on the ferry. She **checks** tickets every morning.", "note": "routine → present simple (+ -s)" },
+  { "en": "Right now, she'**s talking** to some tourists.", "note": "now → present continuous" },
+  { "en": "New Yorkers **don't usually drive** in Manhattan.", "note": "habit → present simple negative" },
+  { "en": "**Are** you **having** fun today?", "note": "today → present continuous question" }
+ ],
+ "es": "En inglés **no** usamos el presente simple para *ahora mismo*: *I'm eating* (estoy comiendo), no *I eat now*.",
+ "ca": "En anglès **no** fem servir el present simple per a *ara mateix*: *I'm eating* (estic menjant), no *I eat now*.",
+ "questions": [
+  { "type": "mcq", "q": "Look! That man ___ a hot dog in the park.", "options": ["is eating", "eats", "eat"], "explain": "*Look!* = happening now → **is eating**." },
+  { "type": "mcq", "q": "My uncle ___ a yellow taxi in Manhattan.", "options": ["drives", "drive", "is drive"], "explain": "His job (routine) → present simple with *he*: **drives**." },
+  { "type": "gap", "q": "The Statue of Liberty ___ (stand) on Liberty Island.", "answer": ["stands"], "explain": "A fact → present simple: **stands**." },
+  { "type": "gap", "q": "Shh! The baby ___ (sleep) right now.", "answer": ["is sleeping", "'s sleeping"], "explain": "*right now* → **is sleeping**." },
+  { "type": "gap", "q": "We usually ___ (walk) across Brooklyn Bridge on Sundays.", "answer": ["walk"], "explain": "*usually* = habit → present simple: **walk**." },
+  { "type": "fix", "q": "She don't like the subway.", "answer": "She doesn't like the subway.", "explain": "With *she*, the negative is **doesn't** + base verb." },
+  { "type": "fix", "q": "I'm usually going to school by bus.", "answer": "I usually go to school by bus.", "explain": "*usually* = habit → present simple: **I usually go**." },
+  { "type": "mcq", "q": "___ your sister live in New York?", "options": ["Does", "Is", "Do"], "explain": "Present simple question with *she* → **Does**." },
+  { "type": "order", "words": ["We", "are", "visiting", "Central", "Park", "today"], "answer": "We are visiting Central Park today", "explain": "*today* → present continuous: are + -ing." },
+  { "type": "order", "words": ["The", "museum", "opens", "at", "ten", "o'clock"], "answer": "The museum opens at ten o'clock", "explain": "A timetable fact → present simple." }
+ ]
+}

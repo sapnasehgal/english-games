@@ -1,0 +1,38 @@
+{
+ "place": "newyork", "level": "B2",
+ "genre": "Explanatory article",
+ "title": "How Things Work Where I Live",
+ "task": "A New York school is preparing a guide for students going on exchange to towns all over the world. Write an article that **explains how something works in your town or region** to someone who has never been there: for example, public transport, a local festival, the school day, or mealtimes. Explain clearly, step by step, and warn the reader about common mistakes.",
+ "words": [180, 230],
+ "model": {
+  "title": "Surviving the New York Subway: A Beginner's Guide",
+  "parts": [
+   { "label": "Introduction", "text": "For many first-time visitors, the New York subway is a confusing maze of colours, letters and numbers. Once you understand a few basic rules, however, it becomes the fastest way to get around the city.", "note": "The introduction **identifies a problem** for the reader and promises to solve it." },
+   { "label": "How it works", "text": "Lines are named with either a letter or a number, and each one has its own colour. Before you go down the stairs, check whether the entrance says \"Uptown\" (north) or \"Downtown\" (south), because on many lines you can't cross to the other side once you're inside.", "note": "Clear **explanation** with the most important information first. *Because* explains **why** the rule matters." },
+   { "label": "Common mistakes", "text": "The most common mistake is getting on an express train by accident. Express trains skip many stations, so if your stop is small, you may suddenly find yourself several stops too far. Always check the map in the carriage.", "note": "Warning about mistakes is **useful** and shows the writer really knows the topic." },
+   { "label": "Conclusion", "text": "Of course, the best way to learn is simply to ride it. After a few days, you'll be standing on a crowded train, reading a book like a real New Yorker.", "note": "The conclusion **reassures** the reader and ends with a memorable image." }
+  ]
+ },
+ "useful": ["Once you…", "Before you…, make sure…", "whether… or…", "otherwise", "The most common mistake is…", "This means that…", "Unlike in…,", "however,", "In other words,"],
+ "think": [
+  "What will you explain? Choose something you know well that works differently in other countries.",
+  "What would confuse a visitor from New York at first? Why?",
+  "What are the steps or rules someone needs to know, in order?",
+  "What mistakes do visitors (or new people) often make, and how can they avoid them?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "What is the topic, and why might it be confusing or surprising for a visitor?", "starters": ["For many visitors, … can be…", "If you're coming to…, one thing you'll need to understand is…", "Once you understand…, however, …"] },
+  { "label": "How it works", "hint": "Explain the key steps or rules, most important first. Explain WHY.", "starters": ["First of all, …", "Before you…, make sure…", "This means that…"] },
+  { "label": "Common mistakes", "hint": "One or two typical mistakes and how to avoid them.", "starters": ["The most common mistake is…", "Unlike in New York, …", "Otherwise, …"] },
+  { "label": "Conclusion", "hint": "Reassure the reader and finish with a memorable sentence.", "starters": ["Of course, …", "In other words, …", "After a few days, you'll…"] }
+ ],
+ "checklist": [
+  "A reader who has never been to my town would understand my explanation.",
+  "I explained **why** things work this way, not only **what** happens.",
+  "My paragraphs follow a logical order, and each has a clear topic sentence.",
+  "I used linking expressions for explanation (*This means that, otherwise, however, in other words*).",
+  "I included at least one common mistake and how to avoid it.",
+  "I used a neutral, clear style, not too informal."
+ ],
+ "improve": "Rewrite one sentence so it explains a **reason** or **consequence** (add *because, which means that* or *so that*)."
+}

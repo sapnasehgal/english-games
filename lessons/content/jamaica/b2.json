@@ -1,0 +1,43 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "title": "Sunken Cities and Living Reefs",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jess, an American geography podcaster",
+  "script": "Hi, it's Jess again, and today we're in Port Royal, at the end of a long, narrow strip of land across the harbour from Kingston. In the seventeenth century, this was one of the busiest ports in the Americas. Ships full of sugar, money and stolen goods arrived every day, and pirates spent their fortunes in its taverns. Some writers called it the wickedest city on Earth. Then, on the seventh of June 1692, a massive earthquake struck. Because much of the town had been built on loose sand, large parts of it slid into the sea within minutes, and thousands of people died. Today, archaeologists dive in the harbour to study the streets and buildings that sank. What makes Port Royal so special is that it's like a snapshot of a single day in 1692. Historians can see how ordinary people lived, not just the pirates in the stories. If you visit, the old Fort Charles is still standing, and the guides will happily tell you which legends are true and which ones were invented later.",
+  "questions": [
+   { "type": "mcq", "q": "Why was Port Royal important in the 17th century?", "options": ["It was one of the busiest ports in the Americas.", "It was the capital of Spain's empire.", "It was a quiet fishing village."], "explain": "Jess says it was one of the busiest ports in the Americas." },
+   { "type": "mcq", "q": "Why did so much of the town sink in 1692?", "options": ["It had been built on loose sand.", "Pirates set it on fire.", "The sea level rose slowly."], "explain": "\"Much of the town had been built on loose sand.\"" },
+   { "type": "tfng", "q": "Archaeologists have found pirate treasure in the harbour.", "answer": "ng", "explain": "Jess says archaeologists study the streets and buildings, but she doesn't mention treasure." },
+   { "type": "mcq", "q": "Why does Jess call Port Royal \"a snapshot\"?", "options": ["It shows ordinary life on a single day in 1692.", "Tourists take a lot of photos there.", "It was the first city to have a camera."], "explain": "The sudden disaster preserved everyday life from one moment in time." }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Can Jamaica's Reefs Recover?",
+  "paragraphs": [
+   "Coral reefs are sometimes called the rainforests of the sea. Although they cover a tiny part of the ocean floor, they provide food and shelter for a huge variety of marine life. For an island like Jamaica, healthy reefs are not just beautiful: they protect the coast from storms, support fishing communities and attract divers and snorkellers from around the world.",
+   "However, many of Jamaica's reefs have been seriously damaged over the last few decades. Overfishing removed many of the fish that keep reefs clean, such as parrotfish, which graze on the algae that would otherwise cover the coral. Pollution from the land, damage from hurricanes and rising sea temperatures have made the problem worse. When the water gets too warm, corals can lose the tiny algae that live inside them and give them their colour, a process known as coral bleaching.",
+   "In response, Jamaica has created a number of special fishing sanctuaries, areas where fishing is not allowed so that fish populations can grow again. Local wardens, many of them former fishermen, patrol these areas. Some community groups also grow young corals in underwater nurseries and then plant them back onto damaged reefs.",
+   "Scientists say that the early results are encouraging, with more fish being seen inside some protected areas. Nevertheless, they warn that local efforts can only do so much. Unless global warming is slowed down, the reefs will remain under pressure, however well they are protected nearby."
+  ],
+  "glossary": [
+   { "word": "shelter", "meaning": "a place that protects you from danger or bad weather", "es": "refugio", "ca": "refugi" },
+   { "word": "overfishing", "meaning": "catching too many fish, so their numbers fall", "es": "sobrepesca", "ca": "sobrepesca" },
+   { "word": "graze", "meaning": "to eat small amounts of plants continuously", "es": "pastar, ramonear", "ca": "pasturar" },
+   { "word": "bleaching", "meaning": "when corals lose their colour because of stress", "es": "blanqueamiento", "ca": "blanqueig" },
+   { "word": "sanctuary", "meaning": "a protected area where animals are safe", "es": "santuario", "ca": "santuari" },
+   { "word": "warden", "meaning": "a person whose job is to look after a place", "es": "guarda", "ca": "guarda" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "According to the text, how do reefs help Jamaica?", "options": ["They protect the coast and support fishing and tourism.", "They provide fresh drinking water.", "They make the sea warmer."], "explain": "The first paragraph lists coastal protection, fishing and tourism." },
+   { "type": "mcq", "q": "Why are parrotfish important for reefs?", "options": ["They eat the algae that would cover the coral.", "They build new coral.", "They frighten away divers."], "explain": "Parrotfish \"graze on the algae that would otherwise cover the coral\"." },
+   { "type": "tfng", "q": "Coral bleaching happens when the water becomes too cold.", "answer": "false", "explain": "It happens when the water gets too warm." },
+   { "type": "mcq", "q": "What is a fishing sanctuary?", "options": ["an area where fishing is not allowed", "a market for selling fish", "a school for fishermen"], "explain": "\"Areas where fishing is not allowed so that fish populations can grow again.\"" },
+   { "type": "tfng", "q": "All the wardens used to be fishermen.", "answer": "false", "explain": "The text says \"many of them\" were former fishermen, not all." },
+   { "type": "mcq", "q": "What is the scientists' main warning?", "options": ["Local protection is not enough if global warming continues.", "The sanctuaries have completely failed.", "Coral nurseries are dangerous."], "explain": "\"Unless global warming is slowed down, the reefs will remain under pressure.\"" }
+  ]
+ }
+}

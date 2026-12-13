@@ -1,0 +1,31 @@
+{
+ "place": "newyork", "level": "B2",
+ "title": "The City That Never Sleeps",
+ "topic": "Present perfect simple vs present perfect continuous",
+ "explain": [
+  "The **present perfect continuous** (have/has been + -ing) focuses on an **activity** and its **duration** up to now: *I'**ve been waiting** for the subway for twenty minutes!*",
+  "The **present perfect simple** focuses on the **result** or a **completed number**: *I'**ve visited** four museums this week.* (✗ *I've been visiting four museums.*)",
+  "The continuous often explains visible evidence: *Your shoes are wet. **Have** you **been walking** in the rain?*",
+  "State verbs (*know, be, have* for possession, *believe, own*) use the simple form even for duration: *I'**ve known** her since 2015.*"
+ ],
+ "examples": [
+  { "en": "Workers **have been building** the new tower for three years.", "note": "duration of an activity" },
+  { "en": "They **have built** forty floors so far.", "note": "result / number → simple" },
+  { "en": "You look tired. **Have** you **been running** in Central Park?", "note": "evidence now" },
+  { "en": "We'**ve lived** here since 2010. / We'**ve been living** here since 2010.", "note": "with live/work/study, both are possible" }
+ ],
+ "es": "*I've been waiting for an hour* = *llevo una hora esperando*. ¡No uses el presente simple (*I wait for an hour*) para esta idea!",
+ "ca": "*I've been waiting for an hour* = *fa una hora que espero*. No facis servir el present simple (*I wait for an hour*) per a aquesta idea!",
+ "questions": [
+  { "type": "mcq", "q": "Sorry I'm late! ___ long?", "options": ["Have you been waiting", "Are you waiting", "Did you wait"], "explain": "Duration of an activity up to now → **Have you been waiting**." },
+  { "type": "mcq", "q": "So far this trip, we ___ six Broadway shows.", "options": ["have seen", "have been seeing", "are seeing"], "explain": "A completed number → present perfect **simple**." },
+  { "type": "gap", "q": "Her eyes are red. She ___ (cry). (present perfect continuous)", "answer": ["has been crying", "'s been crying"], "explain": "Visible evidence of an activity → **has been crying**." },
+  { "type": "gap", "q": "I ___ (know) my best friend since we were five.", "answer": ["have known", "'ve known"], "explain": "*Know* is a state verb → present perfect simple: **have known**." },
+  { "type": "gap", "q": "The band ___ (play) in this jazz club every Friday since 2015.", "answer": ["has been playing", "has played"], "explain": "A repeated activity up to now: **has been playing** (or *has played*)." },
+  { "type": "fix", "q": "I have been writing three emails this morning.", "answer": "I have written three emails this morning.", "accept": ["I've written three emails this morning."], "explain": "A finished number (three) → present perfect **simple**: **have written**." },
+  { "type": "fix", "q": "We are living in Queens for five years.", "answer": "We have been living in Queens for five years.", "accept": ["We have lived in Queens for five years.", "We've been living in Queens for five years.", "We've lived in Queens for five years."], "explain": "*for five years* up to now → present perfect (continuous or simple), not the present continuous." },
+  { "type": "mcq", "q": "How many photos ___ today?", "options": ["have you taken", "have you been taking", "are you taking"], "explain": "*How many* asks about a result/number → simple: **have you taken**." },
+  { "type": "order", "words": ["It", "has", "been", "snowing", "since", "early", "this", "morning"], "answer": "It has been snowing since early this morning", "explain": "Ongoing activity + *since* + starting point." },
+  { "type": "order", "words": ["How", "long", "have", "you", "been", "learning", "English"], "answer": "How long have you been learning English", "accept": ["How long have you been learning English?"], "explain": "*How long* + present perfect continuous question." }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "place": "london", "level": "B2",
+ "genre": "Short story",
+ "title": "The Message in the Bottle",
+ "task": "Write a short story for a school magazine competition. Your story must include **a message in a bottle found on the bank of the River Thames**. Use a range of narrative tenses (including the past perfect) and build suspense before the ending.",
+ "words": [180, 230],
+ "model": {
+  "title": "Low Tide",
+  "parts": [
+   { "label": "Hook", "text": "Nobody else had noticed the bottle. It was half-buried in the grey mud below Southwark Bridge, glinting each time the clouds parted.", "note": "A **hook** makes the reader curious from the first sentence. The **past perfect** (*had noticed*) adds a sense of mystery." },
+   { "label": "Setting & character", "text": "Amira had been walking along the foreshore for an hour, collecting broken clay pipes for her history project. She was about to give up when she saw it.", "note": "We learn **who**, **where** and **why** without a long description. The past perfect continuous shows what she had been doing." },
+   { "label": "Rising tension", "text": "The note inside was dated 1940 and written in pencil: \"If you find this, tell my sister I kept my promise.\" Below it was an address in Bermondsey and a name, Joan. Amira's hands were shaking as she typed the address into her phone.", "note": "The tension **rises**: questions appear (Who wrote it? What promise?). Specific details make it feel real." },
+   { "label": "Climax & resolution", "text": "The house was still there. The woman who opened the door was ninety-three, and when Amira read her the note, she sat down very slowly. \"He promised he'd come back,\" Joan whispered. \"He never did, so I always thought he had forgotten.\" Amira held her hand. For a long time, neither of them said a word.", "note": "The **climax** is the most emotional moment. A quiet ending can be more powerful than a dramatic one." }
+  ]
+ },
+ "useful": ["As soon as", "No sooner… than", "Without warning,", "It was only when… that", "By the time", "Meanwhile,", "had been -ing", "glinting, whispered, trembling"],
+ "think": [
+  "Who finds the bottle? Give them a name and one interesting detail (a hobby, a worry, a secret).",
+  "Who wrote the message, and when? What does it say? Why did they put it in the river?",
+  "What does your main character decide to do, and what problem or danger do they face?",
+  "What is the most emotional or exciting moment of your story? How will it end?"
+ ],
+ "plan": [
+  { "label": "Hook", "hint": "Start in the middle of the action or with something strange. Make the reader curious.", "starters": ["Nobody else had noticed…", "It was the strangest thing…", "The tide had gone out, and…"] },
+  { "label": "Setting & character", "hint": "Who is the character? What had they been doing? Keep it short.", "starters": ["… had been … for hours when…", "She was about to … when…"] },
+  { "label": "Rising tension", "hint": "Reveal the message. What questions does it raise? What does the character do?", "starters": ["The note inside said: \"…\"", "It was only when … that she realised…", "Without warning, …"] },
+  { "label": "Climax & resolution", "hint": "The most exciting or emotional moment, then a short ending.", "starters": ["By the time…, …", "For a long time, …", "In the end, …"] }
+ ],
+ "checklist": [
+  "My first sentence is a hook that makes the reader curious.",
+  "I used the past perfect (and maybe the past perfect continuous) to show earlier events.",
+  "The tension builds before the climax; I didn't give the ending away too early.",
+  "I used specific details (names, places, objects) instead of general words.",
+  "I used varied sentence lengths: some short sentences for drama, some longer ones.",
+  "My ending is satisfying and connected to the beginning."
+ ],
+ "improve": "Rewrite one sentence to **show** an emotion instead of **telling** it (not *She was scared* but *Her hands were shaking*)."
+}

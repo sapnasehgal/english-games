@@ -1,0 +1,31 @@
+{
+ "place": "london", "level": "A2",
+ "title": "A Day Out in London",
+ "topic": "Past simple: regular and irregular verbs",
+ "explain": [
+  "We use the **past simple** for finished actions in the past: *yesterday, last week, in 2019, two days ago*.",
+  "Regular verbs add **-ed**: visit → **visited**, walk → **walked**, stop → **stopped**, study → **studied**.",
+  "Many common verbs are **irregular**: go → **went**, see → **saw**, eat → **ate**, take → **took**, buy → **bought**.",
+  "Negatives and questions use **did** + the base verb: I **didn't go**. **Did** you **see** Big Ben?"
+ ],
+ "examples": [
+  { "en": "Last summer we **visited** London.", "note": "visit + -ed" },
+  { "en": "We **went** on the London Eye and **saw** the whole city.", "note": "go → went, see → saw (irregular)" },
+  { "en": "I **didn't buy** a souvenir.", "note": "didn't + base verb (not *didn't bought*)" },
+  { "en": "**Did** you **take** the Tube?", "note": "did + base verb" }
+ ],
+ "es": "En pasado, las negaciones y preguntas usan **did** + verbo base: *Did you go?* (no *Did you went?*).",
+ "ca": "En passat, les negacions i preguntes fan servir **did** + verb base: *I didn't see* (no *I didn't saw*).",
+ "questions": [
+  { "type": "mcq", "q": "Yesterday we ___ the British Museum.", "options": ["visited", "visit", "visiting"], "explain": "Finished action yesterday → past simple: **visited**." },
+  { "type": "mcq", "q": "We ___ fish and chips for lunch.", "options": ["ate", "eated", "eat"], "explain": "*Eat* is irregular: eat → **ate**." },
+  { "type": "gap", "q": "Last year, my family ___ (go) to London by train.", "answer": "went", "explain": "go → **went** (irregular)." },
+  { "type": "gap", "q": "I ___ (take) lots of photos of Tower Bridge.", "answer": "took", "explain": "take → **took** (irregular)." },
+  { "type": "gap", "q": "The bus ___ (stop) outside Buckingham Palace.", "answer": "stopped", "explain": "Short verbs ending consonant-vowel-consonant double the last letter: stop → **stopped**." },
+  { "type": "fix", "q": "We didn't saw the King.", "answer": "We didn't see the King.", "explain": "After **didn't**, use the base verb: didn't **see**." },
+  { "type": "fix", "q": "My sister buyed a red bus toy.", "answer": "My sister bought a red bus toy.", "explain": "buy → **bought** (irregular)." },
+  { "type": "mcq", "q": "___ you ride a double-decker bus?", "options": ["Did", "Do you did", "Were"], "explain": "Past simple questions: **Did** + subject + base verb." },
+  { "type": "order", "words": ["We", "walked", "along", "the", "river", "yesterday"], "answer": "We walked along the river yesterday", "explain": "Subject + verb + place + time." },
+  { "type": "order", "words": ["Did", "you", "like", "the", "museum"], "answer": "Did you like the museum", "accept": ["Did you like the museum?"], "explain": "Question: Did + subject + base verb + rest." }
+ ]
+}

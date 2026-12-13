@@ -1,0 +1,43 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "title": "Music and History in Kingston",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Bob Marley Museum audio guide",
+  "script": "Welcome to the Bob Marley Museum at 56 Hope Road in Kingston. This wooden house was Bob Marley's home, and it was also where he recorded music with his band, the Wailers. Bob Marley was born in 1945 in a small village called Nine Mile, in the countryside of Jamaica. As a teenager, he moved to Kingston, where he started making music with his friends. At first they played ska, a fast, happy style of Jamaican music. Later, Marley became the most famous reggae singer in the world. His songs talk about love, freedom and bringing people together. In 1976, two days before a free concert for peace, Marley was attacked in this house, but he still performed at the concert. He died in 1981, when he was only thirty-six. As you walk around, look at the gold records on the walls, and don't miss his kitchen, which still looks the way it did in the 1970s.",
+  "questions": [
+   { "type": "mcq", "q": "What was the house on Hope Road?", "options": ["Bob Marley's home and a place where he recorded music", "a concert hall", "a school for musicians"], "explain": "It was his home and where he recorded music with the Wailers." },
+   { "type": "mcq", "q": "Where was Bob Marley born?", "options": ["in a village called Nine Mile", "in Kingston", "in Montego Bay"], "explain": "\"He was born in a small village called Nine Mile.\"" },
+   { "type": "mcq", "q": "What kind of music did Marley and his friends play at first?", "options": ["ska", "reggae", "jazz"], "explain": "\"At first they played ska.\"" },
+   { "type": "tf", "q": "Bob Marley did not perform at the peace concert in 1976.", "answer": "false", "explain": "He was attacked two days before, but he still performed." }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Out of Many, One People",
+  "paragraphs": [
+   "The first people to live in Jamaica were the Taíno. They called the island Xaymaca, which probably meant \"land of wood and water\". Christopher Columbus arrived in 1494, and soon afterwards Spain took control of the island. Sadly, most of the Taíno died from violence, hard work and new diseases that the Europeans brought.",
+   "In 1655, the English captured Jamaica from Spain. Over the next two centuries, the island became one of the biggest producers of sugar in the world. The sugar plantations depended on the work of enslaved Africans, who were taken to Jamaica against their will and treated very cruelly. Some escaped to the mountains, where they formed free communities. They became known as the Maroons.",
+   "Slavery was finally ended in the British colonies in the 1830s. In the following years, workers also came from India and China, and their families added new foods and traditions to Jamaican life.",
+   "On 6 August 1962, Jamaica became an independent country. Its motto is \"Out of Many, One People\", which describes the mix of cultures that make up the nation. The colours of the flag also have meanings: green for the land, gold for the sunshine and natural wealth, and black for the strength and creativity of the people."
+  ],
+  "glossary": [
+   { "word": "take control", "meaning": "to start ruling a place", "es": "tomar el control", "ca": "prendre el control" },
+   { "word": "plantation", "meaning": "a very large farm growing one crop, like sugar", "es": "plantación", "ca": "plantació" },
+   { "word": "enslaved", "meaning": "forced to work for others with no freedom", "es": "esclavizado", "ca": "esclavitzat" },
+   { "word": "escape", "meaning": "to get away from a place or danger", "es": "escapar", "ca": "escapar-se" },
+   { "word": "independent", "meaning": "not ruled by another country", "es": "independiente", "ca": "independent" },
+   { "word": "motto", "meaning": "a short sentence that shows the ideas of a country or group", "es": "lema", "ca": "lema" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "What did the Taíno call the island?", "options": ["Xaymaca", "Jamaica", "Hope"], "explain": "They called it Xaymaca, probably \"land of wood and water\"." },
+   { "type": "tf", "q": "The English captured Jamaica from Spain in 1655.", "answer": "true", "explain": "\"In 1655, the English captured Jamaica from Spain.\"" },
+   { "type": "mcq", "q": "Who were the Maroons?", "options": ["people who escaped slavery and lived freely in the mountains", "Spanish soldiers", "sugar farmers from England"], "explain": "Enslaved people who escaped to the mountains formed free communities called the Maroons." },
+   { "type": "mcq", "q": "Which other groups came to work in Jamaica after slavery ended?", "options": ["workers from India and China", "workers from Brazil and Peru", "nobody new came"], "explain": "\"Workers also came from India and China.\"" },
+   { "type": "tf", "q": "Jamaica became independent in 1962.", "answer": "true", "explain": "On 6 August 1962." },
+   { "type": "mcq", "q": "What does the gold on the flag represent?", "options": ["sunshine and natural wealth", "the land", "the strength of the people"], "explain": "Green is the land, gold is sunshine and natural wealth, black is the strength and creativity of the people." }
+  ]
+ }
+}

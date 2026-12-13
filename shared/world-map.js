@@ -104,8 +104,8 @@
    * Sadie travels: she is in London on even days and New York on odd days.
    */
   const places = [
-    { id: "tess", name: "Tess", char: "tess", place: "The Cove", home: true, game: "Tess's Tide Pools", href: "games/tide-pools/index.html",
-      status: ["Tess is napping in the warm tide pools.", "Tess is counting shells. She never forgets a number!", "Tess is teaching the baby turtles to swim."] },
+    { id: "tess", name: "Tess", char: "tess", place: "Kingston", country: "Jamaica", tz: "America/Jamaica", pin: [-76.79, 17.99], badge: [258, 262], game: "Tess's Tide Pools", href: "games/tide-pools/index.html",
+      status: ["Tess is visiting the turtle nesting beaches in Jamaica.", "Tess is swimming over the coral reefs near Montego Bay.", "Tess is listening to reggae music in Kingston.", "Tess is counting the baby turtles on the beach. She never forgets a number!"] },
     { id: "henry", name: "Henry", char: "henry", place: "The Cove", home: true, game: "Henry's Sandcastle Rescue", href: "games/sandcastle-rescue/index.html",
       status: ["Henry is building a brand-new sandcastle.", "Henry is trying on a shiny new shell.", "Henry is watching the waves. He hopes they stay small today!"] },
     { id: "sadie", name: "Captain Sadie", char: "sadie", game: "Sadie's Big City Race", href: "games/city-race/index.html", travels: true,
@@ -123,7 +123,7 @@
       status: ["Finn is training for Splash Dash in Marina Bay.", "Finn is practising his jumps near the Singapore Flyer.", "Finn is exploring the giant trees at Gardens by the Bay."] },
   ];
 
-  const COVE = { pin: [-38, 18], badges: { tess: [338, 282], henry: [450, 282] } };
+  const COVE = { pin: [-38, 18], badges: { henry: [430, 290] } };
 
   global.CoveWorld = { W, H, project, draw, places, COVE };
 })(typeof window !== "undefined" ? window : globalThis);

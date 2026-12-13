@@ -1,0 +1,31 @@
+{
+ "place": "london", "level": "B1",
+ "title": "It Was Raining When…",
+ "topic": "Past simple vs past continuous",
+ "explain": [
+  "The **past continuous** (was/were + -ing) describes an action **in progress** at a moment in the past: *At 3 pm I **was walking** along the Thames.*",
+  "The **past simple** describes a **complete** action, often one that interrupts: *I **was walking** along the Thames when it **started** to rain.*",
+  "Use **when** before the short, interrupting action, and **while** before the longer action: ***While** we **were waiting** for the bus, we **saw** a fox.*",
+  "We don't usually use the continuous with state verbs like *know, like, want, believe*: *I **knew** the way* (not *I was knowing*)."
+ ],
+ "examples": [
+  { "en": "We **were having** tea when the band **started** to play.", "note": "long action (continuous) + interruption (simple)" },
+  { "en": "**While** I **was taking** a photo, a pigeon **landed** on my head!", "note": "while + continuous" },
+  { "en": "The guards **marched** past, **stopped** and **turned**.", "note": "a sequence of complete actions → past simple" },
+  { "en": "At midnight, the city **was** still **sleeping**.", "note": "in progress at a time" }
+ ],
+ "es": "El **past continuous** (was/were + -ing) es como el pretérito imperfecto *estaba caminando*; el **past simple** es como el indefinido *empezó*.",
+ "ca": "El **past continuous** és com *estava caminant*; el **past simple** és com *va començar*.",
+ "questions": [
+  { "type": "mcq", "q": "I ___ along the South Bank when I met my old teacher.", "options": ["was walking", "walked", "were walking"], "explain": "Long action in progress (**was walking**) interrupted by *met*." },
+  { "type": "mcq", "q": "While we were queuing for the London Eye, it ___ to rain.", "options": ["started", "was starting", "starts"], "explain": "The short, interrupting action → past simple: **started**." },
+  { "type": "gap", "q": "At 9 o'clock yesterday, we ___ (have) breakfast in Covent Garden.", "answer": ["were having"], "explain": "An action in progress at a specific time → **were having**." },
+  { "type": "gap", "q": "The guide ___ (tell) us a story when a phone rang.", "answer": ["was telling"], "explain": "Long action interrupted → **was telling**." },
+  { "type": "gap", "q": "When the show finished, everybody ___ (stand) up and clapped.", "answer": ["stood"], "explain": "A sequence of complete actions → past simple: **stood** (irregular)." },
+  { "type": "fix", "q": "I was knowing the way to the station.", "answer": "I knew the way to the station.", "explain": "*Know* is a state verb: we don't use it in the continuous → **knew**." },
+  { "type": "fix", "q": "While she walked to the museum, she was finding a wallet.", "answer": "While she was walking to the museum, she found a wallet.", "accept": ["While she was walking to the museum she found a wallet."], "explain": "The long action needs the continuous (**was walking**) and the short one the simple (**found**)." },
+  { "type": "mcq", "q": "What ___ when the lights went out?", "options": ["were you doing", "did you do", "you were doing"], "explain": "Asking about an action in progress → **were you doing**." },
+  { "type": "order", "words": ["The", "sun", "was", "shining", "when", "we", "arrived"], "answer": "The sun was shining when we arrived", "explain": "Background (continuous) + *when* + event (simple)." },
+  { "type": "order", "words": ["While", "they", "were", "shopping,", "somebody", "stole", "their", "map"], "answer": "While they were shopping, somebody stole their map", "explain": "*While* + long action, then the short action." }
+ ]
+}

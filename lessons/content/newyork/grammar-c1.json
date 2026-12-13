@@ -1,0 +1,31 @@
+{
+ "place": "newyork", "level": "C1",
+ "title": "Never Have I Seen Such a Skyline",
+ "topic": "Emphasis: negative inversion and cleft sentences",
+ "explain": [
+  "After a **negative or limiting adverbial** at the start of a sentence, we invert the subject and auxiliary (like a question): ***Never have I seen** such a skyline.* ***Rarely does** the city sleep.* ***Not only did** they build it fast, **but** they also built it high.*",
+  "Common starters: **Never, Rarely, Seldom, Hardly… when, No sooner… than, Not only… but also, Only then, Under no circumstances, At no time, Little did…**",
+  "If there is no auxiliary, add **do/does/did**: *Rarely **do** tourists **visit** that neighbourhood.*",
+  "**Cleft sentences** also add emphasis: ***What** I love about New York **is** the energy.* ***It was** the subway **that** changed the city.*"
+ ],
+ "examples": [
+  { "en": "**No sooner had** we **arrived** **than** it started to pour.", "note": "No sooner + past perfect inversion + than" },
+  { "en": "**Little did** the workers **know** that their bridge would become a symbol.", "note": "Little did + subject + base verb" },
+  { "en": "**Only after** the fire of 1911 **were** safety laws improved.", "note": "Only after… → inversion in the main clause" },
+  { "en": "**What** surprised me most **was** how friendly people were.", "note": "What-cleft" }
+ ],
+ "es": "Es parecido al énfasis del español (*Nunca había visto…*), pero en inglés hay que **invertir** el auxiliar: *Never **have I** seen*, no *Never I have seen*.",
+ "ca": "És semblant a l'èmfasi en català (*Mai no havia vist…*), però en anglès cal **invertir** l'auxiliar: *Never **have I** seen*, no *Never I have seen*.",
+ "questions": [
+  { "type": "mcq", "q": "Rarely ___ such a crowd in Times Square on a weekday.", "options": ["do you see", "you see", "you do see"], "explain": "Negative adverbial (*Rarely*) + inversion with **do** → **do you see**." },
+  { "type": "mcq", "q": "Hardly had the parade started ___ it began to rain.", "options": ["when", "than", "that"], "explain": "**Hardly… when**. (*No sooner… than*.)" },
+  { "type": "gap", "q": "Not only ___ the subway cheap, but it also runs all night. (one word)", "answer": ["is"], "explain": "*Not only* + inversion: **is** the subway…" },
+  { "type": "gap", "q": "Never before ___ I felt so small as when I stood beneath those towers. (one word)", "answer": ["had"], "explain": "Past perfect inversion: Never before **had** I felt…" },
+  { "type": "gap", "q": "___ I enjoyed most was the view from the ferry. (one word, cleft sentence)", "answer": ["What"], "explain": "What-cleft: **What** I enjoyed most **was**…" },
+  { "type": "fix", "q": "Never I have tasted a better bagel.", "answer": "Never have I tasted a better bagel.", "explain": "After *Never* at the start, invert: **have I**." },
+  { "type": "fix", "q": "Little they knew what was waiting for them in the city.", "answer": "Little did they know what was waiting for them in the city.", "explain": "*Little* needs inversion with **did**: Little **did they know**." },
+  { "type": "mcq", "q": "Which sentence is correct?", "options": ["Under no circumstances should you leave your bag unattended.", "Under no circumstances you should leave your bag unattended.", "Under no circumstances you leave should your bag unattended."], "explain": "*Under no circumstances* + inversion: **should you** leave." },
+  { "type": "order", "words": ["It", "was", "the", "music", "that", "made", "me", "fall", "in", "love", "with", "Harlem"], "answer": "It was the music that made me fall in love with Harlem", "explain": "It-cleft: *It was* + focus + *that* + rest." },
+  { "type": "order", "words": ["Only", "then", "did", "I", "understand", "the", "city"], "answer": "Only then did I understand the city", "explain": "*Only then* + inversion with **did**." }
+ ]
+}

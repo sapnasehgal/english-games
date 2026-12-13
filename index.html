@@ -69,7 +69,7 @@
     .explore { margin-top: 28px; }
     .explore h2, .news h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 22px; }
     .section-sub { margin: 0 0 12px; color: var(--muted); font-weight: 700; }
-    .trips { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; }
+    .trips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
     /* "Free! Try me!" label */
     .free-tag { display: inline-block; padding: 3px 9px; border-radius: 999px; background: #FFC83D; color: #075384; font-size: 11px; font-weight: 900; letter-spacing: .01em; white-space: nowrap; box-shadow: 0 2px 6px rgba(7,83,132,.18); }
     .city .free-tag { position: absolute; left: -18px; top: -15px; transform: rotate(-6deg); font-size: 10px; padding: 2px 7px; }
@@ -96,12 +96,18 @@
       color: inherit;
       transition: transform .15s ease, box-shadow .15s ease;
     }
-    a.trip:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(7,83,132,.14); }
+    a.trip:hover, .trip.go-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(7,83,132,.14); }
+    .trip.go-card { cursor: pointer; }
+    .trip.go-card:focus-visible { outline: 3px solid var(--cove-blue); outline-offset: 2px; }
     .trip h3 { margin: 0; color: var(--c); font-size: 18px; }
     .trip .country { color: var(--muted); font-size: 13px; font-weight: 700; }
     .trip .dots { display: flex; gap: 5px; }
     .trip .dots i { flex: 1; height: 24px; display: grid; place-items: center; border-radius: 8px; border: 1.5px dashed #D9C7AE; color: #B9A589; font-size: 11px; font-weight: 900; font-style: normal; }
     .trip .dots i.got { border: 0; background: var(--c); color: #fff; }
+    .trip .acts { display: grid; gap: 4px; margin-top: auto; }
+    .trip .acts a { color: var(--deep-sea); font-size: 13px; font-weight: 900; text-decoration: none; padding: 3px 0; }
+    .trip .acts .tick { color: #00A37A; }
+    .trip .acts a:hover { color: var(--c); text-decoration: underline; }
     .trip .go { margin-top: auto; color: var(--deep-sea); font-size: 13px; font-weight: 900; }
     .trip.soon { opacity: .6; }
     .trip.soon .go { color: var(--muted); }
@@ -114,6 +120,7 @@
     }
     .world-inner { max-width: 1240px; margin: 0 auto; }
     .world-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .cove-link { cursor: pointer; } .cove-link:hover #cove > ellipse { stroke: #FFD84D; }
     h1, h2, .brand-name { font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", sans-serif; font-weight: 600; }
     .world-head h1 { margin: 0; color: var(--deep-sea); font-size: clamp(24px, 3.2vw, 36px); line-height: 1.1; }
     .world-head p { margin: 4px 0 0; color: var(--muted); font-weight: 700; }
@@ -363,6 +370,7 @@
           <h2>Welcome to The Teaching Cove</h2>
           <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, and <b>Finn</b> the crab.</p>
           <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
+          <p><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a></p>
           <p class="free-note"><span class="free-tag">Free! Try me!</span> Places with this label can be played without logging in. To play all the other games and lessons, you need a login from Dr. Sapna.</p>
           <p class="small">Our map is a simple drawing of the world, so it isn't 100% accurate. Some places are moved a little so everyone fits.</p>
         </div>
@@ -370,7 +378,7 @@
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
           <div>
             <h2>How your passport works</h2>
-            <p>Every place on the map has a listening and reading lesson: London, New York, Halifax, Seoul, Singapore, Malta and Gibraltar. To start one, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. Score <b>80% or more</b> to earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>.</p>
+            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, and 📝 Writing (all five steps). Some places only have Listen &amp; read for now.</p>
             <p>Complete every available level from A2 up to your profile level at a place to earn its country flag stamp. Your passport always shows the stamps that match your level.</p>
             <p><b>The passport is only for students with a login.</b> You can try the free lessons without one, but to collect and keep your stamps, you need a login from Dr. Sapna.</p>
           </div>
@@ -445,14 +453,14 @@
             <g id="routes" fill="none" stroke-width="2.4"></g>
 
             <!-- The Cove: home island -->
-            <g id="cove">
+            <a href="characters.html" class="cove-link" aria-label="The Cove: meet the characters"><title>The Cove: meet the characters</title><g id="cove">
               <circle r="62" fill="url(#coveGlow)"/>
               <ellipse rx="44" ry="20" fill="#A8E3F2" stroke="#fff" stroke-width="3"/>
               <path d="M-30 4 C-30 -10 -8 -16 6 -14 C24 -12 34 -4 30 6 C26 14 -26 16 -30 4Z" fill="#F4E6D6" stroke="#D9B48F" stroke-width="1.5"/>
               <path d="M-4 -12 C-2 -24 0 -30 2 -36" stroke="#8A6A4A" stroke-width="3" fill="none" stroke-linecap="round"/>
               <g fill="#00B887"><path d="M2 -36 q12 -6 20 2 q-10 -2 -20 0z"/><path d="M2 -36 q-12 -6 -20 2 q10 -2 20 0z"/><path d="M2 -36 q4 -12 14 -12 q-8 4 -14 12z"/></g>
-              <text y="34" text-anchor="middle" font-family="inherit" font-weight="900" font-size="14" fill="#075384" stroke="#fff" stroke-width="4" paint-order="stroke">The Cove</text>
-            </g>
+              <text y="34" text-anchor="middle" font-family="inherit" font-weight="900" font-size="14" fill="#075384" stroke="#fff" stroke-width="4" paint-order="stroke">The Cove ⭐</text>
+            </g></a>
             <g id="pins"></g>
           </svg>
           <div id="people"></div>
@@ -462,7 +470,7 @@
 
       <section class="explore" aria-labelledby="exploreTitle">
         <h2 id="exploreTitle">Explore the world</h2>
-        <p class="section-sub">Listen and read about each place. Score 80% to earn a passport stamp for your level.</p>
+        <p class="section-sub">Listen, read, practise grammar and write about each place. Finish every activity at a place (80%+ in Listen &amp; read and Grammar, plus the Writing) to earn its passport stamp for your level. ✓ = done at your level.</p>
         <div class="trips" id="trips"></div>
 
         <aside class="suggest" aria-labelledby="suggestTitle">
@@ -531,6 +539,7 @@
         button.classList.add("active");
         button.setAttribute("aria-pressed", "true");
         localStorage.setItem("cove-level", button.dataset.level);
+        if (typeof renderTrips === "function") renderTrips();   // update the ✓ ticks for this level
       });
     });
     if (window.Cove && Cove.sound) Cove.sound.bindButton(document.getElementById("soundButton"));
@@ -647,7 +656,7 @@
     const draw = (id) => (window.Cove && Cove.chars && Cove.chars[id] ? Cove.chars[id]() : "");
 
     document.getElementById("today").textContent =
-      now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + " · Tap a character to play";
+      now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + " · Tap a character to play a game, or a 🎧 place name for lessons";
 
     function localTime(tz) {
       const d = new Date();
@@ -676,10 +685,10 @@
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - lift;
       return `M${a.x} ${a.y} Q${mx} ${my} ${b.x} ${b.y}`;
     };
-    const addPin = (lonlat, label, dx, dy, href) => {
+    const addPin = (lonlat, label, dx, dy, href, noFreeTag) => {
       const p = W.project(...lonlat);
       pins.push(`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#075384" stroke="#fff" stroke-width="2"/>`);
-      const free = href && Cove.isFreePage && Cove.isFreePage(href) ? '<span class="free-tag">Free! Try me!</span>' : "";
+      const free = href && !noFreeTag && Cove.isFreePage && Cove.isFreePage(href) ? '<span class="free-tag">Free! Try me!</span>' : "";
       if (label && href) labels.push(`<a class="city place-link" href="${href}" style="${pct(p.x + dx, p.y + dy)}" title="Explore ${label}: listening &amp; reading">${free}${label} 🎧</a>`);
       else if (label) labels.push(`<span class="city" style="${pct(p.x + dx, p.y + dy)}">${label}</span>`);
       return p;
@@ -695,12 +704,13 @@
     const ny = W.project(...W.places.find((p) => p.id === "sadie").stops.nyc.pin);
     routes.push(`<path class="route" d="${curve(ny, lon, 46)}" stroke="#075384" stroke-opacity=".55"/>`);
 
-    addPin([-0.1, 51.5], sadieCity === "london" ? "" : "London", 22, -10);
-    addPin([-74, 40.7], "New York", -34, 18, "lessons/index.html?place=newyork");
-    addPin([127, 37.5], "", 0, 0);
-    addPin([103.8, 1.35], "", 0, 0);
+    addPin([-0.1, 51.5], "London", 22, -10, "lessons/index.html?place=london", sadieCity === "london"); // Sadie's badge already says Free when she's in London
+    addPin([-74, 40.7], "New York", -34, 18, "lessons/index.html?place=newyork", sadieCity === "nyc"); // Sadie's badge already says Free when she's in NYC
+    addPin([127, 37.5], "Seoul", 0, 18, "lessons/index.html?place=seoul");
+    addPin([103.8, 1.35], "Singapore", -8, 20, "lessons/index.html?place=singapore");
     addPin([14.5, 35.9], "Malta", 8, 16, "lessons/index.html?place=malta");
     addPin([-5.35, 36.14], "Gibraltar", -10, 20, "lessons/index.html?place=gibraltar");
+    addPin([-76.79, 17.99], "Kingston", -4, -16, "lessons/index.html?place=jamaica");
     addPin([-63.5752, 44.6488], "Halifax", 26, 44, "lessons/index.html?place=novascotia");
 
     document.getElementById("routes").innerHTML = routes.join("");
@@ -749,18 +759,30 @@
     function renderTrips(targetLevel) {
       targetLevel = targetLevel || profileLevel();
       const available = Cove.passport.availableLevels(targetLevel);
+      // ✓ ticks: logged in = the profile level; not logged in = the level chosen at the top
+      const tickLevel = currentProfile()?.level || localStorage.getItem("cove-level") || "A2";
       document.getElementById("stampCount").textContent = Cove.passport.count(targetLevel) || "";
       document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
         const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
         const flag = Cove.passport.countryComplete(p.id, targetLevel);
         const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
-          <span class="go">${p.ready ? "Listen &amp; read →" : "Coming soon"}</span>`;
+          ${p.ready ? `<div class="acts">${["read", "grammar", "writing"].map((k) => { const d = Cove.passport.done(p.id, tickLevel)[k] || (k === "read" && Cove.passport.get(p.id, tickLevel)); const page = { read: "index", grammar: "grammar", writing: "writing" }[k]; return `<a href="lessons/${page}.html?place=${p.id}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${d ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>` : '<span class="go">Coming soon</span>'}`;
         return p.ready
-          ? `<a class="trip" style="--c:${p.color}" href="lessons/index.html?place=${p.id}">${inner}</a>`
+          ? `<div class="trip go-card" style="--c:${p.color}" data-href="lessons/index.html?place=${p.id}" role="link" tabindex="0" aria-label="${p.name}: Listen &amp; read">${inner}</div>`
           : `<div class="trip soon" style="--c:${p.color}">${inner}</div>`;
       }).join("");
     }
     renderTrips();
+    // The whole card opens Listen & read; the Grammar and Writing links inside still go to their own pages
+    const tripsEl = document.getElementById("trips");
+    const openTrip = (e) => {
+      const card = e.target.closest(".go-card");
+      if (!card || e.target.closest("a")) return;
+      if (e.type === "keydown" && e.key !== "Enter") return;
+      location.href = card.dataset.href;
+    };
+    tripsEl.addEventListener("click", openTrip);
+    tripsEl.addEventListener("keydown", openTrip);
 
     // A compact leaderboard preview, integrated into the game map page
     function escLeaderboard(value) {

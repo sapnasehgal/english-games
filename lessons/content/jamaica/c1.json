@@ -1,0 +1,43 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "title": "Language, Identity and Brand Jamaica",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Tom, a British journalist",
+  "script": "Spend a day in Kingston and you'll hear two languages, often in the same conversation. Standard English is the language of government, the courts and most schoolbooks, yet the language of the street, the radio phone-in and the family kitchen is very often Jamaican, or Patois, as it's popularly known. For generations, Patois was dismissed as broken English, something to be corrected at school. Linguists, however, have long argued that it's a language in its own right, with a grammar and sound system of its own, shaped by West African languages as well as English. Attitudes have shifted noticeably. In 2012, a translation of the New Testament into Jamaican was published, which for many people was a powerful statement that their everyday language could carry serious meaning. Not everyone is convinced. Some parents worry that greater use of Patois in classrooms could hold children back in a world where Standard English opens doors. Others counter that children learn best when they aren't made to feel ashamed of the way they speak at home. What's striking is that the debate is no longer about whether Patois matters, but about how two languages can share the same classroom.",
+  "questions": [
+   { "type": "mcq", "q": "How does the speaker describe the use of the two languages?", "options": ["Standard English dominates formal settings, while Patois is common in everyday life.", "Patois is used only in the countryside.", "Standard English has almost disappeared."], "explain": "He contrasts government, courts and schoolbooks with the street, radio and family kitchen." },
+   { "type": "mcq", "q": "What position have linguists taken on Patois?", "options": ["It is a language in its own right.", "It is a simplified form of English.", "It should be replaced by Standard English."], "explain": "\"Linguists have long argued that it's a language in its own right.\"" },
+   { "type": "tfng", "q": "The New Testament translation was welcomed by every Jamaican.", "answer": "ng", "explain": "He says it was a powerful statement for many people; he does not say everyone welcomed it (and later notes that not everyone is convinced about Patois in schools)." },
+   { "type": "mcq", "q": "What does the speaker conclude about the debate?", "options": ["It has moved on to how both languages can coexist in education.", "It has been settled in favour of Standard English.", "It is no longer discussed."], "explain": "\"The debate is no longer about whether Patois matters, but about how two languages can share the same classroom.\"" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Who Owns Brand Jamaica?",
+  "paragraphs": [
+   "Few countries of Jamaica's size enjoy such global name recognition. Reggae, sprinting champions and images of white-sand beaches have turned the island into what marketers like to call a brand. In 2018, reggae music was added to UNESCO's list of the Intangible Cultural Heritage of Humanity, an acknowledgement of its influence far beyond the Caribbean. Yet a strong brand raises an uncomfortable question: who actually benefits when the world consumes Jamaican culture?",
+   "Tourism is the clearest example. It is one of the country's largest sources of foreign income, and it employs a great many people. Critics point out, however, that a considerable share of the money spent by visitors never reaches local communities. All-inclusive resorts, often owned by international companies, can keep guests inside their gates for an entire holiday, so that nearby restaurants, guides and craft sellers see little of the spending. Economists refer to this as leakage.",
+   "A similar tension surrounds culture itself. Reggae rhythms, Jamaican slang and Rastafarian imagery appear in advertising and fashion around the world, frequently without credit or payment to the communities that created them. Supporters of cultural exchange argue that such borrowing is how music and art have always travelled; opponents reply that exchange is only fair when the originators share in the recognition and the profits.",
+   "None of this suggests that Jamaica should close its doors. Rather, the challenge lies in designing tourism and cultural industries so that more of the value stays on the island: community tourism projects, protection of intellectual property for local artists, and education that equips young Jamaicans to own businesses, not merely to staff them. The brand, in other words, is only as valuable as the share of it that Jamaicans themselves control."
+  ],
+  "glossary": [
+   { "word": "name recognition", "meaning": "how well people know a name", "es": "reconocimiento de marca", "ca": "reconeixement de marca" },
+   { "word": "intangible", "meaning": "that cannot be touched, like traditions or music", "es": "inmaterial", "ca": "immaterial" },
+   { "word": "leakage", "meaning": "money that leaves a local economy instead of staying in it", "es": "fuga (de ingresos)", "ca": "fuga (d'ingressos)" },
+   { "word": "credit", "meaning": "public recognition for something you created", "es": "reconocimiento, mérito", "ca": "reconeixement, mèrit" },
+   { "word": "intellectual property", "meaning": "legal rights over ideas, music, designs, etc.", "es": "propiedad intelectual", "ca": "propietat intel·lectual" },
+   { "word": "equip", "meaning": "to give someone the skills or tools they need", "es": "preparar, dotar", "ca": "preparar, dotar" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "What \"uncomfortable question\" does the writer raise?", "options": ["who benefits when the world consumes Jamaican culture", "whether reggae deserves UNESCO recognition", "why Jamaica is so well known"], "explain": "The end of the first paragraph states the question." },
+   { "type": "mcq", "q": "What does \"leakage\" refer to in this context?", "options": ["tourist spending that does not reach local communities", "damage to hotels from water", "the loss of traditional music"], "explain": "Money spent by visitors that never reaches local communities." },
+   { "type": "tfng", "q": "All-inclusive resorts are always owned by foreign companies.", "answer": "false", "explain": "The text says they are \"often\" owned by international companies, not always." },
+   { "type": "mcq", "q": "How do opponents of cultural borrowing define fair exchange?", "options": ["when the originators share in the recognition and profits", "when no one borrows from another culture", "when advertising is banned"], "explain": "\"Exchange is only fair when the originators share in the recognition and the profits.\"" },
+   { "type": "tfng", "q": "The writer believes Jamaica should limit the number of tourists.", "answer": "false", "explain": "He says this does not suggest Jamaica should close its doors; the aim is to keep more value on the island." },
+   { "type": "mcq", "q": "Which solution does the writer NOT mention?", "options": ["banning foreign-owned hotels", "community tourism projects", "protecting local artists' intellectual property"], "explain": "The writer suggests community tourism, intellectual property protection and education, but not banning foreign hotels." }
+  ]
+ }
+}

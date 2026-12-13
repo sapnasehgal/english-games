@@ -1,0 +1,43 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "title": "Hello from Jamaica",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Shanice, a guide on a turtle beach",
+  "script": "Good evening, everyone, and welcome to our turtle beach! My name is Shanice. Every year, sea turtles come to this beach to lay their eggs. The mother turtle digs a hole in the sand with her back flippers. She lays about one hundred eggs, and then she goes back to the sea. The eggs stay in the warm sand for about two months. Then the baby turtles come out, usually at night, and they walk to the water. Tonight, please be very quiet. Don't use your phone light, because bright lights confuse the babies. And please don't touch the turtles. Just watch. It's a very special moment!",
+  "questions": [
+   { "type": "mcq", "q": "What do the sea turtles do on this beach?", "options": ["They lay their eggs.", "They sleep in the sun.", "They eat fish."], "explain": "\"Sea turtles come to this beach to lay their eggs.\"" },
+   { "type": "mcq", "q": "How many eggs does a mother turtle lay?", "options": ["about one hundred", "about ten", "about one thousand"], "explain": "\"She lays about one hundred eggs.\"" },
+   { "type": "mcq", "q": "When do the baby turtles usually come out?", "options": ["at night", "in the morning", "at lunchtime"], "explain": "\"The baby turtles come out, usually at night.\"" },
+   { "type": "tf", "q": "Visitors can use their phone lights to see the babies.", "answer": "false", "explain": "Shanice says: \"Don't use your phone light, because bright lights confuse the babies.\"" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Welcome to Jamaica",
+  "paragraphs": [
+   "Jamaica is an island in the Caribbean Sea. It is south of Cuba. About three million people live there, and the capital city is Kingston. The official language is English, but many people also speak Jamaican Patois at home and with friends.",
+   "Jamaica is famous for its beautiful beaches, green mountains and warm weather. The highest mountains are the Blue Mountains. Farmers grow coffee there, and Blue Mountain coffee is famous all over the world.",
+   "Music is very important in Jamaica. Reggae music comes from Jamaica, and the most famous reggae singer is Bob Marley. Jamaica is also famous for sport. The runner Usain Bolt is from Jamaica. He is one of the fastest men in history.",
+   "Do you like spicy food? Try jerk chicken! The national dish of Jamaica is ackee and saltfish. Ackee is a fruit, and people cook it with salted fish, onions and peppers."
+  ],
+  "glossary": [
+   { "word": "island", "meaning": "land with water all around it", "es": "isla", "ca": "illa" },
+   { "word": "capital", "meaning": "the most important city of a country", "es": "capital", "ca": "capital" },
+   { "word": "official language", "meaning": "the language a country uses in government and schools", "es": "idioma oficial", "ca": "llengua oficial" },
+   { "word": "grow", "meaning": "to plant something and help it get bigger", "es": "cultivar", "ca": "conrear" },
+   { "word": "runner", "meaning": "a person who runs in races", "es": "corredor", "ca": "corredor" },
+   { "word": "national dish", "meaning": "the most typical meal of a country", "es": "plato nacional", "ca": "plat nacional" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "Where is Jamaica?", "options": ["in the Caribbean Sea", "in the Pacific Ocean", "in the Mediterranean Sea"], "explain": "\"Jamaica is an island in the Caribbean Sea.\"" },
+   { "type": "mcq", "q": "What is the capital city?", "options": ["Kingston", "Montego Bay", "Blue Mountain"], "explain": "\"The capital city is Kingston.\"" },
+   { "type": "tf", "q": "People in Jamaica only speak English.", "answer": "false", "explain": "Many people also speak Jamaican Patois." },
+   { "type": "mcq", "q": "What do farmers grow in the Blue Mountains?", "options": ["coffee", "rice", "bananas"], "explain": "\"Farmers grow coffee there.\"" },
+   { "type": "tf", "q": "Reggae music comes from Jamaica.", "answer": "true", "explain": "\"Reggae music comes from Jamaica.\"" },
+   { "type": "mcq", "q": "What is ackee?", "options": ["a fruit", "a fish", "a kind of bread"], "explain": "\"Ackee is a fruit.\"" }
+  ]
+ }
+}

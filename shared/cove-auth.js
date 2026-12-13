@@ -87,6 +87,7 @@
       if (!result.error) { state.profile = result.data || null; writeCache(state.profile); }
     } catch (error) { /* keep the cached profile */ }
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
+    try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
     announce();
     if (state.profile) {
       supabase.from("profiles").update({ last_active_at: new Date().toISOString() }).eq("id", user.id).then(() => {}, () => {});
@@ -109,6 +110,7 @@
     state.profile = null;
     writeCache(null);
     localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
+    localStorage.removeItem("cove-activities");
     if (supabase) { try { await supabase.auth.signOut(); } catch (e) { /* still logged out on this device */ } }
     announce();
   }
@@ -143,7 +145,10 @@
       css.textContent = ".cove-account{display:flex;align-items:center;gap:8px}.cove-account .me{display:inline-flex;align-items:center;gap:8px;text-decoration:none}" +
         ".cove-account .me-face{width:34px;height:34px;flex:0 0 34px;border-radius:50%;overflow:hidden;background:#EAF8FC;border:2px solid var(--cove-foam,#A8E3F2)}" +
         ".cove-account .me-face svg{width:120%;height:auto;margin:-8% 0 0 -10%;display:block}" +
-        "@media(max-width:600px){.cove-account .me-name,.cove-account .out-word{display:none}}";
+        ".cove-account .pass-link{white-space:nowrap}" +
+        ".cove-welcome-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;border-radius:50%;background:#EAF8FC;color:#075384;font:900 22px/1 inherit;cursor:pointer;display:grid;place-items:center;z-index:2}" +
+        ".cove-welcome-x:hover{background:#A8E3F2}.cove-welcome-x:focus-visible{outline:3px solid #1BBBE2;outline-offset:2px}" +
+        "@media(max-width:600px){.cove-account .me-name,.cove-account .out-word,.cove-account .pass-word{display:none}}";
       document.head.appendChild(css);
     }
     const box = document.createElement("div");
@@ -157,7 +162,9 @@
       if (state.user || (!state.ready && readCache())) {
         const shown = profile || readCache() || {};
         await avatarReady();
-        box.innerHTML = '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
+        const hasPassportLink = !!actions.querySelector('a[href$="passport.html"]') || /\/passport\.html$/.test(location.pathname);
+        box.innerHTML = (hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>') +
+          '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
           '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span></a>' +
           (onProfilePage ? "" : '<button class="btn ghost" type="button" data-logout><span class="out-word">Log out</span><span aria-hidden="true" class="out-icon"> ⎋</span></button>');
         const out = box.querySelector("[data-logout]");
@@ -294,6 +301,45 @@
     localStorage.setItem("cove-passport", JSON.stringify(passport));
   }
 
+  // Finished activities (Listen & read, Grammar, Writing) per place and level: the stamp needs all of them
+  async function saveActivity(placeId, level, activity, pct) {
+    if (!supabase || !state.user) return false;
+    const row = { user_id: state.user.id, place_id: placeId, level, activity, pct: Math.max(0, Math.min(100, Math.round(pct || 0))), done_on: Cove.localDate() };
+    const { error } = await withTimeout(supabase.from("activity_progress").upsert(row, { onConflict: "user_id,place_id,level,activity" }), 12000);
+    if (error) throw error;
+    return true;
+  }
+  async function loadActivities() {
+    if (!supabase || !state.user) return;
+    const { data, error } = await withTimeout(supabase.from("activity_progress").select("place_id,level,activity,pct,done_on").eq("user_id", state.user.id), 10000);
+    if (error || !data) return;   // e.g. migration 003 not run yet: keep this device's copy
+    const acts = {};
+    data.forEach((r) => {
+      acts[r.place_id] = acts[r.place_id] || {};
+      acts[r.place_id][r.level] = acts[r.place_id][r.level] || {};
+      acts[r.place_id][r.level][r.activity] = { pct: r.pct || 0, date: r.done_on };
+    });
+    localStorage.setItem("cove-activities", JSON.stringify(acts));
+  }
+
+  // Save a finished piece of writing to the student's account (Dr. Sapna reads it in Supabase)
+  async function saveWriting({ place, level, text, word_count, notes }) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const { error } = await withTimeout(supabase.from("writing_submissions").insert({ user_id: state.user.id, place_id: place, level, text, word_count, notes }), 12000);
+    if (error) throw error;
+    return true;
+  }
+
+  // The student's own finished writing, newest first, with Dr. Sapna's feedback
+  async function getMyWriting(limit = 50) {
+    if (!supabase || !state.user) return [];
+    const { data, error } = await withTimeout(supabase.from("writing_submissions")
+      .select("id, created_at, place_id, level, word_count, text, feedback, feedback_at")
+      .eq("user_id", state.user.id).order("created_at", { ascending: false }).limit(limit), 12000);
+    if (error) throw error;
+    return data || [];
+  }
+
   // Save the student's own password (at least 8 characters, not the temporary one)
   async function setPassword(password) {
     if (!supabase || !state.user) throw new Error("Please log in first.");
@@ -331,6 +377,9 @@
     getLeaderboard,
     resetPassword,
     setPassword,
+    saveWriting,
+    saveActivity,
+    getMyWriting,
     avatarHTML,
     avatarReady,
     cachedProfile: readCache,
@@ -352,7 +401,7 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
-    return /(\/|\/index\.html|\/profile\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html)$/.test(p);
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;
@@ -400,5 +449,27 @@
   if (global.document) {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountHeader);
     else mountHeader();
+    // Games: an ✕ on the start box (Play solo / Pass & Play) in case it was opened by mistake.
+    // Before the first game it goes back to the previous page (or the map); after that it just closes the box.
+    const addWelcomeClose = () => {
+      const overlay = document.getElementById("welcome");
+      const dialog = overlay && overlay.querySelector(".dialog");
+      if (!dialog || dialog.querySelector(".cove-welcome-x")) return;
+      let started = false;
+      ["soloStart", "passStart"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", () => { started = true; }); });
+      if (getComputedStyle(dialog).position === "static") dialog.style.position = "relative";
+      const x = document.createElement("button");
+      x.type = "button"; x.className = "cove-welcome-x"; x.textContent = "✕";
+      x.title = "Close"; x.setAttribute("aria-label", "Close and go back");
+      x.onclick = () => {
+        if (started) { overlay.classList.remove("open"); return; }
+        const fromHere = document.referrer && document.referrer.indexOf(location.origin) === 0 && history.length > 1;
+        if (fromHere) history.back(); else location.href = ROOT + "index.html";
+      };
+      dialog.insertBefore(x, dialog.firstChild);
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay.classList.contains("open")) x.click(); });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addWelcomeClose);
+    else addWelcomeClose();
   }
 })(typeof window !== "undefined" ? window : globalThis);

@@ -1,0 +1,38 @@
+{
+ "place": "london", "level": "B1",
+ "genre": "Story",
+ "title": "Lost on the Underground",
+ "task": "Write a story that begins with this sentence: **\"When the doors closed, I realised I was on the wrong train.\"** Use the past simple and past continuous, and make the reader want to know what happens next.",
+ "words": [120, 160],
+ "model": {
+  "title": "The Wrong Platform",
+  "parts": [
+   { "label": "Opening", "text": "When the doors closed, I realised I was on the wrong train. My phone battery was dead, and my friends were waiting for me at a café in Camden.", "note": "The opening puts the character in a **problem** straight away. The reader wants to know more." },
+   { "label": "Build-up", "text": "While I was trying to read the map on the wall, an old man with a guitar sat next to me. He noticed my worried face and asked where I was going. I explained, and he laughed kindly.", "note": "The **past continuous** (*was trying*) sets the scene, and the **past simple** moves the action on. A new character makes things more interesting." },
+   { "label": "Turning point", "text": "\"I'm going to Camden too,\" he said. \"Follow me.\" We changed trains twice, and on the way he told me stories about playing music in the stations for forty years.", "note": "Something changes: the problem starts to be solved. Direct speech brings the character to life." },
+   { "label": "Ending", "text": "When I finally arrived, my friends were annoyed, but I didn't care. Getting lost was the best part of my day.", "note": "A good ending shows how the character **feels** or what they **learnt**, not just \"and then I went home\"." }
+  ]
+ },
+ "useful": ["while", "when", "suddenly", "as soon as", "at first", "in the end", "luckily", "unfortunately", "I couldn't believe…"],
+ "think": [
+  "Who is the main character in your story: you or someone you invent? Describe them in a few words.",
+  "Where were they going, and why was it important to get there?",
+  "Who or what could help them, or make things worse?",
+  "How should your story end: happy, funny, or surprising? What will the character learn?"
+ ],
+ "plan": [
+  { "label": "Opening", "hint": "Start with the given sentence. Add why this is a problem.", "starters": ["When the doors closed, I realised I was on the wrong train.", "To make things worse, …"] },
+  { "label": "Build-up", "hint": "What was happening around the character? Who did they meet? Use the past continuous for the background.", "starters": ["While I was…, …", "At first, I…", "A woman who was sitting opposite me…"] },
+  { "label": "Turning point", "hint": "What changed? How did the problem start to be solved (or get worse)?", "starters": ["Suddenly, …", "\"…,\" she said.", "Luckily, …"] },
+  { "label": "Ending", "hint": "How did it end? How did the character feel? What did they learn?", "starters": ["In the end, …", "When I finally…, …", "I'll never forget…"] }
+ ],
+ "checklist": [
+  "My story starts with the given sentence and the problem is clear.",
+  "I used the past continuous for the background and the past simple for the main events.",
+  "I used at least three linking words (for example: *while, suddenly, in the end*).",
+  "I included a few words of direct speech with speech marks (\"…\").",
+  "My ending shows how the character felt or what they learnt.",
+  "I checked my spelling and punctuation."
+ ],
+ "improve": "Make one sentence more vivid: add a detail about what the character could **see, hear or feel**."
+}

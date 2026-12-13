@@ -1,0 +1,38 @@
+{
+ "place": "london", "level": "C1",
+ "genre": "Narrative",
+ "title": "Two Londons",
+ "task": "Write a narrative in which **two characters experience the same London street on the same day in completely different ways** (for example, a tourist and a street cleaner, a newcomer and someone who is about to leave). Use the structure and voice to show the contrast, and leave the reader with something to think about.",
+ "words": [250, 320],
+ "model": {
+  "title": "Brick Lane, 7 a.m.",
+  "parts": [
+   { "label": "Frame", "text": "At seven in the morning, Brick Lane belongs to two people who will never speak to each other.", "note": "A **framing sentence** sets up the contrast and promises the reader a structure." },
+   { "label": "Character A", "text": "Tomás has been in London for nine hours. He walks slowly, photographing murals, the smell of baking bread drifting from a bagel shop he has read about in three different blogs. Everything is a beginning. He would, he thinks, be perfectly happy to get lost here forever.", "note": "**Present tense** and close detail make the scene immediate. The rhythm is relaxed, like the character." },
+   { "label": "Character B", "text": "Mrs Begum has swept this pavement every weekday for twenty-two years. She knows which shop owners say good morning and which pretend not to see her. Her knees ache. In three weeks, the street will be redeveloped and her job will no longer exist, though nobody has asked her what she thinks.", "note": "The same place, seen by someone who **knows** it. Shorter sentences and practical details create a different voice." },
+   { "label": "Meeting point", "text": "For a moment, they are in the same photograph: Tomás framing a mural, Mrs Begum's broom a blur at the edge of the picture. He doesn't notice her. Later, he will post it, captioned 'authentic London'.", "note": "The **connection** between the stories carries the message. Irony (*authentic*) lets the reader draw their own conclusion." }
+  ]
+ },
+ "useful": ["Meanwhile,", "At the same moment,", "Whereas…", "For one of them…; for the other…", "would (future in the past)", "irony", "a recurring image"],
+ "think": [
+  "Which London place will you use? What could it look, sound and smell like?",
+  "Who are your two characters? Why does this place mean something completely different to each of them?",
+  "What will you show through their contrast (for example, change, inequality, belonging, time)?",
+  "Will they meet, nearly meet, or never meet? What image or moment will connect their stories?"
+ ],
+ "plan": [
+  { "label": "Frame", "hint": "One or two sentences that set up the place, the time and the contrast.", "starters": ["At … o'clock, … belongs to two people who…", "Every morning, the same street…"] },
+  { "label": "Character A", "hint": "First character's experience: their thoughts, their senses, their voice. Choose a tense and keep it consistent.", "starters": ["… has been in London for…", "For …, everything is…"] },
+  { "label": "Character B", "hint": "Second character: same place, different experience. Change the rhythm or voice to show the difference.", "starters": ["… has … this street for … years.", "She knows which…"] },
+  { "label": "Meeting point", "hint": "How do the two stories touch? End with an image, irony or question instead of explaining the message.", "starters": ["For a moment, …", "Neither of them…", "Later, …"] }
+ ],
+ "checklist": [
+  "The two perspectives are clearly different in content AND in voice or rhythm.",
+  "My tenses are consistent and controlled (and any change of tense is deliberate).",
+  "I show the theme through details and images rather than explaining it directly.",
+  "My vocabulary is precise (specific verbs and nouns, few general words like *nice* or *thing*).",
+  "The ending connects the two stories and leaves the reader thinking.",
+  "I removed every sentence that doesn't add something."
+ ],
+ "improve": "Cut at least five unnecessary words from one sentence, or replace a general verb with a precise one (*walked* → *drifted, marched, limped*)."
+}

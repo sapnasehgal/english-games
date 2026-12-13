@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Grammar · The Teaching Cove</title>
+<link rel="stylesheet" href="../shared/brand/brand.css">
+<link rel="stylesheet" href="../shared/cove-game.css">
+<link rel="stylesheet" href="activity.css">
+<style>
+  .explain-list { margin: 10px 0 0; padding-left: 20px; line-height: 1.7; }
+  .examples { display: grid; gap: 8px; margin-top: 14px; }
+  .example { padding: 10px 14px; border-left: 4px solid var(--cove-blue); border-radius: 10px; background: #F4FBFD; }
+  .example .en { color: var(--deep-sea); font-weight: 800; }
+  .example .en b { color: #0B7FB0; background: #E2F6FC; padding: 0 3px; border-radius: 4px; }
+  .example .note { color: var(--muted); font-size: 14px; }
+  .q-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--muted); font-size: 13px; font-weight: 900; }
+  .q-type { padding: 3px 10px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); }
+  .q-text { margin: 0 0 14px; color: var(--deep-sea); font-size: clamp(18px, 2.4vw, 22px); font-weight: 900; line-height: 1.45; }
+  .q-text .gap { display: inline-block; min-width: 70px; border-bottom: 3px solid var(--cove-blue); }
+  .bar { height: 8px; border-radius: 99px; background: var(--cove-mist); overflow: hidden; margin-bottom: 16px; }
+  .bar i { display: block; height: 100%; background: var(--cove-blue); transition: width .3s; }
+  .tiles { display: flex; flex-wrap: wrap; gap: 8px; min-height: 52px; padding: 10px; border-radius: 14px; background: #F4FBFD; border: 2px dashed var(--cove-foam); }
+  .tiles.built { background: #fff; border-style: solid; }
+  .tile { padding: 8px 14px; border: 2px solid var(--cove-foam); border-radius: 10px; background: #fff; color: var(--deep-sea); font-weight: 800; }
+  .tiles.built .tile { border-color: var(--cove-blue); }
+  .result-score { font-size: 44px; font-weight: 900; color: var(--deep-sea); margin: 6px 0; }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="../index.html" aria-label="Back to The Teaching Cove map">
+    <img src="../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name" id="headTitle">Grammar<small>Learn &amp; practise</small></span>
+  </a>
+  <div class="cove-actions">
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="../index.html">Map</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="lesson">
+    <section class="card intro">
+      <p class="part-label" id="placeLabel">Grammar</p>
+      <h1 id="title">Loading…</h1>
+      <p class="sub" id="sub"></p>
+      <div class="intro-row">
+        <div class="segmented" id="levels"></div>
+        <ol class="steps"><li id="step1" class="now">1 Learn</li><li id="step2">2 Practise</li><li id="step3">3 Score</li></ol>
+      </div>
+      <div class="activity-links" id="links"></div>
+    </section>
+
+    <section class="card part" id="learnPart" hidden>
+      <p class="part-label">Part 1 · Learn</p>
+      <h2 id="topic"></h2>
+      <ul class="explain-list" id="explain"></ul>
+      <div class="examples" id="examples"></div>
+      <div class="hint-langs" id="hints" hidden></div>
+      <div class="row"><button class="btn primary big" id="startBtn" type="button">Start practising →</button></div>
+    </section>
+
+    <section class="card part" id="practisePart" hidden>
+      <div class="bar"><i id="barFill" style="width:0%"></i></div>
+      <div class="q-head"><span id="qCount"></span><span class="q-type" id="qType"></span></div>
+      <p class="q-text" id="qText"></p>
+      <div id="qArea"></div>
+      <div id="feedback"></div>
+      <div class="row">
+        <button class="btn primary big" id="checkBtn" type="button">Check</button>
+        <button class="btn primary big" id="nextBtn" type="button" hidden>Next →</button>
+      </div>
+    </section>
+
+    <section class="card part" id="resultPart" hidden></section>
+
+    <section class="card" id="missing" hidden><p class="empty-note">This grammar activity is coming soon! Try another place or level.</p></section>
+  </div>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<script src="../shared/cove-kit.js"></script>
+<script src="../shared/passport.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="../shared/supabase-config.js"></script>
+<script src="../shared/cove-auth.js"></script>
+<script>
+/* Grammar activity. Content: content/<place>/grammar-<level>.json
+   Question types: mcq (first option is correct), gap (type the missing word(s)),
+   fix (correct the mistake), order (put the words in order). Every question has "explain". */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+const params = new URLSearchParams(location.search);
+const placeId = params.get('place') || 'london';
+const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
+let targetLvl = 'C1';   // the student's profile level (for the country flag stamp)
+let level = (params.get('level') || Cove.level.get()).toUpperCase();
+let data = null, qi = 0, score = null, right = 0, answered = false, built = [];
+
+// Compare answers kindly: ignore capitals, extra spaces, curly apostrophes and final punctuation
+const norm = (s) => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/\s*([,.!?;:])\s*/g, '$1 ').replace(/[.!?]\s*$/, '').trim();
+
+function setSteps(n) { [1, 2, 3].forEach((i) => { const li = $('step' + i); li.className = i < n ? 'done' : i === n ? 'now' : ''; }); }
+
+async function load() {
+  document.title = `Grammar · ${place.name} · The Teaching Cove`;
+  $('headTitle').innerHTML = `Grammar · ${esc(place.name)}<small>Learn &amp; practise</small>`;
+  $('placeLabel').textContent = `${place.name} · Grammar`;
+  let target = 'C1';
+  if (Cove.Auth?.supabase) { await Cove.Auth.refresh(); if (Cove.Auth.state.profile?.level) target = Cove.Auth.state.profile.level; }
+  targetLvl = target;
+  const levels = Cove.passport.availableLevels(target);
+  if (!levels.includes(level)) level = target;
+  $('levels').innerHTML = levels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
+  $('levels').querySelectorAll('button').forEach((b) => b.onclick = () => {
+    level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
+    history.replaceState(null, '', `?place=${placeId}&level=${level}`); load();
+  });
+  $('links').innerHTML = `<a href="index.html?place=${placeId}&level=${level}">🎧 Listen &amp; read</a><a class="here" href="#">✏️ Grammar</a><a href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>`;
+  ['learnPart', 'practisePart', 'resultPart', 'missing'].forEach((id) => $(id).hidden = true);
+  try {
+    const res = await fetch(`content/${placeId}/grammar-${level.toLowerCase()}.json`);
+    if (!res.ok) throw new Error('missing');
+    data = await res.json();
+  } catch (e) {
+    $('title').textContent = `${place.name} grammar`; $('sub').textContent = level; $('missing').hidden = false; return;
+  }
+  $('title').textContent = data.title;
+  $('sub').textContent = `${level} · ${data.topic}`;
+  $('topic').textContent = data.topic;
+  $('explain').innerHTML = data.explain.map((t) => `<li>${bold(t)}</li>`).join('');
+  $('examples').innerHTML = data.examples.map((x) => `<div class="example"><div class="en">${bold(x.en)}</div>${x.note ? `<div class="note">${esc(x.note)}</div>` : ''}</div>`).join('');
+  $('hints').hidden = !(data.es || data.ca);
+  $('hints').innerHTML = (data.es ? `<div><b>ES:</b> ${bold(data.es)}</div>` : '') + (data.ca ? `<div><b>CA:</b> ${bold(data.ca)}</div>` : '');
+  setSteps(1);
+  $('learnPart').hidden = false;
+}
+
+function start() {
+  qi = 0; right = 0;
+  score = new Cove.Score({ game: 'grammar-' + placeId, level, speedWindowMs: 20000 });
+  $('learnPart').hidden = true; $('resultPart').hidden = true; $('practisePart').hidden = false;
+  setSteps(2); showQuestion();
+}
+
+const TYPE_LABEL = { mcq: 'Choose', gap: 'Complete', fix: 'Correct the mistake', order: 'Word order' };
+function showQuestion() {
+  const q = data.questions[qi];
+  answered = false; built = [];
+  $('feedback').innerHTML = '';
+  $('checkBtn').hidden = q.type === 'mcq'; $('nextBtn').hidden = true;
+  $('qCount').textContent = `Question ${qi + 1} of ${data.questions.length}`;
+  $('qType').textContent = TYPE_LABEL[q.type] || '';
+  $('barFill').style.width = (qi / data.questions.length * 100) + '%';
+  const area = $('qArea');
+  if (q.type === 'mcq') {
+    $('qText').innerHTML = bold(q.q).replace(/___/g, '<span class="gap"></span>');
+    const opts = Cove.shuffle(q.options.map((o, i) => ({ o, ok: i === 0 })));
+    area.innerHTML = `<div class="choices stack">${opts.map((x, i) => `<button class="choice" type="button" data-ok="${x.ok}">${esc(x.o)}</button>`).join('')}</div>`;
+    area.querySelectorAll('.choice').forEach((b) => b.onclick = () => {
+      if (answered) return;
+      const ok = b.dataset.ok === 'true';
+      area.querySelectorAll('.choice').forEach((c) => { c.disabled = true; if (c.dataset.ok === 'true') c.classList.add('right'); });
+      if (!ok) b.classList.add('oops');
+      mark(ok, b, q.options[0]);
+    });
+  } else if (q.type === 'gap') {
+    $('qText').innerHTML = bold(q.q).replace(/___/g, '<span class="gap"></span>');
+    area.innerHTML = `<input class="text-input" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer">`;
+  } else if (q.type === 'fix') {
+    $('qText').innerHTML = `There is one mistake. Write the sentence correctly:<br><span style="color:#9A5A1A">${esc(q.q)}</span>`;
+    area.innerHTML = `<input class="text-input" id="answer" autocomplete="off" spellcheck="false" value="${esc(q.q)}">`;
+  } else if (q.type === 'order') {
+    $('qText').innerHTML = q.q ? bold(q.q) : 'Tap the words to make a sentence:';
+    const words = Cove.shuffle(q.words.map((w, i) => ({ w, i })));
+    area.innerHTML = `<div class="tiles built" id="builtRow"></div><div class="tiles" id="pool" style="margin-top:10px">${words.map((x) => `<button class="tile" type="button" data-i="${x.i}">${esc(x.w)}</button>`).join('')}</div>`;
+    area.querySelectorAll('#pool .tile').forEach((t) => t.onclick = () => moveTile(t));
+  }
+  const input = $('answer');
+  if (input) { input.focus(); input.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); answered ? next() : check(); } }; }
+  score.startClock();
+}
+function moveTile(t) {
+  if (answered) return;
+  const target = t.parentElement.id === 'pool' ? $('builtRow') : $('pool');
+  target.appendChild(t); Cove.sound.play('tap');
+}
+
+function check() {
+  if (answered) return;
+  const q = data.questions[qi];
+  const accepted = [].concat(q.answer, q.accept || []);
+  let given = '';
+  if (q.type === 'order') given = [...$('builtRow').querySelectorAll('.tile')].map((t) => t.textContent).join(' ');
+  else given = ($('answer') || {}).value || '';
+  if (!given.trim()) { $('feedback').innerHTML = `<div class="feedback try">Have a go first! 😊</div>`; return; }
+  const ok = accepted.some((a) => norm(a) === norm(given));
+  if ($('answer')) $('answer').disabled = true;
+  mark(ok, $('checkBtn'), accepted[0]);
+}
+
+function mark(ok, el, correctAnswer) {
+  answered = true;
+  const q = data.questions[qi];
+  if (ok) {
+    right++;
+    const earned = score.correct();
+    Cove.sound.play('good');
+    Cove.popPoints(el, earned.labels.join('  '), earned.labels.length > 1);
+    $('feedback').innerHTML = `<div class="feedback good">✓ Well done! ${bold(q.explain || '')}</div>`;
+  } else {
+    score.wrong();
+    Cove.sound.play('try');
+    $('feedback').innerHTML = `<div class="feedback try">Nearly! The answer is: <b>${esc(correctAnswer)}</b><br>${bold(q.explain || '')}</div>`;
+  }
+  $('checkBtn').hidden = true; $('nextBtn').hidden = false; $('nextBtn').focus();
+}
+
+function next() {
+  qi++;
+  if (qi < data.questions.length) showQuestion(); else finish();
+}
+
+function finish() {
+  $('barFill').style.width = '100%';
+  const total = data.questions.length;
+  const b = score.finish({ perfect: right === total });
+  setSteps(3);
+  Cove.sound.play(right / total >= .8 ? 'win' : 'good');
+  $('practisePart').hidden = true;
+  const pct = Math.round(right / total * 100);
+  const msg = pct >= 80 ? 'Excellent work! 🌟' : pct >= 50 ? 'Good effort! Practise again to get even better.' : "Keep going! Read the examples again, then try once more. You've got this!";
+  $('resultPart').hidden = false;
+  $('resultPart').innerHTML = `<p class="part-label">Part 3 · Score</p><h2>${esc(data.topic)}</h2>
+    <div class="result-score">${right} / ${total}</div><p>${msg}</p>
+    ${Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'grammar', pct), targetLvl)}
+    ${Cove.breakdownHTML(b)}
+    <div class="row"><button class="btn primary big" id="againBtn" type="button">Try again</button>
+    <a class="btn ghost big" href="writing.html?place=${placeId}&level=${level}">📝 Writing →</a>
+    <a class="btn ghost big" href="index.html?place=${placeId}&level=${level}">🎧 Listen &amp; read</a></div>`;
+  $('againBtn').onclick = () => { data.questions = Cove.shuffle(data.questions); start(); };
+}
+
+$('startBtn').onclick = start;
+$('checkBtn').onclick = check;
+$('nextBtn').onclick = next;
+Cove.sound.bindButton($('sound'));
+load();
+</script>
+</body>
+</html>
