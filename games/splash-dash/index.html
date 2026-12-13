@@ -59,6 +59,9 @@
   .bot-1 svg { filter: hue-rotate(150deg) saturate(.9); }
   .bot-2 svg { filter: hue-rotate(75deg) saturate(.8); }
   .bot-3 svg { filter: hue-rotate(235deg) saturate(.8); }
+  body.or-watch .side.right .stat-line, body.or-watch .side.right .mascot { display: none; }
+  .lanes.many { gap: 2px; } .lanes.many .lane { height: 34px; } .lanes.many .crab { width: 34px; } .lanes.many .lane.me .crab { width: 40px; }
+  .lanes.many .who { height: 24px; font-size: 9px; }
   .place-tag { position: absolute; right: 36px; top: 50%; transform: translateY(-50%); padding: 2px 8px; border-radius: 999px; background: #fff; color: var(--deep-sea); font-size: 11px; font-weight: 900; z-index: 3; }
 
   .countdown {
@@ -133,7 +136,7 @@
 <main class="cove-stage">
   <div class="cove-layout">
     <aside class="side left">
-      <div class="panel">
+      <div class="panel" data-local-only>
         <p class="label">Play mode</p>
         <div class="segmented stretch">
           <button type="button" data-mode="solo">Solo</button>
@@ -230,6 +233,7 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
     </div>
   </div>
@@ -260,6 +264,9 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
+<script src="../../shared/cove-online.js"></script>
 <script>
 const PLATFORMS = 10;
 // Seconds a bot takes per platform (min, max). Easier levels = slower bots.
@@ -273,6 +280,7 @@ let bank = [], pool = [], current = null;
 let racers = [], me = null, finishedOrder = [];
 let raceOn = false, locked = true, startTime = 0, clockTimer = null, botTimers = [];
 let player = 0, results = [];   // Pass & Play: one race each
+let rng = null;                  // online races: the same questions for everyone
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -290,7 +298,7 @@ async function loadBank() {
 }
 
 function nextItem() {
-  if (!pool.length) pool = Cove.shuffle(bank);
+  if (!pool.length) pool = rng ? Cove.Room.shuffle(bank, rng) : Cove.shuffle(bank);
   return pool.pop();
 }
 
@@ -321,7 +329,7 @@ function moveTo(r, pos) {
     finishedOrder.push(r);
     const tag = document.createElement('span');
     tag.className = 'place-tag';
-    tag.textContent = ORDINAL[finishedOrder.length - 1];
+    tag.textContent = ORDINAL[finishedOrder.length - 1] || (finishedOrder.length + 'th');
     r.el.appendChild(tag);
   }
 }
@@ -419,6 +427,16 @@ function jump(tile) {
     $('tip').className = 'tip';
     $('tip').textContent = `✓ Last answer: ${current.options[0]} (${current.tip})`;
     render();
+    if (mode === 'online') {
+      online.progress({ pos: me.pos, points: me.score.total, splashes: me.splashes });
+      if (me.pos >= PLATFORMS) {
+        online.arrived();
+        $('qText').textContent = 'You reached the finish! 🏁';
+        $('tiles').innerHTML = '';
+        return setTimeout(() => { if (!online.over) online.showResult(); }, 900);
+      }
+      return setTimeout(ask, 650);
+    }
     if (me.pos >= PLATFORMS) return setTimeout(endRace, 700);
     setTimeout(ask, 650);
   } else {
@@ -430,6 +448,7 @@ function jump(tile) {
     $('tip').className = 'tip try';
     $('tip').textContent = `Splash! The answer is ${current.options[0]} (${current.tip})`;
     render();
+    if (mode === 'online') online.progress({ pos: me.pos, points: me.score.total, splashes: me.splashes });
     setTimeout(ask, 2200);   // falling in costs time
   }
 }
@@ -445,6 +464,13 @@ function stopRace() {
 function elapsed() { return startTime ? (performance.now() - startTime) / 1000 : 0; }
 
 function render() {
+  if (mode === 'online') {
+    $('players').innerHTML = online.standingsHTML(true);
+    $('posStat').textContent = `${me ? me.pos : 0} / ${PLATFORMS}`;
+    $('splashStat').textContent = me ? me.splashes || 0 : 0;
+    $('timeStat').textContent = (raceOn ? elapsed() : (me && me.time) || 0).toFixed(1) + ' s';
+    return;
+  }
   const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
   const totals = names.map((_, i) => (i === player && me && me.score ? me.score.total : results[i] ? results[i].points : 0));
   $('players').innerHTML = names.map((name, i) =>
@@ -497,6 +523,7 @@ function start(newMode) {
 
 /* ---------- Events ---------- */
 document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+  if (mode === 'online') return;   // the room's level is set by whoever made the room
   level = b.dataset.level;
   Cove.level.set(level);
   Cove.sound.play('tap');
@@ -515,6 +542,80 @@ document.addEventListener('keydown', (e) => {
   if (n >= 0 && $('tiles').children[n]) jump($('tiles').children[n]);
 });
 
+
+/* ---------- Online race (shared/cove-online.js): real crabs instead of bots ---------- */
+function buildOnlineCourse(list, myId, watching) {
+  const mine = list.find((p) => p.id === myId);
+  const order = (watching || !mine ? [] : [mine]).concat(list.filter((p) => p.id !== myId));
+  $('lanes').classList.toggle('many', order.length > 5);
+  $('lanes').innerHTML = order.map((p, i) => {
+    const isMe = p.id === myId && !watching;
+    const label = isMe ? 'You' : String(p.name).slice(0, 7);
+    return `<div class="lane ${isMe ? 'me' : ''}" data-id="${esc(p.id)}">
+      <span class="who" title="${esc(p.name)}">${esc(label)}</span>
+      <div class="track">${Array.from({ length: PLATFORMS }, (_, k) => `<span class="pad" style="left:${(k + 1) / PLATFORMS * 100}%"></span>`).join('')}
+        <div class="crab ${isMe ? '' : 'bot-' + ((i % 3) + 1)}" style="left:0%">${Cove.chars ? Cove.chars.finn() : '🦀'}</div>
+      </div>
+      <span class="finish"></span>
+    </div>`;
+  }).join('');
+  racers = order.map((p, i) => ({ id: p.id, name: p.name, bot: false, pos: 0, splashes: 0, el: $('lanes').children[i], finishedAt: null }));
+  me = watching || !mine ? null : racers[0];
+  finishedOrder = [];
+}
+
+function updateLanes(list) {
+  list.forEach((p) => {
+    const r = racers.find((x) => x.id === p.id);
+    if (!r || r === me) return;
+    if ((p.pos || 0) > r.pos) moveTo(r, p.pos);
+    if ((p.splashes || 0) > r.splashes) { r.splashes = p.splashes; splash(r); }
+  });
+  render();
+}
+
+const online = Cove.OnlineRace({
+  game: 'splash-dash', goal: PLATFORMS, goalWord: 'the finish', arrivedIcon: '🏁',
+  getLevel: () => level,
+  boardBefore: '#questionCard',
+  async onStart({ level: lv, seed, watching, me: myId, racers: list }) {
+    stopRace();
+    mode = 'online'; level = lv;
+    try { await loadBank(); } catch (e) { $('qText').textContent = "The questions couldn't load. Please reload the page and join again."; return false; }
+    rng = Cove.Room.rng(seed); pool = [];
+    buildOnlineCourse(list, myId, watching);
+    if (me) { me.score = new Cove.Score({ game: 'splash-dash', level, speedWindowMs: 6000, counts: true }); me.splashes = 0; me.time = 0; }
+    startTime = 0;
+    $('tiles').innerHTML = '';
+    $('qText').textContent = watching ? 'Watch the crabs race!' : 'Get ready…';
+    $('tip').className = 'tip'; $('tip').textContent = watching ? '' : 'Tip: press 1, 2 or 3 on a keyboard.';
+    $('turn').textContent = 'Online race across Marina Bay!';
+    render();
+    await new Promise((r) => countdown(r));
+    raceOn = true;
+    startTime = performance.now();
+    clockTimer = setInterval(render, 100);
+    if (me) ask();
+    return true;
+  },
+  onPlayers: updateLanes,
+  onEnd({ arrived, extra, watching }) {
+    const time = elapsed();
+    stopRace();
+    $('tiles').querySelectorAll('.tile').forEach((t) => { t.disabled = true; });
+    if (watching || !me) { render(); return null; }
+    me.time = time;
+    render();
+    return me.score.finish({ perfect: arrived && me.splashes === 0, completed: arrived, extras: [extra] });
+  },
+  onLeave() {
+    stopRace(); rng = null; mode = 'solo'; me = null; racers = [];
+    $('lanes').innerHTML = ''; $('lanes').classList.remove('many');
+    $('tiles').innerHTML = ''; $('qText').textContent = 'Get ready…';
+    syncButtons(); render();
+  },
+});
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
   $('finnSide').innerHTML = Cove.chars.finn();
