@@ -1,0 +1,39 @@
+{
+ "place": "jamaica", "level": "C1",
+ "genre": "Reflective travel writing",
+ "title": "A Place That Changed My Mind",
+ "task": "A travel magazine is publishing reflective pieces called **\"A Place That Changed My Mind\"**. Write about **a real place you visited** (near home or far away) that turned out to be **different from what you expected**. Describe your **expectations**, **what you actually found**, and **what you learned**, about the place, about travel, or about yourself. Use **advanced prepositional phrases** (*in spite of, in the wake of, at odds with, with regard to, on the verge of…*) and avoid simple tourist-brochure language.",
+ "words": [250, 320],
+ "model": {
+  "title": "The Town Beneath the Water, by Tom",
+  "parts": [
+   { "label": "Expectations", "text": "Before I visited Port Royal, I expected a postcard: pirate stories, a few cannons and a gift shop. Guidebooks call it \"the wickedest city on earth\", and in keeping with that slogan, I arrived ready to be entertained rather than moved.", "note": "Set up a clear **expectation**, so the change later has something to push against. *in keeping with*." },
+   { "label": "What I found", "text": "What I found was a quiet fishing town on the tip of a long sandbar, at odds with its own legend. Fishermen mended nets next to the old fort; children cycled past a sign explaining that, in the wake of the 1692 earthquake, about two-thirds of the town slid into the sea.", "note": "**Concrete details** (nets, children, the sign) do the work; no need for *amazing* or *beautiful*. *at odds with, in the wake of*." },
+   { "label": "Turning point", "text": "Standing on the shore, I realised that the real story was not about pirates at all, but about loss, and about the people who stayed in spite of everything. A local guide told me, with a shrug, that the sea \"gives and takes\". His calm unsettled me more than any museum could have.", "note": "The **turning point**: the moment your view changed, and why. Keep it specific and honest." },
+   { "label": "Reflection", "text": "With regard to travel, the visit taught me to distrust slogans. I had come for a show and found a community, and I had almost missed it on account of my own assumptions. Now, when a place is sold to me as one simple story, I go looking for the second one.", "note": "**Reflect** beyond the place: what changed in *you*, and what you now do differently." }
+  ]
+ },
+ "useful": ["I had expected…; what I found instead was…", "in keeping with", "at odds with", "in the wake of", "in spite of / despite", "on account of", "with regard to", "on the verge of", "far from being…", "It was only when… that I realised…", "Looking back,"],
+ "think": [
+  "Which real place surprised you most? What did you expect before you went, and where did that expectation come from (films, guidebooks, friends, social media)?",
+  "What details did you notice that did not match your expectations?",
+  "Was there one moment or person that changed your view? What exactly happened?",
+  "What did you learn: about the place, about travelling, or about yourself?",
+  "How has this experience changed the way you travel or judge places now?"
+ ],
+ "plan": [
+  { "label": "Expectations", "hint": "What did you expect, and why? Make it vivid, so the contrast is clear later.", "starters": ["Before I visited …, I expected…", "Everything I had read suggested that…", "In keeping with its reputation, I arrived…"] },
+  { "label": "What I found", "hint": "Two or three concrete details that contradicted your expectation.", "starters": ["What I found instead was…", "Far from being…, it was…", "…, at odds with its image as…"] },
+  { "label": "Turning point", "hint": "The moment or person that changed your view. What happened, and why did it matter?", "starters": ["It was only when … that I realised…", "Standing …, I understood that…", "In spite of…, …"] },
+  { "label": "Reflection", "hint": "What did you learn? How do you travel or think differently now?", "starters": ["Looking back, …", "With regard to travel, the experience taught me…", "Now, whenever…, I…"] }
+ ],
+ "checklist": [
+  "My piece is about a real place I visited, and the contrast between expectation and reality is clear.",
+  "I used concrete details instead of general adjectives (*amazing, beautiful, nice*).",
+  "There is a clear turning point that explains why my view changed.",
+  "My reflection goes beyond the place: it says what I learned or now do differently.",
+  "I used at least four advanced prepositional phrases accurately (*in spite of, in the wake of, at odds with…*).",
+  "My tone is reflective and personal, not like a tourist brochure."
+ ],
+ "improve": "Find your weakest sentence of reflection (for example *It was a great experience*) and rewrite it so that it states a specific insight (*I learned that a slogan can hide the people who actually live in a place*)."
+}

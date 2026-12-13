@@ -1,2 +1,5 @@
 .DS_Store
 .vscode/
+
+# Private business documents: never published
+business/

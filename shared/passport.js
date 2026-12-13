@@ -36,12 +36,21 @@
   ];
   // Places that have Grammar and Writing activities (all four levels). Keep this up to date!
   const EXTRA_ACTIVITIES = {
-    london: ["grammar", "writing"],
-    newyork: ["grammar", "writing"]
+    london: ["grammar", "writing", "speaking"],
+    newyork: ["grammar", "writing"],
+    jamaica: ["grammar", "writing"]
   };
   const ACT_KEY = "cove-activities";
-  Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing" };
-  Cove.ACTIVITY_PAGES = { read: "index.html", grammar: "grammar.html", writing: "writing.html" };
+  Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };
+  Cove.ACTIVITY_PAGES = { read: "index.html", grammar: "grammar.html", writing: "writing.html", speaking: "speaking.html" };
+  // Activity links for the top of a lesson page (relative to lessons/). Speaking only where it exists.
+  Cove.activityLinksHTML = function (id, level, here) {
+    const list = ["read", "grammar", "writing"].concat((EXTRA_ACTIVITIES[id] || []).includes("speaking") ? ["speaking"] : []);
+    return list.map((k) => k === here
+      ? `<a class="here" href="#">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`
+      : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("");
+  };
+  Cove.hasActivity = (id, activity) => activity === "read" || (EXTRA_ACTIVITIES[id] || []).includes(activity);
   Cove.LEVELS = LEVELS;
   Cove.PASS_MARK = PASS;
 
@@ -80,7 +89,7 @@
     missing(id, level) { const d = this.done(id, level); return this.required(id).filter((k) => !d[k]); },
     // Record a finished activity. Grammar and Listen & read need 80%; writing counts when finished.
     complete(id, level, activity, pct) {
-      const passed = activity === "writing" || pct >= PASS;
+      const passed = activity === "writing" || activity === "speaking" || pct >= PASS;
       const result = { passed, stamped: false, already: !!this.get(id, level), missing: [] };
       if (passed) {
         const a = readActs();
@@ -132,7 +141,7 @@
     return `<div class="stamp-status"><p><b>${done.map((k) => Cove.ACTIVITY_NAMES[k] + " ✓").join(" · ")}</b></p>
       <p>To earn the ${place.name} ${level} passport stamp, also finish:</p>
       <p class="row" style="justify-content:center">${result.missing.map((k) => `<a class="btn ghost" href="${Cove.ACTIVITY_PAGES[k]}${q}">${Cove.ACTIVITY_NAMES[k]}</a>`).join("")}</p>
-      <p class="note">${result.missing.some((k) => k !== "writing") ? "Grammar and Listen &amp; read need 80% or more. " : ""}${result.missing.includes("writing") ? "Writing counts when you finish all five steps." : ""}</p></div>`;
+      <p class="note">${result.missing.some((k) => k === "read" || k === "grammar") ? "Grammar and Listen &amp; read need 80% or more. " : ""}${result.missing.includes("writing") ? "Writing counts when you finish all five steps. " : ""}${result.missing.includes("speaking") ? "Speaking counts when you finish your practice talk." : ""}</p></div>`;
   };
 
   Cove.flagStampSVG = function (place, date) {

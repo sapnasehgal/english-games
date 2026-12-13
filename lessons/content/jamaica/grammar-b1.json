@@ -1,0 +1,32 @@
+{
+ "place": "jamaica", "level": "B1",
+ "title": "Up the Blue Mountains",
+ "topic": "Prepositions of time and movement",
+ "explain": [
+  "**Time:** **at** + clock times and short moments (*at 6 o'clock, at sunrise, at the weekend* in British English). **on** + days and dates (*on Monday, on 6 August, on my birthday*). **in** + months, years, seasons and parts of the day (*in July, in 1962, in summer, in the morning*).",
+  "No preposition before *this, next, last, every*: *We're leaving **next** Friday* (not *on next Friday*).",
+  "**Movement:** **into / out of** (enter / leave), **across** (from one side to the other), **along** (following a line: a road, a river, a beach), **through** (inside something, from one end to the other: a forest, a tunnel), **past** (go by something), **towards** (in the direction of), **up / down**.",
+  "**for** + a period of time (*for two hours*), **since** + a starting point (*since 2020*), **during** + an event (*during the trip*), **by** = not later than (*by 5 pm*)."
+ ],
+ "examples": [
+  { "en": "We left **at** 5 am **on** Saturday to see the sunrise.", "note": "at + time, on + day" },
+  { "en": "Jamaica became independent **in** 1962.", "note": "in + year" },
+  { "en": "We walked **along** the river and **through** the coffee farms.", "note": "following a line; inside, end to end" },
+  { "en": "A hummingbird flew **past** us and **into** the trees.", "note": "go by; enter" },
+  { "en": "It rained **during** the night, but we were back **by** lunchtime.", "note": "during + event; by = not later than" }
+ ],
+ "es": "**at** 6 o'clock = *a las 6*; **on** Monday = *el lunes*; **in** July = *en julio*. **through** = *a través de*, **along** = *a lo largo de*, **across** = *de un lado a otro / cruzar*, **towards** = *hacia*. **for** two hours = *durante dos horas*; **since** 2020 = *desde 2020*.",
+ "ca": "**at** 6 o'clock = *a les 6*; **on** Monday = *dilluns*; **in** July = *al juliol*. **through** = *a través de*, **along** = *al llarg de*, **across** = *d'una banda a l'altra*, **towards** = *cap a*. **for** two hours = *durant dues hores*; **since** 2020 = *des del 2020*.",
+ "questions": [
+  { "type": "mcq", "q": "The bus to the mountains leaves ___ 7.15.", "options": ["at", "on", "in"], "explain": "Clock times → **at** 7.15." },
+  { "type": "mcq", "q": "Jamaica celebrates Independence Day ___ 6 August.", "options": ["on", "in", "at"], "explain": "Dates → **on** 6 August." },
+  { "type": "mcq", "q": "We walked ___ the forest for an hour. It was dark and green everywhere.", "options": ["through", "across", "along"], "explain": "Inside something, from one end to the other → **through** the forest." },
+  { "type": "mcq", "q": "I've lived in this town ___ 2019.", "options": ["since", "for", "from"], "explain": "A starting point with the present perfect → **since** 2019." },
+  { "type": "gap", "q": "The children ran ___ the sea and splashed each other. (enter)", "answer": ["into"], "explain": "Entering something → **into** the sea." },
+  { "type": "gap", "q": "We cycled ___ the beach road from one end to the other, next to the sea. (follow a line)", "answer": ["along"], "explain": "Following a line (a road, a beach, a river) → **along**." },
+  { "type": "gap", "q": "Please send me your answer ___ Friday at the latest.", "answer": ["by"], "explain": "Not later than → **by** Friday." },
+  { "type": "fix", "q": "We're going to Kingston on next weekend.", "answer": "We're going to Kingston next weekend.", "accept": ["We are going to Kingston next weekend."], "explain": "No preposition before *next, last, this, every*." },
+  { "type": "fix", "q": "I fell asleep while the film.", "answer": "I fell asleep during the film.", "explain": "Before a noun (an event) → **during** the film. (*While* needs a verb: *while I was watching*.)" },
+  { "type": "order", "words": ["A", "turtle", "swam", "past", "our", "boat", "in", "the", "morning"], "answer": "A turtle swam past our boat in the morning", "explain": "**past** = go by something; **in** + part of the day." }
+ ]
+}

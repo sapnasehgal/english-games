@@ -218,7 +218,7 @@ async function load() {
   }
   const availableLevels = Cove.passport.availableLevels(targetLevel);
   if (!availableLevels.includes(level)) level = targetLevel;
-  $('actLinks').innerHTML = `<a class="here" href="#">🎧 Listen &amp; read</a><a href="grammar.html?place=${placeId}&level=${level}">✏️ Grammar</a><a href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>`;
+  $('actLinks').innerHTML = Cove.activityLinksHTML(placeId, level, 'read');
   $('levels').innerHTML = availableLevels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');

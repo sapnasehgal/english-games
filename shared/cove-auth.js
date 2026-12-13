@@ -157,22 +157,31 @@
     actions.insertBefore(box, actions.firstChild);
     const onProfilePage = !!document.getElementById("profileView");
     function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+    // Every page: a Map button and a Passport button in the top bar (unless the page has them already)
+    const isPassportPage = /\/passport\.html$/.test(location.pathname);
+    const hasMapLink = [...actions.querySelectorAll("a[href]")].some((a) => /(^|\/)index\.html$|\/$/.test(a.getAttribute("href")) && !/lessons\/index\.html/.test(a.getAttribute("href")) && /map/i.test(a.textContent));
+    if (!hasMapLink) {
+      const map = document.createElement("a");
+      map.className = "btn"; map.href = ROOT + "index.html"; map.textContent = "Map";
+      actions.appendChild(map);
+    }
+    const hasPassportLink = !!actions.querySelector('a[href$="passport.html"]') || isPassportPage;
+    const passportHTML = hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>';
     async function draw() {
       const profile = state.profile || (state.user ? readCache() : null);
       if (state.user || (!state.ready && readCache())) {
         const shown = profile || readCache() || {};
         await avatarReady();
-        const hasPassportLink = !!actions.querySelector('a[href$="passport.html"]') || /\/passport\.html$/.test(location.pathname);
-        box.innerHTML = (hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>') +
+        box.innerHTML = passportHTML +
           '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
           '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span></a>' +
           (onProfilePage ? "" : '<button class="btn ghost" type="button" data-logout><span class="out-word">Log out</span><span aria-hidden="true" class="out-icon"> ⎋</span></button>');
         const out = box.querySelector("[data-logout]");
         if (out) out.onclick = async () => { out.disabled = true; await signOut(); };
       } else if (state.ready && !onProfilePage) {
-        box.innerHTML = '<a class="btn ghost" href="' + ROOT + 'profile.html">Log in</a>';
+        box.innerHTML = passportHTML + '<a class="btn ghost" href="' + ROOT + 'profile.html">Log in</a>';
       } else {
-        box.innerHTML = "";
+        box.innerHTML = passportHTML;
       }
     }
     global.addEventListener("cove-auth", draw);
@@ -340,6 +349,45 @@
     return data || [];
   }
 
+  // ---------- Speaking ----------
+  // Has Dr. Sapna ticked "consent received" for this student? (table speaking_consent, migration 004)
+  async function hasSpeakingConsent() {
+    if (!supabase || !state.user) return false;
+    try {
+      const { data, error } = await withTimeout(supabase.from("speaking_consent").select("user_id").eq("user_id", state.user.id).maybeSingle(), 10000);
+      return !error && !!data;
+    } catch (e) { return false; }
+  }
+  // Upload a recording into the student's own private folder, then save a row about it
+  async function saveSpeaking({ place, level, blob, seconds, notes }) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const type = String(blob.type || "audio/webm").split(";")[0];
+    const ext = { "audio/mp4": "m4a", "audio/ogg": "ogg", "audio/mpeg": "mp3", "audio/aac": "aac" }[type] || "webm";
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+    const path = `${state.user.id}/${place}-${level}-${stamp}.${ext}`;
+    const up = await withTimeout(supabase.storage.from("speaking").upload(path, blob, { contentType: type, upsert: false }), 60000);
+    if (up.error) throw up.error;
+    const { error } = await withTimeout(supabase.from("speaking_submissions").insert({ user_id: state.user.id, place_id: place, level, audio_path: path, seconds: Math.round(seconds || 0), notes }), 12000);
+    if (error) throw error;
+    return true;
+  }
+  // The student's own sent recordings, newest first, with a short-lived link to play each one
+  async function getMySpeaking(limit = 50) {
+    if (!supabase || !state.user) return [];
+    const { data, error } = await withTimeout(supabase.from("speaking_submissions")
+      .select("id, created_at, place_id, level, seconds, audio_path, feedback, feedback_at")
+      .eq("user_id", state.user.id).order("created_at", { ascending: false }).limit(limit), 12000);
+    if (error) throw error;
+    const rows = data || [];
+    if (rows.length) {
+      try {
+        const signed = await withTimeout(supabase.storage.from("speaking").createSignedUrls(rows.map((r) => r.audio_path), 3600), 12000);
+        (signed.data || []).forEach((s, i) => { if (s && s.signedUrl) rows[i].url = s.signedUrl; });
+      } catch (e) { /* the list still shows, without playback */ }
+    }
+    return rows;
+  }
+
   // Save the student's own password (at least 8 characters, not the temporary one)
   async function setPassword(password) {
     if (!supabase || !state.user) throw new Error("Please log in first.");
@@ -380,6 +428,9 @@
     saveWriting,
     saveActivity,
     getMyWriting,
+    hasSpeakingConsent,
+    saveSpeaking,
+    getMySpeaking,
     avatarHTML,
     avatarReady,
     cachedProfile: readCache,
@@ -469,7 +520,48 @@
       dialog.insertBefore(x, dialog.firstChild);
       document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay.classList.contains("open")) x.click(); });
     };
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addWelcomeClose);
-    else addWelcomeClose();
+    // Every other pop-up box (results, between rounds, online results, the map's login box) gets an ✕ too.
+    // Closing a game box leaves a small button at the bottom so it can be opened again (nobody gets stuck).
+    const addCloseButtons = () => {
+      document.querySelectorAll(".overlay > .dialog, .modal-backdrop > .modal").forEach((dialog) => {
+        const overlay = dialog.parentElement;
+        if (overlay.id === "welcome" || dialog.querySelector(".cove-welcome-x")) return;
+        if (getComputedStyle(dialog).position === "static") dialog.style.position = "relative";
+        const x = document.createElement("button");
+        x.type = "button"; x.className = "cove-welcome-x"; x.textContent = "✕";
+        x.title = "Close"; x.setAttribute("aria-label", "Close");
+        x.onclick = () => {
+          overlay.classList.remove("open");
+          if (overlay.classList.contains("modal-backdrop")) return;
+          const title = (dialog.querySelector("h1, h2") || {}).textContent || "";
+          let pill = document.getElementById("coveReopen");
+          if (!pill) {
+            pill = document.createElement("button");
+            pill.id = "coveReopen"; pill.type = "button";
+            pill.style.cssText = "position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:70;padding:10px 18px;border:0;border-radius:999px;background:#075384;color:#fff;font:900 15px/1.2 inherit;box-shadow:0 8px 22px rgba(7,83,132,.3);cursor:pointer;max-width:90%";
+            document.body.appendChild(pill);
+          }
+          pill.textContent = "↩ " + (title.trim() || "Open the box again");
+          pill.onclick = () => { overlay.classList.add("open"); pill.remove(); };
+          // If the game opens the box (or another one) again by itself, the button goes away
+          const watch = new MutationObserver(() => { if (document.querySelector(".overlay.open")) { pill.remove(); watch.disconnect(); } });
+          watch.observe(document.body, { subtree: true, attributes: true, attributeFilter: ["class"] });
+        };
+        dialog.insertBefore(x, dialog.firstChild);
+      });
+    };
+    const startCloseButtons = () => {
+      addWelcomeClose(); addCloseButtons();
+      new MutationObserver(addCloseButtons).observe(document.body, { childList: true });
+      // Esc closes the open box (the start box has its own Esc rule above)
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        const open = [...document.querySelectorAll(".overlay.open, .modal-backdrop.open")].filter((o) => o.id !== "welcome").pop();
+        const x = open && open.querySelector(".cove-welcome-x");
+        if (x) x.click();
+      });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startCloseButtons);
+    else startCloseButtons();
   }
 })(typeof window !== "undefined" ? window : globalThis);

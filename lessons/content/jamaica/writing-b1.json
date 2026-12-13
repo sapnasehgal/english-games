@@ -1,0 +1,39 @@
+{
+ "place": "jamaica", "level": "B1",
+ "genre": "Travel blog (personal recount)",
+ "title": "A Day Trip I Won't Forget",
+ "task": "Write a **travel blog post** about **a real day trip you took**: to the mountains, the coast, a city, a festival… Tell the story **in order**, from the morning to the evening. Use **time prepositions** (*at, on, in, during, by*) and **movement prepositions** (*along, through, across, past, towards, into*). Finish with a tip for your readers.",
+ "words": [120, 160],
+ "model": {
+  "title": "Into the Blue Mountains, by Ana",
+  "parts": [
+   { "label": "Introduction", "text": "Have you ever walked through a cloud? On my last trip to Jamaica, I did exactly that, in the Blue Mountains just north of Kingston.", "note": "A question **hooks** the reader. Then say where you went." },
+   { "label": "Morning", "text": "We left Kingston at six in the morning. Our minibus drove up a narrow road with sharp bends, past tiny villages and coffee farms. By nine o'clock, we were at the start of the trail.", "note": "Time prepositions (*at, by*) keep the story **in order**. Movement prepositions (*up, past*) show the journey." },
+   { "label": "The best part", "text": "We walked along a muddy path and through a forest full of ferns. During the walk, the mist came in, and suddenly we were inside a cloud! Then the sun came out and we could see across the valley towards the sea.", "note": "The **best moment** gets the most detail. *Suddenly* adds drama." },
+   { "label": "Ending and tip", "text": "In the evening, tired but happy, we drank the famous local coffee. My tip: start early, because the clouds usually come in the afternoon!", "note": "End with how you felt and a **useful tip** for the reader." }
+  ]
+ },
+ "useful": ["Have you ever…?", "On (day), …", "At (time), …", "By (time), …", "During the …,", "We walked along / through / across…", "past", "towards", "Suddenly,", "In the end,", "My tip:"],
+ "think": [
+  "Which day trip do you remember best? Where did you go, and who with?",
+  "How did you get there? What did you pass on the way?",
+  "What was the best (or the most surprising) moment of the day?",
+  "What happened at the end of the day? How did you feel?",
+  "What tip would you give to someone who wants to do the same trip?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Hook the reader with a question or a surprising sentence. Where did you go?", "starters": ["Have you ever…?", "Last summer, I went on a day trip to…", "I will never forget the day I…"] },
+  { "label": "Morning", "hint": "When did you leave? How did you travel? What did you pass?", "starters": ["We left at … in the morning.", "Our bus / train / car went along…", "On the way, we went past…"] },
+  { "label": "The best part", "hint": "Describe the best moment in detail. Use movement prepositions.", "starters": ["We walked through…", "During the …,", "Suddenly, …"] },
+  { "label": "Ending and tip", "hint": "How did the day end? How did you feel? Give your readers a tip.", "starters": ["In the evening, …", "By the time we got home, …", "My tip: …"] }
+ ],
+ "checklist": [
+  "My post tells the day in order, from the morning to the evening.",
+  "I used at least three time prepositions (*at, on, in, during, by*).",
+  "I used at least three movement prepositions (*along, through, across, past, towards, into*).",
+  "I described the best moment in detail.",
+  "I finished with how I felt and a tip for the reader.",
+  "I used the past simple correctly (*went, saw, took, walked*)."
+ ],
+ "improve": "Change one ordinary verb for a more exact one (for example: *walked* → *climbed / wandered / hurried*; *went* → *drove / sailed / cycled*)."
+}

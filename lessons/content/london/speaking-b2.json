@@ -1,0 +1,44 @@
+{
+ "place": "london", "level": "B2",
+ "genre": "Mini talk",
+ "title": "Just in Time (or Just Too Late)",
+ "task": "Tell the story of a time you arrived **just in time** or **just too late** for something important. Use the **past perfect** to go back further in the story (*By the time I got there, the doors **had closed***). Speak from your cue cards, not a script.",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "The Last Ticket",
+  "parts": [
+   { "label": "Hook", "text": "Have you ever wanted something so much that you ran the whole way to get it? That's what happened to me two years ago, on my first trip to London.", "note": "Start with a **question** or a surprising sentence to catch your listeners' attention." },
+   { "label": "Background", "text": "I'd always dreamed of seeing a West End musical, but I hadn't booked a ticket because everyone had told me they were too expensive. Then, on my last afternoon, a friend mentioned that a theatre sold a few cheap tickets on the day.", "note": "**Past perfect** (*I'd always dreamed, I hadn't booked, had told*) explains what happened **before** the main story." },
+   { "label": "The race", "text": "By the time I'd found the theatre, it was nearly seven, and a long queue had already formed outside. I waited, getting more and more nervous, and when I finally reached the front, the woman smiled and said, \"You're lucky: that was the last one.\"", "note": "*By the time* + past perfect builds **tension**. Direct speech makes it come alive." },
+   { "label": "Why it matters", "text": "The show was amazing, but what I remember most is that feeling of having nearly missed it. Since then, I've never let the price of something stop me from at least asking. Thanks for listening!", "note": "Finish with what you **learned** or how it **changed** you." }
+  ]
+ },
+ "useful": ["Have you ever…?", "I'd always wanted to…", "I hadn't…", "By the time I…, … had already…", "As soon as…", "It turned out that…", "Looking back,", "Since then,"],
+ "think": [
+  "What was the important event, and why did it matter to you?",
+  "What had happened before that day? (past perfect)",
+  "What happened on the way? What slowed you down or helped you?",
+  "Did you make it in time? How did you feel at that moment?",
+  "What did you learn, or what changed afterwards?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "A question or surprise" },
+  { "label": "Background", "hint": "What had happened before" },
+  { "label": "The race", "hint": "By the time…" },
+  { "label": "Why it matters", "hint": "Lesson or change" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I started with a hook (a question or surprising sentence).",
+  "I used the past perfect at least twice (*had left, hadn't booked*).",
+  "I used **by the time**, **as soon as** or **already**.",
+  "I sounded natural: I looked up, paused, and didn't read."
+ ],
+ "discuss": [
+  "Are you usually early, on time or late? Is it different in your culture?",
+  "Is it ever OK to be late? When?",
+  "Which events are worth queuing for? Why?",
+  "Tell your partner about a time you nearly missed something important."
+ ]
+}

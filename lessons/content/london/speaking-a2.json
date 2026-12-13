@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "A2",
+ "genre": "Mini talk",
+ "title": "A Great Day Out",
+ "task": "Give a short talk about **a great day out** you had (a trip, a visit, a special day). Speak in the **past simple** and use **First, Then** and **Finally**. Don't read: look at your cue cards and talk!",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Emma", "accent": "en-GB", "gender": "female",
+  "title": "My Day at the Zoo",
+  "parts": [
+   { "label": "Start", "text": "Hi everyone! I want to tell you about a great day out. Last summer, I went to London Zoo with my little brother.", "note": "Say **when**, **where** and **who** at the start." },
+   { "label": "What happened", "text": "First, we saw the penguins. They were so funny! Then we had a picnic, and a bird took my sandwich!", "note": "*First* and *Then* help the listener follow you." },
+   { "label": "End", "text": "Finally, we went home on the bus. I was tired but very happy. It was a brilliant day. Thank you for listening!", "note": "Say how you **felt**, then finish with *Thank you for listening!*" }
+  ]
+ },
+ "useful": ["Last summer / Last weekend,", "I went to…", "First,", "Then", "Finally,", "It was…", "I felt…", "Thank you for listening!"],
+ "think": [
+  "Where did you go? When?",
+  "Who went with you?",
+  "What did you do there? Name two things.",
+  "How did you feel? Why?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "When? Where? Who?" },
+  { "label": "What happened", "hint": "Two things you did" },
+  { "label": "End", "hint": "How did you feel?" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used the past simple (*went, saw, had, was*).",
+  "I used **First, Then** or **Finally**.",
+  "I looked up from my cue cards (I didn't read).",
+  "I said how I felt at the end."
+ ],
+ "discuss": [
+  "What is your favourite place for a day out? Why?",
+  "Do you prefer a day out in the city or in nature?",
+  "What did you do last weekend?",
+  "Which place in London would you like to visit? Why?"
+ ]
+}

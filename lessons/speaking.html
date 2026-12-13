@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Speaking · The Teaching Cove</title>
+<link rel="stylesheet" href="../shared/brand/brand.css">
+<link rel="stylesheet" href="../shared/cove-game.css">
+<link rel="stylesheet" href="activity.css">
+<style>
+  .task { padding: 14px 16px; border-radius: 16px; background: #FFF8EA; border: 2px solid #F1DDBA; color: #5B4325; line-height: 1.55; }
+  .task b { color: #075384; }
+  .model-part { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--cove-foam); }
+  .model-part:last-child { border-bottom: 0; }
+  .model-label { align-self: start; padding: 4px 10px; border-radius: 999px; color: #fff; font-size: 12px; font-weight: 900; text-align: center; }
+  .model-text { margin: 0; line-height: 1.6; }
+  .model-note { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .model-note::before { content: "💡 "; }
+  .hidden-words .model-text { filter: blur(6px); user-select: none; }
+  .field { margin-top: 16px; }
+  .field label { display: block; margin-bottom: 6px; color: var(--deep-sea); font-weight: 900; line-height: 1.4; }
+  .field small { display: block; margin: -2px 0 6px; color: var(--muted); font-weight: 700; }
+  .useful { margin-top: 10px; color: var(--muted); font-size: 14px; }
+  .useful b { color: var(--deep-sea); }
+  .check-item { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; margin-top: 8px; border-radius: 12px; background: #F4FBFD; font-weight: 700; }
+  .check-item input { width: 20px; height: 20px; margin-top: 2px; flex: 0 0 20px; }
+  .cue-input { width: 100%; border: 2px dashed var(--cove-foam); border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 18px; font-weight: 800; color: var(--deep-sea); background: #FFFDF6; }
+  .cue-input:focus { border-color: var(--cove-blue); outline: none; }
+  .cue-input.too-long { border-color: #E39A4B; background: #FFF4E8; }
+  .cue-count { color: var(--muted); font-size: 12px; font-weight: 800; }
+  .cue-count.too-long { color: #9A5A1A; }
+  /* The stage */
+  .stage { position: relative; overflow: hidden; height: 300px; margin-top: 12px; border-radius: 22px; background: radial-gradient(ellipse at 50% 0%, #2B6E9E 0%, #0B3558 55%, #071F36 100%); }
+  .stage::before, .stage::after { content: ""; position: absolute; top: 0; bottom: 0; width: 13%; background: repeating-linear-gradient(90deg, #8E2F3B 0 14px, #7A2632 14px 28px); box-shadow: inset -8px 0 14px rgba(0,0,0,.35); z-index: 2; }
+  .stage::before { left: 0; border-radius: 0 0 40px 0; }
+  .stage::after { right: 0; transform: scaleX(-1); border-radius: 0 0 40px 0; }
+  .spot { position: absolute; left: 50%; top: -20px; width: 340px; height: 340px; transform: translateX(-50%); background: radial-gradient(ellipse at 50% 100%, rgba(255,244,190,.55), rgba(255,244,190,0) 65%); clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%); opacity: .35; transition: opacity .4s; }
+  .stage.live .spot { opacity: 1; }
+  .floor { position: absolute; left: 0; right: 0; bottom: 0; height: 70px; background: linear-gradient(#C48A55, #9C6A3C); }
+  .floor::before { content: ""; position: absolute; left: 50%; top: -14px; width: 220px; height: 34px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(rgba(255,240,180,.7), rgba(255,240,180,0) 70%); }
+  .performer { position: absolute; left: 50%; bottom: 46px; width: 150px; height: 150px; transform: translateX(-50%); z-index: 1; transition: transform .08s; }
+  .performer svg { width: 100%; height: 100%; }
+  .timer { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 3; padding: 6px 16px; border-radius: 999px; background: rgba(255,255,255,.92); color: var(--deep-sea); font-size: 22px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .timer.ok { background: #7BE0B5; color: #064A36; }
+  .timer.over { background: #FFC56B; color: #5A3A00; }
+  .rec { position: absolute; top: 16px; right: 16%; z-index: 3; display: none; align-items: center; gap: 6px; color: #fff; font-size: 13px; font-weight: 900; }
+  .rec::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #FF6B5E; animation: blink 1s infinite; }
+  .stage.recording .rec { display: flex; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .cards-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 12px; }
+  .cue { padding: 12px; border-radius: 14px; background: #FFFDF6; border: 2px solid #F1DDBA; box-shadow: 0 4px 0 #F1DDBA; }
+  .cue small { display: block; color: var(--muted); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
+  .cue b { color: var(--deep-sea); font-size: 19px; }
+  .takes { margin-top: 14px; }
+  .take { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; margin-top: 8px; border-radius: 12px; background: #F4FBFD; font-weight: 800; }
+  .take audio { height: 36px; flex: 1; min-width: 200px; }
+  .discuss { margin-top: 18px; }
+  .discuss summary { cursor: pointer; color: var(--deep-sea); font-weight: 900; font-size: 18px; }
+  .discuss li { margin: 8px 0; line-height: 1.5; }
+  .send-box { margin-top: 14px; padding: 14px 16px; border-radius: 14px; background: #F4FBFD; border: 2px solid var(--cove-foam); line-height: 1.5; }
+  .toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; transform: translateX(-50%); padding: 12px 18px; border-radius: 14px; background: #9A5A1A; color: #fff; font-weight: 800; box-shadow: var(--shadow); max-width: 90%; text-align: center; }
+  @media (max-width: 600px) { .model-part { grid-template-columns: 1fr; } .model-label { justify-self: start; } .stage { height: 250px; } .performer { width: 120px; height: 120px; } }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="../index.html" aria-label="Back to The Teaching Cove map">
+    <img src="../shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name" id="headTitle">Speaking<small>Plan, practise, speak</small></span>
+  </a>
+  <div class="cove-actions">
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="../index.html">Map</a>
+  </div>
+</header>
+
+<main class="cove-stage">
+  <div class="lesson">
+    <section class="card intro">
+      <p class="part-label" id="placeLabel">Speaking</p>
+      <h1 id="title">Loading…</h1>
+      <p class="sub" id="sub"></p>
+      <div class="intro-row">
+        <div class="segmented" id="levels"></div>
+        <ol class="steps" id="steps"></ol>
+      </div>
+      <div class="activity-links" id="links"></div>
+    </section>
+
+    <section class="card" id="taskCard" hidden><div class="task" id="task"></div></section>
+    <section class="card part" id="stepCard" hidden></section>
+    <section class="card" id="discussCard" hidden></section>
+    <section class="card" id="missing" hidden><p class="empty-note">This speaking activity is coming soon! Try another place or level.</p></section>
+  </div>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<script src="../shared/cove-kit.js"></script>
+<script src="../shared/passport.js"></script>
+<script src="../shared/cove-speech.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="../shared/supabase-config.js"></script>
+<script src="../shared/cove-auth.js"></script>
+<script>
+/* Speaking activity. Content: content/<place>/speaking-<level>.json
+   Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
+   so students speak instead of reading) · 4 Speak (your avatar on stage, timer, recording)
+   · 5 Check (self-check, finish, and send to Dr. Sapna if allowed).
+   Recordings stay in this browser tab. They are uploaded ONLY when the student presses "Send",
+   and only students with parent/guardian consent (Supabase table speaking_consent) can send. */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+const params = new URLSearchParams(location.search);
+const placeId = params.get('place') || 'london';
+const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
+let targetLvl = 'C1';
+let level = (params.get('level') || Cove.level.get()).toUpperCase();
+let data = null, step = 1, work = null;
+const STEPS = ['Listen', 'Think', 'Cue cards', 'Speak', 'Check'];
+const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#8E74C8', '#D99A1E', '#C95C54'];
+const MAX_CUE_WORDS = 5;
+const saveKey = () => `cove-speaking-${placeId}-${level}`;
+const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+let takes = [];         // this visit's recordings: { url, blob, seconds } (never saved on the device)
+let avatarSVG = '';
+
+function saveLocal() { localStorage.setItem(saveKey(), JSON.stringify(work)); }
+function loadLocal() { try { return JSON.parse(localStorage.getItem(saveKey())); } catch (e) { return null; } }
+function freshWork() { return { step: 1, think: [], cards: [], best: 0, checks: [], reflect: '', done: false }; }
+function toast(text) {
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = text;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 3500);
+}
+function noPaste(el) {
+  const stop = (e) => { e.preventDefault(); toast('Pasting is switched off here. Use your own words!'); };
+  el.addEventListener('paste', stop); el.addEventListener('drop', stop);
+}
+
+async function load() {
+  document.title = `Speaking · ${place.name} · The Teaching Cove`;
+  $('headTitle').innerHTML = `Speaking · ${esc(place.name)}<small>Plan, practise, speak</small>`;
+  $('placeLabel').textContent = `${place.name} · Speaking`;
+  stopEverything();
+  let target = 'C1';
+  if (Cove.Auth?.supabase) { await Cove.Auth.refresh(); if (Cove.Auth.state.profile?.level) target = Cove.Auth.state.profile.level; }
+  targetLvl = target;
+  const levels = Cove.passport.availableLevels(target);
+  if (!levels.includes(level)) level = target;
+  $('levels').innerHTML = levels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
+  $('levels').querySelectorAll('button').forEach((b) => b.onclick = () => {
+    level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap'); takes = [];
+    history.replaceState(null, '', `?place=${placeId}&level=${level}`); load();
+  });
+  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'speaking');
+  ['taskCard', 'stepCard', 'discussCard', 'missing'].forEach((id) => $(id).hidden = true);
+  try {
+    const res = await fetch(`content/${placeId}/speaking-${level.toLowerCase()}.json`);
+    if (!res.ok) throw new Error('missing');
+    data = await res.json();
+  } catch (e) {
+    $('title').textContent = `${place.name} speaking`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
+  }
+  work = loadLocal() || freshWork();
+  const [min, max] = data.seconds;
+  $('title').textContent = data.title;
+  $('sub').textContent = `${level} · ${data.genre} · ${mmss(min)}–${mmss(max)} minutes`;
+  $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
+  $('taskCard').hidden = false;
+  renderDiscuss();
+  try {
+    if (Cove.Auth?.avatarReady) await Cove.Auth.avatarReady();
+    const prof = Cove.Auth?.state.profile || Cove.Auth?.cachedProfile?.();
+    avatarSVG = Cove.Auth?.avatarHTML ? Cove.Auth.avatarHTML(prof && prof.avatar) : '';
+  } catch (e) { avatarSVG = ''; }
+  go(work.step || 1);
+}
+
+function go(n) {
+  stopEverything();
+  step = n; work.step = n; saveLocal();
+  $('steps').innerHTML = STEPS.map((s, i) => `<li class="${i + 1 < n ? 'done' : i + 1 === n ? 'now' : ''}">${i + 1} ${s}</li>`).join('');
+  $('stepCard').hidden = false;
+  [renderListen, renderThink, renderCards, renderSpeak, renderCheck][n - 1]();
+  window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });
+}
+const nav = (back, nextLabel) => `<div class="row">${back ? `<button class="btn ghost big" type="button" data-go="${step - 1}">← Back</button>` : ''}<button class="btn primary big" type="button" id="nextStep">${nextLabel}</button></div><p class="muted" id="stepMsg" style="min-height:1.4em"></p>`;
+function bindNav() { $('stepCard').querySelectorAll('[data-go]').forEach((b) => b.onclick = () => go(+b.dataset.go)); }
+
+/* 1 · Listen to a model talk (words hidden at first: listen like an audience) */
+function renderListen() {
+  const m = data.model;
+  $('stepCard').innerHTML = `<p class="part-label">Step 1 · Listen to a model</p><h2>${esc(m.title)}</h2>
+    <p class="muted">${esc(m.speaker)} is giving a mini talk. Listen first, like an audience. Then show the words and see how the talk is built.</p>
+    <div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="play">▶ Listen to ${esc(m.speaker)}</button><button class="btn ghost" type="button" id="reveal">👀 Show the words</button></div>
+    <div id="modelParts" class="hidden-words">${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text)}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}</div>
+    ${data.useful ? `<p class="useful"><b>Useful phrases:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
+    ${nav(false, 'Next: my ideas →')}`;
+  bindNav();
+  let playing = false;
+  const setPlay = (on) => { playing = on; $('play').textContent = on ? '■ Stop' : `▶ Listen to ${m.speaker}`; };
+  if (!Cove.speech.supported) { $('play').disabled = true; $('play').textContent = 'No voice on this device: read the words'; $('modelParts').classList.remove('hidden-words'); }
+  $('play').onclick = () => {
+    if (playing) { Cove.speech.stop(); setPlay(false); return; }
+    setPlay(true);
+    const text = m.parts.map((p) => p.text.replace(/\*/g, '')).join(' ');
+    Cove.speech.speak(text, { lang: m.accent || 'en-GB', gender: m.gender, rate: { A2: 0.85, B1: 0.92, B2: 0.98, C1: 1 }[level] || 0.95, onEnd: () => setPlay(false) });
+  };
+  $('reveal').onclick = () => { const h = $('modelParts').classList.toggle('hidden-words'); $('reveal').textContent = h ? '👀 Show the words' : '🙈 Hide the words'; };
+  $('nextStep').onclick = () => { Cove.sound.play('tap'); go(2); };
+}
+
+/* 2 · Think */
+function renderThink() {
+  $('stepCard').innerHTML = `<p class="part-label">Step 2 · Think</p><h2>Your ideas first</h2>
+    <p class="muted">Write short notes, not sentences. These are <b>your</b> ideas and experiences: there are no wrong answers.</p>
+    ${data.think.map((q, i) => `<div class="field"><label for="think${i}">${bold(q)}</label><textarea id="think${i}" rows="2">${esc(work.think[i] || '')}</textarea></div>`).join('')}
+    ${nav(true, 'Next: cue cards →')}`;
+  bindNav();
+  data.think.forEach((q, i) => { const t = $('think' + i); noPaste(t); t.oninput = () => { work.think[i] = t.value; saveLocal(); }; });
+  $('nextStep').onclick = () => {
+    const empty = data.think.filter((q, i) => words(work.think[i] || '') < 1).length;
+    if (empty) { $('stepMsg').textContent = `Add a word or two to every question first (${empty} still empty).`; Cove.sound.play('try'); return; }
+    Cove.sound.play('tap'); go(3);
+  };
+}
+
+/* 3 · Cue cards: keywords only, so the talk is spoken, not read */
+function renderCards() {
+  $('stepCard').innerHTML = `<p class="part-label">Step 3 · Cue cards</p><h2>Keywords only!</h2>
+    <p class="muted">Good speakers don't read a script. Write <b>up to ${MAX_CUE_WORDS} words</b> on each card: just enough to remind you. Example: <i>zoo, little brother, summer</i>.</p>
+    <div class="useful"><b>Your ideas:</b> ${data.think.map((q, i) => work.think[i] ? esc(work.think[i]) : '').filter(Boolean).join(' · ')}</div>
+    ${data.cards.map((c, i) => `<div class="field"><label for="card${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(c.label)}</span></label><small>${bold(c.hint)}</small>
+      <input class="cue-input" id="card${i}" autocomplete="off" value="${esc(work.cards[i] || '')}"><span class="cue-count" id="count${i}"></span></div>`).join('')}
+    ${nav(true, 'Next: on stage →')}`;
+  bindNav();
+  const check = (i) => {
+    const n = words(work.cards[i] || ''), long = n > MAX_CUE_WORDS;
+    $('card' + i).classList.toggle('too-long', long);
+    $('count' + i).classList.toggle('too-long', long);
+    $('count' + i).textContent = long ? `${n} words: too many! Keep only the key words (${MAX_CUE_WORDS} max).` : `${n} / ${MAX_CUE_WORDS} words`;
+  };
+  data.cards.forEach((c, i) => { const t = $('card' + i); noPaste(t); t.oninput = () => { work.cards[i] = t.value; saveLocal(); check(i); }; check(i); });
+  $('nextStep').onclick = () => {
+    const empty = data.cards.filter((c, i) => words(work.cards[i] || '') < 1).length;
+    const long = data.cards.filter((c, i) => words(work.cards[i] || '') > MAX_CUE_WORDS).length;
+    if (empty) { $('stepMsg').textContent = `Write a keyword or two on every card (${empty} still empty).`; Cove.sound.play('try'); return; }
+    if (long) { $('stepMsg').textContent = `Some cards have too many words. Cut them down to key words: that's the secret of speaking without reading!`; Cove.sound.play('try'); return; }
+    Cove.sound.play('tap'); go(4);
+  };
+}
+
+/* 4 · Speak: avatar on stage, prep countdown, timer, recording */
+let rec = null, stream = null, audioCtx = null, raf = 0, tick = 0, t0 = 0, prepTick = 0, chunks = [];
+function stopEverything() {
+  Cove.speech?.stop();
+  clearInterval(tick); clearInterval(prepTick); cancelAnimationFrame(raf);
+  if (rec && rec.state !== 'inactive') { rec.onstop = null; try { rec.stop(); } catch (e) {} }
+  rec = null;
+  if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
+  if (audioCtx) { audioCtx.close().catch(() => {}); audioCtx = null; }
+}
+function pickType() {
+  if (!window.MediaRecorder) return null;
+  return ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm', 'audio/ogg;codecs=opus'].find((t) => MediaRecorder.isTypeSupported?.(t)) || '';
+}
+function renderSpeak() {
+  const [min, max] = data.seconds;
+  const canRecord = !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+  $('stepCard').innerHTML = `<p class="part-label">Step 4 · Speak</p><h2>You're on stage! 🎤</h2>
+    <p class="muted">Take a minute to get ready, then talk for <b>${mmss(min)}–${mmss(max)}</b>. Look at your cue cards, not a script. Small mistakes are fine: just keep going!
+    ${canRecord ? 'Your talk is recorded so you can listen back. It stays on this device unless you choose to send it.' : 'This browser can\'t record, but you can still practise: press Start, talk out loud, and press Stop.'}</p>
+    <div class="stage" id="stage"><div class="spot"></div><div class="timer" id="timer">${mmss(0)}</div><div class="rec">REC</div><div class="performer" id="performer">${avatarSVG}</div><div class="floor"></div></div>
+    <div class="cards-row">${data.cards.map((c, i) => `<div class="cue"><small>${esc(c.label)}</small><b>${esc(work.cards[i] || '')}</b></div>`).join('')}</div>
+    <div class="row" id="controls"><button class="btn ghost big" type="button" id="prep">⏳ 1 minute to prepare</button><button class="btn primary big" type="button" id="start">🎤 Start my talk</button></div>
+    <p class="muted" id="speakMsg" style="min-height:1.4em"></p>
+    <div class="takes" id="takes"></div>
+    ${nav(true, 'Next: check →')}`;
+  bindNav();
+  renderTakes();
+  $('prep').onclick = () => {
+    clearInterval(prepTick); let left = 60;
+    $('timer').textContent = '⏳ ' + mmss(left); $('timer').className = 'timer';
+    $('speakMsg').textContent = 'Read your cue cards and say the first sentence in your head. Press Start when you\'re ready.';
+    prepTick = setInterval(() => { left--; $('timer').textContent = '⏳ ' + mmss(Math.max(0, left)); if (left <= 0) { clearInterval(prepTick); $('speakMsg').textContent = 'Time\'s up: you\'re ready! Press Start.'; Cove.sound.play('tap'); } }, 1000);
+  };
+  $('start').onclick = () => (rec || $('stage').classList.contains('live')) ? stopTalk() : startTalk(canRecord);
+  $('nextStep').onclick = () => {
+    if (work.best < min) { $('stepMsg').textContent = `Give your talk first: speak for at least ${mmss(min)}. You can try as many times as you like!`; Cove.sound.play('try'); return; }
+    Cove.sound.play('tap'); go(5);
+  };
+}
+async function startTalk(canRecord) {
+  clearInterval(prepTick);
+  const [min, max] = data.seconds;
+  chunks = [];
+  if (canRecord) {
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      const type = pickType();
+      rec = new MediaRecorder(stream, Object.assign({ audioBitsPerSecond: 32000 }, type ? { mimeType: type } : {}));
+      rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+      rec.start(1000);
+      // The avatar bounces with your voice
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) {
+        audioCtx = new Ctx(); const an = audioCtx.createAnalyser(); an.fftSize = 512;
+        audioCtx.createMediaStreamSource(stream).connect(an);
+        const buf = new Uint8Array(an.fftSize);
+        const loop = () => {
+          an.getByteTimeDomainData(buf); let peak = 0;
+          for (let i = 0; i < buf.length; i++) peak = Math.max(peak, Math.abs(buf[i] - 128));
+          const v = Math.min(1, peak / 50);
+          $('performer').style.transform = `translateX(-50%) translateY(${-v * 10}px) scale(${1 + v * 0.08})`;
+          raf = requestAnimationFrame(loop);
+        };
+        loop();
+      }
+      $('stage').classList.add('recording');
+    } catch (e) {
+      stopEverything();
+      $('speakMsg').textContent = 'The microphone is off, so this talk won\'t be recorded. You can still practise out loud! (To record, allow the microphone in your browser.)';
+    }
+  }
+  $('stage').classList.add('live');
+  $('start').textContent = '■ Stop';
+  $('prep').disabled = true;
+  t0 = Date.now();
+  const upd = () => {
+    const s = (Date.now() - t0) / 1000;
+    $('timer').textContent = mmss(s);
+    $('timer').className = 'timer' + (s >= max ? ' over' : s >= min ? ' ok' : '');
+    if (s >= max + 30) stopTalk();
+  };
+  upd(); tick = setInterval(upd, 250);
+  if (!rec && !$('speakMsg').textContent) $('speakMsg').textContent = 'Talk out loud now. Press Stop when you finish.';
+  else if (rec) $('speakMsg').textContent = 'Recording… The timer turns green when you\'ve spoken long enough.';
+}
+function stopTalk() {
+  const [min] = data.seconds;
+  const seconds = Math.round((Date.now() - t0) / 1000);
+  clearInterval(tick); cancelAnimationFrame(raf);
+  $('performer').style.transform = '';
+  $('stage').classList.remove('live', 'recording');
+  $('start').textContent = '🎤 Try again'; $('prep').disabled = false;
+  const finishTake = () => {
+    if (chunks.length) {
+      const blob = new Blob(chunks, { type: (rec && rec.mimeType) || chunks[0].type || 'audio/webm' });
+      takes.unshift({ url: URL.createObjectURL(blob), blob, seconds });
+    } else takes.unshift({ url: '', blob: null, seconds });
+    rec = null;
+    if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
+    if (audioCtx) { audioCtx.close().catch(() => {}); audioCtx = null; }
+    work.best = Math.max(work.best || 0, seconds); saveLocal();
+    $('speakMsg').textContent = seconds >= min ? `🎉 Great! You spoke for ${mmss(seconds)}. Listen back: what went well? Try again or go to the next step.` : `You spoke for ${mmss(seconds)}. Aim for at least ${mmss(min)}: look at your cards for more ideas and try again!`;
+    Cove.sound.play(seconds >= min ? 'good' : 'try');
+    renderTakes();
+  };
+  if (rec && rec.state !== 'inactive') { rec.onstop = finishTake; rec.stop(); } else finishTake();
+}
+function renderTakes() {
+  if (!$('takes')) return;
+  $('takes').innerHTML = takes.length ? `<b style="color:var(--deep-sea)">Your talks (this visit)</b>` + takes.map((t, i) => `<div class="take">🎤 Talk ${takes.length - i} · ${mmss(t.seconds)} ${t.url ? `<audio controls src="${t.url}"></audio>` : '<span class="muted">(not recorded)</span>'}</div>`).join('') : '';
+}
+
+/* 5 · Check, finish, and (if allowed) send to Dr. Sapna */
+function renderCheck() {
+  $('stepCard').innerHTML = `<p class="part-label">Step 5 · Check</p><h2>How did it go?</h2>
+    <p class="muted">Listen to your talk again if you recorded it. Tick only what is really true. If not, go back and try again!</p>
+    ${takes.find((t) => t.url) ? `<div class="take">🎤 Your latest talk · ${mmss(takes[0].seconds)} ${takes[0].url ? `<audio controls src="${takes[0].url}"></audio>` : ''}</div>` : ''}
+    ${data.checklist.map((c, i) => `<label class="check-item"><input type="checkbox" data-i="${i}" ${work.checks[i] ? 'checked' : ''}> <span>${bold(c)}</span></label>`).join('')}
+    <div class="field"><label for="reflect">What went well, and what will you do better next time?</label><textarea id="reflect" rows="2">${esc(work.reflect)}</textarea></div>
+    ${nav(true, work.done ? 'Finish again ✓' : 'Finish ✓')}<div id="finishBox"></div>`;
+  bindNav();
+  $('stepCard').querySelectorAll('.check-item input').forEach((c) => c.onchange = () => { work.checks[c.dataset.i] = c.checked; saveLocal(); });
+  noPaste($('reflect')); $('reflect').oninput = () => { work.reflect = $('reflect').value; saveLocal(); };
+  $('nextStep').onclick = finish;
+}
+async function finish() {
+  if (words(work.reflect) < 3) { $('stepMsg').textContent = 'Answer the last question first (a short sentence is fine).'; Cove.sound.play('try'); return; }
+  let pointsHTML = '';
+  if (!work.done) {
+    const score = new Cove.Score({ game: 'speaking-' + placeId, level });
+    pointsHTML = Cove.breakdownHTML(score.finish({ perfect: data.checklist.every((c, i) => work.checks[i]) }));
+  }
+  work.done = true; saveLocal();
+  Cove.sound.play('win');
+  const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'speaking', 100), targetLvl);
+  $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You planned, practised and gave your talk. Every time you speak, it gets easier!</div>
+    <div class="send-box" id="sendBox">Checking…</div>${stampHTML}${pointsHTML}
+    <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
+  $('againBtn').onclick = () => go(4);
+  renderSend();
+}
+async function renderSend() {
+  const box = $('sendBox'); if (!box) return;
+  const take = takes.find((t) => t.blob);
+  const A = Cove.Auth;
+  if (!A?.state.user) { box.innerHTML = '🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.'; return; }
+  const ok = await A.hasSpeakingConsent();
+  if (!ok) { box.innerHTML = '📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form from your parent or guardian. Ask your teacher about it! Your practice still counts for your stamp.'; return; }
+  if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
+  box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to Dr. Sapna for feedback?</b> Only you and Dr. Sapna can listen to it.<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;
+  $('sendBtn').onclick = async () => {
+    $('sendBtn').disabled = true; $('sendBtn').textContent = 'Sending…';
+    try {
+      await A.saveSpeaking({ place: placeId, level, blob: take.blob, seconds: take.seconds, notes: { cards: work.cards, checks: work.checks, reflect: work.reflect } });
+      box.innerHTML = '✅ Sent! Dr. Sapna\'s feedback will appear on your <a href="../my-writing.html">My work</a> page.';
+      take.sent = true;
+    } catch (e) {
+      $('sendBtn').disabled = false; $('sendBtn').textContent = 'Try sending again';
+      toast('We couldn\'t send it just now. Check your internet and try again.');
+    }
+  };
+}
+
+/* Discussion questions for class (always visible under the activity) */
+function renderDiscuss() {
+  if (!data.discuss?.length) return;
+  $('discussCard').innerHTML = `<details class="discuss"><summary>💬 Talk in class: discussion questions</summary>
+    <p class="muted">For your teacher, a partner or a small group. Give reasons and examples, and ask a follow-up question!</p>
+    <ol>${data.discuss.map((q) => `<li>${bold(q)}</li>`).join('')}</ol></details>`;
+  $('discussCard').hidden = false;
+}
+
+window.addEventListener('pagehide', stopEverything);
+Cove.sound.bindButton($('sound'));
+load();
+</script>
+</body>
+</html>

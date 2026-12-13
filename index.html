@@ -378,7 +378,7 @@
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
           <div>
             <h2>How your passport works</h2>
-            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, and 📝 Writing (all five steps). Some places only have Listen &amp; read for now.</p>
+            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and, where there is one, 🎤 Speaking (your practice talk). Some places only have Listen &amp; read for now.</p>
             <p>Complete every available level from A2 up to your profile level at a place to earn its country flag stamp. Your passport always shows the stamps that match your level.</p>
             <p><b>The passport is only for students with a login.</b> You can try the free lessons without one, but to collect and keep your stamps, you need a login from Dr. Sapna.</p>
           </div>
@@ -470,7 +470,7 @@
 
       <section class="explore" aria-labelledby="exploreTitle">
         <h2 id="exploreTitle">Explore the world</h2>
-        <p class="section-sub">Listen, read, practise grammar and write about each place. Finish every activity at a place (80%+ in Listen &amp; read and Grammar, plus the Writing) to earn its passport stamp for your level. ✓ = done at your level.</p>
+        <p class="section-sub">Listen, read, practise grammar, write and speak about each place. Finish every activity at a place (80%+ in Listen &amp; read and Grammar, plus Writing and Speaking where they exist) to earn its passport stamp for your level. ✓ = done at your level.</p>
         <div class="trips" id="trips"></div>
 
         <aside class="suggest" aria-labelledby="suggestTitle">
@@ -766,7 +766,7 @@
         const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
         const flag = Cove.passport.countryComplete(p.id, targetLevel);
         const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
-          ${p.ready ? `<div class="acts">${["read", "grammar", "writing"].map((k) => { const d = Cove.passport.done(p.id, tickLevel)[k] || (k === "read" && Cove.passport.get(p.id, tickLevel)); const page = { read: "index", grammar: "grammar", writing: "writing" }[k]; return `<a href="lessons/${page}.html?place=${p.id}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${d ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>` : '<span class="go">Coming soon</span>'}`;
+          ${p.ready ? `<div class="acts">${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const d = Cove.passport.done(p.id, tickLevel)[k] || (k === "read" && Cove.passport.get(p.id, tickLevel)); const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${d ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>` : '<span class="go">Coming soon</span>'}`;
         return p.ready
           ? `<div class="trip go-card" style="--c:${p.color}" data-href="lessons/index.html?place=${p.id}" role="link" tabindex="0" aria-label="${p.name}: Listen &amp; read">${inner}</div>`
           : `<div class="trip soon" style="--c:${p.color}">${inner}</div>`;

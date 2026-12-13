@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#075384">
-<title>My writing · The Teaching Cove</title>
+<title>My work · The Teaching Cove</title>
 <link rel="stylesheet" href="shared/brand/brand.css">
 <link rel="stylesheet" href="shared/cove-game.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
@@ -29,17 +29,22 @@
   .fb.none{background:#f4fbfd;border-color:var(--cove-foam);color:var(--muted);font-weight:700}
   .empty{margin-top:20px;padding:30px 20px;text-align:center;border-radius:22px;background:#fffdf8;color:var(--muted);font-weight:750;box-shadow:var(--shadow-lg)}
   .empty b{display:block;margin-bottom:6px;color:var(--deep-sea);font-size:20px}
+  .sec{margin:28px 0 0;color:var(--deep-sea);font-size:24px}
+  audio{width:100%;margin-top:4px}
   @media(max-width:600px){.wrap{margin:14px auto}.hero h1{font-size:28px}}
 </style>
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">My writing<small>Your work and Dr. Sapna's feedback</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">My work<small>Your writing, your talks and Dr. Sapna's feedback</small></span></a>
   <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
-  <section class="hero"><h1>My writing 📬</h1><p>Every piece you finish is saved here. When Dr. Sapna reads your work, her feedback appears under it. Read it carefully: it will help your next piece!</p></section>
+  <section class="hero"><h1>My work 📬</h1><p>Your finished writing and the talks you sent are saved here. When Dr. Sapna reads or listens to your work, her feedback appears under it. Read it carefully: it will help next time!</p></section>
+  <h2 class="sec">📝 My writing</h2>
   <div id="list" class="list"><div class="empty">Loading your writing…</div></div>
+  <h2 class="sec">🎤 My talks</h2>
+  <div id="talks" class="list"><div class="empty">Loading your talks…</div></div>
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js"></script>
@@ -56,7 +61,7 @@ let busy = false;
 async function render() {
   const A = Cove.Auth;
   if (!A || !A.state.checked || busy) return;
-  if (!A.state.user) { $("list").innerHTML = '<div class="empty"><b>Please log in</b>Log in to see your saved writing.</div>'; return; }
+  if (!A.state.user) { $("list").innerHTML = '<div class="empty"><b>Please log in</b>Log in to see your saved writing.</div>'; $("talks").innerHTML = ""; return; }
   busy = true;
   try {
     const rows = await A.getMyWriting();
@@ -75,6 +80,25 @@ async function render() {
       : '<div class="empty"><b>No writing yet</b>Finish a 📝 Writing activity at any place and it will appear here.<br><br><a class="btn primary" href="index.html#exploreTitle">Choose a place</a></div>';
   } catch (e) {
     $("list").innerHTML = '<div class="empty"><b>We couldn\'t load your writing just now</b>Please check your internet and try again in a moment.</div>';
+  }
+  try {
+    const talks = await A.getMySpeaking();
+    const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+    $("talks").innerHTML = talks.length ? talks.map((t, i) => `
+      <details class="piece" ${i === 0 || t.feedback ? "open" : ""}>
+        <summary><h2>${esc(placeName(t.place_id))} · ${esc(t.level)}</h2>
+          <span class="meta">${day(t.created_at)} · ${mmss(t.seconds)}</span>
+          ${t.feedback ? '<span class="badge new">💬 Feedback</span>' : '<span class="badge wait">Waiting for feedback</span>'}</summary>
+        <div class="inside">
+          ${t.url ? `<audio controls preload="none" src="${esc(t.url)}"></audio>` : '<p class="meta">This recording is no longer available.</p>'}
+          ${t.feedback
+            ? `<div class="fb"><b>💬 Dr. Sapna's feedback</b><br>${esc(t.feedback).replace(/\n/g, "<br>")}${t.feedback_at ? `<span class="when">${day(t.feedback_at)}</span>` : ""}</div>`
+            : '<div class="fb none">Dr. Sapna hasn\'t listened to this one yet. Check back soon!</div>'}
+        </div>
+      </details>`).join("")
+      : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity and send your talk (if your teacher has your permission form). It will appear here.</div>';
+  } catch (e) {
+    $("talks").innerHTML = '<div class="empty"><b>No talks to show</b>If you sent a talk, check your internet and try again in a moment.</div>';
   } finally { busy = false; }
 }
 window.addEventListener("cove-auth", render);

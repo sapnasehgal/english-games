@@ -1,0 +1,32 @@
+{
+ "place": "jamaica", "level": "B2",
+ "title": "Famous for Its Music",
+ "topic": "Dependent prepositions (adjective / verb / noun + preposition)",
+ "explain": [
+  "Many adjectives, verbs and nouns are always followed by the **same preposition**. There is often no rule: learn them as **chunks**, e.g. *famous **for**, depend **on**, a reason **for***.",
+  "**Adjective + preposition:** *interested **in**, good **at**, famous **for**, proud **of**, afraid **of**, keen **on**, responsible **for**, similar **to**, different **from**, aware **of**.*",
+  "**Verb + preposition:** *depend **on**, believe **in**, apply **for**, succeed **in**, insist **on**, consist **of**, belong **to**, complain **about**, apologise **for**, concentrate **on**.*",
+  "**Noun + preposition:** *a reason **for**, an increase **in**, a solution **to**, an advantage **of**, a lack **of**, damage **to**.* After a preposition, a verb takes **-ing**: *She's interested **in learning** Patois.*"
+ ],
+ "examples": [
+  { "en": "Jamaica is **famous for** reggae, Blue Mountain coffee and fast runners.", "note": "adjective + for" },
+  { "en": "Whether we go hiking **depends on** the weather.", "note": "verb + on (not depends of)" },
+  { "en": "Bob Marley was **proud of** his country and **believed in** peace.", "note": "adjective + of, verb + in" },
+  { "en": "Tourism has led to an **increase in** jobs, but also to **damage to** some reefs.", "note": "noun + in, noun + to" },
+  { "en": "I'm really **keen on visiting** the Blue Mountains.", "note": "preposition + -ing" }
+ ],
+ "es": "Cuidado con las traducciones literales: *depender **de*** → depend **on**; *interesado **en*** → interested **in** (¡igual!); *bueno **en*** → good **at**; *diferente **de*** → different **from**; *consistir **en*** → consist **of**. Después de preposición: verbo + **-ing**.",
+ "ca": "Compte amb les traduccions literals: *dependre **de*** → depend **on**; *bo **en*** → good **at**; *diferent **de*** → different **from**; *consistir **en*** → consist **of**. Després de preposició: verb + **-ing**.",
+ "questions": [
+  { "type": "mcq", "q": "Kingston is famous ___ its music scene.", "options": ["for", "of", "by"], "explain": "**famous for** something." },
+  { "type": "mcq", "q": "The price of the tour depends ___ the season.", "options": ["on", "of", "from"], "explain": "**depend on** (not *depend of*, a common error for Spanish and Catalan speakers)." },
+  { "type": "mcq", "q": "She's very good ___ explaining history to visitors.", "options": ["at", "in", "on"], "explain": "**good at** + -ing." },
+  { "type": "mcq", "q": "The museum guide was responsible ___ a group of twenty students.", "options": ["for", "of", "about"], "explain": "**responsible for** someone or something." },
+  { "type": "gap", "q": "The national dish consists ___ ackee and saltfish, often served with fried dumplings.", "answer": ["of"], "explain": "**consist of** (not *consist in* for listing parts)." },
+  { "type": "gap", "q": "Jamaican English is quite different ___ the English I learned at school.", "answer": ["from"], "accept": ["to"], "explain": "**different from** (British English also accepts *different to*)." },
+  { "type": "gap", "q": "Several tourists complained ___ the noise from the bar.", "answer": ["about"], "explain": "**complain about** something." },
+  { "type": "fix", "q": "I'm interested in learn more about Jamaican history.", "answer": "I'm interested in learning more about Jamaican history.", "accept": ["I am interested in learning more about Jamaican history."], "explain": "After a preposition, use **-ing**: *in learning*." },
+  { "type": "fix", "q": "There is no easy solution for the problem of plastic on beaches.", "answer": "There is no easy solution to the problem of plastic on beaches.", "explain": "**a solution to** a problem." },
+  { "type": "order", "words": ["Many", "athletes", "are", "proud", "of", "their", "Jamaican", "roots"], "answer": "Many athletes are proud of their Jamaican roots", "explain": "**proud of** something." }
+ ]
+}

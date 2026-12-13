@@ -1,0 +1,32 @@
+{
+ "place": "jamaica", "level": "A2",
+ "title": "Where Is Tess?",
+ "topic": "Prepositions of place",
+ "explain": [
+  "Prepositions of place tell us **where** something is: *The turtle is **on** the sand.*",
+  "**in** = inside something (*in the sea, in the box, in Jamaica*). **on** = touching a surface (*on the beach, on the table, on the wall*). **at** = a point or a place where we do something (*at the bus stop, at school, at the museum*).",
+  "**under** (below), **next to** (very near, at the side), **between** (in the middle of two things), **behind** (at the back of), **in front of** (before), **opposite** (on the other side, facing).",
+  "We say ***in*** a country or city (*in Kingston*), but ***at*** an address or a building for an activity (*at the market, at home*)."
+ ],
+ "examples": [
+  { "en": "Tess is swimming **in** the warm Caribbean Sea.", "note": "inside the water" },
+  { "en": "There are three baby turtles **on** the beach.", "note": "on a surface" },
+  { "en": "My hotel is **between** the café and the bank.", "note": "in the middle of two places" },
+  { "en": "Let's meet **in front of** the museum.", "note": "before the building" },
+  { "en": "The cat is sleeping **under** the palm tree.", "note": "below" }
+ ],
+ "es": "**in** ≈ *en* (dentro), **on** ≈ *en/sobre* (encima), **at** ≈ *en* (un punto). **next to** = *al lado de*, **between** = *entre*, **behind** = *detrás de*, **opposite** = *enfrente de*. ¡Cuidado! En inglés no hay una sola palabra como *en*.",
+ "ca": "**in** ≈ *a/dins*, **on** ≈ *a/sobre*, **at** ≈ *a* (un punt). **next to** = *al costat de*, **between** = *entre*, **behind** = *darrere de*, **opposite** = *davant de / enfront de*.",
+ "questions": [
+  { "type": "mcq", "q": "Tess lives ___ Jamaica.", "options": ["in", "on", "at"], "explain": "Countries and cities → **in** Jamaica." },
+  { "type": "mcq", "q": "The baby turtles are walking ___ the sand.", "options": ["on", "in", "at"], "explain": "On a surface → **on** the sand." },
+  { "type": "mcq", "q": "I'm waiting for you ___ the bus stop.", "options": ["at", "in", "on"], "explain": "A point where we do something → **at** the bus stop." },
+  { "type": "mcq", "q": "The café is ___ the bank and the post office.", "options": ["between", "next", "opposite of"], "explain": "In the middle of two places → **between** … and …" },
+  { "type": "gap", "q": "The museum is on the other side of the road. It's ___ the park.", "answer": ["opposite"], "explain": "On the other side, facing → **opposite** (no *of*)." },
+  { "type": "gap", "q": "There's a small crab ___ that rock. Look below it!", "answer": ["under"], "accept": ["underneath", "below", "beneath"], "explain": "Below something → **under**." },
+  { "type": "gap", "q": "My bag is ___ to the chair, on the floor.", "answer": ["next"], "explain": "At the side → **next to**." },
+  { "type": "fix", "q": "The fish are swimming on the sea.", "answer": "The fish are swimming in the sea.", "explain": "Inside the water → **in** the sea." },
+  { "type": "fix", "q": "We had lunch in the table outside.", "answer": "We had lunch at the table outside.", "explain": "We sit **at** a table (to eat, work or study)." },
+  { "type": "order", "words": ["The", "dog", "is", "behind", "the", "door"], "answer": "The dog is behind the door", "explain": "**behind** = at the back of something." }
+ ]
+}

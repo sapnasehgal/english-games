@@ -1,0 +1,32 @@
+{
+ "place": "jamaica", "level": "C1",
+ "title": "On the Verge of the Sea",
+ "topic": "Advanced prepositional phrases",
+ "explain": [
+  "Prepositional phrases are fixed chunks that make writing more precise and formal: *in spite of, on behalf of, with regard to, by means of, in the event of*.",
+  "**Contrast and cause:** *in spite of / despite* + noun or -ing (never *despite of*); *owing to / due to / on account of* + noun; *as a result of* + noun.",
+  "**Reference and purpose:** *with regard to / in terms of / as regards* + topic; *on behalf of* (representing someone); *for the sake of* (to help or benefit); *with a view to* + -ing (with the aim of).",
+  "**Situation and position:** *in the event of* (if something happens); *on the verge of* (very close to); *at odds with* (in disagreement or conflict with); *in keeping with* (suitable for); *by means of* (using); *in the wake of* (following, often a disaster); *at the expense of* (causing loss to)."
+ ],
+ "examples": [
+  { "en": "**In the wake of** the 1692 earthquake, much of Port Royal lay under the sea.", "note": "following a disaster" },
+  { "en": "**In spite of** the heat, the guide kept walking at a brisk pace.", "note": "contrast + noun (not in spite the heat)" },
+  { "en": "She thanked the volunteers **on behalf of** the turtle project.", "note": "representing" },
+  { "en": "Some new hotels have been built **at the expense of** the mangroves.", "note": "causing loss to" },
+  { "en": "Beach access is closed **in the event of** a storm warning.", "note": "if something happens" }
+ ],
+ "es": "*in spite of / despite* = *a pesar de* (¡**despite** sin *of*!); *on behalf of* = *en nombre de*; *with regard to* = *con respecto a*; *in the event of* = *en caso de*; *on the verge of* = *a punto de*; *at the expense of* = *a costa de*; *in the wake of* = *tras / a raíz de*.",
+ "ca": "*in spite of / despite* = *malgrat* (**despite** sense *of*!); *on behalf of* = *en nom de*; *with regard to* = *pel que fa a*; *in the event of* = *en cas de*; *on the verge of* = *a punt de*; *at the expense of* = *a costa de*; *in the wake of* = *arran de*.",
+ "questions": [
+  { "type": "mcq", "q": "___ the rain, thousands of fans stayed for the whole concert.", "options": ["Despite", "Despite of", "Although"], "explain": "**Despite** + noun, with no *of*. (*Although* needs a clause: *Although it rained…*)" },
+  { "type": "mcq", "q": "The flight was cancelled ___ a hurricane warning.", "options": ["owing to", "in spite of", "with regard to"], "explain": "Cause + noun → **owing to** (= because of)." },
+  { "type": "mcq", "q": "I am writing ___ your letter of 3 March.", "options": ["with regard to", "on behalf of", "at the expense of"], "explain": "Introducing the topic → **with regard to**." },
+  { "type": "mcq", "q": "Some species of coral are ___ extinction in this part of the reef.", "options": ["on the verge of", "in keeping with", "by means of"], "explain": "Very close to → **on the verge of**." },
+  { "type": "gap", "q": "In the ___ of a fire, please leave the building by the nearest exit.", "answer": ["event"], "explain": "**in the event of** = if something happens." },
+  { "type": "gap", "q": "The new road was built at the ___ of the local fishing community.", "answer": ["expense"], "explain": "**at the expense of** = causing loss or harm to." },
+  { "type": "gap", "q": "The mayor accepted the award on ___ of the whole city.", "answer": ["behalf"], "explain": "**on behalf of** = representing someone." },
+  { "type": "fix", "q": "In spite the long queue, we decided to wait for a table.", "answer": "In spite of the long queue, we decided to wait for a table.", "accept": ["Despite the long queue, we decided to wait for a table."], "explain": "**in spite of** needs *of* (or use **despite** without *of*)." },
+  { "type": "fix", "q": "The festival's loud music was at odds to the quiet village.", "answer": "The festival's loud music was at odds with the quiet village.", "explain": "**at odds with** = in conflict or disagreement with." },
+  { "type": "order", "words": ["The", "project", "was", "set", "up", "with", "a", "view", "to", "protecting", "turtles"], "answer": "The project was set up with a view to protecting turtles", "explain": "**with a view to** + -ing = with the aim of." }
+ ]
+}

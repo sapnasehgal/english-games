@@ -1,0 +1,41 @@
+{
+ "place": "jamaica", "level": "B2",
+ "genre": "Travel blog (recommendation + advice)",
+ "title": "A Place Worth the Trip",
+ "task": "A travel website wants posts by **young locals**. Write a blog post recommending **one place in your own region** that visitors often miss. Explain **what it is famous for**, describe **your own visit**, and give **advice on visiting it respectfully** (for the people who live there and for nature). Use **dependent prepositions** (*famous for, interested in, depend on, aware of, responsible for…*).",
+ "words": [180, 230],
+ "model": {
+  "title": "Beyond the Beaches: Kingston's Musical Heart, by Shanice",
+  "parts": [
+   { "label": "Hook and introduction", "text": "Most visitors to Jamaica head straight for the beaches of the north coast. But if you are even slightly interested in music, you should spend a day in Kingston, the city that gave the world reggae.", "note": "Start from what **most visitors do**, then turn to your recommendation. *interested **in***." },
+   { "label": "Why it's special", "text": "My favourite stop is the Bob Marley Museum on Hope Road, in the house where he lived and recorded. It is famous for its small rooms full of photos, gold records and stories, and the guides are proud of every detail.", "note": "Explain what the place is **famous for**, with specific details, not adjectives alone." },
+   { "label": "My visit", "text": "When I went with my cousins last year, our guide asked us to sing along in the old studio. I was amazed at how close the history felt: it didn't seem like a museum at all.", "note": "A short **personal moment** makes the advice believable. *amazed **at***." },
+   { "label": "Advice", "text": "A few tips: check opening times, because tours depend on the day; book in advance in high season; and check the rules about taking photos inside. Afterwards, eat at a local café rather than a chain, so your money stays in the community.", "note": "Give **practical, responsible** advice, each with a reason (*because, so*)." },
+   { "label": "Conclusion", "text": "Kingston can feel busy at first, but stay a day and you will understand why Jamaicans are so proud of their music.", "note": "End by returning to the main idea, in a fresh way." }
+  ]
+ },
+ "useful": ["Most visitors…, but…", "is famous for", "is known for", "If you are interested in…, …", "proud of", "aware of", "depends on", "responsible for", "make sure you…", "rather than", "so that", "It's worth + -ing"],
+ "think": [
+  "Which place in your region do visitors often miss? Why do you think they miss it?",
+  "What is it famous or special for? Give two specific details.",
+  "Describe one moment from your own visit. What did you see, hear or feel?",
+  "How can visitors be respectful there: to the people who live there and to nature?",
+  "What practical tips would help a visitor (times, tickets, transport, food)?"
+ ],
+ "plan": [
+  { "label": "Hook and introduction", "hint": "What do most visitors do? Why should they also see your place?", "starters": ["Most visitors to my region…, but…", "If you are interested in…, you should…", "Few tourists know about…"] },
+  { "label": "Why it's special", "hint": "What is it famous for? Two specific details.", "starters": ["It is famous for…", "What makes it special is…", "Locals are proud of…"] },
+  { "label": "My visit", "hint": "One personal moment: when, who with, what happened.", "starters": ["When I went there with…, …", "I was amazed at…", "What surprised me most was…"] },
+  { "label": "Advice", "hint": "Two or three tips, each with a reason. Include respect for people and nature.", "starters": ["Make sure you…, because…", "It's worth + -ing…", "Please be aware of…", "…rather than…, so that…"] },
+  { "label": "Conclusion", "hint": "Return to your main idea in a fresh way.", "starters": ["It may not be…, but…", "Give it a day and you'll understand why…"] }
+ ],
+ "checklist": [
+  "My post recommends a real place in my region and explains what it is famous for.",
+  "I described one personal moment from my visit.",
+  "I gave at least two pieces of advice, each with a reason, including how to visit respectfully.",
+  "I used at least four dependent prepositions correctly (*famous for, interested in, depend on, proud of…*).",
+  "My paragraphs follow a clear order: introduction, details, visit, advice, conclusion.",
+  "My conclusion returns to the main idea without repeating the introduction word for word."
+ ],
+ "improve": "Find one general sentence (for example *It's very beautiful*) and replace it with a specific detail the reader can picture (*Pink bougainvillea covers the old stone walls*)."
+}

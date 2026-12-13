@@ -1,0 +1,35 @@
+{
+ "place": "jamaica", "level": "A2",
+ "genre": "Travel blog",
+ "title": "My Favourite Place to Relax",
+ "task": "Write a short **travel blog post** about **your favourite place to relax** near your home: a beach, a park, a square, a river… Say **where it is**, **what you can see there** and **what you do there**. Use prepositions of place (**in, on, next to, opposite, between, behind…**).",
+ "words": [60, 90],
+ "model": {
+  "title": "Hellshire Beach, by Kemar",
+  "parts": [
+   { "label": "Where", "text": "My favourite place to relax is Hellshire Beach. It's near Kingston, in the south of Jamaica.", "note": "Start with the name of the place and **where** it is." },
+   { "label": "What you can see", "text": "There are small fish restaurants on the sand. Next to the restaurants, there are colourful boats, and behind the beach there are green hills.", "note": "Use prepositions of place to help the reader **see** it: *on, next to, behind*." },
+   { "label": "What you do", "text": "I go there with my family on Sundays. We swim in the sea and eat fried fish with bammy. I love it because it's quiet and beautiful!", "note": "Say what **you** do there and **why** you like it." }
+  ]
+ },
+ "useful": ["It's near…", "It's in the north / south of…", "There is… / There are…", "next to", "opposite", "between", "behind", "in front of", "I go there with…", "I love it because…"],
+ "think": [
+  "What is your favourite place to relax near your home? What is its name?",
+  "Where is it? (in your town, near your town, in the north of…)",
+  "What can you see there? Think of three things and where they are.",
+  "When do you go there, and who with? What do you do?"
+ ],
+ "plan": [
+  { "label": "Where", "hint": "Name the place and say where it is.", "starters": ["My favourite place to relax is…", "It's near…", "It's in the … of my town."] },
+  { "label": "What you can see", "hint": "Describe three things and where they are.", "starters": ["There is a … next to…", "Opposite the …, there are…", "Behind the …, you can see…"] },
+  { "label": "What you do", "hint": "When do you go? Who with? What do you do? Why do you like it?", "starters": ["I go there with … on…", "We usually…", "I love it because…"] }
+ ],
+ "checklist": [
+  "I said the name of the place and where it is.",
+  "I described at least three things and used prepositions of place (*in, on, next to, opposite…*).",
+  "I said what I do there and why I like it.",
+  "I used the present simple (*I go, we swim, it is*).",
+  "Every sentence starts with a capital letter and ends with a full stop."
+ ],
+ "improve": "Add a colour or a size to make the picture clearer (for example: *a **tall** palm tree*, *a **little blue** boat*)."
+}

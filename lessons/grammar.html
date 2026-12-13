@@ -120,7 +120,7 @@ async function load() {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
     history.replaceState(null, '', `?place=${placeId}&level=${level}`); load();
   });
-  $('links').innerHTML = `<a href="index.html?place=${placeId}&level=${level}">🎧 Listen &amp; read</a><a class="here" href="#">✏️ Grammar</a><a href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>`;
+  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'grammar');
   ['learnPart', 'practisePart', 'resultPart', 'missing'].forEach((id) => $(id).hidden = true);
   try {
     const res = await fetch(`content/${placeId}/grammar-${level.toLowerCase()}.json`);

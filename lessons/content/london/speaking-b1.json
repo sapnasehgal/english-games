@@ -1,0 +1,44 @@
+{
+ "place": "london", "level": "B1",
+ "genre": "Mini talk",
+ "title": "A Day When Things Went Wrong",
+ "task": "Tell the story of **a day when something went wrong** (travel, a party, a match, a trip…). Use the **past continuous** for the background (*I was walking…*) and the **past simple** for what happened (*…when I dropped my phone*). Use your cue cards, not a script.",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Sam", "accent": "en-GB", "gender": "male",
+  "title": "The Wrong Train",
+  "parts": [
+   { "label": "Set the scene", "text": "I'd like to tell you about a day that went completely wrong. It was a cold Saturday in December, and I was travelling to London to see a football match with my dad.", "note": "Set the scene: **when**, **where**, **who**, and the weather or mood." },
+   { "label": "The problem", "text": "We were sitting on the train and chatting about the game when my dad suddenly looked at his ticket. We were going in the wrong direction! While we were trying to find a ticket inspector, the train stopped in a tiny village in the middle of nowhere.", "note": "**Past continuous** for the background, **past simple** for the sudden event. *When* and *while* link them." },
+   { "label": "What we did", "text": "So we got off, ran across the bridge and jumped on the next train back. We arrived at the stadium just as the second half was starting.", "note": "Keep the story moving: *so, then, just as*." },
+   { "label": "Ending", "text": "We missed the first half, but our team won, and now it's one of our favourite family stories. The lesson? Always check your ticket! Thanks for listening.", "note": "End with a result, a feeling or a lesson." }
+  ]
+ },
+ "useful": ["I'd like to tell you about…", "It was a … day.", "I was …ing when…", "While I was …ing,", "Suddenly,", "So…", "In the end,", "The lesson was…"],
+ "think": [
+  "When and where did it happen? What was the weather or mood like?",
+  "What were you doing when the problem started?",
+  "What went wrong exactly?",
+  "What did you do next? How did it end?",
+  "What did you learn from it?"
+ ],
+ "cards": [
+  { "label": "Set the scene", "hint": "When, where, who" },
+  { "label": "The problem", "hint": "I was …ing when…" },
+  { "label": "What I did", "hint": "Your next steps" },
+  { "label": "Ending", "hint": "Result or lesson" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used the past continuous for the background (*I was walking*).",
+  "I used **when** or **while** to link two actions.",
+  "My story had a clear problem and an ending.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "Have you ever got lost? What happened?",
+  "What do you usually do when something goes wrong on a trip?",
+  "Why do we often laugh about bad days later?",
+  "What was the funniest mistake you've made in English?"
+ ]
+}
