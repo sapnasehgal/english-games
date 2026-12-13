@@ -95,6 +95,13 @@
     <section class="card" id="missing" hidden><p class="empty-note">This speaking activity is coming soon! Try another place or level.</p></section>
   </div>
 </main>
+<div class="overlay" id="permBox" data-no-reopen role="dialog" aria-modal="true" aria-labelledby="permTitle">
+  <div class="dialog">
+    <h2 id="permTitle">👪 Saving your talks needs permission</h2>
+    <p>You can practise and listen to yourself right away. To <b>send</b> a talk to Dr. Sapna for feedback, a parent or guardian needs to sign a short permission form first (or you, if you're 14 or older). It takes 2 minutes.</p>
+    <div class="actions"><a class="btn primary big" id="permGo" href="#">👪 Get a parent</a><button class="btn ghost big" type="button" id="permLater">Do this later</button></div>
+  </div>
+</div>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js"></script>
@@ -171,6 +178,7 @@ async function load() {
   $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
   $('taskCard').hidden = false;
   renderDiscuss();
+  askPermission();
   try {
     if (Cove.Auth?.avatarReady) await Cove.Auth.avatarReady();
     const prof = Cove.Auth?.state.profile || Cove.Auth?.cachedProfile?.();
@@ -400,8 +408,10 @@ async function renderSend() {
   const take = takes.find((t) => t.blob);
   const A = Cove.Auth;
   if (!A?.state.user) { box.innerHTML = '🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.'; return; }
-  const ok = await A.hasSpeakingConsent();
-  if (!ok) { box.innerHTML = '📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form from your parent or guardian. Ask your teacher about it! Your practice still counts for your stamp.'; return; }
+  let c = null;
+  try { c = await A.getSpeakingConsent(); } catch (e) { c = null; }
+  if (!c) { box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form from a parent or guardian (or from you, if you're 14+). Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">👪 Get a parent</a></div>`; return; }
+  if (!c.approved) { box.innerHTML = '⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. Your practice still counts for your stamp!'; return; }
   if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
   box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to Dr. Sapna for feedback?</b> Only you and Dr. Sapna can listen to it.<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;
   $('sendBtn').onclick = async () => {
@@ -415,6 +425,23 @@ async function renderSend() {
       toast('We couldn\'t send it just now. Check your internet and try again.');
     }
   };
+}
+
+/* Permission prompt: logged-in students without a signed form (once per visit) */
+const consentURL = () => `../consent.html?back=${encodeURIComponent(`lessons/speaking.html?place=${placeId}&level=${level}`)}`;
+async function askPermission() {
+  const A = Cove.Auth;
+  if (!A?.state.user || sessionStorage.getItem('cove-consent-later')) return;
+  let c;
+  try { c = await A.getSpeakingConsent(); } catch (e) { return; }   // e.g. update 5 not run yet: don't nag
+  if (c) return;
+  $('permGo').href = consentURL();
+  $('permLater').onclick = () => {
+    sessionStorage.setItem('cove-consent-later', '1');
+    $('permBox').classList.remove('open');
+    toast('No problem! Remember: to send your talks to Dr. Sapna, you need the permission form.');
+  };
+  $('permBox').classList.add('open');
 }
 
 /* Discussion questions for class (always visible under the activity) */

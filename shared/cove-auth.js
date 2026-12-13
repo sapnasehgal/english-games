@@ -136,6 +136,12 @@
 
   // Avatar (opens My Profile) + Log out, added to the header of every page.
   // The map page (index.html) has its own buttons, and the profile page has its own Log out.
+  // A "Privacy" link in the footer of every page
+  function addPrivacyLink() {
+    const foot = document.querySelector(".cove-footer, .site-footer");
+    if (!foot || foot.querySelector('a[href$="privacy.html"]') || /\/privacy\.html$/.test(location.pathname)) return;
+    foot.insertAdjacentHTML("beforeend", ' · <a href="' + ROOT + 'privacy.html" style="color:inherit">Privacy</a>');
+  }
   function mountHeader() {
     const actions = document.querySelector(".cove-header .cove-actions");
     if (!actions || document.getElementById("loginButton") || document.getElementById("coveAccount")) return;
@@ -350,13 +356,36 @@
   }
 
   // ---------- Speaking ----------
-  // Has Dr. Sapna ticked "consent received" for this student? (table speaking_consent, migration 004)
+  // Permission form for speaking recordings (consent.html; tables in migrations 004 + 005).
+  // Returns null (no form), or { approved, signed_at, signed_by, … }.
+  async function getSpeakingConsent() {
+    if (!supabase || !state.user) return null;
+    const { data, error } = await withTimeout(supabase.from("speaking_consent").select("*").eq("user_id", state.user.id).maybeSingle(), 10000);
+    if (error) throw error;
+    return data || null;
+  }
   async function hasSpeakingConsent() {
-    if (!supabase || !state.user) return false;
-    try {
-      const { data, error } = await withTimeout(supabase.from("speaking_consent").select("user_id").eq("user_id", state.user.id).maybeSingle(), 10000);
-      return !error && !!data;
-    } catch (e) { return false; }
+    try { const c = await getSpeakingConsent(); return !!(c && c.approved); } catch (e) { return false; }
+  }
+  async function submitConsent({ signed_by, signer_name, relationship, signature, form_version }) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const row = { user_id: state.user.id, approved: false, signed_by, signer_name, relationship, signature, form_version, signed_at: new Date().toISOString(), given_on: Cove.localDate() };
+    const { error } = await withTimeout(supabase.from("speaking_consent").insert(row), 12000);
+    if (error) throw error;
+    return true;
+  }
+  // Withdraw permission: delete the student's recordings (files + rows), then the form
+  async function withdrawConsent() {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const folder = state.user.id;
+    const list = await withTimeout(supabase.storage.from("speaking").list(folder, { limit: 1000 }), 12000);
+    const files = (list.data || []).map((f) => folder + "/" + f.name);
+    if (files.length) { const r = await withTimeout(supabase.storage.from("speaking").remove(files), 20000); if (r.error) throw r.error; }
+    const d1 = await withTimeout(supabase.from("speaking_submissions").delete().eq("user_id", state.user.id), 12000);
+    if (d1.error) throw d1.error;
+    const d2 = await withTimeout(supabase.from("speaking_consent").delete().eq("user_id", state.user.id), 12000);
+    if (d2.error) throw d2.error;
+    return true;
   }
   // Upload a recording into the student's own private folder, then save a row about it
   async function saveSpeaking({ place, level, blob, seconds, notes }) {
@@ -429,6 +458,9 @@
     saveActivity,
     getMyWriting,
     hasSpeakingConsent,
+    getSpeakingConsent,
+    submitConsent,
+    withdrawConsent,
     saveSpeaking,
     getMySpeaking,
     avatarHTML,
@@ -452,7 +484,7 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html)$/.test(p);
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;
@@ -498,8 +530,8 @@
   }
 
   if (global.document) {
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountHeader);
-    else mountHeader();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => { mountHeader(); addPrivacyLink(); });
+    else { mountHeader(); addPrivacyLink(); }
     // Games: an ✕ on the start box (Play solo / Pass & Play) in case it was opened by mistake.
     // Before the first game it goes back to the previous page (or the map); after that it just closes the box.
     const addWelcomeClose = () => {
@@ -532,7 +564,7 @@
         x.title = "Close"; x.setAttribute("aria-label", "Close");
         x.onclick = () => {
           overlay.classList.remove("open");
-          if (overlay.classList.contains("modal-backdrop")) return;
+          if (overlay.classList.contains("modal-backdrop") || overlay.hasAttribute("data-no-reopen")) return;
           const title = (dialog.querySelector("h1, h2") || {}).textContent || "";
           let pill = document.getElementById("coveReopen");
           if (!pill) {

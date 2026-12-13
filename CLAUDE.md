@@ -133,7 +133,10 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
 - Recordings stay in the browser tab; uploaded ONLY when a student presses Send, and only with consent: Dr. Sapna adds the student to table speaking_consent (migration 004_speaking.sql: speaking_consent, speaking_submissions + feedback, view speaking_for_teacher, PRIVATE storage bucket "speaking" (folder per user id), activity "speaking" allowed in activity_progress). Migration 004 must be RUN by Dr. Sapna. Delete recordings each term (Storage → speaking)
 - Stamp: Speaking counts when the practice talk is finished (no upload needed). Added per place via EXTRA_ACTIVITIES in passport.js (only london so far). Cove.activityLinksHTML / Cove.hasActivity build the activity links
 - my-writing.html is now "My work": writing + sent talks (signed URLs) + feedback
-- TO DO: parent consent form + privacy notice (business/), speaking for New York, Kingston, then the other places with their grammar/writing batches
+- Migration 004 RUN? (Dr. Sapna was given the SQL Dec 13). Published Dec 13 (commit 8a97b15)
+- Consent IN THE SITE (Dec 13): consent.html (parent/guardian or student 14+ e-signs: name, relationship, 4 ticks, typed signature; form_version) → speaking_consent row approved=false → Dr. Sapna checks (view consent_for_teacher) and ticks approved in speaking_consent. Withdraw button deletes form + recordings. privacy.html = full privacy notice (free page, "Privacy" link added to every footer by cove-auth.js). Contact in shared/privacy-contact.js: info@drsapnaconsulting.com (Dec 13, may change). Migration 005_consent_form.sql must be RUN. Speaking page: logged-in students without a form get a "👪 Get a parent / Do this later" box once per visit
+- Idea for later: teacher page in the site (approve forms, listen, write feedback) + email alerts (needs Resend/Brevo)
+- TO DO: speaking for New York, Kingston, then the other places with their grammar/writing batches
 - Site-wide (Dec 13): every pop-up (.overlay > .dialog, .modal-backdrop > .modal) gets an ✕ + Esc (cove-auth.js addCloseButtons; closed game boxes leave a "↩ <title>" button to reopen). Every page with cove-auth gets Map + 🛂 Passport in the top bar (games' "Home" renamed Map)
 
 ## NEXT STEPS (resume here)

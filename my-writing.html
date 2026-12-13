@@ -96,7 +96,7 @@ async function render() {
             : '<div class="fb none">Dr. Sapna hasn\'t listened to this one yet. Check back soon!</div>'}
         </div>
       </details>`).join("")
-      : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity and send your talk (if your teacher has your permission form). It will appear here.</div>';
+      : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity and send your talk. It will appear here. (Sending needs a <a href="consent.html">permission form</a>.)</div>';
   } catch (e) {
     $("talks").innerHTML = '<div class="empty"><b>No talks to show</b>If you sent a talk, check your internet and try again in a moment.</div>';
   } finally { busy = false; }

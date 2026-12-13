@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Recording permission · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  .doc { position: relative; z-index: 1; width: min(760px, calc(100% - 28px)); margin: 28px auto; padding: clamp(20px, 4vw, 38px); border-radius: 26px; background: rgba(255,255,255,.97); box-shadow: var(--shadow-lg); line-height: 1.6; }
+  .doc h1 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(26px, 4vw, 34px); }
+  .doc h2 { margin: 22px 0 6px; color: var(--deep-sea); font-size: 20px; }
+  .doc a { color: var(--deep-sea); font-weight: 800; }
+  .hello { padding: 14px 16px; border-radius: 16px; background: #FFF8EA; border: 2px solid #F1DDBA; color: #5B4325; font-weight: 700; }
+  .facts { padding: 4px 18px 10px; border-radius: 16px; background: #EAF8FC; border: 2px solid var(--cove-foam); }
+  .facts li { margin: 6px 0; }
+  .who { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; margin-top: 8px; }
+  .who label { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--cove-foam); background: #fff; font-weight: 800; cursor: pointer; }
+  .who label:has(input:checked) { border-color: var(--cove-blue); background: #EAF8FC; }
+  .who small { display: block; color: var(--muted); font-weight: 700; }
+  .field { margin-top: 14px; }
+  .field label { display: block; margin-bottom: 6px; color: var(--deep-sea); font-weight: 900; }
+  .field input, .field select { width: 100%; border: 2px solid var(--cove-foam); border-radius: 12px; padding: 11px 13px; font: inherit; font-size: 16px; }
+  .field input:focus, .field select:focus { border-color: var(--cove-blue); outline: none; }
+  .sig { font-family: "Segoe Script", "Bradley Hand", "Snell Roundhand", cursive; font-size: 22px !important; }
+  .check { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; margin-top: 8px; border-radius: 12px; background: #F4FBFD; font-weight: 700; }
+  .check input { width: 20px; height: 20px; margin-top: 3px; flex: 0 0 20px; }
+  .msg { min-height: 1.4em; color: #9A5A1A; font-weight: 800; }
+  .status { padding: 18px; border-radius: 18px; font-weight: 700; }
+  .status.wait { background: #FFF6E0; border: 2px solid #F4D58D; }
+  .status.ok { background: #E3F6EF; border: 2px solid #9ADBC0; color: #0C6B50; }
+  .status.none { background: #F4FBFD; border: 2px solid var(--cove-foam); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+  @media (max-width: 600px) { .who { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Recording permission<small>For parents, guardians and students 14+</small></span></a>
+  <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
+</header>
+<main class="cove-stage">
+  <article class="doc" id="doc"><p>Loading…</p></article>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js"></script>
+<script src="shared/passport.js"></script>
+<script src="shared/privacy-contact.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js"></script>
+<script>
+/* Permission form for sending speaking recordings to Dr. Sapna.
+   Signing adds a row to speaking_consent (approved = false). Dr. Sapna checks it and ticks
+   "approved" in Supabase. Withdrawing deletes the form and the student's recordings. */
+const FORM_VERSION = "2026-12-13";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const params = new URLSearchParams(location.search);
+const back = /^lessons\/speaking\.html\?[\w=&-]*$/.test(params.get("back") || "") ? params.get("back") : null;
+const backBtn = () => back ? `<a class="btn primary" href="${esc(back)}">← Back to my speaking activity</a>` : `<a class="btn primary" href="index.html">Back to the map</a>`;
+const day = (d) => new Date(d).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" });
+let busy = false;
+
+const FACTS = `<ul class="facts">
+  <li>🎤 In Speaking activities, students give short talks (30 seconds to 3 minutes) and can record them. <b>Voice only</b>: no video, no photos.</li>
+  <li>📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.</li>
+  <li>🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.</li>
+  <li>🗓️ Recordings are <b>deleted at the end of each term</b> at the latest.</li>
+  <li>↩️ You can <b>withdraw</b> permission at any time on this page. That deletes the recordings straight away.</li>
+  <li>✅ Without permission, students can still practise and record for themselves: those recordings stay on their device and are never uploaded.</li>
+</ul>
+<p>Full details: <a href="privacy.html" target="_blank">privacy notice</a>. Questions: ${Cove.PRIVACY_CONTACT}.</p>`;
+
+async function render() {
+  const A = Cove.Auth;
+  if (!A || !A.state.checked || busy) return;
+  const doc = $("doc");
+  if (!A.state.user) {
+    doc.innerHTML = `<h1>Permission to send speaking recordings</h1>${FACTS}
+      <div class="status none">🔑 <b>The student needs to log in first</b>, so the form is saved to the right account.<div class="row"><a class="btn primary" href="profile.html">Log in</a></div></div>`;
+    return;
+  }
+  busy = true;
+  let c = null, failed = false;
+  try { c = await A.getSpeakingConsent(); } catch (e) { failed = true; }
+  busy = false;
+  const p = A.state.profile || {};
+  const student = esc([p.first_name, p.surname_initial ? p.surname_initial + "." : ""].filter(Boolean).join(" ") || p.nickname || "this student");
+  if (failed) {
+    doc.innerHTML = `<h1>Permission to send speaking recordings</h1><div class="status none">We couldn't load the form just now. Please check your internet and try again in a moment.</div>`;
+    return;
+  }
+  if (c) {
+    doc.innerHTML = `<h1>Recording permission for ${student}</h1>
+      ${c.approved
+        ? `<div class="status ok">✅ <b>Permission is on.</b> ${student} can send speaking recordings to Dr. Sapna for feedback.${c.signed_at ? `<br><small>Signed by ${esc(c.signer_name || "")} on ${day(c.signed_at)}</small>` : ""}</div>`
+        : `<div class="status wait">⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on. Until then, ${student} can practise and record, but not send.<br><small>Signed by ${esc(c.signer_name || "")} on ${c.signed_at ? day(c.signed_at) : ""}</small></div>`}
+      ${FACTS}
+      <div class="row">${backBtn()}<button class="btn ghost" type="button" id="withdraw">${c.approved ? "Withdraw permission" : "Cancel this form"}</button></div>
+      <p class="msg" id="msg"></p>`;
+    $("withdraw").onclick = async () => {
+      if (!confirm("Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted too.)")) return;
+      $("withdraw").disabled = true;
+      try { await A.withdrawConsent(); render(); }
+      catch (e) { $("withdraw").disabled = false; $("msg").textContent = "Sorry, that didn't work. Please try again, or ask Dr. Sapna to delete them."; }
+    };
+    return;
+  }
+  doc.innerHTML = `<h1>Permission to send speaking recordings</h1>
+    <p class="hello">👪 <b>Student: please give this device to your parent or guardian.</b> If you are 14 or older, you can fill it in yourself.</p>
+    <h2>What this is about</h2>${FACTS}
+    <h2>Who is filling in this form?</h2>
+    <div class="who">
+      <label><input type="radio" name="who" value="parent" checked><span>I'm a parent or guardian<small>of ${student}</small></span></label>
+      <label><input type="radio" name="who" value="student14"><span>I'm the student<small>and I'm 14 or older</small></span></label>
+    </div>
+    <form id="form" autocomplete="off">
+      <div class="field"><label for="name">Your full name</label><input id="name" maxlength="120" required></div>
+      <div class="field" id="relField"><label for="rel">Relationship to the student</label>
+        <select id="rel"><option value="">Choose…</option><option>Mother</option><option>Father</option><option>Legal guardian</option><option>Other carer with parental responsibility</option></select></div>
+      <h2>Please tick to agree</h2>
+      <label class="check"><input type="checkbox" class="agree"> <span>I have read the information above.</span></label>
+      <label class="check"><input type="checkbox" class="agree"> <span id="agreeWho">I am the parent or legal guardian of ${student}.</span></label>
+      <label class="check"><input type="checkbox" class="agree"> <span>I agree that ${student} may send voice recordings to Dr. Sapna for feedback, as described above.</span></label>
+      <label class="check"><input type="checkbox" class="agree"> <span>I understand that I can withdraw this permission at any time on this page.</span></label>
+      <div class="field"><label for="sig">Signature: type your full name again</label><input id="sig" class="sig" maxlength="120" required></div>
+      <p class="muted">Date: <b>${day(new Date())}</b></p>
+      <div class="row"><button class="btn primary big" type="submit" id="send">Sign and send ✍️</button>${back ? `<a class="btn ghost" href="${esc(back)}">Do this later</a>` : ""}</div>
+      <p class="msg" id="msg"></p>
+    </form>`;
+  const who = () => document.querySelector('input[name="who"]:checked').value;
+  document.querySelectorAll('input[name="who"]').forEach((r) => r.onchange = () => {
+    const parent = who() === "parent";
+    $("relField").hidden = !parent;
+    $("agreeWho").textContent = parent ? `I am the parent or legal guardian of ${student.replace(/&amp;/g, "&")}.` : "I am the student named on this account, and I am 14 years old or older.";
+  });
+  $("form").onsubmit = async (e) => {
+    e.preventDefault();
+    const name = $("name").value.trim(), sig = $("sig").value.trim(), parent = who() === "parent";
+    const norm = (s) => s.toLowerCase().replace(/\s+/g, " ");
+    if (name.split(/\s+/).length < 2) { $("msg").textContent = "Please write your first name and surname."; return; }
+    if (parent && !$("rel").value) { $("msg").textContent = "Please choose your relationship to the student."; return; }
+    if (![...document.querySelectorAll(".agree")].every((c) => c.checked)) { $("msg").textContent = "Please tick all four boxes to give permission."; return; }
+    if (norm(sig) !== norm(name)) { $("msg").textContent = "The signature must be the same as your full name."; return; }
+    $("send").disabled = true; $("msg").textContent = "";
+    try {
+      await A.submitConsent({ signed_by: who(), signer_name: name, relationship: parent ? $("rel").value : "self (14+)", signature: sig, form_version: FORM_VERSION });
+      Cove.sound.play("win");
+      render();
+    } catch (err) { $("send").disabled = false; $("msg").textContent = "Sorry, the form couldn't be saved. Please check your internet and try again."; }
+  };
+}
+window.addEventListener("cove-auth", render);
+render();
+</script>
+</body>
+</html>
