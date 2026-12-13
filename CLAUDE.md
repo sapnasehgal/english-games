@@ -99,6 +99,12 @@ Goggles are part of Sadie's pilot style and should sit on or above the cap, not 
 - Menu: all six games unlocked on the world map (Dec 10)
 - C1 level ADDED Dec 9 at Dr. Sapna's request: every game now has A2/B1/B2/C1 (c1.json per game). New games must include C1 too
 
+## Online multiplayer (Dec 13, 2026): Sadie's Big City Race first
+- shared/cove-room.js = Cove.Room: Supabase Realtime room per 4-letter code (channel cove-<game>-<CODE>), no tables. Presence = who is in the room (track ONCE at join: Supabase closes the channel with "Client presence rate limit exceeded" if you track per answer). Game state via room.share() (broadcast). Room.rng/shuffle = same questions for everyone (seed)
+- City Race "🌐 Play online": Make a room (level; "I'll race too" = 1-to-1 teacher vs student or pairs; or "Teacher screen" = watch only, big board for projector) or Join with code. Works without login (name checked by nickname filter) and with login (nickname)
+- Race ends when 1 of 2 / 2 of 3 / 3 of 4+ racers reach New York, or room maker presses End race. Points: Score.finish extras: 1st +50, 2nd +30, 3rd +20, else Taking part +10 (Round finished only if they arrived)
+- Tested with 2 and 3 headless browsers against the real Supabase. Next games could reuse Cove.Room (Splash Dash next)
+
 ## World map (approved Dec 9, 2026)
 Replace the island menu with an illustrated, stylised world map (not a realistic atlas; same soft sea colours).
 - The Cove = home island in the centre: Tess + Henry (Tide Pools, Sandcastle Rescue)

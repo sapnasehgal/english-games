@@ -145,14 +145,16 @@
     }
     wrong() { this.streak = 0; }
     /** Ends the round. Returns a breakdown for the results screen. */
-    finish({ perfect = false } = {}) {
+    // extras: e.g. [["1st place", 50]] for multiplayer; completed: false if the round was cut short
+    finish({ perfect = false, extras = [], completed = true } = {}) {
       const rows = [
         ["Correct answers", this.parts.answers],
         ["Speed bonus", this.parts.speed],
         ["Streak bonus", this.parts.streak],
-        ["Round finished", 20],
       ];
-      if (perfect) rows.push(["Perfect round", 30]);
+      if (completed) rows.push(["Round finished", 20]);
+      if (perfect && completed) rows.push(["Perfect round", 30]);
+      extras.forEach((r) => rows.push(r));
 
       let firstToday = false, roundsToday = 0;
       if (this.counts) {

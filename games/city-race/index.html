@@ -116,6 +116,49 @@
   .feedback h3 { margin: 0 0 3px; color: var(--deep-sea); font-size: 17px; }
   .feedback p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 
+  /* ---------- Online race ---------- */
+  .marker.other { opacity: .92; z-index: 1; }
+  .marker .name { position: absolute; left: 50%; top: 92%; transform: translateX(-50%); padding: 1px 7px; border-radius: 999px; background: rgba(255,255,255,.95); color: var(--deep-sea); font-size: 10px; font-weight: 900; white-space: nowrap; box-shadow: var(--shadow-sm); max-width: 110px; overflow: hidden; text-overflow: ellipsis; }
+  .marker.me .name { background: #FFD84D; }
+  .online-box { position: relative; max-width: 760px; }
+  .online-box h1 { padding-right: 40px; }
+  .online-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+  .online-card { padding: 16px; border-radius: 16px; background: var(--cove-mist); display: flex; flex-direction: column; gap: 10px; }
+  .online-card h2 { margin: 0; font-size: 20px; }
+  .online-card p { margin: 0; }
+  .online-card .radio { display: flex; gap: 8px; align-items: flex-start; font-weight: 800; color: var(--deep-sea); font-size: 14px; line-height: 1.3; cursor: pointer; }
+  .online-card .radio small { display: block; color: var(--muted); font-weight: 700; }
+  .online-card .radio input { margin-top: 3px; accent-color: var(--deep-sea); }
+  .online-box .field label { display: block; font-weight: 900; color: var(--deep-sea); font-size: 14px; margin-bottom: 4px; }
+  .online-box input[type=text] { width: 100%; height: 46px; border: 2px solid var(--cove-foam); border-radius: 12px; padding: 0 12px; font: inherit; font-weight: 800; box-sizing: border-box; }
+  .online-box input[type=text]:focus { border-color: var(--cove-blue); outline: none; }
+  .code-input { text-transform: uppercase; letter-spacing: .35em; text-align: center; font-size: 24px !important; }
+  .online-msg { min-height: 1.2em; margin: 10px 0 0 !important; color: var(--try-again) !important; font-weight: 800; }
+  .room-code { font-family: var(--font-display, inherit); font-size: 56px; font-weight: 700; letter-spacing: .18em; color: var(--deep-sea); text-align: center; line-height: 1.1; margin: 4px 0; }
+  .room-code.small { font-size: 30px; }
+  .lobby-list { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .lobby-list li { padding: 6px 14px; border-radius: 999px; background: var(--cove-mist); color: var(--deep-sea); font-weight: 900; }
+  .lobby-list li.me { background: #FFD84D; }
+  .lobby-list li small { color: var(--muted); font-weight: 800; }
+  #roomButtons { display: grid; gap: 8px; margin-top: 10px; }
+  .board { margin-top: 14px; padding: 18px; border-radius: var(--radius); background: rgba(255,255,255,.97); box-shadow: var(--shadow); }
+  .board h2 { margin: 0 0 10px; color: var(--deep-sea); }
+  .standings { display: grid; gap: 8px; }
+  .standing { display: grid; grid-template-columns: 44px 1fr 2fr 70px; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 14px; background: var(--cove-mist); color: var(--deep-sea); font-weight: 900; }
+  .standing.me { background: #FFF1B8; }
+  .standing .place { font-size: 22px; text-align: center; }
+  .standing .bar { height: 14px; border-radius: 999px; background: #fff; overflow: hidden; }
+  .standing .bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--cove-blue), #00B887); transition: width .6s ease; }
+  .standing .stop { text-align: right; font-variant-numeric: tabular-nums; }
+  .standings.small .standing { grid-template-columns: 34px 1fr 54px; font-size: 14px; padding: 6px 10px; }
+  .standings.small .standing .bar { display: none; }
+  .watch .board .standing { font-size: 22px; padding: 12px 16px; }
+  body.watch #questionCard { display: none; }
+  body.watch .play { max-width: 1000px; }
+  body.watch .side.right .stat-line, body.watch .side.right .mascot { display: none; }
+  body.online #localPanel { display: none; }
+  @media (max-width: 640px) { .online-grid { grid-template-columns: 1fr; } .room-code { font-size: 44px; } .standing { grid-template-columns: 34px 1fr 1fr 54px; } }
+
   @media (max-width: 640px) {
     .options { grid-template-columns: 1fr; }
     .option { min-height: 50px; font-size: 15px; }
@@ -140,7 +183,13 @@
 <main class="cove-stage">
   <div class="cove-layout">
     <aside class="side left">
-      <div class="panel">
+      <div class="panel" id="roomPanel" hidden>
+        <p class="label">Online room</p>
+        <div class="room-code small" id="roomCodeSide"></div>
+        <p id="roomSideInfo"></p>
+        <div id="roomButtons"></div>
+      </div>
+      <div class="panel" id="localPanel">
         <p class="label">Play mode</p>
         <div class="segmented stretch">
           <button type="button" data-mode="solo">Solo</button>
@@ -217,6 +266,8 @@
         <span class="city-label" style="right:12px">New York</span>
       </div>
 
+      <div class="board" id="board" hidden></div>
+
       <div class="question" id="questionCard">
         <div class="chips"><span class="chip city" id="cityChip">London</span><span class="chip" id="topicChip">Topic</span></div>
         <p class="q-text" id="qText">Loading questions…</p>
@@ -269,7 +320,50 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="online" role="dialog" aria-modal="true" aria-labelledby="onlineTitle">
+  <div class="dialog online-box">
+    <button class="cove-welcome-x" id="onlineClose" type="button" aria-label="Close" title="Close">✕</button>
+    <div id="onlineChoose">
+      <h1 id="onlineTitle">🌐 Race online</h1>
+      <p>Race to New York against a friend, a classmate or your teacher on another device.</p>
+      <div class="field" id="nameField"><label for="onlineName">Your name in the race</label><input type="text" id="onlineName" maxlength="16" autocomplete="nickname" placeholder="e.g. Nuria or SuperSeal"></div>
+      <div class="online-grid">
+        <section class="online-card">
+          <h2>Make a room</h2>
+          <p class="label" style="margin:0">Level</p>
+          <div class="segmented" id="onlineLevels">
+            <button type="button" data-olevel="A2">A2</button><button type="button" data-olevel="B1">B1</button><button type="button" data-olevel="B2">B2</button><button type="button" data-olevel="C1">C1</button>
+          </div>
+          <label class="radio"><input type="radio" name="hostRole" value="host" checked><span>I'll race too<small>Teacher vs student, or two students</small></span></label>
+          <label class="radio"><input type="radio" name="hostRole" value="teacher"><span>Teacher screen: I'll watch<small>For a class: show the race on the projector</small></span></label>
+          <button class="btn primary big" id="createRoom" type="button">Make a room</button>
+        </section>
+        <section class="online-card">
+          <h2>Join a room</h2>
+          <p>Type the 4-letter code from your partner or teacher.</p>
+          <input type="text" id="joinCode" class="code-input" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="ABCD">
+          <button class="btn primary big" id="joinRoom" type="button">Join</button>
+        </section>
+      </div>
+      <p class="online-msg" id="onlineMsg" aria-live="polite"></p>
+    </div>
+    <div id="onlineLobby" hidden>
+      <h1>Waiting room</h1>
+      <p class="label" style="text-align:center;margin:0">Room code</p>
+      <div class="room-code" id="roomCode"></div>
+      <p id="lobbyHint" style="text-align:center"></p>
+      <ul class="lobby-list" id="lobbyList"></ul>
+      <div class="actions">
+        <button class="btn primary big" id="startOnline" type="button">Start the race</button>
+        <button class="btn ghost" id="leaveRoom" type="button">Leave room</button>
+      </div>
+      <p class="online-msg" id="lobbyMsg" aria-live="polite" style="text-align:center"></p>
     </div>
   </div>
 </div>
@@ -282,6 +376,8 @@
     <div class="actions">
       <button class="btn primary" id="again" type="button">Race again</button>
       <button class="btn ghost" id="changeLevel" type="button">Change level</button>
+      <button class="btn primary" id="raceAgainOnline" type="button" hidden>Race again</button>
+      <button class="btn ghost" id="resultLeave" type="button" hidden>Leave room</button>
     </div>
   </div>
 </div>
@@ -291,6 +387,8 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
 <script>
 const STOPS = 10;
 const HALFWAY = 5; // stops 0–4 are London questions, 5+ are New York questions
@@ -300,6 +398,7 @@ let level = Cove.level.get();
 let mode = 'solo';
 let pools = { london: [], nyc: [] }, bank = [];
 let players = [], active = 0, asked = 0, current = null, answered = true, finished = false;
+let rng = null;   // online races: shared random numbers, so everyone gets the same questions
 
 const $ = (id) => document.getElementById(id);
 
@@ -332,7 +431,10 @@ function syncButtons() {
 }
 
 function drawQuestion(city) {
-  if (!pools[city].length) pools[city] = Cove.shuffle(bank.filter((q) => q.city === city));
+  if (!pools[city].length) {
+    const list = bank.filter((q) => q.city === city);
+    pools[city] = rng ? Cove.Room.shuffle(list, rng) : Cove.shuffle(list);   // online: same order for everyone
+  }
   return pools[city].pop();
 }
 
@@ -377,7 +479,7 @@ function nextQuestion() {
   $('feedback').hidden = true;
   $('turn').textContent = mode === 'solo'
     ? `Stop ${p.pos} of ${STOPS}: answer to fly on!`
-    : `Player ${active + 1}, your question!`;
+    : mode === 'online' ? `Stop ${p.pos} of ${STOPS}: race to New York!` : `Player ${active + 1}, your question!`;
   p.score.startClock();
   render();
 }
@@ -409,11 +511,15 @@ function choose(button) {
   }
 
   const done = p.pos >= STOPS;
+  if (mode === 'online' && room) {
+    room.share({ pos: p.pos, points: p.score.total });
+    if (done) room.send('done', { raceId });
+  }
   const fb = $('feedback');
   fb.className = 'feedback ' + (right ? 'good' : 'try');
   $('fbTitle').textContent = right ? (done ? 'You made it to New York!' : 'Right! Sadie flies on.') : `Nice try! The answer is: ${current.answer}`;
   $('fbText').textContent = current.fact;
-  $('nextBtn').textContent = done ? 'See results' : (mode === 'pass' ? `Player ${(active === 0 ? 2 : 1)}'s turn` : 'Next question');
+  $('nextBtn').textContent = done ? 'See results' : mode === 'online' ? 'Next question' : (mode === 'pass' ? `Player ${(active === 0 ? 2 : 1)}'s turn` : 'Next question');
   fb.hidden = false;
   if (done) finished = true;
   render();
@@ -422,12 +528,14 @@ function choose(button) {
 
 function next() {
   if (!answered) return;
+  if (mode === 'online') { if (raceOver) return showOnlineResult(); if (finished) return showOnlineResult(); return nextQuestion(); }
   if (finished) return finish();
   if (mode === 'pass') active = active === 0 ? 1 : 0;
   nextQuestion();
 }
 
 function render() {
+  if (mode === 'online') return renderOnline();
   const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
   $('players').innerHTML = names.map((name, i) =>
     `<div class="player-row ${i === active ? 'active' : ''}"><span>${name}</span><strong>${players[i] ? players[i].score.total : 0}</strong></div>`).join('');
@@ -465,6 +573,7 @@ function start(newMode) {
 
 /* ---------- Events ---------- */
 document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+  if (mode === 'online') return;   // the room's level is set by whoever made the room
   level = b.dataset.level;
   Cove.level.set(level);
   Cove.sound.play('tap');
@@ -489,6 +598,305 @@ document.addEventListener('keydown', (e) => {
     next();
   }
 });
+
+
+/* ================= Online race (Supabase Realtime rooms) =================
+ * Make a room: "I'll race too" (role host: 1-to-1 lessons, pairs) or "Teacher screen" (role teacher:
+ * watches on the projector, doesn't answer). Others join with the 4-letter code.
+ * Whoever made the room chooses the level and presses Start. Everyone gets the same questions.
+ * The race ends when the winner arrives (2 racers), when the top 2 arrive (3 racers) or the top 3 (4+),
+ * or when the room maker presses End race. Points: 1st +50, 2nd +30, 3rd +20, everyone else +10. */
+let room = null, roomRole = null, onlineLevel = level, raceId = 0, doneOrder = [], raceOver = false, racing = false;
+const others = new Map();   // other racers' Sadie markers
+const escH = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const PLACE = ['1st', '2nd', '3rd'];
+const MEDAL = ['🥇', '🥈', '🥉'];
+const myName = () => {
+  const prof = Cove.Auth && (Cove.Auth.state.profile || (Cove.Auth.state.user && Cove.Auth.cachedProfile && Cove.Auth.cachedProfile()));
+  return prof && prof.nickname ? prof.nickname : null;
+};
+const isMaker = () => roomRole === 'host' || roomRole === 'teacher';
+const roomMaker = () => room && room.players.find((p) => p.role === 'host' || p.role === 'teacher');
+const racers = () => room ? room.players.filter((p) => p.role !== 'teacher') : [];
+const inRace = (p) => p.raceId === raceId;
+
+function openOnline() {
+  $('welcome').classList.remove('open');
+  $('online').classList.add('open');
+  $('onlineChoose').hidden = false; $('onlineLobby').hidden = true;
+  $('onlineMsg').textContent = '';
+  const nick = myName();
+  $('nameField').hidden = !!nick;
+  if (!nick && !$('onlineName').value) { const saved = Cove.Leaderboard.getNickname(); if (saved !== 'Explorer') $('onlineName').value = saved; }
+  onlineLevel = level; syncOnlineLevels();
+  if (!Cove.Room.available()) $('onlineMsg').textContent = "Online play isn't available right now. Please check your internet and reload the page.";
+}
+function syncOnlineLevels() { document.querySelectorAll('[data-olevel]').forEach((b) => b.classList.toggle('active', b.dataset.olevel === onlineLevel)); }
+document.querySelectorAll('[data-olevel]').forEach((b) => b.addEventListener('click', () => { onlineLevel = b.dataset.olevel; Cove.sound.play('tap'); syncOnlineLevels(); }));
+
+function chosenName() {
+  const nick = myName();
+  if (nick) return nick;
+  const name = $('onlineName').value.trim().replace(/\s+/g, ' ');
+  if (!name) { $('onlineMsg').textContent = 'Please type your name for the race first.'; $('onlineName').focus(); return null; }
+  if (window.checkNickname) { const r = checkNickname(name); if (!r.ok) { $('onlineMsg').textContent = r.reason; $('onlineName').focus(); return null; } }
+  Cove.Leaderboard.setNickname(name);
+  return name;
+}
+
+async function connect(code, role) {
+  const name = chosenName();
+  if (!name) return;
+  if (!Cove.Room.available()) { $('onlineMsg').textContent = "Online play isn't available right now. Please reload the page."; return; }
+  $('onlineMsg').textContent = 'Connecting…';
+  $('createRoom').disabled = $('joinRoom').disabled = true;
+  const r = new Cove.Room({ game: 'city-race', code, me: { name, role, level: onlineLevel },
+    onPlayers: () => roomChanged(), onMessage: (m) => roomMessage(m) });
+  try { await r.join(); }
+  catch (e) { $('onlineMsg').textContent = e.message; $('createRoom').disabled = $('joinRoom').disabled = false; return; }
+  $('createRoom').disabled = $('joinRoom').disabled = false;
+  room = r; roomRole = role; raceId = 0; racing = false; raceOver = false;
+  Cove.sound.play('good');
+  showLobby();
+  if (role === 'player') setTimeout(() => { if (room && !roomMaker() && !$('onlineLobby').hidden) $('lobbyMsg').textContent = `Nobody has opened room ${room.code} yet. Check the code with your partner or teacher.`; }, 4000);
+}
+$('createRoom').addEventListener('click', () => connect(Cove.Room.makeCode(), document.querySelector('input[name=hostRole]:checked').value));
+$('joinRoom').addEventListener('click', () => {
+  const code = Cove.Room.cleanCode($('joinCode').value);
+  if (code.length !== 4) { $('onlineMsg').textContent = 'The room code has 4 letters or numbers.'; $('joinCode').focus(); return; }
+  connect(code, 'player');
+});
+$('joinCode').addEventListener('input', () => { $('joinCode').value = Cove.Room.cleanCode($('joinCode').value); });
+$('joinCode').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('joinRoom').click(); });
+$('onlineClose').addEventListener('click', () => { if (!$('onlineLobby').hidden) return leaveRoom(); $('online').classList.remove('open'); $('welcome').classList.add('open'); });
+
+function showLobby() {
+  $('online').classList.add('open');
+  $('onlineChoose').hidden = true; $('onlineLobby').hidden = false;
+  $('roomCode').textContent = room.code;
+  $('lobbyMsg').textContent = '';
+  roomChanged();
+}
+
+function lobbyRender() {
+  const maker = roomMaker();
+  const lvl = maker ? maker.level : onlineLevel;
+  $('lobbyList').innerHTML = room.players.map((p) => `<li class="${p.id === room.id ? 'me' : ''}">${escH(p.name)}${p.role === 'teacher' ? ' <small>(watching)</small>' : ''}${p.id === room.id ? ' <small>(you)</small>' : ''}</li>`).join('');
+  const n = racers().length;
+  if (isMaker()) {
+    $('lobbyHint').innerHTML = `Level <b>${escH(lvl)}</b> · Tell the other players this code. They choose <b>🌐 Play online → Join a room</b>.`;
+    $('startOnline').hidden = false;
+    $('startOnline').disabled = n < 2;
+    if (n < 2) $('lobbyMsg').textContent = roomRole === 'teacher' ? 'Waiting for at least 2 racers to join…' : 'Waiting for someone to join…';
+    else $('lobbyMsg').textContent = '';
+  } else {
+    $('startOnline').hidden = true;
+    $('lobbyHint').innerHTML = maker ? `Level <b>${escH(lvl)}</b> · Waiting for <b>${escH(maker.name)}</b> to start the race…` : 'Waiting for the room to open…';
+    if (maker) $('lobbyMsg').textContent = '';
+  }
+}
+
+function roomChanged() {
+  if (!room) return;
+  if (!$('onlineLobby').hidden && $('online').classList.contains('open')) lobbyRender();
+  if (mode === 'online' && (racing || raceOver)) { placeOthers(); render(); roomSide(); if (racing) checkEnd(); }
+  if ($('result').classList.contains('open') && mode === 'online') resultRender();
+}
+
+function roomMessage(m) {
+  if (!room) return;
+  if (m.type === 'start') return startOnlineRace(m);
+  if (m.type === 'done' && m.raceId === raceId && racing) {
+    if (!doneOrder.includes(m.from)) doneOrder.push(m.from);
+    const who = room.players.find((p) => p.id === m.from);
+    if (m.from !== room.id && who) $('turn').textContent = `${who.name} has reached New York!`;
+    render(); checkEnd();
+    if ($('result').classList.contains('open')) resultRender();
+  }
+  if (m.type === 'end' && m.raceId === raceId) endRace();
+}
+
+function hostStart() {
+  if (!room || !isMaker()) return;
+  if (racers().length < 2) { $('lobbyMsg').textContent = 'You need at least 2 racers.'; return; }
+  room.send('start', { seed: Math.floor(Math.random() * 2 ** 31), level: onlineLevel, raceId: Date.now() });
+}
+$('startOnline').addEventListener('click', hostStart);
+$('raceAgainOnline').addEventListener('click', hostStart);
+
+async function startOnlineRace(m) {
+  // Load the questions first, then a 3-2-1 countdown
+  let data;
+  try { const r = await fetch(`content/${m.level.toLowerCase()}.json`); if (!r.ok) throw new Error(); data = await r.json(); }
+  catch (e) { $('turn').textContent = "The questions couldn't load. Please reload the page and join again."; return; }
+  bank = data; level = m.level; mode = 'online'; raceId = m.raceId;
+  rng = Cove.Room.rng(m.seed); pools = { london: [], nyc: [] };
+  doneOrder = []; raceOver = false; racing = false; finished = false; answered = true; asked = 0; active = 0;
+  ['online', 'result', 'welcome'].forEach((id) => $(id).classList.remove('open'));
+  document.body.classList.add('online');
+  document.body.classList.toggle('watch', roomRole === 'teacher');
+  $('roomPanel').hidden = false; $('roomCodeSide').textContent = room.code;
+  $('board').hidden = roomRole !== 'teacher';
+  document.querySelectorAll('.marker').forEach((el) => el.remove());
+  others.clear();
+  players = [];
+  if (roomRole !== 'teacher') {
+    const el = document.createElement('div');
+    el.className = 'marker me';
+    el.innerHTML = (Cove.chars ? Cove.chars.sadie() : '') + `<span class="name">You</span>`;
+    $('route').appendChild(el);
+    players = [{ pos: 0, el, wrongs: 0, score: new Cove.Score({ game: 'city-race', level, speedWindowMs: 12000, counts: true }) }];
+  }
+  room.share({ pos: 0, points: 0, raceId, level });
+  placeMarkers(); placeOthers(); roomSide();
+  $('feedback').hidden = true; $('options').innerHTML = '';
+  for (const n of [3, 2, 1]) {
+    $('turn').textContent = `Get ready… ${n}`;
+    $('qText').textContent = `The race starts in ${n}…`;
+    Cove.sound.play('tap');
+    await new Promise((r) => setTimeout(r, 900));
+    if (m.raceId !== raceId) return;   // a newer race started
+  }
+  racing = true;
+  Cove.sound.play('good');
+  if (roomRole === 'teacher') { $('turn').textContent = 'Go! Watch the race.'; render(); }
+  else nextQuestion();
+  roomSide();
+}
+
+function placeOthers() {
+  const list = racers().filter((p) => p.id !== room.id && inRace(p));
+  const ids = new Set(list.map((p) => p.id));
+  others.forEach((el, id) => { if (!ids.has(id)) { el.remove(); others.delete(id); } });
+  list.forEach((p, i) => {
+    let el = others.get(p.id);
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'marker other';
+      el.innerHTML = (Cove.chars ? Cove.chars.sadie() : '') + `<span class="name"></span>`;
+      $('route').appendChild(el); others.set(p.id, el);
+    }
+    el.querySelector('.name').textContent = p.name;
+    const pt = stopPoint(Math.min(STOPS, p.pos || 0));
+    el.style.left = (pt.x / 1000 * 100) + '%';
+    el.style.top = ((pt.y + 26 + (i % 3) * 22) / 260 * 100) + '%';   // a little lower than mine, so we don't overlap
+  });
+  const furthest = Math.max(0, ...players.map((p) => p.pos), ...list.map((p) => p.pos || 0));
+  document.querySelectorAll('#stops circle').forEach((c) => {
+    const i = +c.dataset.stop;
+    if (i > 0 && i < STOPS) c.setAttribute('fill', i <= furthest ? '#00B887' : '#fff');
+  });
+}
+
+// Standings: who has arrived (in order), then the furthest along
+function standings() {
+  const list = racers().filter(inRace);
+  return list.sort((a, b) => {
+    const da = doneOrder.indexOf(a.id), db = doneOrder.indexOf(b.id);
+    if (da >= 0 || db >= 0) return (da < 0 ? 99 : da) - (db < 0 ? 99 : db);
+    return (b.pos || 0) - (a.pos || 0) || (b.points || 0) - (a.points || 0);
+  });
+}
+function standingsHTML(small) {
+  const list = standings();
+  if (!list.length) return '<p>Waiting for racers…</p>';
+  return `<div class="standings ${small ? 'small' : ''}">${list.map((p, i) => {
+    const arrived = doneOrder.indexOf(p.id);
+    const place = arrived >= 0 && arrived < 3 ? MEDAL[arrived] : (i + 1);
+    const stop = Math.min(STOPS, p.pos || 0);
+    return `<div class="standing ${p.id === room.id ? 'me' : ''}"><span class="place">${place}</span><span>${escH(p.name)}${p.id === room.id ? ' (you)' : ''}</span>${small ? '' : `<span class="bar"><i style="width:${stop * 10}%"></i></span>`}<span class="stop">${arrived >= 0 ? '🗽' : stop + '/' + STOPS}</span></div>`;
+  }).join('')}</div>`;
+}
+
+function renderOnline() {
+  if (!room) return;
+  $('players').innerHTML = standingsHTML(true);
+  const p = players[0];
+  $('stopStat').textContent = `${p ? p.pos : 0} / ${STOPS}`;
+  $('askedStat').textContent = asked;
+  $('streakStat').textContent = p ? p.score.streak : 0;
+  if (roomRole === 'teacher') $('board').innerHTML = `<h2>${raceOver ? '🏁 Race over!' : racing ? '✈️ Race to New York' : 'Get ready…'}</h2>${standingsHTML(false)}`;
+}
+
+function roomSide() {
+  if (!room) return;
+  const maker = roomMaker();
+  $('roomSideInfo').textContent = `Level ${level} · ${racers().length} racer${racers().length === 1 ? '' : 's'}${maker && !isMaker() ? ' · room of ' + maker.name : ''}`;
+  $('roomButtons').innerHTML = (isMaker() ? (racing ? '<button class="btn ghost" id="endRaceBtn" type="button">End race</button>' : '<button class="btn primary" id="newRaceBtn" type="button">New race</button>') : '')
+    + '<button class="btn ghost" id="leaveRoomSide" type="button">Leave room</button>';
+  const e = $('endRaceBtn'); if (e) e.onclick = () => { if (confirm('End the race now for everyone?')) room.send('end', { raceId }); };
+  const n = $('newRaceBtn'); if (n) n.onclick = hostStart;
+  $('leaveRoomSide').onclick = leaveRoom;
+}
+
+// The race ends when enough racers have arrived: 1 of 2, 2 of 3, 3 of 4 or more
+function checkEnd() {
+  if (!racing) return;
+  const n = racers().filter(inRace).length;
+  const need = Math.max(1, Math.min(3, n - 1));
+  if (doneOrder.length >= need) endRace();
+}
+
+function endRace() {
+  if (raceOver || !raceId) return;
+  raceOver = true; racing = false;
+  answered = true;
+  $('options').querySelectorAll('.option').forEach((b) => { b.disabled = true; });
+  if (roomRole !== 'teacher' && players[0]) {
+    const p = players[0];
+    const place = doneOrder.indexOf(room.id);
+    const extra = place === 0 ? ['1st place', 50] : place === 1 ? ['2nd place', 30] : place === 2 ? ['3rd place', 20] : ['Taking part', 10];
+    p.result = p.score.finish({ perfect: p.wrongs === 0, completed: p.pos >= STOPS, extras: [extra] });
+    Cove.sound.play(place === 0 ? 'win' : 'good');
+  } else Cove.sound.play('win');
+  render(); roomSide();
+  showOnlineResult();
+}
+
+function showOnlineResult() {
+  $('again').hidden = $('changeLevel').hidden = true;
+  $('resultLeave').hidden = false;
+  resultRender();
+  $('result').classList.add('open');
+}
+function resultRender() {
+  if (!room) return;
+  const place = doneOrder.indexOf(room.id);
+  const maker = roomMaker();
+  if (roomRole === 'teacher') {
+    $('resultTitle').textContent = raceOver ? '🏁 Race over!' : 'Race results';
+    $('resultText').textContent = 'Well done, everyone!';
+  } else if (!raceOver) {
+    $('resultTitle').textContent = `You reached New York! ${place >= 0 && place < 3 ? MEDAL[place] : ''}`;
+    $('resultText').textContent = place >= 0 ? `You arrived ${PLACE[place] || (place + 1) + 'th'}. Waiting for the others to land…` : 'Waiting for the others to land…';
+  } else {
+    $('resultTitle').textContent = place === 0 ? 'You won the race! 🥇' : place > 0 ? `You came ${PLACE[place] || (place + 1) + 'th'}! ${MEDAL[place] || ''}` : 'Race over!';
+    $('resultText').textContent = place === 0 ? 'Captain Sadie is proud of you!' : place > 0 ? 'Great flying!' : `You reached stop ${players[0] ? players[0].pos : 0} of ${STOPS}. Good effort, you'll be faster next time!`;
+  }
+  const mine = players[0] && players[0].result;
+  $('resultPoints').innerHTML = standingsHTML(false) + (mine ? Cove.breakdownHTML(mine) : '')
+    + (raceOver && !isMaker() ? `<p class="note">Waiting for ${maker ? escH(maker.name) : 'the room maker'} to start another race…</p>` : '');
+  $('raceAgainOnline').hidden = !(raceOver && isMaker());
+}
+
+function leaveRoom() {
+  if (room) room.leave();
+  room = null; roomRole = null; raceId = 0; racing = false; raceOver = false; rng = null;
+  others.forEach((el) => el.remove()); others.clear();
+  document.body.classList.remove('online', 'watch');
+  $('roomPanel').hidden = true; $('board').hidden = true;
+  $('again').hidden = $('changeLevel').hidden = false;
+  $('raceAgainOnline').hidden = $('resultLeave').hidden = true;
+  ['online', 'result'].forEach((id) => $(id).classList.remove('open'));
+  mode = 'solo';
+  $('welcome').classList.add('open');
+  syncButtons();
+  newRace();
+}
+$('leaveRoom').addEventListener('click', leaveRoom);
+$('resultLeave').addEventListener('click', leaveRoom);
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); openOnline(); });
+window.addEventListener('pagehide', () => { if (room) room.leave(); });
 
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
