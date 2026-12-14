@@ -1,0 +1,35 @@
+{
+ "place": "singapore", "level": "A2",
+ "genre": "Problem and solution",
+ "title": "A Problem in My Town",
+ "task": "Write about **a problem in your town, street or school** (rubbish, noise, traffic, no places for young people…). Say what the problem is, then **two things that you and others are going to do** to help. End with a **prediction** using **will**.",
+ "words": [60, 90],
+ "model": {
+  "title": "Rubbish in Our Park",
+  "parts": [
+   { "label": "The problem", "text": "There is a small park near my flat, but there is a lot of rubbish in it. People leave bottles and bags on the grass.", "note": "Say **what** the problem is and **where**." },
+   { "label": "Solutions", "text": "My friends and I are going to clean the park every Saturday morning. We're also going to ask the council for more bins.", "note": "Two **plans** with *going to*." },
+   { "label": "Prediction", "text": "I think the park will look much better soon, and more families will use it. I'll take photos to show the difference!", "note": "A **prediction** and a **promise** with *will*." }
+  ]
+ },
+ "useful": ["There is a problem with…", "There is / are too much / too many…", "We're going to…", "We're also going to…", "I think … will…", "I'll…"],
+ "think": [
+  "What is one problem in your town, street or school?",
+  "Who does it affect?",
+  "What are you and other people going to do about it?",
+  "What will be different after that?"
+ ],
+ "plan": [
+  { "label": "The problem", "hint": "What and where?", "starters": ["There is a problem with…", "In my town, there is / are too much / too many…"] },
+  { "label": "Solutions", "hint": "Two plans with going to.", "starters": ["We're going to…", "We're also going to…"] },
+  { "label": "Prediction", "hint": "What will happen? A promise?", "starters": ["I think … will…", "I'll…"] }
+ ],
+ "checklist": [
+  "I explained the problem clearly.",
+  "I wrote two plans with **going to**.",
+  "I made a prediction with **will**.",
+  "I didn't write **to** after will (*will look*, not *will to look*).",
+  "I used **and**, **also** or **because** to join ideas."
+ ],
+ "improve": "Add **because** to one plan to explain why it will help (for example: *We're going to ask for more bins **because** there are only two*)."
+}

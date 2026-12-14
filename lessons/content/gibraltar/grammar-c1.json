@@ -1,0 +1,31 @@
+{
+ "place": "gibraltar", "level": "C1",
+ "title": "The Cave Where Neanderthals Lived",
+ "topic": "relative clauses and complex sentences",
+ "explain": [
+  "**Defining** relative clauses identify *which one* (no commas): *The cave **that/which** the archaeologists studied is near the sea.* **Non-defining** clauses add extra information (commas, **never *that***): *Gorham's Cave, **which** was used by Neanderthals, is a World Heritage Site.*",
+  "Use **whose** for possession, **where/when** for place and time, and **preposition + which/whom** in formal writing: *the period **during which** they lived; the scientists, **many of whom** were volunteers.*",
+  "A **sentential relative** with **which** comments on a whole clause: *Sea levels were much lower, **which** meant the caves were further from the shore.*",
+  "**Reduced relatives** make writing more concise: *The tools (**that were**) found in the cave… → The tools **found** in the cave…; People (**who are**) **living** near the Rock…* Also: **whereby** (formal) = by which: *a system **whereby** visitors book in advance.*"
+ ],
+ "examples": [
+  { "en": "Gibraltar, **whose** caves contain evidence of Neanderthal life, attracts researchers from around the world.", "note": "non-defining + whose" },
+  { "en": "The Neanderthals, **some of whom** lived on the Rock tens of thousands of years ago, hunted seals and birds.", "note": "quantifier + of whom" },
+  { "en": "Gorham's Cave became a World Heritage Site in 2016, **which** brought new attention to the area.", "note": "sentential relative: which = that fact" },
+  { "en": "Tools **discovered** in the cave suggest a surprisingly varied diet.", "note": "reduced relative (= that were discovered)" }
+ ],
+ "es": "En las oraciones explicativas (con comas) nunca se usa **that**: *Gibraltar, **which** is small, …* **whose** = *cuyo/a*. **many of whom** = *muchos de los cuales*.",
+ "ca": "A les oracions explicatives (amb comes) mai no es fa servir **that**: *Gibraltar, **which** is small, …* **whose** = *el/la qual… seu* (*la ciutat **els carrers de la qual**…*). **many of whom** = *molts dels quals*.",
+ "questions": [
+  { "type": "mcq", "q": "The Rock, ___ rises 426 metres, can be seen from Morocco on clear days.", "options": ["which", "that", "what"], "explain": "Non-defining clause (commas) → **which**, never *that*." },
+  { "type": "mcq", "q": "The researchers, most of ___ were archaeologists, worked in the cave for years.", "options": ["whom", "who", "which"], "explain": "After a quantifier + of → **whom** (people)." },
+  { "type": "mcq", "q": "The bus was cancelled, ___ meant we had to walk up the Rock.", "options": ["which", "that", "what"], "explain": "Comment on the whole clause → sentential **which**." },
+  { "type": "gap", "q": "The scientist ___ team discovered the engravings gave a talk at the museum.", "answer": "whose", "explain": "Possession → **whose**." },
+  { "type": "gap", "q": "1704 was the year in ___ the Rock was captured. (formal)", "answer": "which", "explain": "Preposition + **which**: *in which* (= when)." },
+  { "type": "gap", "q": "The new rules introduced a system ___ visitors pay a fee to enter the reserve. (= by which)", "answer": "whereby", "explain": "Formal **whereby** = by which." },
+  { "type": "fix", "q": "Gibraltar, that is a British Overseas Territory, has its own government.", "answer": "Gibraltar, which is a British Overseas Territory, has its own government.", "explain": "No **that** in non-defining clauses: use **which**." },
+  { "type": "fix", "q": "The tools which were found them in the cave are very old.", "answer": "The tools which were found in the cave are very old.", "accept": ["The tools found in the cave are very old.", "The tools that were found in the cave are very old."], "explain": "Don't repeat the object (*them*) in a relative clause." },
+  { "type": "order", "words": ["The", "path", "leading", "to", "the", "top", "is", "very", "steep"], "answer": "The path leading to the top is very steep", "accept": ["The path leading to the top is very steep."], "explain": "Reduced relative: *leading* = that leads." },
+  { "type": "order", "words": ["This", "is", "the", "tunnel", "through", "which", "the", "soldiers", "escaped"], "answer": "This is the tunnel through which the soldiers escaped", "accept": ["This is the tunnel through which the soldiers escaped."], "explain": "Formal: preposition + **which**." }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "place": "gibraltar", "level": "A2",
+ "genre": "Mini talk",
+ "title": "A Great Day Out",
+ "task": "Give a short talk about **a great day out** you had (a trip, a visit, a special day). Say **when** it was, **where** you went, **who** you were with, **what you did** and **why** you liked it. Speak in clear sentences, with a short pause at the end of each one.",
+ "seconds": [45, 60],
+ "model": {
+  "speaker": "Claire", "accent": "en-GB", "gender": "female",
+  "title": "My Day on the Rock",
+  "parts": [
+   { "label": "When and where", "text": "Hi, I'm Claire. Last Saturday, I went to the top of the Rock of Gibraltar with my brother, Mark.", "note": "**When**, **where**, **who**." },
+   { "label": "What we did", "text": "We took the cable car up. At the top, we saw lots of monkeys. One monkey tried to take my brother's sandwich! Then we walked down and visited St Michael's Cave.", "note": "**What you did**: *first, then*." },
+   { "label": "Why I liked it", "text": "I loved it because the view was amazing. We could see Spain and Africa! Thank you.", "note": "**Why** you liked it." }
+  ]
+ },
+ "useful": ["Last Saturday / In July, I went to…", "… with my…", "First, we…", "Then we…", "We saw…", "I loved it because…", "Thank you!"],
+ "think": [
+  "Which day out will you talk about? When was it?",
+  "Where did you go? Who with?",
+  "What did you do? (First… Then…)",
+  "Why did you like it?"
+ ],
+ "cards": [
+  { "label": "When and where", "hint": "When + where + who" },
+  { "label": "What we did", "hint": "First… then…" },
+  { "label": "Why I liked it", "hint": "I loved it because…" }
+ ],
+ "checklist": [
+  "I spoke for at least 45 seconds.",
+  "I said when, where and who.",
+  "I used the past simple (*went, saw, took*).",
+  "I paused at the end of each sentence.",
+  "I looked up from my cards."
+ ],
+ "discuss": [
+  "What's the best day out in your town?",
+  "Do you prefer days out in nature or in the city?",
+  "Would you like to see wild monkeys? Why or why not?",
+  "Where would you take a visitor for a day?"
+ ]
+}

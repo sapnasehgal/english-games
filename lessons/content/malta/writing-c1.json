@@ -1,0 +1,41 @@
+{
+ "place": "malta", "level": "C1",
+ "genre": "Discursive essay",
+ "title": "Progress or Heritage?",
+ "task": "Write a **discursive essay**: **Should historic places be protected even when this slows down economic development?** Use examples from **your own town, region or country**. Present both sides, then reach a reasoned conclusion. Use **wish / if only** and **inverted conditionals** (*Should…, Were…, Had…*).",
+ "words": [250, 320],
+ "model": {
+  "title": "Building on History",
+  "parts": [
+   { "label": "Introduction", "text": "Few countries feel the tension between past and future as sharply as Malta. On an archipelago smaller than many European cities, prehistoric temples, Baroque churches and wartime shelters compete for space with hotels, offices and apartment blocks. The question is not whether to develop, but how.", "note": "Frame the **debate** with a vivid context." },
+   { "label": "The case for development", "text": "Supporters of rapid construction point out that a growing population needs homes, and that tourism and new businesses create jobs. Were the islands to freeze all development, young people might be forced to emigrate in search of work and affordable housing.", "note": "*Were the islands to freeze…*: **inverted 2nd conditional**." },
+   { "label": "The case for heritage", "text": "Heritage groups, by contrast, argue that what is lost cannot be rebuilt. Many residents wish more of the traditional townhouses and coastal views had been protected, and some complain that the noise and dust never stop. Had stricter planning rules been introduced earlier, the character of several towns might have survived.", "note": "*wish… had been protected*, *Had… been introduced*: **regret** + **inverted 3rd conditional**." },
+   { "label": "Weighing up", "text": "Yet heritage and the economy are not simply opposites. Malta's historic sites are among the very reasons visitors come. Should they be damaged, the tourism that development depends on would itself suffer.", "note": "*Should they be damaged…*: **inverted 1st conditional**; show the sides **connect**." },
+   { "label": "Conclusion", "text": "On balance, I believe heritage should be protected, not as a museum but as a living resource. If only planners treated old buildings as assets rather than obstacles, growth and history could support each other.", "note": "A reasoned conclusion with *If only*." }
+  ]
+ },
+ "useful": ["Few places feel the tension between… as sharply as…", "Supporters of… point out that…", "Were… to…, …would…", "… by contrast, argue that…", "Many residents wish… had been…", "Had… been…, …might have…", "Should… be…, …would…", "On balance, …", "If only…"],
+ "think": [
+  "Which historic places in your town, region or country are under pressure?",
+  "What are the economic arguments for development?",
+  "What are the arguments for protecting heritage? What has already been lost?",
+  "Are the two sides really opposites? How might they connect?",
+  "What is your reasoned conclusion?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Vivid context + the real question.", "starters": ["Few places…", "The question is not whether…, but…"] },
+  { "label": "Development", "hint": "Arguments + inverted 2nd conditional.", "starters": ["Supporters of… point out that…", "Were… to…, …"] },
+  { "label": "Heritage", "hint": "Arguments + wish + inverted 3rd.", "starters": ["… by contrast, argue that…", "Had… been…, …"] },
+  { "label": "Weighing up", "hint": "How do the sides connect?", "starters": ["Yet…", "Should…, …"] },
+  { "label": "Conclusion", "hint": "On balance + if only.", "starters": ["On balance, I believe…", "If only…"] }
+ ],
+ "checklist": [
+  "I presented both sides fairly, with examples from my own context.",
+  "I used **wish** or **if only** correctly at least twice.",
+  "I used at least two different **inverted conditionals** (*Should / Were / Had*).",
+  "I showed how the two sides connect instead of just listing them.",
+  "My conclusion is reasoned, not just repeated.",
+  "My register is formal and my paragraphs are well linked."
+ ],
+ "improve": "Add a concession before your conclusion (for example: *Admittedly, protection has a cost: …*)."
+}

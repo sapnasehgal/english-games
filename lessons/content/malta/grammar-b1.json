@@ -1,0 +1,31 @@
+{
+ "place": "malta", "level": "B1",
+ "title": "If You Visit Malta…",
+ "topic": "first and second conditionals",
+ "explain": [
+  "**First conditional** = a **real** possibility in the future: **If + present simple, will + verb.** *If it's sunny tomorrow, we'**ll** go to Comino.*",
+  "**Second conditional** = an **imaginary** or unlikely situation (now or future): **If + past simple, would + verb.** *If I **lived** in Malta, I **would** swim every day.* (But I don't live there.)",
+  "With *be* in the second conditional, we often use **were** for all persons: *If I **were** you, I'd take the ferry.* (= advice)",
+  "Don't use *will* or *would* in the **if** part: ~~If it will rain~~ → *If it **rains**…*. The two parts can swap places: *We'll stay home **if** it rains.*"
+ ],
+ "examples": [
+  { "en": "If you **visit** Valletta, you'**ll see** the beautiful Grand Harbour.", "note": "1st: real possibility" },
+  { "en": "If I **had** a boat, I'**d sail** around all three islands.", "note": "2nd: imaginary (I don't have one)" },
+  { "en": "If I **were** you, I'**d book** the ferry early in summer.", "note": "2nd: advice" },
+  { "en": "We'**ll miss** the boat **if** we **don't hurry**.", "note": "1st: the if part can come second" }
+ ],
+ "es": "1.º: *Si **llueve**, nos **quedaremos** en casa.* 2.º: *Si **viviera** en Malta, **nadaría** cada día* → *If I **lived**… I **would** swim…*",
+ "ca": "1r: *Si **plou**, ens **quedarem** a casa.* 2n: *Si **visqués** a Malta, **nedaria** cada dia* → *If I **lived**… I **would** swim…*",
+ "questions": [
+  { "type": "mcq", "q": "If it ___ tomorrow, we'll stay in the hotel.", "options": ["rains", "will rain", "rained"], "explain": "1st conditional: If + **present simple**." },
+  { "type": "mcq", "q": "If I won the lottery, I ___ a house by the sea.", "options": ["would buy", "will buy", "buy"], "explain": "2nd conditional: **would** + verb." },
+  { "type": "mcq", "q": "If I ___ you, I'd wear sun cream.", "options": ["were", "am", "will be"], "explain": "Advice: **If I were you**…" },
+  { "type": "gap", "q": "If you ___ (take) the early ferry, you'll get to Gozo by nine.", "answer": "take", "explain": "1st conditional: If + present simple." },
+  { "type": "gap", "q": "If I ___ (speak) Maltese, I would talk to everyone in the market.", "answer": "spoke", "explain": "2nd conditional: If + past simple: **spoke**." },
+  { "type": "gap", "q": "We ___ (miss) the bus if we don't leave now.", "answer": "will miss", "accept": ["'ll miss"], "explain": "1st conditional result: **will miss**." },
+  { "type": "fix", "q": "If it will be sunny, we will go to the beach.", "answer": "If it is sunny, we will go to the beach.", "accept": ["If it's sunny, we will go to the beach.", "If it is sunny, we'll go to the beach.", "If it's sunny, we'll go to the beach."], "explain": "No **will** in the if part: *If it **is** sunny*." },
+  { "type": "fix", "q": "If I would have more time, I would learn to dive.", "answer": "If I had more time, I would learn to dive.", "accept": ["If I had more time, I'd learn to dive."], "explain": "No **would** in the if part: *If I **had**…*" },
+  { "type": "order", "words": ["If", "I", "lived", "here,", "I", "would", "swim", "every", "day"], "answer": "If I lived here, I would swim every day", "accept": ["If I lived here, I would swim every day.", "If I lived here I would swim every day"], "explain": "2nd conditional: If + past, would + verb." },
+  { "type": "order", "words": ["What", "will", "you", "do", "if", "it", "rains"], "answer": "What will you do if it rains", "accept": ["What will you do if it rains?"], "explain": "1st conditional question." }
+ ]
+}

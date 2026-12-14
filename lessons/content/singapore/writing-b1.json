@@ -1,0 +1,41 @@
+{
+ "place": "singapore", "level": "B1",
+ "genre": "Problem and solution",
+ "title": "An Email to Fix a Problem",
+ "task": "Write an **email** to someone who can help (your head teacher, the town council, your manager…) about **a problem at your school, work or local area**. Explain the problem, suggest a solution, and describe **arrangements you have already made** (present continuous) and **timetables** (present simple).",
+ "words": [120, 160],
+ "model": {
+  "title": "Subject: Water fountains for our school",
+  "parts": [
+   { "label": "Greeting + reason", "text": "Dear Ms Tan,\nI am writing on behalf of the student council about a problem at our school: many students buy drinks in plastic bottles every day because there are not enough water fountains.", "note": "Polite **greeting** + **why you're writing**." },
+   { "label": "The problem", "text": "This creates a lot of rubbish, and drinks are expensive for some families. In the hot weather, students also feel tired in the afternoon.", "note": "Give **details** and **effects**." },
+   { "label": "Our plan", "text": "We would like to install three new fountains and give every student a reusable bottle. We have already spoken to a local company, and their manager is visiting the school next Tuesday to look at possible places.", "note": "Your **solution** + an **arrangement** (*is visiting*)." },
+   { "label": "Next steps", "text": "We are also presenting the idea at the parents' meeting on 14 March. The meeting starts at 6 p.m., and we would be very happy if you could join us.", "note": "Another **arrangement** + a **timetable** (*starts*)." },
+   { "label": "Ending", "text": "Thank you for your time. I look forward to hearing from you.\nKind regards,\nAisha Rahman, Year 10", "note": "A polite, **formal ending**." }
+  ]
+ },
+ "useful": ["I am writing about…", "The main problem is that…", "This means that…", "We would like to…", "We are meeting… on…", "… is visiting… next week.", "The meeting starts at…", "I look forward to hearing from you."],
+ "think": [
+  "What problem will you write about? Who can help solve it?",
+  "What are the effects of the problem? Who does it affect?",
+  "What's your solution?",
+  "What have you already arranged? (A meeting, a visit, an event…)",
+  "Are there any timetables to mention? (When does it start or open?)"
+ ],
+ "plan": [
+  { "label": "Greeting + reason", "hint": "Dear… + why you're writing.", "starters": ["Dear…,", "I am writing about…"] },
+  { "label": "The problem", "hint": "Details and effects.", "starters": ["The main problem is that…", "This means that…"] },
+  { "label": "Our plan", "hint": "Solution + an arrangement.", "starters": ["We would like to…", "We are meeting… on…"] },
+  { "label": "Next steps", "hint": "Another arrangement + a timetable.", "starters": ["We are also…", "It starts at…"] },
+  { "label": "Ending", "hint": "Polite and formal.", "starters": ["Thank you for your time.", "Kind regards,"] }
+ ],
+ "checklist": [
+  "My email has a polite greeting and ending.",
+  "I explained the problem and its effects.",
+  "I suggested a clear solution.",
+  "I used the **present continuous** for at least two arrangements.",
+  "I used the **present simple** for a timetable.",
+  "My tone is polite (*We would like to…, I would be grateful if…*)."
+ ],
+ "improve": "Make one sentence more polite and formal (for example: *Come to our meeting* → *We would be very happy if you could join us*)."
+}

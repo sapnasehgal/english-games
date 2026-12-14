@@ -1,0 +1,37 @@
+{
+ "place": "malta", "level": "A2",
+ "genre": "Compare two sides",
+ "title": "Summer or Winter?",
+ "task": "Compare **two things you know well** (summer and winter, your town and a city, two hobbies, two foods…). Write what is **good** and **not so good** about each one, and say which you prefer. Use **and, but, because** and **so**.",
+ "words": [60, 90],
+ "model": {
+  "title": "Summer and Winter in Malta",
+  "parts": [
+   { "label": "Introduction", "text": "I live in Malta, and I like summer and winter, but for different reasons.", "note": "Say **what** you will compare." },
+   { "label": "Side 1", "text": "Summer is great because the sea is warm and there are lots of festivals. But it's very hot, so I can't go out at lunchtime.", "note": "Good **and** not so good: *because, but, so*." },
+   { "label": "Side 2", "text": "Winter is quieter and cooler. It sometimes rains, but it's perfect for walking in the countryside.", "note": "The **other side**: good and not so good." },
+   { "label": "My choice", "text": "I prefer summer because I love swimming with my friends.", "note": "Your **choice** + **because**." }
+  ]
+ },
+ "useful": ["I like… and…, but for different reasons.", "… is great because…", "But…, so…", "… is quieter / busier / better…", "I prefer… because…"],
+ "think": [
+  "Which two things will you compare?",
+  "What is good about the first one? What is not so good?",
+  "What is good about the second one? What is not so good?",
+  "Which do you prefer? Why?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The two things.", "starters": ["I like… and…, but…", "In my town, …"] },
+  { "label": "Side 1", "hint": "Good + not so good.", "starters": ["… is great because…", "But…, so…"] },
+  { "label": "Side 2", "hint": "Good + not so good.", "starters": ["… is…", "It sometimes…, but…"] },
+  { "label": "My choice", "hint": "Which + why.", "starters": ["I prefer… because…"] }
+ ],
+ "checklist": [
+  "I compared two things.",
+  "I wrote something good and something not so good about each.",
+  "I used **and**, **but**, **because** and **so**.",
+  "I said which one I prefer and why.",
+  "I used a comma before **so** in longer sentences."
+ ],
+ "improve": "Add one example to make a point clearer (for example: *There are lots of festivals, **for example** the festa in my village in August*)."
+}

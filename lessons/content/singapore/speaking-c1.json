@@ -1,0 +1,43 @@
+{
+ "place": "singapore", "level": "C1",
+ "genre": "Mini talk",
+ "title": "Plans That Changed",
+ "task": "Give a talk about **a plan that turned out very differently** from what was expected: in history, in your town or in your own life. Use **future-in-the-past** forms (*was going to, would, was to, was supposed to, was about to*) and end with what you learned.",
+ "seconds": [120, 150],
+ "model": {
+  "speaker": "Dan", "accent": "en-US", "gender": "male",
+  "title": "The Country Nobody Expected",
+  "parts": [
+   { "label": "Introduction", "text": "In August 1965, Singapore was a small island with no natural resources and, suddenly, no country to belong to. It had just separated from Malaysia.", "note": "Set the **scene** dramatically." },
+   { "label": "Expectations", "text": "Many observers believed it would not survive on its own. It was supposed to be too small and too poor, and its leaders admitted they were deeply worried about the future.", "note": "*would not survive*, *was supposed to be*: **past expectations**." },
+   { "label": "What happened", "text": "Few could have predicted that this island was to become one of the world's great trading and financial centres. Its port and airport were to become among the busiest in Asia.", "note": "*was to become*: **destiny seen from the past**." },
+   { "label": "The lesson", "text": "I was going to say that Singapore was simply lucky, but that's not the whole story. It shows that expectations are not destiny: careful planning can change what seems inevitable. Thank you.", "note": "A playful *I was going to say…* and a **wider lesson**." }
+  ]
+ },
+ "useful": ["In…, … was about to…", "Many people believed it would…", "It was supposed to…", "Few could have predicted that… was to become…", "I was going to…, but…", "Expectations are not destiny.", "It shows that…"],
+ "think": [
+  "Which plan or situation will you talk about? (History, your town, your life)",
+  "What was expected or planned at the time?",
+  "What actually happened? Why was it different?",
+  "What did you or others learn?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Set the scene" },
+  { "label": "Expectations", "hint": "would / was supposed to" },
+  { "label": "What happened", "hint": "was to become" },
+  { "label": "The lesson", "hint": "Expectations ≠ destiny" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used at least four different future-in-the-past forms.",
+  "I contrasted expectations with what really happened.",
+  "I ended with a clear, wider lesson.",
+  "I varied my intonation and paused for effect."
+ ],
+ "discuss": [
+  "Can a country or a person be 'too small' to succeed?",
+  "Is it better to make detailed plans or to stay flexible?",
+  "Think of a prediction about the future that turned out to be wrong. Why was it wrong?",
+  "How much is success about planning, and how much about luck?"
+ ]
+}

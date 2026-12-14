@@ -40,7 +40,10 @@
     newyork: ["grammar", "writing", "speaking"],
     jamaica: ["grammar", "writing", "speaking"],
     novascotia: ["grammar", "writing", "speaking"],
-    seoul: ["grammar", "writing", "speaking"]
+    seoul: ["grammar", "writing", "speaking"],
+    singapore: ["grammar", "writing", "speaking"],
+    malta: ["grammar", "writing", "speaking"],
+    gibraltar: ["grammar", "writing", "speaking"]
   };
   const ACT_KEY = "cove-activities";
   Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };

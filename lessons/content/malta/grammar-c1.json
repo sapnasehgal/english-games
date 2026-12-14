@@ -1,0 +1,31 @@
+{
+ "place": "malta", "level": "C1",
+ "title": "If Only the Walls Could Talk",
+ "topic": "wish, if only, and inverted conditionals",
+ "explain": [
+  "**wish / if only + past simple** = a wish about the **present**: *I **wish** I **lived** by the sea.* **+ past perfect** = a regret about the **past**: ***If only** we **had visited** the temples before they were covered.*",
+  "**wish + would** = annoyance or a wish for someone else to change: *I **wish** the builders **would** stop making so much noise.* (Not about yourself: ~~I wish I would~~.)",
+  "**Inverted conditionals** (formal): drop *if* and invert. **Should** + subject + verb (1st): ***Should** you **need** help, please call.* **Were** + subject + to-infinitive / noun (2nd): ***Were** the city **to** ban cars, the streets would be quieter.* **Had** + subject + past participle (3rd): ***Had** the walls **not been** restored, they would have collapsed.*",
+  "Negative inversions use **not** after the subject: ***Had** they **not** acted, … / **Were** it **not for** the tourists, …* (never ~~Hadn't they~~)."
+ ],
+ "examples": [
+  { "en": "Many residents **wish** more of the old harbour **had been protected**.", "note": "regret about the past" },
+  { "en": "**If only** visitors **would** stay on the paths around the temples!", "note": "annoyance: if only + would" },
+  { "en": "**Were it not for** tourism, Malta's economy would look very different.", "note": "inverted 2nd conditional" },
+  { "en": "**Had** the temples **not been** covered with protective shelters, they might have been damaged further by the weather.", "note": "inverted 3rd conditional" }
+ ],
+ "es": "*Ojalá **viviera** junto al mar* → *I wish I **lived** by the sea.* *Ojalá **hubiéramos ido*** → *If only we **had gone**.* La inversión (*Had I known…*) es formal: *De haberlo sabido…*",
+ "ca": "*Tant de bo **visqués** a prop del mar* → *I wish I **lived** by the sea.* *Tant de bo **haguéssim anat*** → *If only we **had gone**.* La inversió (*Had I known…*) és formal: *Si ho hagués sabut…*",
+ "questions": [
+  { "type": "mcq", "q": "I wish I ___ more time to explore Gozo, but we leave tomorrow.", "options": ["had", "have", "would have"], "explain": "Wish about the present → **past simple**: *had*." },
+  { "type": "mcq", "q": "___ you require any assistance, please contact reception.", "options": ["Should", "Would", "Had"], "explain": "Formal 1st conditional → **Should** + subject + verb." },
+  { "type": "mcq", "q": "If only my neighbours ___ turn the music down!", "options": ["would", "will", "had"], "explain": "Annoyance at others' behaviour → **would**." },
+  { "type": "gap", "q": "I wish I ___ (bring) my camera yesterday. The sunset was amazing.", "answer": "had brought", "accept": ["'d brought"], "explain": "Regret about the past → **had brought**." },
+  { "type": "gap", "q": "___ the government to invest in public transport, traffic would improve. (Inversion)", "answer": "Were", "explain": "Formal 2nd conditional → **Were** + subject + to-infinitive." },
+  { "type": "gap", "q": "___ we known about the strike, we would have taken a taxi. (Inversion)", "answer": "Had", "explain": "Formal 3rd conditional → **Had** + subject + past participle." },
+  { "type": "fix", "q": "Hadn't they restored the church, it would have collapsed.", "answer": "Had they not restored the church, it would have collapsed.", "explain": "Negative inversion: **Had they not**…" },
+  { "type": "fix", "q": "I wish I would be taller.", "answer": "I wish I were taller.", "accept": ["I wish I was taller."], "explain": "Not *would* about yourself: **wish + past simple** (*were/was*)." },
+  { "type": "order", "words": ["If", "only", "I", "had", "listened", "to", "your", "advice"], "answer": "If only I had listened to your advice", "accept": ["If only I had listened to your advice."], "explain": "If only + past perfect = past regret." },
+  { "type": "order", "words": ["Were", "it", "not", "for", "the", "sea,", "the", "island", "would", "be", "very", "different"], "answer": "Were it not for the sea, the island would be very different", "accept": ["Were it not for the sea, the island would be very different.", "Were it not for the sea the island would be very different"], "explain": "**Were it not for** + noun = if it weren't for." }
+ ]
+}

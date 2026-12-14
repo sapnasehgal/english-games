@@ -1,0 +1,31 @@
+{
+ "place": "singapore", "level": "A2",
+ "title": "Plans and Promises in Singapore",
+ "topic": "going to and will",
+ "explain": [
+  "Use **going to** + verb for **plans** you have already made: *I'm **going to** visit Gardens by the Bay tomorrow.*",
+  "Use **going to** when you can **see** that something will happen: *Look at those clouds! It's **going to** rain.*",
+  "Use **will** for **quick decisions** you make now, **offers** and **promises**: *I'm hungry. I think I'**ll** have some chicken rice. I'**ll** help you!*",
+  "Use **will** for **predictions** (what you think): *I think you'**ll** love Singapore.* Negative: **won't** (= will not)."
+ ],
+ "examples": [
+  { "en": "We're **going to** eat at a hawker centre tonight. We booked the tour last week.", "note": "a plan we made before" },
+  { "en": "This bag is heavy. – Don't worry, I'**ll** carry it.", "note": "an offer, decided now" },
+  { "en": "The sky is very dark. It's **going to** rain.", "note": "we can see it now" },
+  { "en": "I think Singapore **will** be very hot in July.", "note": "a prediction: what I think" }
+ ],
+ "es": "**going to** = *voy a* (plan ya decidido). **will** = decisión en el momento, promesa u ofrecimiento: *I'll help you* = *Te ayudo / Te ayudaré*.",
+ "ca": "**going to** = *aniré a / tinc pensat* (pla ja decidit). **will** = decisió del moment, promesa o oferta: *I'll help you* = *T'ajudo / T'ajudaré*.",
+ "questions": [
+  { "type": "mcq", "q": "I've bought the tickets. We ___ see the light show tonight.", "options": ["are going to", "will", "go to"], "explain": "A plan already made (tickets bought) → **going to**." },
+  { "type": "mcq", "q": "The phone is ringing. – OK, I ___ answer it.", "options": ["'ll", "'m going to", "going to"], "explain": "A quick decision now → **will ('ll)**." },
+  { "type": "mcq", "q": "Look at that boy on the wall! He ___ fall!", "options": ["is going to", "will", "falls"], "explain": "We can **see** it is about to happen → **going to**." },
+  { "type": "gap", "q": "I promise I ___ (not) be late tomorrow.", "answer": "won't", "accept": ["will not"], "explain": "A promise, negative → **won't**." },
+  { "type": "gap", "q": "My sister ___ (study) in Singapore next year. She has a place at a university.", "answer": "is going to study", "accept": ["'s going to study"], "explain": "A plan already decided → **is going to study**." },
+  { "type": "gap", "q": "I think you ___ (like) the food here. It's delicious!", "answer": "will like", "accept": ["'ll like"], "explain": "A prediction (I think…) → **will like**." },
+  { "type": "fix", "q": "I will to visit the zoo tomorrow.", "answer": "I will visit the zoo tomorrow.", "accept": ["I'm going to visit the zoo tomorrow.", "I am going to visit the zoo tomorrow."], "explain": "No **to** after will: *will visit*." },
+  { "type": "fix", "q": "We going to take the MRT.", "answer": "We're going to take the MRT.", "accept": ["We are going to take the MRT."], "explain": "Don't forget **be**: *We **are** going to…*" },
+  { "type": "order", "words": ["I'll", "carry", "your", "bag", "for", "you"], "answer": "I'll carry your bag for you", "accept": ["I'll carry your bag for you."], "explain": "An offer: I'll + verb." },
+  { "type": "order", "words": ["Are", "you", "going", "to", "visit", "Sentosa"], "answer": "Are you going to visit Sentosa", "accept": ["Are you going to visit Sentosa?"], "explain": "Question: **Are** + subject + going to + verb." }
+ ]
+}

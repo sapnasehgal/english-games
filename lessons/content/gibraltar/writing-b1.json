@@ -1,0 +1,39 @@
+{
+ "place": "gibraltar", "level": "B1",
+ "genre": "Balanced argument",
+ "title": "Should Tourists Pay?",
+ "task": "Write a **balanced argument**: **Should tourists pay a fee to visit popular natural places** (parks, beaches, mountains, nature reserves)? First **ask two or three people** (family, friends, classmates) what they think, then **report what they said** in your text. Give both sides and your own opinion.",
+ "words": [120, 160],
+ "model": {
+  "title": "Paying for Nature",
+  "parts": [
+   { "label": "Introduction", "text": "In Gibraltar, visitors pay a fee to enter the Upper Rock Nature Reserve, where the famous monkeys live. Is this fair? I asked some people what they thought.", "note": "Introduce the **question** and your **'research'**." },
+   { "label": "For", "text": "My uncle, who works in a hotel, said that the money was important because it helped to protect the reserve. A park ranger told me that without fees there would be more litter and damage.", "note": "Arguments **for**, reported: *said that… told me that…*" },
+   { "label": "Against", "text": "However, my friend Sofía said nature should be free for everyone. She told me that some families couldn't afford to visit popular places, and she thought that was unfair.", "note": "Arguments **against**, reported (tenses move back)." },
+   { "label": "My opinion", "text": "In my opinion, a small fee is a good idea, but local people and students should pay less. That way, nature is protected and everyone can still enjoy it.", "note": "Your **own balanced opinion**." }
+  ]
+ },
+ "useful": ["I asked some people what they thought.", "My… said (that)…", "… told me (that)…", "… thought (that)…", "However, …", "On the other hand, …", "In my opinion, …", "That way, …"],
+ "think": [
+  "Which natural place near you is popular with tourists?",
+  "Do visitors pay? Should they?",
+  "Ask two or three people. What did they say?",
+  "What are the arguments for and against?",
+  "What's your opinion?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The place + the question.", "starters": ["In…, visitors…", "I asked some people what they thought."] },
+  { "label": "For", "hint": "Report arguments for.", "starters": ["My… said that…", "… told me that…"] },
+  { "label": "Against", "hint": "Report arguments against.", "starters": ["However, … said…", "She / He told me that…"] },
+  { "label": "My opinion", "hint": "Balanced view.", "starters": ["In my opinion, …", "That way, …"] }
+ ],
+ "checklist": [
+  "I reported at least three things people said.",
+  "I moved the tenses back (*is → was, can → could, will → would*).",
+  "I used **told + person** and **said** (without a person) correctly.",
+  "I gave arguments for and against.",
+  "My opinion is clear and balanced.",
+  "I checked capitals and punctuation."
+ ],
+ "improve": "Use a more precise verb than *said* once (for example: *explained, complained, agreed*)."
+}

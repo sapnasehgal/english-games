@@ -1,0 +1,31 @@
+{
+ "place": "gibraltar", "level": "B1",
+ "title": "What Did the Guide Say?",
+ "topic": "reported statements",
+ "explain": [
+  "To report what someone said, we often **move the tense back** one step: present simple → **past simple**; present continuous → **past continuous**; past simple / present perfect → **past perfect**; will → **would**; can → **could**.",
+  "*\"The monkeys **are** wild,\" the guide said.* → *The guide said (that) the monkeys **were** wild.*",
+  "Change **pronouns** and **time/place words**: *today → that day, tomorrow → the next day, yesterday → the day before, here → there, this → that.*",
+  "**say** + (that): *She said (that)…* **tell** + person: *She **told me** (that)…* (not ~~She said me~~). If something is still true, you don't have to change the tense: *He said Gibraltar **is** tiny.*"
+ ],
+ "examples": [
+  { "en": "\"I **live** near the airport.\" → She said she **lived** near the airport.", "note": "present → past" },
+  { "en": "\"We **visited** the caves yesterday.\" → They said they **had visited** the caves **the day before**.", "note": "past → past perfect; yesterday → the day before" },
+  { "en": "\"I'**ll** meet you here **tomorrow**.\" → He said he **would** meet me **there the next day**.", "note": "will → would; here → there" },
+  { "en": "\"You **can** see Africa from the top.\" → The guide **told us** we **could** see Africa from the top.", "note": "can → could; tell + person" }
+ ],
+ "es": "Como en español: *\"Vivo en Gibraltar\"* → *Dijo que **vivía** en Gibraltar.* Ojo: **say** sin persona, **tell** + persona: *He **told me**…*",
+ "ca": "Com en català: *\"Visc a Gibraltar\"* → *Va dir que **vivia** a Gibraltar.* Compte: **say** sense persona, **tell** + persona: *He **told me**…*",
+ "questions": [
+  { "type": "mcq", "q": "\"I'm tired.\" → She said she ___ tired.", "options": ["was", "is being", "has been"], "explain": "Present simple → **past simple**: *was*." },
+  { "type": "mcq", "q": "He ___ me that the tour was cancelled.", "options": ["told", "said", "spoke"], "explain": "**tell** + person: *told me*." },
+  { "type": "mcq", "q": "\"We'll call you.\" → They said they ___ call me.", "options": ["would", "will", "can"], "explain": "will → **would**." },
+  { "type": "gap", "q": "\"I can swim.\" → He said he ___ swim.", "answer": "could", "explain": "can → **could**." },
+  { "type": "gap", "q": "\"We saw a monkey.\" → They said they ___ a monkey. (past perfect)", "answer": "had seen", "accept": ["'d seen"], "explain": "Past simple → **past perfect**: *had seen*." },
+  { "type": "gap", "q": "\"I'm leaving tomorrow.\" → She said she was leaving the ___ day.", "answer": "next", "explain": "tomorrow → **the next day**." },
+  { "type": "fix", "q": "She said me that she was hungry.", "answer": "She told me that she was hungry.", "accept": ["She said that she was hungry.", "She told me she was hungry."], "explain": "**tell** + person, or **say** without a person." },
+  { "type": "fix", "q": "He said that he will come today.", "answer": "He said that he would come that day.", "accept": ["He said he would come that day."], "explain": "will → **would**; today → **that day**." },
+  { "type": "order", "words": ["The", "guide", "said", "the", "tunnels", "were", "very", "old"], "answer": "The guide said the tunnels were very old", "accept": ["The guide said the tunnels were very old."], "explain": "said + (that) + backshifted verb." },
+  { "type": "order", "words": ["She", "told", "us", "she", "had", "lost", "her", "ticket"], "answer": "She told us she had lost her ticket", "accept": ["She told us she had lost her ticket."], "explain": "told + person + past perfect." }
+ ]
+}

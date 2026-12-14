@@ -1,0 +1,31 @@
+{
+ "place": "singapore", "level": "B1",
+ "title": "A Busy Week in Singapore",
+ "topic": "present continuous for arrangements (and present simple for timetables)",
+ "explain": [
+  "Use the **present continuous** for **arrangements**: fixed plans with a time, a place or other people: *I'**m meeting** Mei at the hawker centre at seven.*",
+  "**going to** is also possible for plans, but the present continuous sounds more **fixed** (it's in the diary!).",
+  "Use the **present simple** for **timetables** and schedules: *The train **leaves** at 8.15. The museum **opens** at ten.*",
+  "Don't use **will** for arrangements you've already made: ~~I will meet her tomorrow~~ → *I'**m meeting** her tomorrow.*"
+ ],
+ "examples": [
+  { "en": "We'**re flying** to Singapore on Friday. I've got the tickets!", "note": "an arrangement: tickets booked" },
+  { "en": "What **are** you **doing** this weekend?", "note": "asking about someone's arrangements" },
+  { "en": "Our flight **lands** at 6 a.m. on Saturday.", "note": "a timetable → present simple" },
+  { "en": "The night safari **starts** at 7.15 p.m., so we'**re having** dinner early.", "note": "timetable + arrangement" }
+ ],
+ "es": "En inglés, para planes fijos se usa el presente continuo, igual que en español: *Este sábado **ceno** con Mei* → *I'**m having** dinner with Mei on Saturday.* Para horarios: presente simple (*The train **leaves** at 8*).",
+ "ca": "Per a plans fixos, l'anglès fa servir el present continu: *Dissabte **sopo** amb la Mei* → *I'**m having** dinner with Mei on Saturday.* Per a horaris: present simple (*The train **leaves** at 8*).",
+ "questions": [
+  { "type": "mcq", "q": "I can't come on Saturday. I ___ my grandparents.", "options": ["'m visiting", "visit", "will visit"], "explain": "A fixed arrangement → present continuous: **'m visiting**." },
+  { "type": "mcq", "q": "Hurry up! The film ___ at 8.30.", "options": ["starts", "is starting", "will be start"], "explain": "A timetable → present simple: **starts**." },
+  { "type": "mcq", "q": "What ___ tomorrow evening?", "options": ["are you doing", "do you do", "you are doing"], "explain": "Asking about arrangements: **are you doing**." },
+  { "type": "gap", "q": "We ___ (have) a party on Friday. Can you come?", "answer": "are having", "accept": ["'re having"], "explain": "An arrangement → **are having**." },
+  { "type": "gap", "q": "The last MRT train ___ (leave) at about midnight.", "answer": "leaves", "explain": "A timetable → present simple: **leaves**." },
+  { "type": "gap", "q": "My cousin ___ (not / come) to the concert. She's ill.", "answer": "isn't coming", "accept": ["is not coming", "'s not coming"], "explain": "A cancelled arrangement → **isn't coming**." },
+  { "type": "fix", "q": "I will meet my friends at the mall tomorrow, we arranged it yesterday.", "answer": "I'm meeting my friends at the mall tomorrow, we arranged it yesterday.", "accept": ["I am meeting my friends at the mall tomorrow, we arranged it yesterday.", "I'm meeting my friends at the mall tomorrow. We arranged it yesterday."], "explain": "Already arranged → present continuous: **I'm meeting**." },
+  { "type": "fix", "q": "The museum is opening at ten every day.", "answer": "The museum opens at ten every day.", "explain": "A regular timetable → present simple: **opens**." },
+  { "type": "order", "words": ["We're", "flying", "to", "Singapore", "next", "Monday"], "answer": "We're flying to Singapore next Monday", "accept": ["We're flying to Singapore next Monday."], "explain": "Arrangement: subject + present continuous + time." },
+  { "type": "order", "words": ["What", "time", "does", "the", "tour", "start"], "answer": "What time does the tour start", "accept": ["What time does the tour start?"], "explain": "Timetable question: present simple." }
+ ]
+}

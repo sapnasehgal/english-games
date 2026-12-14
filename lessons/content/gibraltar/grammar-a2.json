@@ -1,0 +1,31 @@
+{
+ "place": "gibraltar", "level": "A2",
+ "title": "Postcards from the Rock",
+ "topic": "capital letters, punctuation and spelling",
+ "explain": [
+  "Use a **capital letter** for: the first word of a sentence, **I**, names of people and places (*Gibraltar, Spain*), **days and months** (*Monday, June*), **languages and nationalities** (*English, Spanish, British*).",
+  "End a sentence with a **full stop** (.), a **question mark** (?) or an **exclamation mark** (!). Use **commas** in lists: *monkeys, caves and tunnels* (no comma needed before *and* in British English).",
+  "Use an **apostrophe** for short forms (*it's = it is, don't = do not*) and for possession (*Gibraltar's caves = the caves of Gibraltar*). **its** (no apostrophe) = belonging to it: *The Rock is famous for **its** monkeys.*",
+  "Common spelling: **there** (place) / **their** (belonging to them) / **they're** (they are). **-y → -ies**: *city → cities*. Double the consonant: *stop → stopped, swim → swimming*."
+ ],
+ "examples": [
+  { "en": "On **S**aturday, **I** visited **G**ibraltar with my **S**panish friend.", "note": "capitals: day, I, place, nationality" },
+  { "en": "We saw monkeys, caves and old tunnels.", "note": "commas in a list" },
+  { "en": "**It's** a small place, but **its** history is very long.", "note": "it's = it is; its = belonging to it" },
+  { "en": "The tourists left **their** bags over **there** because **they're** going to the top.", "note": "their / there / they're" }
+ ],
+ "es": "En inglés, los **días**, **meses**, **idiomas** y **nacionalidades** van con mayúscula: *Monday, June, English, Spanish*. Y **I** (yo) siempre es mayúscula.",
+ "ca": "En anglès, els **dies**, **mesos**, **idiomes** i **nacionalitats** van amb majúscula: *Monday, June, English, Catalan*. I **I** (jo) sempre és majúscula.",
+ "questions": [
+  { "type": "mcq", "q": "Which sentence is correct?", "options": ["We visited Gibraltar in July.", "We visited gibraltar in july.", "we visited Gibraltar in July."], "explain": "Capitals for the first word, places and months." },
+  { "type": "mcq", "q": "The Rock is famous for ___ monkeys.", "options": ["its", "it's", "its'"], "explain": "Belonging to it → **its** (no apostrophe)." },
+  { "type": "mcq", "q": "The children forgot ___ hats.", "options": ["their", "there", "they're"], "explain": "Belonging to them → **their**." },
+  { "type": "gap", "q": "Many people in Gibraltar speak English and ___ . (the language of Spain)", "answer": "Spanish", "explain": "Languages need a capital: **Spanish**." },
+  { "type": "gap", "q": "We ___ (stop) at a café for lunch. (past)", "answer": "stopped", "explain": "Short vowel + one consonant → double it: **stopped**." },
+  { "type": "gap", "q": "London and Madrid are big ___ . (city, plural)", "answer": "cities", "explain": "consonant + y → **-ies**: *cities*." },
+  { "type": "fix", "q": "on monday i went to the top of the rock", "answer": "On Monday I went to the top of the Rock.", "accept": ["On Monday, I went to the top of the Rock.", "On Monday I went to the top of the rock."], "explain": "Capitals: *On, Monday, I, Rock* + a full stop." },
+  { "type": "fix", "q": "Do you like monkeys.", "answer": "Do you like monkeys?", "explain": "A question needs a **question mark**." },
+  { "type": "order", "words": ["We", "saw", "caves,", "tunnels", "and", "monkeys"], "answer": "We saw caves, tunnels and monkeys", "accept": ["We saw caves, tunnels and monkeys.", "We saw caves, tunnels, and monkeys."], "explain": "A list: comma, then **and** before the last item." },
+  { "type": "order", "words": ["It's", "a", "small", "but", "beautiful", "place"], "answer": "It's a small but beautiful place", "accept": ["It's a small but beautiful place."], "explain": "*It's* = it is." }
+ ]
+}

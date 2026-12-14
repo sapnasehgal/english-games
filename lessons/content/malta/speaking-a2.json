@@ -1,0 +1,41 @@
+{
+ "place": "malta", "level": "A2",
+ "genre": "Mini talk",
+ "title": "Two Places I Like",
+ "task": "Give a short talk about **two places you like** (two towns, two beaches, two parks, two shops…). Say what is good about each one and which you prefer. Use **and, but, because** and **so**.",
+ "seconds": [45, 60],
+ "model": {
+  "speaker": "Emma", "accent": "en-GB", "gender": "female",
+  "title": "Malta and Gozo",
+  "parts": [
+   { "label": "Introduction", "text": "Hello! I'm Emma, a guide in Valletta. Today I want to talk about my two favourite islands: Malta and Gozo.", "note": "Say **who you are** and the **two places**." },
+   { "label": "Comparing", "text": "Malta is busy and exciting, and there are lots of shops and restaurants. Gozo is smaller and greener, but it's very quiet, so it's perfect for walking.", "note": "**and, but, so**." },
+   { "label": "My choice", "text": "I prefer Gozo because I love nature and the beautiful cliffs. Thank you!", "note": "Your **choice** + **because**." }
+  ]
+ },
+ "useful": ["Today I want to talk about…", "… is busy / quiet / green…", "… and there are lots of…", "… but…", "…, so it's perfect for…", "I prefer… because…", "Thank you!"],
+ "think": [
+  "Which two places will you talk about?",
+  "What is good about each one?",
+  "Is there anything not so good?",
+  "Which do you prefer? Why?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Me + two places" },
+  { "label": "Comparing", "hint": "and / but / so" },
+  { "label": "My choice", "hint": "I prefer… because" }
+ ],
+ "checklist": [
+  "I spoke for at least 45 seconds.",
+  "I used **and**, **but**, **because** and **so**.",
+  "I said something about both places.",
+  "I said which place I prefer and why.",
+  "I looked up from my cards."
+ ],
+ "discuss": [
+  "Do you prefer busy places or quiet places? Why?",
+  "Would you like to live on a small island?",
+  "What's your favourite place in your town?",
+  "Which island in the world would you like to visit?"
+ ]
+}

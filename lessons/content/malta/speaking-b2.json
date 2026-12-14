@@ -1,0 +1,44 @@
+{
+ "place": "malta", "level": "B2",
+ "genre": "Mini talk",
+ "title": "A Turning Point",
+ "task": "Give a talk about **a turning point**: a moment in your life, or in history, that changed everything. Explain what happened, then imagine **what would have happened** if it had gone differently (**third conditional**) and how things **would be different now** (**mixed conditional**).",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Hannah", "accent": "en-GB", "gender": "female",
+  "title": "The Summer of 1565",
+  "parts": [
+   { "label": "Introduction", "text": "In the summer of 1565, a huge Ottoman fleet arrived off the coast of Malta. What happened over the next four months would shape the island for centuries.", "note": "Set the **scene**." },
+   { "label": "What happened", "text": "The Knights of St John and the Maltese defenders were heavily outnumbered, but they held on until help arrived from Sicily. This was the Great Siege.", "note": "Tell **what happened**, briefly." },
+   { "label": "What if?", "text": "If the defenders had lost, Malta would have become part of a different empire, and the city of Valletta would never have been built. The islands would probably look completely different today.", "note": "**3rd** and **mixed** conditionals." },
+   { "label": "Why it matters", "text": "It makes me think about my own life, too. If I hadn't taken a history class on a whim, I wouldn't be making podcasts like this one now! Thanks for listening.", "note": "A **personal** mixed conditional to finish." }
+  ]
+ },
+ "useful": ["In…, …", "What happened next would…", "If… had…, … would have…", "… would never have…", "… would probably look… today.", "If I hadn't…, I wouldn't be… now."],
+ "think": [
+  "Which turning point will you talk about? (Your life, your town, history)",
+  "What happened? Keep it short.",
+  "What would have happened if it had gone differently?",
+  "How would things be different now?",
+  "What does it make you think about?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Set the scene" },
+  { "label": "What happened", "hint": "Short story" },
+  { "label": "What if?", "hint": "If… had…, would have…" },
+  { "label": "Why it matters", "hint": "…wouldn't be… now" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used the **third conditional** at least twice.",
+  "I used at least one **mixed conditional** (past → present).",
+  "I explained why this turning point matters.",
+  "I spoke from my cards, not from a script."
+ ],
+ "discuss": [
+  "Which small decision in your life turned out to be important?",
+  "Which event in history do you think changed the world most?",
+  "Do you believe in luck or in choices?",
+  "If you could change one decision you made, would you? Why?"
+ ]
+}

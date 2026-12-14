@@ -1,0 +1,39 @@
+{
+ "place": "malta", "level": "B2",
+ "genre": "Compare two sides",
+ "title": "Was It the Right Choice?",
+ "task": "Write an **essay** about **a change that was made in your town or school** (a new building, a pedestrian street, a new rule, a closed shop…). Compare the **arguments for and against** it and say whether it was the right choice. Use **third conditionals** and **mixed conditionals** to imagine what would have happened, or what would be different now.",
+ "words": [180, 230],
+ "model": {
+  "title": "A New Gate for an Old City",
+  "parts": [
+   { "label": "Introduction", "text": "When Valletta's City Gate area was redesigned by the architect Renzo Piano, and a strikingly modern Parliament building was completed in 2015, the project divided opinion. Was it right to put contemporary architecture at the entrance to a historic city?", "note": "Introduce the **change** and the **question**." },
+   { "label": "For", "text": "Supporters argue that the old entrance was untidy and unwelcoming. If the area hadn't been redesigned, visitors would still arrive through a dull square, and the city wouldn't have gained a new open-air theatre.", "note": "**For** + 3rd and mixed conditionals." },
+   { "label": "Against", "text": "Critics, however, believe the modern stone buildings clash with the Baroque streets around them. They feel that if more people had been consulted, the design might have been more traditional, and many residents would feel more connected to it today.", "note": "**Against** + mixed conditional (*would feel… today*)." },
+   { "label": "My view", "text": "In my view, the project was the right choice. A city that only copies its past risks becoming a museum. If Valletta's builders in the 1560s had refused to try something new, there would be no Valletta at all.", "note": "Your **view** + a clever conditional about history." }
+  ]
+ },
+ "useful": ["… divided opinion.", "Supporters argue that…", "If… hadn't…, … would still…", "Critics, however, believe…", "If more people had been consulted, …", "… would feel… today.", "In my view, …"],
+ "think": [
+  "Which change in your town or school will you write about?",
+  "Why was it made? Who supported it?",
+  "What would be different now if it hadn't happened?",
+  "Why did some people disagree? What would have happened if they had been listened to?",
+  "Was it the right choice, in your opinion?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The change + the question.", "starters": ["When…, …", "Was it the right decision?"] },
+  { "label": "For", "hint": "Arguments for + conditionals.", "starters": ["Supporters argue that…", "If… hadn't…, …would…"] },
+  { "label": "Against", "hint": "Arguments against + conditionals.", "starters": ["Critics, however, …", "If…had…, … would… today."] },
+  { "label": "My view", "hint": "Your opinion + reason.", "starters": ["In my view, …", "Overall, …"] }
+ ],
+ "checklist": [
+  "I compared arguments for and against fairly.",
+  "I used at least two **third conditionals**.",
+  "I used at least one **mixed conditional** (past → present).",
+  "I didn't use **would** in the *if* part.",
+  "My view is clear and supported by a reason.",
+  "I used contrast linkers (*however, whereas, on the other hand*)."
+ ],
+ "improve": "Make one argument more precise by saying **who** holds it (for example: *Some local shop owners claim that…*)."
+}

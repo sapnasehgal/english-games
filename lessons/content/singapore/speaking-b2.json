@@ -1,0 +1,43 @@
+{
+ "place": "singapore", "level": "B2",
+ "genre": "Mini talk",
+ "title": "Me in Ten Years",
+ "task": "Give a talk about **your life in ten years' time**. What **will you be doing** day to day (future continuous)? What **will you have achieved** by then (future perfect)? Mention one thing that might be difficult.",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "Ten Years from Now",
+  "parts": [
+   { "label": "Introduction", "text": "I recently recorded an episode in Singapore, a city that's always planning for the future. It made me think: where will I be in ten years?", "note": "A **personal hook**." },
+   { "label": "Daily life", "text": "Ten years from now, I'll probably be living somewhere warm, maybe in Asia. I'll be working for myself, and I'll be travelling for about half of the year.", "note": "**Future continuous** for daily life then." },
+   { "label": "Achievements", "text": "By then, I hope I'll have visited fifty countries, and I'll have finally learned to speak another language well.", "note": "**Future perfect** for achievements." },
+   { "label": "Challenges", "text": "The hardest part will be staying close to my family while I'm away so much. But I think it'll be worth it. Thanks for listening!", "note": "A **challenge** and a positive ending." }
+  ]
+ },
+ "useful": ["It made me think…", "Ten years from now, I'll be…-ing…", "I'll probably be…", "By then, I'll have…", "I hope I'll have…", "The hardest part will be…", "I think it'll be worth it."],
+ "think": [
+  "Where will you be living in ten years? What will you be doing every day?",
+  "What will you have achieved by then? (Studies, travel, skills, family…)",
+  "What might be difficult?",
+  "How do you feel about the future: excited, nervous, both?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Hook: where will I be?" },
+  { "label": "Daily life", "hint": "I'll be …-ing" },
+  { "label": "Achievements", "hint": "By then, I'll have…" },
+  { "label": "Challenges", "hint": "The hardest part…" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used the **future continuous** at least twice.",
+  "I used the **future perfect** at least twice.",
+  "I mentioned a challenge.",
+  "I spoke from my cards, not from a script."
+ ],
+ "discuss": [
+  "Is it useful to plan your life ten years ahead? Why or why not?",
+  "What jobs do you think won't exist in ten years?",
+  "How will cities have changed by 2040?",
+  "What advice would you give to yourself ten years ago?"
+ ]
+}

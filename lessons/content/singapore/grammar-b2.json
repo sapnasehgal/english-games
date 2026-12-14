@@ -1,0 +1,146 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "title": "Singapore in 2030",
+ "topic": "future continuous and future perfect",
+ "explain": [
+  "**Future continuous** (*will be + -ing*): an action **in progress** at a future time: *This time next week, I'**ll be exploring** Gardens by the Bay.*",
+  "It's also a polite way to ask about plans: *Will you **be using** the car tonight?*",
+  "**Future perfect** (*will have + past participle*): an action **completed before** a future time: *By 2030, the city **will have planted** thousands more trees.*",
+  "Common time phrases: **this time tomorrow / next year** (future continuous); **by + time**, **by the time…**, **by then** (future perfect). After **by the time**, use the present simple: *By the time you **arrive**, we'll have eaten.*"
+ ],
+ "examples": [
+  {
+   "en": "Don't call me at nine. I'**ll be having** dinner at the hawker centre.",
+   "note": "in progress at nine"
+  },
+  {
+   "en": "Singapore wants to grow much more of its own food, so by 2030 many new urban farms **will have opened**.",
+   "note": "completed before 2030"
+  },
+  {
+   "en": "By the time the plane lands, we'**ll have been** in the air for thirteen hours.",
+   "note": "duration up to a future point"
+  },
+  {
+   "en": "Will you **be going** past the supermarket? Could you buy some milk?",
+   "note": "polite question about plans"
+  }
+ ],
+ "es": "**will be + -ing** = *estaré + gerundio* (*estaré cenando*). **will have + participio** = *habré + participio* (*habré terminado*).",
+ "ca": "**will be + -ing** = *estaré + gerundi* (*estaré sopant*). **will have + participi** = *hauré + participi* (*hauré acabat*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "This time tomorrow, we ___ over the Indian Ocean.",
+   "options": [
+    "will be flying",
+    "will have flown",
+    "fly"
+   ],
+   "explain": "In progress at a future moment → **will be flying**."
+  },
+  {
+   "type": "mcq",
+   "q": "By the end of the month, I ___ all my exams.",
+   "options": [
+    "will have finished",
+    "will be finishing",
+    "finish"
+   ],
+   "explain": "Completed before a future time (by…) → **will have finished**."
+  },
+  {
+   "type": "mcq",
+   "q": "By the time you ___, the show will have started.",
+   "options": [
+    "arrive",
+    "will arrive",
+    "will have arrived"
+   ],
+   "explain": "After **by the time**, use the present simple: **arrive**."
+  },
+  {
+   "type": "gap",
+   "q": "Don't phone at eight. I ___ (watch) the football.",
+   "answer": "will be watching",
+   "accept": [
+    "'ll be watching"
+   ],
+   "explain": "In progress at eight → **will be watching**."
+  },
+  {
+   "type": "gap",
+   "q": "By 2030, the new MRT line ___ (open).",
+   "answer": "will have opened",
+   "accept": [
+    "'ll have opened"
+   ],
+   "explain": "Completed by 2030 → **will have opened**."
+  },
+  {
+   "type": "gap",
+   "q": "Next June, my parents ___ (be) married for twenty-five years.",
+   "answer": "will have been",
+   "accept": [
+    "'ll have been"
+   ],
+   "explain": "Duration up to a future point → **will have been**."
+  },
+  {
+   "type": "fix",
+   "q": "By next year I will be saved enough money for the trip.",
+   "answer": "By next year I will have saved enough money for the trip.",
+   "accept": [
+    "By next year, I will have saved enough money for the trip.",
+    "By next year I'll have saved enough money for the trip."
+   ],
+   "explain": "Completed by a time → **will have saved**."
+  },
+  {
+   "type": "fix",
+   "q": "This time next week I will lie on the beach in Sentosa.",
+   "answer": "This time next week I will be lying on the beach in Sentosa.",
+   "accept": [
+    "This time next week, I will be lying on the beach in Sentosa.",
+    "This time next week I'll be lying on the beach in Sentosa."
+   ],
+   "explain": "In progress then → **will be lying**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Will",
+    "you",
+    "be",
+    "using",
+    "your",
+    "laptop",
+    "later"
+   ],
+   "answer": "Will you be using your laptop later",
+   "accept": [
+    "Will you be using your laptop later?"
+   ],
+   "explain": "Polite question → future continuous."
+  },
+  {
+   "type": "order",
+   "words": [
+    "By",
+    "then",
+    "we",
+    "will",
+    "have",
+    "moved",
+    "house"
+   ],
+   "answer": "By then we will have moved house",
+   "accept": [
+    "By then, we will have moved house.",
+    "By then we will have moved house."
+   ],
+   "explain": "By + time + future perfect."
+  }
+ ]
+}

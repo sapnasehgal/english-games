@@ -1,0 +1,31 @@
+{
+ "place": "malta", "level": "A2",
+ "title": "Sun, Sea and Linking Words",
+ "topic": "and, but, because, so",
+ "explain": [
+  "**and** adds information: *Malta is small **and** sunny.*",
+  "**but** shows a contrast (a different idea): *Gozo is quiet, **but** Valletta is busy.*",
+  "**because** gives a **reason** (why?): *I love Malta **because** the sea is beautiful.*",
+  "**so** gives a **result** (what happened?): *It was very hot, **so** we went swimming.* Put a comma before **so** and **but** in longer sentences."
+ ],
+ "examples": [
+  { "en": "Malta has three main islands: Malta, Gozo **and** Comino.", "note": "and: adding" },
+  { "en": "The water is cold in winter, **but** it's warm in August.", "note": "but: contrast" },
+  { "en": "Many people in Malta speak English **because** it's an official language.", "note": "because: reason" },
+  { "en": "The ferry was late, **so** we had a coffee in the café.", "note": "so: result" }
+ ],
+ "es": "**and** = *y*, **but** = *pero*, **because** = *porque*, **so** = *así que / por eso*.",
+ "ca": "**and** = *i*, **but** = *però*, **because** = *perquè*, **so** = *així que / per això*.",
+ "questions": [
+  { "type": "mcq", "q": "I like swimming ___ I don't like cold water.", "options": ["but", "so", "because"], "explain": "Two different ideas → **but**." },
+  { "type": "mcq", "q": "We took the ferry to Gozo ___ we wanted to see the beaches.", "options": ["because", "so", "but"], "explain": "A reason (why?) → **because**." },
+  { "type": "mcq", "q": "It was raining, ___ we visited a museum.", "options": ["so", "because", "and"], "explain": "A result → **so**." },
+  { "type": "gap", "q": "Valletta is small ___ beautiful. (adding)", "answer": "and", "explain": "Adding information → **and**." },
+  { "type": "gap", "q": "I was tired, ___ I went to bed early. (result)", "answer": "so", "explain": "A result → **so**." },
+  { "type": "gap", "q": "The bus was full, ___ we walked. (result)", "answer": "so", "explain": "A result → **so**." },
+  { "type": "fix", "q": "I'm happy so it's my birthday.", "answer": "I'm happy because it's my birthday.", "explain": "A reason → **because**." },
+  { "type": "fix", "q": "My brother likes pizza because I like pasta.", "answer": "My brother likes pizza but I like pasta.", "accept": ["My brother likes pizza, but I like pasta."], "explain": "Two different ideas → **but**." },
+  { "type": "order", "words": ["We", "went", "to", "the", "beach", "because", "it", "was", "sunny"], "answer": "We went to the beach because it was sunny", "accept": ["We went to the beach because it was sunny."], "explain": "Result + because + reason." },
+  { "type": "order", "words": ["The", "shop", "was", "closed,", "so", "we", "went", "home"], "answer": "The shop was closed, so we went home", "accept": ["The shop was closed, so we went home.", "The shop was closed so we went home"], "explain": "Situation + , so + result." }
+ ]
+}

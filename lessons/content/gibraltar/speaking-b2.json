@@ -1,0 +1,43 @@
+{
+ "place": "gibraltar", "level": "B2",
+ "genre": "Mini talk",
+ "title": "What People Told Me",
+ "task": "Do a **mini survey**: ask **three to five people** (family, friends, classmates) the same question about a topic you choose (holidays, phones, sport, food, the future…). Then give a talk **reporting the questions you asked and what people answered**, using **reported questions** and **reporting verbs** (*admit, insist, suggest, warn, complain…*).",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "Would You Live on a Rock?",
+  "parts": [
+   { "label": "Introduction", "text": "While I was making a show about Gibraltar, I asked five friends back home whether they could live in a place that's smaller than seven square kilometers.", "note": "Your **survey question**, reported with *whether*." },
+   { "label": "Answers 1", "text": "My friend Kayla insisted that she'd love it, because she could walk everywhere. Marcus admitted that he'd probably get bored after a week, and he asked me if there was a decent basketball court.", "note": "*insisted, admitted, asked me if…*" },
+   { "label": "Answers 2", "text": "When I asked my roommate why she looked so worried, she complained that she'd miss road trips. And my mom warned me not to feed the monkeys if I ever went!", "note": "Reported **wh- question** + *complained, warned… not to*." },
+   { "label": "Conclusion", "text": "So, three out of five said yes. It seems that the people who love walking and the sea would be happy there. Thanks for listening!", "note": "**Sum up** the results." }
+  ]
+ },
+ "useful": ["I asked… whether / if…", "When I asked… why…, she…", "… insisted that…", "… admitted that…", "… suggested… -ing", "… warned me not to…", "… out of… said…", "It seems that…"],
+ "think": [
+  "What question will you ask? Ask three to five people BEFORE you speak.",
+  "What did each person answer? Which reporting verb fits each answer?",
+  "Did anyone ask you a question back?",
+  "What are the overall results?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "I asked… whether…" },
+  { "label": "Answers 1", "hint": "insisted / admitted" },
+  { "label": "Answers 2", "hint": "complained / warned" },
+  { "label": "Conclusion", "hint": "… out of… said…" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I reported questions with statement word order (*whether they could…*).",
+  "I used at least four different reporting verbs.",
+  "I summed up the results at the end.",
+  "I spoke from my cards, not from a script."
+ ],
+ "discuss": [
+  "Are surveys a good way to find out what people really think?",
+  "Which question would you most like to ask everyone in your class?",
+  "Do people always tell the truth in surveys? Why not?",
+  "Could you live in a very small place? Why or why not?"
+ ]
+}

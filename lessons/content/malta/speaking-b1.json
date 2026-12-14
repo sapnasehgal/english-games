@@ -1,0 +1,43 @@
+{
+ "place": "malta", "level": "B1",
+ "genre": "Mini talk",
+ "title": "If I Could Live Anywhere",
+ "task": "Give a talk: **If you could live anywhere in the world, where would you live?** Explain why, describe your imaginary life there (**second conditional**), and say what you'll do if you get the chance one day (**first conditional**).",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Daniel", "accent": "en-GB", "gender": "male",
+  "title": "My Dream: A House by the Harbour",
+  "parts": [
+   { "label": "Introduction", "text": "If I could live anywhere in the world, I would stay right here in Malta, but I'd move to a little house by the Grand Harbour.", "note": "Answer the question with a **2nd conditional**." },
+   { "label": "My imaginary life", "text": "If I lived by the harbour, I'd wake up and watch the boats every morning. I would swim before work, and in the evenings I'd sit on the walls and watch the sunset.", "note": "Describe your **imaginary life**: *If I lived…, I'd…*" },
+   { "label": "Why", "text": "I'd choose it because the harbour is full of history, and it never feels the same two days in a row.", "note": "Give **reasons**." },
+   { "label": "Real plans", "text": "These houses are very expensive, but if I save enough money, I'll rent one for a summer. And if I do, you're all invited! Thanks for listening.", "note": "A **real** possibility: **1st conditional**." }
+  ]
+ },
+ "useful": ["If I could live anywhere, I would…", "If I lived there, I'd…", "Every morning, I would…", "I'd choose it because…", "If I save enough money, I'll…", "If I do, …"],
+ "think": [
+  "If you could live anywhere, where would you live? (A city, a country, a beach, the mountains…)",
+  "What would a normal day there be like?",
+  "Why would you choose that place?",
+  "What will you do if you get the chance one day?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Where I would live" },
+  { "label": "My imaginary life", "hint": "If I lived…, I'd…" },
+  { "label": "Why", "hint": "Reasons" },
+  { "label": "Real plans", "hint": "If I…, I'll…" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used the **second conditional** at least three times.",
+  "I used the **first conditional** for a real plan.",
+  "I didn't use **would** in the *if* part.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "If you could live in any period of history, which would you choose?",
+  "Would you rather live by the sea or in the mountains?",
+  "If you moved abroad, what would you miss most?",
+  "If you could change one thing about your town, what would it be?"
+ ]
+}

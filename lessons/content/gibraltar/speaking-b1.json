@@ -1,0 +1,43 @@
+{
+ "place": "gibraltar", "level": "B1",
+ "genre": "Mini talk",
+ "title": "The Best Advice I Ever Got",
+ "task": "Give a talk about **the best advice someone gave you** (a family member, a teacher, a coach, a friend). **Report what they said** (*She told me that…, He said I should…*), explain the situation and say how the advice helped you.",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Daniel", "accent": "en-GB", "gender": "male",
+  "title": "My Grandmother's Words",
+  "parts": [
+   { "label": "Introduction", "text": "When I was sixteen, I was very nervous about my first job, as a ferry guide here in Gibraltar.", "note": "Explain the **situation**." },
+   { "label": "The advice", "text": "My grandmother told me that everyone felt nervous at the beginning. She said that the passengers weren't there to judge me; they just wanted to enjoy their trip. She told me I should smile and tell them one story I really loved.", "note": "**Reported speech**: *told me that…, said that…, should*." },
+   { "label": "What happened", "text": "On my first day, my hands were shaking, but I remembered her words. I told the passengers about the monkeys, and they laughed. After that, I felt much better.", "note": "What **happened** next." },
+   { "label": "Ending", "text": "She said it was just a small piece of advice, but I still use it every day. Thanks for listening!", "note": "Why it **still matters**." }
+  ]
+ },
+ "useful": ["When I was…, I was…", "My… told me (that)…", "She / He said (that)…", "She / He told me I should…", "I remembered her / his words.", "After that, …", "I still… every day."],
+ "think": [
+  "Who gave you the best advice? When?",
+  "What was the situation? How did you feel?",
+  "What exactly did they say? (Report it: *She told me that…*)",
+  "What happened after that? How did it help?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "The situation" },
+  { "label": "The advice", "hint": "told me that… / said…" },
+  { "label": "What happened", "hint": "After that…" },
+  { "label": "Ending", "hint": "Why it still matters" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I reported at least three things someone said.",
+  "I moved the tenses back (*is → was, can → could*).",
+  "I used **told me** and **said** correctly.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "Who do you usually ask for advice?",
+  "What advice would you give to a new student at your school?",
+  "Is it easier to give advice or to follow it?",
+  "What's the worst advice you've ever heard?"
+ ]
+}

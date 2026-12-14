@@ -1,0 +1,41 @@
+{
+ "place": "singapore", "level": "A2",
+ "genre": "Mini talk",
+ "title": "My Plans for the Holidays",
+ "task": "Give a short talk about **your plans for the next holiday or weekend**. Say what you're **going to** do, where and with who. Finish with a **prediction** using **will** (*I think it will be…*).",
+ "seconds": [45, 60],
+ "model": {
+  "speaker": "Mei", "accent": "en-GB", "gender": "female",
+  "title": "A Weekend in Singapore",
+  "parts": [
+   { "label": "Introduction", "text": "Hello! I'm Mei, and I live in Singapore. I've got big plans for this weekend!", "note": "Say **who you are**." },
+   { "label": "Plans", "text": "On Saturday, I'm going to visit Gardens by the Bay with my cousins. In the evening, we're going to eat satay at a hawker centre. On Sunday, I'm going to relax at home.", "note": "Three plans with **going to** + days." },
+   { "label": "Prediction", "text": "I think it will be very hot, so I'll take a big bottle of water. It will be a great weekend! Thank you.", "note": "**will** for a prediction and a quick decision." }
+  ]
+ },
+ "useful": ["I've got big plans!", "On Saturday, I'm going to…", "In the evening, we're going to…", "with my…", "I think it will be…", "I'll take…", "Thank you!"],
+ "think": [
+  "What are you going to do next weekend or in the holidays?",
+  "Where are you going to go? Who with?",
+  "What are you going to eat or see?",
+  "What do you think the weather will be like? Will it be fun?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Me + big plans" },
+  { "label": "Plans", "hint": "going to + days" },
+  { "label": "Prediction", "hint": "I think it will…" }
+ ],
+ "checklist": [
+  "I spoke for at least 45 seconds.",
+  "I used **going to** for at least three plans.",
+  "I used **will** for a prediction.",
+  "I said when, where and who with.",
+  "I looked up from my cards."
+ ],
+ "discuss": [
+  "What's the best holiday you've ever had?",
+  "Do you prefer holidays in the city, at the beach or in the mountains?",
+  "Which food would you like to try in Singapore?",
+  "Do you like making plans, or do you prefer surprises?"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "place": "malta", "level": "B2",
+ "title": "If the Siege Had Failed…",
+ "topic": "third and mixed conditionals",
+ "explain": [
+  "**Third conditional** = an imaginary **past**: things that didn't happen. **If + past perfect, would have + past participle.** *If the defenders **had lost** in 1565, Valletta **wouldn't have been** built.*",
+  "Use it for **regrets** and **'what if'** thinking about history: *If I'**d checked** the timetable, I **wouldn't have missed** the ferry.*",
+  "**Mixed conditional (past → present)**: a past cause, a present result. **If + past perfect, would + verb.** *If I'**d learned** to swim as a child, I'**d be** more confident in the sea now.*",
+  "**Mixed conditional (present → past)**: a present situation, a past result. **If + past simple, would have + past participle.** *If I **weren't** so afraid of boats, I'**d have joined** the trip yesterday.*"
+ ],
+ "examples": [
+  { "en": "If the Knights **hadn't won** the Great Siege, Malta's history **would have been** very different.", "note": "3rd: imaginary past" },
+  { "en": "If we'**d booked** earlier, we **could have got** a room with a sea view.", "note": "3rd with could have" },
+  { "en": "If I **hadn't moved** to Malta, I **wouldn't speak** English so well now.", "note": "mixed: past → present" },
+  { "en": "If she **didn't love** history, she **wouldn't have visited** every temple.", "note": "mixed: present → past" }
+ ],
+ "es": "3.º: *Si **hubiera reservado**, **habría conseguido** habitación* → *If I **had booked**, I **would have got** a room.* Mixto: *Si **hubiera aprendido** a nadar, ahora **estaría** más tranquilo.*",
+ "ca": "3r: *Si **hagués reservat**, **hauria aconseguit** habitació* → *If I **had booked**, I **would have got** a room.* Mixt: *Si **hagués après** a nedar, ara **estaria** més tranquil.*",
+ "questions": [
+  { "type": "mcq", "q": "If I had known about the festival, I ___ it.", "options": ["would have attended", "would attend", "will attend"], "explain": "3rd conditional: **would have + past participle**." },
+  { "type": "mcq", "q": "If we ___ the map, we wouldn't have got lost.", "options": ["had taken", "took", "would take"], "explain": "3rd conditional: If + **past perfect**." },
+  { "type": "mcq", "q": "If I'd studied medicine, I ___ a doctor now.", "options": ["would be", "would have been", "will be"], "explain": "Mixed (past → present): **would be** now." },
+  { "type": "gap", "q": "If she ___ (not / miss) the ferry, she would have arrived on time.", "answer": "hadn't missed", "accept": ["had not missed"], "explain": "3rd conditional: **hadn't missed**." },
+  { "type": "gap", "q": "If they had built more hotels, the coast ___ (look) very different today.", "answer": "would look", "accept": ["'d look"], "explain": "Mixed (past → present): **would look** today." },
+  { "type": "gap", "q": "If I weren't so busy, I ___ (go) to the party last night.", "answer": "would have gone", "accept": ["'d have gone"], "explain": "Mixed (present → past): **would have gone**." },
+  { "type": "fix", "q": "If I would have known, I would have helped you.", "answer": "If I had known, I would have helped you.", "accept": ["If I'd known, I would have helped you.", "If I had known, I'd have helped you."], "explain": "No **would** in the if part: *If I **had known***." },
+  { "type": "fix", "q": "If we had left earlier, we would caught the bus.", "answer": "If we had left earlier, we would have caught the bus.", "accept": ["If we'd left earlier, we would have caught the bus."], "explain": "**would have** + past participle." },
+  { "type": "order", "words": ["If", "I'd", "saved", "money,", "I'd", "be", "rich", "now"], "answer": "If I'd saved money, I'd be rich now", "accept": ["If I'd saved money, I'd be rich now.", "If I'd saved money I'd be rich now"], "explain": "Mixed: past cause → present result." },
+  { "type": "order", "words": ["We", "wouldn't", "have", "met", "if", "you", "hadn't", "come"], "answer": "We wouldn't have met if you hadn't come", "accept": ["We wouldn't have met if you hadn't come."], "explain": "3rd conditional with the if part second." }
+ ]
+}

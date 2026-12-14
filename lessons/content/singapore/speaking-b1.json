@@ -1,0 +1,43 @@
+{
+ "place": "singapore", "level": "B1",
+ "genre": "Mini talk",
+ "title": "My Busy Week",
+ "task": "Give a talk about **your arrangements for next week** (school, work, sport, friends, family…). Use the **present continuous** for arrangements and the **present simple** for timetables. Say which day you're looking forward to most and why.",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Ravi", "accent": "en-GB", "gender": "male",
+  "title": "Next Week at the Botanic Gardens",
+  "parts": [
+   { "label": "Introduction", "text": "I work as a guide at the Singapore Botanic Gardens, and next week is going to be very busy.", "note": "Introduce **yourself** and your week." },
+   { "label": "Arrangements", "text": "On Monday, I'm taking a school group to the National Orchid Garden. On Wednesday, I'm meeting a team of scientists who are studying rare plants. And on Friday evening, I'm having dinner with my family to celebrate my sister's birthday.", "note": "**Present continuous** for fixed arrangements." },
+   { "label": "Timetables", "text": "My first tour starts at half past seven, because the gardens open very early, at five in the morning.", "note": "**Present simple** for timetables." },
+   { "label": "Looking forward", "text": "I'm looking forward to Wednesday most, because I love learning about new plants. Thanks for listening!", "note": "Say what you're **looking forward to** and why." }
+  ]
+ },
+ "useful": ["Next week is going to be busy.", "On Monday, I'm…-ing…", "I'm meeting… on…", "… starts / opens at…", "I'm looking forward to… because…", "Thanks for listening!"],
+ "think": [
+  "What arrangements have you made for next week? (Who, where, when?)",
+  "Are there any timetables? (When does school, the class, the match, the train start?)",
+  "Which day are you looking forward to most? Why?",
+  "Is anything cancelled or changed?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Busy week ahead" },
+  { "label": "Arrangements", "hint": "I'm …-ing on…" },
+  { "label": "Timetables", "hint": "starts / opens at…" },
+  { "label": "Looking forward", "hint": "Best day + why" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used the **present continuous** for at least three arrangements.",
+  "I used the **present simple** for a timetable.",
+  "I said which day I'm looking forward to and why.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "Do you use a diary, an app or just your memory for plans?",
+  "Are you usually early, on time or late?",
+  "Which is better: a busy week or a quiet week?",
+  "Would you like to work outdoors, like a garden guide? Why?"
+ ]
+}

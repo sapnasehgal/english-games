@@ -1,0 +1,37 @@
+{
+ "place": "gibraltar", "level": "A2",
+ "genre": "Balanced argument",
+ "title": "Phones at School: Yes or No?",
+ "task": "Write about this question: **Should students have phones at school?** Give **one reason for** and **one reason against**, then your opinion. Be careful with **capital letters, full stops, commas** and **question marks**.",
+ "words": [60, 90],
+ "model": {
+  "title": "Phones at School",
+  "parts": [
+   { "label": "Question", "text": "Should students have phones at school? Some people say yes, but others say no.", "note": "Start with the **question** (don't forget the **?**)." },
+   { "label": "For", "text": "Phones are useful. Students can call their parents, check the bus times and look up new words in English.", "note": "A reason **for**. Commas in the list." },
+   { "label": "Against", "text": "However, phones can be a problem. Some students play games in class, and they don't listen to the teacher.", "note": "A reason **against**: start with *However*." },
+   { "label": "My opinion", "text": "I think phones are OK at lunchtime, but not in lessons. My friend Lucía agrees with me!", "note": "Your **opinion**. Capitals for names." }
+  ]
+ },
+ "useful": ["Should…?", "Some people say yes, but others say no.", "… is / are useful.", "For example, …", "However, …", "I think…", "… agrees with me."],
+ "think": [
+  "Do you have a phone? Do you take it to school?",
+  "Why are phones useful at school?",
+  "Why can phones be a problem?",
+  "What do you think? What do your friends think?"
+ ],
+ "plan": [
+  { "label": "Question", "hint": "The question + two sides.", "starters": ["Should students…?", "Some people say…"] },
+  { "label": "For", "hint": "One reason for.", "starters": ["Phones are useful.", "Students can…"] },
+  { "label": "Against", "hint": "One reason against.", "starters": ["However, …", "Some students…"] },
+  { "label": "My opinion", "hint": "What you think.", "starters": ["I think…", "My friend… agrees / doesn't agree."] }
+ ],
+ "checklist": [
+  "Every sentence starts with a capital letter and ends with . ? or !",
+  "I used capitals for names, places, days and **I**.",
+  "I used commas in a list.",
+  "I gave one reason for and one reason against.",
+  "I checked **its/it's** and **their/there/they're**."
+ ],
+ "improve": "Read your text aloud. Where you stop to breathe, check you have a full stop or a comma."
+}

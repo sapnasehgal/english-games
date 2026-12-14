@@ -1,0 +1,43 @@
+{
+ "place": "gibraltar", "level": "C1",
+ "genre": "Mini talk",
+ "title": "Two Sides of the Story",
+ "task": "Give a **balanced talk** on a debate that matters in **your town, region or country** (tourism, a new building, a local rule, protecting nature…). Present **both sides fairly**, then give your view. Use a range of **relative clauses** (*which, whose, many of whom, in which, sentential which*) to link your ideas smoothly.",
+ "seconds": [120, 150],
+ "model": {
+  "speaker": "Dan", "accent": "en-US", "gender": "male",
+  "title": "The Monkeys of the Rock",
+  "parts": [
+   { "label": "Introduction", "text": "Gibraltar's Barbary macaques, which are the only wild monkeys in Europe, are probably its most famous residents. But they're also at the center of a debate that many tourist places will recognize.", "note": "Non-defining *which* to add a key fact." },
+   { "label": "Side 1", "text": "On the one hand, the monkeys attract visitors, many of whom come to the Rock mainly to see them, which brings money into the local economy. Guides whose tours include the monkeys depend on them.", "note": "*many of whom*, sentential *which*, *whose*." },
+   { "label": "Side 2", "text": "On the other hand, some visitors feed the monkeys or get too close to them, which changes their natural behavior. A situation in which wild animals rely on tourists' snacks is not good for anyone, least of all the monkeys.", "note": "Sentential *which*, *in which*." },
+   { "label": "My view", "text": "Personally, I think the solution lies in rules that are actually enforced, combined with education for visitors, most of whom simply don't know the risks. That way, both the monkeys and the tourism they support can thrive. Thank you.", "note": "Your view + *most of whom*." }
+  ]
+ },
+ "useful": ["…, which are…, …", "… a debate that many… will recognize.", "On the one hand, …, many of whom…", "…, which brings / means…", "… whose…", "A situation in which…", "Personally, I think the solution lies in…"],
+ "think": [
+  "Which debate in your town, region or country will you present?",
+  "What are the strongest arguments on each side? Who holds them?",
+  "Which facts could you add with non-defining relative clauses?",
+  "What is your view, and what solution would you propose?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Topic + key fact (which…)" },
+  { "label": "Side 1", "hint": "many of whom / whose" },
+  { "label": "Side 2", "hint": "…, which… / in which" },
+  { "label": "My view", "hint": "Solution + reason" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I presented both sides fairly before giving my view.",
+  "I used at least four different relative structures.",
+  "My long sentences were still clear to listeners (I paused at the commas).",
+  "I varied my intonation and paused for effect."
+ ],
+ "discuss": [
+  "Should tourists be fined for feeding wild animals?",
+  "Is it possible to enjoy wildlife without disturbing it?",
+  "Which debate in your town divides people the most?",
+  "How can you disagree with someone and still be fair?"
+ ]
+}

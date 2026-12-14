@@ -1,0 +1,41 @@
+{
+ "place": "gibraltar", "level": "C1",
+ "genre": "Balanced argument essay",
+ "title": "How Many Visitors Is Too Many?",
+ "task": "Write a **balanced argument essay**: **Should popular small places limit the number of tourists?** Refer to a place **you know** (your town, a beach, an old town, a national park…). Weigh up both sides and reach a nuanced conclusion. Use a range of **relative clauses** (non-defining, *whose*, preposition + *which/whom*, sentential *which*, reduced relatives) to build complex, well-linked sentences.",
+ "words": [250, 320],
+ "model": {
+  "title": "Small Places, Big Crowds",
+  "parts": [
+   { "label": "Introduction", "text": "Gibraltar, whose land area is less than seven square kilometres, welcomes very large numbers of visitors every year, many of whom arrive on cruise ships for just a few hours. It is a striking example of a question facing small destinations everywhere: at what point does welcoming visitors become a burden?", "note": "*whose*, *many of whom*: compact, informative opening." },
+   { "label": "The case for limits", "text": "Those who favour limits point to the pressure that crowds place on fragile sites. Narrow roads leading to the Upper Rock can become congested, and the nature reserve, which is home to the Barbary macaques, needs careful management. Residents, for whom the town is not a destination but a home, may feel that their daily lives are being squeezed.", "note": "Reduced relative (*leading*), non-defining *which*, *for whom*." },
+   { "label": "The case against", "text": "On the other hand, tourism supports shops, restaurants and jobs, which makes any reduction politically difficult. Limits can also be unfair, since they tend to favour wealthier travellers who can book far in advance.", "note": "Sentential *which*: comments on the whole idea." },
+   { "label": "A middle way", "text": "There are, however, approaches through which numbers can be managed without simply turning people away: timed entry to the busiest sites, a fee whereby visitors contribute to conservation, and better spreading of arrivals across the day and the year.", "note": "*through which*, *whereby*: formal relative structures." },
+   { "label": "Conclusion", "text": "On balance, the question is less about how many people come than about how well their visits are managed. A place that plans for its visitors, rather than merely counting them, is likely to protect both its heritage and its economy.", "note": "A **nuanced** conclusion that reframes the question." }
+  ]
+ },
+ "useful": ["…, whose…, …", "…, many of whom…", "Those who favour… point to…", "…, which makes… difficult.", "…, for whom…", "There are approaches through which…", "… a system whereby…", "On balance, the question is less about… than about…"],
+ "think": [
+  "Which small, popular place will you write about? What do you know about it?",
+  "What problems do large numbers of visitors cause? For whom?",
+  "What are the benefits of tourism there? Who would lose out from limits?",
+  "Are there middle-way solutions (timed entry, fees, off-season promotion)?",
+  "What is your nuanced conclusion?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The place + the question (use whose / many of whom).", "starters": ["…, whose…, …", "It is a striking example of…"] },
+  { "label": "For limits", "hint": "Arguments + relative clauses.", "starters": ["Those who favour limits point to…", "Residents, for whom…, …"] },
+  { "label": "Against limits", "hint": "Arguments + sentential which.", "starters": ["On the other hand, …, which…", "Limits can also…"] },
+  { "label": "Middle way", "hint": "Solutions: through which / whereby.", "starters": ["There are approaches through which…", "… a system whereby…"] },
+  { "label": "Conclusion", "hint": "Reframe the question.", "starters": ["On balance, …", "A place that…"] }
+ ],
+ "checklist": [
+  "I weighed up both sides fairly with examples from a place I know.",
+  "I used at least five different relative structures (incl. non-defining and preposition + which/whom).",
+  "I never used **that** in a non-defining clause.",
+  "I used at least one sentential **which** and one reduced relative.",
+  "My conclusion is nuanced, not just a repetition.",
+  "My sentences are complex but still clear: I re-read each long sentence."
+ ],
+ "improve": "Find two short, simple sentences and combine them with a relative clause (for example: *The cave is famous. Neanderthals lived in it.* → *The cave, **in which** Neanderthals lived, is famous.*)."
+}

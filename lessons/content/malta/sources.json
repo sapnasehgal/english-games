@@ -13,6 +13,44 @@
      "title": "Visit Malta",
      "url": "https://www.visitmalta.com/en/"
     }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conjunctions (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Because (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/because"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "So (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/so"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conjunctions (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Malta Tourism Authority",
+     "title": "Visit Malta",
+     "url": "https://www.visitmalta.com/en/"
+    },
+    {
+     "who": "Gozo Tourism Association",
+     "title": "Visit Gozo",
+     "url": "https://www.visitgozo.com/"
+    }
    ]
   },
   "B1": {
@@ -26,6 +64,39 @@
      "who": "Heritage Malta",
      "title": "Heritage Malta",
      "url": "https://heritagemalta.mt/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals and wishes (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-wishes"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    },
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131"
     }
    ]
   },
@@ -41,6 +112,49 @@
      "title": "Heritage Malta",
      "url": "https://heritagemalta.mt/"
     }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    },
+    {
+     "who": "Malta Tourism Authority",
+     "title": "The Great Siege, 1565",
+     "url": "https://www.visitmalta.com/en/great-siege-1565"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Renzo Piano Building Workshop",
+     "title": "La Valletta City Gate",
+     "url": "https://www.rpbw.com/project/la-vallete-city-gate"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Malta Tourism Authority",
+     "title": "The Great Siege, 1565",
+     "url": "https://www.visitmalta.com/en/great-siege-1565"
+    },
+    {
+     "who": "Heritage Malta",
+     "title": "Heritage Malta",
+     "url": "https://heritagemalta.mt/"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Conditionals (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+    }
    ]
   },
   "C1": {
@@ -49,6 +163,64 @@
      "who": "Heritage Malta",
      "title": "Heritage Malta",
      "url": "https://heritagemalta.mt/"
+    },
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Wish (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/wish"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "If only (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/if-only"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Inversion (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+    },
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "Megalithic Temples of Malta",
+     "url": "https://whc.unesco.org/en/list/132"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131"
+    },
+    {
+     "who": "Heritage Malta",
+     "title": "Heritage Malta",
+     "url": "https://heritagemalta.mt/"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Inversion (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Wish (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/wish"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Inversion (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
     },
     {
      "who": "UNESCO World Heritage Centre",

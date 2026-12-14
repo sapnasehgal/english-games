@@ -13,6 +13,49 @@
      "title": "Gardens by the Bay",
      "url": "https://www.gardensbythebay.com.sg/"
     }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future: going to (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-going-to-i-am-going-to-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Will (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/will"
+    },
+    {
+     "who": "Gardens by the Bay",
+     "title": "Gardens by the Bay",
+     "url": "https://www.gardensbythebay.com.sg/"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future: going to (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-going-to-i-am-going-to-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Will (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/will"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Gardens by the Bay",
+     "title": "Gardens by the Bay",
+     "url": "https://www.gardensbythebay.com.sg/"
+    },
+    {
+     "who": "Singapore Tourism Board",
+     "title": "Visit Singapore",
+     "url": "https://www.visitsingapore.com/"
+    }
    ]
   },
   "B1": {
@@ -32,6 +75,49 @@
      "title": "Merlion Park",
      "url": "https://www.visitsingapore.com/see-do-singapore/places-to-see/merlion-park/"
     }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Present continuous (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Present simple (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Present continuous (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "National Parks Board",
+     "title": "Singapore Botanic Gardens",
+     "url": "https://www.nparks.gov.sg/sbg"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Present continuous (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    }
    ]
   },
   "B2": {
@@ -46,6 +132,54 @@
      "title": "Singapore: language policy",
      "url": "https://www.uottawa.ca/about-us/official-languages-bilingualism-institute/clmc/international-perspective/singapore"
     }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future continuous (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-continuous-i-will-be-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future perfect simple (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-simple-i-will-have-worked"
+    },
+    {
+     "who": "Singapore Food Agency",
+     "title": "Singapore Food Agency",
+     "url": "https://www.sfa.gov.sg/"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "PUB, Singapore's National Water Agency",
+     "title": "NEWater",
+     "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater"
+    },
+    {
+     "who": "Ministry of Sustainability and the Environment",
+     "title": "Water",
+     "url": "https://www.mse.gov.sg/policies/water"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future perfect simple (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-simple-i-will-have-worked"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future continuous (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-continuous-i-will-be-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future perfect simple (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-simple-i-will-have-worked"
+    }
    ]
   },
   "C1": {
@@ -59,6 +193,59 @@
      "who": "National Library Board, Infopedia",
      "title": "Raffles's landing in Singapore",
      "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_131_2005-01-03.html"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future in the past (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past"
+    },
+    {
+     "who": "National Library Board, Infopedia",
+     "title": "Separation of Singapore from Malaysia",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2020-08-03_151233.html"
+    },
+    {
+     "who": "Land Transport Authority",
+     "title": "Rail network",
+     "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/rail_network.html"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "National Library Board, Infopedia",
+     "title": "Area Licensing Scheme",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_777_2004-12-13.html"
+    },
+    {
+     "who": "Land Transport Authority",
+     "title": "Rail network",
+     "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/rail_network.html"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future in the past (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "National Library Board, Infopedia",
+     "title": "Separation of Singapore from Malaysia",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2020-08-03_151233.html"
+    },
+    {
+     "who": "Roots.gov.sg, National Heritage Board",
+     "title": "Proclamation of the Republic of Singapore, 9 August 1965",
+     "url": "https://www.roots.gov.sg/en/stories-landing/stories/the-singapore-story-through-60-objects/self-government-and-independence/proclaimation/story"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "Future in the past (English Grammar Today)",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past"
     }
    ]
   }

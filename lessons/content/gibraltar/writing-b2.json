@@ -1,0 +1,39 @@
+{
+ "place": "gibraltar", "level": "B2",
+ "genre": "Balanced argument",
+ "title": "Cars Out of the Centre?",
+ "task": "Write a **balanced article**: **Should cars be banned from town and city centres?** Imagine (or really do) a small **survey**: report the **questions you asked** and **people's answers**, using **reported questions** and a range of **reporting verbs** (*argue, admit, insist, warn, suggest, complain…*). Finish with your own conclusion.",
+ "words": [180, 230],
+ "model": {
+  "title": "Who Owns the Street?",
+  "parts": [
+   { "label": "Introduction", "text": "Gibraltar's Main Street is mostly pedestrianised, and on a busy day it fills with shoppers, tourists and families. Should more towns follow this model? To find out, I asked people in my area whether they would support a car-free centre.", "note": "Context + a **reported question** (*whether they would…*)." },
+   { "label": "For", "text": "A café owner insisted that pedestrian streets were good for business, because people stayed longer when they didn't have to dodge traffic. A parent of two young children agreed, and added that she felt much safer walking with her kids.", "note": "Reporting verbs: *insisted, agreed, added*." },
+   { "label": "Against", "text": "Others were less convinced. When I asked an older resident how she would do her shopping, she admitted that she relied on her car and complained that buses were too infrequent. A delivery driver warned that banning cars could push traffic into nearby residential streets.", "note": "Reported question (*how she would…*) + *admitted, complained, warned*." },
+   { "label": "Conclusion", "text": "Overall, most people seemed to like the idea in principle. However, their answers suggest that a ban only works if public transport, parking on the edge of town and access for disabled people are planned first.", "note": "A **balanced conclusion** based on the answers." }
+  ]
+ },
+ "useful": ["I asked people whether…", "When I asked… how / why…", "… insisted that…", "… agreed and added that…", "… admitted that…", "… complained that…", "… warned that…", "Overall, most people seemed to…"],
+ "think": [
+  "Is the centre of your town busy with cars? Is any of it pedestrianised?",
+  "What questions would you ask people? Write three.",
+  "Who would be for a ban? Who would be against? Why?",
+  "What reporting verbs fit their answers (insist, admit, complain, warn…)?",
+  "What's your conclusion?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Context + your survey question.", "starters": ["In…, …", "I asked people whether…"] },
+  { "label": "For", "hint": "Report supporters.", "starters": ["… insisted that…", "… agreed and added that…"] },
+  { "label": "Against", "hint": "Report opponents + a question you asked.", "starters": ["When I asked… how…, …", "… warned that…"] },
+  { "label": "Conclusion", "hint": "Based on what you found.", "starters": ["Overall, …", "Their answers suggest that…"] }
+ ],
+ "checklist": [
+  "I reported at least two questions with statement word order (no *did*, no **?**).",
+  "I used **if** or **whether** for yes/no questions.",
+  "I used at least five different reporting verbs correctly.",
+  "I presented both sides fairly.",
+  "My conclusion is based on the answers I reported.",
+  "My paragraphs are clearly organised."
+ ],
+ "improve": "Check the pattern after each reporting verb (for example: *warn someone **not to**…, suggest **+ -ing**, insist **on + -ing** / insist **that**…*)."
+}

@@ -1,0 +1,38 @@
+{
+ "place": "malta", "level": "B1",
+ "genre": "Compare two sides",
+ "title": "Would You Live Abroad?",
+ "task": "Write an **essay**: **What are the advantages and disadvantages of living in another country?** Give both sides, then your own opinion. Use **first conditionals** (real possibilities) and **second conditionals** (imaginary situations).",
+ "words": [120, 160],
+ "model": {
+  "title": "Life on a New Island",
+  "parts": [
+   { "label": "Introduction", "text": "Every year, thousands of people move to Malta to work or study. Moving abroad can be exciting, but it isn't always easy.", "note": "Introduce the **topic**: say there are **two sides**." },
+   { "label": "Advantages", "text": "On the one hand, if you live in another country, you will learn a new language much faster. You'll also meet people from different cultures, and you might discover new opportunities for work.", "note": "**Advantages** + 1st conditional." },
+   { "label": "Disadvantages", "text": "On the other hand, you may feel lonely at first. If your family is far away, you will miss important events like birthdays. Housing can also be expensive.", "note": "**Disadvantages** + 1st conditional." },
+   { "label": "My opinion", "text": "Personally, if I had the chance, I would live abroad for a year. I would choose a country where people speak English, because it would help my career. I wouldn't stay forever, though, because I'd miss my friends too much.", "note": "**Your opinion** + 2nd conditional (imaginary)." }
+  ]
+ },
+ "useful": ["On the one hand, …", "On the other hand, …", "If you…, you will…", "You might also…", "Personally, if I had the chance, I would…", "I wouldn't…, though, because…", "In conclusion, …"],
+ "think": [
+  "Do you know anyone who lives in another country? How is their life?",
+  "What are the advantages? (Language, jobs, culture, independence…)",
+  "What are the disadvantages? (Family, money, loneliness…)",
+  "If you had the chance, would you live abroad? Where? For how long?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The topic + two sides.", "starters": ["Many people…", "… can be…, but…"] },
+  { "label": "Advantages", "hint": "1st conditional.", "starters": ["On the one hand, if you…, you will…", "You'll also…"] },
+  { "label": "Disadvantages", "hint": "1st conditional.", "starters": ["On the other hand, …", "If…, you will…"] },
+  { "label": "My opinion", "hint": "2nd conditional: imagine!", "starters": ["Personally, if I had the chance, I would…", "I wouldn't…, though, because…"] }
+ ],
+ "checklist": [
+  "I wrote about both advantages and disadvantages.",
+  "I used at least two **first conditionals** (*If + present, will…*).",
+  "I used at least two **second conditionals** (*If + past, would…*).",
+  "I didn't use **will** or **would** in the *if* part.",
+  "I used *On the one hand / On the other hand*.",
+  "My own opinion is clear at the end."
+ ],
+ "improve": "Add an example from someone you know (for example: *My cousin moved to Ireland, and she says…*)."
+}

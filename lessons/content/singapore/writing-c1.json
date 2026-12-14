@@ -1,0 +1,109 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "genre": "Problem-solution essay",
+ "title": "The Plan That Was Supposed to Work",
+ "task": "Write an **essay** about **a problem in your town, region or country that people tried to solve before**, and explain what should be done now. Describe what earlier plans **were going to** achieve, what **was to have** happened, and why things turned out differently. Then propose your own solution. Use **future-in-the-past** forms (*would, was going to, was to, was supposed to, was about to*).",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Paying for the Road: Singapore's Traffic Experiment",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "In the early 1970s, Singapore's planners faced a familiar problem: as incomes rose, so did the number of cars, and the city centre was heading for gridlock. Building ever more roads on a small island was never going to be a long-term answer.",
+    "note": "Present the **problem** and its context."
+   },
+   {
+    "label": "Earlier plans",
+    "text": "In 1975, the government introduced what is widely seen as the world's first congestion charge: drivers had to buy a paper licence to enter the centre at peak times. Critics predicted that it would simply push the traffic jams elsewhere, and some shop owners were sure that customers would stay away.",
+    "note": "*would push*, *would stay away*: **past expectations** (will → would)."
+   },
+   {
+    "label": "What happened",
+    "text": "In fact, it was to become the foundation of a much broader strategy. Paper licences were later replaced by electronic road pricing, and the MRT network, which had been debated for years, finally opened in 1987.",
+    "note": "*was to become*: **destiny seen from the past**."
+   },
+   {
+    "label": "My proposal",
+    "text": "Many cities, including my own, still treat traffic as a problem to be solved by building. A smarter approach would combine fair road pricing with frequent, affordable public transport, so that people have a genuine alternative before they are asked to pay.",
+    "note": "Your **own solution**, applied to your context."
+   },
+   {
+    "label": "Conclusion",
+    "text": "The lesson from Singapore is not that one policy can fix congestion, but that cities need a long-term plan and the patience to adapt it. A scheme that was expected to fail turned out to be one of the most influential transport ideas in the world.",
+    "note": "A **reflective** conclusion with a wider lesson."
+   }
+  ]
+ },
+ "useful": [
+  "… was heading for…",
+  "… was never going to be…",
+  "The scheme was supposed to…",
+  "Critics predicted that it would…",
+  "In fact, it was to become…",
+  "… was to have…, but…",
+  "A smarter approach would…",
+  "The lesson is not that…, but that…"
+ ],
+ "think": [
+  "Which problem will you write about? (Traffic, housing, pollution, tourism, unemployment…)",
+  "What did people try before? What were those plans going to achieve?",
+  "What was supposed to happen? What actually happened, and why?",
+  "What solution do you propose now? Why would it work better?",
+  "What wider lesson can we learn?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The problem + context.",
+   "starters": [
+    "For years, … has struggled with…",
+    "… was heading for…"
+   ]
+  },
+  {
+   "label": "Earlier plans",
+   "hint": "Past expectations.",
+   "starters": [
+    "In…, the council introduced… The plan was supposed to…",
+    "Critics predicted that it would…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "What actually happened and why.",
+   "starters": [
+    "In fact, …",
+    "… was to have…, but…"
+   ]
+  },
+  {
+   "label": "My proposal",
+   "hint": "Your solution, with reasons.",
+   "starters": [
+    "A smarter approach would…",
+    "This would work because…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "A wider lesson.",
+   "starters": [
+    "The lesson is not that…, but that…",
+    "Ultimately, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I described a real problem and earlier attempts to solve it.",
+  "I used at least four future-in-the-past forms correctly.",
+  "I explained why things turned out differently.",
+  "I proposed my own realistic solution with reasons.",
+  "My conclusion draws a wider lesson.",
+  "My tone is formal and my paragraphs are well linked."
+ ],
+ "improve": "Add a concession to your proposal (for example: *Admittedly, road pricing is unpopular at first; however…*)."
+}

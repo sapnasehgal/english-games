@@ -1,0 +1,43 @@
+{
+ "place": "malta", "level": "C1",
+ "genre": "Mini talk",
+ "title": "If Only We Had Known",
+ "task": "Give a talk about **something your town, region or country (or you personally) has lost or almost lost**: a building, a tradition, a landscape, a language, a habit. Express **regret** and **wishes** (*wish, if only*), and use **inverted conditionals** (*Had…, Were…, Should…*) to reflect on what could happen next.",
+ "seconds": [120, 150],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "Malta's Disappearing Views",
+  "parts": [
+   { "label": "Introduction", "text": "Stand on the walls of Valletta and you'll see one of the most beautiful harbours in Europe. But talk to older residents, and you'll often hear the same words: 'If only you had seen it before.'", "note": "Open with a **scene** and a quotation." },
+   { "label": "What was lost", "text": "Many of them wish more of the old townhouses and sea views had been protected. Had stricter rules been introduced earlier, several villages might have kept their traditional character.", "note": "*wish… had been*, *Had… been introduced*: **regret**." },
+   { "label": "The other side", "text": "Of course, people needed homes and jobs. Were the islands to stop building altogether, many young Maltese might have to leave.", "note": "*Were… to stop*: **balance**, inverted 2nd conditional." },
+   { "label": "Looking ahead", "text": "Should the remaining views disappear, though, Malta would lose part of what makes it special. I just wish we'd learn to value these places before they're gone, not after. Thank you.", "note": "*Should… disappear*: inverted 1st conditional; *wish… would*." }
+  ]
+ },
+ "useful": ["If only you had seen…", "Many people wish… had been…", "Had… been…, … might have…", "Of course, …", "Were… to…, … might…", "Should… disappear, …would…", "I just wish we'd…"],
+ "think": [
+  "What has your town, region or country (or you) lost or almost lost?",
+  "What do people regret? What do they wish had happened?",
+  "Why did it happen? Is there another side?",
+  "What could happen next? What do you wish people would do?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Scene + 'If only…'" },
+  { "label": "What was lost", "hint": "wish / Had…" },
+  { "label": "The other side", "hint": "Were… to…" },
+  { "label": "Looking ahead", "hint": "Should… / I wish…" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used **wish** and **if only** correctly.",
+  "I used at least two different **inverted conditionals**.",
+  "I presented another side fairly.",
+  "I varied my intonation and paused for effect."
+ ],
+ "discuss": [
+  "Which traditions in your country are disappearing? Does it matter?",
+  "Should governments pay to protect old buildings?",
+  "Is it possible to have both development and heritage?",
+  "What do you wish your town had done differently?"
+ ]
+}

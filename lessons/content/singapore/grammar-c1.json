@@ -1,0 +1,129 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "title": "The Nation That Wasn't Supposed to Survive",
+ "topic": "the future in the past",
+ "explain": [
+  "To talk about something that was **in the future from a point in the past**, we 'move back' the future forms: **will → would**, **am going to → was going to**, **am about to → was about to**.",
+  "**was/were going to** often describes a **plan that didn't happen**: *We **were going to** fly, but the flight was cancelled.*",
+  "**was/were to + infinitive** (formal, often in narratives) = it was arranged or destined: *Few could have guessed that the small port **was to become** one of the world's busiest.* **was to have + past participle** = it was planned but didn't happen: *He **was to have opened** the bridge, but he fell ill.*",
+  "**was due to**, **was on the point of**, **was supposed to** also describe past expectations: *The ship **was due to** leave at dawn. We **were supposed to** meet at six.*"
+ ],
+ "examples": [
+  {
+   "en": "When Singapore became independent in 1965, many observers believed it **would** struggle to survive.",
+   "note": "a past prediction: will → would"
+  },
+  {
+   "en": "Nobody then could have imagined that it **was to become** one of the richest countries in Asia.",
+   "note": "formal: destiny seen from the past"
+  },
+  {
+   "en": "I **was going to** visit the Botanic Gardens, but it rained all day.",
+   "note": "a plan that didn't happen"
+  },
+  {
+   "en": "We **were about to** leave when the storm started.",
+   "note": "the very near future in the past"
+  }
+ ],
+ "es": "Es como en español: *pensaba que **iría*** (would), *iba a ir* (was going to), *estaba a punto de* (was about to). **was to become** = *estaba destinado a convertirse*.",
+ "ca": "És com en català: *pensava que **aniria*** (would), *anava a anar* (was going to), *estava a punt de* (was about to). **was to become** = *estava destinat a convertir-se*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "In 1965, few people thought that the new country ___ last.",
+   "options": [
+    "would",
+    "will",
+    "is going to"
+   ],
+   "explain": "A prediction from a past viewpoint: will → **would**."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ call you last night, but I fell asleep.",
+   "options": [
+    "was going to",
+    "am going to",
+    "will have"
+   ],
+   "explain": "A plan that didn't happen → **was going to**."
+  },
+  {
+   "type": "mcq",
+   "q": "The minister ___ have opened the bridge, but bad weather delayed the ceremony.",
+   "options": [
+    "was to",
+    "would",
+    "was going"
+   ],
+   "explain": "Planned but didn't happen: **was to have + past participle**."
+  },
+  {
+   "type": "gap",
+   "q": "We were ___ (leave) when the phone rang. (Use: about to)",
+   "answer": "about to leave",
+   "explain": "The very near future in the past → **was/were about to leave**."
+  },
+  {
+   "type": "gap",
+   "q": "The young clerk had no idea that he ___ (become) the company's director. (formal: was to…)",
+   "answer": "was to become",
+   "explain": "Formal narrative 'destiny' → **was to become**."
+  },
+  {
+   "type": "gap",
+   "q": "The train was ___ arrive at 10.15, but it was an hour late. (due)",
+   "answer": "due to",
+   "explain": "A scheduled time in the past → **was due to arrive**."
+  },
+  {
+   "type": "fix",
+   "q": "She told me she will help me, but she never did.",
+   "answer": "She told me she would help me, but she never did.",
+   "explain": "Seen from the past: will → **would**."
+  },
+  {
+   "type": "fix",
+   "q": "We were supposed meet at six.",
+   "answer": "We were supposed to meet at six.",
+   "explain": "**be supposed to** + infinitive."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "knew",
+    "that",
+    "the",
+    "port",
+    "was",
+    "to",
+    "become",
+    "famous"
+   ],
+   "answer": "Nobody knew that the port was to become famous",
+   "accept": [
+    "Nobody knew that the port was to become famous."
+   ],
+   "explain": "was to + infinitive = future destiny from the past."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "said",
+    "it",
+    "would",
+    "never",
+    "work"
+   ],
+   "answer": "They said it would never work",
+   "accept": [
+    "They said it would never work."
+   ],
+   "explain": "Reported prediction: **would**."
+  }
+ ]
+}

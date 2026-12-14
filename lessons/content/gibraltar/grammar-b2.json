@@ -1,0 +1,31 @@
+{
+ "place": "gibraltar", "level": "B2",
+ "title": "Questions at the Border",
+ "topic": "reported questions and reporting verbs",
+ "explain": [
+  "**Reported questions** use **statement word order** (subject before verb) and **no question mark**: *\"Where **are you** going?\"* → *She asked me where **I was** going.*",
+  "**Yes/no questions** use **if** or **whether**: *\"Do you have a passport?\"* → *He asked **if/whether** I had a passport.* Don't use *do/does/did* in reported questions.",
+  "Use **reporting verbs** to show the speaker's purpose. **verb + to-infinitive**: *agree, offer, promise, refuse, threaten*. **verb + object + to-infinitive**: *advise, ask, encourage, remind, warn, persuade*. **verb + -ing**: *admit, deny, recommend, suggest*.",
+  "**verb + preposition + -ing**: *apologise for, insist on, accuse someone of, blame someone for*. Negative infinitive: *warned us **not to** feed the monkeys.*"
+ ],
+ "examples": [
+  { "en": "\"How long have you lived here?\" → She asked him how long **he had lived** there.", "note": "statement word order" },
+  { "en": "\"Are the cable cars running?\" → We asked **whether** the cable cars **were** running.", "note": "yes/no → whether / if" },
+  { "en": "\"Don't feed the monkeys!\" → The ranger **warned us not to feed** the monkeys.", "note": "warn + object + not to" },
+  { "en": "\"Yes, I took the last sandwich.\" → He **admitted taking** the last sandwich.", "note": "admit + -ing" }
+ ],
+ "es": "Pregunta indirecta = orden de afirmación: *Me preguntó dónde **estaba yo*** → *She asked where **I was*** (no *where was I*). **if/whether** = *si*.",
+ "ca": "Pregunta indirecta = ordre d'afirmació: *Em va preguntar on **era jo*** → *She asked where **I was*** (no *where was I*). **if/whether** = *si*.",
+ "questions": [
+  { "type": "mcq", "q": "\"Where is the cable car?\" → She asked me where ___.", "options": ["the cable car was", "was the cable car", "is the cable car?"], "explain": "Statement order: subject + verb: **the cable car was**." },
+  { "type": "mcq", "q": "\"Is the museum open?\" → He asked ___ the museum was open.", "options": ["whether", "that", "does"], "explain": "Yes/no question → **whether / if**." },
+  { "type": "mcq", "q": "\"I'll carry your bag.\" → He ___ to carry my bag.", "options": ["offered", "suggested", "advised"], "explain": "**offer + to-infinitive**." },
+  { "type": "gap", "q": "\"Don't touch the cannons.\" → The guide warned us ___ touch the cannons.", "answer": "not to", "explain": "warn + object + **not to** + verb." },
+  { "type": "gap", "q": "\"Let's take the ferry.\" → She suggested ___ the ferry.", "answer": "taking", "explain": "**suggest + -ing**." },
+  { "type": "gap", "q": "\"Sorry I'm late.\" → He apologised for ___ late.", "answer": "being", "explain": "**apologise for + -ing**." },
+  { "type": "fix", "q": "She asked me where did I buy my ticket.", "answer": "She asked me where I had bought my ticket.", "accept": ["She asked me where I bought my ticket."], "explain": "No *did*; statement order: *where **I had bought***." },
+  { "type": "fix", "q": "He suggested us to visit the caves.", "answer": "He suggested visiting the caves.", "accept": ["He suggested that we visit the caves.", "He suggested that we should visit the caves."], "explain": "**suggest + -ing** (or *suggest that we…*), not *suggest us to*." },
+  { "type": "order", "words": ["They", "asked", "if", "we", "had", "seen", "the", "monkeys"], "answer": "They asked if we had seen the monkeys", "accept": ["They asked if we had seen the monkeys."], "explain": "asked + if + statement order." },
+  { "type": "order", "words": ["She", "reminded", "me", "to", "bring", "my", "passport"], "answer": "She reminded me to bring my passport", "accept": ["She reminded me to bring my passport."], "explain": "remind + object + to-infinitive." }
+ ]
+}
