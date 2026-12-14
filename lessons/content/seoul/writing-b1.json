@@ -1,0 +1,41 @@
+{
+ "place": "seoul", "level": "B1",
+ "genre": "Opinion",
+ "title": "Should School Start Later?",
+ "task": "Write an **opinion** post for your school website: **Should school start later in the morning?** Give your opinion, **two or three reasons** with examples, and **one argument against** your view. Use **should, must, have to** and **don't have to**.",
+ "words": [120, 160],
+ "model": {
+  "title": "Let Us Sleep!",
+  "parts": [
+   { "label": "Opinion", "text": "In my country, many students have to get up before seven, and some study at after-school classes until late at night. In my opinion, school should start at least an hour later.", "note": "Give some **background**, then your **clear opinion**." },
+   { "label": "Reason 1", "text": "First, teenagers need a lot of sleep. If we have to get up so early, we feel tired all day and it's harder to concentrate in class.", "note": "Explain each reason with a **result** or **example**." },
+   { "label": "Reason 2", "text": "Second, students would be safer. In winter, it's still dark when many of us have to leave home.", "note": "A second, different reason." },
+   { "label": "Against", "text": "Some people say parents must start work early, so students should start early too. However, younger children could go to a breakfast club, and older students don't have to travel with their parents.", "note": "Show you understand the **other side**, then **answer** it with *However*." },
+   { "label": "Conclusion", "text": "For these reasons, I believe a later start would make students healthier and happier.", "note": "**Repeat your opinion** in different words." }
+  ]
+ },
+ "useful": ["In my opinion,", "I believe…", "First, / Second,", "For example,", "Some people say… However,", "… should / shouldn't…", "We have to… / We don't have to…", "For these reasons,"],
+ "think": [
+  "What time does school (or work) start where you live? What time do you get up?",
+  "How do you feel in the first lesson of the day?",
+  "What are the good things about a later start? (sleep, safety, mood, grades…)",
+  "Why might some people disagree? (parents' jobs, after-school activities, buses…)",
+  "What is your final opinion?"
+ ],
+ "plan": [
+  { "label": "Opinion", "hint": "Background + your opinion.", "starters": ["In my country, many students…", "In my opinion, school should…"] },
+  { "label": "Reason 1", "hint": "Your strongest reason + an example.", "starters": ["First, …", "For example, …"] },
+  { "label": "Reason 2", "hint": "A different reason.", "starters": ["Second, …", "Also, …"] },
+  { "label": "Against", "hint": "One argument against + your answer.", "starters": ["Some people say…", "However, …"] },
+  { "label": "Conclusion", "hint": "Your opinion again, in new words.", "starters": ["For these reasons, …", "To sum up, …"] }
+ ],
+ "checklist": [
+  "My opinion is clear in the first paragraph and the conclusion.",
+  "I gave two reasons with examples or results.",
+  "I included one argument against my view and answered it.",
+  "I used **should**, **have to** and **don't have to** (or **must**) correctly.",
+  "I used linking words (*First, Second, However, For these reasons*).",
+  "I didn't use **to** after must or should."
+ ],
+ "improve": "Make one reason stronger with an example from **your own life** (for example: *Last week, I fell asleep in my first lesson!*)."
+}

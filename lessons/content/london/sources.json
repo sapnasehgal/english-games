@@ -1,0 +1,183 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "Royal Geographical Society",
+     "title": "The River Thames: fact sheet",
+     "url": "https://www.rgs.org/media/ktkhhk0n/riverslesson4theriverthamesfactsheet.pdf"
+    },
+    {
+     "who": "Greater London Authority, London Datastore",
+     "title": "London's population",
+     "url": "https://data.london.gov.uk/dataset/londons-population"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "The Monument to the Great Fire of London",
+     "title": "The Monument",
+     "url": "https://www.themonument.org.uk/"
+    },
+    {
+     "who": "London Transport Museum",
+     "title": "The world's first Underground",
+     "url": "https://ltmuseum.co.uk/visit/museum-guide/worlds-first-underground"
+    },
+    {
+     "who": "London Museum",
+     "title": "London Underground: a quick history in pictures",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/london-underground-a-quick-history-in-pictures"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "London Museum",
+     "title": "A very smelly summer in the city: the Great Stink of 1858",
+     "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+    },
+    {
+     "who": "Science Museum",
+     "title": "Joseph Bazalgette: London's sewer king",
+     "url": "https://blog.sciencemuseum.org.uk/joseph-bazalgette-londons-sewer-king"
+    },
+    {
+     "who": "Borough Market",
+     "title": "Borough Market",
+     "url": "https://boroughmarket.org.uk/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past perfect",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-simple-i-had-worked"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past perfect",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-simple-i-had-worked"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past perfect",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-simple-i-had-worked"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "London Museum",
+     "title": "London's lost rivers",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/londons-lost-rivers"
+    },
+    {
+     "who": "Shakespeare's Globe",
+     "title": "The Globe Theatre",
+     "url": "https://www.shakespearesglobe.com/venue/globe-theatre/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Used to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Would",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/would"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Used to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Would",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/would"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Used to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/used-to"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Would",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/would"
+    }
+   ]
+  }
+ }
+}

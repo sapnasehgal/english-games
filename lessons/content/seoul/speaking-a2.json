@@ -1,0 +1,41 @@
+{
+ "place": "seoul", "level": "A2",
+ "genre": "Mini talk",
+ "title": "My Town and a Big City",
+ "task": "Give a short talk **comparing your town (or city) with a big city** you know or would like to visit. Use **comparatives** (*bigger, quieter, more expensive than…*) and **one superlative** (*the best thing about…*).",
+ "seconds": [45, 60],
+ "model": {
+  "speaker": "Jiwoo", "accent": "en-US", "gender": "female",
+  "title": "Jeonju and Seoul",
+  "parts": [
+   { "label": "Introduction", "text": "Hi! I'm Jiwoo. I live in Seoul now, but I'm from Jeonju, a smaller city in the south of Korea.", "note": "Say **who you are** and the two places." },
+   { "label": "Comparing", "text": "Seoul is much bigger and busier than Jeonju. It's more exciting, but it's also more expensive. Jeonju is quieter, and the food is cheaper.", "note": "**Comparatives**: *bigger, busier, more exciting, cheaper*." },
+   { "label": "Ending", "text": "For me, the best thing about Jeonju is the food. The bibimbap there is the best in Korea! Thank you.", "note": "One **superlative** and a friendly ending." }
+  ]
+ },
+ "useful": ["I'm from…", "… is bigger / smaller than…", "… is more … than…", "… is quieter / busier than…", "The best thing about… is…", "For me, …", "Thank you!"],
+ "think": [
+  "Which two places will you compare? (Your town + a big city)",
+  "Which is bigger? Busier? Cheaper? More beautiful?",
+  "What is the best thing about your town?",
+  "Which place do you prefer? Why?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Me + two places" },
+  { "label": "Comparing", "hint": "bigger, more … than" },
+  { "label": "Ending", "hint": "The best thing…" }
+ ],
+ "checklist": [
+  "I spoke for at least 45 seconds.",
+  "I used at least three comparatives with **than**.",
+  "I used one superlative (*the best, the biggest*).",
+  "I said which place I prefer.",
+  "I looked up from my cards."
+ ],
+ "discuss": [
+  "Would you like to live in a very big city? Why or why not?",
+  "What is the most beautiful place in your country?",
+  "Is your town better for children, teenagers or older people?",
+  "Which city in the world would you most like to visit?"
+ ]
+}

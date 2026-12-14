@@ -1,0 +1,31 @@
+{
+ "place": "seoul", "level": "B1",
+ "title": "Rules and Advice in Seoul",
+ "topic": "must, have to, should (and mustn't / don't have to)",
+ "explain": [
+  "**must** and **have to** = it's necessary. *Must* often shows the speaker's own feeling or a written rule (*Visitors **must** buy a ticket*); *have to* often shows a rule from outside (*I **have to** wear a uniform*).",
+  "**mustn't** = it's not allowed: *You **mustn't** take photos here.* **don't have to** = it's not necessary (but you can): *You **don't have to** pay. It's free!*",
+  "**should / shouldn't** = advice, a good idea: *You **should** try the street food. You **shouldn't** miss the last train.*",
+  "For the past, use **had to** (there is no past of *must*): *We **had to** queue for an hour.* All these verbs are followed by the **base verb** (no *to* after must/should)."
+ ],
+ "examples": [
+  { "en": "You **should** take off your shoes when you enter a Korean home.", "note": "advice / good manners" },
+  { "en": "Visitors wearing hanbok **don't have to** pay to enter the palace.", "note": "not necessary: it's free for them" },
+  { "en": "You **mustn't** touch the paintings in the museum.", "note": "not allowed" },
+  { "en": "Last night we **had to** take a taxi because the subway had closed.", "note": "past of must / have to → had to" }
+ ],
+ "es": "Ojo: **mustn't** = *no debes / está prohibido*, pero **don't have to** = *no hace falta*. *You don't have to come* = *No tienes que venir (si no quieres)*.",
+ "ca": "Compte: **mustn't** = *no has de / està prohibit*, però **don't have to** = *no cal*. *You don't have to pay* = *No cal pagar*.",
+ "questions": [
+  { "type": "mcq", "q": "It's free! You ___ pay.", "options": ["don't have to", "mustn't", "shouldn't"], "explain": "Not necessary → **don't have to**." },
+  { "type": "mcq", "q": "You ___ smoke inside the palace. It's against the rules.", "options": ["mustn't", "don't have to", "should"], "explain": "Not allowed → **mustn't**." },
+  { "type": "mcq", "q": "If you visit Seoul, you ___ try tteokbokki. It's delicious!", "options": ["should", "have", "must to"], "explain": "Advice → **should** + base verb." },
+  { "type": "gap", "q": "Yesterday I ___ (have to) wait two hours for a table.", "answer": "had to", "explain": "Past necessity → **had to**." },
+  { "type": "gap", "q": "Students at my school ___ (have to) wear a uniform every day.", "answer": "have to", "explain": "A rule from outside, present → **have to**." },
+  { "type": "gap", "q": "You look tired. You ___ go to bed earlier.", "answer": "should", "explain": "Advice → **should**." },
+  { "type": "fix", "q": "You must to show your ticket at the gate.", "answer": "You must show your ticket at the gate.", "explain": "No **to** after must: *must show*." },
+  { "type": "fix", "q": "She musted leave early yesterday.", "answer": "She had to leave early yesterday.", "explain": "*Must* has no past form: use **had to**." },
+  { "type": "order", "words": ["You", "shouldn't", "miss", "the", "last", "subway"], "answer": "You shouldn't miss the last subway", "accept": ["You shouldn't miss the last subway."], "explain": "Subject + shouldn't + base verb." },
+  { "type": "order", "words": ["Do", "we", "have", "to", "book", "a", "ticket"], "answer": "Do we have to book a ticket", "accept": ["Do we have to book a ticket?"], "explain": "Question: **Do** + subject + **have to** + verb." }
+ ]
+}

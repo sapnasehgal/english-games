@@ -1,0 +1,44 @@
+{
+ "place": "seoul", "level": "B2",
+ "genre": "Mini talk",
+ "title": "The Next Big Thing",
+ "task": "Give a talk about **something that is becoming popular** (a trend, an app, a sport, a style, a food…). Speculate about **why** it's popular and **whether it will last**, using **modals of deduction** (*must, might, could, can't*).",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "Why Is Everyone Learning Korean?",
+  "parts": [
+   { "label": "Introduction", "text": "A few years ago, almost nobody I knew was learning Korean. Now three of my friends are. So what's going on?", "note": "A **personal observation** as a hook." },
+   { "label": "Why it's popular", "text": "It must have something to do with K-dramas and K-pop. If you watch a show every night, you must pick up a few words without even trying. It can't just be the music, though, because people are taking real classes.", "note": "**must** (confident) and **can't** (impossible)." },
+   { "label": "Other reasons", "text": "Some people might be planning to travel, and others could be interested in Korean food or culture more generally.", "note": "**might / could** for less certain reasons." },
+   { "label": "Will it last?", "text": "Will it last? Trends can disappear quickly, but I think this one might stay, because once you start a language, you don't want to give up. Thanks for listening!", "note": "Give **your prediction** and a reason." }
+  ]
+ },
+ "useful": ["A few years ago, … Now…", "So what's going on?", "It must have something to do with…", "It can't just be…, because…", "Some people might / could…", "Will it last?", "I think it might…"],
+ "think": [
+  "What trend or popular thing will you talk about?",
+  "Who likes it? Since when?",
+  "Why must it be so popular? What can't be the reason?",
+  "What other reasons might there be?",
+  "Will it last? Why or why not?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Then vs now" },
+  { "label": "Why it's popular", "hint": "must / can't" },
+  { "label": "Other reasons", "hint": "might / could" },
+  { "label": "Will it last?", "hint": "My prediction" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used **must** and **can't** to make deductions.",
+  "I used **might** or **could** for less certain ideas.",
+  "I gave my own prediction with a reason.",
+  "I spoke from my cards, not from a script."
+ ],
+ "discuss": [
+  "Which trend from a few years ago has already disappeared?",
+  "Why do some trends spread around the world so fast?",
+  "Have you ever followed a trend you later regretted?",
+  "Is social media good or bad for culture? Why?"
+ ]
+}

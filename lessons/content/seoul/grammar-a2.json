@@ -1,0 +1,31 @@
+{
+ "place": "seoul", "level": "A2",
+ "title": "Bigger, Faster, Taller",
+ "topic": "Comparatives and superlatives",
+ "explain": [
+  "We use **comparatives** to compare two things: *The KTX is **faster than** a bus.*",
+  "Short adjectives add **-er / -est**: *tall → taller → the tallest*, *big → bigger → the biggest* (double the last letter), *busy → busier → the busiest* (y → i).",
+  "Long adjectives use **more / the most**: *interesting → **more** interesting → **the most** interesting*.",
+  "Irregular: *good → **better** → **the best***, *bad → **worse** → **the worst***, *far → **farther** → **the farthest***. Use **than** after a comparative and **the** before a superlative."
+ ],
+ "examples": [
+  { "en": "Lotte World Tower is **taller than** N Seoul Tower.", "note": "short adjective + -er + than" },
+  { "en": "Gyeongbokgung is **the biggest** of Seoul's royal palaces.", "note": "the + superlative (big → biggest)" },
+  { "en": "The subway is **more convenient than** a taxi at rush hour.", "note": "long adjective: more + adjective + than" },
+  { "en": "For me, bibimbap is **the best** food in Korea!", "note": "good → better → the best" }
+ ],
+ "es": "*más alto que* → **taller than**; *el más alto* → **the tallest**. Con adjetivos largos: **more / the most** (*más interesante* → **more interesting**). ¡No digas *more taller*!",
+ "ca": "*més alt que* → **taller than**; *el més alt* → **the tallest**. Amb adjectius llargs: **more / the most**. No diguis *more taller*!",
+ "questions": [
+  { "type": "mcq", "q": "Seoul is ___ than my town.", "options": ["bigger", "more big", "biggest"], "explain": "Short adjective, two things → **bigger than** (double the g)." },
+  { "type": "mcq", "q": "This is ___ restaurant on the street.", "options": ["the most popular", "the popularest", "more popular"], "explain": "Long adjective, superlative → **the most popular**." },
+  { "type": "mcq", "q": "The weather today is ___ than yesterday.", "options": ["worse", "badder", "more bad"], "explain": "bad → **worse** → the worst (irregular)." },
+  { "type": "gap", "q": "Summer in Seoul is ___ (hot) than spring.", "answer": "hotter", "explain": "hot → **hotter** (double the t)." },
+  { "type": "gap", "q": "Myeongdong is one of the ___ (busy) shopping streets in Seoul.", "answer": "busiest", "explain": "busy → **busiest** (y → i + est)." },
+  { "type": "gap", "q": "The palace tour was ___ (interesting) than the shopping trip.", "answer": "more interesting", "explain": "Long adjective → **more interesting than**." },
+  { "type": "fix", "q": "The KTX is more faster than the bus.", "answer": "The KTX is faster than the bus.", "explain": "Don't use **more** with an -er adjective: **faster**." },
+  { "type": "fix", "q": "This is the better kimchi I've ever eaten.", "answer": "This is the best kimchi I've ever eaten.", "explain": "Superlative of good → **the best**." },
+  { "type": "order", "words": ["Busan", "is", "smaller", "than", "Seoul"], "answer": "Busan is smaller than Seoul", "accept": ["Busan is smaller than Seoul."], "explain": "Subject + is + comparative + than + noun." },
+  { "type": "order", "words": ["What", "is", "the", "tallest", "building", "in", "Korea"], "answer": "What is the tallest building in Korea", "accept": ["What is the tallest building in Korea?"], "explain": "Question with **the + superlative**." }
+ ]
+}

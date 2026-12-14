@@ -1,0 +1,44 @@
+{
+ "place": "seoul", "level": "B1",
+ "genre": "Mini talk",
+ "title": "Advice for a Visitor",
+ "task": "Give a talk with **advice for someone visiting your town, city or country** for the first time. Include **rules** they must follow, things they **should** do, things they **shouldn't** do and things they **don't have to** worry about.",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Minho", "accent": "en-US", "gender": "male",
+  "title": "Your First Trip to Seoul",
+  "parts": [
+   { "label": "Introduction", "text": "Are you visiting Seoul soon? Great! Here are my top tips, from someone who grew up here.", "note": "Start with a **question** to the audience." },
+   { "label": "Rules", "text": "On the subway, you mustn't sit in the special seats for older people or pregnant women, even if they're empty. And you have to tap your card when you get on and when you get off.", "note": "**mustn't** (not allowed) and **have to** (necessary)." },
+   { "label": "Advice", "text": "You should definitely visit a palace. If you wear a hanbok, our traditional clothes, you don't have to pay to get in! But you shouldn't try to see everything in one day. Take your time.", "note": "**should / shouldn't** (advice) and **don't have to** (not necessary)." },
+   { "label": "Ending", "text": "Oh, and you don't have to tip in restaurants. Enjoy your trip!", "note": "End with a **quick extra tip**." }
+  ]
+ },
+ "useful": ["Are you visiting… soon?", "You have to…", "You mustn't…", "You should definitely…", "You shouldn't…", "You don't have to…", "Oh, and…", "Enjoy your trip!"],
+ "think": [
+  "Which place will visitors come to? (Your town, city or country)",
+  "What rules must visitors follow? (Transport, shops, places of worship…)",
+  "What should they see, eat or try?",
+  "What shouldn't they do?",
+  "What don't they have to worry about?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Question to visitors" },
+  { "label": "Rules", "hint": "have to / mustn't" },
+  { "label": "Advice", "hint": "should / shouldn't" },
+  { "label": "Ending", "hint": "don't have to + goodbye" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used **have to** or **must** for rules.",
+  "I used **mustn't** and **don't have to** correctly (they mean different things!).",
+  "I gave advice with **should** and **shouldn't**.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "Which rule in another country surprised you the most?",
+  "Should tourists learn some words of the local language? Why?",
+  "What is the best advice anyone has ever given you about travelling?",
+  "Are there too many tourists in some places? What should cities do?"
+ ]
+}

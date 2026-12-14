@@ -1,0 +1,35 @@
+{
+ "place": "seoul", "level": "A2",
+ "genre": "Opinion",
+ "title": "City or Countryside?",
+ "task": "Write your **opinion**: is it better for young people to live in a **big city** or in the **countryside**? Give **two reasons** and use **comparatives** (*bigger, quieter, more exciting than…*). Finish with your opinion again.",
+ "words": [60, 90],
+ "model": {
+  "title": "I Love City Life!",
+  "parts": [
+   { "label": "My opinion", "text": "I think a big city is better for young people than the countryside.", "note": "Say your **opinion** in the first sentence: *I think…*" },
+   { "label": "Reasons", "text": "First, cities like Seoul are more exciting. There are more concerts, cafés and shops. Second, it is easier to travel, because the subway is faster than a bus.", "note": "Give **two reasons** with **First** and **Second**. Use comparatives." },
+   { "label": "Ending", "text": "The countryside is quieter and cleaner, but for me, the city is the best place to live.", "note": "Say something good about the **other side**, then repeat your opinion." }
+  ]
+ },
+ "useful": ["I think…", "In my opinion,", "First,", "Second,", "… is better than…", "more … than…", "but", "For me, … is the best…"],
+ "think": [
+  "Do you live in a city, a town or the countryside?",
+  "What is good about city life? (Think: fun, transport, shops, jobs…)",
+  "What is good about the countryside? (Think: quiet, nature, space…)",
+  "Which is better for young people, in your opinion? Why?"
+ ],
+ "plan": [
+  { "label": "My opinion", "hint": "City or countryside?", "starters": ["I think…", "In my opinion, …"] },
+  { "label": "Reasons", "hint": "Two reasons. Use comparatives.", "starters": ["First, …", "Second, …", "… is more … than…"] },
+  { "label": "Ending", "hint": "One good thing about the other side + your opinion again.", "starters": ["The … is …, but…", "For me, …"] }
+ ],
+ "checklist": [
+  "I said my opinion in the first sentence.",
+  "I gave two reasons (with **First** and **Second**).",
+  "I used at least three comparatives (*bigger, more interesting, better…*).",
+  "I used **than** after my comparatives.",
+  "I said something good about the other side, then my opinion again."
+ ],
+ "improve": "Add **because** to one of your reasons to explain it more (for example: *Cities are more exciting **because** there are more concerts*)."
+}

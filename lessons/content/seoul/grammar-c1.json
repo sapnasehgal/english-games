@@ -1,0 +1,31 @@
+{
+ "place": "seoul", "level": "C1",
+ "title": "The Stream That Should Never Have Been Buried",
+ "topic": "Past modals: should have, could have, must have, needn't have",
+ "explain": [
+  "Use **modal + have + past participle** to talk about the past with judgement, deduction or regret.",
+  "Criticism and regret: **should(n't) have** + pp (*We **should have booked** earlier*). Unrealised possibility: **could have** + pp (*It **could have been** a disaster*).",
+  "Deduction about the past: **must have** (almost sure), **might / may / could have** (possible), **can't / couldn't have** (almost sure it didn't happen): *The city **must have spent** a fortune.*",
+  "**needn't have** + pp = you did it, but it wasn't necessary (*We **needn't have taken** umbrellas*). Compare **didn't need to** + verb = it wasn't necessary (and probably you didn't do it)."
+ ],
+ "examples": [
+  { "en": "Many people now feel the stream **should never have been covered** with a road.", "note": "should (never) have + passive pp: criticism" },
+  { "en": "The engineers **must have faced** huge technical problems.", "note": "must have: confident deduction" },
+  { "en": "Without public support, the project **could easily have failed**.", "note": "could have: an unrealised possibility" },
+  { "en": "We **needn't have worried** about the crowds: the stream was quiet that morning.", "note": "needn't have: unnecessary action that happened" }
+ ],
+ "es": "*Debería haberlo hecho* → **should have done**; *debe de haber pasado* → **must have happened**; *podría haber sido* → **could have been**; *no hacía falta que…* → **needn't have…**.",
+ "ca": "*Hauria d'haver-ho fet* → **should have done**; *deu haver passat* → **must have happened**; *podria haver estat* → **could have been**; *no calia que…* → **needn't have…**.",
+ "questions": [
+  { "type": "mcq", "q": "The restaurant was empty when we arrived. We ___ booked a table after all.", "options": ["needn't have", "mustn't have", "couldn't have"], "explain": "We booked, but it wasn't necessary → **needn't have booked**." },
+  { "type": "mcq", "q": "She knows every street in Seoul. She ___ lived there for years.", "options": ["must have", "should have", "needn't have"], "explain": "Confident deduction about the past → **must have lived**." },
+  { "type": "mcq", "q": "He ___ seen the palace: it was closed for repairs all week.", "options": ["can't have", "mustn't have", "shouldn't have"], "explain": "Almost sure it didn't happen → **can't have seen**." },
+  { "type": "gap", "q": "I missed the last train. I ___ (leave) the party earlier.", "answer": "should have left", "explain": "Regret / criticism → **should have left**." },
+  { "type": "gap", "q": "The old elevated highway ___ (collapse) if it hadn't been removed: it was in poor condition.", "answer": "could have collapsed", "accept": ["might have collapsed", "may have collapsed"], "explain": "An unrealised possibility → **could have collapsed**." },
+  { "type": "gap", "q": "Nobody answered the door. They ___ (go) out.", "answer": "must have gone", "accept": ["might have gone", "may have gone", "could have gone"], "explain": "Deduction about the past → **must have gone** (or *might have gone* if you're less sure)." },
+  { "type": "fix", "q": "You should have tell me you were in Seoul!", "answer": "You should have told me you were in Seoul!", "explain": "After **have**, use the past participle: **told**." },
+  { "type": "fix", "q": "They must had taken the wrong bus.", "answer": "They must have taken the wrong bus.", "explain": "Pattern: **must have** + past participle (not *must had*)." },
+  { "type": "order", "words": ["The", "city", "could", "have", "built", "a", "new", "highway", "instead"], "answer": "The city could have built a new highway instead", "accept": ["The city could have built a new highway instead."], "explain": "could + have + past participle." },
+  { "type": "order", "words": ["We", "needn't", "have", "brought", "so", "much", "money"], "answer": "We needn't have brought so much money", "accept": ["We needn't have brought so much money."], "explain": "needn't + have + past participle." }
+ ]
+}

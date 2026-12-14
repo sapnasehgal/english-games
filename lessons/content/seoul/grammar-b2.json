@@ -1,0 +1,131 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "title": "It Must Be a K-Drama Fan",
+ "topic": "Modals of deduction: must, might, could, can't",
+ "explain": [
+  "We use modal verbs to say **how sure** we are about something in the present, based on evidence.",
+  "**must** = I'm almost sure it's true: *The queue is huge, so the restaurant **must** be good.*",
+  "**might / may / could** = it's possible (maybe): *She **might** be Korean, or she **could** be from Japan.*",
+  "**can't** = I'm almost sure it's NOT true: *That **can't** be the palace: it's a shopping mall!* (Note: the opposite of *must* here is **can't**, not *mustn't*.) For actions now, use **be + -ing**: *He **must be waiting** for someone.*"
+ ],
+ "examples": [
+  {
+   "en": "Everyone's wearing the same T-shirt. They **must be** fans of the same band.",
+   "note": "strong evidence → must"
+  },
+  {
+   "en": "The café is closed. The owner **might be** on holiday.",
+   "note": "possible → might"
+  },
+  {
+   "en": "That **can't be** Namsan: it's on the wrong side of the river.",
+   "note": "impossible → can't"
+  },
+  {
+   "en": "Look at his camera and map. He **must be visiting** Seoul for the first time.",
+   "note": "must + be + -ing (happening now)"
+  }
+ ],
+ "es": "*Debe de ser* → **must be**; *puede que sea* → **might / could be**; *no puede ser* → **can't be**. ¡Para *no puede ser* no uses *mustn't*!",
+ "ca": "*Deu ser* → **must be**; *potser és* → **might / could be**; *no pot ser* → **can't be**. Per a *no pot ser* no facis servir *mustn't*!",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "He's been studying Korean for ten years. He ___ speak it very well.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't"
+   ],
+   "explain": "Strong evidence → **must**."
+  },
+  {
+   "type": "mcq",
+   "q": "That ___ be Jiwoo. She's in Busan this week.",
+   "options": [
+    "can't",
+    "mustn't",
+    "must"
+   ],
+   "explain": "Almost sure it's not true → **can't**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm not sure where Min is. She ___ be at the library.",
+   "options": [
+    "might",
+    "must",
+    "can't"
+   ],
+   "explain": "Just a possibility → **might**."
+  },
+  {
+   "type": "gap",
+   "q": "Everyone outside has an umbrella open. It ___ be raining.",
+   "answer": "must",
+   "explain": "Strong evidence (wet streets, umbrellas) → **must be raining**."
+  },
+  {
+   "type": "gap",
+   "q": "You've walked all day. You ___ be exhausted!",
+   "answer": "must",
+   "explain": "Logical conclusion → **must be**."
+  },
+  {
+   "type": "gap",
+   "q": "This dumpling ___ be vegetarian: I can see pieces of pork in it.",
+   "answer": "can't",
+   "accept": [
+    "cannot"
+   ],
+   "explain": "Evidence shows it's not true → **can't be**."
+  },
+  {
+   "type": "fix",
+   "q": "She mustn't be at home: her car isn't there.",
+   "answer": "She can't be at home: her car isn't there.",
+   "explain": "For deduction, the negative is **can't**, not mustn't."
+  },
+  {
+   "type": "fix",
+   "q": "They must to be tourists: they're looking at a map.",
+   "answer": "They must be tourists: they're looking at a map.",
+   "explain": "No **to** after must."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "concert",
+    "could",
+    "be",
+    "sold",
+    "out",
+    "already"
+   ],
+   "answer": "The concert could be sold out already",
+   "accept": [
+    "The concert could be sold out already."
+   ],
+   "explain": "Subject + could + be + rest."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "must",
+    "be",
+    "waiting",
+    "for",
+    "a",
+    "friend"
+   ],
+   "answer": "He must be waiting for a friend",
+   "accept": [
+    "He must be waiting for a friend."
+   ],
+   "explain": "must + be + -ing for an action happening now."
+  }
+ ]
+}

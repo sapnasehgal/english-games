@@ -1,0 +1,238 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "Canada's Historic Places",
+     "title": "Peggy's Point Lighthouse",
+     "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=2921"
+    },
+    {
+     "who": "Government of Nova Scotia",
+     "title": "Commercial fisheries",
+     "url": "https://novascotia.ca/fish/commercial-fisheries/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: There is, there are",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-are"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Some",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/some"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Any",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/any"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: There is, there are",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-are"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: There is, there are",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-are"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Some",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/some"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Any",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/any"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "Canadian Museum of Immigration at Pier 21",
+     "title": "Historic Pier 21",
+     "url": "https://pier21.ca/research/historic-pier-21"
+    },
+    {
+     "who": "Maritime Museum of the Atlantic",
+     "title": "Explosion in the Narrows: the 1917 Halifax Harbour explosion",
+     "url": "https://maritimemuseum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    },
+    {
+     "who": "Maritime Museum of the Atlantic",
+     "title": "The two ships in collision",
+     "url": "https://maritimemuseum.novascotia.ca/node/123"
+    },
+    {
+     "who": "Canada's Historic Places",
+     "title": "Peggy's Point Lighthouse",
+     "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=2921"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Statistics Canada",
+     "title": "Maple syrup: Canada's gift to the world",
+     "url": "https://www.statcan.gc.ca/o1/en/plus/7493-maple-syrup-canadas-gift-world"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Bluenose",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/bluenose"
+    },
+    {
+     "who": "Burntcoat Head Park",
+     "title": "About Burntcoat Head Park",
+     "url": "https://www.burntcoatheadpark.ca/about-us/"
+    },
+    {
+     "who": "Royal Canadian Mint",
+     "title": "Holding on to the legacy of Bluenose",
+     "url": "https://www.mint.ca/en/blog/2021-10-legacy-of-bluenose"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    },
+    {
+     "who": "Canadian Museum of Immigration at Pier 21",
+     "title": "Historic Pier 21",
+     "url": "https://pier21.ca/research/historic-pier-21"
+    },
+    {
+     "who": "Royal Canadian Mint",
+     "title": "Holding on to the legacy of Bluenose",
+     "url": "https://www.mint.ca/en/blog/2021-10-legacy-of-bluenose"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Canadian Museum of Immigration at Pier 21",
+     "title": "Historic Pier 21",
+     "url": "https://pier21.ca/research/historic-pier-21"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "Parks Canada",
+     "title": "Sable Island horses",
+     "url": "https://parks.canada.ca/pn-np/ns/sable/nature/animaux-animals/chevaux-horses"
+    },
+    {
+     "who": "Parks Canada",
+     "title": "Landscape of Grand Pré",
+     "url": "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02p"
+    },
+    {
+     "who": "Parks Canada",
+     "title": "Sable Island National Park Reserve",
+     "url": "https://parks.canada.ca/pn-np/ns/sable"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reporting verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
+    },
+    {
+     "who": "Parks Canada",
+     "title": "Sable Island horses",
+     "url": "https://parks.canada.ca/pn-np/ns/sable/nature/animaux-animals/chevaux-horses"
+    },
+    {
+     "who": "Parks Canada",
+     "title": "Landscape of Grand Pré",
+     "url": "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02p"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reporting verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Live Science",
+     "title": "Do goldfish really have a 3-second memory?",
+     "url": "https://www.livescience.com/goldfish-memory.html"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reporting verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
+    }
+   ]
+  }
+ }
+}

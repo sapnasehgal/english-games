@@ -1,0 +1,208 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "National Environment and Planning Agency (NEPA)",
+     "title": "The ecology and conservation of sea turtles in Jamaica",
+     "url": "https://www.nepa.gov.jm/sites/default/files/2019-12/The_Ecology_and_Conservation_of_Sea_Turtle_in_Jamaica.pdf"
+    },
+    {
+     "who": "Jamaica Tourist Board",
+     "title": "Jamaica, land of wood and water: history",
+     "url": "https://www.visitjamaica.com/discover-jamaica/people-heritage/history/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: At",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/at"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: On",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/on"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: In",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/in"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "Bob Marley Museum",
+     "title": "Bob Marley Museum",
+     "url": "https://www.bobmarleymuseum.com/"
+    },
+    {
+     "who": "Jamaica Tourist Board",
+     "title": "Jamaica, land of wood and water: history",
+     "url": "https://www.visitjamaica.com/discover-jamaica/people-heritage/history/"
+    },
+    {
+     "who": "Jamaica Information Service",
+     "title": "The history of Jamaica",
+     "url": "https://jis.gov.jm/information/jamaican-history/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: At",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/at"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: In",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/in"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: At",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/at"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "NOAA, Florida Keys National Marine Sanctuary",
+     "title": "Coral reef biodiversity",
+     "url": "https://floridakeys.noaa.gov/corals/biodiversity.html"
+    },
+    {
+     "who": "National Geographic",
+     "title": "How the 'wickedest city on Earth' was sunk by an earthquake",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake"
+    },
+    {
+     "who": "Jamaica National Heritage Trust",
+     "title": "Jamaica National Heritage Trust",
+     "url": "https://jnht.com/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    },
+    {
+     "who": "Bob Marley Museum",
+     "title": "Bob Marley Museum",
+     "url": "https://www.bobmarleymuseum.com/"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Bob Marley Museum",
+     "title": "Bob Marley Museum",
+     "url": "https://www.bobmarleymuseum.com/"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "NOAA, Florida Keys National Marine Sanctuary",
+     "title": "Coral reef biodiversity",
+     "url": "https://floridakeys.noaa.gov/corals/biodiversity.html"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "University of the West Indies, Mona",
+     "title": "Jamaican Language Unit",
+     "url": "https://www.mona.uwi.edu/dllp/node/177"
+    },
+    {
+     "who": "Jamaica Tourist Board",
+     "title": "Visit Jamaica",
+     "url": "https://www.visitjamaica.com/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositional phrases",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositional-phrases"
+    },
+    {
+     "who": "National Geographic",
+     "title": "How the 'wickedest city on Earth' was sunk by an earthquake",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "National Geographic",
+     "title": "How the 'wickedest city on Earth' was sunk by an earthquake",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake"
+    },
+    {
+     "who": "Jamaica National Heritage Trust",
+     "title": "Jamaica National Heritage Trust",
+     "url": "https://jnht.com/"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositional phrases",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositional-phrases"
+    }
+   ]
+  }
+ }
+}

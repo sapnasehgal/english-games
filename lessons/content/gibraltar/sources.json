@@ -1,0 +1,71 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Gibraltar",
+     "url": "https://www.gibraltar.gov.gi/"
+    },
+    {
+     "who": "Natural History Museum",
+     "title": "Barbary macaques: Europe and North Africa's last monkeys",
+     "url": "https://www.nhm.ac.uk/discover/barbary-macaques-europe-and-north-africas-last-monkeys.html"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "UK Parliament, Foreign Affairs Committee",
+     "title": "Overseas Territories: Gibraltar",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmfaff/147/14718.htm"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Gibraltar",
+     "url": "https://www.gibraltar.gov.gi/"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "Gibraltar National Museum",
+     "title": "Gorham's Cave Complex",
+     "url": "https://gibmuseum.gi/world-heritage/gorhams-cave-complex"
+    },
+    {
+     "who": "GOV.UK",
+     "title": "Gorham's Cave Complex becomes UK's 30th World Heritage Site",
+     "url": "https://www.gov.uk/government/news/gorhams-cave-complex-becomes-uks-30th-world-heritage-site"
+    },
+    {
+     "who": "Natural History Museum",
+     "title": "Barbary macaques: Europe and North Africa's last monkeys",
+     "url": "https://www.nhm.ac.uk/discover/barbary-macaques-europe-and-north-africas-last-monkeys.html"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "UK Parliament, Foreign Affairs Committee",
+     "title": "Overseas Territories: Gibraltar",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmfaff/147/14718.htm"
+    },
+    {
+     "who": "Spanish Ministry of Foreign Affairs",
+     "title": "Gibraltar",
+     "url": "https://exteriores.gob.es/en/PoliticaExterior/Paginas/Gibraltar.aspx"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Gibraltar",
+     "url": "https://www.gibraltar.gov.gi/"
+    }
+   ]
+  }
+ }
+}

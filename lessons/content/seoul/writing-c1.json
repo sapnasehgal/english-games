@@ -1,0 +1,41 @@
+{
+ "place": "seoul", "level": "C1",
+ "genre": "Opinion essay",
+ "title": "A Decision We Got Wrong (or Right)",
+ "task": "Write an **opinion essay** about **a past decision** in your town, region or country (a building that was knocked down, a road that was built, a law that was changed, a park that was created…). Was it the right decision? Use **past modals** to judge, speculate and regret (*should have, could have, must have, needn't have, might have*), and consider **more than one viewpoint**.",
+ "words": [250, 320],
+ "model": {
+  "title": "The Stream Beneath the Highway",
+  "parts": [
+   { "label": "Introduction", "text": "For decades, one of Seoul's oldest waterways, the Cheonggyecheon, flowed in darkness beneath concrete and an elevated highway. In 2005 the road was removed and the stream reopened. Looking back, the original decision to bury it seems hard to defend, but it is worth asking whether anyone could have acted differently at the time.", "note": "Introduce the decision and hint at your **nuanced** position." },
+   { "label": "The original decision", "text": "In the decades after the Korean War, the stream was polluted and surrounded by makeshift housing. Covering it must have looked like progress: a modern road for a city in a hurry. Few planners could have imagined that, half a century later, the same road would be seen as a scar.", "note": "*must have looked*, *could have imagined*: **speculate fairly** about the past." },
+   { "label": "The cost", "text": "Even so, the city arguably should have looked for alternatives. By turning a river into a traffic corridor, it lost green space and an important part of its history, and it divided neighbourhoods that might otherwise have grown together.", "note": "*should have looked*, *might have grown*: **criticism** and **unrealised possibilities**." },
+   { "label": "The reversal", "text": "When the restoration was proposed, many people warned that traffic would be chaotic. In fact, they needn't have worried quite so much: public transport absorbed much of it, and the stream now attracts thousands of visitors every day.", "note": "*needn't have worried*: a worry that turned out to be unnecessary." },
+   { "label": "Conclusion", "text": "Perhaps the real lesson is not that the planners of the past were foolish, but that cities should design for change. The decision was wrong, but it was also reversible, and that may be its most useful legacy.", "note": "A **balanced, reflective** conclusion that goes beyond the example." }
+  ]
+ },
+ "useful": ["Looking back,", "… must have seemed…", "Few people could have predicted…", "… arguably should have…", "… might otherwise have…", "In fact, they needn't have…", "Even so,", "Perhaps the real lesson is…"],
+ "think": [
+  "Which past decision in your town, region or country will you write about?",
+  "Why was it made? What must people have been thinking at the time?",
+  "What were the consequences, good and bad?",
+  "What should or could have been done differently? Was anyone's worry unnecessary?",
+  "Overall, was it right or wrong? What lesson can we learn?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The decision + a hint of your position.", "starters": ["For years, …", "Looking back, …"] },
+  { "label": "The original decision", "hint": "Why it was made: speculate fairly.", "starters": ["At the time, … must have seemed…", "Few people could have predicted…"] },
+  { "label": "The cost", "hint": "What went wrong; what should have happened.", "starters": ["Even so, … arguably should have…", "… might otherwise have…"] },
+  { "label": "The other side", "hint": "Benefits, or worries that proved wrong.", "starters": ["On the other hand, …", "In fact, … needn't have…"] },
+  { "label": "Conclusion", "hint": "A reflective lesson.", "starters": ["Perhaps the real lesson is…", "Ultimately, …"] }
+ ],
+ "checklist": [
+  "My essay judges a real past decision and my position is clear but nuanced.",
+  "I used at least five past modals correctly (*should have, could have, must have, might have, needn't have*).",
+  "I speculated fairly about why people made the decision at the time.",
+  "I considered more than one viewpoint.",
+  "My conclusion draws a wider lesson.",
+  "I varied my sentence openings and linking phrases."
+ ],
+ "improve": "Rewrite one direct criticism more diplomatically (for example: *They were wrong* → *They **arguably should have considered** other options*)."
+}

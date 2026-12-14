@@ -39,7 +39,8 @@
     london: ["grammar", "writing", "speaking"],
     newyork: ["grammar", "writing", "speaking"],
     jamaica: ["grammar", "writing", "speaking"],
-    novascotia: ["grammar", "writing", "speaking"]
+    novascotia: ["grammar", "writing", "speaking"],
+    seoul: ["grammar", "writing", "speaking"]
   };
   const ACT_KEY = "cove-activities";
   Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };
@@ -143,6 +144,45 @@
       <p>To earn the ${place.name} ${level} passport stamp, also finish:</p>
       <p class="row" style="justify-content:center">${result.missing.map((k) => `<a class="btn ghost" href="${Cove.ACTIVITY_PAGES[k]}${q}">${Cove.ACTIVITY_NAMES[k]}</a>`).join("")}</p>
       <p class="note">${result.missing.some((k) => k === "read" || k === "grammar") ? "Grammar and Listen &amp; read need 80% or more. " : ""}${result.missing.includes("writing") ? "Writing counts when you finish all five steps. " : ""}${result.missing.includes("speaking") ? "Speaking counts when you finish your practice talk." : ""}</p></div>`;
+  };
+
+  /* 📚 Sources box at the bottom of every lesson activity (lessons/*.html).
+     Sources live in lessons/content/<place>/sources.json:
+       { "accessed": "14 December 2026", "levels": { "A2": { "read": [ {who,title,url}, … ], "grammar": […], "writing": ["original", …], "speaking": […] } } }
+     "original" = the model text was written for The Teaching Cove. Use ORIGINAL sources (museums, official sites,
+     government, UNESCO, encyclopedias), never Wikipedia. The first source is shown; the rest open under "more sources". */
+  Cove.showSources = async function (placeId, level, activity) {
+    const lesson = document.querySelector(".lesson");
+    if (!lesson) return;
+    let box = document.getElementById("sourcesCard");
+    if (!box) {
+      box = document.createElement("section");
+      box.id = "sourcesCard"; box.className = "card";
+      box.style.cssText = "font-size:14px;line-height:1.55";
+      lesson.appendChild(box);
+    }
+    box.hidden = true;
+    let data;
+    try { const r = await fetch(`content/${placeId}/sources.json`); if (!r.ok) return; data = await r.json(); } catch (e) { return; }
+    const list = ((data.levels || {})[level] || {})[activity] || [];
+    const orig = list.includes("original");
+    const refs = list.filter((x) => x && x.url);
+    if (!refs.length && !orig) return;
+    const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    // Harvard-style reference: Who (n.d.) Title. Available at: URL (Accessed: date).
+    const cite = (x) => `${esc(x.who)} (n.d.) <i>${esc(x.title)}</i>. Available at: <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--deep-sea);word-break:break-all">${esc(x.url)}</a> (Accessed: ${esc(data.accessed || "")}).`;
+    const intro = activity === "read"
+      ? "The listening and reading texts were written for The Teaching Cove. The facts in them come from:"
+      : activity === "grammar"
+        ? "Grammar explanations were written for The Teaching Cove, based on:"
+        : (orig ? "The model text was written for The Teaching Cove (it is original)." + (refs.length ? " Facts and grammar come from:" : "") : "Sources:");
+    const [first, ...more] = refs;
+    box.innerHTML = `<p class="part-label" style="margin:0 0 4px">📚 Sources</p>
+      <p style="margin:0 0 8px;color:var(--muted)">${intro}</p>
+      ${first ? `<p style="margin:0">${cite(first)}</p>` : ""}
+      ${more.length ? `<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--deep-sea);font-weight:900">+ ${more.length} more source${more.length > 1 ? "s" : ""}</summary><ul style="margin:8px 0 0;padding-left:20px">${more.map((x) => `<li style="margin:6px 0">${cite(x)}</li>`).join("")}</ul></details>` : ""}
+      <p style="margin:10px 0 0;color:var(--muted);font-size:13px">💡 Good writers always say where their information comes from. Try it in your own writing!</p>`;
+    box.hidden = false;
   };
 
   Cove.flagStampSVG = function (place, date) {

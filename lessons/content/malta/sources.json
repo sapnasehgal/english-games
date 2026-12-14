@@ -1,0 +1,61 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131"
+    },
+    {
+     "who": "Malta Tourism Authority",
+     "title": "Visit Malta",
+     "url": "https://www.visitmalta.com/en/"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "The Gazette",
+     "title": "This month in history: Malta's George Cross",
+     "url": "https://www.thegazette.co.uk/all-notices/content/100008"
+    },
+    {
+     "who": "Heritage Malta",
+     "title": "Heritage Malta",
+     "url": "https://heritagemalta.mt/"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "Megalithic Temples of Malta",
+     "url": "https://whc.unesco.org/en/list/132"
+    },
+    {
+     "who": "Heritage Malta",
+     "title": "Heritage Malta",
+     "url": "https://heritagemalta.mt/"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "Heritage Malta",
+     "title": "Heritage Malta",
+     "url": "https://heritagemalta.mt/"
+    },
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131"
+    }
+   ]
+  }
+ }
+}

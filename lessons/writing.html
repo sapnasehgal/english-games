@@ -131,6 +131,7 @@ async function load() {
     const res = await fetch(`content/${placeId}/writing-${level.toLowerCase()}.json`);
     if (!res.ok) throw new Error('missing');
     data = await res.json();
+    Cove.showSources(placeId, level, 'writing');
   } catch (e) {
     $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
   }

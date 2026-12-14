@@ -1,0 +1,41 @@
+{
+ "place": "seoul", "level": "B2",
+ "genre": "Opinion",
+ "title": "Why Is It So Popular?",
+ "task": "Choose something that is **hugely popular** where you live (a band, a sport, a game, an app, a food, a show…). Write an **opinion article** explaining **why** you think it's so popular. Use **modals of deduction** to speculate (*It must be…, it might be…, it can't just be…*) and give **your own view** at the end.",
+ "words": [180, 230],
+ "model": {
+  "title": "Why the World Fell for K-Pop",
+  "parts": [
+   { "label": "Introduction", "text": "Twenty years ago, few people outside Asia could name a Korean band. Today, K-pop groups fill stadiums from Mexico City to Paris. So what's the secret? I don't think there's just one answer.", "note": "Start with a **contrast** (then vs now) and a **question**." },
+   { "label": "Reason 1", "text": "The music itself can't be the only reason, because many countries make catchy pop. It must be the whole package: the songs, the sharp choreography and the music videos, which feel more like short films.", "note": "*can't be… it must be…*: rule one idea out, then make a **confident deduction**." },
+   { "label": "Reason 2", "text": "Social media must also play a huge part. Fans can watch rehearsals, behind-the-scenes clips and live chats every day, so they might feel they actually know the band members.", "note": "*must, might*: different levels of **certainty**." },
+   { "label": "Another view", "text": "Critics argue that the success could simply be the result of clever marketing by big entertainment companies. That may be partly true, but marketing alone can't make millions of people learn Korean lyrics.", "note": "Present a **counter-argument** fairly, then respond." },
+   { "label": "My view", "text": "In my view, K-pop is popular because it makes fans feel part of something. That's why it might last much longer than people expect.", "note": "End with **your own opinion** and a prediction." }
+  ]
+ },
+ "useful": ["So what's the secret?", "It can't just be…", "It must be…", "… might / could also…", "Critics argue that…", "That may be partly true, but…", "In my view,", "That's why…"],
+ "think": [
+  "What is very popular where you live (or worldwide) right now?",
+  "Who likes it? Since when?",
+  "What might explain its popularity? Think of three possible reasons.",
+  "Which reason can't be the whole answer? Why?",
+  "What do critics say about it? What do YOU think?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Then vs now + a question.", "starters": ["A few years ago, …", "So why is it so popular?"] },
+  { "label": "Reason 1", "hint": "Rule something out, then deduce.", "starters": ["It can't just be…, because…", "It must be…"] },
+  { "label": "Reason 2", "hint": "Another possible reason (less certain).", "starters": ["… might also…", "Another reason could be…"] },
+  { "label": "Another view", "hint": "What critics say + your answer.", "starters": ["Critics argue that…", "That may be partly true, but…"] },
+  { "label": "My view", "hint": "Your opinion + a prediction.", "starters": ["In my view, …", "That's why…"] }
+ ],
+ "checklist": [
+  "I explained why something is popular, with at least two reasons.",
+  "I used **must**, **might/could** and **can't** for deduction (at least four times).",
+  "I included a counter-argument and responded to it.",
+  "My own opinion is clear at the end.",
+  "I used linking words for contrast (*but, however, although*).",
+  "My paragraphs each have one main idea."
+ ],
+ "improve": "Turn one plain sentence into a deduction (for example: *Fans like the videos* → *Fans **must** love the videos, because they watch them again and again*)."
+}

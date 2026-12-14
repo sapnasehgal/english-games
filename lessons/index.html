@@ -239,6 +239,7 @@ async function load() {
     const r = await fetch(`content/${place.id}/${level.toLowerCase()}.json`);
     if (!r.ok) throw new Error();
     lesson = await r.json();
+    Cove.showSources(place.id, level, 'read');
   } catch (e) {
     $('title').textContent = 'The lesson could not load';
     $('sub').textContent = 'Please open it from the website (not as a file on your computer).';

@@ -1,0 +1,44 @@
+{
+ "place": "seoul", "level": "C1",
+ "genre": "Mini talk",
+ "title": "A Lesson from the Past",
+ "task": "Give a talk about **a mistake or a missed opportunity** (from history, your town, or your own life) and **what we can learn from it**. Use a range of **past modals**: *should have, could have, might have, must have, needn't have*.",
+ "seconds": [120, 150],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "The Stream Seoul Lost and Found",
+  "parts": [
+   { "label": "Introduction", "text": "Imagine paving over a river to build a motorway, and then, decades later, tearing the motorway down to bring the river back. That's exactly what happened in central Seoul.", "note": "Open with an **'imagine'** hook." },
+   { "label": "What happened", "text": "After the Korean War, the Cheonggyecheon stream was polluted and lined with shacks. Covering it must have seemed the obvious solution, and later an elevated highway was built on top.", "note": "*must have seemed*: **speculating** about past thinking." },
+   { "label": "Looking back", "text": "With hindsight, the city should have looked for ways to clean the stream rather than hide it. It could have become a green space decades earlier, and the area might have developed very differently.", "note": "*should have, could have, might have*: **judging** the past." },
+   { "label": "The lesson", "text": "When the restoration was finally announced, critics predicted traffic chaos. As it turned out, they needn't have worried so much. For me, the lesson is that a decision isn't really a failure if you're brave enough to reverse it. Thank you.", "note": "*needn't have worried* + a **wider lesson**." }
+  ]
+ },
+ "useful": ["Imagine…", "At the time, … must have seemed…", "With hindsight, …", "… should have… rather than…", "… could have… / might have…", "As it turned out, … needn't have…", "For me, the lesson is…"],
+ "think": [
+  "Which mistake or missed opportunity will you talk about? (History, your town, your life)",
+  "Why did people make that decision? What must they have been thinking?",
+  "What should or could they have done instead?",
+  "Was anyone worried unnecessarily?",
+  "What is the wider lesson?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "Imagine… hook" },
+  { "label": "What happened", "hint": "must have seemed" },
+  { "label": "Looking back", "hint": "should / could / might have" },
+  { "label": "The lesson", "hint": "needn't have + lesson" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used at least four different past modals correctly.",
+  "I speculated fairly about why people acted as they did.",
+  "I ended with a clear, wider lesson.",
+  "I varied my intonation and paused for effect."
+ ],
+ "discuss": [
+  "Is it fair to judge past decisions with today's knowledge?",
+  "Should cities give space back to nature, even if it costs money?",
+  "What is one decision your country should have made differently?",
+  "Is it a strength or a weakness for a leader to admit a mistake?"
+ ]
+}

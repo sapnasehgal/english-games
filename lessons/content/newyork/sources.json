@@ -1,0 +1,188 @@
+{
+ "accessed": "14 December 2026",
+ "levels": {
+  "A2": {
+   "read": [
+    {
+     "who": "Central Park Conservancy",
+     "title": "About Central Park",
+     "url": "https://www.centralparknyc.org/about"
+    },
+    {
+     "who": "NYC Department of Transportation",
+     "title": "Staten Island Ferry facts",
+     "url": "https://www.nyc.gov/html/dot/html/ferrybus/ferry-facts.shtml"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    }
+   ]
+  },
+  "B1": {
+   "read": [
+    {
+     "who": "National Park Service",
+     "title": "Ellis Island",
+     "url": "https://www.nps.gov/elis/index.htm"
+    },
+    {
+     "who": "American Society of Civil Engineers",
+     "title": "Brooklyn Bridge",
+     "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/brooklyn-bridge"
+    },
+    {
+     "who": "HISTORY.com",
+     "title": "Brooklyn Bridge opens",
+     "url": "https://www.history.com/this-day-in-history/may-24/brooklyn-bridge-opens"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+    }
+   ]
+  },
+  "B2": {
+   "read": [
+    {
+     "who": "Grand Central Terminal",
+     "title": "History",
+     "url": "https://grandcentralterminal.com/history/"
+    },
+    {
+     "who": "Friends of the High Line",
+     "title": "History of the High Line",
+     "url": "https://www.thehighline.org/history/"
+    },
+    {
+     "who": "National Geographic",
+     "title": "New York's High Line",
+     "url": "https://www.nationalgeographic.com/magazine/article/new-york-highline"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous-i-have-been-working"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous-i-have-been-working"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present perfect continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous-i-have-been-working"
+    }
+   ]
+  },
+  "C1": {
+   "read": [
+    {
+     "who": "Museum of the City of New York",
+     "title": "People of New Amsterdam",
+     "url": "https://mcny.org/node/6995"
+    },
+    {
+     "who": "Museum of the City of New York",
+     "title": "The Greatest Grid: The Master Plan of Manhattan, 1811–2011",
+     "url": "https://thegreatestgrid.mcny.org/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Inversion",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Cleft sentences",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/cleft-sentences"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Inversion",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Cleft sentences",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/cleft-sentences"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Cleft sentences",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/cleft-sentences"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Inversion",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+    }
+   ]
+  }
+ }
+}
