@@ -127,17 +127,23 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
   - Private: only the student and Dr. Sapna see the full profile (Supabase row-level security). Any leaderboard shows only first name + avatar
   - Avatar maker can be built before login (saved on the device first)
 
-## Speaking (Dec 13, 2026, piece 1 built, NOT yet published)
+## Speaking (Dec 13, 2026: PUBLISHED, migrations 004 + 005 RUN, tested end to end by Dr. Sapna with a test student)
 - lessons/speaking.html?place=&level= ; content lessons/content/<place>/speaking-<level>.json (task, seconds [min,max], model {speaker, accent en-GB/en-US, gender, title, parts}, useful, think, cards [{label,hint}], checklist, discuss = class discussion questions)
 - 5 steps Listen (model talk, browser voice, words hidden first) / Think / Cue cards (max 5 words per card, so students don't read) / Speak (student's avatar on a stage, 1-min prep, timer, MediaRecorder recording, listen back) / Check (checklist, reflection, Finish)
 - Recordings stay in the browser tab; uploaded ONLY when a student presses Send, and only with consent: Dr. Sapna adds the student to table speaking_consent (migration 004_speaking.sql: speaking_consent, speaking_submissions + feedback, view speaking_for_teacher, PRIVATE storage bucket "speaking" (folder per user id), activity "speaking" allowed in activity_progress). Migration 004 must be RUN by Dr. Sapna. Delete recordings each term (Storage → speaking)
 - Stamp: Speaking counts when the practice talk is finished (no upload needed). Added per place via EXTRA_ACTIVITIES in passport.js (only london so far). Cove.activityLinksHTML / Cove.hasActivity build the activity links
 - my-writing.html is now "My work": writing + sent talks (signed URLs) + feedback
-- Migration 004 RUN? (Dr. Sapna was given the SQL Dec 13). Published Dec 13 (commit 8a97b15)
-- Consent IN THE SITE (Dec 13): consent.html (parent/guardian or student 14+ e-signs: name, relationship, 4 ticks, typed signature; form_version) → speaking_consent row approved=false → Dr. Sapna checks (view consent_for_teacher) and ticks approved in speaking_consent. Withdraw button deletes form + recordings. privacy.html = full privacy notice (free page, "Privacy" link added to every footer by cove-auth.js). Contact in shared/privacy-contact.js: info@drsapnaconsulting.com (Dec 13, may change). Migration 005_consent_form.sql must be RUN. Speaking page: logged-in students without a form get a "👪 Get a parent / Do this later" box once per visit
+- Consent IN THE SITE (Dec 13): consent.html (parent/guardian or student 14+ e-signs: name, relationship, 4 ticks, typed signature; form_version) → speaking_consent row approved=false → Dr. Sapna checks (view consent_for_teacher) and ticks approved in speaking_consent. Withdraw button deletes form + recordings. privacy.html = full privacy notice (free page, "Privacy" link added to every footer by cove-auth.js). Contact in shared/privacy-contact.js: info@drsapnaconsulting.com (Dec 13, may change). Migration 005 run Dec 13. Approve: Table Editor → speaking_consent → approved = TRUE. Speaking page: logged-in students without a form get a "👪 Get a parent / Do this later" box once per visit
 - Idea for later: teacher page in the site (approve forms, listen, write feedback) + email alerts (needs Resend/Brevo)
 - TO DO: speaking for New York, Kingston, then the other places with their grammar/writing batches
 - Site-wide (Dec 13): every pop-up (.overlay > .dialog, .modal-backdrop > .modal) gets an ✕ + Esc (cove-auth.js addCloseButtons; closed game boxes leave a "↩ <title>" button to reopen). Every page with cove-auth gets Map + 🛂 Passport in the top bar (games' "Home" renamed Map)
+
+## RESUME HERE (after Dec 13, 2026)
+Everything above is published (last commit 9d0da08). Good next builds, in order:
+1. Speaking for New York + Kingston (same JSON format as london/speaking-*.json; add "speaking" to EXTRA_ACTIVITIES)
+2. Grammar + writing + speaking for Halifax, Seoul, Singapore, Malta, Gibraltar (plans below)
+3. Teacher page in the site (approve permission forms, listen to talks, read writing, write feedback) + email alerts (Resend/Brevo)
+Reminders for Dr. Sapna: delete recordings at the end of each term (Storage → speaking); monthly CSV backup of tables.
 
 ## NEXT STEPS (resume here)
 - Dec 13: Tess moved to KINGSTON, JAMAICA (8th place, id "jamaica", lessons A2-C1: Shanice turtle-beach guide A2 GB f, Bob Marley Museum audio guide B1 GB m, Jess B2 US f, Tom C1 GB m; British spelling). Henry is alone at the Cove.
