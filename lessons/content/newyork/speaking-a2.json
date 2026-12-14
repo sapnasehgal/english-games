@@ -1,0 +1,41 @@
+{
+ "place": "newyork", "level": "A2",
+ "genre": "Mini talk",
+ "title": "A Normal Day and Today",
+ "task": "Give a short talk about **your normal day** and **what you are doing this week**. Use the **present simple** for habits (*I get up at 7*) and the **present continuous** for now (*This week I'm staying with my aunt*). Look at your cue cards and talk!",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Maria", "accent": "en-US", "gender": "female",
+  "title": "My Day on the Ferry",
+  "parts": [
+   { "label": "Start", "text": "Hi! I'm Maria, and I work on the Staten Island Ferry in New York.", "note": "Say **who** you are first." },
+   { "label": "A normal day", "text": "I usually get up at six. I take the bus to the ferry, and I talk to visitors all day. I love my job!", "note": "**Present simple** for things you do every day: *I get up, I take, I talk*." },
+   { "label": "This week", "text": "But this week is different. I'm not working, because I'm visiting my sister in Chicago. We're having a great time! Thank you for listening.", "note": "**Present continuous** for now or this week: *I'm visiting, we're having*." }
+  ]
+ },
+ "useful": ["I usually…", "I always / never…", "Every day,", "But this week,", "Right now, I'm…", "I love… because…", "Thank you for listening!"],
+ "think": [
+  "What time do you get up? What do you do in the morning?",
+  "What do you usually do in the afternoon or evening?",
+  "What is different this week? What are you doing now?",
+  "What do you love about your day?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "Who are you?" },
+  { "label": "A normal day", "hint": "Two or three habits" },
+  { "label": "This week", "hint": "What's different now?" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used the present simple for habits (*I get up, I go*).",
+  "I used the present continuous for now (*I'm visiting, I'm learning*).",
+  "I used **usually**, **always** or **never**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What do you usually do at the weekend?",
+  "What are you learning at the moment?",
+  "Do you prefer mornings or evenings? Why?",
+  "What do you think people in New York do on a normal day?"
+ ]
+}

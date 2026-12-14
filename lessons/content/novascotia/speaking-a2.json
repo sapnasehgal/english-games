@@ -1,0 +1,41 @@
+{
+ "place": "novascotia", "level": "A2",
+ "genre": "Mini talk",
+ "title": "What's in My Town?",
+ "task": "Give a short talk about **your town or neighbourhood**. Say what there **is** and what there **isn't**. Use **there is / there are** with **some** and **any**, and say what you like best.",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Claire", "accent": "en-US", "gender": "female",
+  "title": "My Village by the Sea",
+  "parts": [
+   { "label": "Start", "text": "Hi, I'm Claire. I live in a small fishing village near Peggy's Cove, in Nova Scotia.", "note": "Say **where** you live." },
+   { "label": "What's there", "text": "There's a famous lighthouse on the rocks, and there are some colourful houses and fishing boats. There's a little café too. But there aren't any big shops, and there isn't a cinema.", "note": "**There's / There are some** for things you have. **There aren't any / There isn't a** for things you don't have." },
+   { "label": "End", "text": "My favourite place is the harbour, because it's quiet and I can watch the boats. Thank you for listening!", "note": "Say your **favourite** place and **why**." }
+  ]
+ },
+ "useful": ["I live in…", "There's a…", "There are some…", "There isn't a…", "There aren't any…", "My favourite place is… because…", "Thank you for listening!"],
+ "think": [
+  "Where do you live? Is it big or small?",
+  "What is there in your town or neighbourhood? Name three things.",
+  "What isn't there? What would you like to have?",
+  "What is your favourite place there? Why?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "Where do you live?" },
+  { "label": "What's there", "hint": "There is / isn't…" },
+  { "label": "End", "hint": "Favourite place + why" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **there is** and **there are**.",
+  "I used **some** and **any** correctly.",
+  "I said what my favourite place is and why.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is there anything for teenagers to do in your town?",
+  "What would you add to your town if you could?",
+  "Would you like to live in a fishing village? Why or why not?",
+  "Are there any famous places near where you live?"
+ ]
+}

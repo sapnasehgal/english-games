@@ -1,0 +1,45 @@
+{
+ "place": "jamaica", "level": "C1",
+ "genre": "Mini talk",
+ "title": "A Change I'd Like to See",
+ "task": "Give a persuasive talk about **one change you would like to see** in your town, school or country. Use at least **five advanced prepositional phrases**: *in terms of, with regard to, in favour of, on behalf of, in the long run, at the expense of, by means of, in spite of…*",
+ "seconds": [120, 180],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "Streets for People",
+  "parts": [
+   { "label": "Opening", "text": "Picture your town's main street on a Saturday. Now ask yourself: who is it really designed for? In most places, the honest answer is cars, and that's what I'd like to change.", "note": "Ask the audience to **picture** something: it pulls them in." },
+   { "label": "The problem", "text": "In terms of space, cars take up most of our streets, yet many people don't own one. We've been building towns at the expense of pedestrians, children and older people, often without even noticing.", "note": "*In terms of* (about a specific aspect), *at the expense of* (with a cost to)." },
+   { "label": "The proposal", "text": "I'm in favour of turning at least one central street in every town into a car-free zone, with trees, benches and space for markets. With regard to deliveries, they could be made early in the morning, or by means of electric cargo bikes.", "note": "*In favour of* + noun / -ing. *With regard to* introduces a possible objection." },
+   { "label": "Conclusion", "text": "In spite of the protests these plans often face at first, cities that have tried it rarely go back. In the long run, a street full of people is better for business, for health and for community. So, on behalf of everyone who walks: let's give the streets back. Thank you.", "note": "*In spite of*, *in the long run*, *on behalf of*: a strong, rhythmical ending." }
+  ]
+ },
+ "useful": ["Picture…", "In terms of…,", "With regard to…,", "I'm strongly in favour of…", "at the expense of…", "by means of…", "In spite of…,", "In the long run,"],
+ "think": [
+  "What change would you like to see? Where?",
+  "What is the problem now? Who suffers from it?",
+  "What exactly do you propose? How would it work?",
+  "What objections might people raise, and how would you answer them?",
+  "What is your strongest final argument?"
+ ],
+ "cards": [
+  { "label": "Opening", "hint": "Picture this…" },
+  { "label": "The problem", "hint": "in terms of…" },
+  { "label": "The proposal", "hint": "in favour of + objection" },
+  { "label": "Conclusion", "hint": "in the long run…" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used at least five advanced prepositional phrases correctly.",
+  "I answered at least one objection to my idea.",
+  "My talk had a clear structure: problem, proposal, conclusion.",
+  "My ending was persuasive and memorable.",
+  "I spoke from keywords, with natural pauses, and kept going after slips."
+ ],
+ "discuss": [
+  "Should city centres be car-free? Who would win and who would lose?",
+  "What is one law you would change if you could?",
+  "Do young people have enough say in how their towns are run?",
+  "How can tourism help a place without changing it too much?"
+ ]
+}

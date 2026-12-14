@@ -1,0 +1,44 @@
+{
+ "place": "newyork", "level": "B2",
+ "genre": "Mini talk",
+ "title": "Something I've Been Working On",
+ "task": "Give a talk about **a project, hobby or skill you've been working on** recently. Use the **present perfect continuous** for the activity and how long (*I've been learning the guitar for six months*) and the **present perfect simple** for results (*I've learned five songs*).",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Hannah", "accent": "en-GB", "gender": "female",
+  "title": "My Podcast Project",
+  "parts": [
+   { "label": "Hook", "text": "If you'd told me a year ago that I'd be talking into a microphone every week, I'd have laughed. But for the last eleven months, I've been making a travel podcast.", "note": "A surprising start makes people want to listen." },
+   { "label": "The process", "text": "I've been recording episodes in different cities, and lately I've been spending a lot of time in New York. I've been interviewing people on the subway, in diners, even on the Staten Island Ferry.", "note": "**Present perfect continuous** for an activity that started in the past and is still going on." },
+   { "label": "Results", "text": "So far, I've published thirty episodes, and I've learned a huge amount about editing. Honestly, the hardest part hasn't been the technology: it's been finding the courage to talk to strangers.", "note": "**Present perfect simple** for results you can count: *I've published thirty episodes*." },
+   { "label": "What's next", "text": "My next goal is to reach a thousand listeners. If you've been thinking about starting a project, my advice is simple: just start, and improve as you go. Thank you!", "note": "End with a goal or advice for the audience." }
+  ]
+ },
+ "useful": ["For the last… months,", "Lately, I've been…", "I've been …ing since…", "So far, I've…", "The hardest part has been…", "I've realised that…", "My next goal is…", "My advice is…"],
+ "think": [
+  "What project, hobby or skill have you been working on? Since when?",
+  "What have you been doing to improve? (lessons, practice, videos…)",
+  "What have you achieved so far? (numbers help!)",
+  "What has been difficult, and how have you dealt with it?",
+  "What's your next goal? What advice would you give others?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Surprising start" },
+  { "label": "The process", "hint": "I've been …ing" },
+  { "label": "Results", "hint": "So far, I've…" },
+  { "label": "What's next", "hint": "Goal + advice" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used the present perfect continuous (*I've been practising*).",
+  "I used **for** or **since** to say how long.",
+  "I used the present perfect simple for results (*I've finished three…*).",
+  "I sounded natural: I looked up, paused and didn't read."
+ ],
+ "discuss": [
+  "What have you been learning outside school or work recently?",
+  "Is it better to learn a skill alone or with a teacher? Why?",
+  "How long does it take to get good at something?",
+  "What have you been wanting to try for a long time?"
+ ]
+}

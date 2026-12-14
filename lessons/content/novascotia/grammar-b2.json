@@ -1,0 +1,31 @@
+{
+ "place": "novascotia", "level": "B2",
+ "title": "A Schooner Is Being Restored",
+ "topic": "The passive in all tenses (and with modals)",
+ "explain": [
+  "The passive can be used in **every tense**: change the form of **be**, then add the **past participle**.",
+  "Present continuous: **is / are being** + pp (*The ship **is being repaired***). Present perfect: **has / have been** + pp (*The harbour **has been cleaned***). Past perfect: **had been** + pp.",
+  "Future and modals: **will be / can be / must be / should be** + pp (*Tickets **can be bought** online*). Going to: ***is going to be** opened.*",
+  "With verbs like *give, offer, send*, the **person** often becomes the subject: *Visitors **were given** a map.*"
+ ],
+ "examples": [
+  { "en": "An old wooden schooner **is being restored** in Lunenburg this winter.", "note": "present continuous passive" },
+  { "en": "The Bluenose **has been shown** on the Canadian ten-cent coin since 1937.", "note": "present perfect passive" },
+  { "en": "By the time the rescue boats arrived, the cargo **had been lost**.", "note": "past perfect passive" },
+  { "en": "Tide times **should be checked** before you walk on the beach.", "note": "modal passive: should be + pp" }
+ ],
+ "es": "*Se está restaurando el barco* → **The ship is being restored**. *Se han vendido todas las entradas* → **All the tickets have been sold**. ¡Cuidado con el orden: be + participio!",
+ "ca": "*S'està restaurant el vaixell* → **The ship is being restored**. *S'han venut totes les entrades* → **All the tickets have been sold**.",
+ "questions": [
+  { "type": "mcq", "q": "A new visitor centre ___ at the moment.", "options": ["is being built", "is building", "has being built"], "explain": "Happening now + passive → **is being built**." },
+  { "type": "mcq", "q": "Over a million immigrants ___ through Pier 21 between 1928 and 1971.", "options": ["were processed", "have been processed", "are processed"], "explain": "A finished period in the past → past simple passive: **were processed**." },
+  { "type": "mcq", "q": "Visitors ___ to stay off the dark rocks near the sea.", "options": ["are warned", "warn", "are warning"], "explain": "Visitors don't warn: they **are warned** (present passive)." },
+  { "type": "gap", "q": "The lighthouse ___ (photograph) millions of times since it was built.", "answer": "has been photographed", "explain": "From the past until now → present perfect passive: **has been photographed**." },
+  { "type": "gap", "q": "Next year, the old pier ___ (replace) with a new one.", "answer": "will be replaced", "accept": ["is going to be replaced"], "explain": "Future passive: **will be replaced**." },
+  { "type": "gap", "q": "When we arrived, the whale-watching tour ___ already ___ (cancel).", "answer": "had been cancelled", "accept": ["had been canceled", "had already been cancelled", "had already been canceled"], "explain": "Before another past moment → past perfect passive: **had (already) been cancelled**." },
+  { "type": "fix", "q": "The road is repairing this week, so take the coast route.", "answer": "The road is being repaired this week, so take the coast route.", "explain": "The road doesn't repair anything: **is being repaired**." },
+  { "type": "fix", "q": "Life jackets must worn on all boats.", "answer": "Life jackets must be worn on all boats.", "explain": "Modal passive: **must be** + past participle." },
+  { "type": "order", "words": ["The", "museum", "has", "been", "visited", "by", "many", "families"], "answer": "The museum has been visited by many families", "accept": ["The museum has been visited by many families."], "explain": "has been + past participle + by + agent." },
+  { "type": "order", "words": ["We", "were", "given", "a", "map", "of", "the", "trail"], "answer": "We were given a map of the trail", "accept": ["We were given a map of the trail."], "explain": "The person as subject: **We were given** + thing." }
+ ]
+}

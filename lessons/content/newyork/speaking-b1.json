@@ -1,0 +1,43 @@
+{
+ "place": "newyork", "level": "B1",
+ "genre": "Mini talk",
+ "title": "Places I've Been",
+ "task": "Give a talk about **places you have been** and one place you **have never been** but want to visit. Use the **present perfect** for experiences (*I've been to…*, *I've never…*) and the **past simple** for details (*I went there in 2023. It was…*).",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Carlos", "accent": "en-US", "gender": "male",
+  "title": "Big Cities and Small Towns",
+  "parts": [
+   { "label": "Opening", "text": "Have you ever been somewhere that surprised you? I'd like to talk about the places I've been, and one place I've always wanted to see.", "note": "A **question** is a friendly way to start." },
+   { "label": "Experiences", "text": "I've been to quite a few cities. I've been to Mexico City twice, and I've visited Toronto once. But my favorite trip was to New York. I went there two years ago with my best friend, and we walked across the Brooklyn Bridge at sunset. It was amazing.", "note": "**Present perfect** for life experience (no time), then **past simple** when you say **when** and **what happened**." },
+   { "label": "Never… yet", "text": "However, I've never been to Asia. I've seen lots of videos of Seoul, and I've already started saving money for a ticket.", "note": "*never, already, yet* go with the present perfect." },
+   { "label": "Ending", "text": "So that's my dream for next year. What about you? Where have you been? Thanks for listening.", "note": "End by asking your audience a question." }
+  ]
+ },
+ "useful": ["Have you ever…?", "I've been to… twice.", "I've never…", "I went there in…", "It was…", "My favourite trip was…", "I've already…", "What about you?"],
+ "think": [
+  "Which places (towns, cities, countries) have you been to?",
+  "Which trip was your favourite? When did you go? What happened?",
+  "Where have you never been, but want to go? Why?",
+  "What have you already done to get ready for that trip (or what haven't you done yet)?"
+ ],
+ "cards": [
+  { "label": "Opening", "hint": "A question" },
+  { "label": "Experiences", "hint": "Places + one story" },
+  { "label": "Never… yet", "hint": "Your dream place" },
+  { "label": "Ending", "hint": "Ask the audience" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used the present perfect for experiences (*I've been, I've never*).",
+  "I used the past simple when I said **when** (*I went there in…*).",
+  "I used **never**, **already** or **yet**.",
+  "I asked my audience a question at the end."
+ ],
+ "discuss": [
+  "Have you ever been to a big city? What did you think of it?",
+  "What's the most interesting place you've visited?",
+  "Have you ever tried food from another country that you didn't like?",
+  "Which famous place in New York would you most like to see? Why?"
+ ]
+}

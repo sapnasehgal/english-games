@@ -1,0 +1,31 @@
+{
+ "place": "novascotia", "level": "C1",
+ "title": "The Island That Is Said to Move",
+ "topic": "Impersonal passives: It is said that… / is thought to…",
+ "explain": [
+  "To report what people in general say, think or believe, use **impersonal passives**. They sound objective and are common in news and academic writing.",
+  "Pattern 1: **It + passive verb + that-clause**: ***It is said that** the island moves east every year.* Common verbs: *say, think, believe, report, claim, estimate, expect, know*.",
+  "Pattern 2: **Subject + passive verb + to-infinitive**: *The island **is said to move** east.* For the past, use the **perfect infinitive**: *The horses **are thought to have arrived** in the 1700s.*",
+  "For actions in progress, use the **continuous infinitive**: *The dunes **are believed to be shifting**.* Note: *There* can be the subject too: ***There are thought to be** about 500 horses.*"
+ ],
+ "examples": [
+  { "en": "**It is estimated that** hundreds of ships have been wrecked around Sable Island.", "note": "It + passive + that-clause" },
+  { "en": "The wild horses **are thought to have been brought** to the island in the 18th century.", "note": "subject + passive + perfect passive infinitive" },
+  { "en": "**There are believed to be** around 400 horses on the island today.", "note": "There + passive + to be" },
+  { "en": "Climate change **is expected to affect** the island's dunes.", "note": "subject + passive + to-infinitive (future)" }
+ ],
+ "es": "Equivale a *se dice que…*, *se cree que…*: ***It is believed that** the ship sank* = *Se cree que el barco se hundió*. O bien: ***The ship is believed to have sunk.***",
+ "ca": "Equival a *es diu que…*, *es creu que…*: ***It is said that** the island moves* = *Es diu que l'illa es mou*. O bé: ***The island is said to move.***",
+ "questions": [
+  { "type": "mcq", "q": "The island ___ to be one of the most remote places in Canada.", "options": ["is considered", "considers", "is considering"], "explain": "Subject + passive reporting verb + to-infinitive: **is considered to be**." },
+  { "type": "mcq", "q": "The first horses are believed ___ on the island in the 1700s.", "options": ["to have arrived", "to arrive", "that they arrived"], "explain": "Past event → **perfect infinitive**: *to have arrived*." },
+  { "type": "mcq", "q": "___ that the Acadians were forced to leave Nova Scotia in 1755.", "options": ["It is known", "It knows", "They are known"], "explain": "Impersonal pattern: **It is known that…**" },
+  { "type": "gap", "q": "It ___ (report) that a new shipwreck has been found near the coast.", "answer": "is reported", "accept": ["has been reported"], "explain": "**It is reported that…**" },
+  { "type": "gap", "q": "The dunes are thought ___ (move) slowly at this very moment.", "answer": "to be moving", "explain": "Action in progress → continuous infinitive: **to be moving**." },
+  { "type": "gap", "q": "There are estimated ___ (be) over 350 shipwrecks around the island.", "answer": "to be", "explain": "**There are estimated to be…**" },
+  { "type": "fix", "q": "The ship is said to sink in a storm in 1800.", "answer": "The ship is said to have sunk in a storm in 1800.", "explain": "The sinking happened before now → **to have sunk** (perfect infinitive)." },
+  { "type": "fix", "q": "It is believed the horses to be descendants of seized Acadian horses.", "answer": "The horses are believed to be descendants of seized Acadian horses.", "accept": ["It is believed that the horses are descendants of seized Acadian horses."], "explain": "Use **The horses are believed to be…** or **It is believed that the horses are…**, not a mix of both." },
+  { "type": "order", "words": ["It", "is", "thought", "that", "the", "island", "is", "shrinking"], "answer": "It is thought that the island is shrinking", "accept": ["It is thought that the island is shrinking."], "explain": "It + is thought + that-clause." },
+  { "type": "order", "words": ["The", "storm", "is", "expected", "to", "reach", "Halifax", "tonight"], "answer": "The storm is expected to reach Halifax tonight", "accept": ["The storm is expected to reach Halifax tonight."], "explain": "Subject + is expected + to-infinitive." }
+ ]
+}

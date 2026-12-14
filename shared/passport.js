@@ -37,8 +37,9 @@
   // Places that have Grammar and Writing activities (all four levels). Keep this up to date!
   const EXTRA_ACTIVITIES = {
     london: ["grammar", "writing", "speaking"],
-    newyork: ["grammar", "writing"],
-    jamaica: ["grammar", "writing"]
+    newyork: ["grammar", "writing", "speaking"],
+    jamaica: ["grammar", "writing", "speaking"],
+    novascotia: ["grammar", "writing", "speaking"]
   };
   const ACT_KEY = "cove-activities";
   Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };

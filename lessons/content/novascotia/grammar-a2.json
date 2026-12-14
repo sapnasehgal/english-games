@@ -1,0 +1,31 @@
+{
+ "place": "novascotia", "level": "A2",
+ "title": "A Village by the Sea",
+ "topic": "There is / there are + some / any",
+ "explain": [
+  "We use **there is** (*there's*) with one thing and **there are** with more than one: *There's a lighthouse. There are some boats.*",
+  "Negatives: **there isn't** / **there aren't**. Questions: **Is there…?** / **Are there…?** Short answers: *Yes, there is. No, there aren't.*",
+  "Use **some** in positive sentences with plurals and uncountable nouns: *There are **some** shops. There's **some** bread.*",
+  "Use **any** in negatives and questions: *There aren't **any** trees. Are there **any** cafés?*"
+ ],
+ "examples": [
+  { "en": "**There's** a famous lighthouse at Peggy's Cove.", "note": "one thing → there is" },
+  { "en": "**There are some** colourful fishing boats in the harbour.", "note": "plural, positive → some" },
+  { "en": "**There aren't any** tall buildings in the village.", "note": "negative → any" },
+  { "en": "**Is there a** café near the rocks? Yes, **there is**.", "note": "question + short answer" }
+ ],
+ "es": "*Hay* se dice **there is** (una cosa) o **there are** (varias). En preguntas y negativas usamos **any**: *Are there any shops?* (*¿Hay tiendas?*).",
+ "ca": "*Hi ha* es diu **there is** (una cosa) o **there are** (diverses). En preguntes i negatives fem servir **any**: *There aren't any trees* (*No hi ha arbres*).",
+ "questions": [
+  { "type": "mcq", "q": "___ a lighthouse on the rocks.", "options": ["There's", "There are", "It has"], "explain": "One lighthouse → **There's** (there is)." },
+  { "type": "mcq", "q": "There are ___ boats in the harbour.", "options": ["some", "any", "a"], "explain": "Positive sentence with a plural → **some**." },
+  { "type": "mcq", "q": "Are there ___ restaurants in the village?", "options": ["any", "some", "a"], "explain": "Questions usually use **any**." },
+  { "type": "gap", "q": "There ___ (not) any trees on the big rocks.", "answer": "aren't", "accept": ["are not"], "explain": "Plural negative → **aren't** (are not)." },
+  { "type": "gap", "q": "___ there a gift shop? Yes, there is.", "answer": "Is", "explain": "Question with one thing → **Is there…?**" },
+  { "type": "gap", "q": "There ___ some fish soup on the menu.", "answer": "is", "accept": ["'s"], "explain": "Soup is uncountable → **there is**." },
+  { "type": "fix", "q": "There is two lighthouses in the photo.", "answer": "There are two lighthouses in the photo.", "explain": "Two (plural) → **there are**." },
+  { "type": "fix", "q": "There aren't some cars in the village today.", "answer": "There aren't any cars in the village today.", "explain": "Negative → **any**, not some." },
+  { "type": "order", "words": ["There", "are", "some", "lobster", "boats", "in", "the", "cove"], "answer": "There are some lobster boats in the cove", "accept": ["There are some lobster boats in the cove."], "explain": "There are + some + plural noun + place." },
+  { "type": "order", "words": ["Are", "there", "any", "buses", "to", "Halifax"], "answer": "Are there any buses to Halifax", "accept": ["Are there any buses to Halifax?"], "explain": "Question: Are there + any + plural noun." }
+ ]
+}

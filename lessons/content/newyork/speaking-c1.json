@@ -1,0 +1,45 @@
+{
+ "place": "newyork", "level": "C1",
+ "genre": "Mini talk",
+ "title": "What Makes a City Worth Living In",
+ "task": "Give a talk about **what makes a city or town worth living in**, using your own town as an example. Use **cleft sentences** for emphasis (*What I value most is…*, *It's the parks that…*) and at least one **inversion** (*Rarely do you find…*, *Not only is it…, but…*).",
+ "seconds": [120, 180],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "Not the Skyline, the Corner Shop",
+  "parts": [
+   { "label": "Opening", "text": "Ask most people what makes New York special and they'll mention the skyline. But what struck me most, after a month of living there, wasn't the skyscrapers at all.", "note": "Open by **challenging** an expected answer." },
+   { "label": "Main point", "text": "It was the small, ordinary things that made the city feel liveable: the man at the deli who remembered my order, the community gardens squeezed between apartment blocks, the free concerts in the park. Rarely do you find a place so huge that still feels like a collection of villages.", "note": "*It was … that…* (cleft) puts the focus where you want it. *Rarely do you find…* (inversion) sounds emphatic and formal." },
+   { "label": "Comparison", "text": "My own town is a fraction of the size, and not only is it cheaper, but it's also far quieter. Yet what it lacks is exactly that sense of neighbourhood: people drive everywhere, so you hardly ever bump into anyone.", "note": "*Not only is it…, but…* and *What it lacks is…* add variety and emphasis." },
+   { "label": "Conclusion", "text": "So what I'd look for in any city isn't size or fame. It's whether it gives you reasons to slow down and talk to people. Only when a city does that does it really become home. Thank you.", "note": "A **memorable final line**: *Only when… does it…*." }
+  ]
+ },
+ "useful": ["What struck me most was…", "It's the … that…", "What I value most is…", "Rarely do you find…", "Not only is it…, but…", "What it lacks is…", "Only when… does…", "That's why…"],
+ "think": [
+  "What do people usually say makes a city great? Do you agree?",
+  "What do YOU value most in a place to live? Why?",
+  "How does your own town compare? What does it do well, and what does it lack?",
+  "Which example or small story could make your point vivid?",
+  "What's your final message to the audience?"
+ ],
+ "cards": [
+  { "label": "Opening", "hint": "Challenge the obvious" },
+  { "label": "Main point", "hint": "Cleft + example" },
+  { "label": "Comparison", "hint": "My town: pros/cons" },
+  { "label": "Conclusion", "hint": "Memorable final line" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used at least two cleft sentences (*What I…is…*, *It's…that…*).",
+  "I used at least one inversion (*Rarely…*, *Not only…*, *Only when…*).",
+  "I supported my ideas with a concrete example or story.",
+  "My conclusion was clear and memorable.",
+  "I spoke from keywords, with natural pauses, and kept going after slips."
+ ],
+ "discuss": [
+  "Would you rather live in a huge city or a small town? Why?",
+  "What should a city spend more money on: transport, parks or housing?",
+  "Can a big city ever feel like a community?",
+  "What one change would make your town a better place to live?"
+ ]
+}

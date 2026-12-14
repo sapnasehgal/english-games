@@ -140,8 +140,8 @@ Replace the island menu with an illustrated, stylised world map (not a realistic
 
 ## RESUME HERE (after Dec 13, 2026)
 Everything above is published (last commit 9d0da08). Good next builds, in order:
-1. Speaking for New York + Kingston (same JSON format as london/speaking-*.json; add "speaking" to EXTRA_ACTIVITIES)
-2. Grammar + writing + speaking for Halifax, Seoul, Singapore, Malta, Gibraltar (plans below)
+1. DONE Dec 14: speaking for New York + Kingston; Halifax (novascotia) grammar + writing (news report) + speaking, all levels (tested in browser, NOT yet published). Facts for Dr. Sapna: Peggy's Cove first lighthouse 1868; Halifax Explosion 1917 (two ships collided); Pier 21 1928-1971, ~1 million immigrants, WWII troops; Bluenose on the dime since 1937; Sable Island ~420 horses (Parks Canada), 350+ shipwrecks, horses thought to arrive 1700s; Acadian expulsion 1755; maple syrup ~40 L sap per 1 L; most maple syrup made in Canada; goldfish remember for months; coral reefs: ~25% of sea life, <1% of ocean floor
+2. NEXT: grammar + writing + speaking for Seoul, Singapore, Malta, Gibraltar (plans below)
 3. Teacher page in the site (approve permission forms, listen to talks, read writing, write feedback) + email alerts (Resend/Brevo)
 Reminders for Dr. Sapna: delete recordings at the end of each term (Storage → speaking); monthly CSV backup of tables.
 

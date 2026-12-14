@@ -1,0 +1,41 @@
+{
+ "place": "novascotia", "level": "C1",
+ "genre": "News feature",
+ "title": "The Story Behind the Story",
+ "task": "Write a **news feature** about **a local legend, mystery or unexplained story** from your town or region (a ghost story, a lost treasure, an old building, a strange tradition…). Report what **is said**, **believed** or **claimed**, without stating it as fact. Use **impersonal passives** at least five times (*It is said that…*, *is thought to have…*) and include **at least two viewpoints**.",
+ "words": [250, 320],
+ "model": {
+  "title": "Fire on the Water",
+  "parts": [
+   { "label": "Hook", "text": "On certain autumn nights, fishermen on the Northumberland Strait say they have seen something impossible: a three-masted sailing ship, wrapped in flames, gliding across the water before vanishing without a trace.", "note": "Start with a **vivid scene** to draw the reader in." },
+   { "label": "The legend", "text": "The \"phantom ship\" is said to have been sighted for over two hundred years. It is often claimed that the vessel appears before a storm, and some sailors are reported to have rowed out to rescue the crew, only to find nothing there.", "note": "*is said to have been sighted*, *It is claimed that*, *are reported to have rowed*: you report, you don't confirm." },
+   { "label": "Explanations", "text": "Scientists, unsurprisingly, are less convinced. The lights are thought to be caused by natural phenomena, such as gases released from the seabed or electrical activity before storms. Others believe the story was simply passed down and exaggerated over generations.", "note": "Give the **rational** viewpoint fairly." },
+   { "label": "Local voices", "text": "For many locals, however, the truth hardly matters. \"Whether it's real or not, it's part of who we are,\" says a ferry captain who claims to have seen it twice. The legend is even believed to bring tourists to the area each year.", "note": "**Quotes** from real people add depth and balance." },
+   { "label": "Conclusion", "text": "Perhaps the ship will one day be explained. Until then, it continues to sail on in stories, which may be the only place it was ever meant to exist.", "note": "End with a **reflective** thought rather than a simple summary." }
+  ]
+ },
+ "useful": ["It is said that…", "… is believed to have…", "It is widely claimed that…", "… is reported to…", "… is thought to be caused by…", "Sceptics argue that…", "For many locals, however,…", "Whether… or not,…"],
+ "think": [
+  "Which legend, mystery or strange story do people tell where you live?",
+  "What exactly is said or believed? Since when?",
+  "What evidence or explanations are there? What do sceptics think?",
+  "Who could you quote (a local, an expert, a grandparent)?",
+  "Why do you think the story is still told today?"
+ ],
+ "plan": [
+  { "label": "Hook", "hint": "A vivid scene or a striking claim.", "starters": ["On certain nights, …", "Ask anyone in … about…, and…"] },
+  { "label": "The legend", "hint": "What is said, believed or claimed? Use impersonal passives.", "starters": ["… is said to have…", "It is widely believed that…", "According to legend, …"] },
+  { "label": "Explanations", "hint": "Rational or historical explanations.", "starters": ["Historians are less certain.", "… is thought to be caused by…", "Sceptics argue that…"] },
+  { "label": "Local voices", "hint": "Quotes from different people.", "starters": ["\"…,\" says…", "For many locals, however, …"] },
+  { "label": "Conclusion", "hint": "A reflective final thought.", "starters": ["Perhaps…", "Until then, …", "Whether… or not, …"] }
+ ],
+ "checklist": [
+  "My opening draws the reader in with a scene or striking claim.",
+  "I used impersonal passives at least five times, including the perfect infinitive (*is thought to have…*).",
+  "I reported the legend without presenting it as fact.",
+  "I gave at least two viewpoints, fairly.",
+  "I included at least one quote.",
+  "My conclusion is reflective, not just a summary."
+ ],
+ "improve": "Rewrite one sentence in two ways to compare them (for example: *It is believed that the castle was built in 1200* / *The castle **is believed to have been built** in 1200*). Which sounds better in your text?"
+}

@@ -1,0 +1,31 @@
+{
+ "place": "novascotia", "level": "B1",
+ "title": "Built, Caught and Sent",
+ "topic": "The passive: present and past simple",
+ "explain": [
+  "We use the **passive** when the action is more important than who does it, or when we don't know who does it: *Lobster **is caught** all along the coast.*",
+  "Present simple passive: **am / is / are + past participle**: *The lighthouse **is visited** by thousands of people.*",
+  "Past simple passive: **was / were + past participle**: *The museum **was opened** in 1999.*",
+  "To say who did the action, add **by**: *The ship **was built by** local workers.* Often we leave it out because it's obvious or unimportant."
+ ],
+ "examples": [
+  { "en": "Lobster **is caught** in Nova Scotia and **sent** all over the world.", "note": "present passive: is + caught, (is) sent" },
+  { "en": "Pier 21 **was used** by hundreds of thousands of immigrants.", "note": "past passive: was + used" },
+  { "en": "Much of Halifax **was destroyed** in a huge explosion in 1917.", "note": "past passive, no by (who isn't important here)" },
+  { "en": "The fishing boats **are painted** in bright colours.", "note": "plural → are + painted" }
+ ],
+ "es": "La pasiva se forma con **be + participio**, como en español *ser + participio*: *The bridge **was built** in 1955* (*El puente **fue construido**…*). En inglés se usa mucho más.",
+ "ca": "La passiva es forma amb **be + participi**: *Lobster **is caught** here* (*Aquí **es pesca** llamàntol*). En anglès s'usa molt més que en català.",
+ "questions": [
+  { "type": "mcq", "q": "Thousands of photos ___ at Peggy's Cove every summer.", "options": ["are taken", "are take", "take"], "explain": "Plural + present passive: **are + taken** (past participle)." },
+  { "type": "mcq", "q": "The Halifax Explosion ___ by a collision between two ships in 1917.", "options": ["was caused", "caused", "is caused"], "explain": "Past event, passive: **was caused**." },
+  { "type": "mcq", "q": "Maple syrup ___ from the sap of maple trees.", "options": ["is made", "made", "is make"], "explain": "General fact, present passive: **is made**." },
+  { "type": "gap", "q": "The first lighthouse at Peggy's Cove ___ (build) in 1868.", "answer": "was built", "explain": "Past passive: **was built**." },
+  { "type": "gap", "q": "Today, Pier 21 ___ (use) as a museum.", "answer": "is used", "explain": "Present passive: **is used**." },
+  { "type": "gap", "q": "The colourful houses ___ (paint) by their owners every few years.", "answer": "are painted", "explain": "Plural, present passive: **are painted**." },
+  { "type": "fix", "q": "The museum was open by the Prime Minister.", "answer": "The museum was opened by the Prime Minister.", "explain": "Passive needs the past participle: **opened**." },
+  { "type": "fix", "q": "Fish is catch here every day.", "answer": "Fish is caught here every day.", "explain": "catch → **caught** (irregular past participle)." },
+  { "type": "order", "words": ["The", "ship", "was", "built", "in", "Lunenburg"], "answer": "The ship was built in Lunenburg", "accept": ["The ship was built in Lunenburg."], "explain": "Subject + was + past participle + place." },
+  { "type": "order", "words": ["Lobster", "is", "sent", "to", "many", "countries"], "answer": "Lobster is sent to many countries", "accept": ["Lobster is sent to many countries."], "explain": "Subject + is + past participle + rest." }
+ ]
+}

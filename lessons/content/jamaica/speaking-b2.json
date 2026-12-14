@@ -1,0 +1,44 @@
+{
+ "place": "jamaica", "level": "B2",
+ "genre": "Mini talk",
+ "title": "Something I'm Passionate About",
+ "task": "Give a talk about **something you are passionate about** (a sport, music, a cause, a hobby). Use at least **six adjective/verb/noun + preposition** combinations: *interested in, good at, proud of, keen on, depend on, believe in, a reason for…*",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "Why I Care About Coral Reefs",
+  "parts": [
+   { "label": "Hook", "text": "Did you know that a quarter of all sea life depends on coral reefs, even though they cover less than one percent of the ocean floor? That fact is the reason for my obsession.", "note": "A surprising **fact** is a strong hook. *depend on*, *the reason for*." },
+   { "label": "How it started", "text": "I first became interested in reefs on a trip to Jamaica, when I went snorkelling and saw a reef that was full of fish on one side and completely white on the other. I couldn't stop thinking about the difference.", "note": "*interested in* + noun or **-ing**." },
+   { "label": "What I do", "text": "Since then, I've applied for volunteer projects, I've got quite good at identifying fish, and I'm really keen on telling people about simple things they can do, like choosing reef-safe sunscreen.", "note": "*apply for, good at, keen on* + **-ing**." },
+   { "label": "Why it matters", "text": "I'm proud of the small part I play, and I genuinely believe in the power of ordinary people to make a difference. If you're worried about the ocean, don't just feel sad: get involved. Thank you!", "note": "*proud of, believe in, worried about*. End with a **call to action**." }
+  ]
+ },
+ "useful": ["I'm passionate about…", "I became interested in…", "I'm (quite) good at…", "I'm keen on …ing", "It depends on…", "I'm proud of…", "I believe in…", "The reason for… is…"],
+ "think": [
+  "What are you passionate about? Why?",
+  "How and when did you become interested in it?",
+  "What are you good at, or what have you achieved?",
+  "What are you proud of? What do you believe in?",
+  "What would you like your audience to do or think?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "A fact or question" },
+  { "label": "How it started", "hint": "interested in…" },
+  { "label": "What I do", "hint": "good at / keen on" },
+  { "label": "Why it matters", "hint": "proud of + action" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used at least six word + preposition combinations correctly.",
+  "I used **-ing** after a preposition (*keen on helping*).",
+  "I started with a hook and ended with a message.",
+  "I sounded natural: I looked up, paused and didn't read."
+ ],
+ "discuss": [
+  "What are teenagers most passionate about these days?",
+  "Is it important to have a hobby that has nothing to do with school or work?",
+  "What are you good at that other people don't know about?",
+  "Which cause do you think deserves more attention?"
+ ]
+}

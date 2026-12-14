@@ -1,0 +1,44 @@
+{
+ "place": "novascotia", "level": "B2",
+ "genre": "Mini talk",
+ "title": "A Building with a Story",
+ "task": "Give a talk about **a building or place in your town that has an interesting history** (a station, a school, a factory, a market…). Explain when it **was built**, how it **has been used**, what **is being done** with it now and what **will be done** in future. Use the **passive in at least four different tenses**.",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Hannah", "accent": "en-GB", "gender": "female",
+  "title": "Pier 21, Halifax",
+  "parts": [
+   { "label": "Hook", "text": "Imagine stepping off a ship after two weeks at sea, carrying everything you own in one suitcase. For around a million people, the first piece of Canada they saw was a building on the Halifax waterfront called Pier 21.", "note": "Start by asking the audience to **imagine** something." },
+   { "label": "History", "text": "Pier 21 was opened in 1928 as an immigration centre. Between then and 1971, about a million immigrants were welcomed there, and during the Second World War, it was also used by hundreds of thousands of soldiers leaving for Europe.", "note": "**Past simple passive**: *was opened, were welcomed, was used*." },
+   { "label": "Today", "text": "After it was closed, the building was nearly forgotten. But it has since been turned into a national museum, and its records are still being used by families looking for their grandparents' names.", "note": "**Present perfect** (*has been turned*) and **present continuous** (*are still being used*) passives." },
+   { "label": "Why it matters", "text": "For me, it shows that a building can be more than bricks: it can hold a country's memories. I hope more old buildings will be saved like this. Thank you!", "note": "**Modal / future passive**: *can be, will be saved*. End with your **personal view**." }
+  ]
+ },
+ "useful": ["Imagine…", "It was built / opened in…", "For years, it was used as…", "It has been turned into…", "It is currently being…", "It will be / is going to be…", "What I find fascinating is…", "I hope… will be…"],
+ "think": [
+  "Which building or place will you talk about? Why is it interesting?",
+  "When was it built or opened? What was it used for?",
+  "How has it changed? What has been done to it?",
+  "What is happening there now? What will happen in the future?",
+  "Why does it matter to you or to your town?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Imagine…" },
+  { "label": "History", "hint": "was built / used" },
+  { "label": "Today", "hint": "has been / is being" },
+  { "label": "Why it matters", "hint": "will be + your view" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used the passive in at least four tenses.",
+  "My talk moved clearly from past to present to future.",
+  "I gave my personal view at the end.",
+  "I sounded natural: I looked up, paused and didn't read."
+ ],
+ "discuss": [
+  "Should old buildings be protected, or replaced with new ones?",
+  "Which building in your town would you turn into a museum?",
+  "Have you ever looked for information about your family's history?",
+  "What makes a museum interesting for young people?"
+ ]
+}

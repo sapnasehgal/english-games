@@ -1,0 +1,41 @@
+{
+ "place": "jamaica", "level": "A2",
+ "genre": "Mini talk",
+ "title": "My Favourite Room",
+ "task": "Give a short talk about **your favourite room** (at home, at school, anywhere). Say what is in it and **where** things are. Use **prepositions of place**: *in, on, under, next to, between, behind, in front of, opposite*.",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Shanice", "accent": "en-GB", "gender": "female",
+  "title": "My Little Room by the Sea",
+  "parts": [
+   { "label": "Start", "text": "Hello! My favourite room is my bedroom. It's in a small house near the beach in Jamaica.", "note": "Say **which room** and **where** it is." },
+   { "label": "What's in it", "text": "My bed is next to the window, so I can see the sea. There's a desk opposite the bed, and my guitar is behind the door. My cat sleeps under the bed!", "note": "Use **next to, opposite, behind, under** to say where things are." },
+   { "label": "End", "text": "I love this room because it's quiet and I can hear the waves. Thank you for listening!", "note": "Say **why** you like it." }
+  ]
+ },
+ "useful": ["My favourite room is…", "It's in…", "There's a … next to…", "… is between … and …", "… is behind / under / on…", "I love it because…", "Thank you for listening!"],
+ "think": [
+  "Which room is your favourite? Where is it?",
+  "What things are in the room? (furniture, pictures, pets…)",
+  "Where are those things? Choose three.",
+  "Why do you like this room?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "Which room? Where?" },
+  { "label": "What's in it", "hint": "Three things + places" },
+  { "label": "End", "hint": "Why you love it" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used at least three prepositions of place (*next to, under, behind…*).",
+  "I used **There is / There are**.",
+  "I said why I like the room.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Where do you like to study at home?",
+  "What is on your desk right now?",
+  "Describe a beach or park you know. What is there?",
+  "Would you like to live near the sea? Why?"
+ ]
+}

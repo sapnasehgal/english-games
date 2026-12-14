@@ -1,0 +1,44 @@
+{
+ "place": "jamaica", "level": "B1",
+ "genre": "Mini talk",
+ "title": "My Journey",
+ "task": "Describe **a journey you make often** (to school, to work, to a friend's house) or **a trip you remember**. Use prepositions of **time** (*at, on, in, during, until, by*) and **movement** (*along, across, through, past, into, out of, up, down*).",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Andre", "accent": "en-GB", "gender": "male",
+  "title": "My Trip to Work in Kingston",
+  "parts": [
+   { "label": "Set the scene", "text": "I'd like to tell you about my journey to work. I work at a café in Kingston, and I go there on weekdays, usually at about seven in the morning.", "note": "**at** + clock times, **on** + days, **in** + months, years and parts of the day." },
+   { "label": "The route", "text": "First, I walk along my street and past the market. Then I go across a busy road and get into a minibus. The bus goes down the hill and through the city centre, and in the morning it's always full of music!", "note": "Movement: *along, past, across, into, down, through*." },
+   { "label": "Arriving", "text": "I get out of the bus opposite the café. I need to be there by half past seven, because we open at eight, and I work until three.", "note": "**by** = not later than. **until** = up to that time." },
+   { "label": "Ending", "text": "It's not a long journey, but I love it, because I see the whole city waking up. Thanks for listening!", "note": "End with how you **feel** about the journey." }
+  ]
+ },
+ "useful": ["I go there on… / at…", "First, I walk along…", "Then I go across / through / past…", "I get into / out of…", "I need to be there by…", "I stay until…", "During the journey,", "What I like is…"],
+ "think": [
+  "Which journey will you talk about? When do you make it?",
+  "How do you travel? (walk, bus, train, car, bike…)",
+  "What do you go along, across, through or past?",
+  "What time do you need to arrive by? How long do you stay?",
+  "How do you feel about this journey? Why?"
+ ],
+ "cards": [
+  { "label": "Set the scene", "hint": "Where, when, how" },
+  { "label": "The route", "hint": "along, across, through" },
+  { "label": "Arriving", "hint": "by / until" },
+  { "label": "Ending", "hint": "Your feelings" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used **at, on** and **in** for times correctly.",
+  "I used at least three prepositions of movement (*along, across, through…*).",
+  "I used **by** or **until**.",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "How do you usually get to school or work? How long does it take?",
+  "What is the best way to travel around a city?",
+  "Describe the most beautiful journey you've ever made.",
+  "Would you like to live in the city centre or outside it? Why?"
+ ]
+}

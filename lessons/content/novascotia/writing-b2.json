@@ -1,0 +1,41 @@
+{
+ "place": "novascotia", "level": "B2",
+ "genre": "News report",
+ "title": "A Change Is Coming to My Town",
+ "task": "Write a **news report** about **a change in your town** (real or likely): a new building, a closed shop, a transport plan, a new park… Explain what **has been decided**, what **is being done** now and what **will be done**. Use the passive in **at least four different tenses**, and include **two different opinions**.",
+ "words": [180, 230],
+ "model": {
+  "title": "Waterfront Market to Be Doubled in Size",
+  "parts": [
+   { "label": "Headline", "text": "Halifax Waterfront Market to Be Doubled in Size", "note": "*to be + pp* in headlines = something **will** happen." },
+   { "label": "Lead", "text": "Plans to double the size of a popular waterfront market in Halifax have been approved by the city council, it was announced on Monday.", "note": "Present perfect passive (*have been approved*) for **news that matters now**." },
+   { "label": "Background", "text": "The market, which was opened in an old warehouse in 2010, is visited by thousands of people every weekend. However, local farmers say they have been turned away for years because there isn't enough space.", "note": "Past (*was opened*) and present (*is visited*) passives give **background**." },
+   { "label": "Now and next", "text": "The building next door is currently being cleared, and construction is expected to start in March. If everything goes to plan, the new hall will be opened next summer, and up to forty new stalls will be offered to local producers.", "note": "Present continuous (*is being cleared*) and future (*will be opened*) passives." },
+   { "label": "Opinions", "text": "\"This is fantastic news for small farms,\" said vegetable grower Ruth Ellis. Not everyone is happy, though. \"Parking is already a nightmare,\" complained one resident, \"and nobody has been asked what we think.\"", "note": "A fair report shows **more than one side**." }
+  ]
+ },
+ "useful": ["Plans to… have been approved", "it was announced that…", "is currently being…", "is expected to…", "will be + pp", "has been criticised by…", "Not everyone is happy, though.", "According to…"],
+ "think": [
+  "What change is happening (or could happen) in your town?",
+  "What has already been decided or done?",
+  "What is being done at the moment?",
+  "What will be done in the future, and when?",
+  "Who is happy about it, and who isn't? Why?"
+ ],
+ "plan": [
+  { "label": "Headline", "hint": "Use *to be + pp* for future news.", "starters": ["… to Be Built in…", "… to Be Closed…"] },
+  { "label": "Lead", "hint": "The key news in one sentence (present perfect passive?).", "starters": ["Plans to… have been…", "It was announced on… that…"] },
+  { "label": "Background", "hint": "What was it like before? Why is the change happening?", "starters": ["The …, which was built in…,", "For years, …"] },
+  { "label": "Now and next", "hint": "What is being done now? What will be done?", "starters": ["… is currently being…", "… is expected to…", "… will be…"] },
+  { "label": "Opinions", "hint": "Two different views, with quotes.", "starters": ["\"…,\" said…", "Not everyone is happy, though.", "However, critics say…"] }
+ ],
+ "checklist": [
+  "My headline and lead give the main news clearly.",
+  "I used the passive in at least four tenses (*was, is being, has been, will be…*).",
+  "I explained the background to the change.",
+  "I included two different opinions, with quotes.",
+  "My report sounds neutral, not like my own opinion.",
+  "I checked my past participles and the form of **be**."
+ ],
+ "improve": "Make one sentence more formal and news-like (for example: *They're going to open it next year* → *It **is expected to be opened** next year*)."
+}

@@ -1,0 +1,44 @@
+{
+ "place": "novascotia", "level": "B1",
+ "genre": "Mini talk",
+ "title": "Made in My Country",
+ "task": "Give a talk about **a product, food or thing that is made in your country or region**. Explain how it **is made**, where it **is sold** and some history (*it was invented…*, *it was first made…*). Use the **passive** (present and past) at least four times.",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Liam", "accent": "en-US", "gender": "male",
+  "title": "Maple Syrup",
+  "parts": [
+   { "label": "Introduction", "text": "If you've ever had pancakes in North America, you've probably tasted maple syrup. Today I'd like to tell you how it's made.", "note": "Introduce the product with a link to the audience." },
+   { "label": "How it's made", "text": "Maple syrup is made from the sap of maple trees. In early spring, small holes are drilled into the trees, and the sap is collected in buckets or tubes. Then it's boiled for hours until most of the water is gone.", "note": "**Present passive** for a process: *is made, are drilled, is collected, is boiled*." },
+   { "label": "History", "text": "The technique was used by Indigenous peoples long before Europeans arrived, and it was later learned by settlers. Today, most of the world's maple syrup is produced in Canada.", "note": "**Past passive** for history: *was used, was learned*." },
+   { "label": "Ending", "text": "So next time you have pancakes, remember: it takes about forty litres of sap to make just one litre of syrup! Thanks for listening.", "note": "End with a **surprising fact**." }
+  ]
+ },
+ "useful": ["… is made from…", "First, … is / are…", "Then it's…", "It was invented / first made in…", "It is sold in…", "Today, most… is produced in…", "Did you know that…?"],
+ "think": [
+  "Which product, food or object from your country or region will you talk about?",
+  "How is it made? Think of three or four steps.",
+  "Where is it sold or used? Who buys it?",
+  "What do you know about its history? When or where was it first made?",
+  "What's a surprising fact about it?"
+ ],
+ "cards": [
+  { "label": "Introduction", "hint": "What + why it matters" },
+  { "label": "How it's made", "hint": "Steps: is … ed" },
+  { "label": "History", "hint": "was first…" },
+  { "label": "Ending", "hint": "Surprising fact" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used the present passive for the process (*is made, are cut*).",
+  "I used the past passive for history (*was invented, was first made*).",
+  "I used sequence words (*first, then, after that*).",
+  "I looked up from my cards and kept going after small mistakes."
+ ],
+ "discuss": [
+  "Which products is your country famous for?",
+  "Do you prefer buying local products or imported ones? Why?",
+  "Which food from another country would you like to learn to make?",
+  "Is anything still made by hand in your town?"
+ ]
+}

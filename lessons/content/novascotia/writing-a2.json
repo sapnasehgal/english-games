@@ -1,0 +1,38 @@
+{
+ "place": "novascotia", "level": "A2",
+ "genre": "News report",
+ "title": "News from My Town",
+ "task": "Write a short **news report** about something that happened in **your town or school** last week (a festival, a match, a new shop, a visit…). Give it a **headline**. Say **what, where, when** and **who**. Use **there was / there were** and the **past simple**.",
+ "words": [60, 90],
+ "model": {
+  "title": "Fun Run at Peggy's Cove",
+  "parts": [
+   { "label": "Headline", "text": "200 Runners at the Lighthouse!", "note": "A **headline** is short and exciting. No full stop." },
+   { "label": "What happened", "text": "Last Saturday, there was a fun run at Peggy's Cove. There were 200 runners, and some of them wore funny costumes.", "note": "Answer **what, where, when** and **who** in the first sentences." },
+   { "label": "Details", "text": "The race started at the lighthouse and finished in the village. There weren't any cars on the road. The winner was a 12-year-old girl called Lily.", "note": "Add **details**: there was / there were / there weren't any." },
+   { "label": "Ending", "text": "\"It was a great day!\" said Lily. The next run is in June.", "note": "Finish with a **quote** (words someone said) or what happens next." }
+  ]
+ },
+ "useful": ["Last Saturday / Last week,", "there was…", "there were…", "there weren't any…", "The winner was…", "\"…,\" said…", "The next … is in…"],
+ "think": [
+  "What happened in your town or school recently? (a festival, a match, a new shop, a visit, a show…)",
+  "Where and when did it happen?",
+  "Who was there? How many people?",
+  "What was special or surprising about it?",
+  "What did someone say about it?"
+ ],
+ "plan": [
+  { "label": "Headline", "hint": "Short and exciting. Maybe use a number!", "starters": ["Big … in …!", "… at the …!"] },
+  { "label": "What happened", "hint": "What? Where? When? Who?", "starters": ["Last…, there was a … in…", "There were…"] },
+  { "label": "Details", "hint": "Two or three more facts.", "starters": ["The … started at…", "There weren't any…", "The best part was…"] },
+  { "label": "Ending", "hint": "A quote, or what happens next.", "starters": ["\"…!\" said…", "The next … is in…"] }
+ ],
+ "checklist": [
+  "My report has a short headline.",
+  "I said what, where, when and who.",
+  "I used **there was / there were** (and maybe **there weren't any**).",
+  "I used the past simple for what happened.",
+  "I finished with a quote or what happens next."
+ ],
+ "improve": "Add a number or an adjective to make one sentence more exciting (for example: *There were **500** people* or *a **huge** crowd*)."
+}
