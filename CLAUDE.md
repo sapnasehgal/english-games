@@ -48,6 +48,9 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 - Dec 12: map land = climate colour gradient + soft texture + dashed country borders (world-atlas@2.0.2 countries-110m + topojson-client@3.1.0 from jsdelivr, loaded after the map, clipped to our coastlines). City labels New York, Halifax, Malta, Gibraltar link to their lessons (NY has a Free tag)
 - Dec 12: world map water = depth gradient + turquoise coastal shallows (`data-shallows`) + static ripple filter + slow wave glints. Avatar maker: 8 animals (turtle, seal, crab, otter, fish, seagull, penguin, octopus), all use the chosen colour, same face style as the characters, accessories placed per animal
 
+- Dec 14: profile.html has a "Which level should I choose?" guide under Level: CEFR can-do lines + native speakers by grade (Grades 3-4 A2, 5-6 B1, 7-9 B2, 10+ C1; writing hard = one level lower). Rough guide only: CEFR is for second-language learners
+- Dec 14: logged-in students see level buttons only up to their profile level on EVERY page (map, games, online rooms, lessons): cove-auth.js limitLevels() injects a style hiding [data-level]/[data-olevel]/[data-orlevel] above it; Cove.level.get() also caps the saved level. Leaderboard keeps all levels (container has data-all-levels). Logged out = all levels
+
 ## Points & leaderboards
 - One leaderboard per level (A2, B1, B2), with tabs: This Week / All Time
 - Same points scale in every game, so the leaderboards are fair:

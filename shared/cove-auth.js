@@ -38,8 +38,24 @@
   }
 
   // Tell the page that the login state changed: window.addEventListener("cove-auth", ...)
+  // Hide level buttons above the student's profile level (map, games, online rooms, lessons).
+  // The leaderboard keeps every level: its buttons sit inside [data-all-levels].
+  function limitLevels() {
+    if (!global.document || !document.head) return;
+    const order = ["A2", "B1", "B2", "C1"];
+    const p = state.profile || (state.ready && !state.user ? null : readCache());
+    const max = p && p.level;
+    const above = max ? order.slice(order.indexOf(max) + 1) : [];
+    let tag = document.getElementById("coveLevelLimit");
+    if (!tag) { tag = document.createElement("style"); tag.id = "coveLevelLimit"; document.head.appendChild(tag); }
+    tag.textContent = above.map((l) => ["data-level", "data-olevel", "data-orlevel"].map((a) => `[${a}="${l}"]:not([data-all-levels] *)`).join(",")).join(",") + (above.length ? "{display:none!important}" : "");
+    if (max && order.indexOf(localStorage.getItem("cove-level")) > order.indexOf(max)) localStorage.setItem("cove-level", max);
+  }
+  limitLevels();
+
   function announce() {
     state.ready = true;
+    limitLevels();
     if (global.dispatchEvent && global.CustomEvent) global.dispatchEvent(new CustomEvent("cove-auth", { detail: state }));
   }
 

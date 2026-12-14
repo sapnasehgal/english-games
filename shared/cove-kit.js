@@ -255,8 +255,17 @@
     return copy;
   };
 
+  // Logged-in students only play up to their profile level (Dr. Sapna's rule).
+  // The profile level comes from the small copy cove-auth.js keeps on the device.
+  const ALL_LEVELS = ["A2", "B1", "B2", "C1"];
+  const maxLevel = () => { try { return (JSON.parse(localStorage.getItem("cove-profile-cache")) || {}).level || null; } catch (e) { return null; } };
   Cove.level = {
-    get() { return localStorage.getItem("cove-level") || "A2"; },
+    get() {
+      const saved = localStorage.getItem("cove-level") || "A2";
+      const max = maxLevel();
+      return max && ALL_LEVELS.indexOf(saved) > ALL_LEVELS.indexOf(max) ? max : saved;
+    },
+    max: maxLevel,
     set(v) { localStorage.setItem("cove-level", v); },
   };
 })(typeof window !== "undefined" ? window : globalThis);
