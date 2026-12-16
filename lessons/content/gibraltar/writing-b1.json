@@ -7,7 +7,7 @@
  "model": {
   "title": "Paying for Nature",
   "parts": [
-   { "label": "Introduction", "text": "In Gibraltar, visitors pay a fee to enter the Upper Rock Nature Reserve, where the famous monkeys live. Is this fair? I asked some people what they thought.", "note": "Introduce the **question** and your **'research'**." },
+   { "label": "Introduction", "text": "In Gibraltar, visitors aged five and over pay a fee to enter the Upper Rock Nature Reserve, where the famous monkeys live. Is this fair? I asked some people what they thought.", "note": "Introduce the **question** and your **'research'**." },
    { "label": "For", "text": "My uncle, who works in a hotel, said that the money was important because it helped to protect the reserve. A park ranger told me that without fees there would be more litter and damage.", "note": "Arguments **for**, reported: *said that… told me that…*" },
    { "label": "Against", "text": "However, my friend Sofía said nature should be free for everyone. She told me that some families couldn't afford to visit popular places, and she thought that was unfair.", "note": "Arguments **against**, reported (tenses move back)." },
    { "label": "My opinion", "text": "In my opinion, a small fee is a good idea, but local people and students should pay less. That way, nature is protected and everyone can still enjoy it.", "note": "Your **own balanced opinion**." }

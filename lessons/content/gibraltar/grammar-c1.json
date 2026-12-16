@@ -21,7 +21,7 @@
   { "type": "mcq", "q": "The researchers, most of ___ were archaeologists, worked in the cave for years.", "options": ["whom", "who", "which"], "explain": "After a quantifier + of → **whom** (people)." },
   { "type": "mcq", "q": "The bus was cancelled, ___ meant we had to walk up the Rock.", "options": ["which", "that", "what"], "explain": "Comment on the whole clause → sentential **which**." },
   { "type": "gap", "q": "The scientist ___ team discovered the engravings gave a talk at the museum.", "answer": "whose", "explain": "Possession → **whose**." },
-  { "type": "gap", "q": "1704 was the year in ___ the Rock was captured. (formal)", "answer": "which", "explain": "Preposition + **which**: *in which* (= when)." },
+  { "type": "gap", "q": "1704 was the year in ___ British and Dutch forces captured the Rock. (formal)", "answer": "which", "explain": "Preposition + **which**: *in which* (= when)." },
   { "type": "gap", "q": "The new rules introduced a system ___ visitors pay a fee to enter the reserve. (= by which)", "answer": "whereby", "explain": "Formal **whereby** = by which." },
   { "type": "fix", "q": "Gibraltar, that is a British Overseas Territory, has its own government.", "answer": "Gibraltar, which is a British Overseas Territory, has its own government.", "explain": "No **that** in non-defining clauses: use **which**." },
   { "type": "fix", "q": "The tools which were found them in the cave are very old.", "answer": "The tools which were found in the cave are very old.", "accept": ["The tools found in the cave are very old.", "The tools that were found in the cave are very old."], "explain": "Don't repeat the object (*them*) in a relative clause." },

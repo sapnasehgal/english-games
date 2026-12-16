@@ -10,7 +10,7 @@
   "parts": [
    { "label": "Introduction", "text": "Are you visiting Seoul soon? Great! Here are my top tips, from someone who grew up here.", "note": "Start with a **question** to the audience." },
    { "label": "Rules", "text": "On the subway, you mustn't sit in the special seats for older people or pregnant women, even if they're empty. And you have to tap your card when you get on and when you get off.", "note": "**mustn't** (not allowed) and **have to** (necessary)." },
-   { "label": "Advice", "text": "You should definitely visit a palace. If you wear a hanbok, our traditional clothes, you don't have to pay to get in! But you shouldn't try to see everything in one day. Take your time.", "note": "**should / shouldn't** (advice) and **don't have to** (not necessary)." },
+   { "label": "Advice", "text": "You should definitely visit a palace. Gyeonghuigung is always free, and at the other palaces you don't have to pay if you wear a hanbok, our traditional clothes! But you shouldn't try to see everything in one day. Take your time.", "note": "**should / shouldn't** (advice) and **don't have to** (not necessary)." },
    { "label": "Ending", "text": "Oh, and you don't have to tip in restaurants. Enjoy your trip!", "note": "End with a **quick extra tip**." }
   ]
  },
