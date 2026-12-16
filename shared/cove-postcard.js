@@ -37,7 +37,8 @@
 
   // The postcard: white card, the landmark as line art, and a caption
   // Tile size per level: A2 big shapes; B1–C1 a mosaic that gets finer (older students like detail)
-  const TILE = { A2: 0, B1: 9, B2: 6.5, C1: 4.6 };
+  // B1 = big areas (sky, sea, ground) get a few wavy bands; B2/C1 (mosaic) is only used by the demo: they get a card
+  const TILE = { A2: 0, B1: 15, B2: 6.5, C1: 4.6 };
   const BORDER = { A2: 13, B1: 9, B2: 6.5, C1: 4.6 };
   // A frame of little tiles around the picture
   function borderTiles(level) {
@@ -50,6 +51,10 @@
       }
     };
     side(3, 3, 114, true); side(3, 113.5, 114, true); side(3, 7.5, 106, false); side(112.5, 7.5, 106, false);
+    if (level === "B1") { // a star in each corner
+      const star = (cx, cy) => `<polygon class="pc-shape" points="${Array.from({ length: 10 }, (_, k) => { const r = k % 2 ? 2.4 : 5.6, a = -Math.PI / 2 + k * Math.PI / 5; return (cx + r * Math.cos(a)).toFixed(2) + "," + (cy + r * Math.sin(a)).toFixed(2); }).join(" ")}"/>`;
+      out.push(star(5.25, 5.25), star(114.75, 5.25), star(5.25, 115.75), star(114.75, 115.75));
+    }
     return `<g fill="#FFFFFF" stroke="${INK}" stroke-width=".4">${out.join("")}</g>`;
   }
   function blankCard(place, level) {
@@ -99,10 +104,15 @@
       P[i][j] = [-2 + i * T + (edge ? 0 : (rand() - .5) * T * .55), -2 + j * T + (edge ? 0 : (rand() - .5) * T * .55)];
     } }
     const cells = [];
-    for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) {
+    if (level === "B1") { // wavy bands across the picture
+      for (let y = -2; y < 106; y += T) {
+        const top = [], bottom = [];
+        for (let x = -2; x <= 104; x += 3) { top.push([x, y + 1.8 * Math.sin(x / 7 + y)]); bottom.push([x, y + T + 1.8 * Math.sin(x / 7 + y + T)]); }
+        cells.push(top.concat(bottom.reverse()));
+      }
+    } else for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) {
       const a = P[i][j], b = P[i + 1][j], c = P[i + 1][j + 1], d = P[i][j + 1];
-      if (level === "B1") cells.push([a, b, c, d]);
-      else if ((i + j) % 2) cells.push([a, b, c], [a, c, d]);
+      if ((i + j) % 2) cells.push([a, b, c], [a, c, d]);
       else cells.push([a, b, d], [b, c, d]);
     }
     const moved = (el) => { for (let n = el; n && n !== scene; n = n.parentNode) if (n.getAttribute && n.getAttribute("transform")) return true; return false; };
@@ -112,7 +122,7 @@
     const inside = (el, x, y) => { pt.x = x; pt.y = y; return el.isPointInFill(pt); };
     const inBox = (b, x, y) => x >= b.x && x <= b.x + b.width && y >= b.y && y <= b.y + b.height;
     info.forEach(({ el, box }, k) => {
-      if (box.width * box.height < T * T * 1.3) return; // small details stay whole
+      if (box.width * box.height < (level === "B1" ? 1500 : T * T * 1.3)) return; // small details stay whole
       const later = info.slice(k + 1);
       const tiles = [];
       cells.forEach((cell) => {

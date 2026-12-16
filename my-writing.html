@@ -57,6 +57,9 @@
   <section class="hero"><h1>My work 📬</h1><p>Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!</p></section>
   <h2 class="sec">📝 My writing</h2>
   <div id="list" class="list"><div class="empty">Loading your writing…</div></div>
+  <div id="collection" hidden><h2 class="sec">🃏 My card collection <span id="cardCount" class="meta" style="font-size:16px"></span></h2>
+    <p class="meta" style="margin:4px 0 12px">Finish a piece of writing at B2 or C1 (your final copy) to unlock that place's card. Can you collect all of them?</p>
+    <div id="binder"></div></div>
   <h2 class="sec">🎤 My talks</h2>
   <div id="talks" class="list"><div class="empty">Loading your talks…</div></div>
 </div></main>
@@ -68,6 +71,7 @@
 <script src="shared/cove-auth.js"></script>
 <script src="shared/cove-diff.js"></script>
 <script src="shared/cove-postcard.js"></script>
+<script src="shared/cove-cards.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -103,6 +107,11 @@ function pieceHTML(t, i) {
   const older = t.slice(0, -1).map((d) => `<details class="old"><summary>${draftName(d)} · ${day(d.created_at)} · ${d.word_count} words</summary>${correctionsHTML(d)}</details>`).join("");
   let body;
   if (st === "submitted") body = `<div class="text">${esc(r.text)}</div><div class="fb none">Dr. Sapna hasn't read this draft yet. Check back soon!</div>`;
+  else if (st === "final" && CARD_LEVELS.includes(first.level)) {
+    const c = CARDS.find((x) => x.id === first.id);
+    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
+      (c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 Your reward: the ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn primary" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "");
+  }
   else if (st === "final") {
     const card = newestCard(first.id);
     body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
@@ -148,6 +157,10 @@ async function sendPostcard() {
   uploading = false;
   if (upload) sendPostcard();
 }
+// B2 and C1 get a holographic card; A2 and B1 colour a postcard
+const CARD_LEVELS = ["B2", "C1"];
+let CARDS = [];
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-card]"); if (!b) return; const c = CARDS.find((x) => String(x.id) === b.dataset.card); if (c) Cove.Cards.show(c); });
 // Reward for a finished piece: +50 bonus points (once) and a postcard to colour in
 const REWARD = 50;
 function giveReward(first) {
@@ -159,7 +172,13 @@ function giveReward(first) {
     if (Cove.Auth.saveLeaderboard) Cove.Auth.saveLeaderboard(first.level, REWARD).catch(() => {});
   }
   if (Cove.confetti) Cove.confetti();
-  openPostcard(first.id, first.place_id, first.level, `<div style="font-size:46px;line-height:1">🎉</div><h2 style="margin:4px 0">Final copy sent: well done!</h2>${fresh ? `<span class="pc-points">+${REWARD} bonus points</span>` : ""}<hr style="border:0;border-top:2px dashed var(--cove-foam);margin:10px 0 12px">`);
+  const intro = `<div style="font-size:46px;line-height:1">🎉</div><h2 style="margin:4px 0">Final copy sent: well done!</h2>${fresh ? `<span class="pc-points">+${REWARD} bonus points</span>` : ""}<hr style="border:0;border-top:2px dashed var(--cove-foam);margin:10px 0 12px">`;
+  if (CARD_LEVELS.includes(first.level)) {
+    const c = CARDS.find((x) => x.id === first.id) || Cove.Cards.fromPiece(first, null, (Cove.Auth.state.profile || {}).nickname);
+    Cove.Cards.reveal(c, intro.replace('class="pc-points"', 'class="cv-rarity" style="background:#FFD84D;color:#5a4300"'));
+    return;
+  }
+  openPostcard(first.id, first.place_id, first.level, intro);
 }
 function openPostcard(firstId, placeId, level, intro) {
   const place = (Cove.PLACES || []).find((p) => p.id === placeId) || { id: placeId, name: placeId };
@@ -206,6 +225,12 @@ async function render() {
     const rows = await A.getMyWriting();
     try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
+    // Holographic cards for B2/C1 final copies
+    const nick = (A.state.profile || A.cachedProfile() || {}).nickname;
+    CARDS = ps.filter((t) => statusOf(t[t.length - 1]) === "final" && CARD_LEVELS.includes(t[0].level)).map((t) => Cove.Cards.fromPiece(t[0], t[t.length - 1], nick));
+    const showBinder = CARDS.length || CARD_LEVELS.includes((A.state.profile || A.cachedProfile() || {}).level);
+    $("collection").hidden = !showBinder;
+    if (showBinder) { $("binder").innerHTML = Cove.Cards.binderHTML(CARDS); $("cardCount").textContent = `(${new Set(CARDS.map((c) => c.place.id)).size} of ${Cove.PLACES.length} places)`; }
     $("list").innerHTML = ps.length ? ps.map(pieceHTML).join("")
       : '<div class="empty"><b>No writing yet</b>Finish a 📝 Writing activity at any place and it will appear here.<br><br><a class="btn primary" href="index.html#exploreTitle">Choose a place</a></div>';
     bindPieces(ps);

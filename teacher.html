@@ -100,6 +100,7 @@
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js"></script>
 <script src="shared/cove-postcard.js"></script>
+<script src="shared/cove-cards.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js"></script>
@@ -412,7 +413,7 @@ function pieceHTML(t) {
   const fixed = r.corrected_text != null ? r.corrected_text : r.text;
   const changes = Cove.diffCount(r.text, r.corrected_text);
   const body = st === "final"
-    ? `<div class="text">${esc(r.text)}</div><div class="pc-slot" data-piece="${t[0].id}" data-user="${r.user_id}"></div>
+    ? `<div class="text">${esc(r.text)}</div><div class="pc-slot" data-piece="${t[0].id}" data-user="${r.user_id}" data-level="${esc(t[0].level)}"></div>
        <div class="fbbox"><label for="tips-${r.id}">💬 A last comment (optional)</label>
          <textarea class="tips-box" id="tips-${r.id}" maxlength="10000" placeholder="Well done! What did they improve most?">${esc(r.feedback || "")}</textarea>
          <div class="row"><button class="btn small" type="button" data-act="final" data-id="${r.id}">Save comment</button><span class="fbmsg">${r.feedback_at ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div></div>`
@@ -471,6 +472,13 @@ async function saveDraftFeedback(b) {
 
 // The student's reward postcard (update 8), shown as a picture
 async function loadPostcard(slot) {
+  if (["B2", "C1"].includes(slot.dataset.level)) { // B2/C1: a holographic card (made from the piece itself)
+    const t = pieces().find((x) => String(x[0].id) === slot.dataset.piece);
+    const p = (student(slot.dataset.user).profile || {});
+    const card = Cove.Cards.fromPiece(t[0], last(t), p.nickname);
+    slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🃏 Their reward card: ${Cove.Cards.RARITY[card.rarity].name}</p><div style="width:170px">${Cove.Cards.svg(card)}</div>`;
+    return;
+  }
   const { data, error } = await db().from("postcards").select("svg, updated_at").eq("piece_id", slot.dataset.piece).eq("user_id", slot.dataset.user).maybeSingle();
   if (error || !data) { slot.innerHTML = '<p class="muted" style="font-size:13px">🎨 No postcard coloured yet (or it is only on the student\'s device).</p>'; return; }
   slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🎨 Their reward postcard <span class="muted" style="font-weight:700;font-size:13px">· ${when(data.updated_at)}</span></p>${Cove.Postcard.img(data.svg, "Postcard")}`;
