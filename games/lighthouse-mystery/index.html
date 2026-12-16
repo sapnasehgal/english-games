@@ -141,7 +141,7 @@
 <main class="cove-stage">
   <div class="cove-layout">
     <aside class="side left">
-      <div class="panel">
+      <div class="panel" data-local-only>
         <p class="label">Play mode</p>
         <div class="segmented stretch">
           <button type="button" data-mode="solo">Solo</button>
@@ -211,6 +211,7 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
     </div>
   </div>
@@ -277,11 +278,14 @@
   </svg>
 </template>
 
-<script src="../../shared/characters.js?v=20261216d"></script>
+<script src="../../shared/characters.js?v=20261217a"></script>
 <script src="../../shared/cove-kit.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
+<script src="../../shared/cove-online.js?v=20261217a"></script>
 <script>
 const STEPS = ['clues', 'suspects', 'timeline', 'accuse'];
 // Where each magnifying glass sits on the room picture (% left, % top). The door label hangs left of its point.
@@ -294,6 +298,8 @@ let step = 0, player = 0, players = [];
 let found = {}, suspectIdx = 0, timelinePos = 0, deck = [];
 
 const $ = (id) => document.getElementById(id);
+let rng = null, watching = false;   // online: the same content for everyone (seeded); the teacher screen just watches
+const shuf = (a) => rng ? Cove.Room.shuffle(a, rng) : Cove.shuffle(a);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const now = () => players[player];
 
@@ -319,9 +325,13 @@ function passTurn() {
 }
 
 function render() {
-  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  const names = mode === 'pass' ? ['Player 1', 'Player 2'] : ['You'];
   $('players').innerHTML = names.map((n, i) =>
     `<div class="player-row ${i === player ? 'active' : ''}"><span>${n}</span><strong>${players[i] ? players[i].score.total : 0}</strong></div>`).join('');
+  if (mode === 'online') {
+    if (!watching && players[0] && cs) online.progress({ pos: Object.keys(found).length + suspectIdx + timelinePos + (step === 4 ? 1 : 0), points: players[0].score.total });
+    $('players').innerHTML = online.standingsHTML(true);
+  }
   $('missStat').textContent = players.reduce((n, p) => n + p.misses, 0);
   [...$('steps').children].forEach((li, i) => { li.className = i < step ? 'done' : i === step ? 'now' : ''; });
   const who = mode === 'pass' ? `Player ${player + 1}: ` : '';
@@ -348,10 +358,11 @@ async function newCase() {
     $('stage').innerHTML = '<div class="card"><p class="lead">The case could not load. Please open the game from the website (not as a file on your computer).</p></div>';
     return;
   }
-  const count = mode === 'solo' ? 1 : 2;
-  players = Array.from({ length: count }, () => ({ score: new Cove.Score({ game: 'lighthouse-mystery', level, speedWindowMs: 15000, counts: mode === 'solo' }), misses: 0 }));
+  const count = mode === 'pass' ? 2 : 1;
+  players = Array.from({ length: count }, () => ({ score: new Cove.Score({ game: 'lighthouse-mystery', level, speedWindowMs: 15000, counts: mode !== 'pass' }), misses: 0 }));
   player = 0; step = 0; found = {}; suspectIdx = 0; timelinePos = 0;
   $('notebook').innerHTML = '<li class="empty">Clues you find will appear here.</li>';
+  if (watching) { $('stage').innerHTML = ''; render(); $('turn').textContent = 'Watch the detectives on the board!'; return; }
   showIntro();
 }
 
@@ -390,7 +401,7 @@ function askClue(i, spotBtn) {
   Cove.sound.play('tap');
   const c = cs.clues[i];
   document.querySelectorAll('.spot').forEach((s) => (s.disabled = true));
-  const opts = Cove.shuffle(c.options.map((t, k) => ({ t, ok: k === 0 })));
+  const opts = shuf(c.options.map((t, k) => ({ t, ok: k === 0 })));
   $('clueBox').innerHTML = `<p class="label" style="margin:0 0 6px">${esc(c.label)}</p>
     <p class="q-text">${esc(c.sentence).replace('___', '<span class="gap">&nbsp;?&nbsp;</span>')}</p>
     <div class="choices">${opts.map((o) => `<button type="button" class="choice" data-ok="${o.ok}">${esc(o.t)}</button>`).join('')}</div>
@@ -452,7 +463,7 @@ function showSuspect() {
 function showTimeline() {
   step = 2; render();
   timelinePos = 0;
-  deck = Cove.shuffle(cs.timeline.map((t, k) => ({ t, k })));
+  deck = shuf(cs.timeline.map((t, k) => ({ t, k })));
   $('stage').innerHTML = `<div class="card">
     <h2>What really happened?</h2>
     <p class="lead">Tap the events in the right order, starting with the first thing that happened.</p>
@@ -519,6 +530,11 @@ function endCase() {
   step = 4; render();
   const misses = players.reduce((n, p) => n + p.misses, 0);
   $('stage').innerHTML = `<div class="card"><h2>Case closed: ${esc(cs.title)}</h2><div class="solution">${esc(cs.solution)}</div></div>`;
+  if (mode === 'online') {   // wait for the other detectives: the online box shows the scores
+    online.arrived();
+    setTimeout(() => { if (!online.over) online.showResult(); }, 700);
+    return;
+  }
   if (mode === 'solo') {
     const b = players[0].score.finish({ perfect: misses === 0 });
     $('resultTitle').textContent = misses === 0 ? 'A perfect investigation!' : 'Case closed!';
@@ -556,6 +572,25 @@ $('restart').addEventListener('click', () => newCase());
 $('again').addEventListener('click', () => { $('result').classList.remove('open'); newCase(); });
 $('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
 
+/* ---------- Online (shared/cove-online.js, score mode): same clues for everyone, highest score wins ---------- */
+const online = Cove.OnlineRace({
+  game: 'lighthouse-mystery', scoreMode: true, goal: 13, unit: 'clues',
+  getLevel: () => level, boardBefore: '#stage',
+  async onStart({ level: lv, seed, watching: w }) {
+    mode = 'online'; level = lv; watching = w; rng = Cove.Room.rng(seed);
+    $('result').classList.remove('open');
+    await newCase();
+    return true;
+  },
+  onPlayers: () => { if (mode === 'online') render(); },
+  onEnd({ arrived, extra, watching: w }) {
+    document.querySelectorAll('#stage button').forEach((b) => (b.disabled = true));
+    if (w || !players[0]) return null;
+    return players[0].score.finish({ perfect: arrived && players[0].misses === 0, completed: arrived, extras: [extra] });
+  },
+  onLeave() { mode = 'solo'; rng = null; watching = false; newCase(); },
+});
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
   $('ottoSide').innerHTML = Cove.chars.otto();

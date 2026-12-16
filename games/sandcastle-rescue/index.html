@@ -136,7 +136,7 @@
 <main class="cove-stage">
   <div class="cove-layout">
     <aside class="side left">
-      <div class="panel">
+      <div class="panel" data-local-only>
         <p class="label">Play mode</p>
         <div class="segmented stretch">
           <button type="button" data-mode="solo">Solo</button>
@@ -223,15 +223,15 @@
         <div class="parts-left" id="partsLeft" aria-label="Castle parts left"></div>
       </div>
 
-      <div class="clue">
+      <div class="clue" data-hide-watching>
         <span class="topic" id="topic">Topic</span>
         <span class="clue-text" id="clue">Loading words…</span>
         <button class="btn ghost hint-btn" id="hintBtn" type="button" title="Show the word in Spanish and Catalan">ES / CA hint</button>
         <div class="translation" id="translation" hidden></div>
       </div>
 
-      <div class="slots" id="slots" aria-live="polite"></div>
-      <div class="keyboard" id="keyboard"></div>
+      <div class="slots" id="slots" aria-live="polite" data-hide-watching></div>
+      <div class="keyboard" id="keyboard" data-hide-watching></div>
       <div class="word-done" id="wordDone" hidden>
         <div class="msg"><h2 id="doneTitle"></h2><p id="doneText"></p></div>
         <button class="btn primary big" id="nextBtn" type="button">Next word</button>
@@ -280,6 +280,7 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
     </div>
   </div>
@@ -297,11 +298,14 @@
   </div>
 </div>
 
-<script src="../../shared/characters.js?v=20261216d"></script>
+<script src="../../shared/characters.js?v=20261217a"></script>
 <script src="../../shared/cove-kit.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
+<script src="../../shared/cove-online.js?v=20261217a"></script>
 <script>
 const WORDS_PER_ROUND = 8;
 const MAX_WAVES = 6;
@@ -313,6 +317,8 @@ let bank = [], round = [], index = 0, current = null;
 let guessed = new Set(), waves = 0, wordOver = true, saved = 0, active = 0, scores = [];
 
 const $ = (id) => document.getElementById(id);
+let rng = null, watching = false;   // online: the same content for everyone (seeded); the teacher screen just watches
+const shuf = (a) => rng ? Cove.Room.shuffle(a, rng) : Cove.shuffle(a);
 
 function syncButtons() {
   document.querySelectorAll('[data-level]').forEach((b) => b.classList.toggle('active', b.dataset.level === level));
@@ -336,10 +342,11 @@ async function newGame() {
     $('clue').textContent = 'The words could not load. Please open the game from the website (not as a file on your computer).';
     return;
   }
-  round = Cove.shuffle(bank).slice(0, WORDS_PER_ROUND);
+  round = shuf(bank).slice(0, WORDS_PER_ROUND);
   index = 0; saved = 0; active = 0;
   const players = mode === 'solo' ? 1 : 2;
-  scores = Array.from({ length: players }, () => new Cove.Score({ game: 'sandcastle-rescue', level, speedWindowMs: 30000, counts: mode === 'solo' }));
+  scores = Array.from({ length: players }, () => new Cove.Score({ game: 'sandcastle-rescue', level, speedWindowMs: 30000, counts: mode !== 'pass' }));
+  if (watching) { $('turn').textContent = 'Watch the game on the board!'; render(); return; }
   startWord();
 }
 
@@ -362,7 +369,7 @@ function startWord() {
   $('keyboard').hidden = false;
   buildKeyboard();
   $('slots').innerHTML = [...current.word].map(() => '<span class="slot"></span>').join('');
-  $('turn').textContent = mode === 'solo'
+  $('turn').textContent = mode !== 'pass'
     ? `Word ${index + 1} of ${round.length}: save the castle!`
     : `Player ${active + 1}: word ${index + 1} of ${round.length}`;
   render();
@@ -450,9 +457,13 @@ function next() {
 }
 
 function render() {
-  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  const names = mode === 'pass' ? ['Player 1', 'Player 2'] : ['You'];
   $('players').innerHTML = names.map((name, i) =>
     `<div class="player-row ${i === active ? 'active' : ''}"><span>${name}</span><strong>${scores[i] ? scores[i].total : 0}</strong></div>`).join('');
+  if (mode === 'online') {
+    if (!watching && scores[0]) online.progress({ pos: index + (wordOver ? 1 : 0), points: scores[0].total });
+    $('players').innerHTML = online.standingsHTML(true);
+  }
   $('wordStat').textContent = `${Math.min(index + 1, round.length)} / ${round.length}`;
   $('savedStat').textContent = saved;
   $('streakStat').textContent = scores[active] ? scores[active].streak : 0;
@@ -462,6 +473,11 @@ function render() {
 
 function finish() {
   Cove.sound.play('win');
+  if (mode === 'online') {   // wait for the others: the online box shows the scores
+    online.arrived();
+    setTimeout(() => { if (!online.over) online.showResult(); }, 700);
+    return;
+  }
   if (mode === 'solo') {
     const perfect = saved === round.length;
     const b = scores[0].finish({ perfect });
@@ -513,6 +529,25 @@ document.addEventListener('keydown', (e) => {
   else if (e.key === 'Enter' && !$('wordDone').hidden) { e.preventDefault(); next(); }
 });
 
+/* ---------- Online (shared/cove-online.js, score mode): same words for everyone, highest score wins ---------- */
+const online = Cove.OnlineRace({
+  game: 'sandcastle-rescue', scoreMode: true, goal: WORDS_PER_ROUND, unit: 'words',
+  getLevel: () => level, boardBefore: '.scene',
+  async onStart({ level: lv, seed, watching: w }) {
+    mode = 'online'; level = lv; watching = w; rng = Cove.Room.rng(seed);
+    $('result').classList.remove('open');
+    await newGame();
+    return true;
+  },
+  onPlayers: () => { if (mode === 'online') render(); },
+  onEnd({ arrived, extra, watching: w }) {
+    wordOver = true; $('keyboard').hidden = true;
+    if (w || !scores[0]) return null;
+    return scores[0].finish({ perfect: arrived && saved === round.length, completed: arrived, extras: [extra] });
+  },
+  onLeave() { mode = 'solo'; rng = null; watching = false; newGame(); },
+});
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
   $('henry').innerHTML = Cove.chars.henry({ shell: 'cove' });

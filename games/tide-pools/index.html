@@ -118,7 +118,7 @@
 <main class="cove-stage">
   <div class="cove-layout">
     <aside class="side left">
-      <div class="panel">
+      <div class="panel" data-local-only>
         <p class="label">Play mode</p>
         <div class="segmented stretch" id="modes">
           <button type="button" data-mode="solo">Solo</button>
@@ -188,6 +188,7 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
     </div>
   </div>
@@ -205,11 +206,14 @@
   </div>
 </div>
 
-<script src="../../shared/characters.js?v=20261216d"></script>
+<script src="../../shared/characters.js?v=20261217a"></script>
 <script src="../../shared/cove-kit.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
+<script src="../../shared/cove-online.js?v=20261217a"></script>
 <script>
 const ICONS = {go:'🏃',eat:'🍽️',see:'👀',come:'👋',swim:'🏊',know:'💡',write:'✏️',build:'🏗️',arise:'🌅',forgive:'🤝',withhold:'✋',undertake:'🧭',boat:'⛵',beach:'🏖️',shell:'🐚',turtle:'🐢',chips:'🍟',lift:'🛗',biscuit:'🍪',torch:'🔦',shore:'🏝️',tide:'🌊',current:'🌀',coast:'🗺️',trainers:'👟',flat:'🏢',holiday:'🧳',nappy:'👶',estuary:'🏞️',marine:'🐬',lagoon:'💧',ebb:'🌊',aubergine:'🍆',forsake:'💔',weave:'🧶',stride:'🚶',slay:'🐉',brackish:'💧',undertow:'🌊',littoral:'🏖️',spume:'🌊',estateagent:'🏡',cot:'🛏️',chemist:'💊',fullstop:'⏺️',courgette:'🥒',petrol:'⛽',timetable:'📅',beseech:'🙏',tread:'👣',smite:'💘',slink:'🐈',petrichor:'🌧️',serendipity:'🍀',defenestrate:'🪟',kerfuffle:'💥',jumblesale:'🧺',candyfloss:'🍭',zebracrossing:'🦓',skiveoff:'🛋️'};
 const iconFor = (text) => ICONS[String(text).toLowerCase().replace(/[^a-z]/g, '')] || '🐚';
@@ -220,6 +224,8 @@ let pairs = [], openCards = [], locked = false;
 let moves = 0, matched = 0, active = 0, scores = [];
 
 const $ = (id) => document.getElementById(id);
+let rng = null, watching = false;   // online: the same content for everyone (seeded); the teacher screen just watches
+const shuf = (a) => rng ? Cove.Room.shuffle(a, rng) : Cove.shuffle(a);
 const board = $('board');
 
 function perfectLimit() { return Math.round(pairs.length * 1.5) || 18; }
@@ -249,7 +255,7 @@ async function load() {
     cards.push({ id: index, text: pair.back, tag: pair.hint, art: '' });
   });
 
-  Cove.shuffle(cards).forEach((card) => {
+  shuf(cards).forEach((card) => {
     const el = document.createElement('button');
     el.type = 'button';
     el.className = 'card';
@@ -266,15 +272,16 @@ async function load() {
 
   openCards = []; moves = 0; matched = 0; active = 0;
   const players = mode === 'solo' ? 1 : 2;
-  scores = Array.from({ length: players }, () => new Cove.Score({ game: 'tide-pools', level, speedWindowMs: 10000, counts: mode === 'solo' }));
+  scores = Array.from({ length: players }, () => new Cove.Score({ game: 'tide-pools', level, speedWindowMs: 10000, counts: mode !== 'pass' }));
   $('perfectMoves').textContent = perfectLimit();
   setTurnText();
   render();
+  if (watching) { $('turn').textContent = 'Watch the game on the board!'; return; }
   locked = false;
 }
 
 function setTurnText() {
-  $('turn').textContent = mode === 'solo' ? 'Find the matching pairs' : `Player ${active + 1}, it's your turn`;
+  $('turn').textContent = mode === 'pass' ? `Player ${active + 1}, it's your turn` : 'Find the matching pairs';
 }
 
 function flip(card) {
@@ -321,9 +328,13 @@ function flip(card) {
 }
 
 function render() {
-  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  const names = mode === 'pass' ? ['Player 1', 'Player 2'] : ['You'];
   $('players').innerHTML = names.map((name, i) =>
     `<div class="player-row ${i === active ? 'active' : ''}"><span>${name}</span><strong>${scores[i] ? scores[i].total : 0}</strong></div>`).join('');
+  if (mode === 'online') {
+    if (!watching && scores[0]) online.progress({ pos: matched, points: scores[0].total });
+    $('players').innerHTML = online.standingsHTML(true);
+  }
   $('pairsStat').textContent = `${matched} / ${pairs.length}`;
   $('movesStat').textContent = moves;
   $('streakStat').textContent = scores[active] ? scores[active].streak : 0;
@@ -333,6 +344,11 @@ function render() {
 function finish() {
   Cove.sound.play('win');
   const perfect = moves <= perfectLimit();
+  if (mode === 'online') {   // wait for the others: the online box shows the scores
+    online.arrived();
+    setTimeout(() => { if (!online.over) online.showResult(); }, 700);
+    return;
+  }
   if (mode === 'solo') {
     const b = scores[0].finish({ perfect });
     $('resultTitle').textContent = perfect ? 'Perfect tide!' : 'Tide complete!';
@@ -368,6 +384,25 @@ $('restart').addEventListener('click', () => load());
 $('again').addEventListener('click', () => { $('result').classList.remove('open'); load(); });
 $('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
 
+/* ---------- Online (shared/cove-online.js, score mode): same cards for everyone, highest score wins ---------- */
+const online = Cove.OnlineRace({
+  game: 'tide-pools', scoreMode: true, goal: 12, unit: 'cards',
+  getLevel: () => level, boardBefore: '#board',
+  async onStart({ level: lv, seed, watching: w }) {
+    mode = 'online'; level = lv; watching = w; rng = Cove.Room.rng(seed);
+    $('result').classList.remove('open');
+    await load();
+    return true;
+  },
+  onPlayers: () => { if (mode === 'online') render(); },
+  onEnd({ arrived, extra, watching: w }) {
+    locked = true;
+    if (w || !scores[0]) return null;
+    return scores[0].finish({ perfect: arrived && moves <= perfectLimit(), completed: arrived, extras: [extra] });
+  },
+  onLeave() { mode = 'solo'; rng = null; watching = false; load(); },
+});
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
   $('tess').innerHTML = Cove.chars.tess();

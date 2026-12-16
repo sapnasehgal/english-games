@@ -81,20 +81,20 @@
   <div class="cove-layout">
     <aside class="side left">
       <div class="panel">
-        <p class="label">Play mode</p>
-        <div class="segmented stretch" id="modes">
+        <p class="label" data-local-only>Play mode</p>
+        <div class="segmented stretch" id="modes" data-local-only>
           <button type="button" data-mode="solo">Solo</button>
           <button type="button" data-mode="pass">Pass &amp; Play</button>
         </div>
-        <p class="label">Level</p>
-        <div class="segmented stretch" id="levels">
+        <p class="label" data-local-only>Level</p>
+        <div class="segmented stretch" id="levels" data-local-only>
           <button type="button" data-level="A2">A2</button>
           <button type="button" data-level="B1">B1</button>
           <button type="button" data-level="B2">B2</button>
           <button type="button" data-level="C1">C1</button>
           <button type="button" data-level="C2">C2</button>
         </div>
-        <button class="btn ghost" id="restart" type="button" style="width:100%">New shift</button>
+        <button class="btn ghost" id="restart" type="button" data-local-only style="width:100%">New shift</button>
         <label class="voice-toggle"><input type="checkbox" id="voiceOn"> 🔊 Customers speak</label>
       </div>
       <div class="panel">
@@ -158,6 +158,7 @@
       <div class="actions">
         <button class="btn primary big" id="soloStart" type="button">Play solo</button>
         <button class="btn ghost big" id="passStart" type="button">Pass &amp; Play</button>
+        <button class="btn ghost big" id="onlineStart" type="button">🌐 Play online</button>
       </div>
     </div>
   </div>
@@ -175,12 +176,15 @@
   </div>
 </div>
 
-<script src="../../shared/characters.js?v=20261216d"></script>
+<script src="../../shared/characters.js?v=20261217a"></script>
 <script src="../../shared/cove-kit.js"></script>
 <script src="../../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
+<script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/cove-room.js"></script>
+<script src="../../shared/cove-online.js?v=20261217a"></script>
 <script>
 const MENU = {
   bagel: ['🥯', 'bagel'], coffee: ['☕', 'coffee'], tea: ['🍵', 'tea'], juice: ['🧃', 'orange juice'], water: ['💧', 'water'],
@@ -194,6 +198,8 @@ const RATE = { A2: .85, B1: .92, B2: 1, C1: 1, C2: 1.05 };
 let level = Cove.level.get(), mode = 'solo';
 let bank = [], shift = [], index = 0, active = 0, scores = [], happy = 0, mistakes = 0, tray = {}, answered = false;
 const $ = (id) => document.getElementById(id);
+let rng = null, watching = false;   // online: the same customers/words for everyone (seeded), teacher screen just watches
+const shuf = (a) => rng ? Cove.Room.shuffle(a, rng) : Cove.shuffle(a);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const nameOf = (k, n) => (n > 1 && !/juice|water|soda|tea|coffee|soup|salad|cheesecake/.test(k) ? MENU[k][1] + (MENU[k][1].endsWith('ch') ? 'es' : 's') : MENU[k][1]);
 
@@ -217,11 +223,12 @@ async function load() {
     return;
   }
   // Mix orders and replies: up to 5 of each
-  const orders = Cove.shuffle(bank.filter((x) => x.type === 'order')).slice(0, PER_SHIFT / 2);
-  const replies = Cove.shuffle(bank.filter((x) => x.type === 'reply')).slice(0, PER_SHIFT / 2);
-  shift = Cove.shuffle(orders.concat(replies));
+  const orders = shuf(bank.filter((x) => x.type === 'order')).slice(0, PER_SHIFT / 2);
+  const replies = shuf(bank.filter((x) => x.type === 'reply')).slice(0, PER_SHIFT / 2);
+  shift = shuf(orders.concat(replies));
   index = 0; active = 0; happy = 0; mistakes = 0;
-  scores = Array.from({ length: mode === 'solo' ? 1 : 2 }, () => new Cove.Score({ game: 'deli-dash', level, speedWindowMs: TIP_MS[level], counts: mode === 'solo' }));
+  scores = Array.from({ length: mode === 'solo' ? 1 : 2 }, () => new Cove.Score({ game: 'deli-dash', level, speedWindowMs: TIP_MS[level], counts: mode !== 'pass' }));
+  if (watching) { $('turn').textContent = 'Watch the shift on the board!'; render(); return; }
   next();
 }
 
@@ -248,8 +255,8 @@ function next() {
 function renderOrder(c) {
   const want = Object.keys(c.want);
   const extra = (c.show || []).filter((k) => !want.includes(k));
-  const others = Cove.shuffle(Object.keys(MENU).filter((k) => !want.includes(k) && !extra.includes(k)));
-  const items = Cove.shuffle(want.concat(extra, others).slice(0, 8));
+  const others = shuf(Object.keys(MENU).filter((k) => !want.includes(k) && !extra.includes(k)));
+  const items = shuf(want.concat(extra, others).slice(0, 8));
   $('body').innerHTML = `<p class="label-sm">Tap the food to put it on the tray</p>
     <div class="counter">${items.map((k) => `<button class="food" type="button" data-k="${k}"><span class="em">${MENU[k][0]}</span><span class="nm">${MENU[k][1]}</span></button>`).join('')}</div>
     <div class="tray" id="tray"></div>
@@ -279,7 +286,7 @@ function serve(c) {
 }
 
 function renderReply(c) {
-  const opts = Cove.shuffle(c.options.map((t, i) => ({ t, right: i === 0 })));
+  const opts = shuf(c.options.map((t, i) => ({ t, right: i === 0 })));
   $('body').innerHTML = `<p class="label-sm">What should Stella say?</p>
     <div class="replies">${opts.map((o, i) => `<button class="reply" type="button" data-i="${i}">${esc(o.t)}</button>`).join('')}</div><div id="fb"></div>`;
   $('body').querySelectorAll('.reply').forEach((b) => b.onclick = () => {
@@ -310,8 +317,12 @@ function done(ok, c, extra) {
 }
 
 function render() {
-  const names = mode === 'solo' ? ['You'] : ['Player 1', 'Player 2'];
+  const names = mode === 'pass' ? ['Player 1', 'Player 2'] : ['You'];
   $('players').innerHTML = names.map((n, i) => `<div class="player-row ${i === active ? 'active' : ''}"><span>${n}</span><strong>${scores[i] ? scores[i].total : 0}</strong></div>`).join('');
+  if (mode === 'online') {
+    if (!watching && scores[0]) online.progress({ pos: index + (answered ? 1 : 0), points: scores[0].total });
+    $('players').innerHTML = online.standingsHTML(true);
+  }
   const served = index + (answered ? 1 : 0);
   $('servedStat').textContent = `${served} / ${shift.length}`;
   $('happyStat').textContent = happy;
@@ -321,6 +332,11 @@ function render() {
 
 function finish() {
   Cove.speech.stop();
+  if (mode === 'online') {   // wait for the others: the online box shows the scores
+    online.arrived();
+    setTimeout(() => { if (!online.over) online.showResult(); }, 700);
+    return;
+  }
   Cove.sound.play('win');
   const perfect = mistakes === 0;
   if (mode === 'solo') {
@@ -350,6 +366,25 @@ $('restart').addEventListener('click', () => load());
 $('again').addEventListener('click', () => { $('result').classList.remove('open'); load(); });
 $('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
 
+/* ---------- Online (shared/cove-online.js, score mode): same customers for everyone, highest score wins ---------- */
+const online = Cove.OnlineRace({
+  game: 'deli-dash', scoreMode: true, goal: PER_SHIFT, unit: 'customers',
+  getLevel: () => level, boardBefore: '#deli',
+  async onStart({ level: lv, seed, watching: w }) {
+    mode = 'online'; level = lv; watching = w; rng = Cove.Room.rng(seed);
+    $('result').classList.remove('open');
+    await load();
+    return true;
+  },
+  onPlayers: () => { if (mode === 'online') render(); },
+  onEnd({ arrived, extra, watching: w }) {
+    Cove.speech.stop(); $('tipbar').classList.remove('run');
+    if (w || !scores[0]) return null;
+    return scores[0].finish({ perfect: arrived && mistakes === 0, completed: arrived, extras: [extra] });
+  },
+  onLeave() { mode = 'solo'; rng = null; watching = false; load(); },
+});
+$('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) { $('stella').innerHTML = Cove.chars.stella(); $('stellaIntro').innerHTML = Cove.chars.stella(); }
 syncButtons();

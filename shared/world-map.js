@@ -121,8 +121,8 @@
       status: ["Samantha is rehearsing for her big concert in Seoul.", "Samantha is learning a new dance in Seoul.", "Samantha is writing a new song about the sea."] },
     { id: "stella", name: "Stella", char: "stella", place: "New York", country: "USA", tz: "America/New_York", pin: [-74, 40.7], badge: [176, 100], game: "Stella's Deli Dash", href: "games/deli-dash/index.html",
       status: ["Stella is serving bagels at the deli. Her next audition is on Friday!", "Stella is singing show tunes while she makes sandwiches.", "Stella is learning her lines for a Broadway musical between customers.", "Stella just served her hundredth pickle of the day."] },
-    { id: "cuthbert", name: "Cuthbert", char: "cuthbert", place: "Valletta", country: "Malta", tz: "Europe/Malta", pin: [14.51, 35.9], badge: [596, 150], game: "Cuthbert's Colour Change", href: "games/colour-change/index.html",
-      status: ["Cuthbert is hiding next to a colourful luzzu boat. Can you see him?", "Cuthbert is turning gold to match the stone walls of Valletta.", "Cuthbert is practising a new disguise in the Grand Harbour.", "Cuthbert changed colour six times before breakfast!"] },
+    { id: "cuthbert", name: "Cody", char: "cuthbert", place: "Valletta", country: "Malta", tz: "Europe/Malta", pin: [14.51, 35.9], badge: [596, 150], game: "Cody's Colour Change", href: "games/colour-change/index.html",
+      status: ["Cody is hiding next to a colourful luzzu boat. Can you see him?", "Cody is turning gold to match the stone walls of Valletta.", "Cody is practising a new disguise in the Grand Harbour.", "Cody changed colour six times before breakfast!"] },
     { id: "finn", name: "Finn", char: "finn", place: "Singapore", country: "", tz: "Asia/Singapore", pin: [103.8, 1.35], badge: [812, 226], game: "Finn's Splash Dash", href: "games/splash-dash/index.html",
       status: ["Finn is training for Splash Dash in Marina Bay.", "Finn is practising his jumps near the Singapore Flyer.", "Finn is exploring the giant trees at Gardens by the Bay."] },
   ];

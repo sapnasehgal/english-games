@@ -38,7 +38,7 @@
   "note": ""
  },
  {
-  "s": "Cuthbert's disguises are ___. Nobody ever spots him.",
+  "s": "Cody's disguises are ___. Nobody ever spots him.",
   "base": "DETECT",
   "answer": "undetectable",
   "pre": "un",
@@ -180,7 +180,7 @@
   "note": "Three endings! commerce → commercial → commercialise → commercialisation."
  },
  {
-  "s": "Cuthbert's colour changes seemed almost ___.",
+  "s": "Cody's colour changes seemed almost ___.",
   "base": "NATURE",
   "answer": "supernatural",
   "pre": "super",

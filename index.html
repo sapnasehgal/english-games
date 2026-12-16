@@ -192,7 +192,15 @@
     .who.open:hover .face, .who.open:focus-visible .face { transform: scale(1.08); box-shadow: 0 12px 24px rgba(7,83,132,.3); }
     .who:hover, .who:focus-visible { z-index: 30; }
     /* Hover card: a bigger picture and more about the character */
-    .who .more { display: none; }
+    .who .more, .city .more, .student-avatar .more { display: none !important; }
+    #whoCard .flag { display: block; width: 66px; height: 44px; margin: 2px auto 8px; border-radius: 6px; box-shadow: 0 3px 8px rgba(7,83,132,.25); overflow: hidden; }
+    #whoCard .free-note { display: block; width: max-content; margin: 0 auto 8px; padding: 2px 9px; border-radius: 999px; background: #FFC83D; color: #075384; font-weight: 900; font-size: 12px; transform: rotate(-3deg); }
+    #whoCard .acts { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 800; color: var(--deep-sea); text-align: center; }
+    #whoCard .gms { display: block; margin-bottom: 8px; font-size: 12.5px; font-weight: 800; color: var(--muted); text-align: center; }
+    #whoCard.place, #whoCard.player { width: 250px; }
+    #whoCard .blurb { display: block; margin: 4px 0 8px; padding: 7px 9px; border-radius: 12px; background: #FFF6E0; font-size: 13px; line-height: 1.45; white-space: pre-line; word-break: break-word; }
+    #whoCard ul.facts { margin: 0 0 4px; padding: 0; list-style: none; font-size: 12.5px; line-height: 1.5; }
+    #whoCard .lvl { display: block; text-align: center; font-weight: 900; font-size: 12px; color: var(--deep-sea); margin-bottom: 6px; }
     #whoCard { position: fixed; z-index: 1000; width: 230px; padding: 12px 14px 14px; border-radius: 18px; background: #fffdf8;
       box-shadow: 0 16px 36px rgba(7,83,132,.28); color: var(--ink); text-align: left; font-size: 13px; line-height: 1.45;
       opacity: 0; visibility: hidden; transform: scale(.96); transition: opacity .15s ease, transform .15s ease, visibility .15s; pointer-events: none; }
@@ -386,7 +394,7 @@
       <section class="about" aria-label="About The Teaching Cove">
         <div class="about-card">
           <h2>Welcome to The Teaching Cove</h2>
-          <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, <b>Finn</b> the crab, <b>Stella</b> the starfish, who dreams of Broadway, and <b>Cuthbert</b> the cuttlefish, a master of disguise.</p>
+          <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, <b>Finn</b> the crab, <b>Stella</b> the starfish, who dreams of Broadway, and <b>Cody</b> the cuttlefish, a master of disguise.</p>
           <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
           <p class="game-note">🎮 <b>Tap a Cove friend on the map to play their game!</b> Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>.</p>
           <p class="meet-links"><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a> <a class="btn meet-link" href="players.html">🌍 Meet Other Players →</a></p>
@@ -538,9 +546,9 @@
     </div>
   </div>
 
-  <script src="shared/characters.js?v=20261216d"></script>
+  <script src="shared/characters.js?v=20261217a"></script>
   <script src="shared/avatar-maker.js?v=20261216d"></script>
-  <script src="shared/world-map.js?v=20261216f"></script>
+  <script src="shared/world-map.js?v=20261217a"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
@@ -713,11 +721,30 @@
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - lift;
       return `M${a.x} ${a.y} Q${mx} ${my} ${b.x} ${b.y}`;
     };
+    // What you'll do at each place (hover card on the map)
+    const PLACE_INFO = {
+      london: { tz: "Europe/London", text: "Ride a boat down the Thames, explore Big Ben and the Tower, and meet Sherlock Holmes.", games: ["Sadie's Big City Race"] },
+      newyork: { tz: "America/New_York", text: "Take the ferry to the Statue of Liberty, visit Ellis Island and meet the bodega cats.", games: ["Sadie's Big City Race", "Stella's Deli Dash"] },
+      novascotia: { tz: "America/Halifax", text: "Visit the Peggy's Cove lighthouse, Pier 21 and the wild horses of Sable Island.", games: ["Otto's Lighthouse Mystery"] },
+      seoul: { tz: "Asia/Seoul", text: "Go up N Seoul Tower, visit a palace in hanbok and discover K-culture.", games: ["Cove Sound Stage"] },
+      singapore: { tz: "Asia/Singapore", text: "Taste hawker food, walk in the Botanic Gardens and find out about the city's wild early days.", games: ["Finn's Splash Dash"] },
+      malta: { tz: "Europe/Malta", text: "Explore Valletta, the Great Siege of 1565 and the amazing Maltese language.", games: ["Cody's Colour Change"] },
+      gibraltar: { tz: "Europe/Gibraltar", text: "Meet the Rock's monkeys, walk across a runway and explore the Great Siege tunnels.", games: [] },
+      jamaica: { tz: "America/Jamaica", text: "Watch sea turtles nest, visit the Bob Marley Museum and dive into sunken Port Royal.", games: ["Tess's Tide Pools"] },
+    };
+    const placeMore = (id, href) => {
+      const info = PLACE_INFO[id], place = Cove.PLACES.find((x) => x.id === id);
+      if (!info || !place) return "";
+      const flag = Cove.flagSVG ? `<svg class="flag" viewBox="0 0 30 20" aria-hidden="true">${Cove.flagSVG(id, 0, 0, 30, 20)}</svg>` : "";
+      const free = Cove.isFreePage && Cove.isFreePage(href) ? `<span class="free-note">Free! No login needed</span>` : "";
+      const games = info.games.length ? `<span class="gms">🎮 ${info.games.join(" · ")}</span>` : "";
+      return `<span class="more" aria-hidden="true" data-tz="${info.tz}">${flag}<strong>${place.name}</strong><span class="pl">📍 ${place.country}<span class="lt"></span></span>${free}<span class="st">${info.text}</span><span class="acts">🎧 Listen &amp; read · ✏️ Grammar · 📝 Writing · 🎤 Speaking</span>${games}<span class="gm">Tap to explore ${place.name}</span></span>`;
+    };
     const addPin = (lonlat, label, dx, dy, href, noFreeTag) => {
       const p = W.project(...lonlat);
       pins.push(`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#075384" stroke="#fff" stroke-width="2"/>`);
       const free = href && !noFreeTag && Cove.isFreePage && Cove.isFreePage(href) ? '<span class="free-tag">Free! Try me!</span>' : "";
-      if (label && href) labels.push(`<a class="city place-link" href="${href}" style="${pct(p.x + dx, p.y + dy)}" title="Explore ${label}: listening &amp; reading">${free}${label} 🎧</a>`);
+      if (label && href) labels.push(`<a class="city place-link" href="${href}" style="${pct(p.x + dx, p.y + dy)}" aria-label="Explore ${label}: listen, read, grammar, writing and speaking">${free}${label} 🎧${placeMore(new URLSearchParams(href.split("?")[1] || "").get("place"), href)}</a>`);
       else if (label) labels.push(`<span class="city" style="${pct(p.x + dx, p.y + dy)}">${label}</span>`);
       return p;
     };
@@ -758,7 +785,7 @@
         ${!p.locked && isFree(p.href) ? FREE_TAG : ""}
         <span class="name">${p.name.replace("Captain ", "").replace("Inspector ", "")}</span>
         <span class="more" aria-hidden="true"><span class="big">${draw(p.char)}</span><strong>${p.name}</strong><span class="pl">📍 ${where}</span><span class="st">${p.status}</span><span class="gm">🎮 ${p.locked ? p.game + ": coming soon" : "Tap to play " + p.game}</span></span>
-      </</tag}>`;
+      </${tag}>`;
     }).join("");
 
     // Hover card: a bigger picture and more about the character (outside the map, so it's never cut off)
@@ -767,20 +794,33 @@
     document.body.appendChild(whoCard);
     const showWho = (el) => {
       const more = el.querySelector(".more"); if (!more) return;
-      whoCard.innerHTML = more.innerHTML;
-      const r = el.querySelector(".face").getBoundingClientRect(), w = 230, h = whoCard.offsetHeight || 260;
+      // Give the copy its own SVG ids: the originals sit in a hidden box, and gradients there don't draw
+      whoCard.innerHTML = more.innerHTML.replace(/(\bid="|url\(#|href="#)([\w-]+)/g, "$1$2-card");
+      whoCard.className = el.classList.contains("city") ? "place" : el.classList.contains("student-avatar") ? "player" : "";
+      const lt = whoCard.querySelector(".lt");
+      if (lt && more.dataset.tz) { const t = localTime(more.dataset.tz); lt.textContent = ` · ${t.night ? "🌙" : "☀️"} ${t.time}`; }
+      const r = (el.querySelector(".face") || el).getBoundingClientRect(), w = whoCard.offsetWidth || 230, h = whoCard.offsetHeight || 260;
       const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
       const top = r.top - h - 12 > 8 ? r.top - h - 12 : r.bottom + 34;
       whoCard.style.left = left + "px"; whoCard.style.top = top + "px";
       whoCard.classList.add("show");
     };
     const hideWho = () => whoCard.classList.remove("show");
-    document.querySelectorAll("#people .who").forEach((el) => {
-      el.addEventListener("mouseenter", () => showWho(el));
-      el.addEventListener("focus", () => showWho(el));
-      el.addEventListener("mouseleave", hideWho);
-      el.addEventListener("blur", hideWho);
-    });
+    const HOVERABLE = ".who, a.city.place-link, .student-avatar";
+    const people = document.getElementById("people");
+    const enterWho = (event) => {
+      const el = event.target.closest(HOVERABLE);
+      if (!el || (event.relatedTarget && el.contains(event.relatedTarget))) return;
+      if (el.querySelector(".more")) showWho(el); else hideWho();
+    };
+    const leaveWho = (event) => {
+      const el = event.target.closest(HOVERABLE);
+      if (el && !(event.relatedTarget && el.contains(event.relatedTarget))) hideWho();
+    };
+    people.addEventListener("mouseover", enterWho);
+    people.addEventListener("mouseout", leaveWho);
+    people.addEventListener("focusin", enterWho);
+    people.addEventListener("focusout", leaveWho);
     addEventListener("scroll", hideWho, { passive: true });
 
     // "Where is everyone today?" cards
@@ -864,6 +904,22 @@
     });
 
     // Students on the map, around the Cove: you first, then others active in the last month
+    const DIR_LABELS = [
+      ["nationality", "From"], ["languages", "Speaks"], ["favourite_animal", "Favourite animal"], ["favourite_food", "Favourite food"],
+      ["hobbies", "Hobbies"], ["dream_job", "Dream job"], ["dream_place", "Would love to visit"]
+    ];
+    function playerMore(r, isMe) {
+      const d = r.details || {};
+      const val = (v) => escHTML(Array.isArray(v) ? v.join(", ") : v);
+      const facts = DIR_LABELS.filter(([k]) => d[k] && (!Array.isArray(d[k]) || d[k].length))
+        .map(([k, label]) => `<li><b>${label}:</b> ${val(d[k])}</li>`).join("");
+      return `<span class="more" aria-hidden="true"><span class="big">${studentAvatarHTML(r.avatar)}</span><strong>${r.teacher ? "🧑‍🏫 " : ""}${escHTML(r.nickname || "Explorer")}</strong>`
+        + (r.teacher ? `<span class="lvl">Teacher</span>` : d.level ? `<span class="lvl">Level ${escHTML(d.level)}${isMe ? " · ⭐ That's you!" : ""}</span>` : isMe ? `<span class="lvl">⭐ That's you!</span>` : "")
+        + (d.blurb ? `<span class="blurb">${escHTML(d.blurb)}</span>` : "")
+        + (facts ? `<ul class="facts">${facts}</ul>` : "")
+        + `<span class="gm">${isMe ? "Tap to edit your profile" : "🌍 More in Meet Other Players"}</span></span>`;
+    }
+
     async function renderActiveStudents() {
       document.querySelectorAll("#people .student-avatar").forEach((el) => el.remove());
       if (!isLoggedIn()) return;
@@ -882,6 +938,11 @@
       const me = currentProfile();
       const myId = Cove.Auth.state.user?.id;
       if (me) data = [{ ...me, id: myId, me: true }, ...data.filter((student) => student.id !== myId)].slice(0, 20);
+      // Players who chose "Show me in Meet Other Players" get a hover card with the details they chose to share
+      const shared = new Map();
+      if (data.length && Cove.Auth && Cove.Auth.getDirectory) {
+        try { (await Cove.Auth.getDirectory()).rows.forEach((r) => shared.set(r.id, r)); } catch (e) {}
+      }
       document.querySelectorAll("#people .student-avatar").forEach((el) => el.remove());
       if (!data.length) return;
 
@@ -890,12 +951,60 @@
         const [dx, dy] = offsets[i];
         const isTeacher = !!(student.avatar && student.avatar.custom && Cove.AvatarMaker && Cove.AvatarMaker.isTeacherAnimal(student.avatar.custom.animal));
         const name = (isTeacher ? "🧑‍🏫 " : "") + escHTML(student.nickname || "Explorer");
-        const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>';
+        const card = shared.get(student.id);
+        const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>' + (card ? playerMore(card, !!student.me) : "");
         return student.me
-          ? '<a class="student-avatar me" href="profile.html" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' (that\'s you!) · Tap to edit your profile" aria-label="Edit my profile">' + inner + '</a>'
-          : '<span class="student-avatar" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' · played in the last 2 months">' + inner + '</span>';
+          ? '<a class="student-avatar me" href="profile.html" style="' + pct(cove.x + dx, cove.y + dy) + '"' + (card ? "" : ' title="' + name + ' (that\'s you!) · Tap to edit your profile"') + ' aria-label="Edit my profile">' + inner + '</a>'
+          : card
+            ? '<a class="student-avatar" href="players.html" style="' + pct(cove.x + dx, cove.y + dy) + '" aria-label="' + name + ': see more in Meet Other Players">' + inner + '</a>'
+            : '<span class="student-avatar" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' · played in the last 2 months">' + inner + '</span>';
       }).join(""));
+      placeStudentsClear();
     }
+
+    // Move players' pictures so they never cover a place name, a character or the Cove's name.
+    // Tries spots in rings around the Cove (closest first) and takes the first free one.
+    function placeStudentsClear() {
+      const layer = document.getElementById("people");
+      const avatars = [...layer.querySelectorAll(".student-avatar:not(.jumping)")];
+      if (!avatars.length) return;
+      const box = (avatars[0].offsetParent || layer).getBoundingClientRect();
+      if (!box.width || !box.height) return;
+      const pad = 4;
+      const taken = [...layer.querySelectorAll(".city, .city > .free-tag, .who, .who > *:not(.more)"), ...document.querySelectorAll("#cove text, #cove ellipse")]
+        .filter(Boolean).map((el) => el.getBoundingClientRect())
+        .filter((r) => r.width)
+        .map((r) => ({ l: r.left - box.left - pad, t: r.top - box.top - pad, r: r.right - box.left + pad, b: r.bottom - box.top + pad }));
+      const sx = box.width / W.W, sy = box.height / W.H;
+      const spots = [];
+      for (let ring = 1; ring <= 14; ring++) {
+        const rad = 38 + ring * 26, n = 6 + ring * 4;
+        for (let k = 0; k < n; k++) {
+          const a = (k / n) * Math.PI * 2 + ring * 0.37;
+          spots.push({ x: cove.x + Math.cos(a) * rad * 1.35, y: cove.y + Math.sin(a) * rad });
+        }
+      }
+      avatars.forEach((el) => {
+        const w = el.offsetWidth, h = el.offsetHeight;
+        const fits = (s) => {
+          const cx = s.x * sx, cy = s.y * sy;
+          const r = { l: cx - w / 2, t: cy - h / 2, r: cx + w / 2, b: cy + h / 2 };
+          if (r.l < 0 || r.t < 0 || r.r > box.width || r.b > box.height) return null;
+          return taken.some((o) => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t) ? null : r;
+        };
+        for (const s of spots) {
+          if (s.used) continue;
+          const r = fits(s);
+          if (!r) continue;
+          s.used = true;
+          taken.push({ l: r.l - pad, t: r.t - pad, r: r.r + pad, b: r.b + pad });
+          el.setAttribute("style", pct(s.x, s.y));
+          return;
+        }
+      });
+    }
+    let clearTimer;
+    window.addEventListener("resize", () => { clearTimeout(clearTimer); clearTimer = setTimeout(placeStudentsClear, 200); });
 
     // Whenever the login changes (page load, log in, log out), update everything
     function refreshForStudent() {

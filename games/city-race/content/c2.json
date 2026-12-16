@@ -146,14 +146,14 @@
  {
   "city": "nyc",
   "topic": "History",
-  "question": "The New York Stock Exchange traces its roots to a 1792 agreement signed under a…",
+  "question": "The New York Stock Exchange traces its roots to a 1792 agreement named after a…",
   "answer": "buttonwood tree",
   "wrong": [
    "lamp post",
    "ship's mast",
    "church roof"
   ],
-  "fact": "It's known as the Buttonwood Agreement, signed on Wall Street."
+  "fact": "It's known as the Buttonwood Agreement. Legend says 24 brokers signed it under a buttonwood tree on Wall Street, but historians aren't sure the tree story is true."
  },
  {
   "city": "nyc",
@@ -265,6 +265,18 @@
  },
  {
   "city": "nyc",
+  "topic": "Words",
+  "question": "Young Americans say a party was 'lit'. They mean it was…",
+  "answer": "really exciting and fun",
+  "wrong": [
+   "badly lit and dark",
+   "cancelled at the last minute",
+   "very expensive"
+  ],
+  "fact": "'Lit' is the opposite of London's 'peak' (unlucky)! Both are slang, so save them for friends, not job interviews."
+ },
+ {
+  "city": "nyc",
   "topic": "Spelling",
   "question": "Which pair shows American spelling?",
   "answer": "jewelry / skeptical",
@@ -278,7 +290,7 @@
  {
   "city": "nyc",
   "topic": "History",
-  "question": "When the Statue of Liberty arrived in 1886, what colour was it?",
+  "question": "When the Statue of Liberty was unveiled in 1886, what colour was it?",
   "answer": "shiny copper-brown",
   "wrong": [
    "green",

@@ -6,7 +6,7 @@
   "accent": "en-US",
   "gender": "female",
   "speaker": "Maria, a guide on the Staten Island Ferry",
-  "script": "Hi everyone, I'm Maria, and welcome aboard the Staten Island Ferry! This orange boat is free, so lots of visitors and New Yorkers take it every day. The ride takes about twenty-five minutes. Look out of the windows on the right. Can you see that big green statue? That's the Statue of Liberty. It was a present from France, and it arrived in 1886. Is it green because someone painted it? No! It's made of copper, and copper turns green in the rain and the air. Now look behind us. Those tall buildings are Manhattan. Have your cameras ready!",
+  "script": "Hi everyone, I'm Maria, and welcome aboard the Staten Island Ferry! This orange boat is free, so lots of visitors and New Yorkers take it every day. The ride takes about twenty-five minutes. Look out of the windows on the right. Can you see that big green statue? That's the Statue of Liberty. It was a present from France, and it opened in 1886. Is it green because someone painted it? No! It's made of copper, and copper turns green in the rain and the air. Now look behind us. Those tall buildings are Manhattan. Have your cameras ready!",
   "questions": [
    {
     "type": "mcq",

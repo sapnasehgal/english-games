@@ -219,7 +219,7 @@
 </svg>`;
   }
 
-  // Cuthbert the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
+  // Cody the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
   // Wavy fin around an ellipse (cuttlefish skirt)
   function finPath(cx, cy, rx, ry, bumps = 22, depth = 6) {
     let d = "";
@@ -232,10 +232,10 @@
     return d + "Z";
   }
 
-  // Cuthbert the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
+  // Cody the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
   function cuthbert() {
     const arms = "M70 140 q-14 16 -6 34 M84 146 q-6 20 0 34 M100 148 v36 M116 146 q6 20 0 34 M130 140 q14 16 6 34";
-    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="char char-cuthbert" role="img" aria-label="Cuthbert the cuttlefish, master of disguise">
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="char char-cuthbert" role="img" aria-label="Cody the cuttlefish, master of disguise">
   <defs>
     <linearGradient id="cuth-body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9A3F0"/><stop offset=".55" stop-color="#8F7AD9"/><stop offset="1" stop-color="#4FC3C9"/></linearGradient>
   </defs>
@@ -266,7 +266,7 @@
     { id: "gus", name: "Sadie the Seagull", species: "seagull pilot", gender: "girl", role: "Sadie flies the Big City Race route through London and New York.", draw: gus },
     { id: "tilly", name: "Tess the Turtle", species: "sea turtle", gender: "girl", role: "Tess is 100 years old and never forgets anything.", draw: tilly },
     { id: "stella", name: "Stella the Starfish", species: "starfish", gender: "girl", role: "Stella runs Deli Dash in New York while she dreams of Broadway.", draw: stella },
-    { id: "cuthbert", name: "Cuthbert the Cuttlefish", species: "cuttlefish", gender: "boy", role: "Cuthbert changes colour, and words, in Colour Change in Malta.", draw: cuthbert },
+    { id: "cuthbert", name: "Cody the Cuttlefish", species: "cuttlefish", gender: "boy", role: "Cody changes colour, and words, in Colour Change in Malta.", draw: cuthbert },
     { id: "finn", name: "Finn the Crab", species: "crab", gender: "boy", role: "Finn leads Splash Dash across the floating platforms.", draw: finn },
   ];
 

@@ -4,3 +4,6 @@
 # Private business documents: never published
 business/
 .preview-tmp/
+
+# Teacher notes (fact checks etc.): never published
+teacher-notes/

@@ -15,6 +15,10 @@
  *   online.progress({ pos, points });    // after every answer
  *   online.arrived();                    // I reached the goal
  *
+ * SCORE MODE (scoreMode: true, for quiz games): everyone gets the same questions (use the seed), pos = questions
+ * answered, points = score. The game ends when every player has finished (or the room maker presses End), and
+ * places go by POINTS (ties: who finished first). Extra options: title, intro, noun ("game"), unit ("questions").
+ *
  * Roles: "host" = made the room and races (1-to-1 classes, pairs); "teacher" = made the room, watches
  * (projector); "player" = joined with the code. The race ends when 1 of 2 / 2 of 3 / 3 of 4+ racers
  * arrive, or when the room maker presses End race. Points: 1st +50, 2nd +30, 3rd +20, else +10.
@@ -65,7 +69,12 @@
   @media (max-width: 640px) { .or-grid { grid-template-columns: 1fr; } .or-code { font-size: 44px; } .or-standing { grid-template-columns: 34px 1fr 1fr 54px; } }`;
 
   Cove.OnlineRace = function (opts) {
-    const o = Object.assign({ goal: 10, goalWord: "the finish", arrivedIcon: "🏁", boardBefore: null }, opts);
+    const o = Object.assign({ goal: 10, goalWord: "the finish", arrivedIcon: "🏁", boardBefore: null, scoreMode: false,
+      noun: "race", unit: "questions", title: "🌐 Race online", intro: "Race against a friend, a classmate or your teacher on another device." }, opts);
+    if (o.scoreMode && !opts.title) o.title = "🌐 Play online";
+    if (o.scoreMode && !opts.intro) o.intro = "Play the same " + o.unit + " as a friend, a classmate or your teacher on another device. The highest score wins!";
+    if (o.scoreMode && !opts.noun) o.noun = "game";
+    const N = o.noun, Ncap = N.charAt(0).toUpperCase() + N.slice(1);
     const $ = (id) => document.getElementById(id);
     let room = null, role = null, roomLevel = null, raceId = 0, doneOrder = [], racing = false, over = false, myResult = null;
 
@@ -76,16 +85,16 @@
   <div class="dialog or-box">
     <button class="cove-welcome-x" id="orClose" type="button" aria-label="Close" title="Close">✕</button>
     <div id="orChoose">
-      <h1 id="orTitle">🌐 Race online</h1>
-      <p>Race against a friend, a classmate or your teacher on another device.</p>
-      <div class="field" id="orNameField"><label for="orName">Your name in the race</label><input type="text" id="orName" maxlength="16" autocomplete="nickname" placeholder="e.g. Nuria or SuperSeal"></div>
+      <h1 id="orTitle">${esc(o.title)}</h1>
+      <p>${esc(o.intro)}</p>
+      <div class="field" id="orNameField"><label for="orName">Your name in the ${N}</label><input type="text" id="orName" maxlength="16" autocomplete="nickname" placeholder="e.g. Nuria or SuperSeal"></div>
       <div class="or-grid">
         <section class="or-card">
           <h2>Make a room</h2>
           <p class="label" style="margin:0">Level</p>
           <div class="segmented" id="orLevels">${["A2", "B1", "B2", "C1", "C2"].map((l) => `<button type="button" data-orlevel="${l}">${l}</button>`).join("")}</div>
-          <label class="radio"><input type="radio" name="orRole" value="host" checked><span>I'll race too<small>Teacher vs student, or two students</small></span></label>
-          <label class="radio"><input type="radio" name="orRole" value="teacher"><span>Teacher screen: I'll watch<small>For a class: show the race on the projector</small></span></label>
+          <label class="radio"><input type="radio" name="orRole" value="host" checked><span>${o.scoreMode ? "I'll play too" : "I'll race too"}<small>Teacher vs student, or two students</small></span></label>
+          <label class="radio"><input type="radio" name="orRole" value="teacher"><span>Teacher screen: I'll watch<small>For a class: show the ${N} on the projector</small></span></label>
           <button class="btn primary big" id="orCreate" type="button">Make a room</button>
         </section>
         <section class="or-card">
@@ -104,7 +113,7 @@
       <p id="orHint" style="text-align:center"></p>
       <ul class="or-lobby" id="orLobby"></ul>
       <div class="actions">
-        <button class="btn primary big" id="orStart" type="button">Start the race</button>
+        <button class="btn primary big" id="orStart" type="button">Start the ${N}</button>
         <button class="btn ghost" id="orLeave" type="button">Leave room</button>
       </div>
       <p class="or-msg" id="orLobbyMsg" aria-live="polite" style="text-align:center"></p>
@@ -117,7 +126,7 @@
     <p id="orResultText"></p>
     <div id="orResultBody"></div>
     <div class="actions">
-      <button class="btn primary" id="orAgain" type="button" hidden>Race again</button>
+      <button class="btn primary" id="orAgain" type="button" hidden>${o.scoreMode ? "Play again" : "Race again"}</button>
       <button class="btn ghost" id="orResultLeave" type="button">Leave room</button>
     </div>
   </div>
@@ -156,7 +165,7 @@
     function chosenName() {
       const nick = myName(); if (nick) return nick;
       const name = $("orName").value.trim().replace(/\s+/g, " ");
-      if (!name) { $("orMsg").textContent = "Please type your name for the race first."; $("orName").focus(); return null; }
+      if (!name) { $("orMsg").textContent = `Please type your name for the ${N} first.`; $("orName").focus(); return null; }
       if (global.checkNickname) { const r = global.checkNickname(name); if (!r.ok) { $("orMsg").textContent = r.reason; $("orName").focus(); return null; } }
       Cove.Leaderboard.setNickname(name);
       return name;
@@ -204,10 +213,10 @@
       if (isMaker()) {
         $("orHint").innerHTML = `Level <b>${esc(lvl)}</b> · Tell the other players this code. They choose <b>🌐 Play online → Join a room</b>.`;
         $("orStart").hidden = false; $("orStart").disabled = n < 2;
-        $("orLobbyMsg").textContent = n < 2 ? (role === "teacher" ? "Waiting for at least 2 racers to join…" : "Waiting for someone to join…") : "";
+        $("orLobbyMsg").textContent = n < 2 ? (role === "teacher" ? `Waiting for at least 2 ${o.scoreMode ? "players" : "racers"} to join…` : "Waiting for someone to join…") : "";
       } else {
         $("orStart").hidden = true;
-        $("orHint").innerHTML = m ? `Level <b>${esc(lvl)}</b> · Waiting for <b>${esc(m.name)}</b> to start the race…` : "Waiting for the room to open…";
+        $("orHint").innerHTML = m ? `Level <b>${esc(lvl)}</b> · Waiting for <b>${esc(m.name)}</b> to start the ${N}…` : "Waiting for the room to open…";
         if (m) $("orLobbyMsg").textContent = "";
       }
     }
@@ -230,7 +239,7 @@
         if (!doneOrder.includes(m.from)) doneOrder.push(m.from);
         const who = room.players.find((p) => p.id === m.from);
         const bar = $("turn");
-        if (bar && m.from !== room.id && who) bar.textContent = `${who.name} has reached ${o.goalWord}!`;
+        if (bar && m.from !== room.id && who) bar.textContent = o.scoreMode ? `${who.name} has finished!` : `${who.name} has reached ${o.goalWord}!`;
         boardRender(); checkEnd();
         if ($("orResult").classList.contains("open")) resultRender();
       }
@@ -239,7 +248,7 @@
 
     function hostStart() {
       if (!room || !isMaker()) return;
-      if (racers().length < 2) { $("orLobbyMsg").textContent = "You need at least 2 racers."; return; }
+      if (racers().length < 2) { $("orLobbyMsg").textContent = o.scoreMode ? "You need at least 2 players." : "You need at least 2 racers."; return; }
       room.send("start", { seed: Math.floor(Math.random() * 2 ** 31), level: roomLevel, raceId: Date.now() });
     }
     $("orStart").addEventListener("click", hostStart);
@@ -252,6 +261,7 @@
       document.body.classList.toggle("or-watch", role === "teacher");
       $("orPanel").hidden = false; $("orCodeSide").textContent = room.code;
       const board = $("orBoard"); if (board) board.hidden = role !== "teacher";
+      lastShared = "";
       room.share({ pos: 0, points: 0, raceId, level: m.level });
       panel(); boardRender();
       const ok = await o.onStart({ level: m.level, seed: m.seed, raceId: m.raceId, watching: role === "teacher", me: room.id,
@@ -262,10 +272,20 @@
       if (o.onPlayers) o.onPlayers(racing_());
     }
 
-    function progress(state) { if (room && racing) room.share(state); }
+    let lastShared = "";
+    function progress(state) {   // only send when something changed (games may call this on every redraw)
+      if (!room || !racing) return;
+      const key = JSON.stringify(state);
+      if (key === lastShared) return;
+      lastShared = key; room.share(state);
+    }
     function arrived() { if (room && racing) room.send("done", { raceId }); }
 
     function standings() {
+      if (o.scoreMode) return racing_().sort((a, b) => {
+        const da = doneOrder.indexOf(a.id), db = doneOrder.indexOf(b.id);
+        return (b.points || 0) - (a.points || 0) || (da < 0 ? 99 : da) - (db < 0 ? 99 : db) || (b.pos || 0) - (a.pos || 0);
+      });
       return racing_().sort((a, b) => {
         const da = doneOrder.indexOf(a.id), db = doneOrder.indexOf(b.id);
         if (da >= 0 || db >= 0) return (da < 0 ? 99 : da) - (db < 0 ? 99 : db);
@@ -274,7 +294,12 @@
     }
     function standingsHTML(small) {
       const list = standings();
-      if (!list.length) return "<p>Waiting for racers…</p>";
+      if (!list.length) return o.scoreMode ? "<p>Waiting for players…</p>" : "<p>Waiting for racers…</p>";
+      if (o.scoreMode) return `<div class="or-standings ${small ? "small" : ""}">${list.map((p, i) => {
+        const done = doneOrder.includes(p.id), pos = Math.min(o.goal, p.pos || 0);
+        const medal = over && i < 3 ? MEDAL[i] : i + 1;
+        return `<div class="or-standing ${p.id === room.id ? "me" : ""}"><span class="place">${medal}</span><span>${esc(p.name)}${p.id === room.id ? " (you)" : ""}${done && !over ? " ✓" : ""}</span>${small ? "" : `<span class="bar"><i style="width:${pos / o.goal * 100}%"></i></span>`}<span class="stop">${p.points || 0} pts</span></div>`;
+      }).join("")}</div>`;
       return `<div class="or-standings ${small ? "small" : ""}">${list.map((p, i) => {
         const a = doneOrder.indexOf(p.id);
         const pos = Math.min(o.goal, p.pos || 0);
@@ -283,31 +308,31 @@
     }
     function boardRender() {
       const b = $("orBoard");
-      if (b && role === "teacher") b.innerHTML = `<h2>${over ? "🏁 Race over!" : racing ? "Race on!" : "Get ready…"}</h2>${standingsHTML(false)}`;
+      if (b && role === "teacher") b.innerHTML = `<h2>${over ? (o.scoreMode ? "🏁 Game over!" : "🏁 Race over!") : racing ? (o.scoreMode ? "Game on!" : "Race on!") : "Get ready…"}</h2>${standingsHTML(false)}`;
     }
     function panel() {
       if (!room) return;
       const m = maker(), n = racers().length;
-      $("orSideInfo").textContent = `${n} racer${n === 1 ? "" : "s"}${m && !isMaker() ? " · room of " + m.name : ""}`;
-      $("orButtons").innerHTML = (isMaker() ? (racing ? '<button class="btn ghost" id="orEnd" type="button">End race</button>' : '<button class="btn primary" id="orNew" type="button">New race</button>') : "")
+      $("orSideInfo").textContent = `${n} ${o.scoreMode ? "player" : "racer"}${n === 1 ? "" : "s"}${m && !isMaker() ? " · room of " + m.name : ""}`;
+      $("orButtons").innerHTML = (isMaker() ? (racing ? `<button class="btn ghost" id="orEnd" type="button">End ${N}</button>` : `<button class="btn primary" id="orNew" type="button">New ${N}</button>`) : "")
         + '<button class="btn ghost" id="orLeaveSide" type="button">Leave room</button>';
-      const e = $("orEnd"); if (e) e.onclick = () => { if (confirm("End the race now for everyone?")) room.send("end", { raceId }); };
+      const e = $("orEnd"); if (e) e.onclick = () => { if (confirm(`End the ${N} now for everyone?`)) room.send("end", { raceId }); };
       const nw = $("orNew"); if (nw) nw.onclick = hostStart;
       $("orLeaveSide").onclick = leave;
     }
 
     function checkEnd() {
       if (!racing) return;
-      const need = Math.max(1, Math.min(3, racing_().length - 1));
+      const need = o.scoreMode ? racing_().length : Math.max(1, Math.min(3, racing_().length - 1));
       if (doneOrder.length >= need) end();
     }
     function end() {
       if (over || !raceId) return;
       over = true; racing = false;
-      const place = doneOrder.indexOf(room.id);
+      const place = o.scoreMode ? standings().findIndex((p) => p.id === room.id) : doneOrder.indexOf(room.id);
       if (role !== "teacher") {
         const extra = place === 0 ? ["1st place", 50] : place === 1 ? ["2nd place", 30] : place === 2 ? ["3rd place", 20] : ["Taking part", 10];
-        myResult = o.onEnd ? o.onEnd({ place, arrived: place >= 0, extra }) : null;
+        myResult = o.onEnd ? o.onEnd({ place, arrived: o.scoreMode ? doneOrder.includes(room.id) : place >= 0, extra }) : null;
         Cove.sound.play(place === 0 ? "win" : "good");
       } else { if (o.onEnd) o.onEnd({ place: -1, arrived: false, watching: true }); Cove.sound.play("win"); }
       panel(); boardRender();
@@ -316,9 +341,15 @@
     function showResult() { resultRender(); $("orResult").classList.add("open"); }
     function resultRender() {
       if (!room) return;
-      const place = doneOrder.indexOf(room.id), m = maker();
+      const place = o.scoreMode && over ? standings().findIndex((p) => p.id === room.id) : doneOrder.indexOf(room.id), m = maker();
       const me = room.players.find((p) => p.id === room.id) || {};
-      if (role === "teacher") { $("orResultTitle").textContent = over ? "🏁 Race over!" : "Race results"; $("orResultText").textContent = "Well done, everyone!"; }
+      if (o.scoreMode && role !== "teacher") {
+        if (!over) { $("orResultTitle").textContent = "You've finished! ✓"; $("orResultText").textContent = `You scored ${me.points || 0} points. Waiting for the others to finish…`; }
+        else {
+          $("orResultTitle").textContent = place === 0 ? "You won! 🥇" : place > 0 ? `You came ${ordinal(place)}! ${MEDAL[place] || ""}` : "Game over!";
+          $("orResultText").textContent = place === 0 ? "Top score. Fantastic!" : "Great playing! Every game makes you stronger.";
+        }
+      } else if (role === "teacher") { $("orResultTitle").textContent = over ? (o.scoreMode ? "🏁 Game over!" : "🏁 Race over!") : (o.scoreMode ? "Results" : "Race results"); $("orResultText").textContent = "Well done, everyone!"; }
       else if (!over) {
         $("orResultTitle").textContent = `You reached ${o.goalWord}! ${place >= 0 && place < 3 ? MEDAL[place] : ""}`;
         $("orResultText").textContent = place >= 0 ? `You arrived ${ordinal(place)}. Waiting for the others…` : "Waiting for the others…";
@@ -327,7 +358,7 @@
         $("orResultText").textContent = place === 0 ? "Fantastic racing!" : place > 0 ? "Great racing!" : `You got to ${Math.min(o.goal, me.pos || 0)} of ${o.goal}. Good effort, you'll be faster next time!`;
       }
       $("orResultBody").innerHTML = standingsHTML(false) + (myResult ? Cove.breakdownHTML(myResult) : "")
-        + (over && !isMaker() ? `<p class="note">Waiting for ${m ? esc(m.name) : "the room maker"} to start another race…</p>` : "");
+        + (over && !isMaker() ? `<p class="note">Waiting for ${m ? esc(m.name) : "the room maker"} to start another ${N}…</p>` : "");
       $("orAgain").hidden = !(over && isMaker());
     }
 
