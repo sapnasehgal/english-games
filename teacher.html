@@ -70,6 +70,17 @@
   .gate pre { text-align: left; white-space: pre-wrap; background: #f4fbfd; padding: 12px; border-radius: 12px; font-size: 13px; }
   .empty { padding: 26px; text-align: center; color: var(--muted); font-weight: 750; }
   .btn.small { padding: 7px 12px; font-size: 14px; }
+  .tc-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tc-wrap label { font-weight: 900; color: var(--deep-sea); display: block; margin-bottom: 6px; }
+  .tc-edit { width: 100%; min-height: 260px; box-sizing: border-box; line-height: 1.6; font-size: 15px; resize: vertical; }
+  .tc-view { min-height: 120px; }
+  .tc-n { font-weight: 800; color: var(--muted); font-size: 13px; }
+  .linkish { border: 0; background: none; color: var(--deep-sea); font: 800 13px/1.2 inherit; text-decoration: underline; cursor: pointer; padding: 4px 0; }
+  .old { margin: 0 0 10px; border: 1px dashed var(--cove-foam); border-radius: 12px; padding: 8px 12px; background: #fcfeff; }
+  .old > summary { cursor: pointer; font-weight: 800; color: var(--deep-sea); }
+  .tips { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: #FFF6E0; border: 2px solid #F4D58D; white-space: pre-wrap; line-height: 1.5; }
+  .draftno { font-size: 13px; font-weight: 900; color: var(--deep-sea); background: var(--cove-mist); border-radius: 999px; padding: 3px 9px; }
+  @media (max-width: 800px) { .tc-wrap { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { .hero h1 { font-size: 24px; } .tabs button { font-size: 14px; padding: 8px 12px; } }
 </style>
 </head>
@@ -87,6 +98,7 @@
 <script src="shared/cove-kit.js"></script>
 <script src="shared/passport.js"></script>
 <script src="shared/nickname-filter.js"></script>
+<script src="shared/cove-diff.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js"></script>
@@ -102,17 +114,33 @@ const when = (d) => d ? new Date(d).toLocaleString("en-GB", { day: "numeric", mo
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
 const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [] };
-const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "" };
+const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
+// The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
+const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
+function levelChipsHTML() {
+  return `<span class="muted" style="font-weight:800">Levels:</span>${LEVELS.map((l) => `<button class="chip ${showLevel(l) ? "on" : ""}" data-lv="${l}" type="button" aria-pressed="${showLevel(l)}">${l}</button>`).join("")}`;
+}
+function bindLevelChips(again) {
+  $("panel").querySelectorAll("[data-lv]").forEach((b) => b.onclick = () => {
+    const now = new Set(UI.levels || LEVELS);
+    now.has(b.dataset.lv) ? now.delete(b.dataset.lv) : now.add(b.dataset.lv);
+    UI.levels = LEVELS.filter((l) => now.has(l));
+    again();
+  });
+}
 let started = false;
 
 /* ---------- Who is this? ---------- */
-window.addEventListener("cove-auth", () => { if (Cove.Auth.state.user && !started) { started = true; start(); } });
+const maybeStart = () => { if (Cove.Auth.state.user && !started) { started = true; start(); } };
+window.addEventListener("cove-auth", maybeStart);
+if (Cove.Auth.state.ready) maybeStart(); // the login check may already be done
 
 async function start() {
   const { data, error } = await db().rpc("is_teacher");
   if (error) return gate(`<h2>One step first</h2><p>The teacher page needs <b>update 6</b> in Supabase (the teachers list).</p><p class="muted">Supabase → SQL Editor → New query → paste <b>supabase/migrations/006_teacher.sql</b> (with your login email on the last line) → Run. Then reload this page.</p>`);
   if (!data) return gate(`<h2>This page is for teachers</h2><p class="muted">You're logged in, but this account isn't on the teachers list.</p><p><a class="btn" href="index.html">Back to the map</a></p>`);
   $("heroLine").textContent = "Loading your students…";
+  UI.levels = (Cove.Auth.state.teachLevels || LEVELS).slice();
   await loadAll();
   render();
 }
@@ -145,7 +173,17 @@ async function loadAll() {
   const problems = [emails, profiles, writing, speaking, consent, stamps, acts].filter((r) => r.error);
   $("heroLine").textContent = `${D.students.length} student${D.students.length === 1 ? "" : "s"} · ${todo("writing")} writing and ${todo("speaking")} talk${todo("speaking") === 1 ? "" : "s"} waiting for feedback · ${D.consent.filter((c) => !c.approved).length} form(s) to check` + (problems.length ? " · ⚠️ some data didn't load: reload the page" : "");
 }
-const todo = (k) => D[k].filter((r) => !(r.feedback || "").trim()).length;
+/* Writing comes in drafts (update 7): one "piece" = Draft 1 + every later draft (same first_id) */
+const draftsOn = () => !D.writing.length || "status" in D.writing[0];
+const statusOf = (r) => r.status || ((r.feedback || "").trim() ? "returned" : "submitted");
+function pieces() {
+  const map = {};
+  D.writing.forEach((r) => { const k = r.first_id || r.id; (map[k] = map[k] || []).push(r); });
+  return Object.values(map).map((t) => t.sort((a, b) => (a.draft || 1) - (b.draft || 1) || new Date(a.created_at) - new Date(b.created_at)))
+    .sort((a, b) => new Date(last(b).created_at) - new Date(last(a).created_at));
+}
+const last = (t) => t[t.length - 1];
+const todo = (k) => k === "writing" && draftsOn() ? pieces().filter((t) => statusOf(last(t)) === "submitted").length : D[k].filter((r) => !(r.feedback || "").trim()).length;
 function nameOf(s) {
   if (!s) return "Unknown student";
   const p = s.profile;
@@ -177,12 +215,13 @@ function render() {
 /* ---------- Students ---------- */
 function renderStudents() {
   const consentOf = (id) => D.consent.find((c) => c.user_id === id);
-  const rows = D.students.map((s) => {
+  const shown = D.students.filter((s) => showLevel(s.profile && s.profile.level));
+  const rows = shown.map((s) => {
     const p = s.profile;
     const stamps = D.stamps.filter((x) => x.user_id === s.id);
     const w = D.writing.filter((x) => x.user_id === s.id), t = D.speaking.filter((x) => x.user_id === s.id);
     const c = consentOf(s.id);
-    const wTodo = w.filter((x) => !(x.feedback || "").trim()).length, tTodo = t.filter((x) => !(x.feedback || "").trim()).length;
+    const wTodo = w.filter((x) => draftsOn() ? statusOf(x) === "submitted" : !(x.feedback || "").trim()).length, tTodo = t.filter((x) => !(x.feedback || "").trim()).length;
     return `<tr>
       <td>${whoHTML(s.id)}</td>
       <td>${p ? `<select data-level="${s.id}" aria-label="Level">${LEVELS.map((l) => `<option${l === p.level ? " selected" : ""}>${l}</option>`).join("")}</select>` : '<span class="tag none">—</span>'}</td>
@@ -197,7 +236,9 @@ function renderStudents() {
   }).join("");
   $("panel").innerHTML = `<h2>Students</h2>
     <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).</p>
-    ${D.students.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Last active</th><th>Stamps</th><th>Writing</th><th>Talks</th><th>Recording permission</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="empty">No students yet. Add them in Supabase → Authentication → Add user.</div>'}`;
+    <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
+    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Last active</th><th>Stamps</th><th>Writing</th><th>Talks</th><th>Recording permission</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
+  bindLevelChips(renderStudents);
   $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less"; });
   $("panel").querySelectorAll("[data-level]").forEach((sel) => sel.onchange = async () => {
     sel.disabled = true;
@@ -239,23 +280,26 @@ function lessonFile(kind, placeId, level) {
   return lessonCache[key];
 }
 function renderWork(kind) {
+  if (kind === "writing" && draftsOn()) return renderWriting();
   const isW = kind === "writing";
   const fKey = isW ? "wFilter" : "sFilter";
   const all = D[kind];
-  const list = all.filter((r) => (UI[fKey] === "all" || !(r.feedback || "").trim()) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
+  const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || !(r.feedback || "").trim()) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
   const ids = [...new Set(all.map((r) => r.user_id))];
   const placesUsed = [...new Set(all.map((r) => r.place_id))];
   $("panel").innerHTML = `<h2>${isW ? "📝 Writing" : "🎤 Talks"}</h2>
     <div class="bar">
-      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${todo(kind)})</button>
-      <button class="chip ${UI[fKey] === "all" ? "on" : ""}" data-f="all" type="button">All (${all.length})</button>
+      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((r) => showLevel(r.level) && !(r.feedback || "").trim()).length})</button>
+      <button class="chip ${UI[fKey] === "all" ? "on" : ""}" data-f="all" type="button">All (${all.filter((r) => showLevel(r.level)).length})</button>
       <select id="fStudent" aria-label="Student"><option value="">All students</option>${ids.map((id) => `<option value="${id}"${UI.student === id ? " selected" : ""}>${esc(nameOf(student(id)))}</option>`).join("")}</select>
+      ${levelChipsHTML()}
       <select id="fPlace" aria-label="Place"><option value="">All places</option>${placesUsed.map((id) => `<option value="${id}"${UI.place === id ? " selected" : ""}>${esc(placeName(id))}</option>`).join("")}</select>
     </div>
     <div id="cards">${list.length ? list.map((r) => cardHTML(kind, r)).join("") : `<div class="empty">${UI[fKey] === "todo" ? "🎉 Nothing waiting: everything has feedback." : "Nothing here yet."}</div>`}</div>`;
   $("panel").querySelectorAll("[data-f]").forEach((b) => b.onclick = () => { UI[fKey] = b.dataset.f; renderWork(kind); });
   $("fStudent").onchange = (e) => { UI.student = e.target.value; renderWork(kind); };
   $("fPlace").onchange = (e) => { UI.place = e.target.value; renderWork(kind); };
+  bindLevelChips(() => renderWork(kind));
   $("panel").querySelectorAll("details.card").forEach((d) => d.addEventListener("toggle", () => { if (d.open) openCard(kind, d); }, { once: false }));
   $("panel").querySelectorAll("[data-save]").forEach((b) => b.onclick = () => saveFeedback(kind, b));
 }
@@ -275,7 +319,8 @@ function cardHTML(kind, r) {
     </div></details>`;
 }
 async function openCard(kind, d) {
-  const r = D[kind].find((x) => String(x.id) === d.dataset.id);
+  let r = D[kind].find((x) => String(x.id) === d.dataset.id);
+  if (r && kind === "writing" && r.first_id) r = D.writing.find((x) => x.id === r.first_id) || r; // notes are saved with Draft 1
   if (!r || d.dataset.loaded) return;
   d.dataset.loaded = "1";
   const lesson = await lessonFile(kind, r.place_id, r.level);
@@ -315,6 +360,110 @@ async function saveFeedback(kind, b) {
   tag.className = "tag " + (text ? "ok" : "wait"); tag.textContent = text ? "✓ feedback given" : "needs feedback";
   const c = document.querySelector(`[data-tab="${kind}"] .count`);
   if (c) { const n = todo(kind); c.textContent = n; if (!n) c.remove(); }
+}
+
+
+/* ---------- Writing: track changes, tips, drafts ---------- */
+const DRAFT_TAG = {
+  submitted: () => '<span class="tag wait">needs feedback</span>',
+  returned: (n) => `<span class="tag none">↩ sent back · waiting for Draft ${n + 1}</span>`,
+  approved: () => '<span class="tag ok">✓ final draft · waiting for the final copy</span>',
+  final: () => '<span class="tag ok">🏁 final copy submitted</span>',
+};
+const draftName = (r) => statusOf(r) === "final" ? "Final copy" : "Draft " + (r.draft || 1);
+function renderWriting() {
+  const all = pieces().filter((t) => showLevel(last(t).level));
+  const list = all.filter((t) => (UI.wFilter === "all" || statusOf(last(t)) === "submitted") && (!UI.student || last(t).user_id === UI.student) && (!UI.place || last(t).place_id === UI.place));
+  const ids = [...new Set(D.writing.map((r) => r.user_id))];
+  const placesUsed = [...new Set(D.writing.map((r) => r.place_id))];
+  $("panel").innerHTML = `<h2>📝 Writing</h2>
+    <p class="muted" style="margin-top:-4px">Correct the text straight in the box: the student sees your changes as tracked changes. Add tips, then send it back for another draft, or mark it as the final draft.</p>
+    <div class="bar">
+      <button class="chip ${UI.wFilter === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((t) => statusOf(last(t)) === "submitted").length})</button>
+      <button class="chip ${UI.wFilter === "all" ? "on" : ""}" data-f="all" type="button">All (${all.length})</button>
+      <select id="fStudent" aria-label="Student"><option value="">All students</option>${ids.map((id) => `<option value="${id}"${UI.student === id ? " selected" : ""}>${esc(nameOf(student(id)))}</option>`).join("")}</select>
+      ${levelChipsHTML()}
+      <select id="fPlace" aria-label="Place"><option value="">All places</option>${placesUsed.map((id) => `<option value="${id}"${UI.place === id ? " selected" : ""}>${esc(placeName(id))}</option>`).join("")}</select>
+    </div>
+    <div id="cards">${list.length ? list.map(pieceHTML).join("") : `<div class="empty">${UI.wFilter === "todo" ? "🎉 Nothing waiting: every draft has feedback." : "Nothing here yet."}</div>`}</div>`;
+  $("panel").querySelectorAll("[data-f]").forEach((b) => b.onclick = () => { UI.wFilter = b.dataset.f; renderWriting(); });
+  $("fStudent").onchange = (e) => { UI.student = e.target.value; renderWriting(); };
+  $("fPlace").onchange = (e) => { UI.place = e.target.value; renderWriting(); };
+  bindLevelChips(renderWriting);
+  $("panel").querySelectorAll("details.card").forEach((d) => d.addEventListener("toggle", () => { if (d.open) openCard("writing", d); }));
+  $("panel").querySelectorAll(".tc-edit").forEach((box) => box.addEventListener("input", () => liveDiff(box)));
+  $("panel").querySelectorAll("[data-reset]").forEach((b) => b.onclick = () => {
+    const box = b.closest(".card").querySelector(".tc-edit"), r = D.writing.find((x) => String(x.id) === box.dataset.id);
+    if (box.value !== r.text && !confirm("Undo all your corrections in this box?")) return;
+    box.value = r.text; liveDiff(box);
+  });
+  $("panel").querySelectorAll("[data-act]").forEach((b) => b.onclick = () => saveDraftFeedback(b));
+}
+function oldDraftHTML(r) {
+  return `<details class="old"><summary>${draftName(r)} · ${when(r.created_at)} · ${r.word_count} words${Cove.diffCount(r.text, r.corrected_text) ? ` · ${Cove.diffCount(r.text, r.corrected_text)} corrections` : ""}</summary>
+    ${r.corrected_text ? Cove.diffKeyHTML : ""}<div class="text">${Cove.diffHTML(r.text, r.corrected_text)}</div>
+    ${(r.feedback || "").trim() ? `<div class="tips"><b>💡 Your tips</b>\n${esc(r.feedback)}</div>` : ""}</details>`;
+}
+function pieceHTML(t) {
+  const r = last(t), st = statusOf(r), n = r.draft || 1;
+  const fixed = r.corrected_text != null ? r.corrected_text : r.text;
+  const changes = Cove.diffCount(r.text, r.corrected_text);
+  const body = st === "final"
+    ? `<div class="text">${esc(r.text)}</div>
+       <div class="fbbox"><label for="tips-${r.id}">💬 A last comment (optional)</label>
+         <textarea class="tips-box" id="tips-${r.id}" maxlength="10000" placeholder="Well done! What did they improve most?">${esc(r.feedback || "")}</textarea>
+         <div class="row"><button class="btn small" type="button" data-act="final" data-id="${r.id}">Save comment</button><span class="fbmsg">${r.feedback_at ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div></div>`
+    : `<div class="tc-wrap">
+        <div><label for="tc-${r.id}">✏️ Correct the text <span class="tc-n">(type straight into it)</span></label>
+          <textarea class="tc-edit" id="tc-${r.id}" data-id="${r.id}" maxlength="20000">${esc(fixed)}</textarea>
+          <button class="linkish" type="button" data-reset>↺ Start again from the student's text</button></div>
+        <div><label>👀 What the student will see <span class="tc-n" id="tcn-${r.id}">${changes ? `(${changes} change${changes === 1 ? "" : "s"})` : "(no changes yet)"}</span></label>
+          ${Cove.diffKeyHTML}<div class="text tc-view" id="tcv-${r.id}">${Cove.diffHTML(r.text, r.corrected_text)}</div></div>
+      </div>
+      <div class="fbbox"><label for="tips-${r.id}">💡 Tips for writing your next draft <span class="tc-n">(comments and suggestions)</span></label>
+        <textarea class="tips-box" id="tips-${r.id}" maxlength="10000" placeholder="Start with something they did well, then one or two things to work on in the next draft…">${esc(r.feedback || "")}</textarea>
+        <div class="row">
+          <button class="btn small" type="button" data-act="returned" data-id="${r.id}">↩ Send back for Draft ${n + 1}</button>
+          <button class="btn small" type="button" data-act="approved" data-id="${r.id}" style="background:#17714A">✓ Mark as Final Draft</button>
+          <button class="btn ghost small" type="button" data-act="save" data-id="${r.id}">Save without sending</button>
+          <span class="fbmsg">${r.feedback_at && st !== "submitted" ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div>
+        <p class="muted" style="font-size:13px;margin:6px 0 0"><b>Send back</b>: the student reads your changes and tips, then writes Draft ${n + 1}. <b>Final Draft</b>: the student makes your last corrections and submits the final copy.</p></div>`;
+  return `<details class="card" data-id="${r.id}">
+    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)} <span class="draftno">${draftName(r)}</span></h3>${whoHTML(r.user_id)}
+      <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${r.word_count} words</span>
+      ${DRAFT_TAG[st](n)}</summary>
+    <div class="inside">
+      ${t.length > 1 ? `<p class="muted" style="font-weight:800;margin:0 0 6px">Earlier drafts</p>${t.slice(0, -1).map(oldDraftHTML).join("")}` : ""}
+      ${body}
+      <details class="notes"><summary>Their notes from Draft 1 (ideas, plan, checklist)</summary><div class="notes-body muted">Loading…</div></details>
+    </div></details>`;
+}
+function liveDiff(box) {
+  const r = D.writing.find((x) => String(x.id) === box.dataset.id);
+  const n = Cove.diffCount(r.text, box.value);
+  $("tcv-" + r.id).innerHTML = Cove.diffHTML(r.text, box.value);
+  $("tcn-" + r.id).textContent = n ? `(${n} change${n === 1 ? "" : "s"})` : "(no changes yet)";
+}
+async function saveDraftFeedback(b) {
+  const card = b.closest("details.card"), r = D.writing.find((x) => String(x.id) === b.dataset.id);
+  const msg = card.querySelector(".fbmsg");
+  const tips = card.querySelector(".tips-box").value.trim() || null;
+  const box = card.querySelector(".tc-edit");
+  const edited = box ? box.value.replace(/\r\n?/g, "\n") : r.corrected_text;
+  const corrected = edited == null || edited === r.text ? null : edited;
+  const act = b.dataset.act;
+  const status = act === "save" || act === "final" ? statusOf(r) : act;
+  if (act === "returned" && !corrected && !tips) { msg.innerHTML = '<span class="oops">Add a correction or a tip first, so the student knows what to change.</span>'; return; }
+  card.querySelectorAll("[data-act]").forEach((x) => x.disabled = true);
+  msg.innerHTML = '<span class="muted">Saving…</span>';
+  const { data, error } = await db().from("writing_submissions").update({ feedback: tips, corrected_text: corrected, status }).eq("id", r.id).select("*").single();
+  card.querySelectorAll("[data-act]").forEach((x) => x.disabled = false);
+  if (error) { msg.innerHTML = `<span class="oops">Couldn't save: ${esc(error.message)}</span>`; return; }
+  Object.assign(r, data);
+  msg.innerHTML = `<span class="saved">${{ returned: `Sent back ✓ The student can now see your changes and write Draft ${(r.draft || 1) + 1}.`, approved: "Marked as the final draft ✓ The student can now submit the final copy.", submitted: "Saved ✓ (not sent yet: the student can't see it until you send it back or mark it final)" }[status] || "Saved ✓"}</span>`;
+  card.querySelector("summary .tag").outerHTML = DRAFT_TAG[status]((r.draft || 1));
+  const c = document.querySelector('[data-tab="writing"] .count');
+  if (c) { const n = todo("writing"); c.textContent = n; if (!n) c.remove(); }
 }
 
 /* ---------- Permission forms ---------- */
@@ -410,7 +559,7 @@ function downloadCSV(kind) {
   const nm = (id) => nameOf(student(id)), nick = (id) => (student(id).profile || {}).nickname || "", mail = (id) => student(id).email || "";
   const sets = {
     students: [["name", "nickname", "email", "level", "member_since", "last_active", "stamps", "writing", "talks"], D.students.map((s) => [nameOf(s), nick(s.id), s.email || "", (s.profile || {}).level || "", (s.profile || {}).member_since || "", (s.profile || {}).last_active_at || "", D.stamps.filter((x) => x.user_id === s.id).length, D.writing.filter((x) => x.user_id === s.id).length, D.speaking.filter((x) => x.user_id === s.id).length])],
-    writing: [["date", "name", "nickname", "email", "place", "level", "words", "text", "feedback", "feedback_date", "notes"], D.writing.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.word_count, r.text, r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
+    writing: [["date", "name", "nickname", "email", "place", "level", "draft", "status", "piece_id", "words", "text", "corrected_text", "tips", "feedback_date", "notes"], D.writing.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.draft || 1, statusOf(r), r.first_id || r.id, r.word_count, r.text, r.corrected_text || "", r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     speaking: [["date", "name", "nickname", "email", "place", "level", "seconds", "file", "feedback", "feedback_date", "notes"], D.speaking.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.seconds, r.audio_path, r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     stamps: [["name", "nickname", "place", "level", "score", "earned_on"], D.stamps.map((r) => [nm(r.user_id), nick(r.user_id), placeName(r.place_id), r.level, r.pct, r.earned_on])],
     consent: [["name", "nickname", "approved", "signed_by", "signer_name", "relationship", "signature", "signed_at", "given_on", "form_version", "note"], D.consent.map((c) => [nm(c.user_id), nick(c.user_id), c.approved ? "yes" : "no", c.signed_by || "", c.signer_name || "", c.relationship || "", c.signature || "", c.signed_at || "", c.given_on || "", c.form_version || "", c.note || ""])],

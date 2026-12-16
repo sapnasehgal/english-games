@@ -33,9 +33,11 @@
   const CACHE_KEY = "cove-profile-cache";
   function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
   function writeCache(profile) {
-    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level }));
+    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, teacher: !!state.isTeacher }));
     else localStorage.removeItem(CACHE_KEY);
   }
+  // Teachers (update 6): every level everywhere, no passport, not on the leaderboards
+  state.isTeacher = !!(readCache() || {}).teacher;
 
   // Tell the page that the login state changed: window.addEventListener("cove-auth", ...)
   // Hide level buttons above the student's profile level (map, games, online rooms, lessons).
@@ -44,7 +46,7 @@
     if (!global.document || !document.head) return;
     const order = ["A2", "B1", "B2", "C1"];
     const p = state.profile || (state.ready && !state.user ? null : readCache());
-    const max = p && p.level;
+    const max = p && !state.isTeacher && p.level;
     const above = max ? order.slice(order.indexOf(max) + 1) : [];
     let tag = document.getElementById("coveLevelLimit");
     if (!tag) { tag = document.createElement("style"); tag.id = "coveLevelLimit"; document.head.appendChild(tag); }
@@ -103,7 +105,8 @@
       if (!result.error) { state.profile = result.data || null; writeCache(state.profile); }
     } catch (error) { /* keep the cached profile */ }
     // Teachers (table "teachers", update 6) get a Teacher button in the top bar
-    try { const r = await withTimeout(supabase.rpc("is_teacher"), 8000); state.isTeacher = !r.error && r.data === true; } catch (error) { /* keep what we had */ }
+    try { const r = await withTimeout(supabase.rpc("is_teacher"), 8000); state.isTeacher = !r.error && r.data === true; writeCache(state.profile); } catch (error) { /* keep what we had */ }
+    state.teachLevels = (user.user_metadata && user.user_metadata.teach_levels) || ["A2", "B1", "B2", "C1"];
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
     try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
     announce();
@@ -191,8 +194,11 @@
       actions.appendChild(map);
     }
     const hasPassportLink = !!actions.querySelector('a[href$="passport.html"]') || isPassportPage;
-    const passportHTML = hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>';
+    const passportLink = hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>';
     async function draw() {
+      // Teachers don't collect stamps: they get the Teacher page (with the stamp gallery) instead
+      const passportHTML = state.isTeacher && state.user ? "" : passportLink;
+      actions.querySelectorAll('a[href$="passport.html"]').forEach((a) => { a.hidden = !!(state.isTeacher && state.user); });
       const profile = state.profile || (state.user ? readCache() : null);
       if (state.user || (!state.ready && readCache())) {
         const shown = profile || readCache() || {};
@@ -241,6 +247,15 @@
     return data;
   }
 
+  // Teachers: which levels they teach (saved with their login, used by the Teacher page filters)
+  async function setTeachLevels(levels) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const { error } = await supabase.auth.updateUser({ data: { teach_levels: levels } });
+    if (error) throw error;
+    state.teachLevels = levels;
+    return true;
+  }
+
   async function saveStamp(placeId, level, pct) {
     if (!supabase || !state.user || pct < 80) return false;
     const row = { user_id: state.user.id, place_id: placeId, level, pct, earned_on: Cove.localDate() };
@@ -276,7 +291,7 @@
   }
 
   async function saveLeaderboard(level, points) {
-    if (!supabase || !state.user || !points) return;
+    if (!supabase || !state.user || !points || state.isTeacher) return; // teachers stay off the leaderboards
     const d = new Date(); d.setHours(0, 0, 0, 0);
     d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
     const week = Cove.localDate(d);
@@ -366,13 +381,24 @@
   }
 
   // The student's own finished writing, newest first, with Dr. Sapna's feedback
-  async function getMyWriting(limit = 50) {
+  async function getMyWriting(limit = 200) {
     if (!supabase || !state.user) return [];
+    // "*" = also the draft columns from update 7 (corrected_text, status, draft, first_id) once they exist
     const { data, error } = await withTimeout(supabase.from("writing_submissions")
-      .select("id, created_at, place_id, level, word_count, text, feedback, feedback_at")
+      .select("*")
       .eq("user_id", state.user.id).order("created_at", { ascending: false }).limit(limit), 12000);
     if (error) throw error;
     return data || [];
+  }
+
+  // Draft 2, 3… after the teacher sent a piece back, or the final copy after "Final draft" (update 7)
+  async function saveWritingDraft({ first, text, word_count, draft, final }) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const row = { user_id: state.user.id, place_id: first.place_id, level: first.level, text, word_count, notes: {},
+      first_id: first.id, draft, status: final ? "final" : "submitted" };
+    const { error } = await withTimeout(supabase.from("writing_submissions").insert(row), 12000);
+    if (error) throw error;
+    return true;
   }
 
   // ---------- Speaking ----------
@@ -467,6 +493,7 @@
     signIn,
     signOut,
     saveProfile,
+    setTeachLevels,
     saveStamp,
     loadPassportStamps,
     saveGameProgress,
@@ -477,6 +504,7 @@
     saveWriting,
     saveActivity,
     getMyWriting,
+    saveWritingDraft,
     hasSpeakingConsent,
     getSpeakingConsent,
     submitConsent,
@@ -517,6 +545,7 @@
   // Still on the temporary password? Go to the profile page to choose a new one.
   if (global.document) {
     global.addEventListener("cove-auth", () => {
+      if (state.user && state.isTeacher && /\/passport\.html$/.test(global.location.pathname)) { global.location.replace(ROOT + "stamps.html"); return; }
       if (state.user && state.mustSetPassword && !/\/profile\.html$/.test(global.location.pathname)) {
         global.location.replace(ROOT + "profile.html");
       }

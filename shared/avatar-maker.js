@@ -20,6 +20,26 @@
     { id: "penguin", name: "Penguin" },
     { id: "octopus", name: "Octopus" },
   ];
+  // Teachers have their own animals (bigger, wiser sea creatures) that students can't choose
+  const TEACHER_ANIMALS = [
+    { id: "whale", name: "Whale" },
+    { id: "dolphin", name: "Dolphin" },
+    { id: "walrus", name: "Walrus" },
+    { id: "pelican", name: "Pelican" },
+    { id: "puffin", name: "Puffin" },
+    { id: "seahorse", name: "Seahorse" },
+  ];
+  // Teachers can wear several at once (e.g. glasses + bow tie + briefcase)
+  const TEACHER_ACCESSORIES = [
+    { id: "glasses", name: "Glasses" },
+    { id: "mortarboard", name: "Graduation cap" },
+    { id: "bowtie", name: "Bow tie" },
+    { id: "lanyard", name: "Name badge" },
+    { id: "briefcase", name: "Briefcase" },
+    { id: "books", name: "Books" },
+    { id: "mug", name: "Coffee mug" },
+    { id: "apple", name: "Apple" },
+  ];
 
   // Mix a colour with black (amount < 0) or white (amount > 0)
   function shade(hex, amount) {
@@ -173,7 +193,117 @@
     };
   }
 
-  const DRAW = { turtle, seal, crab, otter, fish, seagull, penguin, octopus };
+  /* ---------- Teacher animals ----------
+     Extra anchors: neck = [x, y, scale, badge offset] for the bow tie and name badge;
+     front = drawn over the neck accessories (the pelican's beak). */
+  function whale(c) {
+    const d = shade(c, -.4), l = shade(c, .55);
+    return {
+      svg: `<path d="M150 100 Q168 76 166 56 Q176 64 192 58 Q186 74 174 80 Q178 98 160 112z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M36 128 q-20 4 -28 20 q20 4 34 -8z M164 128 q20 4 28 20 q-20 4 -34 -8z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M30 118 Q30 54 100 52 Q170 54 170 118 Q170 168 100 170 Q30 168 30 118z" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <path d="M50 130 Q100 148 150 130 Q144 166 100 168 Q56 166 50 130z" fill="${l}"/>
+        <g fill="none" stroke="${d}" stroke-width="2" stroke-linecap="round" opacity=".3"><path d="M66 142 q34 11 68 0 M70 152 q30 9 60 0 M80 161 q20 5 40 0"/></g>
+        <ellipse cx="72" cy="74" rx="17" ry="7" fill="#fff" opacity=".3" transform="rotate(-20 72 74)"/>
+        <g fill="#fff" opacity=".55"><circle cx="30" cy="54" r="4"/><circle cx="22" cy="38" r="2.6"/><circle cx="28" cy="26" r="1.8"/></g>
+        ${face(100, 96, 22, 6.5, d)}`,
+      hat: [100, 56, .9], eyes: [100, 96, 1], neck: [100, 132, .72, 0],
+    };
+  }
+
+  function dolphin(c) {
+    const d = shade(c, -.4), l = shade(c, .55);
+    return {
+      svg: `<path d="M120 50 Q144 26 156 30 Q146 48 142 70z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M146 154 Q170 150 178 132 Q184 148 196 150 Q182 164 160 166z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M58 132 Q34 136 28 156 Q48 156 64 146z M142 132 Q166 136 172 156 Q152 156 136 146z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="146" rx="48" ry="28" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <ellipse cx="100" cy="152" rx="28" ry="18" fill="${l}"/>
+        <circle cx="100" cy="80" r="42" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <ellipse cx="84" cy="56" rx="14" ry="6" fill="#fff" opacity=".3" transform="rotate(-20 84 56)"/>
+        ${face(100, 78, 18, 6, d, { noSmile: true })}`,
+      front: `<ellipse cx="100" cy="110" rx="24" ry="13" fill="${l}" stroke="${d}" stroke-width="3"/>
+        <path d="M82 110 q18 9 36 0" fill="none" stroke="${d}" stroke-width="3" stroke-linecap="round"/>`,
+      hat: [100, 42, .8], eyes: [100, 78, .88], neck: [100, 128, .7, 0],
+    };
+  }
+
+  function walrus(c) {
+    const d = shade(c, -.42), l = shade(c, .45), tusk = "#FFF8E6", tuskD = "#B9A57A";
+    return {
+      svg: `<path d="M50 150 q-22 -2 -30 14 q20 6 36 -4z M150 150 q22 -2 30 14 q-20 6 -36 -4z" fill="${shade(c, -.12)}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="146" rx="58" ry="30" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <circle cx="100" cy="80" r="46" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <ellipse cx="84" cy="54" rx="14" ry="6" fill="#fff" opacity=".28" transform="rotate(-20 84 54)"/>
+        ${face(100, 72, 17, 5.5, d, { noSmile: true })}`,
+      front: `        <path d="M86 108 Q82 138 90 158 Q98 138 98 110z M114 108 Q118 138 110 158 Q102 138 102 110z" fill="${tusk}" stroke="${tuskD}" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="87" cy="102" rx="17" ry="14" fill="${l}" stroke="${d}" stroke-width="2.5"/>
+        <ellipse cx="113" cy="102" rx="17" ry="14" fill="${l}" stroke="${d}" stroke-width="2.5"/>
+        <g fill="${d}" opacity=".5"><circle cx="80" cy="100" r="1.6"/><circle cx="86" cy="106" r="1.6"/><circle cx="92" cy="100" r="1.6"/><circle cx="108" cy="100" r="1.6"/><circle cx="114" cy="106" r="1.6"/><circle cx="120" cy="100" r="1.6"/></g>
+        <g stroke="${d}" stroke-width="1.6" stroke-linecap="round" opacity=".6"><path d="M72 102 l-18 -4 M72 108 l-18 4 M128 102 l18 -4 M128 108 l18 4"/></g>
+        <ellipse cx="100" cy="91" rx="9" ry="6" fill="#2B2B30"/>`,
+      hat: [100, 38, .84], eyes: [100, 72, .82], neck: [100, 126, .7, 40],
+    };
+  }
+
+  function pelican(c) {
+    const d = shade(c, -.4), body = "#F7FAFA", bodyD = "#6E8790", beak = "#F2B04F", beakD = "#B9782E";
+    return {
+      svg: `<path d="M56 126 Q22 110 28 82 Q56 92 72 118z M144 126 Q178 110 172 82 Q144 92 128 118z" fill="${c}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M84 170 l-6 8 M84 170 l2 9 M116 170 l6 8 M116 170 l-2 9" stroke="#E2A04A" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="100" cy="138" rx="50" ry="34" fill="${body}" stroke="${bodyD}" stroke-width="3"/>
+        <path d="M88 34 q-4 -12 4 -16 M96 32 q0 -12 8 -14" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="100" cy="64" r="34" fill="${body}" stroke="${bodyD}" stroke-width="3"/>
+        <ellipse cx="88" cy="44" rx="11" ry="5" fill="#fff" opacity=".9" transform="rotate(-20 88 44)"/>
+        ${face(100, 60, 14, 5, bodyD, { noSmile: true })}`,
+      front: `<path d="M93 80 Q74 114 94 150 L106 150 Q126 114 107 80z" fill="#F9D58A" stroke="${beakD}" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M93 76 Q100 72 107 76 L103 150 Q100 156 97 150z" fill="${beak}" stroke="${beakD}" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M100 80 V146" stroke="${beakD}" stroke-width="1.5" opacity=".6"/>`,
+      hat: [100, 32, .7], eyes: [100, 60, .7], neck: [100, 104, .8, 36],
+    };
+  }
+
+  function puffin(c) {
+    const d = shade(c, -.45), feet = "#F07A3A", feetD = "#B34F1E";
+    return {
+      svg: `<ellipse cx="84" cy="170" rx="13" ry="6" fill="${feet}" stroke="${feetD}" stroke-width="2.5"/><ellipse cx="116" cy="170" rx="13" ry="6" fill="${feet}" stroke="${feetD}" stroke-width="2.5"/>
+        <path d="M54 114 Q30 130 38 154 Q54 142 62 130z M146 114 Q170 130 162 154 Q146 142 138 130z" fill="${c}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="134" rx="50" ry="38" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <ellipse cx="100" cy="142" rx="34" ry="28" fill="#FBFDFD"/>
+        <circle cx="100" cy="76" r="40" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <path d="M66 82 Q64 58 86 56 Q100 62 114 56 Q136 58 134 82 Q128 104 100 108 Q72 104 66 82z" fill="#F3F1EC"/>
+        <ellipse cx="84" cy="48" rx="12" ry="5" fill="#fff" opacity=".35" transform="rotate(-20 84 48)"/>
+        <path d="M76 66 l-4 -6 M124 66 l4 -6" stroke="#5D6B74" stroke-width="2.5" stroke-linecap="round"/>
+        ${face(100, 74, 16, 6, d, { noSmile: true })}
+        <path d="M88 86 Q100 80 112 86 L108 104 Q100 112 92 104z" fill="${feet}" stroke="${feetD}" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M89 90 Q100 85 111 90" fill="none" stroke="#5D7C8C" stroke-width="4"/>
+        <path d="M91 97 Q100 93 109 97" fill="none" stroke="#FFD166" stroke-width="2.5"/>`,
+      hat: [100, 40, .8], eyes: [100, 74, .82], neck: [100, 118, .7, 0],
+    };
+  }
+
+  function seahorse(c) {
+    const d = shade(c, -.4), l = shade(c, .45);
+    const tail = "M108 140 Q126 158 116 170 Q104 178 96 168 Q92 158 104 158";
+    return {
+      svg: `<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${tail}" stroke="${d}" stroke-width="18"/><path d="${tail}" stroke="${c}" stroke-width="12"/></g>
+        <path d="M78 98 Q56 92 58 112 Q66 122 82 114z" fill="${l}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M80 98 l-14 4 M80 106 l-16 8" stroke="${d}" stroke-width="1.6" opacity=".5"/>
+        <path d="M88 44 Q70 70 76 104 Q82 132 104 148 L116 140 Q102 126 106 112 Q140 104 132 78 Q126 66 118 64 Z" fill="${c}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="none" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M100 84 q14 2 26 -2 M98 96 q16 2 30 -2 M98 108 q8 2 14 0 M96 120 q6 2 10 0"/></g>
+        <path d="M94 32 l2 -10 l6 8 l4 -10 l4 12" fill="${l}" stroke="${d}" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M120 52 L150 56 Q158 58 154 66 L122 70z" fill="${c}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="104" cy="54" r="24" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <path d="M120 52 L124 70" stroke="${c}" stroke-width="5"/>
+        <ellipse cx="94" cy="40" rx="9" ry="4" fill="#fff" opacity=".3" transform="rotate(-25 94 40)"/>
+        <circle cx="110" cy="50" r="6.5" fill="#1E3440"/><circle cx="112.5" cy="47.5" r="2.5" fill="#fff"/>
+        <ellipse cx="112" cy="64" rx="7" ry="4.5" fill="#F49A9A" opacity=".55"/>
+        <path d="M148 66 q4 2 7 -1" fill="none" stroke="${d}" stroke-width="2.5" stroke-linecap="round"/>`,
+      hat: [102, 32, .6], eyes: [108, 50, .52], neck: [100, 88, .6, 0],
+    };
+  }
+
+  const DRAW = { turtle, seal, crab, otter, fish, seagull, penguin, octopus, whale, dolphin, walrus, pelican, puffin, seahorse };
 
   /* Accessories, drawn around (0,0). Hats sit with their bottom edge at y=0;
      goggles are centred between the eyes. */
@@ -203,7 +333,43 @@
     <rect x="6" y="-14" width="38" height="28" rx="13" fill="#BDE8F4" fill-opacity=".55" stroke="#3A5D70" stroke-width="4"/>
     <path d="M-36 -6 l8 -4 M14 -6 l8 -4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`;
 
+  // Teacher accessories
+  HATS.mortarboard = `<path d="M-30 -14 V2 Q0 12 30 2 V-14" fill="#3A4652" stroke="#222B33" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-54 -20 L0 -40 L54 -20 L0 0 Z" fill="#2B3540" stroke="#222B33" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-20 -26 L0 -33 L18 -27" fill="none" stroke="#fff" stroke-width="2" opacity=".3" stroke-linecap="round"/>
+      <path d="M0 -20 Q30 -18 42 -12 V12" fill="none" stroke="#F5C64A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M38 10 h8 l2 14 h-12z" fill="#F5C64A" stroke="#A67C1F" stroke-width="1.5"/>
+      <circle cy="-20" r="4" fill="#F5C64A" stroke="#A67C1F" stroke-width="1.5"/>`;
+  const GLASSES = `<g fill="#fff" fill-opacity=".22" stroke="#4A3426" stroke-width="4"><circle cx="-23" r="16"/><circle cx="23" r="16"/></g>
+    <path d="M-7 -2 q7 -6 14 0 M-39 -3 L-54 -8 M39 -3 L54 -8" stroke="#4A3426" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-32 -8 l7 -4 M14 -8 l7 -4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>`;
+  const BOWTIE = `<path d="M0 0 L-26 -14 Q-31 0 -26 14 Z M0 0 L26 -14 Q31 0 26 14 Z" fill="#7B5EA7" stroke="#4B3570" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#fff" opacity=".55"><circle cx="-18" cy="-4" r="2.4"/><circle cx="-15" cy="7" r="2.4"/><circle cx="18" cy="-4" r="2.4"/><circle cx="15" cy="7" r="2.4"/></g>
+    <rect x="-7" y="-8" width="14" height="16" rx="4" fill="#8E73B8" stroke="#4B3570" stroke-width="3"/>`;
+  const lanyard = (dx) => `<path d="M-24 -10 Q${-12 + dx / 2} 16 ${dx} 30 M24 -10 Q${12 + dx / 2} 16 ${dx} 30" fill="none" stroke="#1BBBE2" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(${dx} 30)"><rect x="-15" y="0" width="30" height="36" rx="4" fill="#FFFDF8" stroke="#075384" stroke-width="2.5"/>
+    <rect x="-15" y="0" width="30" height="9" rx="3" fill="#1BBBE2"/><rect x="-4" y="-3" width="8" height="6" rx="2" fill="#075384"/>
+    <circle cy="18" r="5" fill="#A8E3F2"/><path d="M-9 28 h18 M-6 32 h12" stroke="#075384" stroke-width="2" stroke-linecap="round"/></g>`;
+  const BRIEFCASE = `<g transform="translate(34 172)"><path d="M-10 -34 v-7 q0 -4 4 -4 h12 q4 0 4 4 v7" fill="none" stroke="#5A3A22" stroke-width="4"/>
+    <rect x="-25" y="-34" width="50" height="34" rx="5" fill="#A0693A" stroke="#5A3A22" stroke-width="3"/>
+    <path d="M-25 -21 H25" stroke="#5A3A22" stroke-width="2.5"/><path d="M-18 -30 h14" stroke="#fff" stroke-width="2" opacity=".35" stroke-linecap="round"/>
+    <rect x="-5" y="-25" width="10" height="8" rx="2" fill="#F5C64A" stroke="#A67C1F" stroke-width="2"/></g>`;
+  const BOOKS = `<g transform="translate(166 172)" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="-23" y="-10" width="46" height="10" rx="2" fill="#2F7FA8" stroke="#1D4F69"/><path d="M19 -8 v6" stroke="#fff" opacity=".7"/>
+    <rect x="-19" y="-19" width="40" height="9" rx="2" fill="#E8A64B" stroke="#A86C1E"/><path d="M-15 -17 v5" stroke="#fff" opacity=".7"/>
+    <rect x="-21" y="-28" width="42" height="9" rx="2" fill="#4FA37A" stroke="#2E6B4D"/><path d="M15 -26 v5" stroke="#fff" opacity=".7"/></g>`;
+  const mug = (x, y) => `<g transform="translate(${x} ${y})"><path d="M8 -16 q9 0 9 7 q0 7 -9 7" fill="none" stroke="#6E8790" stroke-width="3"/>
+    <rect x="-10" y="-22" width="19" height="22" rx="3" fill="#FFFDF8" stroke="#6E8790" stroke-width="2.5"/><rect x="-10" y="-14" width="19" height="5" fill="#1BBBE2"/>
+    <path d="M-4 -26 q-3 -5 0 -9 q3 -4 0 -8 M3 -26 q-3 -5 0 -9" fill="none" stroke="#9BB3BD" stroke-width="2" stroke-linecap="round" opacity=".8"/></g>`;
+  const apple = (x, y) => `<g transform="translate(${x} ${y})"><path d="M0 -14 q-10 -6 -14 4 q-2 10 8 10 q6 -2 6 -2 q0 0 6 2 q10 0 8 -10 q-4 -10 -14 -4z" fill="#E2574C" stroke="#A33A30" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M0 -14 q0 -6 3 -9" fill="none" stroke="#6B4A2E" stroke-width="2.5" stroke-linecap="round"/><path d="M3 -20 q8 -4 10 2 q-6 3 -10 -2z" fill="#6BBF6A" stroke="#3F8A3E" stroke-width="1.5"/>
+    <ellipse cx="-6" cy="-8" rx="3" ry="2" fill="#fff" opacity=".5"/></g>`;
+
   function accessorySVG(accessory, animal) {
+    if (accessory === "glasses") {
+      const [x, y, s] = animal.eyes;
+      return `<g transform="translate(${x} ${y}) scale(${s})">${GLASSES}</g>`;
+    }
     if (accessory === "goggles") {
       const [x, y, s] = animal.eyes;
       return `<g transform="translate(${x} ${y}) scale(${s})">${GOGGLES}</g>`;
@@ -215,11 +381,32 @@
     return "";
   }
 
+  // Things around the neck (name badge, bow tie) and things on the ground (briefcase, books, mug, apple)
+  function neckSVG(list, animal) {
+    const [x, y, s, dx] = animal.neck || animal.hat.slice(0, 2).concat([.7, 0]);
+    const parts = (list.includes("lanyard") ? lanyard(dx || 0) : "") + (list.includes("bowtie") ? BOWTIE : "");
+    return parts ? `<g transform="translate(${x} ${y}) scale(${s})">${parts}</g>` : "";
+  }
+  function groundSVG(list) {
+    let out = list.includes("briefcase") ? BRIEFCASE : "";
+    const books = list.includes("books"), hasMug = list.includes("mug"), hasApple = list.includes("apple");
+    const base = books ? 144 : 172;
+    if (books) out += BOOKS;
+    if (hasMug) out += mug(hasApple ? 158 : 166, base);
+    if (hasApple) out += apple(hasMug ? 184 : 166, base);
+    return out;
+  }
+
   let uid = 0;
+  const ALL_IDS = ANIMALS.concat(TEACHER_ANIMALS).map((a) => a.id);
   function draw(options = {}) {
-    const id = ANIMALS.some((a) => a.id === options.animal) ? options.animal : "turtle";
+    const id = ALL_IDS.includes(options.animal) ? options.animal : "turtle";
     const color = /^#[0-9A-Fa-f]{6}$/.test(options.color || "") ? options.color : "#1BBBE2";
     const animal = DRAW[id](color);
+    const list = [].concat(options.accessories || [], options.accessory || []).filter((a) => typeof a === "string");
+    const worn = neckSVG(list, animal) + (animal.front || "") + groundSVG(list) +
+      list.filter((a) => a === "glasses" || a === "goggles").map((a) => accessorySVG(a, animal)).join("") +
+      list.filter((a) => HATS[a]).slice(0, 1).map((a) => accessorySVG(a, animal)).join("");
     const n = "av" + (++uid);
     return `<svg viewBox="0 0 200 180" role="img" aria-label="My Cove animal avatar">
       <defs>
@@ -229,9 +416,9 @@
       <rect width="200" height="180" rx="28" fill="url(#${n}bg)"/>
       <path d="M0 150 Q50 140 100 150 T200 150 V180 H0Z" fill="#A8E3F2" opacity=".5"/>
       <ellipse cx="100" cy="168" rx="60" ry="7" fill="#075384" opacity=".1"/>
-      <g filter="url(#${n}sh)">${animal.svg}${accessorySVG(options.accessory, animal)}</g>
+      <g filter="url(#${n}sh)">${animal.svg}${worn}</g>
     </svg>`;
   }
 
-  Cove.AvatarMaker = { ANIMALS, draw };
+  Cove.AvatarMaker = { ANIMALS, TEACHER_ANIMALS, TEACHER_ACCESSORIES, draw, isTeacherAnimal: (id) => TEACHER_ANIMALS.some((a) => a.id === id) };
 })(typeof window !== "undefined" ? window : globalThis);

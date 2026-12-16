@@ -350,6 +350,7 @@
     <div class="top-actions">
       <button class="icon-button" id="soundButton" type="button" aria-label="Turn sound off" title="Sound on"></button>
       <a class="login-button passport-button" href="passport.html">Passport <span id="stampCount"></span></a>
+      <a class="login-button" id="teacherLink" href="teacher.html" hidden>🧑‍🏫 Teacher</a>
       <a class="login-button" href="leaderboard.html">Leaderboard</a>
       <button class="login-button profile-button" id="loginButton" type="button"><span class="header-avatar" id="headerAvatar" hidden></span><span id="loginName">Log in</span></button>
       <button class="login-button" id="logoutButton" type="button" hidden>Log out</button>
@@ -566,6 +567,10 @@
       const name = document.getElementById("loginName");
       const headerAvatar = document.getElementById("headerAvatar");
       const logoutButton = document.getElementById("logoutButton");
+      // Teachers: a Teacher button instead of the passport
+      const teacher = isLoggedIn() && Cove.Auth && Cove.Auth.state.isTeacher;
+      document.querySelector(".passport-button").hidden = !!teacher;
+      document.getElementById("teacherLink").hidden = !teacher;
       if (isLoggedIn()) {
         const profile = currentProfile() || {};
         name.textContent = profile.nickname || "My profile";
@@ -837,7 +842,8 @@
       const offsets = [[-62,-44],[62,-44],[-86,16],[86,16],[-45,70],[45,70],[-120,-18],[120,-18],[-135,52],[135,52],[-20,-92],[20,-92],[-170,-50],[170,-50],[-175,20],[175,20],[-95,108],[95,108],[-60,-130],[60,-130]];
       document.getElementById("people").insertAdjacentHTML("beforeend", data.map((student, i) => {
         const [dx, dy] = offsets[i];
-        const name = escHTML(student.nickname || "Explorer");
+        const isTeacher = !!(student.avatar && student.avatar.custom && Cove.AvatarMaker && Cove.AvatarMaker.isTeacherAnimal(student.avatar.custom.animal));
+        const name = (isTeacher ? "🧑‍🏫 " : "") + escHTML(student.nickname || "Explorer");
         const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>';
         return student.me
           ? '<a class="student-avatar me" href="profile.html" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' (that\'s you!) · Tap to edit your profile" aria-label="Edit my profile">' + inner + '</a>'
