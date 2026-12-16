@@ -287,6 +287,8 @@
 
   /* The country stamp: a perforated postal stamp with a landmark picture.
      opts.locked = faded preview (not earned yet); opts.levels = e.g. "A2–B2". */
+  // The landmark picture alone (102 x 104), e.g. for the colouring postcard reward
+  Cove.sceneSVG = (id, u) => (SCENES[id] || SCENES.london)(u || "sc" + Math.random().toString(36).slice(2, 7));
   Cove.flagStampSVG = function (place, date, opts = {}) {
     const u = "p" + Math.random().toString(36).slice(2, 8);
     const c = place.color;

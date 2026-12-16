@@ -401,6 +401,20 @@
     return true;
   }
 
+  // Reward postcards (update 8): saved to the account so students can carry on from any device
+  async function getMyPostcards() {
+    if (!supabase || !state.user) return [];
+    const { data, error } = await withTimeout(supabase.from("postcards").select("piece_id, svg, updated_at").eq("user_id", state.user.id), 12000);
+    if (error) throw error;
+    return data || [];
+  }
+  async function savePostcard({ piece_id, place_id, level, svg, time }) {
+    if (!supabase || !state.user) return false;
+    const { error } = await withTimeout(supabase.from("postcards").upsert({ user_id: state.user.id, piece_id, place_id, level, svg, updated_at: time || new Date().toISOString() }, { onConflict: "user_id,piece_id" }), 15000);
+    if (error) throw error;
+    return true;
+  }
+
   // ---------- Speaking ----------
   // Permission form for speaking recordings (consent.html; tables in migrations 004 + 005).
   // Returns null (no form), or { approved, signed_at, signed_by, … }.
@@ -505,6 +519,8 @@
     saveActivity,
     getMyWriting,
     saveWritingDraft,
+    getMyPostcards,
+    savePostcard,
     hasSpeakingConsent,
     getSpeakingConsent,
     submitConsent,

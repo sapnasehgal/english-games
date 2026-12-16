@@ -41,6 +41,9 @@
   .next .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
   .next .count{color:var(--muted);font-weight:800;font-size:14px}
   .next .msg{font-weight:800;font-size:14px;color:#B4651F}
+  .postcard{margin-top:14px;padding:14px 16px;border-radius:16px;background:#FFF6E0;border:2px solid #F4D58D;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .postcard .pc-thumb{width:200px;border-radius:8px;margin:0;box-shadow:0 6px 16px rgba(7,83,132,.15)}
+  .postcard p{margin:0 0 10px;font-weight:750;line-height:1.5;flex:1;min-width:200px}
   .pill{display:inline-block;font-size:12px;font-weight:900;color:var(--deep-sea);background:var(--cove-mist);border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
   @media(max-width:600px){.wrap{margin:14px auto}.hero h1{font-size:28px}}
 </style>
@@ -64,6 +67,7 @@
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js"></script>
 <script src="shared/cove-diff.js"></script>
+<script src="shared/cove-postcard.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -99,7 +103,12 @@ function pieceHTML(t, i) {
   const older = t.slice(0, -1).map((d) => `<details class="old"><summary>${draftName(d)} · ${day(d.created_at)} · ${d.word_count} words</summary>${correctionsHTML(d)}</details>`).join("");
   let body;
   if (st === "submitted") body = `<div class="text">${esc(r.text)}</div><div class="fb none">Dr. Sapna hasn't read this draft yet. Check back soon!</div>`;
-  else if (st === "final") body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "");
+  else if (st === "final") {
+    const card = newestCard(first.id);
+    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
+      `<div class="postcard">${card ? Cove.Postcard.img(card.svg, "My postcard") : ""}<div><p>${card ? "💌 Your postcard from " + esc(placeName(r.place_id)) + "!" : "🎨 Your reward for finishing: a postcard to colour in!"}</p>
+        <button class="btn ${card ? "ghost" : "primary"}" type="button" data-postcard="${first.id}" data-place="${esc(r.place_id)}" data-level="${esc(r.level)}">${card ? "🎨 Colour it some more" : "🎨 Colour your postcard"}</button></div></div>`;
+  }
   else {
     const final = st === "approved";
     body = correctionsHTML(r) + `<div class="next" data-first="${first.id}">
@@ -118,6 +127,46 @@ function pieceHTML(t, i) {
     <div class="inside">${older ? `<p class="meta" style="margin:0 0 6px">Earlier drafts</p>${older}` : ""}${body}</div>
   </details>`;
 }
+// Postcards: the newest of this device's copy and the account's copy
+let REMOTE = {};
+function newestCard(id) {
+  const local = Cove.Postcard.savedLocal(id), remote = REMOTE[id];
+  if (local && remote) return new Date(local.time) >= new Date(remote.time) ? local : remote;
+  return local || remote || null;
+}
+// Save to the account a moment after the colouring saves on the device (once at a time)
+let upload = null, uploading = false;
+window.addEventListener("cove-postcard", (e) => { upload = e.detail; sendPostcard(); });
+async function sendPostcard() {
+  if (uploading || !upload) return;
+  uploading = true;
+  const d = upload; upload = null;
+  try {
+    await Cove.Auth.savePostcard({ piece_id: Number(d.key), place_id: d.place, level: d.level, svg: d.svg, time: d.time });
+    REMOTE[d.key] = { svg: d.svg, time: d.time };
+  } catch (err) { /* it stays on this device; the next change tries again */ }
+  uploading = false;
+  if (upload) sendPostcard();
+}
+// Reward for a finished piece: +50 bonus points (once) and a postcard to colour in
+const REWARD = 50;
+function giveReward(first) {
+  const key = "cove-reward-" + first.id;
+  const fresh = !localStorage.getItem(key);
+  if (fresh) {
+    localStorage.setItem(key, "1");
+    if (Cove.Leaderboard) Cove.Leaderboard.record(first.level, REWARD);
+    if (Cove.Auth.saveLeaderboard) Cove.Auth.saveLeaderboard(first.level, REWARD).catch(() => {});
+  }
+  if (Cove.confetti) Cove.confetti();
+  openPostcard(first.id, first.place_id, first.level, `<div style="font-size:46px;line-height:1">🎉</div><h2 style="margin:4px 0">Final copy sent: well done!</h2>${fresh ? `<span class="pc-points">+${REWARD} bonus points</span>` : ""}<hr style="border:0;border-top:2px dashed var(--cove-foam);margin:10px 0 12px">`);
+}
+function openPostcard(firstId, placeId, level, intro) {
+  const place = (Cove.PLACES || []).find((p) => p.id === placeId) || { id: placeId, name: placeId };
+  Cove.Postcard.open({ place, key: firstId, intro, level, initial: REMOTE[firstId] });
+}
+window.addEventListener("cove-postcard-close", () => render());
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-postcard]"); if (b) openPostcard(b.dataset.postcard, b.dataset.place, b.dataset.level); });
 function bindPieces(ps) {
   document.querySelectorAll(".next").forEach((box) => {
     const t = ps.find((x) => String(x[0].id) === box.dataset.first), r = t[t.length - 1], final = statusOf(r) === "approved";
@@ -139,7 +188,8 @@ function bindPieces(ps) {
         await Cove.Auth.saveWritingDraft({ first: t[0], text, word_count: words(text), draft: (r.draft || 1) + 1, final });
         localStorage.removeItem(key);
         if (Cove.sound) Cove.sound.play("good");
-        render();
+        await render();
+        if (final) giveReward(t[0]);
       } catch (err) {
         e.target.disabled = false; msg.style.color = ""; msg.textContent = "We couldn't send it just now. Your text is saved on this device: please try again in a moment.";
       }
@@ -154,6 +204,7 @@ async function render() {
   busy = true;
   try {
     const rows = await A.getMyWriting();
+    try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
     $("list").innerHTML = ps.length ? ps.map(pieceHTML).join("")
       : '<div class="empty"><b>No writing yet</b>Finish a 📝 Writing activity at any place and it will appear here.<br><br><a class="btn primary" href="index.html#exploreTitle">Choose a place</a></div>';

@@ -3,3 +3,4 @@
 
 # Private business documents: never published
 business/
+.preview-tmp/
