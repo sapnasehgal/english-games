@@ -608,7 +608,7 @@
   // (Sadie's Big City Race and the London / New York lessons).
   // Everything else needs a student login (accounts made by Dr. Sapna).
   // To change what is free (e.g. for a paywall later), edit FREE here.
-  const FREE = { places: ["london", "newyork"], games: ["city-race"] };
+  const FREE = { places: ["london", "newyork"], games: ["city-race", "deli-dash"] };
   Cove.FREE = FREE;
   // Is this page free? Takes a full URL or a path relative to the site root
   // (e.g. "lessons/index.html?place=london").

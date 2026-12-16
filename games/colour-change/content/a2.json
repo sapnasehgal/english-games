@@ -1,0 +1,263 @@
+[
+ {
+  "s": "Cuthbert is a very ___ cuttlefish. He always helps his friends.",
+  "base": "HELP",
+  "answer": "helpful",
+  "pre": "",
+  "suf": [
+   "ful"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ful",
+   "less",
+   "er"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The sea is so ___ today! Let's go swimming.",
+  "base": "SUN",
+  "answer": "sunny",
+  "pre": "",
+  "suf": [
+   "y"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "y",
+   "ful",
+   "er"
+  ],
+  "note": "Double the n: sun → sunny."
+ },
+ {
+  "s": "Ms Borg is my English ___.",
+  "base": "TEACH",
+  "answer": "teacher",
+  "pre": "",
+  "suf": [
+   "er"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "er",
+   "ful",
+   "ing"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Please walk ___. The floor is wet!",
+  "base": "SLOW",
+  "answer": "slowly",
+  "pre": "",
+  "suf": [
+   "ly"
+  ],
+  "preOpts": [
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "ly",
+   "er",
+   "y"
+  ],
+  "note": ""
+ },
+ {
+  "s": "I'm ___ because I lost my sunglasses.",
+  "base": "HAPPY",
+  "answer": "unhappy",
+  "pre": "un",
+  "suf": [],
+  "preOpts": [
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "ness",
+   "ly"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Valletta is a ___ city with old golden buildings.",
+  "base": "BEAUTY",
+  "answer": "beautiful",
+  "pre": "",
+  "suf": [
+   "ful"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ful",
+   "less",
+   "ly"
+  ],
+  "note": "y → i: beauty → beautiful."
+ },
+ {
+  "s": "The ___ played the guitar in the square.",
+  "base": "MUSIC",
+  "answer": "musician",
+  "pre": "",
+  "suf": [
+   "ian"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ian",
+   "er",
+   "ful"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Our boat trip to Gozo was really ___!",
+  "base": "EXCITE",
+  "answer": "exciting",
+  "pre": "",
+  "suf": [
+   "ing"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ing",
+   "ed",
+   "ment"
+  ],
+  "note": "Drop the e: excite → exciting. Use -ing for the thing, -ed for the person: an exciting trip, an excited girl."
+ },
+ {
+  "s": "I was so ___ after the long walk.",
+  "base": "TIRE",
+  "answer": "tired",
+  "pre": "",
+  "suf": [
+   "ed"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ed",
+   "ing",
+   "ful"
+  ],
+  "note": "-ed describes how a person feels: I was tired."
+ },
+ {
+  "s": "Be ___! The steps are very steep.",
+  "base": "CARE",
+  "answer": "careful",
+  "pre": "",
+  "suf": [
+   "ful"
+  ],
+  "preOpts": [
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "ful",
+   "less",
+   "ly"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The ___ at the café was very friendly.",
+  "base": "WAIT",
+  "answer": "waiter",
+  "pre": "",
+  "suf": [
+   "er"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "er",
+   "ing",
+   "ful"
+  ],
+  "note": ""
+ },
+ {
+  "s": "It's ___ to swim when there are jellyfish!",
+  "base": "SAFE",
+  "answer": "unsafe",
+  "pre": "un",
+  "suf": [],
+  "preOpts": [
+   "un",
+   "im",
+   "dis"
+  ],
+  "sufOpts": [
+   "ly",
+   "ty"
+  ],
+  "note": ""
+ },
+ {
+  "s": "We had a ___ dinner by the sea.",
+  "base": "LOVE",
+  "answer": "lovely",
+  "pre": "",
+  "suf": [
+   "ly"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ly",
+   "er",
+   "ing"
+  ],
+  "note": ""
+ },
+ {
+  "s": "My little brother is so ___. He never stops shouting!",
+  "base": "NOISE",
+  "answer": "noisy",
+  "pre": "",
+  "suf": [
+   "y"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "y",
+   "ful",
+   "less"
+  ],
+  "note": "Drop the e: noise → noisy."
+ }
+]

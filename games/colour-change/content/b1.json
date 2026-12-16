@@ -1,0 +1,265 @@
+[
+ {
+  "s": "The ___ of the ferry was two hours late.",
+  "base": "ARRIVE",
+  "answer": "arrival",
+  "pre": "",
+  "suf": [
+   "al"
+  ],
+  "preOpts": [
+   "re",
+   "dis"
+  ],
+  "sufOpts": [
+   "al",
+   "ment",
+   "ing"
+  ],
+  "note": "Drop the e: arrive → arrival."
+ },
+ {
+  "s": "There was a lot of ___ when Cuthbert disappeared into the rocks.",
+  "base": "EXCITE",
+  "answer": "excitement",
+  "pre": "",
+  "suf": [
+   "ment"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ment",
+   "ion",
+   "ness"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The water is ___ deep here, so be careful.",
+  "base": "DANGER",
+  "answer": "dangerously",
+  "pre": "",
+  "suf": [
+   "ous",
+   "ly"
+  ],
+  "preOpts": [
+   "en",
+   "un"
+  ],
+  "sufOpts": [
+   "ous",
+   "ly",
+   "ful"
+  ],
+  "note": "Two endings: danger → dangerous → dangerously."
+ },
+ {
+  "s": "It's ___ to take sea urchins from the beach.",
+  "base": "LEGAL",
+  "answer": "illegal",
+  "pre": "il",
+  "suf": [],
+  "preOpts": [
+   "il",
+   "un",
+   "im"
+  ],
+  "sufOpts": [
+   "ly",
+   "ity"
+  ],
+  "note": "Words starting with l often take il-: illegal, illogical."
+ },
+ {
+  "s": "Thank you for your ___. You really helped me.",
+  "base": "KIND",
+  "answer": "kindness",
+  "pre": "",
+  "suf": [
+   "ness"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ness",
+   "ly",
+   "ful"
+  ],
+  "note": ""
+ },
+ {
+  "s": "This old map is completely ___. It's in pieces!",
+  "base": "USE",
+  "answer": "useless",
+  "pre": "",
+  "suf": [
+   "less"
+  ],
+  "preOpts": [
+   "re",
+   "mis"
+  ],
+  "sufOpts": [
+   "less",
+   "ful",
+   "able"
+  ],
+  "note": "-less = without: useless = no use at all."
+ },
+ {
+  "s": "Cuthbert gave us some ___ about the best places to snorkel.",
+  "base": "INFORM",
+  "answer": "information",
+  "pre": "",
+  "suf": [
+   "ation"
+  ],
+  "preOpts": [
+   "mis",
+   "re"
+  ],
+  "sufOpts": [
+   "ation",
+   "ment",
+   "al"
+  ],
+  "note": ""
+ },
+ {
+  "s": "I ___ with you. I think Gozo is more beautiful than Malta!",
+  "base": "AGREE",
+  "answer": "disagree",
+  "pre": "dis",
+  "suf": [],
+  "preOpts": [
+   "dis",
+   "un",
+   "mis"
+  ],
+  "sufOpts": [
+   "ment",
+   "able"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The festa fireworks were ___. I'd never seen anything like them!",
+  "base": "BELIEVE",
+  "answer": "unbelievable",
+  "pre": "un",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "un",
+   "dis",
+   "mis"
+  ],
+  "sufOpts": [
+   "able",
+   "er",
+   "ing"
+  ],
+  "note": "Drop the e: believe → believable."
+ },
+ {
+  "s": "Valletta is ___ for its golden stone buildings.",
+  "base": "FAME",
+  "answer": "famous",
+  "pre": "",
+  "suf": [
+   "ous"
+  ],
+  "preOpts": [
+   "un",
+   "in"
+  ],
+  "sufOpts": [
+   "ous",
+   "ful",
+   "y"
+  ],
+  "note": "Drop the e: fame → famous."
+ },
+ {
+  "s": "Sorry, I think there's been a ___. I booked a sea view!",
+  "base": "UNDERSTAND",
+  "answer": "misunderstanding",
+  "pre": "mis",
+  "suf": [
+   "ing"
+  ],
+  "preOpts": [
+   "mis",
+   "dis",
+   "un"
+  ],
+  "sufOpts": [
+   "ing",
+   "ment",
+   "able"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Can we ___ the photo? I had my eyes closed!",
+  "base": "TAKE",
+  "answer": "retake",
+  "pre": "re",
+  "suf": [],
+  "preOpts": [
+   "re",
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "er",
+   "ing"
+  ],
+  "note": "re- = again."
+ },
+ {
+  "s": "Our tour guide was very ___ about the Knights of Malta.",
+  "base": "KNOWLEDGE",
+  "answer": "knowledgeable",
+  "pre": "",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "able",
+   "ful",
+   "ous"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Some small islands have a ___ of fresh water.",
+  "base": "SHORT",
+  "answer": "shortage",
+  "pre": "",
+  "suf": [
+   "age"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "age",
+   "ness",
+   "ly"
+  ],
+  "note": ""
+ }
+]

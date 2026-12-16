@@ -1,0 +1,284 @@
+[
+ {
+  "s": "His explanation of the timetable was utterly ___.",
+  "base": "COMPREHEND",
+  "answer": "incomprehensible",
+  "pre": "in",
+  "suf": [
+   "ible"
+  ],
+  "preOpts": [
+   "in",
+   "un",
+   "mis"
+  ],
+  "sufOpts": [
+   "ible",
+   "able",
+   "ive"
+  ],
+  "note": "comprehend → comprehensible (the d becomes s)."
+ },
+ {
+  "s": "Byron's sarcasm in 'Farewell to Malta' is ___.",
+  "base": "MISTAKE",
+  "answer": "unmistakable",
+  "pre": "un",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "un",
+   "in",
+   "dis"
+  ],
+  "sufOpts": [
+   "able",
+   "ive",
+   "en"
+  ],
+  "note": "Drop the e: mistake → mistakable."
+ },
+ {
+  "s": "Cuthbert prides himself on his ___ when things go wrong.",
+  "base": "RESOURCE",
+  "answer": "resourcefulness",
+  "pre": "",
+  "suf": [
+   "ful",
+   "ness"
+  ],
+  "preOpts": [
+   "re",
+   "un"
+  ],
+  "sufOpts": [
+   "ful",
+   "ness",
+   "less",
+   "ly"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The plan to build a hotel on the beach was met with loud ___.",
+  "base": "APPROVE",
+  "answer": "disapproval",
+  "pre": "dis",
+  "suf": [
+   "al"
+  ],
+  "preOpts": [
+   "dis",
+   "un",
+   "mis"
+  ],
+  "sufOpts": [
+   "al",
+   "ing",
+   "ment"
+  ],
+  "note": "Drop the e: approve → approval."
+ },
+ {
+  "s": "The volunteers worked ___ to clean up the bay.",
+  "base": "TIRE",
+  "answer": "tirelessly",
+  "pre": "",
+  "suf": [
+   "less",
+   "ly"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "less",
+   "ly",
+   "some",
+   "ness"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Overfishing has led to the ___ of some species.",
+  "base": "APPEAR",
+  "answer": "disappearance",
+  "pre": "dis",
+  "suf": [
+   "ance"
+  ],
+  "preOpts": [
+   "dis",
+   "re",
+   "mis"
+  ],
+  "sufOpts": [
+   "ance",
+   "ence",
+   "ment"
+  ],
+  "note": ""
+ },
+ {
+  "s": "His ___ remarks about the locals offended half the room.",
+  "base": "CONSIDER",
+  "answer": "inconsiderate",
+  "pre": "in",
+  "suf": [
+   "ate"
+  ],
+  "preOpts": [
+   "in",
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ate",
+   "able",
+   "ation"
+  ],
+  "note": "Inconsiderate = not thinking about other people's feelings."
+ },
+ {
+  "s": "Cuthbert's talent for disguise is quite simply ___.",
+  "base": "PARALLEL",
+  "answer": "unparalleled",
+  "pre": "un",
+  "suf": [
+   "ed"
+  ],
+  "preOpts": [
+   "un",
+   "in",
+   "non"
+  ],
+  "sufOpts": [
+   "ed",
+   "ing",
+   "ism"
+  ],
+  "note": "Unparalleled = nothing else is as good."
+ },
+ {
+  "s": "Many locals feel ___ by decisions made far away.",
+  "base": "ENFRANCHISE",
+  "answer": "disenfranchised",
+  "pre": "dis",
+  "suf": [
+   "ed"
+  ],
+  "preOpts": [
+   "dis",
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ed",
+   "ment",
+   "ing"
+  ],
+  "note": "Disenfranchised = without power or a voice. enfranchise already ends in e, so only -d is added."
+ },
+ {
+  "s": "The noise from the bars can be ___ for people living nearby.",
+  "base": "BEAR",
+  "answer": "unbearable",
+  "pre": "un",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "un",
+   "in",
+   "over"
+  ],
+  "sufOpts": [
+   "able",
+   "ing",
+   "er"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Rapid ___ has changed the island's skyline.",
+  "base": "URBAN",
+  "answer": "urbanisation",
+  "pre": "",
+  "suf": [
+   "ise",
+   "ation"
+  ],
+  "preOpts": [
+   "sub",
+   "re"
+  ],
+  "sufOpts": [
+   "ise",
+   "ation",
+   "ity",
+   "ite"
+  ],
+  "note": "urban → urbanise → urbanisation (British spelling)."
+ },
+ {
+  "s": "Some say the islands are being ___ by their own popularity.",
+  "base": "WHELM",
+  "answer": "overwhelmed",
+  "pre": "over",
+  "suf": [
+   "ed"
+  ],
+  "preOpts": [
+   "over",
+   "under",
+   "out"
+  ],
+  "sufOpts": [
+   "ed",
+   "ing",
+   "er"
+  ],
+  "note": "Fun fact: 'whelm' alone is almost never used!"
+ },
+ {
+  "s": "It is ___ to swim near the busy port.",
+  "base": "ADVISE",
+  "answer": "inadvisable",
+  "pre": "in",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "in",
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "able",
+   "ory",
+   "ment"
+  ],
+  "note": "Drop the e: advise → advisable."
+ },
+ {
+  "s": "Malta's ___ position made it a prize for every empire.",
+  "base": "STRATEGY",
+  "answer": "strategic",
+  "pre": "",
+  "suf": [
+   "ic"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ic",
+   "al",
+   "ise"
+  ],
+  "note": "Drop the y: strategy → strategic."
+ }
+]

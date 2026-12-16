@@ -1,0 +1,175 @@
+[
+ {
+  "type": "order",
+  "says": "I'll take a pastrami sandwich. Hold the pickle!",
+  "want": {
+   "sandwich": 1
+  },
+  "tip": "'Hold the pickle' = without the pickle (American diner English).",
+  "show": [
+   "pickle"
+  ],
+  "who": "🧑‍💼"
+ },
+ {
+  "type": "order",
+  "says": "Could you throw in a cookie with the coffee? Actually, make it two cookies.",
+  "want": {
+   "coffee": 1,
+   "cookie": 2
+  },
+  "tip": "Throw in = add. Then he changed it to two cookies.",
+  "who": "👵"
+ },
+ {
+  "type": "order",
+  "says": "A dozen bagels for the office… no wait, the meeting's been cut down to six people, so half that.",
+  "want": {
+   "bagel": 6
+  },
+  "tip": "Half of a dozen (12) = 6.",
+  "who": "🧒"
+ },
+ {
+  "type": "order",
+  "says": "Everything on the counter! Just kidding. One pretzel and an orange juice.",
+  "want": {
+   "pretzel": 1,
+   "juice": 1
+  },
+  "tip": "Just kidding = only joking.",
+  "who": "👮‍♀️"
+ },
+ {
+  "type": "order",
+  "says": "I'm off sugar, so no cookies for me. Just a tea and an apple.",
+  "want": {
+   "tea": 1,
+   "apple": 1
+  },
+  "tip": "Off sugar = not eating sugar at the moment.",
+  "show": [
+   "cookie",
+   "cheesecake"
+  ],
+  "who": "🧑‍🎨"
+ },
+ {
+  "type": "order",
+  "says": "I can't decide between the pizza and the hot dog… oh, go on then, I'll have both.",
+  "want": {
+   "pizza": 1,
+   "hotdog": 1
+  },
+  "tip": "'Go on then' = OK, I'll do it. Both = the two of them.",
+  "who": "👨‍🍳"
+ },
+ {
+  "type": "order",
+  "says": "Three waters, please. Oh, and could you swap one of them for a soda?",
+  "want": {
+   "water": 2,
+   "soda": 1
+  },
+  "tip": "Swap one water for a soda: 2 waters + 1 soda.",
+  "who": "🕺"
+ },
+ {
+  "type": "order",
+  "says": "There are four of us. Could we each get a muffin, and one coffee to share?",
+  "want": {
+   "muffin": 4,
+   "coffee": 1
+  },
+  "tip": "Each = every one of the four, so four muffins.",
+  "who": "👩‍🎤"
+ },
+ {
+  "type": "reply",
+  "says": "This sandwich isn't what I ordered.",
+  "options": [
+   "I'm really sorry about that. Let me sort it out for you right away.",
+   "I'm sorry. Let me sort out it.",
+   "It's not possible you didn't order it."
+  ],
+  "tip": "Sort it out: with 'it', the pronoun goes in the middle of a phrasal verb.",
+  "who": "🧑‍🚒"
+ },
+ {
+  "type": "reply",
+  "says": "Do you happen to know where the nearest subway station is?",
+  "options": [
+   "I think it's two blocks down, on the corner.",
+   "Yes, I happen to know where is it.",
+   "Where is the nearest subway station?"
+  ],
+  "tip": "Indirect question: …where it is (not 'where is it').",
+  "who": "👩‍💻"
+ },
+ {
+  "type": "reply",
+  "says": "I'd rather not wait. Can I just get a coffee?",
+  "options": [
+   "Of course. That'll only take a minute.",
+   "Of course. You'd rather to wait.",
+   "Of course. I'd rather you wait."
+  ],
+  "tip": "I'd rather + base verb (no 'to').",
+  "who": "🧔"
+ },
+ {
+  "type": "reply",
+  "says": "You must be exhausted, working here all day!",
+  "options": [
+   "A bit! But I'm used to it by now.",
+   "A bit! But I used to it.",
+   "A bit! But I'm used to work."
+  ],
+  "tip": "Be used to + noun/-ing = it's normal for me.",
+  "who": "👩‍🦰"
+ },
+ {
+  "type": "reply",
+  "says": "Have you been working here long?",
+  "options": [
+   "About six months. I'm saving up for acting classes.",
+   "Since six months.",
+   "I work here for six months."
+  ],
+  "tip": "For + a period (for six months), never 'since six months'.",
+  "who": "🧑‍🎓"
+ },
+ {
+  "type": "reply",
+  "says": "Are you sure the eggs are fresh?",
+  "options": [
+   "They were delivered this morning, so they should be fine.",
+   "They delivered this morning.",
+   "They must be delivered this morning."
+  ],
+  "tip": "Passive: they were delivered.",
+  "who": "👨‍🦳"
+ },
+ {
+  "type": "reply",
+  "says": "Can you keep an eye on my bag for a sec?",
+  "options": [
+   "Sure, I'll keep an eye on it.",
+   "Sure, I'll keep my eye.",
+   "Sure, I'll see it."
+  ],
+  "tip": "Keep an eye on = watch.",
+  "who": "👩‍⚕️"
+ },
+ {
+  "type": "reply",
+  "says": "This place is always packed!",
+  "options": [
+   "I know! It's been busy since we opened.",
+   "I know! It's busy since we opened.",
+   "I know! It's been packing all day."
+  ],
+  "tip": "Since + a starting point → present perfect: it's been busy.",
+  "who": "🧑‍🔧"
+ }
+]

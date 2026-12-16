@@ -19,6 +19,8 @@
     { id: "seagull", name: "Seagull" },
     { id: "penguin", name: "Penguin" },
     { id: "octopus", name: "Octopus" },
+    { id: "starfish", name: "Starfish" },
+    { id: "cuttlefish", name: "Cuttlefish" },
   ];
   // Teachers have their own animals (bigger, wiser sea creatures) that students can't choose
   const TEACHER_ANIMALS = [
@@ -193,6 +195,40 @@
     };
   }
 
+  function starfish(c) {
+    const d = shade(c, -.35), l = shade(c, .5);
+    const pts = [];
+    for (let i = 0; i < 10; i++) { const a = (-90 + i * 36) * Math.PI / 180, r = i % 2 ? 36 : 74; pts.push((100 + r * Math.cos(a)).toFixed(1) + " " + (100 + r * Math.sin(a)).toFixed(1)); }
+    const star = "M" + pts.join(" L") + "Z";
+    return {
+      svg: `<path d="${star}" fill="${d}" stroke="${d}" stroke-width="24" stroke-linejoin="round"/>
+        <path d="${star}" fill="${c}" stroke="${c}" stroke-width="17" stroke-linejoin="round"/>
+        <g fill="${l}" opacity=".85"><circle cx="100" cy="42" r="3.5"/><circle cx="100" cy="56" r="3"/><circle cx="46" cy="86" r="3.5"/><circle cx="154" cy="86" r="3.5"/><circle cx="64" cy="150" r="3.5"/><circle cx="136" cy="150" r="3.5"/></g>
+        ${face(100, 98, 14, 6.5, d)}`,
+      hat: [100, 50, .62], eyes: [100, 98, .78], neck: [100, 126, .6, 0],
+    };
+  }
+
+  function cuttlefish(c) {
+    const d = shade(c, -.42), l = shade(c, .55);
+    const arms = "M72 140 q-12 14 -6 28 M86 144 q-4 16 0 28 M100 146 v28 M114 144 q4 16 0 28 M128 140 q12 14 6 28";
+    let fin = "";
+    for (let i = 0; i <= 22; i++) {
+      const a = i / 22 * Math.PI * 2, am = (i - .5) / 22 * Math.PI * 2;
+      const p = [100 + 62 * Math.cos(a), 92 + 56 * Math.sin(a)], q = [100 + 68 * Math.cos(am), 92 + 62 * Math.sin(am)];
+      fin += i ? ` Q${q[0].toFixed(1)} ${q[1].toFixed(1)} ${p[0].toFixed(1)} ${p[1].toFixed(1)}` : `M${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
+    }
+    return {
+      svg: `<g fill="none" stroke-linecap="round"><path d="${arms}" stroke="${d}" stroke-width="12"/><path d="${arms}" stroke="${c}" stroke-width="7"/></g>
+        <path d="${fin}Z" fill="${l}" stroke="${d}" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="92" rx="52" ry="48" fill="${c}" stroke="${d}" stroke-width="3"/>
+        <g fill="none" stroke="${d}" stroke-width="5" stroke-linecap="round" opacity=".3"><path d="M74 56 q6 10 0 20"/><path d="M90 48 q6 10 0 20"/><path d="M106 48 q6 10 0 20"/><path d="M122 56 q6 10 0 20"/></g>
+        <ellipse cx="80" cy="62" rx="13" ry="6" fill="#fff" opacity=".35" transform="rotate(-20 80 62)"/>
+        ${face(100, 96, 18, 7, d)}`,
+      hat: [100, 46, .8], eyes: [100, 96, .9], neck: [100, 136, .7, 0],
+    };
+  }
+
   /* ---------- Teacher animals ----------
      Extra anchors: neck = [x, y, scale, badge offset] for the bow tie and name badge;
      front = drawn over the neck accessories (the pelican's beak). */
@@ -303,7 +339,7 @@
     };
   }
 
-  const DRAW = { turtle, seal, crab, otter, fish, seagull, penguin, octopus, whale, dolphin, walrus, pelican, puffin, seahorse };
+  const DRAW = { turtle, seal, crab, otter, fish, seagull, penguin, octopus, starfish, cuttlefish, whale, dolphin, walrus, pelican, puffin, seahorse };
 
   /* Accessories, drawn around (0,0). Hats sit with their bottom edge at y=0;
      goggles are centred between the eyes. */

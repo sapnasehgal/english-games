@@ -1,0 +1,172 @@
+[
+ {
+  "type": "order",
+  "says": "A baker's dozen bagels, please. I've got a big family.",
+  "want": {
+   "bagel": 13
+  },
+  "tip": "A baker's dozen = 13! Bakers once added one extra to avoid being accused of cheating.",
+  "who": "🧑‍💼"
+ },
+ {
+  "type": "order",
+  "says": "I'll go for the soup… on second thought, it's way too hot out. A salad instead.",
+  "want": {
+   "salad": 1
+  },
+  "tip": "On second thought = I've changed my mind.",
+  "show": [
+   "soup"
+  ],
+  "who": "👵"
+ },
+ {
+  "type": "order",
+  "says": "Two coffees: one for me and one for my boss, who'll kill me if I forget.",
+  "want": {
+   "coffee": 2
+  },
+  "tip": "'Kill me' is an exaggeration (hyperbole)!",
+  "who": "🧒"
+ },
+ {
+  "type": "order",
+  "says": "I'm torn between the cheesecake and the muffin, so I'll treat myself to one of each.",
+  "want": {
+   "cheesecake": 1,
+   "muffin": 1
+  },
+  "tip": "Torn between = can't decide. One of each = one cheesecake, one muffin.",
+  "who": "👮‍♀️"
+ },
+ {
+  "type": "order",
+  "says": "No caffeine for me after noon, so tea's out of the question too. Just an orange juice.",
+  "want": {
+   "juice": 1
+  },
+  "tip": "Out of the question = impossible.",
+  "show": [
+   "coffee",
+   "tea"
+  ],
+  "who": "🧑‍🎨"
+ },
+ {
+  "type": "order",
+  "says": "A couple of hot dogs and, since you're asking, a pickle on the side.",
+  "want": {
+   "hotdog": 2,
+   "pickle": 1
+  },
+  "tip": "A couple of = two. On the side = separately.",
+  "who": "👨‍🍳"
+ },
+ {
+  "type": "order",
+  "says": "My kids are such picky eaters: three plain bagels, nothing on them, and three bananas.",
+  "want": {
+   "bagel": 3,
+   "banana": 3
+  },
+  "tip": "Picky eaters = children who don't like many foods.",
+  "who": "🕺"
+ },
+ {
+  "type": "order",
+  "says": "Let's see… a round of sodas for the four of us.",
+  "want": {
+   "soda": 4
+  },
+  "tip": "A round = one drink for everyone in the group.",
+  "who": "👩‍🎤"
+ },
+ {
+  "type": "reply",
+  "says": "I'm absolutely starving. What would you suggest?",
+  "options": [
+   "If you're that hungry, the pastrami on rye should do the trick.",
+   "If you'd be that hungry, I'd suggest to eat pastrami.",
+   "You should have suggested the pastrami."
+  ],
+  "tip": "Do the trick = solve the problem. Suggest + -ing or a noun, never 'suggest to'.",
+  "who": "🧑‍🚒"
+ },
+ {
+  "type": "reply",
+  "says": "Didn't I see you in a musical last month?",
+  "options": [
+   "You might have! I was in the chorus of a small off-Broadway show.",
+   "You might saw me!",
+   "You must see me."
+  ],
+  "tip": "Might have + past participle (here 'seen' is understood).",
+  "who": "👩‍💻"
+ },
+ {
+  "type": "reply",
+  "says": "I can't believe the price of coffee these days.",
+  "options": [
+   "Tell me about it! Prices have gone up a lot this year.",
+   "Tell me it! Prices have rose.",
+   "Don't tell me! Prices went up since this year."
+  ],
+  "tip": "'Tell me about it!' = I agree completely.",
+  "who": "🧔"
+ },
+ {
+  "type": "reply",
+  "says": "Would it be possible to split the check?",
+  "options": [
+   "Of course. Shall I put the bagels on one and the drinks on the other?",
+   "Of course. Shall I to split it?",
+   "Of course, it would be possibly."
+  ],
+  "tip": "Shall I + base verb for an offer. (Americans say 'the check', British people 'the bill'.)",
+  "who": "👩‍🦰"
+ },
+ {
+  "type": "reply",
+  "says": "I was hoping you might have gluten-free bread.",
+  "options": [
+   "I'm afraid we've run out, but we should be getting more in tomorrow.",
+   "I'm afraid we've run it out.",
+   "I'm afraid we run out since tomorrow."
+  ],
+  "tip": "Run out = have none left.",
+  "who": "🧑‍🎓"
+ },
+ {
+  "type": "reply",
+  "says": "Not to be rude, but this is the slowest service I've ever had.",
+  "options": [
+   "I completely understand, and I apologize. We're a little short-staffed today.",
+   "Not to be rude, but you're wrong.",
+   "I apologize for to be slow."
+  ],
+  "tip": "Short-staffed = not enough workers.",
+  "who": "👨‍🦳"
+ },
+ {
+  "type": "reply",
+  "says": "Had I known it was this good, I'd have come here years ago!",
+  "options": [
+   "Well, better late than never! Come back any time.",
+   "Well, you should come years ago.",
+   "Had you know, you'd come."
+  ],
+  "tip": "'Better late than never' = it's good that it happened, even late.",
+  "who": "👩‍⚕️"
+ },
+ {
+  "type": "reply",
+  "says": "Any chance you could squeeze in one more order before you close?",
+  "options": [
+   "Go on then, as long as it's something quick!",
+   "Go on then, as long as it will be quick.",
+   "Squeeze yourself in."
+  ],
+  "tip": "As long as + present tense (not 'will').",
+  "who": "🧑‍🔧"
+ }
+]

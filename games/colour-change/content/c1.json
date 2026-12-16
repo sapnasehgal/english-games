@@ -1,0 +1,274 @@
+[
+ {
+  "s": "Byron's poem is hardly a ___ portrait of Malta.",
+  "base": "FLATTER",
+  "answer": "flattering",
+  "pre": "",
+  "suf": [
+   "ing"
+  ],
+  "preOpts": [
+   "un",
+   "over"
+  ],
+  "sufOpts": [
+   "ing",
+   "y",
+   "ed"
+  ],
+  "note": "'Hardly' already makes it negative, so no prefix!"
+ },
+ {
+  "s": "The village festa was a ___ success.",
+  "base": "RESOUND",
+  "answer": "resounding",
+  "pre": "",
+  "suf": [
+   "ing"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ing",
+   "ed",
+   "ful"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Cuthbert's disguises are ___. Nobody ever spots him.",
+  "base": "DETECT",
+  "answer": "undetectable",
+  "pre": "un",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "un",
+   "in",
+   "de"
+  ],
+  "sufOpts": [
+   "able",
+   "ive",
+   "ion"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The ___ of English and Maltese makes the islands fascinating for linguists.",
+  "base": "EXIST",
+  "answer": "coexistence",
+  "pre": "co",
+  "suf": [
+   "ence"
+  ],
+  "preOpts": [
+   "co",
+   "pre",
+   "non"
+  ],
+  "sufOpts": [
+   "ence",
+   "ance",
+   "ing"
+  ],
+  "note": "co- = together."
+ },
+ {
+  "s": "Dumping rubbish at sea is completely ___.",
+  "base": "EXCUSE",
+  "answer": "inexcusable",
+  "pre": "in",
+  "suf": [
+   "able"
+  ],
+  "preOpts": [
+   "in",
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "able",
+   "ive",
+   "ing"
+  ],
+  "note": "Drop the e: excuse → excusable."
+ },
+ {
+  "s": "The government has promised to ___ the old harbour area.",
+  "base": "VITAL",
+  "answer": "revitalise",
+  "pre": "re",
+  "suf": [
+   "ise"
+  ],
+  "preOpts": [
+   "re",
+   "de",
+   "pre"
+  ],
+  "sufOpts": [
+   "ise",
+   "ity",
+   "ly"
+  ],
+  "note": "British spelling: -ise (American: revitalize)."
+ },
+ {
+  "s": "Overtourism risks ___ local residents.",
+  "base": "ALIEN",
+  "answer": "alienating",
+  "pre": "",
+  "suf": [
+   "ate",
+   "ing"
+  ],
+  "preOpts": [
+   "un",
+   "in"
+  ],
+  "sufOpts": [
+   "ate",
+   "ing",
+   "ism"
+  ],
+  "note": "alien → alienate → alienating (drop the e)."
+ },
+ {
+  "s": "The divers behaved ___ by entering the wreck without a guide.",
+  "base": "RESPONSIBLE",
+  "answer": "irresponsibly",
+  "pre": "ir",
+  "suf": [
+   "ly"
+  ],
+  "preOpts": [
+   "ir",
+   "in",
+   "un"
+  ],
+  "sufOpts": [
+   "ly",
+   "ity",
+   "ness"
+  ],
+  "note": "Words starting with r often take ir-. responsible + ly → responsibly (drop the e)."
+ },
+ {
+  "s": "Some people worry about the ___ of traditional festas.",
+  "base": "COMMERCE",
+  "answer": "commercialisation",
+  "pre": "",
+  "suf": [
+   "ial",
+   "ise",
+   "ation"
+  ],
+  "preOpts": [
+   "de",
+   "re"
+  ],
+  "sufOpts": [
+   "ial",
+   "ise",
+   "ation",
+   "ity"
+  ],
+  "note": "Three endings! commerce → commercial → commercialise → commercialisation."
+ },
+ {
+  "s": "Cuthbert's colour changes seemed almost ___.",
+  "base": "NATURE",
+  "answer": "supernatural",
+  "pre": "super",
+  "suf": [
+   "al"
+  ],
+  "preOpts": [
+   "super",
+   "un",
+   "over"
+  ],
+  "sufOpts": [
+   "al",
+   "ist",
+   "ly"
+  ],
+  "note": "super- = beyond."
+ },
+ {
+  "s": "New rules ___ visitors from feeding the wildlife.",
+  "base": "COURAGE",
+  "answer": "discourage",
+  "pre": "dis",
+  "suf": [],
+  "preOpts": [
+   "dis",
+   "en",
+   "un"
+  ],
+  "sufOpts": [
+   "ous",
+   "ment"
+  ],
+  "note": "dis- here = stop someone doing something."
+ },
+ {
+  "s": "In August, the small beaches are ___ with visitors.",
+  "base": "RUN",
+  "answer": "overrun",
+  "pre": "over",
+  "suf": [],
+  "preOpts": [
+   "over",
+   "out",
+   "under"
+  ],
+  "sufOpts": [
+   "ner",
+   "ning"
+  ],
+  "note": "overrun = full of too many people or animals."
+ },
+ {
+  "s": "The ___ of the medieval city of Mdina is remarkable.",
+  "base": "PRESERVE",
+  "answer": "preservation",
+  "pre": "",
+  "suf": [
+   "ation"
+  ],
+  "preOpts": [
+   "re",
+   "de"
+  ],
+  "sufOpts": [
+   "ation",
+   "ment",
+   "ive"
+  ],
+  "note": "Drop the e: preserve → preservation."
+ },
+ {
+  "s": "She spoke about the islands with ___ enthusiasm.",
+  "base": "INFECT",
+  "answer": "infectious",
+  "pre": "",
+  "suf": [
+   "ious"
+  ],
+  "preOpts": [
+   "dis",
+   "re"
+  ],
+  "sufOpts": [
+   "ious",
+   "ion",
+   "ive"
+  ],
+  "note": "Infectious enthusiasm = it spreads to other people!"
+ }
+]

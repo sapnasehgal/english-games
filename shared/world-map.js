@@ -110,7 +110,7 @@
       status: ["Henry is building a brand-new sandcastle.", "Henry is trying on a shiny new shell.", "Henry is watching the waves. He hopes they stay small today!"] },
     { id: "sadie", name: "Captain Sadie", char: "sadie", game: "Sadie's Big City Race", href: "games/city-race/index.html", travels: true,
       stops: {
-        london: { place: "London", country: "UK", tz: "Europe/London", pin: [-0.1, 51.5], badge: [548, 52],
+        london: { place: "London", country: "UK", tz: "Europe/London", pin: [-0.1, 51.5], badge: [584, 44],
           status: ["Sadie has landed in London. She's having tea and biscuits!", "Sadie is flying over Tower Bridge.", "Sadie is riding a red double-decker bus."] },
         nyc: { place: "New York", country: "USA", tz: "America/New_York", pin: [-74, 40.7], badge: [250, 78],
           status: ["Sadie has landed in New York. She's eating a bagel in Central Park!", "Sadie is flying past the Statue of Liberty.", "Sadie is taking a yellow taxi to Times Square."] },
@@ -119,6 +119,10 @@
       status: ["Otto is at the lighthouse in Peggy's Cove, Nova Scotia, searching for clues.", "Otto found a strange footprint near the lighthouse. Who left it?", "Otto is interviewing the lighthouse keeper over a cup of hot chocolate."] },
     { id: "samantha", name: "Samantha", char: "samantha", place: "Seoul", country: "South Korea", tz: "Asia/Seoul", pin: [127, 37.5], badge: [884, 86], game: "Cove Sound Stage", href: "games/sound-stage/index.html",
       status: ["Samantha is rehearsing for her big concert in Seoul.", "Samantha is learning a new dance in Seoul.", "Samantha is writing a new song about the sea."] },
+    { id: "stella", name: "Stella", char: "stella", place: "New York", country: "USA", tz: "America/New_York", pin: [-74, 40.7], badge: [176, 100], game: "Stella's Deli Dash", href: "games/deli-dash/index.html",
+      status: ["Stella is serving bagels at the deli. Her next audition is on Friday!", "Stella is singing show tunes while she makes sandwiches.", "Stella is learning her lines for a Broadway musical between customers.", "Stella just served her hundredth pickle of the day."] },
+    { id: "cuthbert", name: "Cuthbert", char: "cuthbert", place: "Valletta", country: "Malta", tz: "Europe/Malta", pin: [14.51, 35.9], badge: [596, 150], game: "Cuthbert's Colour Change", href: "games/colour-change/index.html",
+      status: ["Cuthbert is hiding next to a colourful luzzu boat. Can you see him?", "Cuthbert is turning gold to match the stone walls of Valletta.", "Cuthbert is practising a new disguise in the Grand Harbour.", "Cuthbert changed colour six times before breakfast!"] },
     { id: "finn", name: "Finn", char: "finn", place: "Singapore", country: "", tz: "Asia/Singapore", pin: [103.8, 1.35], badge: [812, 226], game: "Finn's Splash Dash", href: "games/splash-dash/index.html",
       status: ["Finn is training for Splash Dash in Marina Bay.", "Finn is practising his jumps near the Singapore Flyer.", "Finn is exploring the giant trees at Gardens by the Bay."] },
   ];

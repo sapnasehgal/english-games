@@ -183,17 +183,95 @@
 </svg>`;
   }
 
+  // Five-pointed star with soft, rounded points (centre cx, cy)
+  function starPath(cx, cy, outer, inner, rot = -90) {
+    const pts = [];
+    for (let i = 0; i < 10; i++) {
+      const a = (rot + i * 36) * Math.PI / 180, r = i % 2 ? inner : outer;
+      pts.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]);
+    }
+    return "M" + pts.map(([x, y]) => x.toFixed(1) + " " + y.toFixed(1)).join(" L") + "Z";
+  }
+
+  // Stella the Starfish: a Broadway dreamer who works in a New York deli between auditions
+  function stella() {
+    const skin = "#F59A7B", skinDark = "#C9664A", dots = "#FFD3B8";
+    const star = starPath(100, 112, 84, 40);
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="char char-stella" role="img" aria-label="Stella the starfish, Broadway dreamer">
+  <ellipse cx="100" cy="190" rx="70" ry="8" fill="#000" opacity=".12"/>
+  <g class="bob">
+    <path d="${star}" fill="${skinDark}" stroke="${skinDark}" stroke-width="26" stroke-linejoin="round"/>
+    <path d="${star}" fill="${skin}" stroke="${skin}" stroke-width="18" stroke-linejoin="round"/>
+    <g fill="${dots}" opacity=".9"><circle cx="100" cy="46" r="4"/><circle cx="100" cy="62" r="3.5"/><circle cx="42" cy="96" r="3.5"/><circle cx="56" cy="100" r="3"/><circle cx="158" cy="96" r="3.5"/><circle cx="144" cy="100" r="3"/><circle cx="62" cy="166" r="3.5"/><circle cx="70" cy="152" r="3"/><circle cx="138" cy="166" r="3.5"/><circle cx="130" cy="152" r="3"/></g>
+    <path d="M84 138 L116 138 L122 172 Q100 180 78 172 Z" fill="#FFFDF8" stroke="#D9C9B8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M84 140 Q100 132 116 140" fill="none" stroke="#E4574C" stroke-width="3" stroke-linecap="round"/>
+    <rect x="92" y="152" width="16" height="10" rx="3" fill="#E4574C" opacity=".85"/>
+    <g class="blink">${eye(86, 104, 10)}${eye(114, 104, 10)}</g>
+    <path d="M78 96 l-4 -6 M84 94 l-2 -7 M116 94 l2 -7 M122 96 l4 -6" stroke="#5A2A1C" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M90 122 Q100 132 110 122" fill="#8A2E28" stroke="#6E2A1E" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="74" cy="118" r="6" fill="#F4607A" opacity=".35"/><circle cx="126" cy="118" r="6" fill="#F4607A" opacity=".35"/>
+    <g transform="translate(118 40) rotate(20)">
+      <path d="M0 0 Q-16 -14 -20 2 Q-14 14 0 0 Z M0 0 Q16 -14 20 2 Q14 14 0 0 Z" fill="#FFD447" stroke="#C99A16" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle r="5" fill="#FFE57A" stroke="#C99A16" stroke-width="2.5"/>
+    </g>
+    <g class="wave" style="transform-origin:160px 96px"><path d="M168 74 l3 -8 l3 8 l8 0 l-6 5 l2 8 l-7 -5 l-7 5 l2 -8 l-6 -5z" fill="#FFE57A" stroke="#C99A16" stroke-width="1.5" stroke-linejoin="round"/></g>
+  </g>
+</svg>`;
+  }
+
+  // Cuthbert the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
+  // Wavy fin around an ellipse (cuttlefish skirt)
+  function finPath(cx, cy, rx, ry, bumps = 22, depth = 6) {
+    let d = "";
+    for (let i = 0; i <= bumps; i++) {
+      const a = i / bumps * Math.PI * 2, am = (i - .5) / bumps * Math.PI * 2;
+      const x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+      const qx = cx + (rx + depth) * Math.cos(am), qy = cy + (ry + depth) * Math.sin(am);
+      d += i ? ` Q${qx.toFixed(1)} ${qy.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}` : `M${x.toFixed(1)} ${y.toFixed(1)}`;
+    }
+    return d + "Z";
+  }
+
+  // Cuthbert the Cuttlefish: a master of disguise in Malta who changes colour (and words!)
+  function cuthbert() {
+    const arms = "M70 140 q-14 16 -6 34 M84 146 q-6 20 0 34 M100 148 v36 M116 146 q6 20 0 34 M130 140 q14 16 6 34";
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="char char-cuthbert" role="img" aria-label="Cuthbert the cuttlefish, master of disguise">
+  <defs>
+    <linearGradient id="cuth-body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9A3F0"/><stop offset=".55" stop-color="#8F7AD9"/><stop offset="1" stop-color="#4FC3C9"/></linearGradient>
+  </defs>
+  <ellipse cx="100" cy="190" rx="62" ry="8" fill="#000" opacity=".12"/>
+  <g class="bob">
+    <g fill="none" stroke-linecap="round"><path d="${arms}" stroke="#5E4BA8" stroke-width="12"/><path d="${arms}" stroke="#A796E6" stroke-width="7"/></g>
+    <path d="M78 144 q-30 20 -40 10 q-6 -8 6 -10" fill="none" stroke="#5E4BA8" stroke-width="6" stroke-linecap="round"/>
+    <path d="${finPath(100, 88, 66, 60)}" fill="#D9CFFA" stroke="#5E4BA8" stroke-width="2.5" stroke-linejoin="round" opacity=".95"/>
+    <ellipse cx="100" cy="88" rx="56" ry="52" fill="url(#cuth-body)" stroke="#5E4BA8" stroke-width="3"/>
+    <g fill="none" stroke="#3E2F7A" stroke-width="5" stroke-linecap="round" opacity=".28"><path d="M70 50 q6 10 0 20"/><path d="M84 42 q6 10 0 20"/><path d="M100 40 q6 10 0 20"/><path d="M116 42 q6 10 0 20"/><path d="M130 50 q6 10 0 20"/></g>
+    <ellipse cx="78" cy="58" rx="14" ry="6" fill="#fff" opacity=".35" transform="rotate(-20 78 58)"/>
+    <g class="blink">${eye(80, 92, 12)}${eye(120, 92, 12)}</g>
+    <path d="M90 116 Q100 124 110 116" fill="none" stroke="#3E2F7A" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="64" cy="110" r="6" fill="#F4887A" opacity=".45"/><circle cx="136" cy="110" r="6" fill="#F4887A" opacity=".45"/>
+    <g class="wave" style="transform-origin:140px 140px">
+      <path d="M130 140 Q156 148 166 128" fill="none" stroke="#5E4BA8" stroke-width="10" stroke-linecap="round"/><path d="M130 140 Q156 148 166 128" fill="none" stroke="#A796E6" stroke-width="6" stroke-linecap="round"/>
+      <path d="M166 128 L172 104" stroke="#8A5A33" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M150 100 Q161 92 172 102 Q183 92 194 100 Q186 112 172 106 Q158 112 150 100Z" fill="#4A3426" stroke="#2E2018" stroke-width="2"/>
+    </g>
+  </g>
+</svg>`;
+  }
+
   const cast = [
     { id: "pebble", name: "Henry the Hermit", species: "hermit crab", gender: "boy", role: "Henry guides Sandcastle Rescue and collects shells as you earn points.", draw: pebble },
     { id: "otto", name: "Inspector Otto", species: "otter", gender: "boy", role: "The Cove's detective. He needs your help to solve mysteries.", draw: otto },
     { id: "marina", name: "Samantha the Seal", species: "seal singer", gender: "girl", role: "Samantha hosts the Cove Sound Stage.", draw: marina },
     { id: "gus", name: "Sadie the Seagull", species: "seagull pilot", gender: "girl", role: "Sadie flies the Big City Race route through London and New York.", draw: gus },
     { id: "tilly", name: "Tess the Turtle", species: "sea turtle", gender: "girl", role: "Tess is 100 years old and never forgets anything.", draw: tilly },
+    { id: "stella", name: "Stella the Starfish", species: "starfish", gender: "girl", role: "Stella runs Deli Dash in New York while she dreams of Broadway.", draw: stella },
+    { id: "cuthbert", name: "Cuthbert the Cuttlefish", species: "cuttlefish", gender: "boy", role: "Cuthbert changes colour, and words, in Colour Change in Malta.", draw: cuthbert },
     { id: "finn", name: "Finn the Crab", species: "crab", gender: "boy", role: "Finn leads Splash Dash across the floating platforms.", draw: finn },
   ];
 
   global.Cove = global.Cove || {};
   global.Cove.SHELLS = SHELLS;
-  global.Cove.chars = { pebble, henry: pebble, otto, marina, samantha: marina, gus, sadie: gus, tilly, tess: tilly, finn };
+  global.Cove.chars = { pebble, henry: pebble, otto, marina, samantha: marina, gus, sadie: gus, tilly, tess: tilly, finn, stella, cuthbert };
   global.Cove.cast = cast;
 })(typeof window !== "undefined" ? window : globalThis);

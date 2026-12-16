@@ -1,0 +1,173 @@
+[
+ {
+  "type": "order",
+  "says": "Hi! Can I have two bagels and a coffee, please?",
+  "want": {
+   "bagel": 2,
+   "coffee": 1
+  },
+  "tip": "Two bagels + one coffee.",
+  "who": "🧑‍💼"
+ },
+ {
+  "type": "order",
+  "says": "An apple and a banana, please.",
+  "want": {
+   "apple": 1,
+   "banana": 1
+  },
+  "tip": "'An' before a vowel sound: an apple. 'A' before a consonant: a banana.",
+  "who": "👵"
+ },
+ {
+  "type": "order",
+  "says": "I'd like three cookies, please. Oh, and an orange juice.",
+  "want": {
+   "cookie": 3,
+   "juice": 1
+  },
+  "tip": "I'd like = I want (polite).",
+  "who": "🧒"
+ },
+ {
+  "type": "order",
+  "says": "One hot dog, please. No soda, thanks. Just water.",
+  "want": {
+   "hotdog": 1,
+   "water": 1
+  },
+  "tip": "'No soda' = she doesn't want a soda.",
+  "show": [
+   "soda"
+  ],
+  "who": "👮‍♀️"
+ },
+ {
+  "type": "order",
+  "says": "Can I get a sandwich and two pickles?",
+  "want": {
+   "sandwich": 1,
+   "pickle": 2
+  },
+  "tip": "'Can I get…?' is very common in American English.",
+  "who": "🧑‍🎨"
+ },
+ {
+  "type": "order",
+  "says": "Four pretzels for my kids, please!",
+  "want": {
+   "pretzel": 4
+  },
+  "tip": "Kids = children (informal).",
+  "who": "👨‍🍳"
+ },
+ {
+  "type": "order",
+  "says": "A slice of pizza and a cup of tea, please.",
+  "want": {
+   "pizza": 1,
+   "tea": 1
+  },
+  "tip": "A slice of pizza, a cup of tea.",
+  "who": "🕺"
+ },
+ {
+  "type": "order",
+  "says": "Two muffins, one coffee and one tea, please.",
+  "want": {
+   "muffin": 2,
+   "coffee": 1,
+   "tea": 1
+  },
+  "tip": "Listen for every number!",
+  "who": "👩‍🎤"
+ },
+ {
+  "type": "reply",
+  "says": "Hello! How are you today?",
+  "options": [
+   "I'm fine, thanks. What can I get you?",
+   "I'm twenty.",
+   "Yes, I am."
+  ],
+  "tip": "'How are you?' → I'm fine, thanks.",
+  "who": "🧑‍🚒"
+ },
+ {
+  "type": "reply",
+  "says": "How much is a bagel?",
+  "options": [
+   "It's two dollars.",
+   "It's two o'clock.",
+   "There are two bagels."
+  ],
+  "tip": "'How much…?' asks about the price.",
+  "who": "👩‍💻"
+ },
+ {
+  "type": "reply",
+  "says": "Do you have any cheesecake?",
+  "options": [
+   "Yes, we do. Would you like a slice?",
+   "Yes, we have.",
+   "Yes, I do it."
+  ],
+  "tip": "Short answer: Do you have…? → Yes, we do.",
+  "who": "🧔"
+ },
+ {
+  "type": "reply",
+  "says": "Can I pay by card?",
+  "options": [
+   "Sure, no problem.",
+   "Yes, you can paying.",
+   "No, I don't card."
+  ],
+  "tip": "Can + base verb: you can pay.",
+  "who": "👩‍🦰"
+ },
+ {
+  "type": "reply",
+  "says": "Is there any milk in this coffee?",
+  "options": [
+   "No, there isn't. Would you like some?",
+   "No, there aren't.",
+   "No, it isn't any."
+  ],
+  "tip": "Milk is uncountable: Is there…? → No, there isn't.",
+  "who": "🧑‍🎓"
+ },
+ {
+  "type": "reply",
+  "says": "Where's the bathroom, please?",
+  "options": [
+   "It's next to the door, on the left.",
+   "It's at five o'clock.",
+   "Yes, it's a bathroom."
+  ],
+  "tip": "'Where…?' → a place: next to the door.",
+  "who": "👨‍🦳"
+ },
+ {
+  "type": "reply",
+  "says": "Thank you so much!",
+  "options": [
+   "You're welcome! Have a nice day!",
+   "Yes, thank you.",
+   "Please."
+  ],
+  "tip": "Thank you → You're welcome!",
+  "who": "👩‍⚕️"
+ },
+ {
+  "type": "reply",
+  "says": "What time do you close?",
+  "options": [
+   "We close at ten o'clock.",
+   "We close on the door.",
+   "Ten dollars."
+  ],
+  "tip": "'What time…?' → at + a time.",
+  "who": "🧑‍🔧"
+ }
+]

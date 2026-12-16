@@ -39,7 +39,7 @@
 <main class="cove-stage"><div class="wrap">
   <section class="hero">
     <h1>Meet the Cove friends</h1>
-    <p>Six friends live on a small island called the Cove. They love travelling, and each friend has a favourite place in the world and a game to play with you. Read about them, then go and play!</p>
+    <p>Eight friends live on a small island called the Cove. They love travelling, and each friend has a favourite place in the world and a game to play with you. Read about them, then go and play!</p>
     <span class="level">Easy reading · A2–B1</span>
   </section>
 
@@ -53,7 +53,7 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js"></script>
-<script src="shared/characters.js"></script>
+<script src="shared/characters.js?v=20261216d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js"></script>
@@ -88,9 +88,19 @@ const FRIENDS = [
     about: "Finn is a crab who loves sport and speed. He can run very fast, but only sideways! He is cheerful and loud, and he always cheers for every player, even when they fall in the water.",
     more: "Finn is the host of Splash Dash, a race across floating platforms in Marina Bay, Singapore. He races against his friends Coral, Pip and Sandy, and he wants you to join them.",
     fact: "Finn's favourite word is 'Splash!' He says it every time somebody jumps into the wrong place.",
-    game: { name: "Finn's Splash Dash", href: "games/splash-dash/index.html" } }
+    game: { name: "Finn's Splash Dash", href: "games/splash-dash/index.html" } },
+  { char: "stella", name: "Stella the Starfish", where: "📍 New York, USA", place: "newyork",
+    about: "Stella is a starfish with a big dream: she wants to be a Broadway star! She sings, she dances, and she knows every song from every musical. She is funny, chatty and very good with people.",
+    more: "While she waits for her big break, Stella works at a busy deli in New York. Customers want bagels, pickles and coffee, and they want them fast! She practises her lines between orders.",
+    fact: "Real starfish can grow back a lost arm. Stella says that's useful when you carry five trays at once!",
+    game: { name: "Stella's Deli Dash", href: "games/deli-dash/index.html" } },
+  { char: "cuthbert", name: "Cuthbert the Cuttlefish", where: "📍 Valletta, Malta", place: "malta",
+    about: "Cuthbert is a cuttlefish and a master of disguise. He can change his colour and his pattern in less than a second, so he can hide almost anywhere: next to a rock, a boat or a golden wall.",
+    more: "Cuthbert lives in the Grand Harbour in Malta. He loves words because they can change too: happy, unhappy, happiness! He always carries a fake moustache, just in case he needs a new disguise.",
+    fact: "Real cuttlefish have three hearts and blue-green blood!",
+    game: { name: "Cuthbert's Colour Change", href: "games/colour-change/index.html" } }
 ];
-const NAMES = { london: "London", newyork: "New York", jamaica: "Kingston", novascotia: "Halifax", seoul: "Seoul", singapore: "Singapore" };
+const NAMES = { london: "London", newyork: "New York", jamaica: "Kingston", novascotia: "Halifax", seoul: "Seoul", singapore: "Singapore", malta: "Malta" };
 const lessonLink = (id) => `<a class="btn" href="lessons/index.html?place=${id}">🎧 ${NAMES[id]} lessons</a>`;
 document.getElementById("friends").innerHTML = FRIENDS.map((f) => {
   let pic = "";

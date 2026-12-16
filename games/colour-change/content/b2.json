@@ -1,0 +1,261 @@
+[
+ {
+  "s": "The ___ of the islands surprised me: so much in such a small place!",
+  "base": "DIVERSE",
+  "answer": "diversity",
+  "pre": "",
+  "suf": [
+   "ity"
+  ],
+  "preOpts": [
+   "un",
+   "in"
+  ],
+  "sufOpts": [
+   "ity",
+   "ion",
+   "ment"
+  ],
+  "note": "Drop the e: diverse → diversity."
+ },
+ {
+  "s": "Cuthbert's ___ to change colour is truly remarkable.",
+  "base": "ABLE",
+  "answer": "ability",
+  "pre": "",
+  "suf": [
+   "ity"
+  ],
+  "preOpts": [
+   "un",
+   "dis"
+  ],
+  "sufOpts": [
+   "ity",
+   "ness",
+   "ment"
+  ],
+  "note": "able + -ity → ability (the spelling changes)."
+ },
+ {
+  "s": "There's a huge ___ between summer and winter prices.",
+  "base": "DIFFER",
+  "answer": "difference",
+  "pre": "",
+  "suf": [
+   "ence"
+  ],
+  "preOpts": [
+   "in",
+   "re"
+  ],
+  "sufOpts": [
+   "ence",
+   "ance",
+   "ment"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Travelling can really ___ your life.",
+  "base": "RICH",
+  "answer": "enrich",
+  "pre": "en",
+  "suf": [],
+  "preOpts": [
+   "en",
+   "em",
+   "re"
+  ],
+  "sufOpts": [
+   "ness",
+   "ly"
+  ],
+  "note": "en- turns an adjective into a verb: rich → enrich."
+ },
+ {
+  "s": "Don't ___ the heat in August. Drink lots of water!",
+  "base": "ESTIMATE",
+  "answer": "underestimate",
+  "pre": "under",
+  "suf": [],
+  "preOpts": [
+   "under",
+   "over",
+   "mis"
+  ],
+  "sufOpts": [
+   "ion",
+   "ed"
+  ],
+  "note": "under- = too little. Underestimate = think something is smaller than it really is."
+ },
+ {
+  "s": "Cuthbert and Finn have a close ___.",
+  "base": "FRIEND",
+  "answer": "friendship",
+  "pre": "",
+  "suf": [
+   "ship"
+  ],
+  "preOpts": [
+   "un",
+   "be"
+  ],
+  "sufOpts": [
+   "ship",
+   "hood",
+   "ness"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Hiring a car was ___. The buses were great!",
+  "base": "NECESSARY",
+  "answer": "unnecessary",
+  "pre": "un",
+  "suf": [],
+  "preOpts": [
+   "un",
+   "in",
+   "dis"
+  ],
+  "sufOpts": [
+   "ly",
+   "ity"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The divers' ___ paid off when they finally found the wreck.",
+  "base": "PERSIST",
+  "answer": "persistence",
+  "pre": "",
+  "suf": [
+   "ence"
+  ],
+  "preOpts": [
+   "re",
+   "in"
+  ],
+  "sufOpts": [
+   "ence",
+   "ance",
+   "ment"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The guide's ___ stories made history fun.",
+  "base": "IMAGINE",
+  "answer": "imaginative",
+  "pre": "",
+  "suf": [
+   "ative"
+  ],
+  "preOpts": [
+   "un",
+   "re"
+  ],
+  "sufOpts": [
+   "ative",
+   "ary",
+   "able"
+  ],
+  "note": "Drop the e: imagine → imaginative."
+ },
+ {
+  "s": "Some beaches suffer from ___ in the summer.",
+  "base": "CROWD",
+  "answer": "overcrowding",
+  "pre": "over",
+  "suf": [
+   "ing"
+  ],
+  "preOpts": [
+   "over",
+   "under",
+   "out"
+  ],
+  "sufOpts": [
+   "ing",
+   "ed",
+   "ness"
+  ],
+  "note": "over- = too much."
+ },
+ {
+  "s": "Cuthbert can make himself almost ___ against the rocks.",
+  "base": "VISIBLE",
+  "answer": "invisible",
+  "pre": "in",
+  "suf": [],
+  "preOpts": [
+   "in",
+   "un",
+   "im"
+  ],
+  "sufOpts": [
+   "ly",
+   "ity"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Gozo is easily ___ by ferry.",
+  "base": "ACCESS",
+  "answer": "accessible",
+  "pre": "",
+  "suf": [
+   "ible"
+  ],
+  "preOpts": [
+   "in",
+   "un"
+  ],
+  "sufOpts": [
+   "ible",
+   "able",
+   "ive"
+  ],
+  "note": ""
+ },
+ {
+  "s": "Scientists are worried about the ___ of so many jellyfish in summer.",
+  "base": "APPEAR",
+  "answer": "appearance",
+  "pre": "",
+  "suf": [
+   "ance"
+  ],
+  "preOpts": [
+   "dis",
+   "re"
+  ],
+  "sufOpts": [
+   "ance",
+   "ence",
+   "ment"
+  ],
+  "note": ""
+ },
+ {
+  "s": "The old fort needed careful ___.",
+  "base": "RESTORE",
+  "answer": "restoration",
+  "pre": "",
+  "suf": [
+   "ation"
+  ],
+  "preOpts": [
+   "re",
+   "un"
+  ],
+  "sufOpts": [
+   "ation",
+   "ment",
+   "al"
+  ],
+  "note": "Drop the e: restore → restoration."
+ }
+]

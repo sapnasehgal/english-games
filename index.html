@@ -156,7 +156,7 @@
     .who {
       position: absolute;
       z-index: 3;
-      width: 6.4%;
+      width: 4.6%;
       transform: translate(-50%, -50%);
       text-decoration: none;
       text-align: center;
@@ -179,17 +179,31 @@
       left: 50%; top: calc(100% + 4px);
       transform: translateX(-50%);
       white-space: nowrap;
-      padding: 3px 10px;
+      padding: 2px 8px;
       border-radius: 999px;
       background: var(--white);
       color: var(--deep-sea);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 900;
       box-shadow: 0 3px 8px rgba(7,83,132,.15);
     }
     .who .name b { color: var(--success); }
     .who.open .face { border-color: var(--cove-blue); animation: bob 3s ease-in-out infinite; }
-    .who.open:hover .face { transform: scale(1.08); box-shadow: 0 12px 24px rgba(7,83,132,.3); }
+    .who.open:hover .face, .who.open:focus-visible .face { transform: scale(1.08); box-shadow: 0 12px 24px rgba(7,83,132,.3); }
+    .who:hover, .who:focus-visible { z-index: 30; }
+    /* Hover card: a bigger picture and more about the character */
+    .who .more { display: none; }
+    #whoCard { position: fixed; z-index: 1000; width: 230px; padding: 12px 14px 14px; border-radius: 18px; background: #fffdf8;
+      box-shadow: 0 16px 36px rgba(7,83,132,.28); color: var(--ink); text-align: left; font-size: 13px; line-height: 1.45;
+      opacity: 0; visibility: hidden; transform: scale(.96); transition: opacity .15s ease, transform .15s ease, visibility .15s; pointer-events: none; }
+    #whoCard.show { opacity: 1; visibility: visible; transform: none; }
+    #whoCard .big { display: block; width: 110px; height: 110px; margin: -2px auto 6px; border-radius: 50%; background: linear-gradient(180deg, #EAF8FC, #cdeef7); overflow: hidden; }
+    #whoCard .big svg { width: 120%; height: auto; margin: 6% 0 0 -10%; display: block; }
+    #whoCard strong { display: block; font-family: var(--font-display, inherit); font-size: 17px; color: var(--deep-sea); text-align: center; }
+    #whoCard .pl { display: block; text-align: center; color: var(--muted); font-weight: 800; font-size: 12px; margin-bottom: 6px; }
+    #whoCard .st { display: block; margin-bottom: 8px; }
+    #whoCard .gm { display: block; padding: 6px 10px; border-radius: 12px; background: var(--cove-mist); color: var(--deep-sea); font-weight: 900; text-align: center; }
+    @media (hover: none) { #whoCard { display: none; } }
     .who.locked { cursor: default; }
     .who.locked .face { filter: saturate(.75); }
     .who.locked .face::after {
@@ -313,8 +327,8 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
 
-    .student-avatar { position: absolute; z-index: 4; width: 5.2%; transform: translate(-50%, -50%); text-align: center; text-decoration: none; }
-    .student-avatar .face { display: block; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #EAF8FC; border: 3px solid #fff; box-shadow: 0 6px 14px rgba(7,83,132,.22); }
+    .student-avatar { position: absolute; z-index: 4; width: 3.6%; transform: translate(-50%, -50%); text-align: center; text-decoration: none; }
+    .student-avatar .face { display: block; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #EAF8FC; border: 2px solid #fff; transition: transform .16s ease; box-shadow: 0 6px 14px rgba(7,83,132,.22); }
     .student-avatar .face svg { width: 120%; height: auto; margin: -8% 0 0 -10%; display: block; }
     .student-avatar .student-name { display: block; max-width: 90px; margin: 4px auto 0; padding: 2px 7px; border-radius: 999px; background: #fff; color: var(--deep-sea); font-size: 11px; font-weight: 900; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 3px 8px rgba(7,83,132,.12); }
 
@@ -322,6 +336,8 @@
     a.city.place-link:hover, a.city.place-link:focus-visible { transform: translate(-50%, -50%) scale(1.08); }
 
     /* The logged-in student's avatar jumps to the place they choose */
+    .student-avatar:hover { z-index: 30; } .student-avatar:hover .face { transform: scale(1.9); } .student-avatar:hover .student-name { max-width: none; transform: translateY(14px); }
+    .student-avatar .student-name { font-size: 10px; padding: 1px 6px; transition: transform .16s ease; }
     .student-avatar.me { z-index: 5; transition: left .8s cubic-bezier(.45,0,.55,1), top .8s cubic-bezier(.45,0,.55,1); }
     .student-avatar.me.jumping > * { animation: hop .8s ease-in-out; }
     @keyframes hop { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-70%) scale(1.15); } }
@@ -370,7 +386,7 @@
       <section class="about" aria-label="About The Teaching Cove">
         <div class="about-card">
           <h2>Welcome to The Teaching Cove</h2>
-          <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, and <b>Finn</b> the crab.</p>
+          <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, <b>Finn</b> the crab, <b>Stella</b> the starfish, who dreams of Broadway, and <b>Cuthbert</b> the cuttlefish, a master of disguise.</p>
           <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
           <p class="game-note">🎮 <b>Tap a Cove friend on the map to play their game!</b> Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>.</p>
           <p class="meet-links"><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a> <a class="btn meet-link" href="players.html">🌍 Meet Other Players →</a></p>
@@ -522,9 +538,9 @@
     </div>
   </div>
 
-  <script src="shared/characters.js"></script>
-  <script src="shared/avatar-maker.js"></script>
-  <script src="shared/world-map.js"></script>
+  <script src="shared/characters.js?v=20261216d"></script>
+  <script src="shared/avatar-maker.js?v=20261216d"></script>
+  <script src="shared/world-map.js?v=20261216f"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
@@ -736,12 +752,36 @@
     document.getElementById("people").innerHTML = labels.join("") + today.map((p) => {
       const tag = p.locked ? "div" : "a";
       const link = p.locked ? `aria-label="${p.name} in ${p.place}: ${p.game}, coming soon"` : `href="${p.href}" aria-label="Play ${p.game} with ${p.name}"`;
-      return `<${tag} class="who ${p.locked ? "locked" : "open"}" style="${pct(p.badge[0], p.badge[1])}" ${link} title="${p.status}">
+      const where = p.home ? "The Cove · Home sweet home" : `${p.place}${p.country ? ", " + p.country : ""}`;
+      return `<${tag} class="who ${p.locked ? "locked" : "open"}" style="${pct(p.badge[0], p.badge[1])}" ${link}>
         <span class="face">${draw(p.char)}</span>
         ${!p.locked && isFree(p.href) ? FREE_TAG : ""}
-        <span class="name">${p.home ? p.name : `${p.name.replace("Captain ", "").replace("Inspector ", "")} · ${p.place}`}</span>
+        <span class="name">${p.name.replace("Captain ", "").replace("Inspector ", "")}</span>
+        <span class="more" aria-hidden="true"><span class="big">${draw(p.char)}</span><strong>${p.name}</strong><span class="pl">📍 ${where}</span><span class="st">${p.status}</span><span class="gm">🎮 ${p.locked ? p.game + ": coming soon" : "Tap to play " + p.game}</span></span>
       </</tag}>`;
     }).join("");
+
+    // Hover card: a bigger picture and more about the character (outside the map, so it's never cut off)
+    const whoCard = document.createElement("div");
+    whoCard.id = "whoCard"; whoCard.setAttribute("aria-hidden", "true");
+    document.body.appendChild(whoCard);
+    const showWho = (el) => {
+      const more = el.querySelector(".more"); if (!more) return;
+      whoCard.innerHTML = more.innerHTML;
+      const r = el.querySelector(".face").getBoundingClientRect(), w = 230, h = whoCard.offsetHeight || 260;
+      const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
+      const top = r.top - h - 12 > 8 ? r.top - h - 12 : r.bottom + 34;
+      whoCard.style.left = left + "px"; whoCard.style.top = top + "px";
+      whoCard.classList.add("show");
+    };
+    const hideWho = () => whoCard.classList.remove("show");
+    document.querySelectorAll("#people .who").forEach((el) => {
+      el.addEventListener("mouseenter", () => showWho(el));
+      el.addEventListener("focus", () => showWho(el));
+      el.addEventListener("mouseleave", hideWho);
+      el.addEventListener("blur", hideWho);
+    });
+    addEventListener("scroll", hideWho, { passive: true });
 
     // "Where is everyone today?" cards
     function renderCards() {

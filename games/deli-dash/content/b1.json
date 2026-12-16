@@ -1,0 +1,173 @@
+[
+ {
+  "type": "order",
+  "says": "Could I get a couple of bagels and a large coffee?",
+  "want": {
+   "bagel": 2,
+   "coffee": 1
+  },
+  "tip": "A couple of = two.",
+  "who": "🧑‍💼"
+ },
+ {
+  "type": "order",
+  "says": "I'll have a sandwich… actually, make that two.",
+  "want": {
+   "sandwich": 2
+  },
+  "tip": "'Make that two' changes the order to two.",
+  "who": "👵"
+ },
+ {
+  "type": "order",
+  "says": "Three cookies, please. Oh wait, my sister doesn't want hers. Just two, then.",
+  "want": {
+   "cookie": 2
+  },
+  "tip": "He changed his mind: three → two.",
+  "who": "🧒"
+ },
+ {
+  "type": "order",
+  "says": "I'd like a hot dog and a soda, but no pickle, please.",
+  "want": {
+   "hotdog": 1,
+   "soda": 1
+  },
+  "tip": "'No pickle' = don't give a pickle.",
+  "show": [
+   "pickle"
+  ],
+  "who": "👮‍♀️"
+ },
+ {
+  "type": "order",
+  "says": "Can I have tea instead of coffee? And a muffin, please.",
+  "want": {
+   "tea": 1,
+   "muffin": 1
+  },
+  "tip": "Tea instead of coffee = tea, not coffee.",
+  "show": [
+   "coffee"
+  ],
+  "who": "🧑‍🎨"
+ },
+ {
+  "type": "order",
+  "says": "Half a dozen pretzels for the office, please.",
+  "want": {
+   "pretzel": 6
+  },
+  "tip": "A dozen = 12, so half a dozen = 6.",
+  "who": "👨‍🍳"
+ },
+ {
+  "type": "order",
+  "says": "Just a bottle of water and a banana. I'm in a hurry!",
+  "want": {
+   "water": 1,
+   "banana": 1
+  },
+  "tip": "In a hurry = she needs to be quick.",
+  "who": "🕺"
+ },
+ {
+  "type": "order",
+  "says": "Two slices of pizza: one for me and one for my friend. And two sodas, please.",
+  "want": {
+   "pizza": 2,
+   "soda": 2
+  },
+  "tip": "Two slices + two sodas.",
+  "who": "👩‍🎤"
+ },
+ {
+  "type": "reply",
+  "says": "Hi, I'd like a coffee to go.",
+  "options": [
+   "Sure! What size would you like?",
+   "Sure! Where are you going?",
+   "Sure! Go where you like."
+  ],
+  "tip": "'To go' = to take away (American English). British English says 'takeaway'.",
+  "who": "🧑‍🚒"
+ },
+ {
+  "type": "reply",
+  "says": "I've been waiting for ages!",
+  "options": [
+   "I'm so sorry. I'll be with you in a minute.",
+   "I'm sorry. You've waited ages ago.",
+   "Don't worry, you are waiting since ages."
+  ],
+  "tip": "For ages = for a very long time. Say sorry and offer help.",
+  "who": "👩‍💻"
+ },
+ {
+  "type": "reply",
+  "says": "Could you tell me what's in the veggie sandwich?",
+  "options": [
+   "Of course. It's got cheese, tomato and lettuce.",
+   "Of course. What's in the veggie sandwich?",
+   "Of course I could tell."
+  ],
+  "tip": "Answer the real question: what's in it.",
+  "who": "🧔"
+ },
+ {
+  "type": "reply",
+  "says": "Have you ever tried the cheesecake here?",
+  "options": [
+   "Yes, I've tried it lots of times. It's amazing!",
+   "Yes, I've tried it yesterday.",
+   "Yes, I try it last week."
+  ],
+  "tip": "Present perfect for experience: I've tried it lots of times. (Not with 'yesterday'.)",
+  "who": "👩‍🦰"
+ },
+ {
+  "type": "reply",
+  "says": "Would you mind heating this up for me?",
+  "options": [
+   "Not at all. It'll be ready in a minute.",
+   "Yes, I'd mind. Here you are.",
+   "No, I wouldn't heat."
+  ],
+  "tip": "'Would you mind…?' → 'Not at all' means 'Yes, I'll do it'.",
+  "who": "🧑‍🎓"
+ },
+ {
+  "type": "reply",
+  "says": "If I buy two bagels, do I get a free coffee?",
+  "options": [
+   "Yes! If you buy two, you'll get a free coffee.",
+   "Yes! If you will buy two, you get free.",
+   "Yes! If you bought two, you get one."
+  ],
+  "tip": "First conditional: If + present, will + verb.",
+  "who": "👨‍🦳"
+ },
+ {
+  "type": "reply",
+  "says": "Sorry, I think you gave me the wrong change.",
+  "options": [
+   "Oh, I'm sorry! Let me check that for you.",
+   "Oh, I'm sorry! Let me to check.",
+   "It's not my problem."
+  ],
+  "tip": "Let me + base verb: let me check.",
+  "who": "👩‍⚕️"
+ },
+ {
+  "type": "reply",
+  "says": "What do you recommend?",
+  "options": [
+   "You should try the pastrami sandwich. It's our most popular.",
+   "You should to try the pastrami.",
+   "I recommend you to the pastrami."
+  ],
+  "tip": "Should + base verb: you should try.",
+  "who": "🧑‍🔧"
+ }
+]

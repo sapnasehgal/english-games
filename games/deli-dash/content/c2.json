@@ -1,0 +1,174 @@
+[
+ {
+  "type": "order",
+  "says": "Given the morning I've had, I'll need two coffees. Don't judge me.",
+  "want": {
+   "coffee": 2
+  },
+  "tip": "Given = considering. 'Don't judge me' is a joke.",
+  "who": "🧑‍💼"
+ },
+ {
+  "type": "order",
+  "says": "Whatever you do, don't give me a pickle. I'd sooner eat my own hat. Just a pastrami sandwich.",
+  "want": {
+   "sandwich": 1
+  },
+  "tip": "I'd sooner eat my own hat = I really, really don't want it!",
+  "show": [
+   "pickle"
+  ],
+  "who": "👵"
+ },
+ {
+  "type": "order",
+  "says": "Bagels: one for every day of the working week, please.",
+  "want": {
+   "bagel": 5
+  },
+  "tip": "The working week = Monday to Friday: 5 days.",
+  "who": "🧒"
+ },
+ {
+  "type": "order",
+  "says": "Far be it from me to refuse a cookie, but my doctor would be appalled. One pretzel, then.",
+  "want": {
+   "pretzel": 1
+  },
+  "tip": "'Far be it from me to…' = I would never normally… (formal and playful).",
+  "show": [
+   "cookie"
+  ],
+  "who": "👮‍♀️"
+ },
+ {
+  "type": "order",
+  "says": "I'll take a score of muffins… no, that's absurd. Twenty is far too many. Make it a pair.",
+  "want": {
+   "muffin": 2
+  },
+  "tip": "A score = 20 (old-fashioned). A pair = 2.",
+  "who": "🧑‍🎨"
+ },
+ {
+  "type": "order",
+  "says": "Not a soda, not a juice, not a tea… I'm being difficult, aren't I? A bottle of water will do.",
+  "want": {
+   "water": 1
+  },
+  "tip": "'Will do' = will be enough.",
+  "show": [
+   "soda",
+   "juice",
+   "tea"
+  ],
+  "who": "👨‍🍳"
+ },
+ {
+  "type": "order",
+  "says": "A brace of hot dogs, if you please. That's two, for the uninitiated.",
+  "want": {
+   "hotdog": 2
+  },
+  "tip": "A brace = two (an old hunting word). The uninitiated = people who don't know.",
+  "who": "🕺"
+ },
+ {
+  "type": "order",
+  "says": "Cheesecake for the table, so that each of the three of us gets a slice, and an apple for the one who's 'being healthy'.",
+  "want": {
+   "cheesecake": 3,
+   "apple": 1
+  },
+  "tip": "Each of three = 3 slices. The quote marks show sarcasm.",
+  "who": "👩‍🎤"
+ },
+ {
+  "type": "reply",
+  "says": "Oh great, another ten-minute wait. Just what I needed.",
+  "options": [
+   "Sorry! I can tell you're in a rush. I'll be as quick as I can.",
+   "Great! I'm glad it's what you needed.",
+   "You're welcome!"
+  ],
+  "tip": "Sarcasm: 'Oh great… just what I needed' means the opposite.",
+  "who": "🧑‍🚒"
+ },
+ {
+  "type": "reply",
+  "says": "I don't suppose you'd know of any good shows on Broadway?",
+  "options": [
+   "Funny you should ask! I'm auditioning for one on Friday.",
+   "I don't suppose so. You'd recommend.",
+   "No, I don't suppose to."
+  ],
+  "tip": "'I don't suppose you'd…?' is a very polite question. 'Funny you should ask' = what a coincidence.",
+  "who": "👩‍💻"
+ },
+ {
+  "type": "reply",
+  "says": "Be honest: is the cheesecake worth the hype?",
+  "options": [
+   "Hand on heart, it's the best in the neighborhood.",
+   "Hand in heart, it's the most best.",
+   "Honestly, it's worth to try."
+  ],
+  "tip": "Hand on heart = honestly. 'Worth' + -ing, not 'worth to'.",
+  "who": "🧔"
+ },
+ {
+  "type": "reply",
+  "says": "Were I to come back tomorrow, would the special still be on?",
+  "options": [
+   "It should be, as long as we don't sell out tonight.",
+   "It would have been, if you came.",
+   "Were you come back, it is."
+  ],
+  "tip": "Were I to = If I came (formal). Sell out = sell everything.",
+  "who": "👩‍🦰"
+ },
+ {
+  "type": "reply",
+  "says": "You've outdone yourself with this sandwich.",
+  "options": [
+   "Thank you! That means a lot, coming from a regular.",
+   "Thanks, I outdid me.",
+   "Yes, it's out of done."
+  ],
+  "tip": "Outdo yourself = do even better than usual. A regular = a customer who comes often.",
+  "who": "🧑‍🎓"
+ },
+ {
+  "type": "reply",
+  "says": "I'm not one to complain, but there's a fly in my soup.",
+  "options": [
+   "Oh no! I'm so sorry. Let me bring you a fresh bowl right away.",
+   "Don't worry, he won't eat much.",
+   "Not to complain is better."
+  ],
+  "tip": "The second answer is an old joke… but not great customer service!",
+  "who": "👨‍🦳"
+ },
+ {
+  "type": "reply",
+  "says": "Mind if I leave my business card on your bulletin board?",
+  "options": [
+   "Not at all, go ahead! There's a pin in the corner.",
+   "Yes, go ahead!",
+   "I don't mind if you won't."
+  ],
+  "tip": "'Mind if…?' → 'Not at all' = yes, you can. 'Yes' would mean 'I DO mind'!",
+  "who": "👩‍⚕️"
+ },
+ {
+  "type": "reply",
+  "says": "Break a leg on Friday!",
+  "options": [
+   "Thank you! I'll need all the luck I can get.",
+   "Oh no, I hope not!",
+   "Which leg?"
+  ],
+  "tip": "Break a leg = good luck (people in theater say it before a show).",
+  "who": "🧑‍🔧"
+ }
+]
