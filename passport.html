@@ -56,12 +56,18 @@
   .slot.got .stamp-art { width: 100%; height: auto; }
   .slot.got:nth-child(odd) .stamp-art { transform: rotate(-9deg); }
   .slot.got:nth-child(even) .stamp-art { transform: rotate(7deg); }
+  .slot.postal { border-radius: 0; position: relative; aspect-ratio: auto; }
+  .slot.postal .stamp-art { width: 100%; height: auto; transform: rotate(4deg) !important; }
+  .slot.postal.got .stamp-art { filter: drop-shadow(0 4px 6px rgba(7,83,132,.18)); }
+  .slot.postal.locked .stamp-art { filter: grayscale(1); opacity: .38; transform: rotate(0deg) !important; }
+  .slot.postal.locked .lock { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 5px 9px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-sm, 0 2px 6px rgba(0,0,0,.12)); color: var(--deep-sea); font-size: 11px; line-height: 1.2; text-align: center; white-space: nowrap; }
   .soon .stamps { opacity: .5; }
   .soon-tag { margin-left: auto; padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
   .note { text-align: center; color: var(--muted); font-size: 13px; margin: 0 0 6px; }
 
   @media (max-width: 560px) {
-    .stamps { gap: 8px; }
+    .stamps { gap: 8px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .slot.postal { grid-column: 1 / -1; justify-self: center; width: 52%; margin-top: 6px; }
     .slot.empty { font-size: 10px; }
     .cover .total { margin-left: 0; }
   }
@@ -92,7 +98,7 @@
         <div class="total"><b id="total">0</b><span>of <span id="max">35</span> stamps</span></div>
       </div>
       <div class="pages" id="pages"></div>
-      <p class="note" id="passportStatus">Complete every available level from A2 up to your profile level for a place to earn its country flag stamp. Students and teachers can change the profile level later.</p>
+      <p class="note" id="passportStatus">Complete every available level from A2 up to your profile level for a place to earn its country stamp: a special postal stamp with a famous landmark! Students and teachers can change the profile level later.</p>
     </div>
   </div>
 </main>
@@ -128,9 +134,10 @@ function renderPassport() {
     });
 
   const complete = Cove.passport.countryComplete(p.id, targetLevel);
+  const range = available.length > 1 ? available[0] + '–' + available[available.length - 1] : available[0];
   const flagSlot = complete
-    ? `<div class="slot got" title="${p.country} complete: ${complete.date}">${Cove.flagStampSVG(p, complete.date)}</div>`
-    : `<div class="slot empty" title="Earn all available level stamps to unlock the ${p.country} flag"><span><b>${p.flag}</b>Complete ${available.join('–')}</span></div>`;
+    ? `<div class="slot got postal" title="${p.country} complete: ${complete.date}">${Cove.flagStampSVG(p, complete.date, { levels: range })}</div>`
+    : `<div class="slot postal locked" title="Earn all the level stamps from ${available.join(' to ')} to unlock the ${p.country} country stamp">${Cove.flagStampSVG(p, null, { locked: true, levels: range })}<span class="lock">🔒 ${range}</span></div>`;
   slots.push(flagSlot);
 
   const action = p.ready

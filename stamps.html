@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#075384">
+<title>All the stamps · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  /* Teacher view: every passport stamp (level stamps + country postal stamps). Will be linked from the teacher page. */
+  .wrap { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); }
+  .panel { background: #FFFDF8; border-radius: 24px; box-shadow: var(--shadow-lg); padding: clamp(16px, 3vw, 28px); }
+  h1 { margin: 0 0 4px; }
+  .intro { color: var(--muted); margin: 0 0 18px; }
+  .place { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.15fr); gap: 14px; align-items: center; padding: 16px 0; border-top: 2px dashed #E7D9C6; }
+  .place h2 { grid-column: 1 / -1; margin: 0; font-size: 20px; }
+  .place h2 small { color: var(--muted); font-weight: 700; font-size: 14px; margin-left: 8px; }
+  .place .stamp-art { width: 100%; height: auto; }
+  .place .postal { transform: rotate(3deg); filter: drop-shadow(0 4px 6px rgba(7,83,132,.18)); }
+  .label { text-align: center; font-size: 12px; font-weight: 800; color: var(--muted); margin-top: 4px; }
+  .locked-demo { display: flex; gap: 18px; align-items: center; margin-top: 10px; padding-top: 16px; border-top: 2px dashed #E7D9C6; }
+  .locked-demo .stamp-art { width: 130px; filter: grayscale(1); opacity: .38; }
+  @media (max-width: 640px) { .place { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
+    <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">All the stamps<small>Teacher view</small></span>
+  </a>
+  <div class="cove-actions"><a class="btn" href="passport.html">Passport</a></div>
+</header>
+<main class="cove-stage">
+  <div class="wrap"><div class="panel">
+    <h1>Every passport stamp</h1>
+    <p class="intro">Level stamps (A2–C1) are earned at each place and level. The country stamp is earned when a student has every level stamp from A2 up to their profile level. Dates and postmarks below are examples.</p>
+    <div id="list"></div>
+    <div class="locked-demo"><div id="lockedOne"></div><p class="intro" style="margin:0">Before it is earned, the passport shows the country stamp faded, with a 🔒 and the levels still needed, so students can see what they're working towards.</p></div>
+  </div></div>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js"></script>
+<script src="shared/passport.js"></script>
+<script>
+  const LANDMARK = { london: "Big Ben (Elizabeth Tower) and a red bus", newyork: "The Statue of Liberty", novascotia: "Peggy's Cove lighthouse", seoul: "A palace gate and N Seoul Tower", singapore: "Gardens by the Bay Supertrees and Marina Bay", malta: "Valletta and a luzzu boat", gibraltar: "The Rock and a Barbary macaque", jamaica: "The Blue Mountains and a beach" };
+  document.getElementById('list').innerHTML = Cove.PLACES.map((p) => `<section class="place">
+    <h2 style="color:${p.color}">${p.name}<small>${p.country} · ${LANDMARK[p.id] || ''}</small></h2>
+    ${Cove.LEVELS.map((l) => `<div>${Cove.stampSVG(p, l, '2026-12-16')}<div class="label">${l} level stamp</div></div>`).join('')}
+    <div><div class="postal">${Cove.flagStampSVG(p, '2026-12-16', { levels: 'A2–C1' })}</div><div class="label">Country stamp</div></div>
+  </section>`).join('');
+  document.getElementById('lockedOne').innerHTML = Cove.flagStampSVG(Cove.PLACES[3], null, { locked: true, levels: 'A2–B1' });
+</script>
+</body>
+</html>

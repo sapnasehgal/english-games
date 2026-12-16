@@ -13,7 +13,9 @@
  *   Cove.passport.stamp(id, level, pct)  -> saves the stamp if pct >= 80; returns true if earned
  *   Cove.passport.get(id, level)      -> { pct, date } or null
  *   Cove.passport.count()             -> total stamps
- *   Cove.stampSVG(place, level, date) -> stamp artwork
+ *   Cove.stampSVG(place, level, date) -> level stamp (round ink stamp with the flag)
+ *   Cove.flagStampSVG(place, date, {locked, levels}) -> country stamp (postal stamp with a landmark)
+ *   Cove.flagSVG(placeId, x, y, w, h) -> drawn flag (no emoji)
  *
  * Stamps are kept in this browser (localStorage) until student login (Supabase) is added.
  */
@@ -137,7 +139,7 @@
       const flag = Cove.passport.countryComplete(place.id, targetLevel);
       return `<div class="stamp-status">${stampBox(Cove.stampSVG(place, level, saved.date), 170)}
         <h2>You earned the ${place.name} ${level} stamp!</h2>
-        ${flag ? `${stampBox(Cove.flagStampSVG(place, flag.date), 140)}<h2>You earned the ${place.flag} ${place.country} flag stamp!</h2>` : ""}
+        ${flag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: ((l) => l.length > 1 ? l[0] + "–" + l[l.length - 1] : l[0])(Cove.passport.availableLevels(targetLevel)) }), 170)}<h2>You earned the ${Cove.stampCountry(place)} country stamp!</h2>` : ""}
         <p><a class="btn primary" href="../passport.html">See my passport</a></p></div>`;
     }
     if (result.already) return `<p class="stamp-status note">🛂 You already have the ${place.name} ${level} stamp.</p>`;
@@ -188,17 +190,130 @@
     box.hidden = false;
   };
 
-  Cove.flagStampSVG = function (place, date) {
-    const uid = "f" + Math.random().toString(36).slice(2, 8);
+  /* ---------- Flags (drawn, not emoji: Windows shows emoji flags as letters) ---------- */
+  const FLAGS = {
+    london: `<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.4"/>`,
+    newyork: `<rect width="30" height="20" fill="#fff"/>${[0, 2, 4, 6, 8, 10, 12].map((i) => `<rect y="${(i * 20 / 13).toFixed(2)}" width="30" height="${(20 / 13).toFixed(2)}" fill="#B22234"/>`).join("")}<rect width="12.5" height="10.77" fill="#3C3B6E"/>${[0, 1, 2, 3].map((r) => [0, 1, 2, 3, 4].map((c) => `<circle cx="${1.6 + c * 2.3 + (r % 2) * 1.1}" cy="${1.5 + r * 2.5}" r=".55" fill="#fff"/>`).join("")).join("")}`,
+    novascotia: `<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D52B1E"/><rect x="22.5" width="7.5" height="20" fill="#D52B1E"/><path fill="#D52B1E" d="M15 3.2L16.2 5.6L17.6 5L17.1 8.3L19 6.8L19.5 7.9L21.3 7.6L20.7 9.5L21.7 10L18.6 12.6L19 13.7L15.4 13.3L15.4 16.4L14.6 16.4L14.6 13.3L11 13.7L11.4 12.6L8.3 10L9.3 9.5L8.7 7.6L10.5 7.9L11 6.8L12.9 8.3L12.4 5L13.8 5.6Z"/>`,
+    seoul: `<rect width="30" height="20" fill="#fff"/><g transform="rotate(33.7 15 10)"><circle cx="15" cy="10" r="5" fill="#0047A0"/><path fill="#CD2E3A" d="M10 10a5 5 0 0 1 10 0a2.5 2.5 0 0 1 -5 0a2.5 2.5 0 0 0 -5 0Z"/></g>${[[5.2, 4.2, 33.7], [24.8, 15.8, 33.7], [24.8, 4.2, -33.7], [5.2, 15.8, -33.7]].map(([x, y, a]) => `<g transform="translate(${x} ${y}) rotate(${a + 90})" fill="#000"><rect x="-2.2" y="-1.9" width="4.4" height=".8"/><rect x="-2.2" y="-.4" width="4.4" height=".8"/><rect x="-2.2" y="1.1" width="4.4" height=".8"/></g>`).join("")}`,
+    singapore: `<rect width="30" height="20" fill="#fff"/><rect width="30" height="10" fill="#EF3340"/><circle cx="6.2" cy="5" r="3.3" fill="#fff"/><circle cx="7.5" cy="5" r="3.1" fill="#EF3340"/>${[0, 1, 2, 3, 4].map((k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return `<circle cx="${(9.6 + 1.6 * Math.cos(a)).toFixed(2)}" cy="${(5 + 1.6 * Math.sin(a)).toFixed(2)}" r=".5" fill="#fff"/>`; }).join("")}`,
+    malta: `<rect width="30" height="20" fill="#fff"/><rect x="15" width="15" height="20" fill="#CF142B"/><rect x="1.6" y="1.6" width="4.6" height="4.6" fill="#C9C9C9" stroke="#CF142B" stroke-width=".45"/><path d="M3.9 2.3V5.5M2.3 3.9H5.5" stroke="#9A9A9A" stroke-width="1"/>`,
+    gibraltar: `<rect width="30" height="20" fill="#fff"/><rect y="13.4" width="30" height="6.6" fill="#DA000C"/><g fill="#DA000C"><rect x="10.6" y="6.4" width="8.8" height="5.6"/><rect x="13.5" y="2.4" width="3" height="4.4"/><rect x="10.4" y="3.8" width="2.6" height="3"/><rect x="17" y="3.8" width="2.6" height="3"/></g><rect x="14.3" y="8.6" width="1.4" height="3.4" fill="#000"/><g fill="#F9DD16"><circle cx="11.6" cy="16.6" r="1.4"/><rect x="12.4" y="16.1" width="6.4" height="1"/><rect x="17.2" y="16.9" width=".9" height="1.6"/></g>`,
+    jamaica: `<rect width="30" height="20" fill="#FED100"/><path fill="#009B3A" d="M3 0H27L15 8ZM3 20H27L15 12Z"/><path fill="#000" d="M0 2V18L12 10ZM30 2V18L18 10Z"/>`,
+  };
+  Cove.flagSVG = (id, x, y, w, h) => FLAGS[id] ? `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 30 20" preserveAspectRatio="none" overflow="hidden">${FLAGS[id]}<rect width="30" height="20" fill="none" stroke="rgba(0,0,0,.25)" stroke-width=".8"/></svg>` : "";
+
+  /* ---------- Postal stamp pictures: one landmark per place (picture area 102 x 104) ---------- */
+  const sky = (u, top, bottom) => `<linearGradient id="${u}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient>`;
+  const sea = (y, c, light) => `<rect y="${y}" width="102" height="${104 - y}" fill="${c}"/>${[0, 1, 2].map((k) => `<path d="M${6 + k * 31} ${y + 6 + k * 4}h14M${20 + k * 27} ${y + 12 + k * 3}h10" stroke="${light}" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>`).join("")}`;
+  const SCENES = {
+    london: (u) => `<defs>${sky(u, "#8FCBEF", "#FBE2BE")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <circle cx="24" cy="26" r="9" fill="#FFF3D6" opacity=".9"/>
+      <g fill="#D6B47C"><rect x="2" y="56" width="56" height="28"/>${[6, 16, 26, 36, 46].map((x) => `<path d="M${x} 56l3-8l3 8z"/>`).join("")}</g>
+      <g stroke="#B8955E" stroke-width="1">${[8, 14, 20, 26, 32, 38, 44, 50].map((x) => `<path d="M${x} 60v18"/>`).join("")}</g>
+      <rect x="57" y="34" width="18" height="50" fill="#D9B272"/><g stroke="#B58E52" stroke-width="1"><path d="M61 40v42M66 40v42M71 40v42"/></g>
+      <rect x="55" y="20" width="22" height="16" fill="#CFA766"/><circle cx="66" cy="28" r="6.2" fill="#FFF8E6" stroke="#5A4630" stroke-width="1.2"/><path d="M66 28V24M66 28l2.6 1.4" stroke="#3A2E22" stroke-width="1" stroke-linecap="round"/>
+      <path d="M55 20L66 3L77 20Z" fill="#6E8A7C"/><path d="M66 3V-1" stroke="#6E8A7C" stroke-width="1.2"/><path d="M55 20h22" stroke="#B58E52" stroke-width="1.5"/>
+      ${sea(84, "#4C8DB8", "#CFE8F5")}
+      <path d="M0 80H102V85H0Z" fill="#6C7F8E"/><path d="M8 85a6 5 0 0 1 12 0M30 85a6 5 0 0 1 12 0M52 85a6 5 0 0 1 12 0M74 85a6 5 0 0 1 12 0" fill="#4C8DB8"/>
+      <rect x="18" y="68" width="22" height="12" rx="2.5" fill="#D7263D"/><path d="M20 71h18M20 75h18" stroke="#FFE3A8" stroke-width="1.6"/><circle cx="23" cy="80" r="1.8" fill="#222"/><circle cx="35" cy="80" r="1.8" fill="#222"/>`,
+    newyork: (u) => `<defs>${sky(u, "#9FD6F2", "#FFD9A6")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <g fill="#9DB7CC">${[[62, 46, 8], [71, 34, 7], [79, 50, 9], [89, 40, 8], [96, 54, 6], [4, 56, 8], [13, 48, 6]].map(([x, y, w]) => `<rect x="${x}" y="${y}" width="${w}" height="${86 - y}"/>`).join("")}<path d="M74.5 34V24l-1 -4l-1 4v10Z"/></g>
+      <path d="M38 86L40 70H62L64 86Z" fill="#CDBB9C"/><rect x="42" y="64" width="18" height="6" fill="#BFAA88"/><path d="M44 74h14M44 79h14" stroke="#B19D7C" stroke-width="1"/>
+      <path d="M44 64L47.5 40Q51 35 54.5 40L58 64Z" fill="#5FB3A1"/><path d="M48 46l4 16M51 44l2 18" stroke="#4A9A88" stroke-width="1"/>
+      <path d="M54 40L58 18" stroke="#5FB3A1" stroke-width="3.6" stroke-linecap="round"/><rect x="56.3" y="14" width="3.6" height="3" fill="#4A9A88"/><path d="M58.1 14c-2.5-2.5-1.2-5.5 0-7.5c1.2 2 2.5 5 0 7.5Z" fill="#F7B733"/>
+      <circle cx="51" cy="33" r="3.6" fill="#5FB3A1"/><g stroke="#5FB3A1" stroke-width="1.3" stroke-linecap="round"><path d="M51 29.5V26M48.4 30.4L46.4 27.6M53.6 30.4L55.6 27.6M47 32.4L44 31.4M55 32.4L58 31.4"/></g>
+      <rect x="42.6" y="44" width="4.6" height="8" rx="1" fill="#4A9A88" transform="rotate(-12 45 48)"/>
+      ${sea(86, "#3C8DBA", "#CFEAF6")}`,
+    novascotia: (u) => `<defs>${sky(u, "#BFE8F8", "#FFF3DE")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <path d="M70 48q3-3 6 0q3-3 6 0M16 30q2.5-2.5 5 0q2.5-2.5 5 0" fill="none" stroke="#5E6B75" stroke-width="1.2" stroke-linecap="round"/>
+      ${sea(80, "#4FA3C7", "#E3F4FB")}
+      <path d="M0 104V86Q10 76 24 80Q34 70 50 76Q66 68 80 78Q92 74 102 82V104Z" fill="#9AA3A8"/><path d="M8 92Q20 84 34 90M56 86Q70 80 84 88" fill="none" stroke="#B9C1C5" stroke-width="2" stroke-linecap="round"/>
+      <path d="M44 78L47 36H57L60 78Z" fill="#FFFFFF" stroke="#D3DAE0" stroke-width="1"/><path d="M45.2 62H58.8M45.8 50H58.2" stroke="#E2E7EB" stroke-width="1"/>
+      <rect x="49.6" y="68" width="4.8" height="10" rx="2" fill="#C0392B"/><rect x="50.6" y="44" width="2.8" height="4" fill="#9DB5C4"/>
+      <rect x="44" y="34.4" width="16" height="2.6" fill="#C0392B"/><rect x="46.5" y="26" width="11" height="8.4" fill="#FCE38A"/><path d="M50.2 26v8.4M53.8 26v8.4" stroke="#7A6A3A" stroke-width=".8"/>
+      <path d="M44.5 26L52 16.5L59.5 26Z" fill="#C0392B"/><circle cx="52" cy="15.6" r="1.2" fill="#C0392B"/>
+      <path d="M58 30L80 24M58 31L80 37" stroke="#FFF7C2" stroke-width="2.4" opacity=".55" stroke-linecap="round"/>`,
+    seoul: (u) => `<defs>${sky(u, "#CFE6F8", "#F8D6E3")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <path d="M0 58Q18 30 36 44Q52 22 70 40Q84 28 102 46V70H0Z" fill="#8FB59B"/><path d="M0 64Q24 48 46 58Q70 46 102 58V72H0Z" fill="#77A285"/>
+      <path d="M83 34V18" stroke="#6F7F8F" stroke-width="1.4"/><rect x="80.6" y="15" width="4.8" height="4" rx="1.6" fill="#6F7F8F"/><path d="M83 15V9" stroke="#6F7F8F" stroke-width=".8"/>
+      <g fill="#F4A6C1">${[[8, 70], [12, 66], [16, 71], [92, 68], [88, 72], [96, 73]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.4"/>`).join("")}</g>
+      <rect x="8" y="70" width="86" height="18" fill="#CFC6B8"/><g fill="#5A4A42">${[22, 46, 70].map((x) => `<path d="M${x} 88V80a5 5 0 0 1 10 0V88Z"/>`).join("")}</g><path d="M8 75h86" stroke="#BDB3A4" stroke-width="1"/>
+      <rect x="32" y="36" width="38" height="14" fill="#B5463C"/><rect x="32" y="40" width="38" height="2" fill="#3E8E7E"/>
+      <path d="M20 38Q24 42 30 41Q51 44 72 41Q78 42 82 38L74 31Q51 33 28 31Z" fill="#4A4A58"/><path d="M28 31Q51 33 74 31" stroke="#6A6A78" stroke-width="1.4" fill="none"/>
+      <rect x="20" y="56" width="62" height="14" fill="#B5463C"/><g fill="#7E2C25">${[26, 38, 50, 62, 74].map((x) => `<rect x="${x}" y="58" width="2.4" height="12"/>`).join("")}</g><rect x="20" y="55" width="62" height="3" fill="#3E8E7E"/>
+      <path d="M3 50Q8 56 16 55Q51 59 86 55Q94 56 99 50L86 45Q51 48 16 45Z" fill="#4A4A58"/><path d="M16 45Q51 48 86 45" stroke="#6A6A78" stroke-width="1.6" fill="none"/>
+      ${sea(88, "#B9AFA0", "#D8D0C2")}`,
+    singapore: (u) => `<defs>${sky(u, "#B8A9E6", "#FFD3A1")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <circle cx="30" cy="40" r="10" fill="#FFE7B8" opacity=".85"/>
+      <g fill="#E7ECF2" stroke="#B9C3CF" stroke-width=".8"><path d="M52 84L54 42H60L60 84Z"/><path d="M65 84L66 42H72L73 84Z"/><path d="M78 84L78 42H84L86 84Z"/></g>
+      <path d="M48 38H91L90 42H49Z" fill="#CBD5E0" stroke="#9EAABB" stroke-width=".8"/><path d="M84 38q4-3 7 0" fill="#8FBF7F"/>
+      <g fill="#7FAF6E"><circle cx="94" cy="72" r="4"/><path d="M93.4 84V75h1.2V84Z" fill="#6B8F5A"/></g>
+      ${sea(84, "#3E8EB5", "#D4EEF8")}
+      ${[[12, 50, 9, "#9B6FC7"], [26, 40, 11, "#3FA7A0"], [40, 56, 8, "#E0779F"]].map(([x, y, w, c]) => `<path d="M${x - 1.6} 84L${x - 1} ${y + 4}H${x + 1}L${x + 1.6} 84Z" fill="#6E7F86"/><path d="M${x - 1} ${y + 4}L${x - w} ${y}H${x + w}L${x + 1} ${y + 4}Z" fill="#7C8C92"/><ellipse cx="${x}" cy="${y}" rx="${w}" ry="2.4" fill="${c}"/><path d="M${x - 0.6} ${y + 8}L${x - 3} ${y + 2}M${x + 0.6} ${y + 8}L${x + 3} ${y + 2}" stroke="${c}" stroke-width="1" opacity=".8"/>`).join("")}
+      <path d="M18 46.5Q26 44 32 41" stroke="#B7C3C9" stroke-width="1" fill="none"/>`,
+    malta: (u) => `<defs>${sky(u, "#9FD8F4", "#FFF0D2")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <g fill="#E8C78F"><rect x="4" y="48" width="14" height="22"/><rect x="18" y="52" width="16" height="18"/><rect x="58" y="50" width="12" height="20"/><rect x="74" y="46" width="22" height="24"/></g>
+      <g fill="#C79F62">${[[7, 52], [11, 52], [21, 56], [27, 56], [61, 54], [77, 50], [83, 50], [89, 50]].map(([x, y]) => `<rect x="${x}" y="${y}" width="2.4" height="3.4"/>`).join("")}</g>
+      <rect x="34" y="44" width="22" height="26" fill="#E2BC80"/><path d="M33 44a12 12 0 0 1 24 0Z" fill="#C99A5C"/><rect x="43" y="26" width="4" height="6" fill="#C99A5C"/><path d="M45 26V22" stroke="#C99A5C" stroke-width="1"/>
+      <path d="M66 50V24L68 14L70 24V50Z" fill="#DDB77B"/><rect x="64.5" y="34" width="7" height="16" fill="#E2BC80"/>
+      <path d="M0 70L102 70L102 80L0 80Z" fill="#D7B279"/><path d="M0 70L8 80M22 70L28 80M50 70L54 80M76 70L82 80" stroke="#C49E64" stroke-width="1"/>
+      ${sea(80, "#1F6FA6", "#BFE3F5")}
+      <path d="M22 85Q48 94 80 85L83 78H19Z" fill="#F2C230"/><path d="M20.5 81.5H81.5" stroke="#2A6FB5" stroke-width="2.6"/><path d="M22 85Q48 92 80 85" stroke="#D7263D" stroke-width="1.6" fill="none"/>
+      <path d="M19 78L16 70M83 78L86 70" stroke="#D7263D" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="74" cy="79.8" rx="2.6" ry="1.4" fill="#fff"/><circle cx="74" cy="79.8" r=".9" fill="#222"/>`,
+    gibraltar: (u) => `<defs>${sky(u, "#A9DCF5", "#FFF0D6")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      ${sea(78, "#3E93C2", "#D2EDF8")}
+      <path d="M0 84L6 70Q26 36 56 14L63 16Q76 40 102 64L102 84Z" fill="#CFC8B8"/><path d="M56 14L63 16Q76 40 102 64V72Q78 50 60 22Z" fill="#B8B09E"/>
+      <g fill="#8BAA74" opacity=".9"><ellipse cx="30" cy="54" rx="9" ry="4"/><ellipse cx="46" cy="38" rx="7" ry="3.4"/><ellipse cx="20" cy="68" rx="10" ry="4"/><ellipse cx="74" cy="52" rx="6" ry="3"/></g>
+      <g fill="#FFFFFF" stroke="#D5CFC2" stroke-width=".6">${[[4, 76], [11, 74], [18, 77], [25, 75]].map(([x, y]) => `<rect x="${x}" y="${y}" width="6" height="${84 - y}"/>`).join("")}</g>
+      <rect x="58" y="92" width="44" height="12" fill="#DCD2BF"/><path d="M58 96H102M68 92v4M80 96v8M92 92v4" stroke="#C5B9A2" stroke-width=".8"/>
+      <ellipse cx="82" cy="85" rx="7.4" ry="8" fill="#9A7656"/><path d="M76 90q-5 1-6 5" stroke="#9A7656" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+      <circle cx="82" cy="73" r="5.6" fill="#A8825F"/><ellipse cx="82" cy="74.4" rx="3.4" ry="3.4" fill="#E8C3A7"/><circle cx="80.8" cy="73.4" r=".7" fill="#2A1E15"/><circle cx="83.2" cy="73.4" r=".7" fill="#2A1E15"/><path d="M81 76.2q1 .7 2 0" stroke="#7A5440" stroke-width=".6" fill="none"/>`,
+    jamaica: (u) => `<defs>${sky(u, "#FF9F6E", "#FFE4A8")}</defs><rect width="102" height="104" fill="url(#${u}sky)"/>
+      <circle cx="62" cy="46" r="13" fill="#FFF0C2" opacity=".9"/>
+      <path d="M0 56Q16 34 34 46Q52 26 72 44Q86 34 102 48V66H0Z" fill="#6E88C2"/><path d="M0 62Q26 48 50 58Q74 46 102 58V68H0Z" fill="#5370AA"/>
+      ${sea(66, "#2BA3C9", "#D8F3FA")}
+      <path d="M0 104V88Q40 80 102 90V104Z" fill="#F1D9A6"/>
+      <path d="M22 98Q20 78 30 58" stroke="#8A6A44" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g fill="#2E8B57"><path d="M30 58Q18 52 8 60Q20 56 30 60Z"/><path d="M30 58Q40 48 52 54Q40 54 30 60Z"/><path d="M30 58Q26 44 16 42Q26 48 29 60Z"/><path d="M30 58Q38 44 48 44Q38 50 31 60Z"/><path d="M30 58Q24 64 20 74Q26 64 31 60Z"/></g>
+      <circle cx="31" cy="61" r="1.8" fill="#7A5230"/>
+      <path d="M74 78q4-2 8 0" stroke="#FFFFFF" stroke-width="1.2" fill="none"/><path d="M70 72L84 74L76 77Z" fill="#FFFFFF" opacity=".95"/><path d="M77 61V74" stroke="#7A5230" stroke-width="1"/>`,
+  };
+
+  // The country stamp shows only the country ("Nova Scotia, Canada" -> "Canada").
+  // Later (Dr. Sapna): more places in one country (e.g. Canada, USA) may each give their own country stamp.
+  Cove.stampCountry = (place) => place.country.split(", ").pop();
+
+  /* The country stamp: a perforated postal stamp with a landmark picture.
+     opts.locked = faded preview (not earned yet); opts.levels = e.g. "A2–B2". */
+  Cove.flagStampSVG = function (place, date, opts = {}) {
+    const u = "p" + Math.random().toString(36).slice(2, 8);
     const c = place.color;
     const when = date ? new Date(date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase() : "";
-    return `<svg viewBox="0 0 120 120" class="stamp-art" role="img" aria-label="${place.country} flag stamp">
-      <defs><path id="${uid}" d="M60 60 m-41 0 a41 41 0 1 1 82 0 a41 41 0 1 1 -82 0"/></defs>
-      <g fill="none" stroke="${c}" opacity=".92"><circle cx="60" cy="60" r="54" stroke-width="4"/><circle cx="60" cy="60" r="47" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="60" cy="60" r="31" stroke-width="2"/></g>
-      <text font-family="inherit" font-size="10.5" font-weight="900" letter-spacing="1.8" fill="${c}"><textPath href="#${uid}" startOffset="25%" text-anchor="middle">${place.country.toUpperCase()}</textPath></text>
-      <text x="60" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="34">${place.flag}</text>
-      ${when ? `<text x="60" y="82" text-anchor="middle" font-family="inherit" font-size="6.5" font-weight="800" fill="${c}">${when}</text>` : ""}
-      <text x="60" y="96" text-anchor="middle" font-family="inherit" font-size="7" font-weight="900" letter-spacing="1" fill="${c}">COUNTRY COMPLETE</text>
+    const holes = [];
+    for (let x = 6; x <= 114; x += 9) holes.push(`<circle cx="${x}" cy="0" r="3.3"/><circle cx="${x}" cy="150" r="3.3"/>`);
+    for (let y = 6; y <= 144; y += 9) holes.push(`<circle cx="0" cy="${y}" r="3.3"/><circle cx="120" cy="${y}" r="3.3"/>`);
+    const name = Cove.stampCountry(place).toUpperCase();
+    const size = Math.min(11, 150 / name.length);
+    const scene = (SCENES[place.id] || SCENES.london)(u);
+    return `<svg viewBox="-4 -4 128 158" class="stamp-art postal${opts.locked ? " locked" : ""}" role="img" aria-label="${Cove.stampCountry(place)} country stamp${opts.locked ? " (not earned yet)" : ""}">
+      <defs>
+        <mask id="${u}m"><rect x="-4" y="-4" width="128" height="158" fill="#fff"/><g fill="#000">${holes.join("")}</g></mask>
+        <clipPath id="${u}c"><rect x="0" y="0" width="102" height="104" rx="1.5"/></clipPath>
+        <filter id="${u}s" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.6" flood-color="#2b3a4a" flood-opacity=".28"/></filter>
+      </defs>
+      <g filter="url(#${u}s)"><rect width="120" height="150" fill="#FFFDF6" mask="url(#${u}m)"/></g>
+      <rect x="6.5" y="6.5" width="107" height="137" fill="none" stroke="${c}" stroke-width="1" opacity=".55"/>
+      <g transform="translate(9 9)" clip-path="url(#${u}c)">${scene}</g>
+      <rect x="9" y="9" width="102" height="104" fill="none" stroke="rgba(0,0,0,.18)" stroke-width=".8"/>
+      <rect x="13" y="13" width="17" height="11.6" fill="#fff" rx="1"/>${Cove.flagSVG(place.id, 14, 14, 15, 9.6)}
+      <text x="60" y="127" text-anchor="middle" font-family="'Fredoka Variable', Fredoka, Nunito, sans-serif" font-size="${size.toFixed(1)}" font-weight="700" letter-spacing=".6" fill="${c}">${name}</text>
+      <text x="60" y="138" text-anchor="middle" font-family="inherit" font-size="5" font-weight="800" letter-spacing=".5" fill="#8A7A66">THE TEACHING COVE${opts.levels ? " · " + opts.levels : ""}</text>
+      ${when ? `<g opacity=".6" fill="none" stroke="#24364A" transform="rotate(-14 98 22)">
+        <circle cx="98" cy="22" r="14" stroke-width="1.3"/><circle cx="98" cy="22" r="10.8" stroke-width=".6"/>
+        <text x="98" y="20.6" text-anchor="middle" font-family="inherit" font-size="4.3" font-weight="900" fill="#24364A" stroke="none">${place.name.toUpperCase().slice(0, 11)}</text>
+        <text x="98" y="26.4" text-anchor="middle" font-family="inherit" font-size="3.6" font-weight="800" fill="#24364A" stroke="none">${when}</text></g>` : ""}
     </svg>`;
   };
 
@@ -220,8 +335,9 @@
       <text font-family="inherit" font-size="8" font-weight="800" letter-spacing="1.5" fill="${c}" opacity=".85">
         <textPath href="#${uid}" startOffset="75%" text-anchor="middle">THE TEACHING COVE</textPath>
       </text>
-      <text x="60" y="66" text-anchor="middle" font-family="inherit" font-size="22" font-weight="900" fill="${c}">${level}</text>
-      ${when ? `<text x="60" y="80" text-anchor="middle" font-family="inherit" font-size="6.5" font-weight="800" fill="${c}">${when}</text>` : ""}
+      ${Cove.flagSVG(place.id, 50, 33, 20, 13.3)}
+      <text x="60" y="67" text-anchor="middle" font-family="inherit" font-size="18" font-weight="900" fill="${c}">${level}</text>
+      ${when ? `<text x="60" y="77" text-anchor="middle" font-family="inherit" font-size="6.5" font-weight="800" fill="${c}">${when}</text>` : ""}
     </svg>`;
   };
 })(typeof window !== "undefined" ? window : globalThis);

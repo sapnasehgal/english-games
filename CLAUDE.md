@@ -56,6 +56,8 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 
 - Dec 16 (Dr. Sapna): word-order questions always show the end mark (? . !) after the tiles (taken from the punctuated version in accept[], so ALWAYS include one, e.g. "Do we have to book a ticket?"); questions say "Tap the words to make a question". Writing Plan step shows "Your ideas from Step 2 (Think)" with each question + the student's answer. Grammarly/LanguageTool/spellcheck/autocorrect are switched off in every text box on every page (cove-kit.js), so students' writing and mistakes are their own.
 
+- Dec 16 STAMPS (Dr. Sapna): level stamps = round ink stamp + drawn flag (Cove.flagSVG, no emoji: Windows shows emoji flags as letters). Country stamp = perforated POSTAL STAMP with a landmark picture (SCENES in shared/passport.js: London Big Ben + bus, New York Statue of Liberty, Halifax Peggy's Cove lighthouse, Seoul palace gate + N Seoul Tower, Singapore Supertrees + Marina Bay, Malta Valletta + luzzu, Gibraltar Rock + macaque, Kingston Blue Mountains + beach), flag, country name, level range, postmark with date. Not earned yet = faded grey preview with 🔒 + level range. New places need a FLAGS + SCENES entry. Country stamp shows the country only (Cove.stampCountry: "Nova Scotia, Canada" -> "Canada"). LATER: when more cities in Canada/USA are added, allow several country stamps for one country (one per place visited). stamps.html = gallery of every stamp (teacher view, not linked yet: link it from the teacher page).
+
 ## Points & leaderboards
 - One leaderboard per level (A2, B1, B2), with tabs: This Week / All Time
 - Same points scale in every game, so the leaderboards are fair:
