@@ -97,9 +97,10 @@ const BADGE = {
   final: () => '<span class="badge done">🏁 Finished</span>',
 };
 function correctionsHTML(r) {
-  const n = Cove.diffCount(r.text, r.corrected_text);
-  return (n ? `<p class="label">✏️ Dr. Sapna's corrections (${n})</p>${Cove.diffKeyHTML}` : `<p class="label">Your text</p>`) +
-    `<div class="text">${Cove.diffHTML(r.text, r.corrected_text)}</div>` +
+  const n = Cove.diffCount(r.text, r.corrected_text), k = (r.comments || []).length;
+  const what = [n ? `${n} correction${n === 1 ? "" : "s"}` : "", k ? `${k} comment${k === 1 ? "" : "s"}` : ""].filter(Boolean).join(", ");
+  return (what ? `<p class="label">✏️ Dr. Sapna's corrections and comments (${what})</p>${n ? Cove.diffKeyHTML : ""}` : `<p class="label">Your text</p>`) +
+    Cove.markedHTML(r.text, r.corrected_text, r.comments) +
     ((r.feedback || "").trim() ? `<div class="fb"><b>💡 Tips for writing your next draft</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}${r.feedback_at ? `<span class="when">${day(r.feedback_at)}</span>` : ""}</div>` : "");
 }
 function pieceHTML(t, i) {

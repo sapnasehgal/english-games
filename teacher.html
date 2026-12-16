@@ -80,6 +80,14 @@
   .old > summary { cursor: pointer; font-weight: 800; color: var(--deep-sea); }
   .tips { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: #FFF6E0; border: 2px solid #F4D58D; white-space: pre-wrap; line-height: 1.5; }
   .draftno { font-size: 13px; font-weight: 900; color: var(--deep-sea); background: var(--cove-mist); border-radius: 999px; padding: 3px 9px; }
+  .tc-compose { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: #FFFBEA; border: 2px solid #F0D36A; }
+  .tc-compose textarea { width: 100%; box-sizing: border-box; }
+  .cc-bank { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 2px; align-items: center; }
+  .cc-chip { display: inline-flex; border: 1px solid #F0D36A; border-radius: 999px; background: #fff; overflow: hidden; }
+  .cc-chip button { border: 0; background: none; font: 700 13px/1.2 inherit; color: #4a3800; padding: 6px 10px; cursor: pointer; text-align: left; }
+  .cc-chip button:hover { background: #FFF1A8; }
+  .cc-chip small { color: #9a7a20; }
+  .cc-chip .cc-forget { padding: 6px 8px 6px 2px; color: #b59a40; }
   @media (max-width: 800px) { .tc-wrap { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { .hero h1 { font-size: 24px; } .tabs button { font-size: 14px; padding: 8px 12px; } }
 </style>
@@ -402,10 +410,11 @@ function renderWriting() {
     box.value = r.text; liveDiff(box);
   });
   $("panel").querySelectorAll("[data-act]").forEach((b) => b.onclick = () => saveDraftFeedback(b));
+  $("panel").querySelectorAll("[data-comment]").forEach((b) => { b.onmousedown = (e) => e.preventDefault(); b.onclick = () => openComposer(b.dataset.comment); });
 }
 function oldDraftHTML(r) {
   return `<details class="old"><summary>${draftName(r)} · ${when(r.created_at)} · ${r.word_count} words${Cove.diffCount(r.text, r.corrected_text) ? ` · ${Cove.diffCount(r.text, r.corrected_text)} corrections` : ""}</summary>
-    ${r.corrected_text ? Cove.diffKeyHTML : ""}<div class="text">${Cove.diffHTML(r.text, r.corrected_text)}</div>
+    ${r.corrected_text ? Cove.diffKeyHTML : ""}${Cove.markedHTML(r.text, r.corrected_text, r.comments)}
     ${(r.feedback || "").trim() ? `<div class="tips"><b>💡 Your tips</b>\n${esc(r.feedback)}</div>` : ""}</details>`;
 }
 function pieceHTML(t) {
@@ -420,9 +429,13 @@ function pieceHTML(t) {
     : `<div class="tc-wrap">
         <div><label for="tc-${r.id}">✏️ Correct the text <span class="tc-n">(type straight into it)</span></label>
           <textarea class="tc-edit" id="tc-${r.id}" data-id="${r.id}" maxlength="20000">${esc(fixed)}</textarea>
-          <button class="linkish" type="button" data-reset>↺ Start again from the student's text</button></div>
+          <div class="row" style="margin-top:6px">${"comments" in r
+            ? `<button class="btn ghost small" type="button" data-comment="${r.id}">💬 Comment on the selected words</button>`
+            : '<span class="muted" style="font-size:13px">💬 Comments need update 9 in Supabase.</span>'}
+            <button class="linkish" type="button" data-reset>↺ Start again from the student's text</button></div>
+          <div class="tc-composer" id="cc-${r.id}" hidden></div></div>
         <div><label>👀 What the student will see <span class="tc-n" id="tcn-${r.id}">${changes ? `(${changes} change${changes === 1 ? "" : "s"})` : "(no changes yet)"}</span></label>
-          ${Cove.diffKeyHTML}<div class="text tc-view" id="tcv-${r.id}">${Cove.diffHTML(r.text, r.corrected_text)}</div></div>
+          ${Cove.diffKeyHTML}<div id="tcv-${r.id}">${Cove.markedHTML(r.text, r.corrected_text, CMT[r.id] = (r.comments || []).slice(), { editable: true, cls: "tc-view" })}</div></div>
       </div>
       <div class="fbbox"><label for="tips-${r.id}">💡 Tips for writing your next draft <span class="tc-n">(comments and suggestions)</span></label>
         <textarea class="tips-box" id="tips-${r.id}" maxlength="10000" placeholder="Start with something they did well, then one or two things to work on in the next draft…">${esc(r.feedback || "")}</textarea>
@@ -445,9 +458,82 @@ function pieceHTML(t) {
 function liveDiff(box) {
   const r = D.writing.find((x) => String(x.id) === box.dataset.id);
   const n = Cove.diffCount(r.text, box.value);
-  $("tcv-" + r.id).innerHTML = Cove.diffHTML(r.text, box.value);
+  $("tcv-" + r.id).innerHTML = Cove.markedHTML(r.text, box.value === r.text ? null : box.value, CMT[r.id], { editable: true, cls: "tc-view" });
   $("tcn-" + r.id).textContent = n ? `(${n} change${n === 1 ? "" : "s"})` : "(no changes yet)";
 }
+/* ---------- Word-style comments + comment bank (like Moodle) ---------- */
+const CMT = {}; // comments being edited, per draft id
+const DEFAULT_BANK = [
+  "Low-level vocabulary: try a more precise word.", "Great word choice!", "Verb tense: check this.", "Spelling", "Word order",
+  "Missing article (a / an / the)", "Subject–verb agreement (he goes / they go)", "Preposition: check this.", "Punctuation",
+  "Run-on sentence: split it or add a linking word.", "Repetition: try a synonym.", "Too informal for this kind of text.",
+  "Unclear: what do you mean here?", "Good use of linking words!", "Add an example here.", "Nice detail!",
+].map((t) => ({ t, n: 0 }));
+let BANK = null, bankTimer = null;
+function bank() {
+  if (!BANK) { const m = (Cove.Auth.state.user && Cove.Auth.state.user.user_metadata) || {}; BANK = Array.isArray(m.comment_bank) ? m.comment_bank.slice() : DEFAULT_BANK.slice(); }
+  return BANK;
+}
+function saveBank() { // saved with the teacher's login, so it follows them to any computer
+  clearTimeout(bankTimer);
+  bankTimer = setTimeout(() => db().auth.updateUser({ data: { comment_bank: bank().slice(0, 150) } }).then(() => {}, () => {}), 800);
+}
+function useInBank(text) {
+  const b = bank(), hit = b.find((x) => x.t === text);
+  if (hit) hit.n++; else b.push({ t: text, n: 1 });
+  saveBank();
+}
+function openComposer(id) {
+  const box = $("tc-" + id), cc = $("cc-" + id);
+  let a = box.selectionStart, z = box.selectionEnd;
+  while (a < z && /\s/.test(box.value[a])) a++;
+  while (z > a && /\s/.test(box.value[z - 1])) z--;
+  if (z <= a) { cc.hidden = false; cc.innerHTML = '<p class="oops" style="margin:6px 0">First select (highlight) some words in the box above, then press 💬 Comment.</p>'; return; }
+  const quote = box.value.slice(a, z);
+  cc.hidden = false;
+  cc.innerHTML = `<div class="tc-compose">
+    <p style="margin:0 0 6px;font-weight:800">💬 Comment on: <span class="tc-c">${esc(quote.length > 60 ? quote.slice(0, 58) + "…" : quote)}</span></p>
+    <textarea class="cc-text" rows="2" maxlength="500" placeholder="Type a comment, or tap one you used before…"></textarea>
+    <div class="cc-bank"></div>
+    <div class="row"><button class="btn small" type="button" data-cc-add>Add comment</button><button class="btn ghost small" type="button" data-cc-cancel>Cancel</button></div></div>`;
+  const input = cc.querySelector(".cc-text");
+  const drawBank = () => {
+    const q = input.value.trim().toLowerCase();
+    const list = bank().filter((x) => !q || x.t.toLowerCase().includes(q)).sort((p, q2) => q2.n - p.n).slice(0, 24);
+    cc.querySelector(".cc-bank").innerHTML = list.length ? `<span class="muted" style="font-size:12px;font-weight:800">Your saved comments${q ? " (matching)" : " (most used first)"}:</span>
+      ${list.map((x) => `<span class="cc-chip"><button type="button" data-use="${esc(x.t)}">${esc(x.t)}${x.n ? ` <small>×${x.n}</small>` : ""}</button><button type="button" class="cc-forget" data-forget="${esc(x.t)}" aria-label="Remove from my saved comments" title="Remove from my saved comments">✕</button></span>`).join("")}` : "";
+  };
+  drawBank();
+  input.focus();
+  input.addEventListener("input", drawBank);
+  const add = (text) => {
+    text = text.trim();
+    if (!text) { input.focus(); return; }
+    (CMT[id] = CMT[id] || []).push({ id: Math.random().toString(36).slice(2, 9), quote, at: a, text });
+    useInBank(text);
+    cc.hidden = true; cc.innerHTML = "";
+    liveDiff(box);
+    const msg = box.closest("details.card").querySelector(".fbmsg");
+    msg.innerHTML = '<span class="muted">Comment added. Remember to save or send.</span>';
+  };
+  cc.onclick = (e) => {
+    const use = e.target.closest("[data-use]"), forget = e.target.closest("[data-forget]");
+    if (use) add(use.dataset.use);
+    else if (forget) { BANK = bank().filter((x) => x.t !== forget.dataset.forget); saveBank(); drawBank(); }
+    else if (e.target.closest("[data-cc-add]")) add(input.value);
+    else if (e.target.closest("[data-cc-cancel]")) { cc.hidden = true; cc.innerHTML = ""; }
+  };
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); add(input.value); } });
+}
+// Delete a comment (✕ in the comment list)
+document.addEventListener("click", (e) => {
+  const x = e.target.closest("[data-del-comment]");
+  if (!x) return;
+  const view = x.closest("[id^='tcv-']"), id = view && view.id.slice(4);
+  if (!id) return;
+  CMT[id] = (CMT[id] || []).filter((c) => c.id !== x.dataset.delComment);
+  liveDiff($("tc-" + id));
+});
 async function saveDraftFeedback(b) {
   const card = b.closest("details.card"), r = D.writing.find((x) => String(x.id) === b.dataset.id);
   const msg = card.querySelector(".fbmsg");
@@ -457,10 +543,12 @@ async function saveDraftFeedback(b) {
   const corrected = edited == null || edited === r.text ? null : edited;
   const act = b.dataset.act;
   const status = act === "save" || act === "final" ? statusOf(r) : act;
-  if (act === "returned" && !corrected && !tips) { msg.innerHTML = '<span class="oops">Add a correction or a tip first, so the student knows what to change.</span>'; return; }
+  if (act === "returned" && !corrected && !tips && !(CMT[r.id] || []).length) { msg.innerHTML = '<span class="oops">Add a correction or a tip first, so the student knows what to change.</span>'; return; }
   card.querySelectorAll("[data-act]").forEach((x) => x.disabled = true);
   msg.innerHTML = '<span class="muted">Saving…</span>';
-  const { data, error } = await db().from("writing_submissions").update({ feedback: tips, corrected_text: corrected, status }).eq("id", r.id).select("*").single();
+  const change = { feedback: tips, corrected_text: corrected, status };
+  if ("comments" in r) change.comments = CMT[r.id] && CMT[r.id].length ? CMT[r.id] : null;
+  const { data, error } = await db().from("writing_submissions").update(change).eq("id", r.id).select("*").single();
   card.querySelectorAll("[data-act]").forEach((x) => x.disabled = false);
   if (error) { msg.innerHTML = `<span class="oops">Couldn't save: ${esc(error.message)}</span>`; return; }
   Object.assign(r, data);

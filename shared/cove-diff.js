@@ -67,14 +67,59 @@
     return res;
   }
 
-  function diffHTML(original, corrected) {
-    if (corrected == null || corrected === original) return esc(original || "");
-    return diff(original, corrected).map(([t, x]) => {
-      if (t === "=") return esc(x);
+  // marks = [{ start, end, n }] in the corrected text: highlighted words with a numbered comment
+  function diffHTML(original, corrected, marks) {
+    const same = corrected == null || corrected === original;
+    const segs = same ? [["=", original || ""]] : diff(original, corrected);
+    marks = (marks || []).filter((m) => m && m.end > m.start);
+    let pos = 0; // position in the corrected text
+    const markAt = (i) => marks.find((m) => i >= m.start && i < m.end);
+    // Split a run of corrected text where comments start and end
+    const withMarks = (text, wrap) => {
+      let out = "", k = 0;
+      while (k < text.length) {
+        const m = markAt(pos + k);
+        let j = k + 1;
+        while (j < text.length && markAt(pos + j) === m) j++;
+        const piece = wrap(esc(text.slice(k, j)));
+        out += m ? `<mark class="tc-c" data-c="${m.n}">${piece}</mark>${pos + j === m.end ? `<sup class="tc-cn">${m.n}</sup>` : ""}` : piece;
+        k = j;
+      }
+      pos += text.length;
+      return out;
+    };
+    return segs.map(([t, x]) => {
       // Show new paragraphs as real line breaks, but mark them
-      const shown = esc(x).replace(/\n/g, "¶\n");
-      return t === "-" ? `<del class="tc-del">${shown}</del>` : `<ins class="tc-ins">${shown}</ins>`;
+      if (t === "-") return `<del class="tc-del">${esc(x).replace(/\n/g, "¶\n")}</del>`;
+      if (t === "+") return withMarks(x, (h) => `<ins class="tc-ins">${h.replace(/\n/g, "¶\n")}</ins>`);
+      return withMarks(x, (h) => h);
     }).join("");
+  }
+
+  /* ---------- Comments (like Word): { id, quote, at, text } ----------
+     quote = the words the comment is about; at = where they were when the comment was made.
+     If the text changes, the nearest copy of the quote is used; if it's gone, the comment stays in the list. */
+  function locate(text, c) {
+    if (!c || !c.quote) return null;
+    let best = null, i = text.indexOf(c.quote);
+    while (i !== -1) { if (best === null || Math.abs(i - c.at) < Math.abs(best - c.at)) best = i; i = text.indexOf(c.quote, i + 1); }
+    return best === null ? null : { start: best, end: best + c.quote.length };
+  }
+  function commentMarks(text, comments) {
+    return (comments || []).map((c, i) => { const r = locate(text || "", c); return r ? { ...r, n: i + 1 } : null; }).filter(Boolean);
+  }
+  function commentListHTML(comments, opts = {}) {
+    if (!comments || !comments.length) return "";
+    return `<ol class="tc-notes">${comments.map((c, i) => `<li data-c="${i + 1}"><span class="tc-cn">${i + 1}</span>
+      <span class="tc-q">“${esc(c.quote.length > 40 ? c.quote.slice(0, 38) + "…" : c.quote)}”</span>${esc(c.text)}
+      ${opts.editable ? `<button type="button" class="tc-x" data-del-comment="${esc(c.id)}" aria-label="Delete this comment">✕</button>` : ""}</li>`).join("")}</ol>`;
+  }
+  // Text with corrections + comment highlights, and the comments beside it (Word-style)
+  function markedHTML(original, corrected, comments, opts = {}) {
+    const shown = corrected == null ? original : corrected;
+    const body = diffHTML(original, corrected, commentMarks(shown, comments));
+    if (!comments || !comments.length) return `<div class="text ${opts.cls || ""}">${body}</div>`;
+    return `<div class="tc-side"><div class="text ${opts.cls || ""}">${body}</div><div class="tc-margin"><b>💬 Comments</b>${commentListHTML(comments, opts)}</div></div>`;
   }
   function diffCount(original, corrected) {
     if (corrected == null || corrected === original) return 0;
@@ -89,11 +134,24 @@
     css.id = "coveDiffStyle";
     css.textContent = ".tc-del{background:#FFE6D1;color:#9A5B1E;text-decoration:line-through;text-decoration-thickness:2px;border-radius:3px;padding:0 1px}" +
       ".tc-ins{background:#D9F5E5;color:#0F6A3F;text-decoration:none;border-bottom:2px solid #3DBE7E;border-radius:3px;padding:0 1px;margin-left:2px;font-weight:700}" +
+      ".tc-c{background:#FFF1A8;border-bottom:2px solid #F0C04A;border-radius:2px;padding:0 1px;color:inherit}" +
+      ".tc-cn{display:inline-block;min-width:15px;font-size:10px;line-height:15px;font-weight:900;text-align:center;background:#F0C04A;color:#4a3800;border-radius:999px;padding:0 3px;margin:0 1px;vertical-align:super}" +
+      ".tc-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,34%);gap:10px;align-items:start}" +
+      ".tc-margin{font-size:14px;color:var(--deep-sea,#075384)}" +
+      ".tc-notes{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}" +
+      ".tc-notes li{position:relative;padding:8px 26px 8px 10px;border-radius:10px;background:#FFF9D6;border:1px solid #F0D36A;box-shadow:0 2px 6px rgba(120,90,0,.08);color:#3d3200;font-weight:700;line-height:1.4}" +
+      ".tc-notes li .tc-cn{vertical-align:baseline;margin:0 6px 0 0}" +
+      ".tc-q{display:block;font-weight:600;font-style:italic;color:#7a6a2a;font-size:12px;margin-bottom:2px}" +
+      ".tc-x{position:absolute;top:4px;right:4px;border:0;background:none;color:#9a7a20;font-weight:900;cursor:pointer;font-size:14px}" +
+      "@media(max-width:700px){.tc-side{grid-template-columns:1fr}}" +
       ".tc-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:800;color:var(--muted,#5b7380);margin:6px 0}";
     (document.head || document.documentElement).appendChild(css);
   }
   Cove.diff = diff;
   Cove.diffHTML = diffHTML;
   Cove.diffCount = diffCount;
+  Cove.commentMarks = commentMarks;
+  Cove.commentListHTML = commentListHTML;
+  Cove.markedHTML = markedHTML;
   Cove.diffKeyHTML = '<div class="tc-key"><span><del class="tc-del">crossed out</del> = take this out</span><span><ins class="tc-ins">green</ins> = put this in</span></div>';
 })(typeof window !== "undefined" ? window : globalThis);
