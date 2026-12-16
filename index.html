@@ -352,7 +352,7 @@
       <a class="login-button passport-button" href="passport.html">Passport <span id="stampCount"></span></a>
       <a class="login-button" id="teacherLink" href="teacher.html" hidden>🧑‍🏫 Teacher</a>
       <a class="login-button" href="leaderboard.html">Leaderboard</a>
-      <button class="login-button profile-button" id="loginButton" type="button"><span class="header-avatar" id="headerAvatar" hidden></span><span id="loginName">Log in</span></button>
+      <button class="login-button profile-button" id="loginButton" type="button"><span class="header-avatar" id="headerAvatar" hidden></span><span id="loginName">Log in</span><span class="cove-caret" id="loginCaret" aria-hidden="true" hidden> ▾</span></button>
       <button class="login-button" id="logoutButton" type="button" hidden>Log out</button>
     </div>
   </header>
@@ -527,7 +527,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js"></script>
-  <script src="shared/cove-auth.js"></script>
+  <script src="shared/cove-auth.js?v=20261216b"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -576,13 +576,17 @@
         name.textContent = profile.nickname || "My profile";
         headerAvatar.hidden = false;
         headerAvatar.innerHTML = studentAvatarHTML(profile.avatar);
-        loginButton.title = "My profile";
+        loginButton.title = "My profile and my work";
+        loginButton.setAttribute("aria-haspopup", "menu");
+        document.getElementById("loginCaret").hidden = false;
         logoutButton.hidden = false;
       } else {
         name.textContent = "Log in";
         headerAvatar.hidden = true;
         headerAvatar.innerHTML = "";
         loginButton.title = "";
+        loginButton.removeAttribute("aria-haspopup");
+        document.getElementById("loginCaret").hidden = true;
         logoutButton.hidden = true;
       }
     }
@@ -596,7 +600,7 @@
       setTimeout(() => document.getElementById("loginEmail").focus(), 50);
     }
     loginButton.onclick = () => {
-      if (isLoggedIn()) window.location.href = "profile.html";
+      if (isLoggedIn()) Cove.Auth.openAccountMenu(loginButton);
       else openLogin(null);
     };
     const startParams = new URLSearchParams(location.search);

@@ -164,6 +164,56 @@
     if (!foot || foot.querySelector('a[href$="privacy.html"]') || /\/privacy\.html$/.test(location.pathname)) return;
     foot.insertAdjacentHTML("beforeend", ' · <a href="' + ROOT + 'privacy.html" style="color:inherit">Privacy</a>');
   }
+  // The avatar button opens a small menu: My profile + My work (teachers: My profile + Teacher page)
+  function closeAccountMenu() {
+    const m = document.getElementById("coveMenu");
+    if (!m) return;
+    m.remove();
+    document.querySelectorAll('[aria-haspopup="menu"][aria-expanded="true"]').forEach((b) => b.setAttribute("aria-expanded", "false"));
+  }
+  function openAccountMenu(anchor) {
+    if (document.getElementById("coveMenu")) { closeAccountMenu(); return; }
+    if (!document.getElementById("coveMenuStyle")) {
+      const css = document.createElement("style");
+      css.id = "coveMenuStyle";
+      css.textContent = ".cove-menu{position:fixed;z-index:9999;min-width:190px;padding:6px;border-radius:16px;background:#fff;border:2px solid var(--cove-foam,#A8E3F2);box-shadow:0 12px 30px rgba(7,83,132,.22);font-family:inherit}" +
+        ".cove-menu a{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:11px;color:var(--deep-sea,#075384);font-weight:900;font-size:15px;text-decoration:none;white-space:nowrap}" +
+        ".cove-menu a:hover,.cove-menu a:focus-visible{background:#EAF8FC;outline:none}.cove-menu a[aria-current=page]{background:#F4FBFD;color:#5b7c91}" +
+        ".cove-caret{font-size:11px;margin-left:-2px;opacity:.7}";
+      document.head.appendChild(css);
+    }
+    const items = [["👤", "My profile", "profile.html"]];
+    if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
+    else items.push(["📬", "My work", "my-writing.html"]);
+    const here = location.pathname.replace(/^.*\//, "") || "index.html";
+    const m = document.createElement("div");
+    m.className = "cove-menu"; m.id = "coveMenu"; m.setAttribute("role", "menu");
+    m.innerHTML = items.map(([icon, text, href]) => '<a role="menuitem" href="' + ROOT + href + '"' + (here === href ? ' aria-current="page"' : "") + '><span aria-hidden="true">' + icon + "</span>" + text + "</a>").join("");
+    document.body.appendChild(m);
+    const r = anchor.getBoundingClientRect(), w = document.documentElement.clientWidth;
+    m.style.top = Math.round(r.bottom + 6) + "px";
+    m.style.left = Math.round(Math.max(8, Math.min(r.left, w - m.offsetWidth - 8))) + "px";
+    anchor.setAttribute("aria-expanded", "true");
+    m.querySelector("a").focus({ preventScroll: true });
+    setTimeout(() => {
+      const away = (e) => { if (!m.contains(e.target) && !anchor.contains(e.target)) done(); };
+      const key = (e) => {
+        if (e.key === "Escape") { done(); anchor.focus(); }
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          const links = [...m.querySelectorAll("a")], i = links.indexOf(document.activeElement);
+          links[(i + (e.key === "ArrowDown" ? 1 : links.length - 1)) % links.length].focus(); e.preventDefault();
+        }
+      };
+      function done() {
+        document.removeEventListener("click", away, true); document.removeEventListener("keydown", key, true);
+        window.removeEventListener("resize", done); window.removeEventListener("scroll", done, true);
+        closeAccountMenu();
+      }
+      document.addEventListener("click", away, true); document.addEventListener("keydown", key, true);
+      window.addEventListener("resize", done); window.addEventListener("scroll", done, true);
+    }, 0);
+  }
+
   function mountHeader() {
     const actions = document.querySelector(".cove-header .cove-actions");
     if (!actions || document.getElementById("loginButton") || document.getElementById("coveAccount")) return;
@@ -205,9 +255,11 @@
         await avatarReady();
         const teacherHTML = state.isTeacher && !/\/teacher\.html$/.test(location.pathname) ? '<a class="btn ghost pass-link" href="' + ROOT + 'teacher.html" title="Teacher page">🧑‍🏫<span class="pass-word"> Teacher</span></a>' : "";
         box.innerHTML = teacherHTML + passportHTML +
-          '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
-          '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span></a>' +
+          '<button class="btn ghost me" type="button" title="My profile and my work" aria-haspopup="menu" aria-expanded="false">' +
+          '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span><span class="cove-caret" aria-hidden="true">▾</span></button>' +
           (onProfilePage ? "" : '<button class="btn ghost" type="button" data-logout><span class="out-word">Log out</span><span aria-hidden="true" class="out-icon"> ⎋</span></button>');
+        const me = box.querySelector(".me");
+        me.onclick = (e) => { e.stopPropagation(); openAccountMenu(me); };
         const out = box.querySelector("[data-logout]");
         if (out) out.onclick = async () => { out.disabled = true; await signOut(); };
       } else if (state.ready && !onProfilePage) {
@@ -506,6 +558,7 @@
     refresh,
     signIn,
     signOut,
+    openAccountMenu,
     saveProfile,
     setTeachLevels,
     saveStamp,
