@@ -25,6 +25,7 @@
   .tiles.built { background: #fff; border-style: solid; }
   .tile { padding: 8px 14px; border: 2px solid var(--cove-foam); border-radius: 10px; background: #fff; color: var(--deep-sea); font-weight: 800; }
   .tiles.built .tile { border-color: var(--cove-blue); }
+  .end-mark { align-self: center; font-size: 26px; font-weight: 900; color: var(--deep-sea); padding: 0 6px; }
   .result-score { font-size: 44px; font-weight: 900; color: var(--deep-sea); margin: 6px 0; }
 </style>
 </head>
@@ -176,9 +177,11 @@ function showQuestion() {
     $('qText').innerHTML = `There is one mistake. Write the sentence correctly:<br><span style="color:#9A5A1A">${esc(q.q)}</span>`;
     area.innerHTML = `<input class="text-input" id="answer" autocomplete="off" spellcheck="false" value="${esc(q.q)}">`;
   } else if (q.type === 'order') {
-    $('qText').innerHTML = q.q ? bold(q.q) : 'Tap the words to make a sentence:';
     const words = Cove.shuffle(q.words.map((w, i) => ({ w, i })));
-    area.innerHTML = `<div class="tiles built" id="builtRow"></div><div class="tiles" id="pool" style="margin-top:10px">${words.map((x) => `<button class="tile" type="button" data-i="${x.i}">${esc(x.w)}</button>`).join('')}</div>`;
+    // The end mark (? . !) is shown for the student, so questions always end with a question mark.
+    const end = ([q.answer].concat(q.accept || []).map((a) => a.trim().slice(-1)).find((c) => '.?!'.includes(c))) || '.';
+    $('qText').innerHTML = q.q ? bold(q.q) : `Tap the words to make a ${end === '?' ? 'question' : 'sentence'}:`;
+    area.innerHTML = `<div class="tiles built" id="builtRow"><span class="end-mark" aria-label="end of sentence">${end}</span></div><div class="tiles" id="pool" style="margin-top:10px">${words.map((x) => `<button class="tile" type="button" data-i="${x.i}">${esc(x.w)}</button>`).join('')}</div>`;
     area.querySelectorAll('#pool .tile').forEach((t) => t.onclick = () => moveTile(t));
   }
   const input = $('answer');
@@ -187,8 +190,9 @@ function showQuestion() {
 }
 function moveTile(t) {
   if (answered) return;
-  const target = t.parentElement.id === 'pool' ? $('builtRow') : $('pool');
-  target.appendChild(t); Cove.sound.play('tap');
+  if (t.parentElement.id === 'pool') $('builtRow').insertBefore(t, $('builtRow').querySelector('.end-mark'));
+  else $('pool').appendChild(t);
+  Cove.sound.play('tap');
 }
 
 function check() {
@@ -201,7 +205,7 @@ function check() {
   if (!given.trim()) { $('feedback').innerHTML = `<div class="feedback try">Have a go first! 😊</div>`; return; }
   const ok = accepted.some((a) => norm(a) === norm(given));
   if ($('answer')) $('answer').disabled = true;
-  mark(ok, $('checkBtn'), accepted[0]);
+  mark(ok, $('checkBtn'), q.type === 'order' ? (accepted.find((a) => /[.?!]$/.test(a.trim())) || accepted[0]) : accepted[0]);
 }
 
 function mark(ok, el, correctAnswer) {

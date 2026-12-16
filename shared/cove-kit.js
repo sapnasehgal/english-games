@@ -268,4 +268,31 @@
     max: maxLevel,
     set(v) { localStorage.setItem("cove-level", v); },
   };
+
+  // Students' own writing: switch off spelling/grammar helpers (Grammarly, LanguageTool, the browser's
+  // own spellcheck and autocorrect) in every text box, so the work and the mistakes are really theirs.
+  if (global.document) {
+    const noHelpers = (el) => {
+      if (el.dataset.coveNoHelpers) return;
+      el.dataset.coveNoHelpers = "1";
+      el.setAttribute("spellcheck", "false");
+      el.setAttribute("autocorrect", "off");
+      el.setAttribute("data-gramm", "false");
+      el.setAttribute("data-gramm_editor", "false");
+      el.setAttribute("data-enable-grammarly", "false");
+      el.setAttribute("data-lt-active", "false");
+    };
+    const SEL = 'textarea, input:not([type]), input[type="text"], input[type="search"], [contenteditable=""], [contenteditable="true"]';
+    const scan = (root) => {
+      if (root.matches && root.matches(SEL)) noHelpers(root);
+      if (root.querySelectorAll) root.querySelectorAll(SEL).forEach(noHelpers);
+    };
+    const start = () => {
+      scan(document);
+      new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => n.nodeType === 1 && scan(n)))).observe(document.documentElement, { childList: true, subtree: true });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+    // Some helpers attach when a box is focused: make sure the box is marked first.
+    document.addEventListener("focusin", (e) => { if (e.target.matches && e.target.matches(SEL)) noHelpers(e.target); }, true);
+  }
 })(typeof window !== "undefined" ? window : globalThis);

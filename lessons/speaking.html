@@ -211,12 +211,12 @@ function renderListen() {
   bindNav();
   let playing = false;
   const setPlay = (on) => { playing = on; $('play').textContent = on ? '■ Stop' : `▶ Listen to ${m.speaker}`; };
-  if (!Cove.speech.supported) { $('play').disabled = true; $('play').textContent = 'No voice on this device: read the words'; $('modelParts').classList.remove('hidden-words'); }
+  if (!Cove.speech.supported && !m.audio) { $('play').disabled = true; $('play').textContent = 'No voice on this device: read the words'; $('modelParts').classList.remove('hidden-words'); }
   $('play').onclick = () => {
     if (playing) { Cove.speech.stop(); setPlay(false); return; }
     setPlay(true);
     const text = m.parts.map((p) => p.text.replace(/\*/g, '')).join(' ');
-    Cove.speech.speak(text, { lang: m.accent || 'en-GB', gender: m.gender, rate: { A2: 0.85, B1: 0.92, B2: 0.98, C1: 1 }[level] || 0.95, onEnd: () => setPlay(false) });
+    Cove.speech.speak(text, { lang: m.accent || 'en-GB', gender: m.gender, rate: { A2: 0.85, B1: 0.92, B2: 0.98, C1: 1 }[level] || 0.95, audio: Cove.speech.audioUrl(placeId, m.audio), onEnd: () => setPlay(false) });
   };
   $('reveal').onclick = () => { const h = $('modelParts').classList.toggle('hidden-words'); $('reveal').textContent = h ? '👀 Show the words' : '🙈 Hide the words'; };
   $('nextStep').onclick = () => { Cove.sound.play('tap'); go(2); };

@@ -182,10 +182,10 @@ function renderThink() {
 
 /* 3 · Plan */
 function renderPlan() {
-  const notes = data.think.map((q, i) => work.think[i] ? `<div>• ${esc(work.think[i])}</div>` : '').join('');
+  const notes = data.think.map((q, i) => work.think[i] ? `<div style="margin-top:4px"><span style="font-size:13px">${bold(q)}</span><br>• <b style="color:var(--deep-sea)">${esc(work.think[i])}</b></div>` : '').join('');
   $('stepCard').innerHTML = `<p class="part-label">Step 3 · Plan</p><h2>Plan each paragraph</h2>
     <p class="muted">Decide what goes in each part before you write. Use your ideas from Step 2.</p>
-    <div class="notes-box"><b>Your ideas:</b>${notes}</div>
+    <div class="notes-box"><b>💡 Your ideas from Step 2 (Think):</b> here is what you wrote on the last page.${notes}</div>
     ${data.plan.map((p, i) => `<div class="field"><label for="plan${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(p.label)}</span></label><small>${bold(p.hint)}</small><textarea id="plan${i}" rows="2">${esc(work.plan[i] || '')}</textarea></div>`).join('')}
     ${nav(true, 'Next: write →')}`;
   bindNav();

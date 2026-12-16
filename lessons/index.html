@@ -320,6 +320,7 @@ async function renderListening() {
   $('listenHint').textContent = 'Answer every question first.';
   renderQuestions($('listenQs'), L.questions, 1);
 
+  if (L.audio) { $('voiceNote').textContent = ''; return; } // a real recording: no device voice needed
   if (!Cove.speech.supported) {
     $('voiceNote').textContent = "This browser can't read aloud. Read the text instead, or ask your teacher.";
     $('playBtn').disabled = true;
@@ -346,7 +347,8 @@ $('playBtn').addEventListener('click', () => {
   setPlaying('listen');
   plays++;
   $('plays').textContent = plays === 1 ? 'Played once. Listen again if you need to.' : `Played ${plays} times.`;
-  Cove.speech.speak(lesson.listening.script, { lang: lesson.listening.accent, gender: lesson.listening.gender, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+  const L = lesson.listening;
+  Cove.speech.speak(L.script, { lang: L.accent, gender: L.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, L.audio), speed, onEnd: () => setPlaying(null) });
 });
 $('speed').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
   $('speed').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
@@ -408,10 +410,10 @@ document.addEventListener('click', (e) => { if (!e.target.closest('#glossPop')) 
 
 $('readAloud').addEventListener('click', () => {
   if (playing === 'read') { Cove.speech.stop(); setPlaying(null); return; }
-  if (!Cove.speech.supported) return;
-  setPlaying('read');
   const R = lesson.reading;
-  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, onEnd: () => setPlaying(null) });
+  if (!Cove.speech.supported && !R.audio) return;
+  setPlaying('read');
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
 });
 
 $('checkRead').addEventListener('click', () => {

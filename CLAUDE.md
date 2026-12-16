@@ -51,6 +51,11 @@ A series of browser-based ESL games for Dr. Sapna's students, hosted free on Git
 - Dec 14: profile.html has a "Which level should I choose?" guide under Level: CEFR can-do lines + native speakers by grade (Grades 3-4 A2, 5-6 B1, 7-9 B2, 10+ C1; writing hard = one level lower). Rough guide only: CEFR is for second-language learners
 - Dec 14: logged-in students see level buttons only up to their profile level on EVERY page (map, games, online rooms, lessons): cove-auth.js limitLevels() injects a style hiding [data-level]/[data-olevel]/[data-orlevel] above it; Cove.level.get() also caps the saved level. Leaderboard keeps all levels (container has data-all-levels). Logged out = all levels
 
+- Dec 16: RECORDINGS can replace browser voices in any lesson (built + tested, shared/cove-speech.js speak({audio, speed})): add "audio": "audio/<file>.mp3" to listening / reading (lessons/content/<place>/<level>.json) or model (speaking-<level>.json); path is relative to lessons/content/<place>/. Speed buttons change playback speed; missing file = browser voice reads instead. No transcript highlighting (none existed).
+  LATER (Dr. Sapna, Dec 16): try ElevenLabs for realistic accented voices, pilot = Jiwoo A2 Seoul (voice: young Korean woman, fluent bilingual English, light accent, friendly). Wait until her A2 Seoul edits are done, then give her the final script + voice description. Check the plan's licence allows commercial use (free plan doesn't). Then other speakers (Singapore, Malta, Jamaica…) and Sound Stage singing.
+
+- Dec 16 (Dr. Sapna): word-order questions always show the end mark (? . !) after the tiles (taken from the punctuated version in accept[], so ALWAYS include one, e.g. "Do we have to book a ticket?"); questions say "Tap the words to make a question". Writing Plan step shows "Your ideas from Step 2 (Think)" with each question + the student's answer. Grammarly/LanguageTool/spellcheck/autocorrect are switched off in every text box on every page (cove-kit.js), so students' writing and mistakes are their own.
+
 ## Points & leaderboards
 - One leaderboard per level (A2, B1, B2), with tabs: This Week / All Time
 - Same points scale in every game, so the leaderboards are fair:

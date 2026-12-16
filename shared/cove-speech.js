@@ -3,11 +3,14 @@
  *
  *   Cove.speech.supported              -> false on browsers without speech
  *   Cove.speech.voiceFor("en-GB", "female") -> Promise<{ voice, exact, genderOk }>
- *   Cove.speech.speak(text, { lang, gender, rate, onEnd })   gender: "female" | "male" (optional)
+ *   Cove.speech.speak(text, { lang, gender, rate, onEnd, audio, speed })   gender: "female" | "male" (optional)
+ *     audio = URL of a recording (mp3). If given, the recording plays instead of the browser voice
+ *     (speed = playback speed, 1 = normal). If the file can't be played, the browser voice reads instead.
  *   Cove.speech.stop()
  *
  * Long texts are read sentence by sentence (some browsers cut off long speech).
- * Later, a recorded audio file can replace the voice for any lesson.
+ * Recordings: add "audio": "audio/<file>.mp3" to a lesson's listening / reading / speaking model JSON
+ * (path relative to lessons/content/<place>/). See Cove.speech.audioUrl.
  */
 (function (global) {
   "use strict";
@@ -58,14 +61,32 @@
   const sentences = (text) => (text.match(/[^.!?]+[.!?]+["”']?\s*|[^.!?]+$/g) || [text]).map((s) => s.trim()).filter(Boolean);
 
   let session = 0;
+  let player = null; // the <audio> playing a recording, if any
   const speech = {
     supported: !!(synth && global.SpeechSynthesisUtterance),
     accentName: (lang) => ACCENTS[lang] || "English",
     voiceFor,
-    async speak(text, { lang = "en-GB", gender, rate = 1, onEnd } = {}) {
-      if (!this.supported) return;
+    // Path of a lesson recording, from the page in lessons/: "audio/a2.mp3" -> "content/<place>/audio/a2.mp3"
+    audioUrl(place, file) { return !file ? null : /^(https?:)?\/\//.test(file) ? file : `content/${place}/${file}`; },
+    async speak(text, { lang = "en-GB", gender, rate = 1, onEnd, audio, speed = 1 } = {}) {
       this.stop();
       const id = ++session;
+      if (audio) {
+        const a = (player = new Audio(audio));
+        a.playbackRate = speed;
+        let fellBack = false;
+        const fallBack = () => { // file missing or blocked: use the browser voice instead
+          if (fellBack || id !== session) return;
+          fellBack = true; player = null;
+          console.warn("Cove.speech: could not play", audio, "- using the browser voice");
+          this.speak(text, { lang, gender, rate, onEnd });
+        };
+        a.onended = () => { if (id === session) { player = null; onEnd && onEnd(); } };
+        a.onerror = fallBack;
+        a.play().catch((e) => { if (e && e.name !== "AbortError") fallBack(); });
+        return;
+      }
+      if (!this.supported) return;
       const { voice } = await voiceFor(lang, gender);
       const parts = sentences(text);
       let i = 0;
@@ -84,6 +105,7 @@
     },
     stop() {
       session++;
+      if (player) { player.pause(); player.onended = player.onerror = null; player = null; }
       if (synth) synth.cancel();
     },
   };
