@@ -759,8 +759,8 @@
     const ny = W.project(...W.places.find((p) => p.id === "sadie").stops.nyc.pin);
     routes.push(`<path class="route" d="${curve(ny, lon, 46)}" stroke="#075384" stroke-opacity=".55"/>`);
 
-    addPin([-0.1, 51.5], "London", 22, -10, "lessons/index.html?place=london", sadieCity === "london"); // Sadie's badge already says Free when she's in London
-    addPin([-74, 40.7], "New York", -34, 18, "lessons/index.html?place=newyork", sadieCity === "nyc"); // Sadie's badge already says Free when she's in NYC
+    addPin([-0.1, 51.5], "London", 22, -10, "lessons/index.html?place=london");   // the Free tag always shows on London + New York, wherever Sadie is today
+    addPin([-74, 40.7], "New York", -34, 18, "lessons/index.html?place=newyork");
     addPin([127, 37.5], "Seoul", 0, 18, "lessons/index.html?place=seoul");
     addPin([103.8, 1.35], "Singapore", -8, 20, "lessons/index.html?place=singapore");
     addPin([14.5, 35.9], "Malta", 8, 16, "lessons/index.html?place=malta");
