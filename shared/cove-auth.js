@@ -102,6 +102,8 @@
       const result = await withTimeout(supabase.from("profiles").select("*").eq("id", user.id).maybeSingle(), 10000);
       if (!result.error) { state.profile = result.data || null; writeCache(state.profile); }
     } catch (error) { /* keep the cached profile */ }
+    // Teachers (table "teachers", update 6) get a Teacher button in the top bar
+    try { const r = await withTimeout(supabase.rpc("is_teacher"), 8000); state.isTeacher = !r.error && r.data === true; } catch (error) { /* keep what we had */ }
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
     try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
     announce();
@@ -124,6 +126,7 @@
   async function signOut() {
     state.user = null;
     state.profile = null;
+    state.isTeacher = false;
     writeCache(null);
     localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
     localStorage.removeItem("cove-activities");
@@ -194,7 +197,8 @@
       if (state.user || (!state.ready && readCache())) {
         const shown = profile || readCache() || {};
         await avatarReady();
-        box.innerHTML = passportHTML +
+        const teacherHTML = state.isTeacher && !/\/teacher\.html$/.test(location.pathname) ? '<a class="btn ghost pass-link" href="' + ROOT + 'teacher.html" title="Teacher page">🧑‍🏫<span class="pass-word"> Teacher</span></a>' : "";
+        box.innerHTML = teacherHTML + passportHTML +
           '<a class="btn ghost me" href="' + ROOT + 'profile.html" title="My profile" aria-label="Open my profile">' +
           '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span></a>' +
           (onProfilePage ? "" : '<button class="btn ghost" type="button" data-logout><span class="out-word">Log out</span><span aria-hidden="true" class="out-icon"> ⎋</span></button>');
