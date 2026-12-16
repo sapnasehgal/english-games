@@ -238,6 +238,56 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/modality-forms"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "translated",
+    {
+     "who": "Kim, Y.",
+     "year": "1936",
+     "title": "동백꽃 [Camellias]. Original Korean text (public domain), translated for The Teaching Cove",
+     "url": "https://ko.wikisource.org/wiki/%EB%8F%99%EB%B0%B1%EA%BD%83"
+    },
+    {
+     "who": "Ministry of Culture, Sports and Tourism (Korea)",
+     "title": "당신은 노란 동백꽃을 아시나요? [Do you know the yellow camellia?] (student reporter article)",
+     "url": "https://www.mcst.go.kr/kor/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5043"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Will",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/will"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Should",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: May as well, might as well",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/may-as-well-might-as-well"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Be bound to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/be-bound-to"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Kim, Y.",
+     "year": "1936",
+     "title": "동백꽃 [Camellias]. Original Korean text (public domain)",
+     "url": "https://ko.wikisource.org/wiki/%EB%8F%99%EB%B0%B1%EA%BD%83"
+    }
+   ],
+   "speaking": [
+    "original"
+   ]
   }
  }
 }

@@ -1,0 +1,122 @@
+{
+ "title": "The Vanishing Drone",
+ "intro": "Maya, a young filmmaker, flew her drone around the lighthouse to film the perfect sunrise for a film festival. Overnight, the drone and its memory card vanished from the lighthouse store room, two days before the deadline. Inspector Otto has three suspects and one very upset director.",
+ "suspects": [
+  {
+   "id": "jade",
+   "name": "Jade",
+   "role": "a rival vlogger",
+   "icon": "📱"
+  },
+  {
+   "id": "ollie",
+   "name": "Ollie",
+   "role": "the café owner",
+   "icon": "☕"
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "role": "Maya's assistant, a film student",
+   "icon": "🎬"
+  }
+ ],
+ "clues": [
+  {
+   "spot": "shelf",
+   "label": "The empty drone case",
+   "sentence": "It wasn't until 10 p.m. ___ anyone noticed the case was empty.",
+   "options": [
+    "that",
+    "when",
+    "which"
+   ],
+   "found": "It wasn't until 10 p.m. that anyone noticed the case was empty."
+  },
+  {
+   "spot": "desk",
+   "label": "Maya's laptop",
+   "sentence": "Someone ___ have been copying the footage; the file was opened at 11:42 p.m.",
+   "options": [
+    "must",
+    "can't",
+    "needn't"
+   ],
+   "found": "Someone must have been copying the footage; the file was opened at 11:42 p.m. from a film school account."
+  },
+  {
+   "spot": "window",
+   "label": "Footprints by the back window",
+   "sentence": "So deep ___ the footprints that whoever made them must have been carrying something heavy.",
+   "options": [
+    "were",
+    "they were",
+    "did"
+   ],
+   "found": "So deep were the footprints that whoever made them must have been carrying something heavy."
+  },
+  {
+   "spot": "stairs",
+   "label": "A lanyard on the stairs",
+   "sentence": "Were it not for this lanyard, we ___ no idea who had been up here.",
+   "options": [
+    "would have",
+    "will have",
+    "had"
+   ],
+   "found": "Were it not for this lanyard, we would have no idea who had been up here: it's a film school pass."
+  },
+  {
+   "spot": "door",
+   "label": "The sign-in sheet",
+   "sentence": "The rules require that every visitor ___ in and out.",
+   "options": [
+    "sign",
+    "signs",
+    "will sign"
+   ],
+   "found": "The rules require that every visitor sign in and out, but 'P.S.' signed in at 9 p.m. and never signed out."
+  }
+ ],
+ "interviews": [
+  {
+   "suspect": "jade",
+   "statements": [
+    "Had I wanted to ruin her film, I'd have done it in public, believe me.",
+    "What I did was film the sunset and go straight home.",
+    "I'd rather she doesn't accuse me without any evidence."
+   ],
+   "wrong": 2,
+   "fix": "I'd rather she didn't accuse me without any evidence."
+  },
+  {
+   "suspect": "ollie",
+   "statements": [
+    "Not once did I go up to the lighthouse last night.",
+    "If I would have seen anyone, I'd have told you.",
+    "It's high time somebody put cameras up here."
+   ],
+   "wrong": 1,
+   "fix": "If I had seen anyone, I'd have told you."
+  },
+  {
+   "suspect": "priya",
+   "statements": [
+    "Little did I know the drone would go missing.",
+    "I was supposed to be packing the equipment at nine.",
+    "Hardly I had left when the battery alarm went off."
+   ],
+   "wrong": 2,
+   "fix": "Hardly had I left when the battery alarm went off."
+  }
+ ],
+ "timeline": [
+  "Priya signed in at the lighthouse at 9 p.m. to pack up the equipment.",
+  "Her film school lanyard fell off as she hurried down the stairs.",
+  "She carried the heavy drone case out of the back window, leaving deep footprints.",
+  "At 11:42 p.m. she opened the footage to edit it under her own name."
+ ],
+ "culprit": "priya",
+ "solution": "Priya said she had already left, but 'P.S.' (Priya Sharma) signed in at 9 p.m. and never signed out. Her film school lanyard was on the stairs, the deep footprints came from the heavy drone case, and the footage was opened from a film school account at 11:42 p.m. She wanted to enter the film under her own name. Had she asked Maya, she might have got a credit as co-director!",
+ "hint": "Whose name has no time out on the sign-in sheet, and who studies at a film school?"
+}

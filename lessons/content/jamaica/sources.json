@@ -203,6 +203,61 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositional-phrases"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "McKay, C.",
+     "year": "1912",
+     "title": "Knutsford Park Races, in Songs of Jamaica. Kingston: Aston W. Gardner. Public domain text via Toronto Metropolitan University Pressbooks",
+     "url": "https://pressbooks.library.torontomu.ca/claudemckay/chapter/knutsford-park-races/"
+    },
+    {
+     "who": "Jamaica Observer",
+     "year": "2024",
+     "title": "65-year review: Part One (history of Jamaican horse racing)",
+     "url": "https://jamaicaobserver.com/2024/08/23/65-year-review-part-one"
+    },
+    {
+     "who": "International Olympic Committee (Olympics.com)",
+     "title": "Jamaican bobsleigh team 1988 and the movie Cool Runnings: all you need to know",
+     "url": "https://olympics.com/en/news/jamaican-bobsleigh-team-1988-winter-olympics"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "against the odds",
+     "url": "https://dictionary.cambridge.org/dictionary/english/against-the-odds"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "in the wake of",
+     "url": "https://dictionary.cambridge.org/dictionary/english/in-the-wake-of"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "at odds",
+     "url": "https://dictionary.cambridge.org/dictionary/english/at-odds"
+    }
+   ],
+   "writing": [
+    "original"
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "International Olympic Committee (Olympics.com)",
+     "title": "Jamaican bobsleigh team 1988 and the movie Cool Runnings: all you need to know",
+     "url": "https://olympics.com/en/news/jamaican-bobsleigh-team-1988-winter-olympics"
+    }
+   ]
   }
  }
 }

@@ -257,7 +257,7 @@
 
   // Logged-in students only play up to their profile level (Dr. Sapna's rule).
   // The profile level comes from the small copy cove-auth.js keeps on the device.
-  const ALL_LEVELS = ["A2", "B1", "B2", "C1"];
+  const ALL_LEVELS = ["A2", "B1", "B2", "C1", "C2"];
   const maxLevel = () => { try { const c = JSON.parse(localStorage.getItem("cove-profile-cache")) || {}; return c.teacher ? null : c.level || null; } catch (e) { return null; } };
   Cove.level = {
     get() {

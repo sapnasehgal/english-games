@@ -1,0 +1,146 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "title": "Rats, Tigers and Hawkers",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Mei, a Singaporean food writer, on a travel podcast",
+  "script": "The first thing I tell visitors is this: if you walk into a hawker centre at lunchtime and see a packet of tissues lying on an empty table, do not, under any circumstances, sit there. That table has been choped. To chope, from the old English word 'chop', meaning a stamp or a mark, is to reserve a seat, and in Singapore the universally recognised tool for doing so is a little packet of tissues. It sounds absurd, and visitors are often torn between finding it charming and finding it outrageous. Can you really claim a public table with a piece of paper? Well, technically, no. But almost everyone respects it, and that's rather the point. Hawker centres work because of a whole set of unwritten rules that people follow without being told. In 2020, hawker culture became Singapore's first entry on UNESCO's list of intangible cultural heritage, and what struck me about that decision was that it didn't single out a dish. It recognised the whole practice: the hawkers who spend decades perfecting one recipe, and the people of every background who sit down together to eat it, at the same plastic tables, for very little money. The challenge now is the future. Many hawkers are getting older, the hours are brutal, and not every son or daughter wants to spend their life at a wok. So, if you visit, eat widely, queue patiently, take your tray back afterwards, and respect the tissues. You may well be helping to keep something remarkable alive.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is Mei's main point about choping a seat with tissues?",
+    "options": [
+     "It works because people agree to respect it, not because it is a rule.",
+     "It is a law that visitors must obey.",
+     "It is a new custom that most people dislike."
+    ],
+    "explain": "\"Technically, no… But almost everyone respects it, and that's rather the point.\""
+   },
+   {
+    "type": "tfng",
+    "q": "According to Mei, UNESCO's recognition focused on one famous dish.",
+    "answer": "false",
+    "explain": "\"It didn't single out a dish. It recognised the whole practice.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What threat to hawker culture does Mei mention?",
+    "options": [
+     "Fewer young people want to take over from older hawkers.",
+     "Too many tourists are choping seats.",
+     "Food prices are rising too quickly."
+    ],
+    "explain": "\"Many hawkers are getting older… not every son or daughter wants to spend their life at a wok.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Mei has her own stall in a hawker centre.",
+    "answer": "ng",
+    "explain": "She is a food writer; she never says whether she runs a stall."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Rats the Size of Cats: Wild Tales from Early Singapore",
+  "paragraphs": [
+   "Today, Singapore is famous for being spotless, efficient and very, very orderly. It is worth remembering, then, that in its first years as a British trading post, after 1819, it was a place where nature was very much winning. Much of our evidence comes from Munshi Abdullah, a teacher and scribe who worked for Stamford Raffles and wrote a lively memoir, the Hikayat Abdullah, published in Malay in 1849. In 1874, the surveyor John Turnbull Thomson retold parts of it in English, including this unforgettable night:",
+   "> for of the rats he says, they abounded in incredible numbers, all over the island, and were nearly the size of cats, on whom they seem to have turned the tables, for in his house, in which he kept a cat, he was awoke[1] by a great squalling, the cause of which soon appeared, after a torch had been lit, in six or seven rats surrounding [the cat], some holding her by the ears, some by the legs, and some by the chops, so that she could not move nor do anything else but scream. And when the cat saw him it increased its screaming, and was only relieved by a number of neighbours collecting with sticks to beat the monsters off.",
+   "The rats were not the only problem. According to Abdullah, they were so numerous that William Farquhar, the first British Resident of Singapore, offered a reward for every dead rat brought to him, and thousands were delivered. When centipedes turned out to be a menace too, he tried exactly the same approach. Economists today would recognise the method immediately: if you want people to do something, pay them for it. They would also point out its risks. A reward for dead rats can easily become a reward for breeding rats, an outcome sometimes called the cobra effect, after a story (possibly a legend) about a bounty on cobras that ended with people farming snakes. Abdullah reports that Farquhar's campaign succeeded, so perhaps the people of early Singapore were simply too busy to cheat.",
+   "Then there were the tigers. For much of the nineteenth century, tigers swam across from the mainland and were a genuine danger to people working in the plantations. By the twentieth century they had become rare, which is partly why one particular night in 1902 became a legend. A tiger that had escaped from a travelling circus was discovered hiding under the billiard room of the Raffles Hotel, a building raised on stilts. It was shot by the head of a nearby school. Over the years, the story has grown in the telling: in many versions the tiger is hiding under the billiard table itself, which makes a better story, if a less accurate one.",
+   "None of this is to say that early Singapore was a jungle with a few houses in it. But these stories are a useful antidote to the image of a city that was always tidy and under control. The orderliness that visitors admire today was not inevitable. It was built, often in a hurry, by people who had to deal with rats, centipedes and the occasional tiger first."
+  ],
+  "footnotes": [
+   "Thomson wrote \"he was awoke\"; in standard modern English we would say \"he was woken\" or \"he was awoken\". We have kept his words exactly.",
+   "Words in [square brackets] are ours: we replaced one old-fashioned word."
+  ],
+  "glossary": [
+   {
+    "word": "abounded",
+    "meaning": "existed in very large numbers",
+    "es": "abundaban",
+    "ca": "abundaven"
+   },
+   {
+    "word": "turned the tables",
+    "meaning": "reversed a situation, so the weaker side became the stronger",
+    "es": "dieron la vuelta a la tortilla",
+    "ca": "van girar la truita"
+   },
+   {
+    "word": "menace",
+    "meaning": "something that causes danger or serious annoyance",
+    "es": "amenaza, peligro",
+    "ca": "amenaça, perill"
+   },
+   {
+    "word": "cobra effect",
+    "meaning": "when a reward meant to solve a problem accidentally makes it worse",
+    "es": "efecto cobra",
+    "ca": "efecte cobra"
+   },
+   {
+    "word": "antidote",
+    "meaning": "something that corrects or balances a bad or false idea",
+    "es": "antídoto",
+    "ca": "antídot"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What point does the writer make in the first paragraph?",
+    "options": [
+     "Early Singapore was very different from the orderly city of today.",
+     "Singapore has always been clean and efficient.",
+     "Munshi Abdullah disliked Stamford Raffles."
+    ],
+    "explain": "In its first years, \"nature was very much winning\": the opposite of today's spotless city."
+   },
+   {
+    "type": "mcq",
+    "q": "In the extract, what does \"turned the tables\" suggest about the rats and the cat?",
+    "options": [
+     "The rats attacked the cat instead of the other way round.",
+     "The rats knocked over the furniture.",
+     "The cat chased the rats off the table."
+    ],
+    "explain": "Normally cats hunt rats; here six or seven rats held the cat \"so that she could not move\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Abdullah says that Farquhar's reward for rats made the problem worse.",
+    "answer": "false",
+    "explain": "The cobra effect is the writer's warning about rewards in general; Abdullah reports that the campaign \"succeeded\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention the cobra effect?",
+    "options": [
+     "to show a possible risk of paying people to kill pests",
+     "to prove that Farquhar's plan failed",
+     "to explain how cobras reached Singapore"
+    ],
+    "explain": "A reward \"can easily become a reward for breeding rats\": a risk economists would point out."
+   },
+   {
+    "type": "tfng",
+    "q": "The tiger shot in 1902 had been living wild in Singapore's forests.",
+    "answer": "false",
+    "explain": "It \"had escaped from a travelling circus\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest about the popular version of the 1902 story?",
+    "options": [
+     "It has been exaggerated to make it more dramatic.",
+     "It was completely invented by the hotel.",
+     "It is more accurate than the official records."
+    ],
+    "explain": "\"The story has grown in the telling… which makes a better story, if a less accurate one.\""
+   }
+  ]
+ }
+}

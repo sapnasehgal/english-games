@@ -1,0 +1,45 @@
+{
+ "place": "london", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Why Can't We Stop Watching Detectives?",
+ "task": "Give a talk answering the question **\"Why do detective stories never go out of fashion, and has our love of true crime gone too far?\"** Use an example from a detective book, film, series or podcast you know (in any language), weigh up at least two sides, and reach a nuanced conclusion of your own. Speak from keyword cards only, as if you were in a university seminar.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Hannah", "accent": "en-GB", "gender": "female",
+  "title": "The Detective in My Pocket",
+  "parts": [
+   { "label": "Hook", "text": "Sherlock Holmes first appeared in 1887, and there's a decent chance that, somewhere in the world, someone is watching a new version of him right now. I find that slightly astonishing. Very few fictional characters survive their own century, let alone become more popular afterwards.", "note": "Open with a **surprising observation** rather than a definition. *Let alone* is a natural C2 way to stack two ideas." },
+   { "label": "Why it lasts", "text": "I think the appeal is partly that a detective story makes a promise most of life doesn't: that the world makes sense. Every clue matters, every lie is eventually exposed, and the person who notices things wins. There's also the pleasure of playing along. When Holmes explains how he knew Watson had been in Afghanistan, we feel as if we could almost have got there ourselves.", "note": "Give **two clear reasons** and support them with one specific example. *We feel as if we could almost have…* uses the unreal past from this level's grammar." },
+   { "label": "The problem", "text": "That said, I'm far less comfortable about true crime. The same appetite that makes fiction fun can become rather ugly when the victims are real people with families who are still alive. Some podcasts treat genuine tragedies as entertainment, and online amateur detectives have occasionally accused completely innocent people. It's high time we asked who these stories are really for.", "note": "**That said** turns the argument. Concrete consequences are more persuasive than simply saying \"it's bad\". *It's high time we asked* = unreal past for criticism." },
+   { "label": "Nuanced conclusion", "text": "So I wouldn't say our love of detectives has gone too far in itself. What matters is what we're consuming. Invented crimes let us practise curiosity and logic safely; real crimes deserve rather more care than a cliffhanger. If a true-crime story is about justice, I'm all for it. If it's just about thrills, I'd rather it stayed fictional. Thank you.", "note": "A **nuanced** conclusion draws a clear distinction instead of a simple yes or no. Balanced contrasts (*If…, I'm all for it. If…, I'd rather…*) make it memorable." }
+  ]
+ },
+ "useful": ["There's a decent chance that…", "…, let alone…", "I think the appeal is partly that…", "There's also the pleasure of…", "That said,", "I'm far less comfortable about…", "It's high time we…", "What matters is…", "I'd rather… (+ past)", "I'm all for it, provided that…"],
+ "think": [
+  "Which detective (in a book, film, series, game or podcast) do you know best? What makes them good at solving crimes?",
+  "Why do you think people enjoy mysteries? What do you personally enjoy, or not enjoy, about them?",
+  "What is the difference between enjoying a fictional crime and a true-crime story about real people?",
+  "Can true crime ever do good (for example, solving old cases or exposing mistakes)? Give an example if you know one.",
+  "Where would you draw the line? What conditions change your answer?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Holmes, still everywhere" },
+  { "label": "Why it lasts", "hint": "Order, clues, playing along" },
+  { "label": "The problem", "hint": "Real victims, real harm" },
+  { "label": "Nuanced conclusion", "hint": "Fiction vs true crime" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I explained at least two reasons why detective stories are popular.",
+  "I used a specific example from a real story, film, series or podcast.",
+  "I presented the problems with true crime fairly and concretely.",
+  "My conclusion was nuanced: not simply yes or no.",
+  "I used at least two unreal past forms (*It's high time we…, I'd rather it…, as if…*)."
+ ],
+ "discuss": [
+  "Is Holmes a hero, or would he be an exhausting person to live with? Would Watson be a better friend?",
+  "Why do so many famous fictional detectives have a sidekick? What does the sidekick do for the reader?",
+  "Should the families of victims have a say in whether films or podcasts are made about real crimes?",
+  "Has reading or watching mysteries ever made you better at noticing things in real life?"
+ ]
+}

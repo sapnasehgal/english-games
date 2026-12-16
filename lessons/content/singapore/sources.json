@@ -248,6 +248,79 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "Thomson, J. T.",
+     "year": "1874",
+     "title": "Translations from the Hakayit Abdulla (bin Abdulkadar), Munshi. London: H. S. King. Public domain text via Internet Archive",
+     "url": "https://archive.org/details/translationsfro00goog"
+    },
+    {
+     "who": "National Library Board Singapore (BiblioAsia)",
+     "year": "2008",
+     "title": "Excerpts from Hikayat Abdullah",
+     "url": "https://biblioasia.nlb.gov.sg/vol-4/issue1/apr-2008/excerpts-hikayat-abdullah/"
+    },
+    {
+     "who": "National Library Board Singapore (Infopedia)",
+     "title": "William Farquhar",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_501__2008-12-15.html"
+    },
+    {
+     "who": "National Library Board Singapore (Infopedia)",
+     "title": "Raffles Hotel",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_37_2005-01-05.html"
+    },
+    {
+     "who": "National Environment Agency (Singapore)",
+     "year": "2020",
+     "title": "Hawker Culture is Singapore's first inscription on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity",
+     "url": "https://www.nea.gov.sg/media/news/news/index/hawker-culture-is-singapore-s-first-inscription-on-unesco-s-representative-list-of-the-intangible-cultural-heritage-of-humanity"
+    },
+    {
+     "who": "UNESCO",
+     "year": "2020",
+     "title": "Hawker culture in Singapore, community dining and culinary practices in a multicultural urban context",
+     "url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Be to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/be-to"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Future: be about to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-about-to"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Shall",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/shall"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "National Library Board Singapore (BiblioAsia)",
+     "year": "2008",
+     "title": "Excerpts from Hikayat Abdullah",
+     "url": "https://biblioasia.nlb.gov.sg/vol-4/issue1/apr-2008/excerpts-hikayat-abdullah/"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "National Library Board Singapore (Infopedia)",
+     "title": "William Farquhar",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_501__2008-12-15.html"
+    }
+   ]
   }
  }
 }

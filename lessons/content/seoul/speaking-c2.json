@@ -1,0 +1,45 @@
+{
+ "place": "seoul", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Why Do We Love Awkward Crushes?",
+ "task": "Give a talk answering the question **\"Why are stories about awkward crushes and misunderstandings so popular, from Kim Yu-jeong's 'Camellias' to today's K-dramas and teen series?\"** Use an example from a story, film, series or song you know, explain at least two reasons for their appeal, consider a criticism, and reach a nuanced conclusion. Speak from keyword cards only.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "title": "The Potato Problem",
+  "parts": [
+   { "label": "Hook", "text": "In a Korean short story from 1936, a girl offers a boy three hot potatoes, and he rejects them without even turning round. Nearly ninety years later, I've watched the same scene in about fifteen different K-dramas, just with coffee instead of potatoes. Clearly, we will keep watching people get love spectacularly wrong.", "note": "A **then-and-now contrast** hooks the listener. *We will keep watching* uses will for typical behavior, from this level's grammar." },
+   { "label": "Reason one", "text": "I think the first reason is dramatic irony. We can see exactly what the characters can't, and that gives us a delicious sense of superiority. We want to shout at the screen, \"She likes you, you idiot!\", which is far more fun than watching two people simply agree that they're in love.", "note": "Give a **reason**, name the **technique**, then make it vivid with a concrete example." },
+   { "label": "Reason two", "text": "The second reason is that it's bound to feel familiar. Almost everyone has misread a signal, said something stupid to someone they liked, or rejected the metaphorical potato. Watching a character do it is a safe way of laughing at our own worst moments.", "note": "*Be bound to* = almost certain. Linking the story to the audience's own experience makes the argument persuasive." },
+   { "label": "Criticism and conclusion", "text": "That said, some critics argue these stories can romanticize bad behavior: the rude boy who's secretly sweet, or the girl who torments someone because she likes him. It's a fair point, and I'm surprised it should still come up so rarely. But I'd say the best of these stories don't celebrate the awkwardness; they laugh at it, and then let the characters grow out of it. And that might well be why we keep coming back. Thank you.", "note": "Address a **criticism** honestly, then answer it with a distinction (*don't celebrate… they laugh at it*). *Should* for surprise and *might well* for likelihood come from this level's grammar." }
+  ]
+ },
+ "useful": ["Nearly ninety years later,…", "Clearly, we will keep…", "I think the first reason is…", "a delicious sense of…", "which is far more fun than…", "It's bound to…", "a safe way of…", "That said, some critics argue…", "It's a fair point, and…", "That might well be why…"],
+ "think": [
+  "Which story, film, series or song about an awkward crush or misunderstanding do you know well? What happens?",
+  "Why is it fun to watch characters misunderstand each other? What do you feel as you watch?",
+  "Have these stories changed over time? Compare an old one and a new one if you can.",
+  "Can these stories send unhealthy messages about relationships? Give an example.",
+  "What makes the difference between a story that celebrates bad behavior and one that laughs at it?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Potatoes then, coffee now" },
+  { "label": "Reason one", "hint": "Dramatic irony" },
+  { "label": "Reason two", "hint": "Our own worst moments" },
+  { "label": "Criticism and conclusion", "hint": "Laugh at, not celebrate" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used a specific example from a story, film, series or song.",
+  "I gave at least two clear reasons, each with an example.",
+  "I considered a criticism fairly and answered it.",
+  "I used at least three modals from this level (*will/would* for habits, *may well, might as well, be bound to, should* for surprise).",
+  "My conclusion was nuanced and linked back to my opening."
+ ],
+ "discuss": [
+  "Is Jeomsun in \"Camellias\" funny, unkind or both? Would her behavior be acceptable today?",
+  "Why do you think K-dramas have become so popular around the world?",
+  "Are stories about love more or less important for teenagers than stories about adventure or friendship?",
+  "Which modern story do you think will still be read or watched in ninety years? Why?"
+ ]
+}

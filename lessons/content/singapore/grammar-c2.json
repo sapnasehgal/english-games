@@ -1,0 +1,32 @@
+{
+ "place": "singapore", "level": "C2",
+ "title": "The Future, Formally",
+ "topic": "Formal and nuanced future forms: be to, be due to, be set to, be on the verge of, be about to, and shall",
+ "explain": [
+  "**Be to + infinitive** is formal. It describes official arrangements and instructions: *The new hawker centre **is to open** in March.* *You **are to report** to the office at nine.* In the negative, it can forbid: *Visitors **are not to feed** the monkeys.*",
+  "**Be due to** = scheduled for a particular time: *The train **is due to arrive** at 8.15.* **Be set to** (common in the news) = very likely to happen soon: *Prices **are set to rise** again.*",
+  "**Be on the verge / brink / point of + -ing** and **be about to + infinitive** describe something that will happen very soon: *Several old stalls **are on the verge of closing**.* *The tiger **was about to escape** when it was seen.* (*On the brink of* often suggests danger or disaster.)",
+  "**Shall** is mainly used for offers and suggestions with *I/we* (*Shall I order for you?*), and in formal rules and contracts: *The tenant **shall** keep the stall clean.* Don't overuse it in everyday statements."
+ ],
+ "examples": [
+  { "en": "The Prime Minister **is to visit** the new hawker centre tomorrow.", "note": "be to = official arrangement (often in news)" },
+  { "en": "Students **are not to use** their phones during the exam.", "note": "be not to = formal instruction / prohibition" },
+  { "en": "The rat population **was on the verge of** getting out of control.", "note": "on the verge of + -ing = very soon" },
+  { "en": "Food delivery apps **are set to** change hawker culture.", "note": "be set to = likely soon (news style)" },
+  { "en": "The stallholder **shall** display prices clearly.", "note": "shall in formal rules" }
+ ],
+ "es": "*Be to* se parece a *está previsto que* o *ha de*: *The minister is to visit…* = *Está previsto que el ministro visite…*. *On the verge of* = *a punto de* (también *about to*).",
+ "ca": "*Be to* s'assembla a *està previst que* o *ha de*: *The minister is to visit…* = *Està previst que el ministre visiti…*. *On the verge of* = *a punt de* (també *about to*).",
+ "questions": [
+  { "type": "mcq", "q": "Which sentence sounds like an official announcement?", "options": ["The museum is to close for repairs next month.", "The museum's going to close, I reckon.", "The museum might close sometime."], "explain": "**Be to + infinitive** = formal, official arrangement." },
+  { "type": "gap", "q": "The last ferry is ___ to leave at 11.30, so don't be late. (= scheduled)", "answer": ["due"], "explain": "**Be due to** = scheduled for a particular time." },
+  { "type": "gap", "q": "Several family-run stalls are on the verge of ___ (close) because nobody wants to take over.", "answer": ["closing"], "explain": "**On the verge of + -ing**." },
+  { "type": "gap", "q": "Visitors are ___ to feed the monkeys under any circumstances. (forbidden)", "answer": ["not"], "explain": "**Be not to** = a formal prohibition." },
+  { "type": "mcq", "q": "Which is the most natural news headline sentence?", "options": ["Fares are set to rise by 5% next year.", "Fares shall rise by 5% next year.", "Fares are on the verge to rise by 5% next year."], "explain": "**Be set to** is typical in the news for likely changes. *On the verge of* needs *of + -ing*." },
+  { "type": "fix", "q": "We were on the point to leave when the storm started.", "answer": "We were on the point of leaving when the storm started.", "accept": ["We were about to leave when the storm started."], "explain": "**On the point of + -ing** (or *about to + infinitive*)." },
+  { "type": "fix", "q": "The meeting is due to starting at ten.", "answer": "The meeting is due to start at ten.", "explain": "**Due to** + base infinitive: *is due to start*." },
+  { "type": "mcq", "q": "Which use of 'shall' is natural in modern English?", "options": ["Shall I carry your tray?", "I shall probably go to the cinema later.", "My brother shall be 16 next week."], "explain": "Today, **shall** is mainly for offers/suggestions with *I/we* and for formal rules." },
+  { "type": "order", "words": ["The", "new", "rules", "are", "to", "come", "into", "force", "in", "June"], "answer": "The new rules are to come into force in June", "accept": ["The new rules are to come into force in June."], "explain": "*Be to* + infinitive for an official plan." },
+  { "type": "order", "words": ["The", "city", "was", "on", "the", "brink", "of", "a", "rat", "plague"], "answer": "The city was on the brink of a rat plague", "accept": ["The city was on the brink of a rat plague."], "explain": "*On the brink of* + noun: very close to something bad." }
+ ]
+}

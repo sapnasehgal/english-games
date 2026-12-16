@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "C2",
+ "title": "Presents with a Twist",
+ "topic": "Special uses of present forms: the historic present, headlines and commentary, and state verbs in the continuous",
+ "explain": [
+  "Storytellers often switch to the **historic present** to make a past story feel immediate and dramatic, especially in jokes and anecdotes: *So last night I **walk** into the store, and there's this cat sitting on the bread…* Use it consistently: don't jump back and forth without a reason.",
+  "**Headlines** use the present simple for recent past events (*Mayor **Rejects** Cat Ban*), and **live commentary** uses it for quick actions happening now (*She **passes**, he **shoots**, he **scores**!*). Summaries of plots and books also use the present: *Soapy **tries** to get arrested but **fails**.*",
+  "**State verbs** (be, have, think, see, taste…) are usually not continuous, but many can be, with a **change of meaning**: *She **is** rude* (her character) vs *She**'s being** rude* (her behaviour right now). *I **think** so* (opinion) vs *I**'m thinking** about it* (a process). *We **have** a cat* (possession) vs *We**'re having** a party* (an activity). *I **see** what you mean* vs *I**'m seeing** a friend tonight* (meeting).",
+  "In informal English, the continuous with *love* or *like* adds enthusiasm about something temporary: *I**'m loving** this weather.* Avoid it in formal writing."
+ ],
+ "examples": [
+  { "en": "So then the policeman **turns** round and **says**, \"What are you doing here?\"", "note": "historic present: an anecdote told dramatically" },
+  { "en": "Bodega Owners **Win** Fight Over Shop Cats", "note": "headline: present simple for a recent past event" },
+  { "en": "You**'re being** very mysterious today.", "note": "be + -ing = temporary behaviour, not character" },
+  { "en": "This soup **tastes** of ginger. / The chef**'s tasting** the soup.", "note": "state (it has this flavor) vs action (testing it)" },
+  { "en": "In the final scene, Soapy **hears** the organ and **decides** to change his life.", "note": "present simple for summarizing a plot" }
+ ],
+ "es": "En español también se usa el presente histórico (*Entonces **entra** y me **dice**…*). Pero cuidado: *She is being* (comportamiento ahora) no se traduce con *estar siendo*: piensa en *se está portando de manera…*.",
+ "ca": "En català també s'usa el present històric (*Llavors **entra** i em **diu**…*). Però compte: *She is being* (comportament ara) no es tradueix amb *estar sent*: pensa en *s'està comportant de manera…*.",
+ "questions": [
+  { "type": "mcq", "q": "Which sentence describes a person's temporary behavior, not their character?", "options": ["He's being incredibly stubborn about this.", "He's incredibly stubborn.", "He was born stubborn."], "explain": "**Be being** + adjective = how someone is behaving now." },
+  { "type": "mcq", "q": "Which is the most natural newspaper headline?", "options": ["City Fines Bodega Over Cat", "City Has Fined Bodega Over Cat", "City Was Fining Bodega Over Cat"], "explain": "Headlines use the **present simple** for recent past events." },
+  { "type": "gap", "q": "We ___ (have) a few people over tonight, if you'd like to come.", "answer": ["'re having", "are having"], "explain": "*Have* as an activity (hosting people) can be continuous: **are having**." },
+  { "type": "gap", "q": "I ___ (think) of moving to Brooklyn, but I haven't decided yet.", "answer": ["'m thinking", "am thinking"], "explain": "*Think* as a mental process (considering) → **am thinking**." },
+  { "type": "gap", "q": "So I'm standing there with no money, and the waiter ___ (look) at me and says, \"Out!\" (historic present)", "answer": ["looks"], "explain": "The anecdote is in the historic present, so keep it consistent: **looks**." },
+  { "type": "fix", "q": "I'm knowing this neighborhood very well.", "answer": "I know this neighborhood very well.", "explain": "*Know* is a state verb with no 'process' meaning: always **I know**." },
+  { "type": "fix", "q": "In the story, Soapy tried to get arrested but he fails every time.", "answer": "In the story, Soapy tries to get arrested but he fails every time.", "accept": ["In the story, Soapy tries to get arrested, but he fails every time.", "In the story, Soapy tried to get arrested but he failed every time."], "explain": "Don't mix tenses in a summary: use the **present** throughout (or the past throughout)." },
+  { "type": "mcq", "q": "Which use of the continuous is NOT correct?", "options": ["This box is containing old photos.", "She's seeing her lawyer at three.", "The cat's being very affectionate today."], "explain": "*Contain* has no activity meaning: **This box contains old photos.**" },
+  { "type": "order", "words": ["The", "detective", "is", "seeing", "a", "witness", "at", "noon"], "answer": "The detective is seeing a witness at noon", "accept": ["The detective is seeing a witness at noon."], "explain": "*See* = meet (an arrangement), so the continuous is correct." },
+  { "type": "order", "words": ["Why", "are", "you", "being", "so", "polite", "today"], "answer": "Why are you being so polite today", "accept": ["Why are you being so polite today?"], "explain": "*Be being* + adjective = unusual, temporary behavior." }
+ ]
+}

@@ -1,0 +1,170 @@
+[
+ {
+  "word": "procrastinate",
+  "topic": "Actions",
+  "clue": "To keep delaying something you should do",
+  "es": "procrastinar",
+  "ca": "procrastinar"
+ },
+ {
+  "word": "nonchalant",
+  "topic": "Personality",
+  "clue": "Calm and relaxed, as if you don't care at all",
+  "es": "despreocupado",
+  "ca": "despreocupat"
+ },
+ {
+  "word": "gregarious",
+  "topic": "Personality",
+  "clue": "Loving to be with other people; very sociable",
+  "es": "sociable, extrovertido",
+  "ca": "sociable, extravertit"
+ },
+ {
+  "word": "sardonic",
+  "topic": "Personality",
+  "clue": "Mocking in a dry, slightly unkind way",
+  "es": "sardónico",
+  "ca": "sardònic"
+ },
+ {
+  "word": "cantankerous",
+  "topic": "Personality",
+  "clue": "Bad-tempered and always complaining",
+  "es": "cascarrabias",
+  "ca": "rondinaire"
+ },
+ {
+  "word": "quixotic",
+  "topic": "Personality",
+  "clue": "Idealistic in a romantic but unrealistic way",
+  "es": "quijotesco",
+  "ca": "quixotesc"
+ },
+ {
+  "word": "gobsmacked",
+  "topic": "Feelings",
+  "clue": "So surprised that you can't speak (informal, British)",
+  "es": "boquiabierto",
+  "ca": "bocabadat"
+ },
+ {
+  "word": "euphoric",
+  "topic": "Feelings",
+  "clue": "Extremely happy and excited",
+  "es": "eufórico",
+  "ca": "eufòric"
+ },
+ {
+  "word": "wistful",
+  "topic": "Feelings",
+  "clue": "Sadly thinking about something you can't have",
+  "es": "melancólico, nostálgico",
+  "ca": "melangiós, nostàlgic"
+ },
+ {
+  "word": "exasperated",
+  "topic": "Feelings",
+  "clue": "Very annoyed because nothing you do helps",
+  "es": "exasperado",
+  "ca": "exasperat"
+ },
+ {
+  "word": "ephemeral",
+  "topic": "Ideas",
+  "clue": "Lasting only a very short time",
+  "es": "efímero",
+  "ca": "efímer"
+ },
+ {
+  "word": "zeitgeist",
+  "topic": "Ideas",
+  "clue": "The mood and ideas typical of a period of time",
+  "es": "espíritu de la época",
+  "ca": "esperit de l'època"
+ },
+ {
+  "word": "hyperbole",
+  "topic": "Wordplay",
+  "clue": "Deliberate exaggeration: 'I've told you a million times!'",
+  "es": "hipérbole",
+  "ca": "hipèrbole"
+ },
+ {
+  "word": "euphemism",
+  "topic": "Wordplay",
+  "clue": "A gentle word for something unpleasant: 'passed away'",
+  "es": "eufemismo",
+  "ca": "eufemisme"
+ },
+ {
+  "word": "oxymoron",
+  "topic": "Wordplay",
+  "clue": "Two opposite words together: 'deafening silence'",
+  "es": "oxímoron",
+  "ca": "oxímoron"
+ },
+ {
+  "word": "innuendo",
+  "topic": "Wordplay",
+  "clue": "A sly hint at something rude or unkind",
+  "es": "insinuación",
+  "ca": "insinuació"
+ },
+ {
+  "word": "gaslight",
+  "topic": "Online life",
+  "clue": "To make someone doubt their own memory or judgement",
+  "es": "hacer luz de gas",
+  "ca": "fer llum de gas"
+ },
+ {
+  "word": "clickbait",
+  "topic": "Online life",
+  "clue": "A headline made only to get you to click",
+  "es": "cebo de clics",
+  "ca": "esquer de clics"
+ },
+ {
+  "word": "doomscrolling",
+  "topic": "Online life",
+  "clue": "Reading bad news online for far too long",
+  "es": "leer malas noticias sin parar",
+  "ca": "llegir males notícies sense parar"
+ },
+ {
+  "word": "humblebrag",
+  "topic": "Online life",
+  "clue": "Showing off while pretending to complain",
+  "es": "falsa modestia",
+  "ca": "falsa modèstia"
+ },
+ {
+  "word": "schadenfreude",
+  "topic": "Feelings",
+  "clue": "Pleasure at someone else's bad luck",
+  "es": "alegrarse del mal ajeno",
+  "ca": "alegrar-se del mal aliè"
+ },
+ {
+  "word": "smorgasbord",
+  "topic": "Food",
+  "clue": "A wide mix of different things to choose from",
+  "es": "surtido, bufé variado",
+  "ca": "assortiment, bufet variat"
+ },
+ {
+  "word": "umami",
+  "topic": "Food",
+  "clue": "The savoury 'fifth taste', as in soy sauce or parmesan",
+  "es": "umami",
+  "ca": "umami"
+ },
+ {
+  "word": "cacophony",
+  "topic": "Ideas",
+  "clue": "A mix of loud, unpleasant sounds",
+  "es": "cacofonía",
+  "ca": "cacofonia"
+ }
+]

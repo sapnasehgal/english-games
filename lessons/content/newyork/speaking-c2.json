@@ -1,0 +1,45 @@
+{
+ "place": "newyork", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Is It Ever Right to Break a Small Rule?",
+ "task": "Give a talk answering the question **\"Is it ever right to break a small rule?\"** Think of examples like New York's bodega cats, jaywalking, or rules at your school. Weigh up at least two sides and reach a nuanced conclusion of your own. Speak from keyword cards only, as if you were in a university seminar.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "The Cat on the Bread",
+  "parts": [
+   { "label": "Hook", "text": "The first time I saw a cat asleep on a pile of bread in a New York corner shop, my instinct was to complain. By my third visit, I was bringing it treats. I suppose that's the problem with small rules: we tend to defend them in theory and abandon them the moment they get in the way of something we like.", "note": "A **personal anecdote** that exposes your own inconsistency is disarming and leads naturally to the question." },
+   { "label": "The case for rules", "text": "Now, there's a strong argument that rules only work if everyone keeps them, including the small ones. The moment we start choosing which laws count, we're relying on everybody's personal judgment, and personal judgment is notoriously generous to ourselves. If every shop decides for itself whether animals near food are safe, some will get it wrong.", "note": "Present the **opposing view at its strongest**, not as a straw man. *Notoriously* adds a dry, persuasive edge." },
+   { "label": "The case for breaking them", "text": "On the other hand, a rule that's broken by thousands of people, and hardly ever enforced, is arguably telling us something. Sometimes laws lag behind reality, and sometimes the only way a bad rule gets changed is that people quietly ignore it until the authorities have to admit it isn't working.", "note": "*On the other hand* turns the argument. Hedging (*arguably*, *sometimes*) keeps the claim careful." },
+   { "label": "Nuanced conclusion", "text": "So, is it ever right? I'd say yes, but only when three things are true: the rule is genuinely small, breaking it harms nobody, and you'd be happy to defend what you did in public. If you'd want to hide it, that's usually a sign you already know the answer. Thank you.", "note": "A **nuanced** conclusion gives a clear test instead of a vague 'it depends'. Ending on a memorable line makes the talk stick." }
+  ]
+ },
+ "useful": ["I suppose that's the problem with…", "We tend to…", "There's a strong argument that…", "The moment we…, we…", "notoriously", "On the other hand,", "arguably", "Laws lag behind…", "I'd say yes, but only when…", "That's usually a sign that…"],
+ "think": [
+  "Which small rules do people in your town, school or family regularly break? Why?",
+  "What is the strongest argument for keeping every rule, even small ones?",
+  "Can you think of a rule that changed because people ignored it or protested against it?",
+  "Who decides whether a rule is 'small'? Could your small rule matter a lot to someone else?",
+  "What test would you use to decide when breaking a rule is acceptable?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Cat on the bread" },
+  { "label": "The case for rules", "hint": "Everyone or no one" },
+  { "label": "The case for breaking them", "hint": "Laws lag behind" },
+  { "label": "Nuanced conclusion", "hint": "Three-part test" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I opened with a specific example or anecdote.",
+  "I presented the argument for keeping rules fairly and strongly.",
+  "I used hedging language (*arguably, tend to, sometimes*).",
+  "My conclusion gave a clear, nuanced position, not just 'it depends'.",
+  "I used a range of linking phrases to guide the listener."
+ ],
+ "discuss": [
+  "Soapy breaks rules on purpose to get arrested, and is arrested when he finally does nothing wrong. What is O. Henry saying about the law?",
+  "Should shops be allowed to keep cats if they meet certain standards? Who should set those standards?",
+  "Is there a rule at your school that you think should be changed? How would you persuade the people in charge?",
+  "Is it fairer to enforce a rule strictly for everyone, or to use common sense case by case?"
+ ]
+}

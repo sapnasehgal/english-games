@@ -1,0 +1,148 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "title": "Grumbles and Grammar",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Emma, a British language teacher who moved to Malta, on a radio programme",
+  "script": "When I first moved to Malta, I assumed I'd pick up Maltese in a few months. I already spoke some Italian, and half the shop signs looked vaguely Italian, so how hard could it be? Very, as it turned out. Maltese is a genuinely extraordinary language. At its core it's Semitic, descended from the Arabic spoken in Sicily and Malta in the Middle Ages, which makes it the only Semitic language that's an official language of the European Union. Yet it's written in the Latin alphabet, with a few extra letters, like an h with a line through it, and it has absorbed an enormous number of words from Italian and Sicilian, and more recently from English. So you get these wonderful collisions. The everyday words, numbers, family, the days of the week, are mostly Semitic: Monday, for instance, is it-Tnejn, which literally means 'the second'. But thank you is grazzi, and good morning is bonġu, and a car is a karozza. Listening to a conversation in Valletta, you can hear centuries of history in a single sentence. And then, just to keep you on your toes, people switch into English halfway through, because English is an official language too. My Maltese is still embarrassingly basic, I should admit. But I've stopped thinking of it as a strange mixture. It's more like a family photo album: every invader, trader and neighbour left something behind, and the Maltese kept what was useful and made it entirely their own.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Emma think Maltese would be easy to learn at first?",
+    "options": [
+     "She knew some Italian and many signs looked Italian.",
+     "She had studied Arabic before.",
+     "Everyone in Malta speaks slowly."
+    ],
+    "explain": "\"I already spoke some Italian, and half the shop signs looked vaguely Italian.\""
+   },
+   {
+    "type": "tfng",
+    "q": "According to Emma, the most basic everyday words in Maltese come mainly from Italian.",
+    "answer": "false",
+    "explain": "\"The everyday words, numbers, family, the days of the week, are mostly Semitic.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Emma mean by comparing Maltese to a family photo album?",
+    "options": [
+     "It keeps traces of the many peoples who passed through Malta.",
+     "It is a very old language that nobody speaks any more.",
+     "It is mainly spoken by older family members."
+    ],
+    "explain": "\"Every invader, trader and neighbour left something behind, and the Maltese kept what was useful.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Emma now teaches Maltese to other foreigners.",
+    "answer": "false",
+    "explain": "She says her Maltese is \"still embarrassingly basic\", so she does not teach it (she is an English teacher)."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "\"Adieu, Sirocco, Sun, and Sweat!\": Byron's One-Star Review of Malta",
+  "paragraphs": [
+   "Long before travel websites let us award one star to a disappointing hotel, Lord Byron wrote what may be the funniest bad review a holiday destination has ever received. In May 1811, Byron, then 23 and already famous for his bad behaviour, was stuck in Malta, ill with a fever and waiting for a ship to take him home to England. Malta was a British military base, crowded with officers, officials and their wives, and Byron was thoroughly fed up with all of them. So he wrote a farewell. It begins like this:",
+   "> Adieu, ye joys of La Valette!\nAdieu, Sirocco,[1] sun, and sweat!\nAdieu, thou palace rarely entered!\nAdieu, ye mansions where—I've ventured!\nAdieu, ye cursed streets of stairs!\n(How surely he who mounts them swears!)\nAdieu, ye merchants often failing!\nAdieu, thou mob for ever railing!\nAdieu, ye packets[2]—without letters!\nAdieu, ye fools—who ape your betters!",
+   "The joke lies in the form. \"Adieu\" is the language of tender farewells, of lovers parting and poets mourning; Byron uses it to say goodbye to sweat, staircases and a crowd of complaining merchants. Each line is a tiny insult, and the rhymes do much of the comic work: \"swears\" lands on \"stairs\" with a thump, exactly like a tired foot on one of Valletta's famously steep, stepped streets. Then, just when the poem seems to be pure complaint, Byron turns the joke on himself:",
+   "> I go—but God knows when, or why,\nTo smoky towns and cloudy sky,\nTo things (the honest truth to say)\nAs bad—but in a different way.",
+   "England, it turns out, is no better; it is only bad in a different way. That shrug is what keeps the poem from being merely rude. Byron is not really attacking Malta at all, but the very human habit of being miserable wherever we happen to be. The poem ends with a final mock-heroic flourish:",
+   "> And now, O Malta! since thou'st got us,\nThou little military hot-house!\nI'll not offend with words uncivil,\nAnd wish thee rudely at the Devil,\nBut only stare from out my casement,\nAnd ask, \"for what is such a place meant?\"\nThen, in my solitary nook,\nReturn to scribbling, or a book,\nOr take my physic while I'm able\n(Two spoonfuls hourly, by this label),\nPrefer my nightcap to my beaver,\nAnd bless my stars I've got a fever.",
+   "\"Bless my stars I've got a fever\" is the punchline: illness, at least, gives him an excuse to stay in. Valletta has forgiven him. The city that Byron found so tiresome is now a UNESCO World Heritage Site and was a European Capital of Culture in 2018, and the stepped streets he cursed are among its most photographed sights. Visitors who climb them today, out of breath and sweating in the sun, may find that Byron's opening lines suddenly make perfect sense."
+  ],
+  "footnotes": [
+   "The sirocco is a hot, dusty wind that blows north from the Sahara across the Mediterranean.",
+   "Packets were the ships that carried mail; Byron complains that they arrive without letters for him."
+  ],
+  "glossary": [
+   {
+    "word": "Adieu",
+    "meaning": "(French, literary) goodbye, often a final or emotional one",
+    "es": "adiós (para siempre)",
+    "ca": "adéu (per sempre)"
+   },
+   {
+    "word": "railing",
+    "meaning": "complaining angrily",
+    "es": "despotricando, quejándose",
+    "ca": "queixant-se amb ràbia"
+   },
+   {
+    "word": "ape your betters",
+    "meaning": "to copy people you think are more important than you, in a silly way",
+    "es": "imitar (como un mono)",
+    "ca": "imitar, fer el mico"
+   },
+   {
+    "word": "hot-house",
+    "meaning": "a heated glass building for plants; here, a crowded, overheated, gossipy place",
+    "es": "invernadero",
+    "ca": "hivernacle"
+   },
+   {
+    "word": "flourish",
+    "meaning": "a dramatic, showy final gesture",
+    "es": "floritura",
+    "ca": "floritura"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer call the poem a \"one-star review\"?",
+    "options": [
+     "Byron lists everything he dislikes about Malta.",
+     "Byron gave Malta's hotels a bad rating.",
+     "The poem was published on a travel website."
+    ],
+    "explain": "It is \"the funniest bad review a holiday destination has ever received\": a list of complaints."
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, why is the word \"Adieu\" funny in this poem?",
+    "options": [
+     "It is a tender word used for ridiculous, unpleasant things.",
+     "It is a French word in an English poem.",
+     "Byron spells it incorrectly."
+    ],
+    "explain": "\"Adieu\" belongs to \"tender farewells\", but Byron uses it for \"sweat, staircases and a crowd of complaining merchants\"."
+   },
+   {
+    "type": "tfng",
+    "q": "In the second extract, Byron says that England is a much better place than Malta.",
+    "answer": "false",
+    "explain": "He says he is going to things \"As bad—but in a different way\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's view of the real target of Byron's poem?",
+    "options": [
+     "the human habit of being unhappy wherever we are",
+     "the Maltese people",
+     "the British navy"
+    ],
+    "explain": "\"Byron is not really attacking Malta at all, but the very human habit of being miserable wherever we happen to be.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Byron \"bless his stars\" that he has a fever?",
+    "options": [
+     "It gives him an excuse to stay inside, away from society.",
+     "He thinks the fever will make him famous.",
+     "He hopes it will delay his ship."
+    ],
+    "explain": "The writer explains: \"illness, at least, gives him an excuse to stay in.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Byron wrote the poem while he was ill.",
+    "answer": "true",
+    "explain": "He was \"ill with a fever\", and the poem ends \"bless my stars I've got a fever\"."
+   }
+  ]
+ }
+}

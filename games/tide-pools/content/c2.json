@@ -1,0 +1,74 @@
+[
+ {
+  "type": "verb",
+  "front": "beseech",
+  "back": "besought",
+  "hint": "past simple"
+ },
+ {
+  "type": "verb",
+  "front": "tread",
+  "back": "trodden",
+  "hint": "past participle"
+ },
+ {
+  "type": "verb",
+  "front": "smite",
+  "back": "smitten",
+  "hint": "past participle"
+ },
+ {
+  "type": "verb",
+  "front": "slink",
+  "back": "slunk",
+  "hint": "past simple"
+ },
+ {
+  "type": "word",
+  "front": "petrichor",
+  "back": "the smell of rain on dry ground",
+  "hint": "definition"
+ },
+ {
+  "type": "word",
+  "front": "serendipity",
+  "back": "finding something good by chance",
+  "hint": "definition"
+ },
+ {
+  "type": "word",
+  "front": "defenestrate",
+  "back": "to throw out of a window",
+  "hint": "definition"
+ },
+ {
+  "type": "word",
+  "front": "kerfuffle",
+  "back": "a fuss about something unimportant",
+  "hint": "definition"
+ },
+ {
+  "type": "variant",
+  "front": "jumble sale",
+  "back": "rummage sale",
+  "hint": "British / American"
+ },
+ {
+  "type": "variant",
+  "front": "candyfloss",
+  "back": "cotton candy",
+  "hint": "British / American"
+ },
+ {
+  "type": "variant",
+  "front": "zebra crossing",
+  "back": "crosswalk",
+  "hint": "British / American"
+ },
+ {
+  "type": "variant",
+  "front": "skive off",
+  "back": "play hooky",
+  "hint": "British / American"
+ }
+]

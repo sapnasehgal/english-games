@@ -1,0 +1,39 @@
+{
+ "place": "malta", "level": "C2",
+ "genre": "Discursive essay (two sides)",
+ "title": "Too Many Visitors?",
+ "task": "Valletta, the tiny city that Byron found so crowded and tiresome, now welcomes huge numbers of tourists every year. Write a discursive essay answering the question **\"Should popular places limit the number of tourists?\"** Discuss the arguments on **both sides**, using **one real example from your own town, region or a place you have visited**, and give your own reasoned view in the conclusion.",
+ "words": [300, 380],
+ "model": {
+  "title": "Should Popular Places Limit the Number of Tourists?",
+  "parts": [
+   { "label": "Introduction", "text": "On a summer afternoon, the narrow streets of my grandparents' seaside town are so packed that it can take twenty minutes to walk a hundred metres. Were it not for the visitors, however, half the cafés on those streets would have closed years ago. Few dilemmas divide local communities as sharply as this one.", "note": "A **vivid, personal example** opens the essay, and the second sentence immediately shows that there are two sides. *Were it not for* comes from this level's grammar." },
+   { "label": "Arguments for limits", "text": "Supporters of limits argue that mass tourism can destroy the very things that make a place worth visiting. Rents rise as flats are turned into holiday lets, young locals are forced to move away, and fragile places, from beaches to old town centres, suffer real physical damage. Provided that limits are planned carefully, for instance through booking systems or caps on cruise ships, they could protect both residents and the quality of the visit itself.", "note": "Present one side with **specific, logical reasons** and a realistic solution. *Provided that* introduces a condition." },
+   { "label": "Arguments against", "text": "On the other hand, many small economies depend almost entirely on tourism. Unless the money keeps coming in, jobs disappear, and those who suffer first are rarely the wealthy. Limits can also make travel a privilege of those who can afford expensive permits, which seems hard to justify. Besides, overcrowding is often a problem of timing rather than numbers: the same streets can be pleasantly quiet in November.", "note": "The **other side** gets equal weight. Each sentence adds a different argument (economy, fairness, timing)." },
+   { "label": "Conclusion", "text": "On balance, I would argue that strict caps should be a last resort. Spreading visitors across the year, taxing holiday lets and investing tourist money in local housing would tackle the damage without closing the door. But for such measures, however, limits may eventually become the only option left.", "note": "A **reasoned conclusion** gives a clear view, suggests alternatives and ends with a warning (*But for such measures…*) that acknowledges the other side." }
+  ]
+ },
+ "useful": ["Few dilemmas divide… as sharply as…", "Were it not for…", "Supporters of… argue that…", "the very things that…", "Provided that…", "On the other hand,", "Unless…", "Besides,", "On balance, I would argue that…", "a last resort"],
+ "think": [
+  "Which place you know (your town, a nearby city, a beach, a place you visited) is very busy with tourists? What do you see there?",
+  "How do tourists help that place? How do they cause problems? Who benefits and who suffers?",
+  "What ways of limiting tourists do you know (tickets, taxes, booking systems, bans)? Are they fair?",
+  "Are there alternatives to limits (spreading visitors, new attractions, rules for holiday flats)?",
+  "What is your own view, and what is the strongest argument against it?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "A vivid real example from your own experience that shows both sides of the problem.", "starters": ["On a summer afternoon,…", "Were it not for…, however,…", "Few dilemmas divide…"] },
+  { "label": "Arguments for limits", "hint": "Two or three clear reasons with examples, and a realistic way limits could work.", "starters": ["Supporters of limits argue that…", "Provided that…"] },
+  { "label": "Arguments against", "hint": "Two or three reasons on the other side, with equal weight.", "starters": ["On the other hand,…", "Unless…,…", "Besides,…"] },
+  { "label": "Conclusion", "hint": "Your clear, reasoned view, alternatives, and an acknowledgement of the other side.", "starters": ["On balance, I would argue that…", "But for…, however,…"] }
+ ],
+ "checklist": [
+  "I used a real example from a place I know.",
+  "Both sides have clear, specific arguments and roughly equal space.",
+  "My conclusion gives my own view and shows why it is reasonable.",
+  "I used at least three conditionals without 'if' (*were it not for, provided that, unless, but for, otherwise*).",
+  "My tone is formal and balanced, with no exaggeration.",
+  "Each paragraph has one clear job and starts with a clear topic sentence."
+ ],
+ "improve": "Find one argument that is too general (*tourism is bad for the environment*) and make it precise with a specific example (*cruise ships anchored off the old harbour*)."
+}

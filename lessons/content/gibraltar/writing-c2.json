@@ -1,0 +1,39 @@
+{
+ "place": "gibraltar", "level": "C2",
+ "genre": "Balanced argument essay",
+ "title": "Guides, Apps or Neither?",
+ "task": "Mark Twain was driven mad by guides repeating the same legend. Today, many visitors use apps, audio guides or AI chatbots instead of people. Write a balanced argument essay answering **\"Do we still need human tour guides?\"** Present the strongest arguments on both sides, using **a real example from a visit or trip you have taken** (a museum, monument, school trip or city tour), and reach a clear conclusion of your own.",
+ "words": [300, 380],
+ "model": {
+  "title": "Do We Still Need Human Tour Guides?",
+  "parts": [
+   { "label": "Introduction", "text": "On a school trip to a castle last year, our guide told the same joke she had clearly told a thousand times; it was still, somehow, the best part of the day. Meanwhile, half my classmates were reading about the castle on their phones. The scene captured a question that many museums and cities are now asking: do visitors still need a human being to show them around?", "note": "A **personal anecdote** introduces both sides at once. A **semicolon** balances two contrasting ideas, and a **colon** introduces the question." },
+   { "label": "The case for apps", "text": "Supporters of apps and audio guides point out that they are cheaper, available in dozens of languages and never tired, impatient or late. Visitors can go at their own speed, skip the parts that bore them (as Twain longed to do) and replay anything they missed. Some museums claim that digital guides have made their collections accessible to far more people than human tours ever reached.", "note": "Present one side fairly, with several specific advantages. **Brackets** add a quiet aside. *Claim* signals the writer's caution." },
+   { "label": "The case for people", "text": "Critics, however, insist that something essential is lost. A good guide notices when a group is bored and changes the story; she answers the strange question nobody wrote a script for — and occasionally admits she doesn't know. Above all, a human guide can disagree with the official version of events, which an app approved by the same institution rarely does.", "note": "*Insist* shows the critics' strong conviction. The **dash** introduces an afterthought that makes the human guide more real." },
+   { "label": "Conclusion", "text": "On balance, I would concede that apps are better than a bad guide: a recording that repeats itself is at least easy to switch off. But a good guide offers something no app can, which is a real conversation about a real place. The challenge is not to replace guides, but to make sure the ones we keep are worth listening to.", "note": "*Concede* admits a point to the other side before the writer's final view. The last sentence reframes the question." }
+  ]
+ },
+ "useful": ["The scene captured a question that…", "Supporters of… point out that…", "at their own speed", "Some … claim that…", "Critics, however, insist that…", "something essential is lost", "Above all,", "On balance, I would concede that…", "But…", "The challenge is not to…, but to…"],
+ "think": [
+  "Think of a visit or tour you remember (museum, monument, city tour, school trip). Was there a guide, an app, both or neither? What was good or bad about it?",
+  "What can an app, audio guide or AI chatbot do better than a person?",
+  "What can a good human guide do that technology cannot (yet)?",
+  "Who benefits and who loses when guides are replaced (visitors, guides, museums, local people)?",
+  "What is your own view? Which point from the other side do you have to admit is true?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "A real experience that shows both sides, ending with the question. Try a semicolon and a colon.", "starters": ["On a … last year,…", "The scene captured a question that…:"] },
+  { "label": "The case for apps", "hint": "The strongest arguments for technology, with specific advantages and a reporting verb that shows attitude.", "starters": ["Supporters of … point out that…", "Some … claim that…"] },
+  { "label": "The case for people", "hint": "The strongest arguments for human guides. Use a dash for an afterthought or twist.", "starters": ["Critics, however, insist that…", "Above all,…"] },
+  { "label": "Conclusion", "hint": "Concede a point to one side, then give your clear final view.", "starters": ["On balance, I would concede that…", "The challenge is not to…, but to…"] }
+ ],
+ "checklist": [
+  "I used a real visit or trip from my own experience.",
+  "Both sides are presented fairly with specific arguments.",
+  "My conclusion is clear and concedes at least one point to the other side.",
+  "I used a colon, a semicolon and a dash or brackets correctly and for a reason.",
+  "I used at least three reporting verbs that show attitude (*claim, insist, concede, point out, allege, maintain*).",
+  "My paragraphs each have one clear purpose."
+ ],
+ "improve": "Find a sentence joined with *and* or *but* where the two halves are balanced, and try a semicolon instead. Read both versions aloud: which has more impact?"
+}

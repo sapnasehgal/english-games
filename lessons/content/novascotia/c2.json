@@ -1,0 +1,43 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "title": "Mysteries and Revivals",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Dan, host of the American podcast History on the Road",
+  "script": "I'm on a small wooded island in Mahone Bay, about an hour from Halifax, and I have to admit I came here as a skeptic. This is Oak Island, home of what's often called the longest treasure hunt in the world. The story goes like this. In 1795, a teenager called Daniel McGinnis noticed a dip in the ground beneath a large oak tree, and signs that a block and tackle had once been used to lower something heavy. He and his friends started digging, and so, over the next two centuries, did a long line of companies, engineers and dreamers. Each time, the shafts flooded with seawater, which some people took as proof that someone had deliberately built flood tunnels to protect a treasure. Pirate gold, lost royal jewels, even secret manuscripts: you name it, someone has claimed it's down there. And since 2014, a television series has followed the latest search, which has turned a local legend into a global one. So, is there anything there? Here's where my skepticism comes in. Historians who've looked at the evidence tend to favor far less glamorous explanations, such as the remains of old industrial activity, or simply natural sinkholes in the rock. And the more expensive a search becomes, the more people need it to succeed, which isn't the ideal condition for objective judgment. Still, I'll confess something. Standing here, looking at that muddy pit, I understood the appeal. It's not really about the gold. It's about the possibility that the ordinary ground under your feet might be hiding something extraordinary, and that's a feeling I suspect none of us ever quite grows out of.",
+  "questions": [
+   {"type": "mcq", "q": "What was Dan's attitude when he arrived on Oak Island?", "options": ["doubtful", "excited", "frightened"], "explain": "\"I came here as a skeptic.\""},
+   {"type": "tfng", "q": "Some people believed the flooding showed that the pit had been designed to protect something.", "answer": "true", "explain": "The flooding was taken \"as proof that someone had deliberately built flood tunnels to protect a treasure\"."},
+   {"type": "mcq", "q": "Why does Dan think expensive searches may lead to poor judgment?", "options": ["Because people who invest a lot need the search to succeed.", "Because the engineers are not well trained.", "Because television companies invent the evidence."], "explain": "\"The more expensive a search becomes, the more people need it to succeed, which isn't the ideal condition for objective judgment.\""},
+   {"type": "tfng", "q": "By the end, Dan has changed his mind and believes there is treasure on the island.", "answer": "false", "explain": "He understands the appeal (\"It's not really about the gold\"), but he never says he believes in the treasure."}
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Loud, Proud and Still Here: Acadian Culture Today",
+  "paragraphs": [
+   "Every year on 15 August, National Acadian Day, the streets of Acadian villages in Nova Scotia and New Brunswick erupt into what can only be described as organized chaos. People of all ages pour out of their houses banging pots and pans, blowing whistles and horns, and waving the Acadian flag, the French tricolour with a single gold star. This is the Tintamarre, and its message could hardly be clearer: we are still here, and we are not going to be quiet about it.",
+   "The noise has a history. In 1755, British authorities began deporting the Acadians, French-speaking settlers who had farmed the region for generations, in what Acadians call the Grand Dérangement, the \"great upheaval\". Families were separated and scattered along the Atlantic coast and beyond, and for a long time afterwards those who returned kept a low profile. The Tintamarre was first held in 1955, on the two-hundredth anniversary of the deportation. Choosing to remember a tragedy with a celebration, and a deafening one at that, was a deliberate act of defiance.",
+   "Literature played a similar role. In 1971, the New Brunswick writer Antonine Maillet created La Sagouine, a series of monologues spoken by an elderly Acadian cleaning woman in her own rich, old-fashioned French. Until then, the way ordinary Acadians spoke had often been treated as something to be ashamed of, a \"bad\" French to be corrected at school. Maillet put it on stage, and audiences recognized themselves. In 1979 she went further, winning France's most famous literary award, the Prix Goncourt, for Pélagie-la-Charrette, a novel about an Acadian widow leading her people home by ox cart after the deportation. She was the first writer from outside Europe to win it. When she died in 2025, at the age of 95, she was mourned as one of the people who had given Acadians back their voice.",
+   "That voice keeps changing. In southeastern New Brunswick, many young people speak Chiac, a lively mixture of Acadian French and English in which a single sentence might switch languages several times. Purists have long seen it as a sign of decline; a growing number of musicians, writers and linguists see it instead as proof that the culture is alive and adapting. In Nova Scotia, Acadian communities in places such as Clare, Argyle and Chéticamp have their own distinctive ways of speaking, and the province has its own French-language university, Université Sainte-Anne, at Church Point.",
+   "None of this means that the future is secure. Small communities everywhere are losing young people to the cities, and French in the Maritimes is under constant pressure from the English that surrounds it. But the story of the Acadians is, in a sense, a story of people who were supposed to disappear and conspicuously failed to do so. Once a year, at least, they make sure that nobody can fail to hear them."
+  ],
+  "glossary": [
+   {"word": "organized chaos", "meaning": "a situation that looks wild and disorganized but is actually planned", "es": "caos organizado", "ca": "caos organitzat"},
+   {"word": "upheaval", "meaning": "a sudden, violent change that affects many people's lives", "es": "convulsión, trastorno", "ca": "trasbals, sotragada"},
+   {"word": "defiance", "meaning": "open refusal to obey or to give in", "es": "desafío", "ca": "desafiament"},
+   {"word": "Purists", "meaning": "people who want a language or practice to stay 'pure' and unchanged", "es": "puristas", "ca": "puristes"},
+   {"word": "conspicuously", "meaning": "in a very obvious way that attracts attention", "es": "de forma llamativa", "ca": "de manera cridanera"}
+  ],
+  "questions": [
+   {"type": "mcq", "q": "What is the main message of the Tintamarre, according to the writer?", "options": ["Acadians are proud to have survived and want to be noticed.", "Acadians want to return to France.", "Acadians want to forget the past."], "explain": "\"We are still here, and we are not going to be quiet about it.\""},
+   {"type": "mcq", "q": "Why does the writer describe the first Tintamarre as \"a deliberate act of defiance\"?", "options": ["It answered a tragedy with a loud celebration instead of silence.", "It broke the law in New Brunswick.", "It was organized against the wishes of Acadian leaders."], "explain": "\"Choosing to remember a tragedy with a celebration, and a deafening one at that\": after years of keeping a low profile."},
+   {"type": "tfng", "q": "Before La Sagouine, the way ordinary Acadians spoke was often regarded as inferior.", "answer": "true", "explain": "It \"had often been treated as something to be ashamed of, a 'bad' French to be corrected at school\"."},
+   {"type": "tfng", "q": "Pélagie-la-Charrette was the first novel written in Acadian French.", "answer": "ng", "explain": "The text says Maillet was the first writer from outside Europe to win the Goncourt, but nothing about the first Acadian novel."},
+   {"type": "mcq", "q": "How does the writer present the two views of Chiac?", "options": ["as a disagreement between purists and those who see it as a sign of life", "as a mistake that linguists are trying to correct", "as a language spoken only in Nova Scotia"], "explain": "Purists see \"decline\"; musicians, writers and linguists see \"proof that the culture is alive and adapting\"."},
+   {"type": "mcq", "q": "What is the tone of the final paragraph?", "options": ["realistic but quietly admiring", "angry and bitter", "completely optimistic"], "explain": "It admits that \"the future is not secure\" but admires people who \"conspicuously failed\" to disappear."}
+  ]
+ }
+}

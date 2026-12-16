@@ -1,0 +1,45 @@
+{
+ "place": "jamaica", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Why Do We Love Underdogs?",
+ "task": "Give a talk answering the question **\"Why do we love underdogs, and is it always a good thing?\"** Use the Jamaican bobsleigh team and one example of your own (a sports team, athlete, film, musician, game, or someone you know). Explain at least two reasons for our love of underdogs, consider a downside, and reach a nuanced conclusion.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "Cheering for the Crash",
+  "parts": [
+   { "label": "Hook", "text": "In 1988, a Jamaican bobsleigh team crashed on live television at the Winter Olympics, and somehow became the most popular athletes of the Games. Nobody remembers who won that event. Everybody remembers the team that walked their sled to the finish line. That tells us something rather strange about ourselves.", "note": "A **paradox** (the losers are remembered, the winners forgotten) makes a powerful hook." },
+   { "label": "Reason one", "text": "I think the first reason is identification. Very few of us are champions; most of us are, most of the time, slightly out of our depth. When we watch someone succeed against the odds, we're really watching a version of ourselves, and their success feels like permission to try.", "note": "Give a **reason** and explain the psychology clearly. *Against the odds* comes from this level's grammar." },
+   { "label": "Reason two and downside", "text": "The second reason is fairness. We like stories in which effort and courage count for more than money and advantages. That said, there's a downside. Sometimes we love underdogs only as long as they keep losing charmingly. The moment they start winning seriously, we turn on them. And a lot of 'underdog' stories, the film version of the bobsleigh team included, are at odds with the facts, because the truth isn't dramatic enough.", "note": "*That said* introduces a **downside**, which makes the talk more mature. *At odds with* is a fixed phrase from this level." },
+   { "label": "Nuanced conclusion", "text": "So, is our love of underdogs a good thing? Mostly, yes, because it reminds us that trying matters. But real respect means taking underdogs seriously, not just enjoying their struggle. The Jamaican team didn't want our sympathy; they wanted to go faster. Thank you.", "note": "A **nuanced** answer (mostly yes, but…) and a memorable final line that returns to the example." }
+  ]
+ },
+ "useful": ["somehow", "That tells us something rather strange about…", "I think the first reason is…", "out of our depth", "against the odds", "feels like permission to…", "count for more than…", "That said, there's a downside.", "at odds with the facts", "Mostly, yes, because…, but…"],
+ "think": [
+  "Which underdog do you love (in sport, music, film, games, school or your family)? Why?",
+  "How did you feel when they succeeded? Or when they failed?",
+  "Why do people identify with underdogs? Does it say something about fairness?",
+  "Have you ever stopped supporting an underdog once they became successful? Why?",
+  "Do films and the media exaggerate underdog stories? Give an example."
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Crash, cheers, paradox" },
+  { "label": "Reason one", "hint": "A version of ourselves" },
+  { "label": "Reason two and downside", "hint": "Fairness, then we turn" },
+  { "label": "Nuanced conclusion", "hint": "Respect, not sympathy" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used the Jamaican bobsleigh team and an example of my own.",
+  "I gave two clear reasons and at least one downside.",
+  "I used at least two fixed prepositional phrases (*against the odds, at odds with, in the wake of*).",
+  "My conclusion was nuanced and linked back to my opening example.",
+  "I used pauses and stress to highlight my key points."
+ ],
+ "discuss": [
+  "Why do you think the film Cool Runnings changed so many facts? Is that acceptable?",
+  "Is it more inspiring to watch someone talented win easily or someone ordinary win with difficulty?",
+  "Can a whole country be an underdog? Which countries or cities have surprised the world?",
+  "Have you ever been an underdog? What happened?"
+ ]
+}

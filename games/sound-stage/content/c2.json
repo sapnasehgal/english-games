@@ -1,0 +1,328 @@
+{
+ "songs": [
+  {
+   "title": "Left on Read",
+   "topic": "Texting",
+   "grammar": "Past modals and the unreal past",
+   "lines": [
+    "You must have ___ my message hours ago,",
+    "Two little ticks are all I've got to ___.",
+    "You can't have been ___ all this time,",
+    "You've posted twenty stories. What a ___!",
+    "I'd rather you ___ me to my face",
+    "Than leave me floating out in empty ___.",
+    "It's time I ___ my phone away:",
+    "Tomorrow is a brand-new ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "seen",
+      "saw",
+      "see"
+     ],
+     "why": "must have + past participle: you must have seen it (I'm sure you did)."
+    },
+    {
+     "options": [
+      "show",
+      "showing",
+      "shown"
+     ],
+     "why": "have got to + base form: all I've got to show. It rhymes with \"ago\"."
+    },
+    {
+     "options": [
+      "sleeping",
+      "slept",
+      "sleep"
+     ],
+     "why": "can't have been + -ing: I'm sure you weren't sleeping the whole time."
+    },
+    {
+     "options": [
+      "crime",
+      "shame",
+      "joke"
+     ],
+     "why": "\"Crime\" rhymes with \"time\". (It's a joke: ignoring a text isn't really a crime!)"
+    },
+    {
+     "options": [
+      "told",
+      "tell",
+      "telling"
+     ],
+     "why": "I'd rather + someone + past simple: I'd rather you told me."
+    },
+    {
+     "options": [
+      "space",
+      "room",
+      "chat"
+     ],
+     "why": "\"Space\" rhymes with \"face\"."
+    },
+    {
+     "options": [
+      "put",
+      "puts",
+      "putting"
+     ],
+     "why": "It's time + past simple: It's time I put (past of put = put)."
+    },
+    {
+     "options": [
+      "day",
+      "night",
+      "week"
+     ],
+     "why": "\"Day\" rhymes with \"away\"."
+    }
+   ]
+  },
+  {
+   "title": "Main Character",
+   "topic": "Confidence",
+   "grammar": "Cleft sentences",
+   "lines": [
+    "What I need ___ a little more light,",
+    "All I want is to get this ___.",
+    "It's not the crowd ___ makes me shake,",
+    "It's every step I'm scared to ___.",
+    "The thing ___ I've learned is this:",
+    "Each chance you skip is a chance you ___.",
+    "So this is where I make my ___:",
+    "The main character, playing my ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "is",
+      "are",
+      "be"
+     ],
+     "why": "What-cleft: What I need is… (singular verb)."
+    },
+    {
+     "options": [
+      "right",
+      "good",
+      "done"
+     ],
+     "why": "\"Get this right\" = do it correctly. It rhymes with \"light\"."
+    },
+    {
+     "options": [
+      "that",
+      "what",
+      "where"
+     ],
+     "why": "It-cleft: It's not X that…"
+    },
+    {
+     "options": [
+      "take",
+      "make",
+      "do"
+     ],
+     "why": "We TAKE a step (not make). \"Take\" rhymes with \"shake\"."
+    },
+    {
+     "options": [
+      "that",
+      "what",
+      "who"
+     ],
+     "why": "The thing that… (never \"the thing what\")."
+    },
+    {
+     "options": [
+      "miss",
+      "lose",
+      "skip"
+     ],
+     "why": "\"Miss\" rhymes with \"this\", and we miss a chance."
+    },
+    {
+     "options": [
+      "start",
+      "starts",
+      "starting"
+     ],
+     "why": "Here start is a noun: make my start. It rhymes with \"part\"."
+    },
+    {
+     "options": [
+      "part",
+      "role",
+      "game"
+     ],
+     "why": "Play a part = play a role in a story. \"Part\" rhymes with \"start\"."
+    }
+   ]
+  },
+  {
+   "title": "Plot Twist",
+   "topic": "Surprise",
+   "grammar": "Inversion after so, such, only, no sooner, not until",
+   "lines": [
+    "So strange ___ the ending, no one saw it come,",
+    "Such was the silence, everyone went ___.",
+    "Only then ___ I see what I had missed:",
+    "The hero was the villain! What a ___!",
+    "No sooner had the credits ___ to roll",
+    "Than everybody ___ to lose control.",
+    "Not until the lights came on ___ we breathe;",
+    "Some stories never let you ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "was",
+      "it was",
+      "were"
+     ],
+     "why": "So + adjective + be + subject: So strange was the ending."
+    },
+    {
+     "options": [
+      "numb",
+      "quiet",
+      "still"
+     ],
+     "why": "\"Numb\" rhymes with \"come\"."
+    },
+    {
+     "options": [
+      "did",
+      "had",
+      "do"
+     ],
+     "why": "Only then + did + subject: Only then did I see."
+    },
+    {
+     "options": [
+      "twist",
+      "turn",
+      "shock"
+     ],
+     "why": "A plot twist! \"Twist\" almost rhymes with \"missed\"."
+    },
+    {
+     "options": [
+      "begun",
+      "began",
+      "begin"
+     ],
+     "why": "No sooner had + past participle: had begun."
+    },
+    {
+     "options": [
+      "seemed",
+      "seems",
+      "seeming"
+     ],
+     "why": "Past simple in the 'than' part: everybody seemed."
+    },
+    {
+     "options": [
+      "did",
+      "had",
+      "do"
+     ],
+     "why": "Not until… + did + subject: did we breathe."
+    },
+    {
+     "options": [
+      "leave",
+      "go",
+      "stop"
+     ],
+     "why": "\"Leave\" almost rhymes with \"breathe\". Some stories stay with you."
+    }
+   ]
+  },
+  {
+   "title": "If It Weren't for You",
+   "topic": "Friendship",
+   "grammar": "Were it not for / Had it not been for / But for / as if",
+   "lines": [
+    "Were it not ___ you, I'd be on my own,",
+    "Just me and the glow of my ___.",
+    "Had it not ___ for that rainy day,",
+    "We'd never have met in that tiny ___.",
+    "You talk to me as if you'd ___ me for years,",
+    "You laugh at my jokes and you dry all my ___.",
+    "But for your help, I'd have ___ my way,",
+    "So thank you, my friend, for every ___."
+   ],
+   "gaps": [
+    {
+     "options": [
+      "for",
+      "by",
+      "of"
+     ],
+     "why": "Were it not for… = If it weren't for…"
+    },
+    {
+     "options": [
+      "phone",
+      "screen",
+      "room"
+     ],
+     "why": "\"Phone\" rhymes with \"own\"."
+    },
+    {
+     "options": [
+      "been",
+      "be",
+      "being"
+     ],
+     "why": "Had it not been for… = If it hadn't been for…"
+    },
+    {
+     "options": [
+      "café",
+      "bus stop",
+      "station"
+     ],
+     "why": "\"Café\" rhymes with \"day\"."
+    },
+    {
+     "options": [
+      "known",
+      "knew",
+      "know"
+     ],
+     "why": "as if + past perfect: as if you'd known me (but you haven't)."
+    },
+    {
+     "options": [
+      "tears",
+      "eyes",
+      "face"
+     ],
+     "why": "\"Tears\" rhymes with \"years\"."
+    },
+    {
+     "options": [
+      "lost",
+      "lose",
+      "losing"
+     ],
+     "why": "But for = if it hadn't been for → I'd have lost."
+    },
+    {
+     "options": [
+      "day",
+      "night",
+      "time"
+     ],
+     "why": "\"Day\" rhymes with \"way\"."
+    }
+   ]
+  }
+ ]
+}

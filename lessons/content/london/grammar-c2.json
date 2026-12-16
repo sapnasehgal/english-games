@@ -1,0 +1,33 @@
+{
+ "place": "london", "level": "C2",
+ "title": "Past Forms That Aren't About the Past",
+ "topic": "The unreal past and distancing: it's (high) time, would rather, as if, suppose, and polite past forms",
+ "explain": [
+  "A past form often signals **distance from reality**, not past time. After **it's time / it's high time**, **would rather + another subject**, **suppose / supposing** and **as if / as though** (for something unreal), we use a past form to talk about the present or future: *It's high time the council **fixed** the bridge.* *I'd rather you **didn't film** me.*",
+  "To refer to an unreal **past**, move one step further back, into the **past perfect**: *I'd rather you **hadn't told** her.* *Watson talks about Holmes as if he **had invented** detection himself.*",
+  "With **as if / as though**, a **present** form means the situation is possible or likely: *It looks as if it**'s going** to rain.* A **past** form makes it unreal or doubtful: *She talks to me as if I **were** six.* In formal English, **were** is used for all persons.",
+  "Past forms also create **social distance**, which makes requests and statements more polite or tentative: *I **was wondering** if you could help.* *We **had hoped** to finish by June.* (= but we probably won't).",
+  "**Would rather** + the **same** subject takes the base form, not a past form: *I'd rather **walk**.* (✗ *I'd rather walked.*)"
+ ],
+ "examples": [
+  { "en": "It's high time the city **did** something about the noise.", "note": "it's high time + past simple = it should happen now (criticism)" },
+  { "en": "I'd rather you **didn't mention** it to anyone.", "note": "would rather + another subject + past = present/future wish" },
+  { "en": "He behaved as though nothing **had happened**.", "note": "as though + past perfect = unreal past" },
+  { "en": "Suppose the river **flooded** tonight: where would you go?", "note": "suppose + past = imaginary situation" },
+  { "en": "I **was hoping** you might read my draft.", "note": "past continuous = polite distance, not past time" }
+ ],
+ "es": "Como en español (*Ya es hora de que **arreglaran**…*, *Preferiría que no lo **dijeras***), el pasado expresa algo irreal. Pero en inglés no hay subjuntivo aparte: se usa el pasado simple o *were*.",
+ "ca": "Com en català (*Ja és hora que ho **arreglessin**…*, *M'estimaria més que no ho **diguessis***), el passat expressa una cosa irreal. Però en anglès no hi ha subjuntiu a part: s'usa el passat simple o *were*.",
+ "questions": [
+  { "type": "mcq", "q": "It's high time somebody ___ the truth about that building.", "options": ["told", "tells", "will tell"], "explain": "**It's high time** + past simple to say something should already be happening." },
+  { "type": "mcq", "q": "Which sentence describes a situation the speaker thinks is probably TRUE?", "options": ["It sounds as if the bridge is closed again.", "He acts as if he owned the bridge.", "She spoke as though she had built the bridge herself."], "explain": "A **present** form after *as if* (*is closed*) = likely to be true. Past forms (*owned, had built*) = unreal." },
+  { "type": "gap", "q": "I'd rather you ___ (not / post) that photo of me online.", "answer": ["didn't post", "did not post"], "explain": "**Would rather** + another person + past simple: *I'd rather you didn't post*." },
+  { "type": "gap", "q": "Now I wish I'd kept quiet. I'd rather you ___ (not / tell) her what I said last night.", "answer": ["hadn't told", "had not told"], "explain": "An unreal **past**: would rather + another subject + **past perfect**." },
+  { "type": "gap", "q": "He describes Victorian London as if he ___ (live) there himself. (unreal past)", "answer": ["had lived"], "explain": "*As if* + past perfect: it's impossible that he lived there, so we go one step back in time." },
+  { "type": "fix", "q": "It's time we leave: the last train goes at midnight.", "answer": "It's time we left: the last train goes at midnight.", "accept": ["It's time we left; the last train goes at midnight.", "It's time we left. The last train goes at midnight.", "It's time for us to leave: the last train goes at midnight."], "explain": "**It's time** + subject + **past simple**: *It's time we left* (or *It's time for us to leave*)." },
+  { "type": "fix", "q": "I'd rather took the bus than walk in this rain.", "answer": "I'd rather take the bus than walk in this rain.", "accept": ["I would rather take the bus than walk in this rain."], "explain": "Same subject (*I … I*) → **would rather + base form**: *I'd rather take*." },
+  { "type": "mcq", "q": "Which sentence uses a past form to be polite, NOT to talk about the past?", "options": ["I was wondering whether you'd lend me your notes.", "I was walking home when it started to rain.", "I wondered why nobody had called."], "explain": "*I was wondering…* refers to **now**: the past form simply makes the request softer." },
+  { "type": "order", "words": ["Supposing", "you", "lost", "your", "phone", "in", "the", "Thames"], "answer": "Supposing you lost your phone in the Thames", "accept": ["Supposing you lost your phone in the Thames?"], "explain": "**Supposing** + past simple imagines an unlikely situation (now or in the future)." },
+  { "type": "order", "words": ["She", "treats", "me", "as", "if", "I", "were", "a", "tourist"], "answer": "She treats me as if I were a tourist", "accept": ["She treats me as if I were a tourist."], "explain": "*As if* + **were** (formal, all persons): the comparison is unreal." }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "place": "seoul", "level": "C2",
+ "genre": "Opinion essay",
+ "title": "Is a Translated Story Still the Same Story?",
+ "task": "Write an opinion essay answering the question **\"Is a translated story still the same story?\"** Use the yellow \"camellias\" of Kim Yu-jeong's story as one example, and add **an example of your own**: a book, film, series, song or joke you know in two languages, or one that never quite worked in translation. Acknowledge the opposing view, and reach a clear, nuanced position.",
+ "words": [300, 380],
+ "model": {
+  "title": "Something Always Falls Between",
+  "parts": [
+   { "label": "Introduction", "text": "Most of the stories I loved as a child, I read in translation, and it never once occurred to me that I was reading anything less than the real thing. It was only when I read a favorite book in its original language, years later, that I discovered the jokes I remembered were not quite the jokes the author had written.", "note": "A **personal opening** makes the question matter. The last clause hints at the writer's position without stating it yet." },
+   { "label": "Opposing view", "text": "There is, admittedly, a strong case that a good translation is the same story. Plot, characters and themes cross languages remarkably well. A reader in Madrid and a reader in Seoul will both understand that the boy in Kim Yu-jeong's \"Camellias\" has completely misread a girl's crush, and both will laugh at the same moment.", "note": "**Concede** the opposing view fairly and support it with a concrete example. *Admittedly* signals the concession." },
+   { "label": "Your argument", "text": "What does not cross so easily is texture. In the original, the flowers the couple fall into are yellow, because in the local dialect the word meant the blossom of the spicebush, not the red camellia. Any English title must choose between the familiar flower and the true one. Multiply that tiny choice by every pun, every dialect word and every rhythm in a book, and the translated story begins to drift, gently but steadily, away from its original.", "note": "Your **main argument** uses a precise example and a general principle (*Multiply that tiny choice…*). The vocabulary is exact: *texture, drift, gently but steadily*." },
+   { "label": "Conclusion", "text": "So is a translated story the same story? Not quite, and I think honesty about that is a strength, not a weakness. A translation is less a copy than a second performance of the same piece of music: recognizable, often beautiful, and always slightly different. The only real mistake would be to read it as if nothing had been lost.", "note": "A **nuanced conclusion**: the writer answers the question clearly but avoids an extreme. The **analogy** (*a second performance of the same piece of music*) makes the idea memorable." }
+  ]
+ },
+ "useful": ["It never once occurred to me that…", "It was only when… that…", "There is, admittedly, a strong case that…", "remarkably well", "What does not cross so easily is…", "Multiply that by…", "gently but steadily", "less a … than a …", "Not quite, and…", "The only real mistake would be to…"],
+ "think": [
+  "Which book, film, series, song or joke do you know in two languages? What changes between the versions?",
+  "Have you ever tried to translate a joke, a slang word or a saying for a friend? What happened?",
+  "What crosses languages easily (plot, characters, emotions)? What doesn't (puns, dialect, rhythm, cultural references)?",
+  "Should translators stay close to the original words or change things so that the new readers react the same way?",
+  "What is your overall answer to the question? What analogy or image could express it?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "A personal experience with translation that leads into the question. Hint at your position.", "starters": ["Most of the … I loved…, I read/watched in translation…", "It was only when… that I…"] },
+  { "label": "Opposing view", "hint": "Concede the strongest argument that a translation is the same story, with an example.", "starters": ["There is, admittedly, a strong case that…", "… cross languages remarkably well."] },
+  { "label": "Your argument", "hint": "What gets lost or changed, with the camellias and your own precise example, plus a general principle.", "starters": ["What does not cross so easily is…", "Multiply that tiny choice by…"] },
+  { "label": "Conclusion", "hint": "Answer the question clearly but with nuance. Use an analogy or image to finish.", "starters": ["So is a translated story the same story? …", "A translation is less a … than a…"] }
+ ],
+ "checklist": [
+  "My position is clear by the end, and it is nuanced rather than extreme.",
+  "I conceded the opposing view fairly, with an example.",
+  "I used the camellias example AND a precise example of my own.",
+  "I used at least one analogy or image to express an abstract idea.",
+  "My vocabulary is precise (for example *texture, drift, nuance, rendering*) and I avoided vague words like *things* and *stuff*.",
+  "Each paragraph has a clear job, and my linking (*admittedly, what does not…, so…*) guides the reader."
+ ],
+ "improve": "Find your weakest example and replace it with a specific word, line or scene that a reader could look up."
+}

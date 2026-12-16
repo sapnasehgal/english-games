@@ -258,6 +258,73 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "Twain, M.",
+     "year": "1869",
+     "title": "The Innocents Abroad. Hartford: American Publishing Company. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/3176"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "year": "2023",
+     "title": "Airport tunnel to open on 31st March 2023",
+     "url": "https://www.gibraltar.gov.gi/press-releases/airport-tunnel-to-open-on-31st-march-2023-1772023-8730"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "year": "2023",
+     "title": "Government and MOD sign Memorandum of Understanding to allow continued pedestrian access across the runway",
+     "url": "https://www.gibraltar.gov.gi/press-releases/government-and-mod-sign-memorandum-of-understanding-to-allow-continued-pedestrian-access-across-the-runway-1752023-8728"
+    },
+    {
+     "who": "Visit Gibraltar (Gibraltar Tourist Board)",
+     "title": "Visit Gibraltar",
+     "url": "https://www.visitgibraltar.gi/"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Colons",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/colons"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Semicolons",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/semicolons"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Dashes",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/dashes"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reporting verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reporting verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Twain, M.",
+     "year": "1869",
+     "title": "The Innocents Abroad. Hartford: American Publishing Company. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/3176"
+    }
+   ]
   }
  }
 }

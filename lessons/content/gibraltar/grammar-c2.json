@@ -1,0 +1,32 @@
+{
+ "place": "gibraltar", "level": "C2",
+ "title": "Punctuation with Attitude",
+ "topic": "Punctuation for effect (colon, semicolon, dash, brackets) and reporting verbs that show attitude",
+ "explain": [
+  "A **colon** ( : ) introduces something the first part has prepared us for: an explanation, a list or a punchline. *Every guide told the same story: the Queen's Chair.* A **semicolon** ( ; ) joins two closely related complete sentences without *and* or *but*: *The view was magnificent; the guide was not.*",
+  "A **dash** ( — ) is more informal and dramatic. Use one for a sudden twist or afterthought, and a pair around an interruption: *He started the legend again — for the third time.* *The soldier — who looked very proud of himself — began.* **Brackets** make an aside quieter than dashes: *The siege lasted nearly four years (it failed).*",
+  "**Reporting verbs** show the writer's attitude. Compare: *He **claimed** the queen never moved* (doubt), *He **insisted** that it was true* (forcefully, despite disagreement), *He **conceded** that it might be a legend* (admitted reluctantly), *She **alleged** that the guides invented it* (accused without proof), *He **maintained** that…* (kept saying).",
+  "Learn the patterns: ***accuse** someone **of** + -ing*, ***deny** + -ing*, ***urge / warn** someone **to** + infinitive*, ***concede / admit / insist that** + clause*, ***apologise for** + -ing*."
+ ],
+ "examples": [
+  { "en": "Twain had one request: no more legends.", "note": "colon before the 'answer' the reader is waiting for" },
+  { "en": "The guides loved the story; the tourists had heard enough.", "note": "semicolon joins two balanced sentences" },
+  { "en": "He promised never to swear again — and then he did.", "note": "dash for a comic twist" },
+  { "en": "The guide insisted that the legend was true.", "note": "insist = say firmly, despite doubt" },
+  { "en": "Twain apologised for using strong language.", "note": "apologise for + -ing" }
+ ],
+ "es": "El punto y coma (;) se usa en inglés igual que en español, pero el guion largo (—) se usa mucho más en inglés para interrupciones y giros. Ojo: *deny* va con -ing (*He denied telling…*), no con *that* siempre.",
+ "ca": "El punt i coma (;) s'usa en anglès igual que en català, però el guió llarg (—) s'usa molt més en anglès per a interrupcions i girs. Compte: *deny* va amb -ing (*He denied telling…*), no sempre amb *that*.",
+ "questions": [
+  { "type": "mcq", "q": "Which sentence uses the semicolon correctly?", "options": ["The Rock is small; its history is enormous.", "The Rock is small; and its history is enormous.", "The Rock; is small but its history is enormous."], "explain": "A semicolon joins **two complete sentences** without *and/but*." },
+  { "type": "mcq", "q": "\"The guide ___ that the story might not be completely true.\" (He admitted it reluctantly.)", "options": ["conceded", "insisted", "alleged"], "explain": "**Concede** = admit, often reluctantly." },
+  { "type": "gap", "q": "The tourists accused the guide ___ inventing the whole legend.", "answer": ["of"], "explain": "**Accuse someone of + -ing**." },
+  { "type": "gap", "q": "Twain apologised ___ losing his temper on the Rock.", "answer": ["for"], "explain": "**Apologise for + -ing**." },
+  { "type": "gap", "q": "The guide denied ___ (tell) the same story every day.", "answer": ["telling"], "explain": "**Deny + -ing**." },
+  { "type": "mcq", "q": "Which punctuation mark best fits? \"Twain wanted only one thing ___ silence.\"", "options": [":", ";", ","], "explain": "A **colon** introduces what the first part prepared us for." },
+  { "type": "fix", "q": "The guide warned us not climbing the Rock in the midday heat.", "answer": "The guide warned us not to climb the Rock in the midday heat.", "explain": "**Warn someone (not) to + infinitive**." },
+  { "type": "fix", "q": "She insisted me to take a photo of the Queen's Chair.", "answer": "She insisted that I take a photo of the Queen's Chair.", "accept": ["She insisted that I should take a photo of the Queen's Chair.", "She insisted on my taking a photo of the Queen's Chair.", "She insisted on me taking a photo of the Queen's Chair.", "She urged me to take a photo of the Queen's Chair."], "explain": "*Insist* doesn't take *someone + to*: use **insist that I (should) take** or **insist on my taking**." },
+  { "type": "order", "words": ["The", "view", "was", "magnificent;", "the", "guide", "was", "not"], "answer": "The view was magnificent; the guide was not", "accept": ["The view was magnificent; the guide was not."], "explain": "Two balanced sentences joined by a semicolon, with the second shortened for effect." },
+  { "type": "order", "words": ["He", "urged", "us", "to", "check", "the", "tide", "times"], "answer": "He urged us to check the tide times", "accept": ["He urged us to check the tide times."], "explain": "**Urge someone to + infinitive**." }
+ ]
+}

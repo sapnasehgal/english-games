@@ -114,10 +114,10 @@
 // Logged in: stamps from A2 up to the profile level. Not logged in: every level.
 function studentLevel() {
   const A = Cove.Auth;
-  if (!A) return "C1";
+  if (!A) return "C2";
   const loggedIn = A.state.user || (!A.state.ready && A.cachedProfile());
   const profile = A.state.profile || (loggedIn ? A.cachedProfile() : null);
-  return profile?.level || "C1";
+  return profile?.level || "C2";
 }
 function renderPassport() {
   const targetLevel = studentLevel();

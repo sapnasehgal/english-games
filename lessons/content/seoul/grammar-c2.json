@@ -1,0 +1,32 @@
+{
+ "place": "seoul", "level": "C2",
+ "title": "Modals with Attitude",
+ "topic": "Modals for habits, attitude and likelihood: will/would for typical behavior, may well, might as well, be bound to, and 'should' for surprise",
+ "explain": [
+  "**Will** and **would** can describe typical or habitual behavior, often with a hint of irritation, especially when **stressed** in speech: *She **will** keep starting chicken fights!* (= she always does, and it's annoying). *He **would** say that, wouldn't he?* (= that's typical of him).",
+  "**May well / might well / could well** = it's quite likely: *The store **may well** be open all night.* **Be bound to / be sure to** = it's almost certain: *If you eat there every night, you**'re bound to** meet the same people.*",
+  "**Might as well / may as well** = there's no better option, so let's do it (often with a shrug): *The bus has gone. We **might as well** walk.* (✗ *We may well walk* has a different meaning: 'we'll probably walk'.)",
+  "**Should** after expressions of surprise, regret or opinion (*It's odd that…, It's a shame that…, I'm surprised that…*) emphasizes our attitude: *It's strange that she **should** be so angry about some potatoes.*"
+ ],
+ "examples": [
+  { "en": "My brother **will** leave his socks in the kitchen.", "note": "will = annoying typical behavior" },
+  { "en": "Of course she blamed me. She **would**.", "note": "would = that's exactly what you'd expect from her" },
+  { "en": "The translation **may well** lose some of the humor.", "note": "may well = quite likely" },
+  { "en": "Nobody's going to eat these potatoes. We **might as well** finish them.", "note": "might as well = no better option" },
+  { "en": "It's a pity that such a funny writer **should** have died so young.", "note": "should = adds the speaker's feeling" }
+ ],
+ "es": "*Might as well* equivale a *ya puestos* o *más vale que*: *We might as well walk* = *Ya puestos, vamos andando*. Y *She WILL keep doing it* expresa fastidio, como *¡Siempre tiene que…!*.",
+ "ca": "*Might as well* equival a *ja posats* o *més val que*: *We might as well walk* = *Ja posats, anem a peu*. I *She WILL keep doing it* expressa fastig, com *Sempre ha de…!*.",
+ "questions": [
+  { "type": "mcq", "q": "\"My roommate WILL leave dirty dishes in the sink.\" What does the speaker mean?", "options": ["The roommate always does it, and it's annoying.", "The roommate is going to do it tomorrow.", "The roommate has promised to do it."], "explain": "Stressed **will** = typical, irritating behavior." },
+  { "type": "mcq", "q": "The last train has gone and there are no taxis. We ___ walk home.", "options": ["might as well", "may well", "are bound to"], "explain": "**Might as well** = there's no better option." },
+  { "type": "gap", "q": "If you eat at the same convenience store every night, you're ___ (almost certain) get to know the staff. (two words)", "answer": ["bound to"], "explain": "**Be bound to** = almost certain." },
+  { "type": "gap", "q": "Don't throw the old letters away: they ___ ___ be valuable one day. (it's quite likely)", "answer": ["may well", "might well", "could well"], "explain": "**May / might / could well** = quite likely." },
+  { "type": "gap", "q": "It's surprising that someone so shy ___ become a famous singer.", "answer": ["should"], "explain": "**Should** after an expression of surprise adds the speaker's attitude." },
+  { "type": "fix", "q": "He would say that, would he?", "answer": "He would say that, wouldn't he?", "explain": "The tag after *would say* is negative: **wouldn't he?** It means 'that's typical of him'." },
+  { "type": "fix", "q": "It's raining anyway, so we may well stay inside and watch a film.", "answer": "It's raining anyway, so we might as well stay inside and watch a film.", "accept": ["It's raining anyway, so we may as well stay inside and watch a film.", "It's raining anyway, so we might as well stay inside and watch a movie."], "explain": "The meaning is 'there's no better option' → **might as well** / **may as well**." },
+  { "type": "mcq", "q": "Which sentence means it's quite likely that the story will be adapted?", "options": ["The story may well be made into a drama.", "The story might as well be made into a drama.", "The story will be made into a drama, it always is."], "explain": "**May well** = quite likely. *Might as well* = no better option." },
+  { "type": "order", "words": ["She", "will", "keep", "starting", "fights", "with", "our", "rooster"], "answer": "She will keep starting fights with our rooster", "accept": ["She will keep starting fights with our rooster!", "She will keep starting fights with our rooster."], "explain": "*Will keep* + -ing = annoying, repeated behavior." },
+  { "type": "order", "words": ["It's", "odd", "that", "he", "should", "refuse", "the", "potatoes"], "answer": "It's odd that he should refuse the potatoes", "accept": ["It's odd that he should refuse the potatoes."], "explain": "*It's odd that* + **should** + base verb expresses surprise." }
+ ]
+}

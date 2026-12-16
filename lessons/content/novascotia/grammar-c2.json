@@ -1,0 +1,32 @@
+{
+ "place": "novascotia", "level": "C2",
+ "title": "Passives with Personality",
+ "topic": "Advanced passives: get-passives, have/get something done, passive infinitives and gerunds, and prepositional verbs",
+ "explain": [
+  "The **get-passive** is more informal than *be* and often suggests something unexpected, unwanted or the result of effort: *He **got arrested** at the protest.* *She finally **got promoted**.*",
+  "**Have / get something done** (the causative) says that someone else does a job for us, or that something bad happens to us: *We**'re having** the roof **repaired**.* *He **had his phone stolen** on the bus.*",
+  "**Passive infinitives and gerunds** follow the verb or expression that normally takes *to* or *-ing*: *Nobody likes **being laughed at**.* *The flag is **to be raised** at noon.* Use the **perfect** form for an earlier time: *The pit is said **to have been dug** in the 1700s.* *She denied **having been told**.*",
+  "With **prepositional and phrasal verbs**, keep the preposition after the verb in the passive: *The Acadians **were looked down on** for the way they spoke.* *The plan **has been called off**.*"
+ ],
+ "examples": [
+  { "en": "Three treasure hunters **got trapped** when the shaft flooded.", "note": "get-passive: something unexpected and unwanted" },
+  { "en": "We **had our boat checked** before the trip.", "note": "causative: someone else did it for us" },
+  { "en": "The island is believed **to have been searched** hundreds of times.", "note": "perfect passive infinitive: earlier time" },
+  { "en": "Nobody enjoys **being told** that their accent is 'wrong'.", "note": "passive gerund after enjoy" },
+  { "en": "Her play **was talked about** all over Canada.", "note": "prepositional verb: keep the preposition" }
+ ],
+ "es": "*Have something done* no tiene equivalente directo: *Me **cortaron** el pelo* / *Me **hice** cortar el pelo* → *I **had my hair cut***. Y en pasiva, la preposición se queda detrás del verbo: *was laughed **at***.",
+ "ca": "*Have something done* no té equivalent directe: *Em **van tallar** els cabells* / *Em **vaig fer** tallar els cabells* → *I **had my hair cut***. I en passiva, la preposició es queda darrere del verb: *was laughed **at***.",
+ "questions": [
+  { "type": "mcq", "q": "Which sentence means that someone else repaired the boat FOR them?", "options": ["They had the boat repaired.", "They repaired the boat.", "They had repaired the boat."], "explain": "**Have + object + past participle** = the causative: someone else did the job." },
+  { "type": "gap", "q": "He ___ (his wallet / steal) on the ferry last summer. (use have)", "answer": ["had his wallet stolen"], "explain": "*Have something done* can describe something bad that happens to us: **had his wallet stolen**." },
+  { "type": "gap", "q": "The first shaft is thought ___ (dig) by three teenagers in 1795.", "answer": ["to have been dug"], "explain": "Earlier time + passive → perfect passive infinitive: **to have been dug**." },
+  { "type": "gap", "q": "Most teenagers hate ___ (tell) what to wear.", "answer": ["being told"], "explain": "*Hate* + -ing; the person receives the action, so the passive gerund: **being told**." },
+  { "type": "mcq", "q": "Which sentence is correct?", "options": ["Their way of speaking was laughed at for years.", "Their way of speaking was laughed for years.", "Their way of speaking was at laughed for years."], "explain": "With prepositional verbs, the preposition stays after the verb: **was laughed at**." },
+  { "type": "fix", "q": "My cousin got promote last year.", "answer": "My cousin got promoted last year.", "explain": "The get-passive needs a **past participle**: *got promoted*." },
+  { "type": "fix", "q": "The festival has been call off because of the storm.", "answer": "The festival has been called off because of the storm.", "explain": "Passive = *be* + **past participle**: *has been called off*." },
+  { "type": "mcq", "q": "Which sentence suggests surprise or bad luck most strongly?", "options": ["Our car got towed while we were at the beach.", "Our car was towed while we were at the beach.", "Someone towed our car while we were at the beach."], "explain": "The **get-passive** often adds a sense of something unexpected or unwelcome." },
+  { "type": "order", "words": ["The", "flag", "is", "to", "be", "raised", "at", "noon"], "answer": "The flag is to be raised at noon", "accept": ["The flag is to be raised at noon."], "explain": "*Be to* + passive infinitive = an official arrangement." },
+  { "type": "order", "words": ["She", "denied", "having", "been", "told", "about", "the", "plan"], "answer": "She denied having been told about the plan", "accept": ["She denied having been told about the plan."], "explain": "*Deny* + perfect passive gerund: **having been told**." }
+ ]
+}

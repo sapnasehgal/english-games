@@ -1,0 +1,145 @@
+{
+ "place": "london",
+ "level": "C2",
+ "title": "Literary London",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Ruth, a mudlark, speaking on a radio programme about hidden hobbies",
+  "script": "People imagine mudlarking is a sort of treasure hunt, and I can see why: you go down to the Thames at low tide, you look at the mud, and every so often London hands you something back. But if I'm honest, treasure has very little to do with it. Most days I come home with a pocketful of clay pipe stems, which are so common on the foreshore that you stop noticing them after a while. What keeps me coming back is something harder to put into words: the sense of touching an ordinary life. A button someone lost three hundred years ago tells you more, in a way, than a crown in a museum ever could. The word itself has quite a grim history, mind you. In Victorian London, mudlarks were desperately poor children who waded through filthy water to find scraps of coal, rope or metal to sell, and Henry Mayhew, the journalist, wrote about them with real compassion. Nowadays it's rather more regulated. You need a permit from the Port of London Authority just to search, the standard one only allows you to dig a few centimetres down, and you're expected to fill in any hole before the tide comes back. Anything that might be archaeologically significant has to be reported, so that it can be recorded even if you keep it. Some people find that irritating. I don't. The river isn't a private shop; it's the city's memory, and I'd rather we shared it. And one practical word of warning: the tide comes in far faster than you would ever believe, so never, ever go down there without checking it first.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Ruth suggest is the main appeal of mudlarking for her?",
+    "options": [
+     "a feeling of connection with ordinary people from the past",
+     "the chance of finding something valuable",
+     "the challenge of following strict rules"
+    ],
+    "explain": "She says treasure \"has very little to do with it\": what matters is \"the sense of touching an ordinary life\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Ruth implies that a lost button can be more revealing than royal objects.",
+    "answer": "true",
+    "explain": "\"A button someone lost three hundred years ago tells you more, in a way, than a crown in a museum ever could.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does Ruth present Henry Mayhew's writing about Victorian mudlarks?",
+    "options": [
+     "as sympathetic to the children",
+     "as exaggerated for effect",
+     "as critical of the children"
+    ],
+    "explain": "She says he wrote about them \"with real compassion\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Ruth has been asked to give back finds she reported to the authorities.",
+    "answer": "ng",
+    "explain": "She says finds must be reported \"even if you keep it\", but never says what happened to her own finds."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "“You Have Been in Afghanistan, I Perceive”: Meeting Sherlock Holmes",
+  "paragraphs": [
+   "In 1887, a young doctor called Arthur Conan Doyle published A Study in Scarlet, the first story about Sherlock Holmes. It is narrated by Dr John Watson, an army doctor who has come home from the war in Afghanistan wounded, bored and short of money, and who drifts, as he puts it, to “London, that great cesspool into which all the loungers and idlers of the Empire are irresistibly drained.” Needing someone to share the rent, he is introduced to a strange young man working in a hospital laboratory. Holmes grips his hand and, before Watson has said anything about himself, remarks: “You have been in Afghanistan, I perceive.” Watson is astonished. Only in the next chapter, once the two men have moved into rooms at 221B Baker Street, does Holmes explain.",
+   "> “You appeared to be surprised when I told you, on our first meeting, that you had come from Afghanistan.” “You were told, no doubt.” “Nothing of the sort. I knew you came from Afghanistan. From long habit the train of thoughts ran so swiftly through my mind, that I arrived at the conclusion without being conscious of intermediate steps. There were such steps, however. The train of reasoning ran, ‘Here is a gentleman of a medical type, but with the air of a military man. Clearly an army doctor, then. He has just come from the tropics, for his face is dark, and that is not the natural tint of his skin, for his wrists are fair. He has undergone hardship and sickness, as his haggard face says clearly. His left arm has been injured. He holds it in a stiff and unnatural manner. Where in the tropics could an English army doctor have seen much hardship and got his arm wounded? Clearly in Afghanistan.’ The whole train of thought did not occupy a second. I then remarked that you came from Afghanistan, and you were astonished.”",
+   "> “It is simple enough as you explain it,” I said, smiling. “You remind me of Edgar Allen[1] Poe’s Dupin. I had no idea that such individuals did exist outside of stories.” Sherlock Holmes rose and lit his pipe. “No doubt you think that you are complimenting me in comparing me to Dupin,” he observed. “Now, in my opinion, Dupin was a very inferior fellow. That trick of his of breaking in on his friends’ thoughts with an apropos remark after a quarter of an hour’s silence is really very showy and superficial. He had some analytical genius, no doubt; but he was by no means such a phenomenon as Poe appeared to imagine.”",
+   "Doyle’s method here became the formula for almost every Holmes story that followed: first astonish the reader, then explain, so that the trick looks obvious only afterwards. It is worth looking closely at the explanation, though. Holmes calls his method deduction, but most of his steps are really educated guesses. A tanned face with pale wrists proves that a man has been somewhere sunny; it does not prove that he has been in the tropics, still less in one particular war. Holmes is persuasive because each step sounds certain (“Clearly… Clearly…”) and because the story, which Doyle controls, never lets him be wrong. Logicians would call much of this abduction: reasoning to the most likely explanation, not to a guaranteed one.",
+   "The swipe at Dupin is a private joke. Poe’s detective, who first appeared in 1841, was one of Doyle’s clearest models, so having Holmes dismiss him as “showy and superficial” is a little like a band mocking the group it learned its songs from. It also tells us at once what kind of hero Holmes is: brilliant, theatrical and almost comically arrogant. Watson’s role matters just as much. Because we see Holmes through the eyes of an intelligent but ordinary man who keeps being amazed, we are amazed too. That partnership, the genius and the admiring friend who tells the story, has been copied in countless books, films and series ever since."
+  ],
+  "glossary": [
+   {
+    "word": "perceive",
+    "meaning": "(formal) to notice or realise",
+    "es": "percibir, darse cuenta",
+    "ca": "percebre, adonar-se"
+   },
+   {
+    "word": "haggard",
+    "meaning": "looking very tired and ill, especially from worry or suffering",
+    "es": "demacrado",
+    "ca": "demacrat"
+   },
+   {
+    "word": "apropos",
+    "meaning": "(formal) relevant to what is happening or being discussed",
+    "es": "oportuno, a propósito",
+    "ca": "oportú, a propòsit"
+   },
+   {
+    "word": "abduction",
+    "meaning": "(in logic) reasoning from evidence to the most likely explanation",
+    "es": "abducción (razonamiento)",
+    "ca": "abducció (raonament)"
+   },
+   {
+    "word": "swipe at",
+    "meaning": "a criticism or mocking comment aimed at someone",
+    "es": "una pulla contra",
+    "ca": "una indirecta contra"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Watson's description of London as a \"cesspool\" suggest about his state of mind?",
+    "options": [
+     "He feels aimless and rather low.",
+     "He is excited to start a new career.",
+     "He is angry with the army."
+    ],
+    "explain": "He has come home \"wounded, bored and short of money\" and \"drifts\" to a city full of \"loungers and idlers\"."
+   },
+   {
+    "type": "mcq",
+    "q": "According to Holmes, why was he not conscious of the steps in his own reasoning?",
+    "options": [
+     "He reasons so habitually and quickly that the steps happen without him noticing.",
+     "Holmes deliberately hid them to impress him.",
+     "Someone had already told Holmes about Watson."
+    ],
+    "explain": "\"From long habit the train of thoughts ran so swiftly … that I arrived at the conclusion without being conscious of intermediate steps.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The writer believes that the colour of Watson's skin proves he has been in the tropics.",
+    "answer": "false",
+    "explain": "The writer says a tanned face with pale wrists proves he has been \"somewhere sunny\"; \"it does not prove that he has been in the tropics\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why, according to the writer, does Holmes's reasoning seem so convincing?",
+    "options": [
+     "His confident language and the author's control of the story",
+     "His reasoning can be checked scientifically",
+     "Watson tests each step and agrees with it"
+    ],
+    "explain": "\"Each step sounds certain (“Clearly…”) and … the story, which Doyle controls, never lets him be wrong.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Doyle publicly admitted that he had copied Poe's detective.",
+    "answer": "ng",
+    "explain": "The writer says Dupin was one of Doyle's models, but says nothing about any public admission."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the main point of the final paragraph?",
+    "options": [
+     "Holmes's arrogance and Watson's admiring narration together create the hero's appeal.",
+     "Doyle disliked Poe's stories.",
+     "Watson is a weak character who adds little to the stories."
+    ],
+    "explain": "It explains the joke about Dupin, what it shows about Holmes, and why seeing him \"through the eyes of\" Watson makes readers amazed too."
+   }
+  ],
+  "footnotes": [
+   "Doyle spelled the name “Allen” here, but the American writer's name is usually spelled Edgar Allan Poe. We have kept Doyle's original spelling in the extract."
+  ]
+ }
+}

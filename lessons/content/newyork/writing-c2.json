@@ -1,0 +1,39 @@
+{
+ "place": "newyork", "level": "C2",
+ "genre": "Feature article (informative, humorous)",
+ "title": "The Unwritten Rules of My Town",
+ "task": "Write a feature article for an international online magazine called **\"The Unwritten Rules of [your town or city]\"**. Explain to visitors **four or five rules that nobody ever writes down** but everyone local follows (how to queue, greet, order, cross the street, behave on public transport, what never to say…). Inform the reader accurately, but use an **ironic, affectionate voice**, like O. Henry describing Soapy: treat small things as if they were grand.",
+ "words": [300, 380],
+ "model": {
+  "title": "How to Survive a Bakery in My Town",
+  "parts": [
+   { "label": "Hook", "text": "Every guidebook to my town will tell you about the cathedral, the river and the market. None of them will warn you about the real danger: the bakery at eight o'clock on a Saturday morning, a place governed by laws older and stricter than anything in the town hall.", "note": "The **hook** uses mock-heroic exaggeration: a bakery treated like a dangerous legal system. It also tells the reader what the article will do." },
+   { "label": "Rule 1", "text": "Rule one: there is no queue, and yet there is. Nobody stands in a line. Instead, you ask, loudly, \"Who's last?\" and someone raises a hand. That person is now your responsibility. Lose sight of them and you lose your place in society, or at least your bread.", "note": "Each rule has a **clear heading**, an accurate explanation of the real custom, and then an ironic comment. Short sentences give the punchline." },
+   { "label": "Rules 2 and 3", "text": "Rule two: greetings are not optional. Entering without saying good morning to the entire room is regarded, roughly, as a declaration of war. Rule three: the baker knows. She knows what you bought last week, whose grandson you are and why you were not at the festival. Do not attempt to be anonymous.", "note": "**Varied structures** keep a list interesting: passive (*is regarded*), imperatives (*Do not attempt*), present simple for general truths." },
+   { "label": "Ending", "text": "Follow these rules and you will leave with warm bread and, possibly, the beginnings of a friendship. Break them and you will still get your bread. You will simply be discussed for the rest of the day.", "note": "The **ending** returns to the reader with a final ironic twist, so the article closes with a smile rather than a summary." }
+ ]
+ },
+ "useful": ["Every guidebook will tell you…; none of them will warn you…", "Rule one:…", "… and yet…", "is regarded as…", "roughly,", "Do not attempt to…", "Locals will…", "a place governed by…", "or at least…", "possibly"],
+ "think": [
+  "Think about a normal day in your town. Where do visitors usually get confused or make mistakes (shops, transport, meals, greetings, the street)?",
+  "List five unwritten rules. For each one, what exactly do local people do, and why?",
+  "What would happen to a visitor who broke each rule? Exaggerate it (in your head first) to find the joke.",
+  "Which everyday place could you describe in a grand, mock-heroic way (a bus, a market, a school canteen, a family lunch)?",
+  "Who reads your magazine? What do they need to know, and what would make them smile?"
+ ],
+ "plan": [
+  { "label": "Hook", "hint": "Contrast what guidebooks say with the 'real' danger or secret. Treat an ordinary place as if it were grand or dangerous.", "starters": ["Every guidebook to … will tell you about…", "Nobody warns visitors about…"] },
+  { "label": "Rule 1", "hint": "A clear heading, an accurate description of the custom, then an ironic comment.", "starters": ["Rule one:…", "There is no …, and yet there is."] },
+  { "label": "Rules 2 and 3", "hint": "Two or three more rules. Vary your sentence structures (passives, imperatives, short punchlines).", "starters": ["Rule two: … is regarded as…", "Do not attempt to…"] },
+  { "label": "Ending", "hint": "Speak directly to the reader. Finish with a final twist or understatement.", "starters": ["Follow these rules and…", "Break them and…"] }
+ ],
+ "checklist": [
+  "Every rule describes a real custom accurately: a visitor could actually use my article.",
+  "My tone is ironic but affectionate, not insulting.",
+  "I used at least one mock-heroic exaggeration (treating something small as grand).",
+  "Each rule has a clear structure, and my sentences vary in length and type.",
+  "My ending speaks to the reader and finishes with a twist or understatement.",
+  "I wrote about my own town, with specific places, foods or habits."
+ ],
+ "improve": "Find your funniest sentence and cut any word that delays the punchline: the joke should be the very last thing the reader sees."
+}

@@ -44,7 +44,7 @@
   // The leaderboard keeps every level: its buttons sit inside [data-all-levels].
   function limitLevels() {
     if (!global.document || !document.head) return;
-    const order = ["A2", "B1", "B2", "C1"];
+    const order = ["A2", "B1", "B2", "C1", "C2"];
     const p = state.profile || (state.ready && !state.user ? null : readCache());
     const max = p && !state.isTeacher && p.level;
     const above = max ? order.slice(order.indexOf(max) + 1) : [];
@@ -106,7 +106,7 @@
     } catch (error) { /* keep the cached profile */ }
     // Teachers (table "teachers", update 6) get a Teacher button in the top bar
     try { const r = await withTimeout(supabase.rpc("is_teacher"), 8000); state.isTeacher = !r.error && r.data === true; writeCache(state.profile); } catch (error) { /* keep what we had */ }
-    state.teachLevels = (user.user_metadata && user.user_metadata.teach_levels) || ["A2", "B1", "B2", "C1"];
+    state.teachLevels = (user.user_metadata && user.user_metadata.teach_levels) || ["A2", "B1", "B2", "C1", "C2"];
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
     try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
     announce();
@@ -185,6 +185,7 @@
     const items = [["👤", "My profile", "profile.html"]];
     if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
     else items.push(["📬", "My work", "my-writing.html"]);
+    items.push(["🌍", "Meet Other Players", "players.html"]);
     const here = location.pathname.replace(/^.*\//, "") || "index.html";
     const m = document.createElement("div");
     m.className = "cove-menu"; m.id = "coveMenu"; m.setAttribute("role", "menu");
@@ -291,7 +292,14 @@
       last_active_at: new Date().toISOString(),
       updated_at: new Date().toISOString()
     };
-    const { data, error } = await supabase.from("profiles").upsert(row).select().single();
+    // Players' directory (update 11). Before update 11 is run these columns don't exist: save without them.
+    if ("blurb" in profile) Object.assign(row, { blurb: profile.blurb || null, in_directory: !!profile.in_directory, directory_fields: profile.directory_fields || [] });
+    let { data, error } = await supabase.from("profiles").upsert(row).select().single();
+    if (error && "blurb" in row && /blurb|in_directory|directory_fields|column/i.test(error.message || "")) {
+      delete row.blurb; delete row.in_directory; delete row.directory_fields;
+      ({ data, error } = await supabase.from("profiles").upsert(row).select().single());
+      if (!error) state.directoryMissing = true;
+    }
     if (error) throw error;
     state.profile = data;
     writeCache(data);
@@ -363,6 +371,14 @@
       updated_at: new Date().toISOString()
     };
     await supabase.from("leaderboard_scores").upsert(row, { onConflict: "user_id,level" });
+  }
+
+  // "Meet Other Players": teachers first, then students who chose to be listed (update 11)
+  async function getDirectory() {
+    if (!supabase || !state.user) return { rows: [], missing: false };
+    const { data, error } = await supabase.rpc("cove_directory");
+    if (error) return { rows: [], missing: /cove_directory|function|schema cache/i.test(error.message || ""), error };
+    return { rows: data || [], missing: false };
   }
 
   async function getLeaderboard(level, period = "week", limit = 20) {
@@ -560,6 +576,7 @@
     signOut,
     openAccountMenu,
     saveProfile,
+    getDirectory,
     setTeachLevels,
     saveStamp,
     loadPassportStamps,

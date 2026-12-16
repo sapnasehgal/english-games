@@ -1,0 +1,290 @@
+[
+ {
+  "city": "london",
+  "topic": "History",
+  "question": "The 'Great Stink' of 1858 finally pushed London to build…",
+  "answer": "a modern sewer system",
+  "wrong": [
+   "the first Tube line",
+   "Tower Bridge",
+   "the Thames Barrier"
+  ],
+  "fact": "Joseph Bazalgette's sewers, built from the late 1850s, are still in use today."
+ },
+ {
+  "city": "london",
+  "topic": "History",
+  "question": "Which bridge was sold in 1968 and rebuilt in Arizona, USA?",
+  "answer": "London Bridge",
+  "wrong": [
+   "Tower Bridge",
+   "Westminster Bridge",
+   "the Millennium Bridge"
+  ],
+  "fact": "It stands in Lake Havasu City. A popular story says the buyer thought he was getting Tower Bridge, but he always denied it."
+ },
+ {
+  "city": "london",
+  "topic": "History",
+  "question": "Why did Londoners call the Millennium Bridge the 'Wobbly Bridge' in 2000?",
+  "answer": "it swayed when crowds walked across it",
+  "wrong": [
+   "it was made of rope",
+   "it moved up and down for ships",
+   "it had no handrails"
+  ],
+  "fact": "It closed two days after opening and reopened in 2002 after dampers were fitted."
+ },
+ {
+  "city": "london",
+  "topic": "Slang",
+  "question": "In Cockney rhyming slang, 'Use your loaf!' means…",
+  "answer": "Use your head! (loaf of bread = head)",
+  "wrong": [
+   "Eat your lunch!",
+   "Work harder!",
+   "Take a break!"
+  ],
+  "fact": "Rhyming slang usually drops the word that rhymes, which makes it harder for outsiders to understand."
+ },
+ {
+  "city": "london",
+  "topic": "Slang",
+  "question": "'Up the apples and pears' in rhyming slang means…",
+  "answer": "up the stairs",
+  "wrong": [
+   "to the market",
+   "into a fight",
+   "off to bed"
+  ],
+  "fact": "Apples and pears = stairs. Many Londoners today only know a few rhyming slang phrases."
+ },
+ {
+  "city": "london",
+  "topic": "Slang",
+  "question": "In young Londoners' slang, if something is 'peak', it is…",
+  "answer": "bad luck or unfortunate",
+  "wrong": [
+   "excellent",
+   "very expensive",
+   "at the very top"
+  ],
+  "fact": "'That's peak' means 'that's unlucky': the opposite of what many learners guess!"
+ },
+ {
+  "city": "london",
+  "topic": "Idioms",
+  "question": "To 'send someone to Coventry' means to…",
+  "answer": "deliberately ignore them",
+  "wrong": [
+   "fire them",
+   "send them on holiday",
+   "give them extra work"
+  ],
+  "fact": "Nobody is sure where it comes from; one theory goes back to the English Civil War."
+ },
+ {
+  "city": "london",
+  "topic": "Idioms",
+  "question": "A 'busman's holiday' is a day off when you…",
+  "answer": "do the same thing you do at work",
+  "wrong": [
+   "travel by bus",
+   "stay at home",
+   "travel very cheaply"
+  ],
+  "fact": "For example, a chef who spends her day off cooking for friends."
+ },
+ {
+  "city": "london",
+  "topic": "Idioms",
+  "question": "'…and Bob's your uncle!' means…",
+  "answer": "…and there you go, it's done!",
+  "wrong": [
+   "…he's very rich!",
+   "…you can trust him!",
+   "…that's a secret!"
+  ],
+  "fact": "Brits use it at the end of simple instructions: 'Press this, then that, and Bob's your uncle!'"
+ },
+ {
+  "city": "london",
+  "topic": "Places",
+  "question": "Which London food market says it has been on or near its site for about 1,000 years?",
+  "answer": "Borough Market",
+  "wrong": [
+   "Camden Market",
+   "Spitalfields Market",
+   "Portobello Road Market"
+  ],
+  "fact": "It sits next to London Bridge and is famous for street food."
+ },
+ {
+  "city": "london",
+  "topic": "Culture",
+  "question": "Legend says that if the ravens ever leave the Tower of London…",
+  "answer": "the kingdom will fall",
+  "wrong": [
+   "the Thames will flood",
+   "the King must leave London",
+   "it will rain for a year"
+  ],
+  "fact": "At least six ravens are kept at the Tower, looked after by the Ravenmaster."
+ },
+ {
+  "city": "london",
+  "topic": "Words",
+  "question": "Strictly speaking, 'Big Ben' is the name of…",
+  "answer": "the great bell",
+  "wrong": [
+   "the whole tower",
+   "the clock face",
+   "the Houses of Parliament"
+  ],
+  "fact": "The tower itself was renamed the Elizabeth Tower in 2012."
+ },
+ {
+  "city": "nyc",
+  "topic": "History",
+  "question": "The New York Stock Exchange traces its roots to a 1792 agreement signed under a…",
+  "answer": "buttonwood tree",
+  "wrong": [
+   "lamp post",
+   "ship's mast",
+   "church roof"
+  ],
+  "fact": "It's known as the Buttonwood Agreement, signed on Wall Street."
+ },
+ {
+  "city": "nyc",
+  "topic": "Words",
+  "question": "Why is New York called 'the Big Apple'?",
+  "answer": "a 1920s horse-racing writer made the name popular",
+  "wrong": [
+   "it grows the most apples in the USA",
+   "Dutch settlers named it",
+   "a 1970s apple advert invented it"
+  ],
+  "fact": "Journalist John J. Fitz Gerald used it in the 1920s; a 1970s tourism campaign made it famous again."
+ },
+ {
+  "city": "nyc",
+  "topic": "Places",
+  "question": "The High Line in Manhattan is…",
+  "answer": "a park built on an old elevated railway",
+  "wrong": [
+   "a subway line",
+   "a bridge to New Jersey",
+   "a famous queue for theatre tickets"
+  ],
+  "fact": "Its first section opened as a park in 2009."
+ },
+ {
+  "city": "nyc",
+  "topic": "Places",
+  "question": "Which bridge, opened in 1883, was called 'the eighth wonder of the world'?",
+  "answer": "the Brooklyn Bridge",
+  "wrong": [
+   "the George Washington Bridge",
+   "the Manhattan Bridge",
+   "the Verrazzano Bridge"
+  ],
+  "fact": "When it opened, it was the longest suspension bridge in the world."
+ },
+ {
+  "city": "nyc",
+  "topic": "Words",
+  "question": "New Yorkers famously wait 'on line'. Most other Americans wait…",
+  "answer": "in line",
+  "wrong": [
+   "in queue",
+   "on queue",
+   "in a row"
+  ],
+  "fact": "British people say 'in a queue' or simply 'queuing'."
+ },
+ {
+  "city": "nyc",
+  "topic": "Slang",
+  "question": "To 'schlep' (from Yiddish) means to…",
+  "answer": "carry something heavy or make a tiring trip",
+  "wrong": [
+   "eat very quickly",
+   "complain loudly",
+   "sleep late"
+  ],
+  "fact": "New York English borrowed many Yiddish words: schmooze, klutz, chutzpah…"
+ },
+ {
+  "city": "nyc",
+  "topic": "Slang",
+  "question": "Someone with 'chutzpah' has…",
+  "answer": "shocking confidence or nerve",
+  "wrong": [
+   "great kindness",
+   "terrible luck",
+   "a big appetite"
+  ],
+  "fact": "It can be an insult or a compliment, depending on who's talking!"
+ },
+ {
+  "city": "nyc",
+  "topic": "Places",
+  "question": "In New York, a 'bodega' is…",
+  "answer": "a small corner shop",
+  "wrong": [
+   "a fancy wine bar",
+   "a food truck",
+   "a rooftop restaurant"
+  ],
+  "fact": "Many bodegas have a resident cat that keeps the mice away."
+ },
+ {
+  "city": "nyc",
+  "topic": "Culture",
+  "question": "Hip hop was born in the 1970s in which New York borough?",
+  "answer": "the Bronx",
+  "wrong": [
+   "Manhattan",
+   "Brooklyn",
+   "Staten Island"
+  ],
+  "fact": "A 1973 back-to-school party at 1520 Sedgwick Avenue is often called hip hop's birthday."
+ },
+ {
+  "city": "nyc",
+  "topic": "Idioms",
+  "question": "A New Yorker says 'Fuhgeddaboudit!' It can mean…",
+  "answer": "'No way!' or 'It's the best, no question!'",
+  "wrong": [
+   "'Hurry up!'",
+   "'Good morning!'",
+   "'I'm lost!'"
+  ],
+  "fact": "It's 'forget about it' in a strong New York accent."
+ },
+ {
+  "city": "nyc",
+  "topic": "Spelling",
+  "question": "Which pair shows American spelling?",
+  "answer": "jewelry / skeptical",
+  "wrong": [
+   "jewellery / sceptical",
+   "jewelry / sceptical",
+   "jewellery / skeptical"
+  ],
+  "fact": "British English: jewellery, sceptical. American English: jewelry, skeptical."
+ },
+ {
+  "city": "nyc",
+  "topic": "History",
+  "question": "When the Statue of Liberty arrived in 1886, what colour was it?",
+  "answer": "shiny copper-brown",
+  "wrong": [
+   "green",
+   "gold",
+   "white"
+  ],
+  "fact": "Its copper skin slowly turned green as it reacted with the air and sea water."
+ }
+]

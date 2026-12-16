@@ -83,7 +83,7 @@
         <section class="or-card">
           <h2>Make a room</h2>
           <p class="label" style="margin:0">Level</p>
-          <div class="segmented" id="orLevels">${["A2", "B1", "B2", "C1"].map((l) => `<button type="button" data-orlevel="${l}">${l}</button>`).join("")}</div>
+          <div class="segmented" id="orLevels">${["A2", "B1", "B2", "C1", "C2"].map((l) => `<button type="button" data-orlevel="${l}">${l}</button>`).join("")}</div>
           <label class="radio"><input type="radio" name="orRole" value="host" checked><span>I'll race too<small>Teacher vs student, or two students</small></span></label>
           <label class="radio"><input type="radio" name="orRole" value="teacher"><span>Teacher screen: I'll watch<small>For a class: show the race on the projector</small></span></label>
           <button class="btn primary big" id="orCreate" type="button">Make a room</button>

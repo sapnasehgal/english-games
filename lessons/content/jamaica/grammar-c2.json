@@ -1,0 +1,32 @@
+{
+ "place": "jamaica", "level": "C2",
+ "title": "Prepositions Against the Odds",
+ "topic": "Prepositions in fixed phrases: against the odds, in the wake of, at odds with, by virtue of, in lieu of, for the sake of, at the expense of, out of the blue, in keeping with",
+ "explain": [
+  "At C2, many prepositions live inside **fixed phrases** that must be learned as a whole. Changing the preposition usually makes the phrase wrong: ***against** the odds* (not *on the odds*), ***in** the wake **of*** (not *on the wake*).",
+  "Some phrases describe **causes and results**: ***in the wake of*** (= after and because of something, often bad), ***by virtue of*** (= because of a quality or right), ***on account of*** (= because of).",
+  "Others describe **purpose, exchange and cost**: ***for the sake of*** (= to help or benefit), ***in lieu of*** (formal = instead of), ***at the expense of*** (= causing damage or loss to).",
+  "And some describe **relationships and surprise**: ***at odds with*** (= in disagreement or conflict with), ***in keeping with*** (= suitable for, matching), ***out of the blue*** (= suddenly, unexpectedly)."
+ ],
+ "examples": [
+  { "en": "**Against the odds**, the bobsleigh team made it to the Olympics.", "note": "although it seemed very unlikely" },
+  { "en": "**In the wake of** the crash, the team became famous.", "note": "after and as a result of" },
+  { "en": "The film is often **at odds with** what really happened.", "note": "in disagreement with" },
+  { "en": "She was selected **by virtue of** her speed.", "note": "because of (a quality)" },
+  { "en": "They were paid in food **in lieu of** money.", "note": "formal: instead of" }
+ ],
+ "es": "*Against the odds* = *contra todo pronóstico*. *In the wake of* = *a raíz de / tras*. *At odds with* = *en desacuerdo con / reñido con*. *Out of the blue* = *de repente, sin avisar*.",
+ "ca": "*Against the odds* = *contra tot pronòstic*. *In the wake of* = *arran de / després de*. *At odds with* = *en desacord amb*. *Out of the blue* = *de sobte, sense avisar*.",
+ "questions": [
+  { "type": "mcq", "q": "___ the odds, the tiny island team beat several winter nations.", "options": ["Against", "On", "Under"], "explain": "The fixed phrase is **against the odds**." },
+  { "type": "gap", "q": "In the ___ of the storm, the race was cancelled. (= after and because of)", "answer": ["wake"], "explain": "**In the wake of** = after and as a result of." },
+  { "type": "gap", "q": "The ending of the film is at ___ with the real story.", "answer": ["odds"], "explain": "**At odds with** = in disagreement with." },
+  { "type": "gap", "q": "He got the job ___ virtue of his experience. (one word)", "answer": ["by"], "explain": "**By virtue of** = because of a quality or right." },
+  { "type": "mcq", "q": "Please accept this voucher ___ a refund.", "options": ["in lieu of", "in keeping with", "in the wake of"], "explain": "**In lieu of** = instead of (formal)." },
+  { "type": "fix", "q": "They kept training for the sake to the team.", "answer": "They kept training for the sake of the team.", "explain": "The phrase is **for the sake of**." },
+  { "type": "fix", "q": "The new hotel was built on the expense of the old market.", "answer": "The new hotel was built at the expense of the old market.", "explain": "The phrase is **at the expense of**." },
+  { "type": "mcq", "q": "Which phrase means 'suddenly and unexpectedly'?", "options": ["out of the blue", "in keeping with", "by virtue of"], "explain": "**Out of the blue** = without warning." },
+  { "type": "order", "words": ["The", "design", "is", "in", "keeping", "with", "the", "old", "town"], "answer": "The design is in keeping with the old town", "accept": ["The design is in keeping with the old town."], "explain": "**In keeping with** = suitable for, matching." },
+  { "type": "order", "words": ["The", "offer", "came", "completely", "out", "of", "the", "blue"], "answer": "The offer came completely out of the blue", "accept": ["The offer came completely out of the blue."], "explain": "**Out of the blue** often follows *come*." }
+ ]
+}

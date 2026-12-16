@@ -228,6 +228,61 @@
      "url": "https://whc.unesco.org/en/list/131"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "Byron, Lord",
+     "year": "1811",
+     "title": "Farewell to Malta, in The Works of Lord Byron, Vol. 3 (ed. E. H. Coleridge, 1900). Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/21811"
+    },
+    {
+     "who": "UNESCO World Heritage Centre",
+     "title": "City of Valletta",
+     "url": "https://whc.unesco.org/en/list/131/"
+    },
+    {
+     "who": "European Youth Portal",
+     "title": "It's Arabic? It's Italian? No, it's Maltese!",
+     "url": "https://youth.europa.eu/young-journalists/articles/it-arabic-it-italian-no-its-maltese_en"
+    },
+    {
+     "who": "European Commission (EU Academy)",
+     "title": "The Maltese language: a primer",
+     "url": "https://academy.europa.eu/mod/page/view.php?id=16189"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Unless",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/unless"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: In case",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/in-case"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Otherwise",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/otherwise"
+    }
+   ],
+   "writing": [
+    "original"
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Byron, Lord",
+     "year": "1811",
+     "title": "Farewell to Malta, in The Works of Lord Byron, Vol. 3 (ed. E. H. Coleridge, 1900). Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/21811"
+    }
+   ]
   }
  }
 }

@@ -345,6 +345,7 @@
       <button class="level-button" data-level="B1" aria-pressed="false">B1</button>
       <button class="level-button" data-level="B2" aria-pressed="false">B2</button>
       <button class="level-button" data-level="C1" aria-pressed="false">C1</button>
+      <button class="level-button" data-level="C2" aria-pressed="false">C2</button>
     </div>
 
     <div class="top-actions">
@@ -372,7 +373,8 @@
           <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, and <b>Finn</b> the crab.</p>
           <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
           <p class="game-note">🎮 <b>Tap a Cove friend on the map to play their game!</b> Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>.</p>
-          <p><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a></p>
+          <p class="meet-links"><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a> <a class="btn meet-link" href="players.html">🌍 Meet Other Players →</a></p>
+          <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, around the Cove.</p>
           <p class="free-note"><span class="free-tag">Free! Try me!</span> Places with this label can be played without logging in. To play all the other games and lessons, you need a login from Dr. Sapna.</p>
           <p class="small">Our map is a simple drawing of the world, so it isn't 100% accurate. Some places are moved a little so everyone fits.</p>
         </div>
@@ -380,7 +382,7 @@
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
           <div>
             <h2>How your passport works</h2>
-            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2 or C1) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and, where there is one, 🎤 Speaking (your practice talk). Some places only have Listen &amp; read for now.</p>
+            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2, C1 or C2) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and 🎤 Speaking (your practice talk).</p>
             <p>Complete every available level from A2 up to your profile level at a place to earn its country flag stamp. Your passport always shows the stamps that match your level.</p>
             <p><b>The passport is only for students with a login.</b> You can try the free lessons without one, but to collect and keep your stamps, you need a login from Dr. Sapna.</p>
           </div>
@@ -527,7 +529,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js"></script>
-  <script src="shared/cove-auth.js?v=20261216b"></script>
+  <script src="shared/cove-auth.js?v=20261216c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -561,7 +563,7 @@
       if (!Cove.Auth) return null;
       return Cove.Auth.state.profile || (isLoggedIn() ? Cove.Auth.cachedProfile() : null);
     }
-    function profileLevel() { return currentProfile()?.level || "C1"; }
+    function profileLevel() { return currentProfile()?.level || "C2"; }
 
     function renderAccount() {
       const name = document.getElementById("loginName");

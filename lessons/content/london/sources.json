@@ -178,6 +178,72 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/would"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "Doyle, A. C.",
+     "year": "1887",
+     "title": "A Study in Scarlet. London: Ward, Lock & Co. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/244"
+    },
+    {
+     "who": "Port of London Authority",
+     "title": "Standard foreshore permits: terms and conditions",
+     "url": "https://pla.co.uk/sites/default/files/2024-10/Standard-foreshore-permits-terms-and-conditions.pdf"
+    },
+    {
+     "who": "Port of London Authority",
+     "title": "PLA launches new foreshore 'mudlark' permit scheme",
+     "url": "https://pla.co.uk/port-london-authority-launches-new-foreshore-mudlark-permit-scheme"
+    },
+    {
+     "who": "London Museum",
+     "title": "What is mudlarking?",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/what-is-mudlarking"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: It's time",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/it-s-time"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Would rather, would sooner",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: As if and as though",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-if-and-as-though"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Past simple or past continuous to be polite",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-past-continuous-to-be-polite"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Doyle, A. C.",
+     "year": "1887",
+     "title": "A Study in Scarlet. London: Ward, Lock & Co. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/244"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "Doyle, A. C.",
+     "year": "1887",
+     "title": "A Study in Scarlet. London: Ward, Lock & Co. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/244"
+    }
+   ]
   }
  }
 }

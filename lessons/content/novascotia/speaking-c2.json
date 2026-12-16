@@ -1,0 +1,45 @@
+{
+ "place": "novascotia", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Protect It or Let It Change?",
+ "task": "Give a talk answering the question **\"Should minority languages and dialects be protected as they are, or allowed to mix and change?\"** Use Acadian French and Chiac as one example, and add an example from your own country or experience (a regional language, dialect, slang or a mix of languages). Weigh up both sides and reach a nuanced conclusion. Speak from keyword cards only.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Claire", "accent": "en-US", "gender": "female",
+  "title": "My Grandmother Would Not Approve",
+  "parts": [
+   { "label": "Hook", "text": "My grandmother, who grew up speaking Acadian French, used to wince whenever my cousins slipped English words into their sentences. \"That's not French,\" she'd say, \"that's a salad.\" My cousins would reply, half in French and half in English, that it was their salad, thank you very much.", "note": "A **family anecdote** introduces both sides of the debate at once and gives the talk a human voice." },
+   { "label": "The case for protecting", "text": "There's a serious point behind my grandmother's complaint. When a small language borrows too much from a dominant one, it can be gradually absorbed until there's nothing distinctive left. Many minority languages have disappeared exactly like that: not through a ban, but through a thousand small shifts. Protecting standard forms, in schools and in the media, can be what keeps a community's language alive.", "note": "Give the **protecting** side its strongest form, with a clear mechanism (*a thousand small shifts*)." },
+   { "label": "The case for change", "text": "Then again, languages that never change are usually languages nobody speaks any more. Chiac sounds messy to purists, but it's spoken by young people who feel it's genuinely theirs, which is more than you can say for some carefully protected languages that survive mainly in textbooks. If teenagers are making jokes, songs and arguments in it, it's alive.", "note": "*Then again* introduces the counter-argument. A vivid test (*jokes, songs and arguments*) makes the point concrete." },
+   { "label": "Nuanced conclusion", "text": "So I don't think we have to choose. A language needs both: a standard form that's taught and respected, and the freedom to play with it in everyday life. The real danger isn't mixing; it's young people deciding the language isn't worth speaking at all. If my cousins are still arguing with my grandmother about it, in whatever mixture, then honestly, I think she's won. Thank you.", "note": "The **conclusion** rejects a false choice and ends with a twist that links back to the opening anecdote." }
+  ]
+ },
+ "useful": ["… used to wince whenever…", "There's a serious point behind…", "gradually absorbed", "not through…, but through…", "Then again,", "which is more than you can say for…", "I don't think we have to choose.", "The real danger isn't…; it's…", "in whatever…", "honestly,"],
+ "think": [
+  "Which regional languages, dialects or mixtures of languages exist in your country or family? How do people feel about them?",
+  "Do you ever mix languages when you speak or text? When, with whom, and why?",
+  "What is lost when a language or dialect disappears? Think of one concrete example (a word, a song, a joke).",
+  "Should schools teach only the 'standard' form, or also respect the way students really speak?",
+  "What would a sensible balance between protection and change look like?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Grandmother vs cousins" },
+  { "label": "The case for protecting", "hint": "A thousand small shifts" },
+  { "label": "The case for change", "hint": "Jokes, songs, arguments" },
+  { "label": "Nuanced conclusion", "hint": "Both, not either" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used a real example from my own country, family or experience.",
+  "I presented both sides fairly, with a clear reason for each.",
+  "I used contrast and concession language (*then again, which is more than you can say for, not… but…*).",
+  "My conclusion avoided a simple yes or no and linked back to my opening.",
+  "My pronunciation and pausing made my structure easy to follow."
+ ],
+ "discuss": [
+  "Is mixing languages (like Chiac or Spanglish) a sign of a language dying or a language living?",
+  "Should governments spend money to protect languages with very few speakers?",
+  "Which words from another language have become normal in your own language? Does that bother you?",
+  "If you could save one dialect or regional language in your country, what would you do?"
+ ]
+}

@@ -19,12 +19,12 @@
     rare: { name: "Rare", stars: "★★", stops: ["#FFF1B8", "#F0C04A", "#B9861C"], holo: .6 },
     legendary: { name: "Legendary", stars: "★★★", stops: ["#FF7AB6", "#FFD166", "#6EE7B7", "#60A5FA", "#C084FC"], holo: .9 },
   };
-  // The same piece always gives the same rarity. C1 has slightly better luck.
+  // The same piece always gives the same rarity. C1 and C2 have slightly better luck.
   function rarity(pieceId, level) {
     let h = 2166136261;
     for (const ch of String(pieceId) + "cove") h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
     const r = ((h >>> 0) % 1000) / 1000;
-    const legendary = level === "C1" ? .15 : .1, rare = level === "C1" ? .45 : .4;
+    const legendary = { C1: .15, C2: .2 }[level] || .1, rare = { C1: .45, C2: .5 }[level] || .4;
     return r < legendary ? "legendary" : r < rare ? "rare" : "common";
   }
   function fromPiece(first, last, nickname) {

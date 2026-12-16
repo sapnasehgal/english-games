@@ -1,0 +1,32 @@
+{
+ "place": "malta", "level": "C2",
+ "title": "Conditions Without 'If'",
+ "topic": "Conditionals without if: but for, were it not for / had it not been for, otherwise, provided (that), as long as, supposing, unless, in case",
+ "explain": [
+  "**But for + noun** and **were it not for / had it not been for + noun** mean 'if this thing didn't/hadn't exist(ed)'. They are formal and very common in written English: ***But for** the fever, Byron would have left Malta.* ***Had it not been for** the wind, the ship would have arrived on time.*",
+  "**Otherwise** (= if not) and **or (else)** refer back to a condition already mentioned: *Take water with you; **otherwise** you'll regret it on those stairs.*",
+  "**Provided (that) / providing / as long as / on condition that** introduce a necessary condition: *You can visit the cathedral **provided that** your shoulders are covered.* **Unless** = except if: *Don't go in August **unless** you love heat.* **In case** = as a precaution (not a condition): *Take a hat **in case** it's sunny.*",
+  "**Supposing / suppose / what if** introduce an imaginary situation; the tense shows how real it is: ***Supposing** you missed the last ferry, where would you sleep?*"
+ ],
+ "examples": [
+  { "en": "**But for** the stepped streets, Valletta would be easy to explore by bike.", "note": "but for + noun = if there weren't" },
+  { "en": "**Were it not for** tourism, many small shops would close.", "note": "formal, present/unreal" },
+  { "en": "**Had it not been for** a sudden storm, the ferry would have left on time.", "note": "formal, past/unreal" },
+  { "en": "Book early; **otherwise**, the boats fill up.", "note": "otherwise = if you don't" },
+  { "en": "Pack a jumper **in case** the sea breeze gets cold.", "note": "in case = precaution, not condition" }
+ ],
+ "es": "*But for* = *de no ser por* / *si no fuera por*. *In case* NO significa *en caso de que* (condición), sino *por si acaso*: *Take an umbrella in case it rains* = *Llévate un paraguas por si llueve*.",
+ "ca": "*But for* = *si no fos per* / *de no ser per*. *In case* NO vol dir *en cas que* (condició), sinó *per si de cas*: *Take an umbrella in case it rains* = *Endú-te un paraigua per si plou*.",
+ "questions": [
+  { "type": "mcq", "q": "___ the fever, Byron would have explored more of the island.", "options": ["But for", "Unless", "In case"], "explain": "**But for + noun** = if it hadn't been for." },
+  { "type": "gap", "q": "Had it not ___ for the guide, we would have got completely lost.", "answer": ["been"], "explain": "**Had it not been for** + noun = formal past unreal condition." },
+  { "type": "gap", "q": "___ it not for the sea breeze, Malta would be unbearable in August. (formal, one word)", "answer": ["Were"], "explain": "**Were it not for** = if it weren't for (present/general)." },
+  { "type": "mcq", "q": "Take some water with you ___ the café at the top is closed.", "options": ["in case", "unless", "provided"], "explain": "**In case** = as a precaution." },
+  { "type": "mcq", "q": "You can borrow my snorkel ___ you rinse it afterwards.", "options": ["as long as", "in case", "otherwise"], "explain": "**As long as** = on the condition that." },
+  { "type": "fix", "q": "Unless you don't book in advance, you won't get a table.", "answer": "Unless you book in advance, you won't get a table.", "accept": ["If you don't book in advance, you won't get a table."], "explain": "*Unless* already means *if not*: no extra *don't*." },
+  { "type": "fix", "q": "Leave now, otherwise you miss the ferry.", "answer": "Leave now, otherwise you'll miss the ferry.", "accept": ["Leave now; otherwise you'll miss the ferry.", "Leave now, otherwise you will miss the ferry.", "Leave now or you'll miss the ferry."], "explain": "The result after *otherwise* is in the future: **you'll miss**." },
+  { "type": "mcq", "q": "Which sentence imagines an unlikely situation?", "options": ["Supposing you won a free trip, would you go to Malta?", "Provided it's sunny, we'll go to the beach.", "Take sunscreen in case it's sunny."], "explain": "**Supposing** + past simple + *would* = an imaginary situation." },
+  { "type": "order", "words": ["But", "for", "the", "storm", "we", "would", "have", "sailed", "home"], "answer": "But for the storm we would have sailed home", "accept": ["But for the storm, we would have sailed home.", "But for the storm we would have sailed home."], "explain": "*But for* + noun + *would have* + past participle." },
+  { "type": "order", "words": ["You", "can", "come", "provided", "that", "you", "bring", "a", "hat"], "answer": "You can come provided that you bring a hat", "accept": ["You can come provided that you bring a hat."], "explain": "*Provided that* + present simple for a necessary condition." }
+ ]
+}

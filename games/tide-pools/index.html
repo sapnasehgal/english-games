@@ -130,6 +130,7 @@
           <button type="button" data-level="B1">B1</button>
           <button type="button" data-level="B2">B2</button>
           <button type="button" data-level="C1">C1</button>
+          <button type="button" data-level="C2">C2</button>
         </div>
         <button class="btn ghost" id="restart" type="button" style="width:100%">New game</button>
       </div>
@@ -181,6 +182,7 @@
           <button type="button" data-level="B1">B1</button>
           <button type="button" data-level="B2">B2</button>
           <button type="button" data-level="C1">C1</button>
+          <button type="button" data-level="C2">C2</button>
         </div>
       </div>
       <div class="actions">
@@ -209,7 +211,7 @@
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js"></script>
 <script>
-const ICONS = {go:'🏃',eat:'🍽️',see:'👀',come:'👋',swim:'🏊',know:'💡',write:'✏️',build:'🏗️',arise:'🌅',forgive:'🤝',withhold:'✋',undertake:'🧭',boat:'⛵',beach:'🏖️',shell:'🐚',turtle:'🐢',chips:'🍟',lift:'🛗',biscuit:'🍪',torch:'🔦',shore:'🏝️',tide:'🌊',current:'🌀',coast:'🗺️',trainers:'👟',flat:'🏢',holiday:'🧳',nappy:'👶',estuary:'🏞️',marine:'🐬',lagoon:'💧',ebb:'🌊',aubergine:'🍆',forsake:'💔',weave:'🧶',stride:'🚶',slay:'🐉',brackish:'💧',undertow:'🌊',littoral:'🏖️',spume:'🌊',estateagent:'🏡',cot:'🛏️',chemist:'💊',fullstop:'⏺️',courgette:'🥒',petrol:'⛽',timetable:'📅'};
+const ICONS = {go:'🏃',eat:'🍽️',see:'👀',come:'👋',swim:'🏊',know:'💡',write:'✏️',build:'🏗️',arise:'🌅',forgive:'🤝',withhold:'✋',undertake:'🧭',boat:'⛵',beach:'🏖️',shell:'🐚',turtle:'🐢',chips:'🍟',lift:'🛗',biscuit:'🍪',torch:'🔦',shore:'🏝️',tide:'🌊',current:'🌀',coast:'🗺️',trainers:'👟',flat:'🏢',holiday:'🧳',nappy:'👶',estuary:'🏞️',marine:'🐬',lagoon:'💧',ebb:'🌊',aubergine:'🍆',forsake:'💔',weave:'🧶',stride:'🚶',slay:'🐉',brackish:'💧',undertow:'🌊',littoral:'🏖️',spume:'🌊',estateagent:'🏡',cot:'🛏️',chemist:'💊',fullstop:'⏺️',courgette:'🥒',petrol:'⛽',timetable:'📅',beseech:'🙏',tread:'👣',smite:'💘',slink:'🐈',petrichor:'🌧️',serendipity:'🍀',defenestrate:'🪟',kerfuffle:'💥',jumblesale:'🧺',candyfloss:'🍭',zebracrossing:'🦓',skiveoff:'🛋️'};
 const iconFor = (text) => ICONS[String(text).toLowerCase().replace(/[^a-z]/g, '')] || '🐚';
 
 let level = Cove.level.get();

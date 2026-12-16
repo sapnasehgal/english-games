@@ -1,0 +1,146 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "title": "Repeat After Me",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jess, an American travel vlogger, recording a voice-over",
+  "script": "Okay, so I've been to a lot of airports, but Gibraltar's is the first one where I've walked across the runway to get into town. Let me explain. Gibraltar is tiny, squeezed between the Rock and the border with Spain, and the only flat land big enough for a runway runs right across the narrow strip that connects it to the mainland. Which means the main route into town has always crossed it. For decades, cars, buses, bikes and pedestrians would all wait at barriers, a bit like a level crossing for trains, while planes landed and took off, and then the barriers would lift and everyone would stream across the tarmac. Visitors found it hilarious; locals found it, I suspect, mildly annoying, especially when you were late for work and a flight was delayed. In 2023, a tunnel finally opened to take the cars underneath, so drivers no longer have to wait. But here's the thing I love: pedestrians and cyclists are still allowed to cross the runway itself, under an agreement between Gibraltar's government and the UK's Ministry of Defence, because the RAF uses the airfield too. So there I was, this morning, standing behind a barrier with a group of schoolkids, a man with a dog and a woman carrying her shopping, watching a passenger jet roll past about a hundred metres away. When it had gone, the barrier lifted and we all just strolled across, completely normally, as if crossing an international runway were the most ordinary thing in the world. Which, if you live here, I guess it is.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the main route into Gibraltar cross the runway?",
+    "options": [
+     "There is very little flat land, and the runway uses the strip next to Spain.",
+     "The runway was built after the road.",
+     "Planes need to land close to the town centre."
+    ],
+    "explain": "Gibraltar is tiny, and the only flat land big enough for a runway runs across the strip connecting it to the mainland."
+   },
+   {
+    "type": "tfng",
+    "q": "Since 2023, nobody has been allowed to cross the runway.",
+    "answer": "false",
+    "explain": "The tunnel took the cars underneath, but \"pedestrians and cyclists are still allowed to cross the runway itself\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Jess suggest about how local people felt about the old system?",
+    "options": [
+     "They probably found it a little irritating rather than funny.",
+     "They loved it as much as tourists did.",
+     "They campaigned for years to stop it."
+    ],
+    "explain": "\"Locals found it, I suspect, mildly annoying, especially when you were late for work.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The crossing is controlled by Spain's airport authority.",
+    "answer": "false",
+    "explain": "The agreement is between Gibraltar's government and the UK's Ministry of Defence (the RAF uses the airfield)."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "\"Have Pity on Me\": Mark Twain and the Queen's Chair",
+  "paragraphs": [
+   "In 1867, a 31-year-old journalist called Samuel Clemens, better known as Mark Twain, joined a group of wealthy, mostly very serious American passengers on a pleasure cruise to Europe and the Holy Land. The book he wrote about it, The Innocents Abroad (1869), mocked almost everything: his fellow travellers, the sights, the guides and, above all, himself. It became one of the best-selling travel books of the century. One of its funniest moments takes place on the Rock of Gibraltar, where Twain discovers that every guide on the peninsula seems to know exactly one story.",
+   "> But behold how annoyances repeat themselves. We had no sooner gotten rid of the Spain distress than the Gibraltar guides started another—a tiresome repetition of a legend that had nothing very astonishing about it, even in the first place: “That high hill yonder is called the Queen's Chair; it is because one of the queens of Spain placed her chair there when the French and Spanish troops were besieging Gibraltar, and said she would never move from the spot till the English flag was lowered from the fortresses. If the English hadn't been gallant enough to lower the flag for a few hours one day, she'd have had to break her oath or die up there.”",
+   "The legend refers to the Great Siege of Gibraltar (1779–1783), when French and Spanish forces tried and failed to recapture the Rock from Britain. Twain, however, is not interested in its history. He is interested in how often he hears it. Riding up the Rock on a mule, he enters the tunnels that British soldiers had blasted through the limestone, and admires the view through a cannon's porthole. Then a soldier speaks:",
+   "> “That high hill yonder is called the Queen's Chair; it is because a queen of Spain placed her chair there once when the French and Spanish troops were besieging Gibraltar, and said she would never move from the spot till the English flag was lowered from the fortresses. If the English hadn't been gallant enough to lower the flag for a few hours one day, she'd have had to break her oath or die up there.”",
+   "> While I was resting ever so comfortably on a rampart, and cooling my baking head in the delicious breeze, an officious guide belonging to another party came up and said:",
+   "> “Senor, that high hill yonder is called the Queen's Chair—”",
+   "> “Sir, I am a helpless orphan in a foreign land. Have pity on me. Don't—now don't inflict that most in-FERNAL old legend on me anymore today!”",
+   "> There—I had used strong language after promising I would never do so again; but the provocation was more than human nature could bear. If you had been bored so, when you had the noble panorama of Spain and Africa and the blue Mediterranean spread abroad at your feet, and wanted to gaze and enjoy and surfeit yourself in its beauty in silence, you might have even burst into stronger language than I did.",
+   "The scene is built on one of the oldest tricks in comedy: repetition with escalation. The first time we hear the legend, it is merely dull. The second time, from the soldier, it is word for word the same, and Twain lets us notice that without comment. By the third time, the guide has only reached the word \"Chair\" before Twain explodes. He cuts the speech short, so that we supply the rest ourselves, and that is what makes us laugh. Note, too, the mock-formal excuse that follows: he presents a single mildly rude word, \"in-FERNAL\", as a shocking moral failure, and then politely blames us. Behind the joke lies a real observation about tourism, one that every modern traveller will recognise: the official story about a place can become so well-worn that it gets between us and the place itself."
+  ],
+  "glossary": [
+   {
+    "word": "tiresome",
+    "meaning": "boring and annoying, especially because it happens again and again",
+    "es": "pesado, cansino",
+    "ca": "pesat, cansat"
+   },
+   {
+    "word": "gallant",
+    "meaning": "(old-fashioned) polite and generous, especially to women",
+    "es": "galante",
+    "ca": "galant"
+   },
+   {
+    "word": "officious",
+    "meaning": "too eager to tell people what to do or give them information they didn't ask for",
+    "es": "entrometido, oficioso",
+    "ca": "entremès, oficiós"
+   },
+   {
+    "word": "surfeit",
+    "meaning": "(literary) to have more than enough of something",
+    "es": "saciarse, hartarse",
+    "ca": "sadollar-se, atipar-se"
+   },
+   {
+    "word": "escalation",
+    "meaning": "when something becomes bigger, stronger or more intense",
+    "es": "escalada, intensificación",
+    "ca": "escalada, intensificació"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does Twain describe the Queen's Chair legend the first time he hears it?",
+    "options": [
+     "as boring even before it was repeated",
+     "as a thrilling piece of history",
+     "as a story he had never heard before"
+    ],
+    "explain": "It was \"a tiresome repetition of a legend that had nothing very astonishing about it, even in the first place\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Twain repeat the soldier's version of the legend in full?",
+    "options": [
+     "so readers notice that it is word for word the same",
+     "because the soldier tells it better than the guides",
+     "because he wants readers to remember the history"
+    ],
+    "explain": "The writer says it is \"word for word the same, and Twain lets us notice that without comment\"."
+   },
+   {
+    "type": "tfng",
+    "q": "In the third encounter, the guide manages to finish the whole legend.",
+    "answer": "false",
+    "explain": "He only reaches \"the Queen's Chair--\" before Twain interrupts him."
+   },
+   {
+    "type": "mcq",
+    "q": "What is funny about Twain's apology for using \"strong language\"?",
+    "options": [
+     "He treats a mild word as a terrible sin and blames the reader.",
+     "He uses even stronger language in the apology.",
+     "He apologises to the Queen of Spain."
+    ],
+    "explain": "He presents \"a single mildly rude word… as a shocking moral failure, and then politely blames us\" (\"you might have even burst into stronger language\")."
+   },
+   {
+    "type": "tfng",
+    "q": "Twain later returned to Gibraltar to apologise to the guide.",
+    "answer": "ng",
+    "explain": "The text says nothing about Twain returning to Gibraltar."
+   },
+   {
+    "type": "mcq",
+    "q": "What serious point does the writer find behind the joke?",
+    "options": [
+     "A repeated official story can stop us from really experiencing a place.",
+     "Guides in Gibraltar were badly trained.",
+     "Twain did not care about history at all."
+    ],
+    "explain": "\"The official story about a place can become so well-worn that it gets between us and the place itself.\""
+   }
+  ]
+ }
+}

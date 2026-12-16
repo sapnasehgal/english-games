@@ -87,7 +87,7 @@ const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+
 const params = new URLSearchParams(location.search);
 const placeId = params.get('place') || 'london';
 const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
-let targetLvl = 'C1';   // the student's profile level (for the country flag stamp)
+let targetLvl = 'C2';   // the student's profile level (for the country flag stamp)
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 let data = null, step = 1, work = null;
 const STEPS = ['Model', 'Think', 'Plan', 'Write', 'Check'];
@@ -115,7 +115,7 @@ async function load() {
   document.title = `Writing · ${place.name} · The Teaching Cove`;
   $('headTitle').innerHTML = `Writing · ${esc(place.name)}<small>Think, plan, write</small>`;
   $('placeLabel').textContent = `${place.name} · Writing`;
-  let target = 'C1';
+  let target = 'C2';
   if (Cove.Auth?.supabase) { await Cove.Auth.refresh(); if (Cove.Auth.state.profile?.level) target = Cove.Auth.state.profile.level; }
   targetLvl = target;
   const levels = Cove.passport.availableLevels(target);

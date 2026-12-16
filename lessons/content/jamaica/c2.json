@@ -1,0 +1,148 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "title": "Race Day",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Marcus, a Jamaican sports journalist, on a radio programme",
+  "script": "Every few years someone asks me whether the Jamaican bobsleigh team was a real thing or just a film. It was very much a real thing, and in some ways the true story is stranger than the movie. In 1988, Jamaica, a country where it has never snowed, sent a bobsleigh team to the Winter Olympics in Calgary, in Canada. Most of the team had never even seen a bobsled until a few months before. Several were soldiers, chosen partly because they were fast and strong, and they learned the sport at astonishing speed, in borrowed equipment, often freezing cold, and with very little money. Then, in the four-man event, on live television, their sled crashed on a bend and tipped over. What happened next is the part people remember. The team climbed out, unhurt, and walked their sled to the finish line, and the crowd gave them one of the warmest cheers of the whole Games. Five years later Hollywood turned the story into Cool Runnings, which is hugely entertaining, but, I should stress, invents a great deal: characters, scenes, even the coach. The real athletes have spent decades politely correcting it. What I find most interesting is what happened afterwards. The crash could easily have been the end of the story; instead, it was the beginning. Jamaica kept competing, and at the 1994 Games in Norway, a Jamaican sled finished fourteenth, ahead of teams from several countries with proper winters. Not a medal, admittedly. But for a team that had been treated as a joke, it was a quiet kind of revenge.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "According to Marcus, how does the true story compare with the film?",
+    "options": [
+     "The true story is in some ways even stranger.",
+     "The film is completely accurate.",
+     "The true story is less interesting than the film."
+    ],
+    "explain": "\"In some ways the true story is stranger than the movie.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The team was injured in the crash at Calgary.",
+    "answer": "false",
+    "explain": "\"The team climbed out, unhurt.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is Marcus's attitude to the film Cool Runnings?",
+    "options": [
+     "He enjoys it but points out that it invents a lot.",
+     "He thinks it should never have been made.",
+     "He believes it is a documentary."
+    ],
+    "explain": "It is \"hugely entertaining, but… invents a great deal\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Marcus mean by \"a quiet kind of revenge\"?",
+    "options": [
+     "Doing well proved that people were wrong to laugh at them.",
+     "The team refused to speak to journalists.",
+     "The team crashed into another sled on purpose."
+    ],
+    "explain": "Finishing 14th, ahead of countries with real winters, answered those who had treated them \"as a joke\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "\"Some More Light Dan When Dey'd Come\": A Day at the Races with Claude McKay",
+  "paragraphs": [
+   "If you want to feel what Kingston was like on a big day out more than a century ago, there are few better guides than Claude McKay. Born in the Jamaican hills in 1889, McKay published Songs of Jamaica in 1912. It was one of the first books of poetry written in Jamaican Creole, often called Patois: the language that most Jamaicans actually spoke, but which schools and newspapers at the time treated as \"broken English\". McKay later moved to the United States and became a major voice of the Harlem Renaissance. But this early poem is pure Kingston. It is set at Knutsford Park, the city's racecourse, on the most exciting day of the year:",
+   "> BATCH o’ p’licemen, lookin’ fine,\nTramp away to de car line;\nNo more policemen can be\nSmart as those from Half Way Tree\nHappy, all have happy faces,\nFor ’tis Knutsford Park big races.\n\nNo room in de tram fe stan’:\n“Oh! de races will be gran’,—\nWonder ef good luck we’ll hab,\nGet fe win a couple bob!”\nJoyous, only joyous faces,\nGoin’ to de Knutsford races.",
+   "Read it aloud and the rhythm takes over: short, bouncing lines, quick rhymes and a refrain that returns at the end of every verse, \"Knutsford Park big races\", like the thunder of hooves. The spelling may look strange at first, but it is a careful map of the sounds of Jamaican speech: \"de\" for \"the\", \"fe\" for \"to\" or \"for\", \"hab\" for \"have\". Once you hear it, it is far easier to read than it looks. McKay then widens the lens to take in the whole crowd:",
+   "> Ladies white an’ brown an’ black,\nFine as fine in gala frock,\nWid dem race-card in dem han’\nPass ‘long to de dollar stan’:\nHappy-lookin’ lady faces\nAt de Knutsford Park big races.\n\nGe’men wid dem smart spy-glass,\nWell equip’ fe spot dem harse,\nDress’ in Yankee-fashion clo’es,\nWatch de flag as do’n it goes:\nOh! de eager, eager faces\nAt de Knutsford Park big races!",
+   "This is the poem's real subject: not the horses, but the faces. Police officers, ladies of every colour in their best clothes, gentlemen in American-style suits peering through their binoculars, and, elsewhere in the poem, gamblers, jockeys and even the British Governor, \"High faces among low faces\". For one day, colonial Kingston, so carefully divided by class and colour, is crammed into the same space, all staring at the same flag. And then the race begins, and ends:",
+   "> Hey! de flag is gone do’n, oh!\nOff at grips de harses go!\nDainty’s leadin’ at a boun’,\nStirrup-cup is gainin’ ground’:\nStrainin’, eager strainin’ faces\nAt de Knutsford Park big races.\n\nLast day o’ de race — all’s done,\nAn’ de course is left alone;\nEverybody’s goin’ home,\nSome more light dan when dey’d come:\nOh! de sad, de bitter faces\nAfter Knutsford Park big races!",
+   "The final verse contains the poem's best joke. Everyone goes home \"some more light dan when dey'd come\": lighter than when they arrived, because their pockets are emptier. The joyful faces of the opening have become \"sad\" and \"bitter\", and McKay doesn't need to say a word about gambling. As for Knutsford Park itself, racing moved to a new course in the late 1950s, and the land became New Kingston, today the city's business district. Its main road is still called Knutsford Boulevard: the only trace of a place where, once a year, the whole city came to win a couple of bob and, mostly, to lose them."
+  ],
+  "glossary": [
+   {
+    "word": "Patois",
+    "meaning": "(in Jamaica) Jamaican Creole, the everyday language of most Jamaicans, based on English with West African and other influences",
+    "es": "patois jamaicano (criollo)",
+    "ca": "patois jamaicà (crioll)"
+   },
+   {
+    "word": "bob",
+    "meaning": "(old British slang) a shilling, a coin",
+    "es": "chelín (moneda)",
+    "ca": "xíling (moneda)"
+   },
+   {
+    "word": "refrain",
+    "meaning": "a line or group of lines repeated regularly in a poem or song",
+    "es": "estribillo",
+    "ca": "tornada"
+   },
+   {
+    "word": "spy-glass",
+    "meaning": "(old-fashioned) a small telescope",
+    "es": "catalejo",
+    "ca": "ullera de llarga vista"
+   },
+   {
+    "word": "widens the lens",
+    "meaning": "(figurative) starts to show a bigger picture, like a camera zooming out",
+    "es": "amplía el plano",
+    "ca": "amplia el pla"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was writing poetry in Jamaican Creole significant in 1912?",
+    "options": [
+     "The language most Jamaicans spoke was seen as 'broken English'.",
+     "Jamaican Creole had just been invented.",
+     "It was illegal to write in English in Jamaica."
+    ],
+    "explain": "Schools and newspapers \"treated [it] as 'broken English'\", although most Jamaicans actually spoke it."
+   },
+   {
+    "type": "mcq",
+    "q": "In the first verses, what does the line \"Get fe win a couple bob!\" suggest about the crowd?",
+    "options": [
+     "They hope to win a little money.",
+     "They are worried about losing their jobs.",
+     "They have already won a lot of money."
+    ],
+    "explain": "They wonder if they'll \"hab\" good luck and win \"a couple bob\" (a few shillings)."
+   },
+   {
+    "type": "tfng",
+    "q": "According to the writer, McKay's spelling is random and difficult to understand.",
+    "answer": "false",
+    "explain": "It is \"a careful map of the sounds of Jamaican speech\" and \"far easier to read than it looks\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer see as the poem's \"real subject\"?",
+    "options": [
+     "the variety of people in the crowd",
+     "the winning horse",
+     "the history of horse racing"
+    ],
+    "explain": "\"This is the poem's real subject: not the horses, but the faces.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people go home \"some more light dan when dey'd come\"?",
+    "options": [
+     "They have lost money betting.",
+     "They have eaten nothing all day.",
+     "The sun has gone down."
+    ],
+    "explain": "\"Lighter than when they arrived, because their pockets are emptier.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Horse racing still takes place on Knutsford Boulevard today.",
+    "answer": "false",
+    "explain": "Racing moved in the late 1950s; the land became New Kingston, and the street name is \"the only trace\"."
+   }
+  ]
+ }
+}

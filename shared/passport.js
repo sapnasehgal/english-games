@@ -24,7 +24,7 @@
   const Cove = (global.Cove = global.Cove || {});
   const KEY = "cove-passport";
   const PASS = 80;
-  const LEVELS = ["A2", "B1", "B2", "C1"];
+  const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
 
   Cove.PLACES = [
     { id: "london",   name: "London",   country: "United Kingdom", flag: "🇬🇧", color: "#075384", ready: true },
@@ -175,9 +175,13 @@
     if (!refs.length && !orig) return;
     const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     // Harvard-style reference: Who (n.d.) Title. Available at: URL (Accessed: date).
-    const cite = (x) => `${esc(x.who)} (n.d.) <i>${esc(x.title)}</i>. Available at: <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--deep-sea);word-break:break-all">${esc(x.url)}</a> (Accessed: ${esc(data.accessed || "")}).`;
+    const cite = (x) => `${esc(x.who)} (${esc(x.year || "n.d.")}) <i>${esc(x.title)}</i>. Available at: <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--deep-sea);word-break:break-all">${esc(x.url)}</a> (Accessed: ${esc(data.accessed || "")}).`;
     const intro = activity === "read"
-      ? "The listening and reading texts were written for The Teaching Cove. The facts in them come from:"
+      ? (list.includes("translated")
+        ? "The texts were written for The Teaching Cove. The quoted extracts come from a classic story (public domain), translated into English by The Teaching Cove. Sources:"
+        : list.includes("excerpt")
+        ? "The texts were written for The Teaching Cove, except the quoted extract from a classic book (public domain, copied exactly). Sources:"
+        : "The listening and reading texts were written for The Teaching Cove. The facts in them come from:")
       : activity === "grammar"
         ? "Grammar explanations were written for The Teaching Cove, based on:"
         : (orig ? "The model text was written for The Teaching Cove (it is original)." + (refs.length ? " Facts and grammar come from:" : "") : "Sources:");

@@ -1,0 +1,39 @@
+{
+ "place": "singapore", "level": "C2",
+ "genre": "Proposal (problem-solution)",
+ "title": "A Reward That Won't Backfire",
+ "task": "Your town or school has a real, annoying problem (for example litter, noise, pigeons, queues, lost property, phones in class). Write a **formal proposal** to the people in charge suggesting a **reward or incentive scheme** to solve it, like Farquhar's bounty on rats in early Singapore. Explain the problem, describe your scheme, and, most importantly, **predict how people might cheat or how it could backfire** (the cobra effect), and explain how you would prevent that.",
+ "words": [300, 380],
+ "model": {
+  "title": "Proposal: Ending the Chewing Gum Problem at Riverside School",
+  "parts": [
+   { "label": "Introduction and problem", "text": "This proposal sets out a scheme to reduce the amount of chewing gum stuck to desks, chairs and floors at Riverside School. At present, the caretakers spend an estimated four hours a week scraping gum off furniture, and several new desks were damaged within a month of being delivered. Warnings in assemblies have had little lasting effect.", "note": "A **formal opening** states the purpose in one sentence. The problem is made concrete with figures and evidence, and previous attempts are mentioned." },
+   { "label": "The scheme", "text": "It is proposed that each class should start the term with a 'clean desk' score. Classes whose rooms are found to be gum-free at random weekly inspections are to earn points, and the class with the most points at the end of each term would be given a pizza lunch. The inspections are to be carried out by the caretakers and a rotating pair of student volunteers.", "note": "**Impersonal and formal structures** (*It is proposed that… should*, *are to earn*, *are to be carried out*) suit a proposal. The scheme is described precisely: who, what, when." },
+   { "label": "Risks and safeguards", "text": "There is, however, a risk that the scheme could backfire. A class on the verge of losing points might simply move gum from its own room to another, or volunteers might be tempted to favour their friends. To prevent this, inspections shall be unannounced, volunteers shall never inspect their own classroom, and any class found moving gum would lose all of its points for the term.", "note": "This is the **key C2 section**: predicting how people might **game** the system (the cobra effect) and offering **safeguards**. *Shall* for formal rules; *on the verge of* from this level's grammar." },
+   { "label": "Conclusion", "text": "In conclusion, a competitive, closely monitored reward is likely to achieve far more than further warnings. I would recommend a one-term trial, after which the caretakers' time and the condition of the furniture could be compared with this term's figures.", "note": "The **conclusion** recommends a clear next step and a way to **measure success**, which makes the proposal more persuasive." }
+  ]
+ },
+ "useful": ["This proposal sets out…", "At present,…", "have had little lasting effect", "It is proposed that… (should)…", "are to be carried out", "There is, however, a risk that…", "might be tempted to…", "To prevent this,…", "is likely to achieve…", "I would recommend a trial…"],
+ "think": [
+  "Which real, annoying problem in your town or school would you like to solve? What evidence or numbers could you give?",
+  "What has already been tried? Why didn't it work?",
+  "What reward or incentive could change people's behaviour? Who would pay for it, and who would check?",
+  "Think like a cheater: how could someone win the reward without really solving the problem?",
+  "How would you measure whether your scheme has worked?"
+ ],
+ "plan": [
+  { "label": "Introduction and problem", "hint": "State the purpose in one sentence. Describe the problem with evidence and mention what has been tried.", "starters": ["This proposal sets out a scheme to…", "At present,…", "… have had little lasting effect."] },
+  { "label": "The scheme", "hint": "Describe the reward precisely (who, what, when, who checks), using formal, impersonal language.", "starters": ["It is proposed that…", "… are to earn…", "… are to be carried out by…"] },
+  { "label": "Risks and safeguards", "hint": "Predict at least two ways people might cheat or the scheme might backfire, and explain how you would prevent each one.", "starters": ["There is, however, a risk that…", "… might be tempted to…", "To prevent this,… shall…"] },
+  { "label": "Conclusion", "hint": "Summarise why the scheme should work and recommend a trial with a way of measuring success.", "starters": ["In conclusion,…", "I would recommend…, after which…"] }
+ ],
+ "checklist": [
+  "My proposal solves a real problem from my own town or school, with concrete evidence.",
+  "The scheme is described precisely enough that someone could actually run it.",
+  "I predicted at least two ways the scheme could backfire or be cheated, with safeguards.",
+  "I used formal, impersonal structures (*It is proposed that, are to be, shall*).",
+  "I used at least two formal future forms from this level (*be to, be due to, be set to, on the verge of*).",
+  "My conclusion recommends a clear next step and a way to measure success."
+ ],
+ "improve": "Read your safeguards section as if you were the cleverest cheater in your school. Can you still win the reward without solving the problem? If so, add one more safeguard."
+}

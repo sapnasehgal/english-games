@@ -233,6 +233,74 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Acadian Culture",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/acadian-culture"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Tintamarre",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/tintamarre"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Antonine Maillet",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/antonine-maillet"
+    },
+    {
+     "who": "Prime Minister of Canada",
+     "year": "2025",
+     "title": "Statement by the Prime Minister on the passing of Antonine Maillet",
+     "url": "https://www.pm.gc.ca/en/news/statements/2025/02/17/statement-prime-minister-passing-antonine"
+    },
+    {
+     "who": "Université Sainte-Anne",
+     "title": "Université Sainte-Anne",
+     "url": "https://www.usainteanne.ca/"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Oak Island",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive: forms",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Get passive",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/get-passive"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Have something done",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-something-done"
+    }
+   ],
+   "writing": [
+    "original",
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Passive: forms",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+    }
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Acadian Culture",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/acadian-culture"
+    }
+   ]
   }
  }
 }

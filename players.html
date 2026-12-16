@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Meet Other Players · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css">
+<style>
+  .wrap{position:relative;z-index:1;width:min(1040px,calc(100% - 28px));margin:28px auto}
+  h1,h2,h3{font-family:"Fredoka Variable","Fredoka","Nunito Variable",sans-serif;font-weight:600}
+  .hero{padding:28px;border-radius:28px;background:linear-gradient(135deg,#075384,#0b6f9f);color:#fff;box-shadow:var(--shadow-lg)}
+  .hero h1{margin:0;font-size:36px}.hero p{margin:8px 0 0;color:#dff5fb;font-weight:700;max-width:760px;line-height:1.5}
+  .hero a{color:#fff}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 4px}
+  .tools input{height:44px;min-width:220px;flex:1;max-width:340px;border:2px solid var(--cove-foam);border-radius:12px;padding:0 12px;font:inherit;background:#fff}
+  .tools input:focus{border-color:var(--cove-blue);outline:none}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--cove-foam);background:#fff;color:var(--deep-sea);font:inherit;font-weight:900;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--cove-blue);border-color:var(--cove-blue);color:#fff}
+  .section-title{margin:26px 0 10px;color:var(--deep-sea);font-size:26px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .player{display:flex;flex-direction:column;border-radius:22px;background:#fffdf8;box-shadow:var(--shadow-lg);overflow:hidden;border:2px solid var(--cove-foam)}
+  .player.teacher{border-color:var(--sand,#D9B48F)}
+  .player.me{box-shadow:0 0 0 4px #FFE066,var(--shadow-lg)}
+  .player .pic{height:150px;display:grid;place-items:center;background:linear-gradient(180deg,#EAF8FC,#cdeef7)}
+  .player.teacher .pic{background:linear-gradient(180deg,#FFF6E0,#F3E1C7)}
+  .player .pic svg{height:136px;width:auto}
+  .player .body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:8px}
+  .player h3{margin:0;color:var(--deep-sea);font-size:22px;word-break:break-word}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{padding:3px 10px;border-radius:999px;background:var(--cove-mist);color:var(--deep-sea);font-size:12px;font-weight:900}
+  .tag.map{background:#E3F7EA;color:#1d6b3a}.tag.teach{background:#FFF0D6;color:#8a5a1c}.tag.you{background:#FFE066;color:#5a4500}
+  .blurb{margin:0;padding:10px 12px;border-radius:14px;background:#FFF6E0;line-height:1.5;white-space:pre-line;word-break:break-word}
+  .facts{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:14px;line-height:1.45}
+  .facts b{color:var(--deep-sea)}
+  .note{margin:18px 0 0;padding:14px 18px;border-radius:18px;background:#fffdf8;border:2px dashed var(--cove-foam);color:var(--muted);font-weight:700;line-height:1.5}
+  .note a{font-weight:900}
+  .empty{color:var(--muted);font-weight:800}
+  @media(max-width:600px){.wrap{margin:14px auto}.hero{padding:22px}.hero h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Meet Other Players<small>Who's playing at the Cove</small></span></a>
+  <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
+</header>
+<main class="cove-stage"><div class="wrap">
+  <section class="hero">
+    <h1>Meet Other Players</h1>
+    <p>Say hello to the teachers and players of the Teaching Cove! Players who have played in the <b>last 60 days</b> also appear on the map, around the Cove island.</p>
+  </section>
+
+  <p class="note" id="joinNote">Want to be here too? Go to <a href="profile.html">your profile</a>, write something in <b>About me</b>, tick <b>Show me in Meet Other Players</b> and choose what to show. Your first name, surname and email are never shown.</p>
+
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search for a nickname…" aria-label="Search for a nickname">
+    <div class="chips" id="levels" role="group" aria-label="Show level"></div>
+  </div>
+
+  <h2 class="section-title" id="teachersTitle">🧑‍🏫 Teachers</h2>
+  <div class="grid" id="teachers"></div>
+
+  <h2 class="section-title">🌍 Players</h2>
+  <div class="grid" id="players"><p class="empty">Loading…</p></div>
+</div></main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js"></script>
+<script src="shared/characters.js"></script>
+<script src="shared/avatar-maker.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js?v=20261216c"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LABELS = [
+  ["nationality", "From"], ["languages", "Speaks"], ["favourite_animal", "Favourite animal"], ["favourite_food", "Favourite food"],
+  ["hobbies", "Hobbies"], ["dream_job", "Dream job"], ["dream_place", "Would love to visit"], ["member_since", "Cove member since"]
+];
+let rows = [], level = "all", loaded = false;
+
+function value(k, v) {
+  if (Array.isArray(v)) return v.join(", ");
+  if (k === "member_since") { const d = new Date(v + "T12:00:00"); return isNaN(d) ? v : d.toLocaleDateString("en-GB", { month: "long", year: "numeric" }); }
+  return v;
+}
+
+function card(r) {
+  const d = r.details || {}, me = Cove.Auth.state.user && r.id === Cove.Auth.state.user.id;
+  const tags = [
+    r.teacher ? `<span class="tag teach">🧑‍🏫 Teacher</span>` : "",
+    me ? `<span class="tag you">⭐ You</span>` : "",
+    !r.teacher && d.level ? `<span class="tag">Level ${esc(d.level)}</span>` : "",
+    !r.teacher && r.on_map ? `<span class="tag map">🗺️ On the map</span>` : ""
+  ].join("");
+  const facts = LABELS.filter(([k]) => d[k] && (!Array.isArray(d[k]) || d[k].length))
+    .map(([k, label]) => `<li><b>${label}:</b> ${esc(value(k, d[k]))}</li>`).join("");
+  return `<article class="player${r.teacher ? " teacher" : ""}${me ? " me" : ""}">
+    <div class="pic" aria-hidden="true">${Cove.Auth.avatarHTML(r.avatar)}</div>
+    <div class="body"><h3>${r.teacher ? "🧑‍🏫 " : ""}${esc(r.nickname)}</h3>
+      ${tags ? `<div class="tags">${tags}</div>` : ""}
+      ${d.blurb ? `<p class="blurb">${esc(d.blurb)}</p>` : ""}
+      ${facts ? `<ul class="facts">${facts}</ul>` : ""}
+    </div></article>`;
+}
+
+function render() {
+  const q = $("search").value.trim().toLowerCase();
+  const match = (r) => !q || (r.nickname || "").toLowerCase().includes(q);
+  const teachers = rows.filter((r) => r.teacher && match(r));
+  const players = rows.filter((r) => !r.teacher && match(r) && (level === "all" || (r.details || {}).level === level));
+  $("teachers").innerHTML = teachers.map(card).join("") || `<p class="empty">${q ? "No teacher with that nickname." : "No teachers listed yet."}</p>`;
+  $("players").innerHTML = players.map(card).join("") ||
+    `<p class="empty">${q || level !== "all" ? "No players found. Try another search or level." : "No players have joined the directory yet. Be the first!"}</p>`;
+  const me = rows.find((r) => Cove.Auth.state.user && r.id === Cove.Auth.state.user.id);
+  $("joinNote").style.display = me && !me.teacher ? "none" : ""; // already listed: no need to explain
+}
+
+$("levels").innerHTML = ["all", "A2", "B1", "B2", "C1", "C2"].map((l) => `<button class="chip" type="button" data-l="${l}" aria-pressed="${l === "all"}">${l === "all" ? "All levels" : l}</button>`).join("");
+$("levels").addEventListener("click", (e) => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  level = b.dataset.l;
+  $("levels").querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  render();
+});
+$("search").addEventListener("input", render);
+
+async function load() {
+  if (loaded || !Cove.Auth.state.user) return;
+  loaded = true;
+  const res = await Cove.Auth.getDirectory();
+  if (res.missing || res.error) {
+    $("teachers").innerHTML = "";
+    $("players").innerHTML = `<p class="empty">${res.missing ? "Meet Other Players is almost ready: it opens after the next site update." : "Sorry, we couldn't load the players. Please try again later."}</p>`;
+    loaded = !res.error || res.missing;
+    return;
+  }
+  rows = res.rows;
+  render();
+}
+window.addEventListener("cove-auth", load);
+Cove.sound.bindButton($("sound"));
+load();
+</script>
+</body>
+</html>

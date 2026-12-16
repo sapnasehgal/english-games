@@ -38,8 +38,8 @@
   // The postcard: white card, the landmark as line art, and a caption
   // Tile size per level: A2 big shapes; B1–C1 a mosaic that gets finer (older students like detail)
   // B1 = big areas (sky, sea, ground) get a few wavy bands; B2/C1 (mosaic) is only used by the demo: they get a card
-  const TILE = { A2: 0, B1: 15, B2: 6.5, C1: 4.6 };
-  const BORDER = { A2: 13, B1: 9, B2: 6.5, C1: 4.6 };
+  const TILE = { A2: 0, B1: 15, B2: 6.5, C1: 4.6, C2: 4.6 };
+  const BORDER = { A2: 13, B1: 9, B2: 6.5, C1: 4.6, C2: 4.6 };
   // A frame of little tiles around the picture
   function borderTiles(level) {
     const L = BORDER[level] || 13, out = [];

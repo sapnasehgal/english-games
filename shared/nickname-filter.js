@@ -85,10 +85,38 @@
     return { ok: true };
   }
 
+  /* Longer text (profile blurb). Checks word by word, so "this hit" is not read as "shit",
+   * but s p a c e d letters are still joined. Also keeps contact details out (minors). */
+  function checkText(raw, max) {
+    const text = (raw || "").trim();
+    max = max || 300;
+    if (text.length > max) return { ok: false, reason: `Please use ${max} characters or fewer.` };
+    if (/@|https?:|www\.|\.com\b|\.es\b|\.cat\b/i.test(text)) return { ok: false, reason: "Please don't share emails, links or social media here." };
+    if (/(\d[\s.-]?){7,}/.test(text)) return { ok: false, reason: "Please don't share phone numbers here." };
+    const tokens = text.replace(/(\p{Ll})(\p{Lu})/gu, "$1 $2").split(/[^\p{L}\p{N}·@$!|]+/u).filter(Boolean);
+    const words = [];
+    for (let i = 0; i < tokens.length; i++) {
+      if (tokens[i].length === 1) { let run = ""; while (i < tokens.length && tokens[i].length === 1) run += tokens[i++]; i--; words.push(run); }
+      else words.push(tokens[i]);
+    }
+    for (const w of words) {
+      const t = toLetters(w);
+      if (WHOLE_RE.some((re) => re.test(t))) return blockedText();
+      let joined = t.replace(/[^a-z]/g, "");
+      for (const re of ALLOWED_RE) joined = joined.replace(re, "_");
+      if (ANY_RE.some((re) => re.test(joined))) return blockedText();
+    }
+    return { ok: true };
+  }
+  function blockedText() {
+    return { ok: false, reason: "Some words in your text aren't allowed. Please change them." };
+  }
+
   function blocked() {
     return { ok: false, reason: "That nickname isn't allowed. Please choose a different one." };
   }
 
   global.checkNickname = checkNickname;
-  if (typeof module !== "undefined") module.exports = { checkNickname };
+  global.checkText = checkText;
+  if (typeof module !== "undefined") module.exports = { checkNickname, checkText };
 })(typeof window !== "undefined" ? window : globalThis);

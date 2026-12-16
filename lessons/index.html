@@ -101,6 +101,9 @@
     .intro-row { justify-content: center; }
     .choice { width: 100%; }
   }
+  #article blockquote.extract { margin: 0 0 1em; padding: 10px 16px; border-left: 4px solid var(--cove-blue, #1BBBE2); background: #F4FBFD; border-radius: 0 12px 12px 0; font-style: italic; }
+  #article sup.fn { font-size: .7em; font-weight: 900; color: var(--deep-sea, #075384); margin-left: 1px; }
+  #article ol.footnotes { margin: 14px 0 0; padding: 10px 0 0 20px; border-top: 1px solid var(--cove-foam, #A8E3F2); font-size: 13px; color: var(--muted, #5b7c91); }
 </style>
 </head>
 <body>
@@ -197,13 +200,13 @@ const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 if (!Cove.LEVELS.includes(level)) level = 'A2';
 
-const BASE_RATE = { A2: 0.85, B1: 0.92, B2: 1, C1: 1 };
+const BASE_RATE = { A2: 0.85, B1: 0.92, B2: 1, C1: 1, C2: 1 };
 const PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 const STOP_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 let lesson = null, speed = 1, playing = null, listenScore = null, readScore = null, plays = 0;
-let targetLevel = "C1";
+let targetLevel = "C2";
 
 /* ---------- Loading ---------- */
 async function load() {
@@ -211,7 +214,7 @@ async function load() {
   setPlaying(null);
   document.title = `Explore ${place.name} · The Teaching Cove`;
   $('headTitle').innerHTML = `Explore ${esc(place.name)}<small>Listening &amp; reading</small>`;
-  targetLevel = "C1"; // not logged in: every level is open
+  targetLevel = "C2"; // not logged in: every level is open
   if (Cove.Auth?.supabase) {
     await Cove.Auth.refresh();
     if (Cove.Auth.state.profile?.level) targetLevel = Cove.Auth.state.profile.level;
@@ -379,8 +382,10 @@ function renderReading() {
   $('readPart').hidden = false;
   $('readTitle').textContent = R.title;
   const used = new Set();
+  // "> " at the start = a quoted extract (shown indented); "[1]" = a footnote mark (R.footnotes[0])
   $('article').innerHTML = R.paragraphs.map((p) => {
-    let html = esc(p);
+    const quote = p.startsWith('> ');
+    let html = esc(quote ? p.slice(2) : p).replace(/\n/g, '<br>');
     R.glossary.forEach((g, i) => {
       if (used.has(i)) return;
       const at = html.indexOf(g.word);
@@ -389,8 +394,10 @@ function renderReading() {
         html = html.slice(0, at) + `<button type="button" class="gloss" data-i="${i}">${g.word}</button>` + html.slice(at + g.word.length);
       }
     });
-    return `<p>${html}</p>`;
-  }).join('');
+    html = html.replace(/\[(\d)\]/g, '<sup class="fn">$1</sup>');
+    return quote ? `<blockquote class="extract">${html}</blockquote>` : `<p>${html}</p>`;
+  }).join('') + (R.footnotes && R.footnotes.length
+    ? `<ol class="footnotes">${R.footnotes.map((f) => `<li>${esc(f)}</li>`).join('')}</ol>` : '');
   $('article').querySelectorAll('.gloss').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); showGloss(b, R.glossary[b.dataset.i]); }));
   $('checkRead').hidden = false;
   $('readHint').textContent = 'Answer every question first.';
@@ -413,7 +420,7 @@ $('readAloud').addEventListener('click', () => {
   const R = lesson.reading;
   if (!Cove.speech.supported && !R.audio) return;
   setPlaying('read');
-  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' '), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' ').replace(/(^|\s)> /g, '$1').replace(/\[\d\]/g, ''), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
 });
 
 $('checkRead').addEventListener('click', () => {

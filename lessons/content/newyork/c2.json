@@ -1,0 +1,146 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "title": "New York Stories",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Maria, a New Yorker, on a city podcast",
+  "script": "If you've ever walked into a corner store in New York at midnight to buy milk, there's a fair chance you've been watched, rather judgmentally, by a cat sitting on top of the bread. Bodega cats are as much a part of this city as yellow cabs, and here's the funny thing: technically, almost every one of them is breaking the rules. The city's health code doesn't allow live animals in shops that sell food, unless they're fish in a tank or service animals, and a store can be fined if an inspector finds a cat. So why do owners keep them? Ask one, and you'll get a very practical answer. A cat keeps the mice and rats away, and a fine for a cat is generally far smaller than the trouble you'd be in if inspectors found rodents. Plenty of inspectors, it's said, look the other way. Then there's the less practical answer, which is that people love them. Customers go out of their way to visit particular cats; some have their own social media accounts with thousands of followers. Now, I don't want to be naive about this. Some people have allergies, and a few find the idea of an animal near food genuinely off-putting, which is fair enough. But a rule that's broken by thousands of businesses, and enforced only now and then, isn't really working as a rule. Unsurprisingly, there have been proposals to change it, so that shops could keep a cat legally as long as they met certain standards. Whether they succeed or not, I suspect the cats will carry on exactly as before: asleep on the newspapers, and entirely unaware that they're a legal problem.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is Maria's main point about the rule against bodega cats?",
+    "options": [
+     "A rule that is widely broken and rarely enforced is not working well.",
+     "The rule should be enforced more strictly.",
+     "The rule was only introduced recently."
+    ],
+    "explain": "\"A rule that's broken by thousands of businesses, and enforced only now and then, isn't really working as a rule.\""
+   },
+   {
+    "type": "tfng",
+    "q": "According to Maria, owners think a fine for a cat is less of a risk than a fine for rodents.",
+    "answer": "true",
+    "explain": "\"A fine for a cat is generally far smaller than the trouble you'd be in if inspectors found rodents.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does Maria treat the arguments against bodega cats?",
+    "options": [
+     "She accepts that some of them are reasonable.",
+     "She says they are completely invented.",
+     "She ignores them."
+    ],
+    "explain": "She mentions allergies and people who find it off-putting, \"which is fair enough\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The proposals to change the rule have already become law.",
+    "answer": "ng",
+    "explain": "She says there have been proposals and adds \"whether they succeed or not\": she doesn't say what happened to them."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Doomed to Liberty: O. Henry's New York",
+  "paragraphs": [
+   "Few writers have loved New York's ordinary people as much as William Sydney Porter, who wrote as O. Henry. His short stories, packed with shop girls, clerks, con men and tramps, made him one of the most popular writers in America, and his name is still attached to a particular kind of plot: the twist ending. One of his best, \"The Cop and the Anthem,\" was collected in 1906 in a book with a typically ironic title, The Four Million: a reply to the idea that only the richest four hundred people in the city really mattered. Its hero is Soapy, a homeless man who sleeps on a bench in Madison Square. It opens like this:",
+   "> On his bench in Madison Square Soapy moved uneasily. When wild geese honk high of nights, and when women without sealskin coats grow kind to their husbands, and when Soapy moves uneasily on his bench in the park, you may know that winter is near at hand.",
+   "Soapy's plan is simple. Rather than accept charity, which in his view costs a man his dignity, he intends to get himself arrested and spend the winter in the prison on Blackwell's Island, the island in the East River now called Roosevelt Island.",
+   "> The hibernatorial ambitions of Soapy were not of the highest. In them there were no considerations of Mediterranean cruises, of soporific Southern skies drifting in the Vesuvian Bay. Three months on the Island was what his soul craved. Three months of assured board and bed and congenial company, safe from Boreas and bluecoats, seemed to Soapy the essence of things desirable.",
+   "What follows is a comedy of failure. Soapy orders a meal he cannot pay for, but the head waiter throws him out before he can eat it. He smashes a shop window and waits for the police, but the officer refuses to believe that a guilty man would stand still, and chases someone else. He shouts and dances in the street, and a policeman decides he is a harmless college student. Then he tries theft:",
+   "> In a cigar store he saw a well-dressed man lighting a cigar at a swinging light. His silk umbrella he had set by the door on entering. Soapy stepped inside, secured the umbrella and sauntered off with it slowly. The man at the cigar light followed hastily. “My umbrella,” he said, sternly. “Oh, is it?” sneered Soapy, adding insult to petit larceny. “Well, why don’t you call a policeman? I took it. Your umbrella! Why don’t you call a cop? There stands one on the corner.” The umbrella owner slowed his steps. Soapy did likewise, with a presentiment that luck would again run against him. The policeman looked at the two curiously. “Of course,” said the umbrella man—“that is—well, you know how these mistakes occur—I—if it’s your umbrella I hope you’ll excuse me—I picked it up this morning in a restaurant—If you recognise it as yours, why—I hope you’ll—” “Of course it’s mine,” said Soapy, viciously. The ex-umbrella man retreated. The policeman hurried to assist a tall blonde in an opera cloak across the street in front of a street car that was approaching two blocks away.",
+   "Defeated, Soapy wanders back towards his bench and stops outside an old church, where an organist is practicing an anthem he remembers from his childhood. The music fills him with shame and, suddenly, with hope: tomorrow he will find a job and make something of himself again.",
+   "> Soapy felt a hand laid on his arm. He looked quickly around into the broad face of a policeman. “What are you doin’ here?” asked the officer. “Nothin’,” said Soapy. “Then come along,” said the policeman. “Three months on the Island,” said the Magistrate in the Police Court the next morning.",
+   "Much of the fun lies in the language. O. Henry describes a tramp's plans in the vocabulary of a scholar or a politician: Soapy has \"hibernatorial ambitions\" and resolves himself into a \"Committee of Ways and Means\". This mock-heroic style treats something small as if it were grand, and the gap between the two is the joke. The ending, however, is no joke. At the very moment when Soapy stops wanting to be arrested, he is arrested, for nothing at all. The twist depends on irony of fate: the world refuses Soapy everything he asks for, and gives it to him the moment he no longer wants it."
+  ],
+  "glossary": [
+   {
+    "word": "soporific",
+    "meaning": "making you feel sleepy",
+    "es": "soporífero",
+    "ca": "soporífer"
+   },
+   {
+    "word": "congenial",
+    "meaning": "pleasant, because it suits your tastes",
+    "es": "agradable, afín",
+    "ca": "agradable, afí"
+   },
+   {
+    "word": "bluecoats",
+    "meaning": "(old-fashioned) police officers, from the colour of their uniforms",
+    "es": "policías (de uniforme azul)",
+    "ca": "policies (d'uniforme blau)"
+   },
+   {
+    "word": "sauntered",
+    "meaning": "walked in a slow, relaxed way",
+    "es": "se paseó tranquilamente",
+    "ca": "es passejà tranquil·lament"
+   },
+   {
+    "word": "mock-heroic",
+    "meaning": "describing something unimportant in a grand, serious style, for comic effect",
+    "es": "heroico-burlesco",
+    "ca": "heroicoburlesc"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "In the opening sentence, what is the effect of listing wild geese, women without sealskin coats and Soapy together?",
+    "options": [
+     "It humorously treats Soapy's discomfort as one of the official signs of winter.",
+     "It shows that Soapy is married.",
+     "It suggests that winter is still far away."
+    ],
+    "explain": "Soapy moving uneasily on his bench is placed beside the geese as a sign that \"winter is near at hand\": a comic, mock-serious comparison."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Soapy prefer prison to charity?",
+    "options": [
+     "He feels charity makes him pay with his pride.",
+     "Prison food is better than charity food.",
+     "Charities refuse to help him."
+    ],
+    "explain": "Charity, in his view, \"costs a man his dignity\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the umbrella owner suddenly change his story?",
+    "options": [
+     "He probably took the umbrella himself and is afraid of the policeman.",
+     "He realizes that Soapy is a famous criminal.",
+     "He feels sorry for Soapy because it is cold."
+    ],
+    "explain": "He admits he \"picked it up this morning in a restaurant\": it was probably never his, so he is not keen to involve the police."
+   },
+   {
+    "type": "tfng",
+    "q": "Soapy finally gets the job with the fur importer.",
+    "answer": "false",
+    "explain": "He is arrested and sentenced to three months on the Island before he can look for the job."
+   },
+   {
+    "type": "tfng",
+    "q": "O. Henry wrote the story while he was living in Madison Square.",
+    "answer": "ng",
+    "explain": "The text says nothing about where O. Henry lived when he wrote it."
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, what makes the ending ironic?",
+    "options": [
+     "Soapy gets what he wanted only once he no longer wants it.",
+     "The policeman turns out to be Soapy's old friend.",
+     "Soapy is rewarded for his good intentions."
+    ],
+    "explain": "\"The world refuses Soapy everything he asks for, and gives it to him the moment he no longer wants it.\""
+   }
+  ]
+ }
+}

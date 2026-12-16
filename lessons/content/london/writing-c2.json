@@ -1,0 +1,40 @@
+{
+ "place": "london", "level": "C2",
+ "genre": "Narrative (detective scene)",
+ "title": "The Deduction",
+ "task": "Inspired by the first meeting of Sherlock Holmes and Dr Watson, write a scene set in **a real place in your own town or city** (a café, a bus stop, a school corridor, a market). A detective figure meets a stranger and makes **three surprising deductions** from small physical clues, then explains the **chain of reasoning**. Add a twist: **one deduction should turn out to be wrong**, and the narrator should enjoy that moment. Invent your own detective: do not use Holmes or copy Doyle's sentences.",
+ "words": [300, 380],
+ "model": {
+  "title": "Platform Four",
+  "parts": [
+   { "label": "The shock", "text": "My cousin Ines has a habit that makes her impossible to take anywhere. We had barely sat down in the station café when she leaned across to the man at the next table and said, quite pleasantly, \"You've just come back from a wedding, you hate your shoes, and you're a music teacher.\" The man's coffee stopped halfway to his mouth.", "note": "Open with the **astonishing statement** before any explanation, as Doyle does. The narrator is the ordinary friend (your Watson), which makes the detective seem more brilliant." },
+   { "label": "The reasoning", "text": "Later, while he was queuing for a sandwich, she explained, in the tone of someone describing how to boil an egg. \"Confetti in his collar: pink, the paper kind, so not a party popper. A wedding, then, and recently, or he would have brushed it off. New shoes, judging by the soles, and he's eased the left heel out of them twice since we arrived. As for music, look at the calluses on his left fingertips and the way he's tapping a three-four rhythm on the table. Guitar or violin. Someone who teaches, because he checked the time the moment a school bell rang across the road.\"", "note": "The **chain of reasoning** moves step by step from clue to conclusion. Precise, physical details (*pink paper confetti, calluses, a three-four rhythm*) make it believable. Hedged links (*judging by*, *or he would have*) show inference." },
+   { "label": "The twist", "text": "When he came back, I could not resist asking. A wedding: yes, his sister's, yesterday. The shoes: borrowed, and agony. \"And the music teacher?\" He laughed. \"I'm a dentist. The tapping's a habit. My daughter plays the violin, and I'm afraid I hear her scales in my sleep.\"", "note": "The **twist** keeps one deduction wrong. The reader learns that the clues were real but the conclusion was too confident: exactly the weakness in Holmes's method." },
+   { "label": "Ending", "text": "Ines said nothing for the whole of the journey home. I have rarely enjoyed a train ride more.", "note": "A short, dry ending lets the **narrator's voice** do the work. Understatement (*I have rarely enjoyed…*) is funnier than explaining the joke." }
+  ]
+ },
+ "useful": ["… judging by…", "… or he would have…", "Which means…", "That rules out…", "It follows that…", "Unless, of course,…", "in the tone of someone who…", "I could not resist…", "understatement", "a dry final line"],
+ "think": [
+  "Which real place in your town is full of strangers you could observe (a station, a café, a market, a waiting room)? What does it look, sound and smell like?",
+  "Who is your detective, and who is the narrator? What is their relationship (cousin, best friend, teacher, rival)?",
+  "Who is the stranger? Write down the three facts your detective will deduce, then invent ONE small physical clue for each.",
+  "Which deduction will be wrong, and what is the real (funnier or more surprising) explanation?",
+  "How does the narrator feel about the detective? How can you show it in the last line without explaining it?"
+ ],
+ "plan": [
+  { "label": "The shock", "hint": "Set the scene in your real place in one or two sentences, then let the detective make all three deductions at once, before any explanation.", "starters": ["My … has a habit that…", "We had barely … when…", "\"You've just…, you…, and you're…\""] },
+  { "label": "The reasoning", "hint": "The detective explains each deduction: clue → inference → conclusion. Use precise physical details and hedged links.", "starters": ["Later, … explained, in the tone of someone…", "… judging by the…", "As for…, look at…"] },
+  { "label": "The twist", "hint": "The stranger confirms two deductions and corrects the third with a real explanation that fits the clue in a different way.", "starters": ["When he/she came back, I could not resist asking.", "\"And the …?\" He laughed."] },
+  { "label": "Ending", "hint": "One or two short sentences. Show the narrator's feelings through understatement or a dry remark.", "starters": ["… said nothing for…", "I have rarely…"] }
+ ],
+ "checklist": [
+  "The scene is set in a real place I know, with specific details.",
+  "The three deductions come first, and the explanation comes afterwards.",
+  "Each deduction has a clear clue → inference → conclusion chain.",
+  "One deduction is wrong, and the correct explanation still fits the clue.",
+  "The narrator has a distinct voice (humour, irony or understatement).",
+  "I used hedging and inference language accurately (*judging by, must have, or he would have, unless*).",
+  "My detective is my own invention, and none of my sentences are copied from Doyle."
+ ],
+ "improve": "Make one clue more precise: replace a general description (*his hands looked strange*) with an exact, visual detail (*a thin white line across his right thumbnail*)."
+}

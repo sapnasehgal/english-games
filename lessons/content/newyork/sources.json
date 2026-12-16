@@ -183,6 +183,62 @@
      "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
     }
    ]
+  },
+  "C2": {
+   "read": [
+    "excerpt",
+    {
+     "who": "Henry, O.",
+     "year": "1906",
+     "title": "The Cop and the Anthem, in The Four Million. New York: Doubleday, Page & Co. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/2776"
+    },
+    {
+     "who": "National Park Service",
+     "title": "Blackwell's Island, New York City",
+     "url": "https://www.nps.gov/places/blackwell-s-island-new-york-city.htm"
+    },
+    {
+     "who": "NPR",
+     "year": "2025",
+     "title": "Bodega cats aren't just cute. Some in N.Y. also consider them working animals",
+     "url": "https://www.npr.org/2025/04/24/nx-s1-5339780/bodega-cats"
+    },
+    {
+     "who": "NYC Department of Health and Mental Hygiene",
+     "title": "Health Code Article 81: Food Preparation and Food Establishments",
+     "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/article81-book.pdf"
+    }
+   ],
+   "grammar": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Present continuous",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: State verbs and action verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/state-verbs-and-action-verbs"
+    }
+   ],
+   "writing": [
+    "original"
+   ],
+   "speaking": [
+    "original",
+    {
+     "who": "NPR",
+     "year": "2025",
+     "title": "Bodega cats aren't just cute. Some in N.Y. also consider them working animals",
+     "url": "https://www.npr.org/2025/04/24/nx-s1-5339780/bodega-cats"
+    }
+   ]
   }
  }
 }

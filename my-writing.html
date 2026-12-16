@@ -58,7 +58,7 @@
   <h2 class="sec">📝 My writing</h2>
   <div id="list" class="list"><div class="empty">Loading your writing…</div></div>
   <div id="collection" hidden><h2 class="sec">🃏 My card collection <span id="cardCount" class="meta" style="font-size:16px"></span></h2>
-    <p class="meta" style="margin:4px 0 12px">Finish a piece of writing at B2 or C1 (your final copy) to unlock that place's card. Can you collect all of them?</p>
+    <p class="meta" style="margin:4px 0 12px">Finish a piece of writing at B2, C1 or C2 (your final copy) to unlock that place's card. Can you collect all of them?</p>
     <div id="binder"></div></div>
   <h2 class="sec">🎤 My talks</h2>
   <div id="talks" class="list"><div class="empty">Loading your talks…</div></div>
@@ -68,7 +68,7 @@
 <script src="shared/passport.js?v=20261216b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261216b"></script>
+<script src="shared/cove-auth.js?v=20261216c"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261216b"></script>
 <script src="shared/cove-cards.js?v=20261216b"></script>
@@ -158,8 +158,8 @@ async function sendPostcard() {
   uploading = false;
   if (upload) sendPostcard();
 }
-// B2 and C1 get a holographic card; A2 and B1 colour a postcard
-const CARD_LEVELS = ["B2", "C1"];
+// B2, C1 and C2 get a holographic card; A2 and B1 colour a postcard
+const CARD_LEVELS = ["B2", "C1", "C2"];
 let CARDS = [];
 document.addEventListener("click", (e) => { const b = e.target.closest("[data-card]"); if (!b) return; const c = CARDS.find((x) => String(x.id) === b.dataset.card); if (c) Cove.Cards.show(c); });
 // Reward for a finished piece: +50 bonus points (once) and a postcard to colour in
@@ -226,7 +226,7 @@ async function render() {
     const rows = await A.getMyWriting();
     try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
-    // Holographic cards for B2/C1 final copies
+    // Holographic cards for B2-C2 final copies
     const nick = (A.state.profile || A.cachedProfile() || {}).nickname;
     CARDS = ps.filter((t) => statusOf(t[t.length - 1]) === "final" && CARD_LEVELS.includes(t[0].level)).map((t) => Cove.Cards.fromPiece(t[0], t[t.length - 1], nick));
     const showBinder = CARDS.length || CARD_LEVELS.includes((A.state.profile || A.cachedProfile() || {}).level);

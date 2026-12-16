@@ -1,0 +1,45 @@
+{
+ "place": "singapore", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Do Rewards and Fines Really Change Behaviour?",
+ "task": "Give a talk answering the question **\"Do rewards and fines really change how people behave?\"** Use an example from early Singapore (Farquhar's rat bounty) or modern Singapore (fines for littering or eating on the MRT), and one example from your own life, school or town. Consider when incentives work, when they backfire, and reach a nuanced conclusion.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Dan", "accent": "en-US", "gender": "male",
+  "title": "The Rat Bounty Problem",
+  "parts": [
+   { "label": "Hook", "text": "In early Singapore, the British Resident had a rat problem, so he did what any sensible administrator would do: he paid people for dead rats. And according to the records, it worked. Which is slightly surprising, because in other places, almost identical schemes went spectacularly wrong.", "note": "Open with a **surprising story** and a twist that sets up the question." },
+   { "label": "When incentives work", "text": "I think rewards and fines work best when the behaviour is simple, visible and easy to check. Singapore's famous fines for littering are a good example: dropping a wrapper is obvious, the rule is clear, and people quickly learn that it's simply not worth it. At my school, a small fine for returning library books late more or less ended the problem within a term.", "note": "Give **conditions** (*simple, visible, easy to check*) and support them with one public example and one **personal** one." },
+   { "label": "When they backfire", "text": "That said, incentives can go badly wrong when people can earn the reward without achieving the goal. If you pay for dead rats, someone may start breeding rats. If you reward teachers for exam results, some may teach only the exam. Economists call this the cobra effect, and it's bound to happen whenever the thing you measure isn't quite the thing you actually want.", "note": "*That said* turns the argument. Two **parallel examples** (*If you pay… If you reward…*) and a general principle make the point powerfully." },
+   { "label": "Nuanced conclusion", "text": "So, do rewards and fines change behaviour? Yes, but not always in the direction we intended. The trick is to reward the result itself, not something that's merely easy to count, and to ask in advance how a clever cheater would beat the system. If you can't think of a way, you probably haven't thought hard enough. Thank you.", "note": "A **nuanced conclusion** answers the question clearly and adds practical advice. Ending with a provocative line leaves the audience thinking." }
+  ]
+ },
+ "useful": ["… did what any sensible… would do:", "spectacularly", "I think … work best when…", "it's simply not worth it", "more or less", "That said,", "… can go badly wrong when…", "it's bound to happen whenever…", "Yes, but not always…", "The trick is to…"],
+ "think": [
+  "Which rewards or fines exist in your school, town or home? Do they actually work? Why or why not?",
+  "Have you ever changed your behaviour because of a reward or fine? Have you ever found a way around one?",
+  "Why might Farquhar's rat bounty have worked when similar schemes failed elsewhere?",
+  "What is the difference between rewarding a result and rewarding something that is easy to count?",
+  "Are there things that rewards and fines can never change? What works instead?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Rats, rewards, surprise" },
+  { "label": "When incentives work", "hint": "Simple, visible, checkable" },
+  { "label": "When they backfire", "hint": "Cobra effect" },
+  { "label": "Nuanced conclusion", "hint": "Reward the real result" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used an example from Singapore and one from my own experience.",
+  "I explained clearly when incentives work and when they backfire.",
+  "I used conditional and future language accurately (*If you…, it's bound to…, are set to…*).",
+  "My conclusion was nuanced and gave practical advice.",
+  "I used discourse markers to guide the listener (*That said, So,…*)."
+ ],
+ "discuss": [
+  "Singapore is famous for strict fines. Do strict rules make a city better to live in, or just more nervous?",
+  "Should students be paid or rewarded for good grades? What might go wrong?",
+  "Which is more effective with teenagers: a reward or a punishment? Why?",
+  "Can you think of a real example of the cobra effect, in a game, an app or a school?"
+ ]
+}

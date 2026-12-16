@@ -1,0 +1,39 @@
+{
+ "place": "jamaica", "level": "C2",
+ "genre": "Personal travel writing (blog)",
+ "title": "Completely Unprepared",
+ "task": "The Jamaican bobsleigh team arrived at the Winter Olympics having barely seen snow. Write a **travel blog post** about **a real time you (or someone in your family) were completely unprepared for a place, journey or experience**: wrong clothes, wrong language, wrong expectations. Make the reader see, hear and feel the place, use **humour and self-mockery**, and end with what the experience taught you, without preaching.",
+ "words": [300, 380],
+ "model": {
+  "title": "Snow Boots in July",
+  "parts": [
+   { "label": "Opening scene", "text": "I arrived in the mountains for my first ever hiking trip wearing brand-new white trainers, a cotton hoodie and the unshakeable confidence of someone who had watched a lot of videos. Within twenty minutes it had started to rain. Within forty, my trainers were the colour of chocolate milk, and the hoodie weighed roughly as much as I did.", "note": "Start **in the middle of the action** with precise, funny details. Repetition (*Within twenty… Within forty…*) builds the comedy." },
+   { "label": "The struggle", "text": "In keeping with my general approach, I had not checked the weather, the route or the fact that our 'easy walk' climbed six hundred metres. Our guide, a woman of about seventy, strolled ahead in sensible boots, occasionally waiting for me with the patient expression of someone watching a toddler learn to walk. At one point a herd of goats overtook me. Out of the blue, one of them stopped and stared, as if it, too, had concerns.", "note": "**Self-mockery** and comic contrast (the elderly guide, the goats) keep it light. Fixed prepositional phrases (*in keeping with, out of the blue*) from this level." },
+   { "label": "Turning point", "text": "And then, against the odds, we reached the top. The cloud tore open, and the whole valley appeared below us, green and silver and impossibly quiet. For a few minutes nobody said anything. I forgot about my feet entirely.", "note": "The **turning point** changes the tone. Short sentences and sensory detail create a moment of stillness after the comedy." },
+   { "label": "Reflection", "text": "I would love to say that I learned to prepare properly. I didn't, entirely. But I did learn that being unprepared has one unexpected advantage: you notice everything, because none of it is what you expected. These days I pack better boots. I try not to pack too many expectations.", "note": "The **reflection** is honest and light. The final line plays on the word *pack*, giving a lesson without preaching." }
+  ]
+ },
+ "useful": ["the unshakeable confidence of someone who…", "Within twenty minutes,…", "In keeping with…", "with the patient expression of someone…", "Out of the blue,", "as if it, too,…", "against the odds", "For a few minutes nobody said anything.", "I would love to say that… I didn't, entirely.", "one unexpected advantage"],
+ "think": [
+  "When were you (or someone in your family) completely unprepared for a place, trip or experience? What went wrong first?",
+  "What did you see, hear, smell and feel? Note five precise details.",
+  "Who or what made you feel even more unprepared (locals, animals, weather, signs, food)? How could you make that funny?",
+  "Was there a turning point, a moment when things changed or you suddenly appreciated the place?",
+  "What did you learn? How can you say it in one light, memorable sentence?"
+ ],
+ "plan": [
+  { "label": "Opening scene", "hint": "Start in the middle of the action with you, unprepared, and two or three funny, precise details.", "starters": ["I arrived in … wearing/carrying…", "Within … minutes,…"] },
+  { "label": "The struggle", "hint": "What went wrong, who made you feel even more unprepared, and at least one comic contrast.", "starters": ["In keeping with my general approach,…", "At one point,…", "Out of the blue,…"] },
+  { "label": "Turning point", "hint": "A moment when things changed. Slow down: short sentences and sensory detail.", "starters": ["And then, against the odds,…", "For a few minutes…"] },
+  { "label": "Reflection", "hint": "What you learned, honestly and lightly, ending with a memorable line.", "starters": ["I would love to say that…", "But I did learn that…"] }
+ ],
+ "checklist": [
+  "My post describes a real experience with precise, sensory details.",
+  "I used humour and self-mockery, and the jokes come from specific details.",
+  "There is a clear turning point where the tone changes.",
+  "My reflection is honest and light, not a lecture.",
+  "I used at least three fixed prepositional phrases from this level (*against the odds, in keeping with, out of the blue, in the wake of…*).",
+  "My sentence lengths vary deliberately for comedy and for calm."
+ ],
+ "improve": "Find your funniest moment and add one precise detail (a colour, a sound, an object) that makes it easier to picture."
+}

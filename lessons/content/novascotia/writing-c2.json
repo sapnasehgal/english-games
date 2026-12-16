@@ -1,0 +1,39 @@
+{
+ "place": "novascotia", "level": "C2",
+ "genre": "News feature",
+ "title": "The Tradition Outsiders Get Wrong",
+ "task": "Write a news feature for an international online magazine about **a festival, custom or tradition from your own town, region or community** that outsiders often misunderstand (as visitors might think the Tintamarre is just a noisy party). Report what happens, where it comes from and what it means to the people who take part, using **quotations from people you invent** and a mix of **reported information and description**. The reader should finish the article understanding something they had got wrong.",
+ "words": [300, 380],
+ "model": {
+  "title": "Why My Village Throws Water at Strangers",
+  "parts": [
+   { "label": "Lead", "text": "At precisely noon on the last Sunday of July, anyone walking through the main square of my village is likely to get soaked. Visitors tend to assume they have stumbled into a water fight that got out of hand. They have not. They have just been welcomed.", "note": "The **lead** puts the reader in the scene and introduces the misunderstanding immediately. Short final sentences deliver the surprise." },
+   { "label": "Background", "text": "The custom is said to date back to a drought in the 1800s, when the first rain after months of dry weather was greeted with buckets thrown into the air. Over time, throwing water at newcomers came to be seen as a way of sharing that luck. \"It's the opposite of rude,\" explains Marta, 74, who has not missed a single year. \"If nobody throws water at you, that's when you should worry.\"", "note": "**Impersonal passives** (*is said to date back*) report beliefs you can't prove. A **quotation** from a named (invented) person brings the tradition to life." },
+   { "label": "Today", "text": "These days, the ritual has had to be adapted. Water pistols have been banned near the elderly, the town council has the square cleaned within an hour, and tourists are handed a printed explanation in four languages. Not everyone is convinced. \"Some people get really offended,\" admits Pau, 19, one of the organizers. \"Then they get wet a second time, and they usually start laughing.\"", "note": "A range of **passive forms** (*has had to be adapted, have been banned, has the square cleaned, are handed*) describes changes without blaming anyone. A second voice adds balance." },
+   { "label": "Ending", "text": "So if you visit and end up dripping from head to foot, resist the urge to complain. You have not been attacked. You have, for one afternoon, been adopted.", "note": "The **ending** speaks to the reader and corrects the misunderstanding in a memorable parallel structure (*You have not been… You have… been…*)." }
+  ]
+ },
+ "useful": ["Visitors tend to assume…", "They have not.", "is said to date back to…", "came to be seen as…", "explains…, who…", "admits…", "has had to be adapted", "Not everyone is convinced.", "resist the urge to…", "for one afternoon,"],
+ "think": [
+  "Which festival, custom or tradition from your town, region or community could confuse a visitor? What do people actually do?",
+  "Where does it come from? (If nobody knows for sure, what do people say about its origin?)",
+  "What do outsiders get wrong about it, and what does it really mean to the people who take part?",
+  "Invent two people to quote: one who loves the tradition and one who sees a problem or a change.",
+  "How has the tradition changed recently, and why?"
+ ],
+ "plan": [
+  { "label": "Lead", "hint": "Put the reader in the scene at a precise moment, then reveal the misunderstanding.", "starters": ["At precisely … on …, anyone…", "Visitors tend to assume… They have not."] },
+  { "label": "Background", "hint": "Where the tradition comes from, using impersonal passives for uncertain information, plus one quotation.", "starters": ["The custom is said to date back to…", "… came to be seen as…", "\"…,\" explains…, who…"] },
+  { "label": "Today", "hint": "How it has changed and who is not convinced. Use a range of passive forms and a second voice.", "starters": ["These days, the … has had to be…", "Not everyone is convinced."] },
+  { "label": "Ending", "hint": "Speak to the reader and correct the misunderstanding in a memorable way.", "starters": ["So if you…, resist the urge to…", "You have not been… You have…"] }
+ ],
+ "checklist": [
+  "My lead puts the reader in a scene and reveals a misunderstanding.",
+  "I explained the origin and meaning of a real tradition from my community.",
+  "I used impersonal passives to report uncertain information (*is said to, is thought to have*).",
+  "I used at least three other advanced passive forms (get-passive, have something done, passive gerund or infinitive).",
+  "I included at least two quotations from different (invented) voices.",
+  "My ending corrects the misunderstanding in a memorable way."
+ ],
+ "improve": "Find a sentence where you explain a feeling directly (*people are very happy*) and replace it with a quotation or a precise detail that shows it."
+}

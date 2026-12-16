@@ -1,0 +1,45 @@
+{
+ "place": "gibraltar", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "What Makes a Good Storyteller?",
+ "task": "Give a talk answering the question **\"What makes some people brilliant storytellers, and others unbearable bores?\"** Use Mark Twain's guides on the Rock of Gibraltar, plus an example of your own (a teacher, relative, friend, YouTuber, podcaster or comedian). Explain at least two qualities of a good storyteller and two habits of a bore, and reach a nuanced conclusion. Then tell the class one very short story of your own as a demonstration.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Dan", "accent": "en-US", "gender": "male",
+  "title": "The Queen's Chair Problem",
+  "parts": [
+   { "label": "Hook", "text": "In 1867, Mark Twain climbed the Rock of Gibraltar and heard the same legend three times in one afternoon, word for word. By the third time, he begged the guide to have pity on him. And I think we've all met that guide: the uncle at the wedding, the teacher with the same joke every year.", "note": "A **funny historical example** quickly connected to the audience's own experience." },
+   { "label": "What bores do", "text": "So what goes wrong? First, bores tell stories for themselves, not for the listener; they never check whether anyone's still interested. Second, they include everything: the date, the weather, the name of the cousin, the exact price of the sandwich. Twain's guides weren't bores because the legend was bad; they were bores because they couldn't adapt it to the person in front of them.", "note": "Two clear **habits**, joined with a semicolon-style balance in speech. The Twain example is reinterpreted, not just repeated." },
+   { "label": "What storytellers do", "text": "Good storytellers, by contrast, are ruthless editors. They know where the surprise is and get there quickly. They also leave gaps, letting the audience imagine part of the story. My grandmother can make a trip to the supermarket sound like a thriller, simply because she pauses in exactly the right places and never explains the punchline.", "note": "*By contrast* turns the argument. A **personal example** (the grandmother) makes abstract qualities concrete." },
+   { "label": "Nuanced conclusion", "text": "That said, I'd concede that repetition isn't always the problem. Children love hearing the same story a hundred times, and families have stories that get better with every retelling. Perhaps the real difference is whether the teller is still enjoying it. If they are, we usually do too. Thank you.", "note": "*I'd concede* shows a mature, balanced view. The conclusion offers one **memorable principle** rather than a long summary." }
+  ]
+ },
+ "useful": ["And I think we've all met…", "So what goes wrong?", "First,… Second,…", "… weren't … because…; they were … because…", "By contrast,", "ruthless editors", "That said, I'd concede that…", "Perhaps the real difference is…", "If they are, we usually do too."],
+ "think": [
+  "Who is the best storyteller you know (in real life or online)? What exactly do they do?",
+  "Who has bored you with a story? What went wrong?",
+  "Is it ever good to hear the same story again? When?",
+  "How do good storytellers start, pause and end a story?",
+  "Choose a 30-second true story you could tell as a demonstration. Where is the surprise?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Twain, three times" },
+  { "label": "What bores do", "hint": "For themselves, everything" },
+  { "label": "What storytellers do", "hint": "Edit, gaps, pauses" },
+  { "label": "Nuanced conclusion", "hint": "Still enjoying it?" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used Twain's guides and an example of my own.",
+  "I explained at least two qualities of good storytellers and two habits of bores.",
+  "I used reporting verbs and concession language (*I'd concede, by contrast, that said*).",
+  "My conclusion was nuanced, not just a list.",
+  "I used pauses, stress and timing deliberately, especially in my short demonstration story."
+ ],
+ "discuss": [
+  "Was Twain being unfair to the guides? They were probably doing their job.",
+  "Why do some families tell the same stories at every celebration? What do those stories do for them?",
+  "Are short videos and social media making us better or worse storytellers?",
+  "Which do you remember better: a story you were told or a fact you read? Why?"
+ ]
+}

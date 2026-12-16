@@ -1,0 +1,45 @@
+{
+ "place": "malta", "level": "C2",
+ "genre": "Long turn (discussion)",
+ "title": "Is It Fair to Make Fun of Places?",
+ "task": "Byron mocked Malta; travel writers, comedians and social media still love making fun of places and the people who live there. Give a talk answering the question **\"Is it fair to make fun of places?\"** Use Byron's poem and one example of your own (a joke, video, film or stereotype about your town, region or country). Consider when this kind of humour is affectionate and when it becomes unfair, and reach a nuanced conclusion.",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Tom", "accent": "en-GB", "gender": "male",
+  "title": "Adieu, Ye Cursed Streets of Stairs",
+  "parts": [
+   { "label": "Hook", "text": "In 1811, Lord Byron wrote a poem that insults Malta in almost every line: the heat, the stairs, the gossip, the dancing. Two hundred years later, Maltese guides quote it to tourists, laughing. Which raises an interesting question: why do some jokes about places become part of their charm, while others cause genuine offence?", "note": "A **surprising contrast** (insult → laughter) leads naturally into the question." },
+   { "label": "Why it can be fair", "text": "I think humour about places is often a form of affection. You can only joke about the stairs in Valletta or the rain in Manchester if you've actually experienced them. And Byron, crucially, mocks himself as well: he admits that England is just as bad, only in a different way. Provided the joke punches at a place's quirks, and the teller is willing to laugh at himself too, it can feel more like a compliment than an attack.", "note": "Give a clear **reason** and a **condition** (*Provided…*). The Byron example supports the point." },
+   { "label": "When it isn't", "text": "Where it becomes unfair is when the joke is really about people rather than places, especially people with less power than the person telling it. Jokes about a region being 'backward' or 'lazy' can follow people into job interviews. Were it not for the laughter, we'd simply call them prejudice. And on social media, a joke made in one country can be seen by the very people it targets, without any of the affection behind it.", "note": "*Where it becomes unfair is when…* is a cleft sentence for emphasis. The talk moves from the joke to its **real consequences**." },
+   { "label": "Nuanced conclusion", "text": "So, is it fair? I'd say it depends on two questions: who is the joke about, and would you tell it to their face? If the answer to the second is yes, and they'd laugh, you're probably on safe ground. Byron, I suspect, would have passed that test. Thank you.", "note": "A practical **two-question test** makes the conclusion nuanced but clear. Ending on Byron links back to the hook." }
+  ]
+ },
+ "useful": ["Which raises an interesting question:", "genuine offence", "a form of affection", "crucially,", "Provided…", "punch at / punch down", "Where it becomes unfair is when…", "Were it not for…", "on safe ground", "I suspect,…"],
+ "think": [
+  "Which jokes or stereotypes exist about your town, region or country? How do local people feel about them?",
+  "Have you ever laughed at a joke about a place and then felt it went too far? What made the difference?",
+  "Is it different when a local makes the joke and when an outsider does?",
+  "How has social media changed jokes about places and people?",
+  "What simple test could help someone decide whether a joke is fair?"
+ ],
+ "cards": [
+  { "label": "Hook", "hint": "Byron's insults, guides laugh" },
+  { "label": "Why it can be fair", "hint": "Affection, self-mockery" },
+  { "label": "When it isn't", "hint": "People, power, prejudice" },
+  { "label": "Nuanced conclusion", "hint": "Two-question test" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes without reading a script.",
+  "I used Byron's poem and an example of my own.",
+  "I explained clearly when humour about places is fair and when it isn't.",
+  "I used at least two conditionals without 'if' (*provided, were it not for, unless, otherwise*).",
+  "My conclusion gave a clear, practical position.",
+  "I chose my words carefully and avoided repeating offensive stereotypes myself."
+ ],
+ "discuss": [
+  "Would Byron's poem be published today, or would it be called offensive? Why?",
+  "Is it acceptable to laugh at your own town or country but not at someone else's?",
+  "Which travel writers, comedians or creators make fun of places well? What do they do right?",
+  "Have tourists' reviews of your town ever surprised or annoyed you? Why?"
+ ]
+}
