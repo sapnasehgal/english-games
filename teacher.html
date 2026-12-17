@@ -103,15 +103,15 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261218a"></script>
+<script src="shared/cove-kit.js?v=20261218b"></script>
 <script src="shared/passport.js?v=20261218a"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
-<script src="shared/cove-postcard.js?v=20261218a"></script>
-<script src="shared/cove-cards.js?v=20261218a"></script>
+<script src="shared/cove-postcard.js?v=20261218b"></script>
+<script src="shared/cove-cards.js?v=20261218b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261218a"></script>
+<script src="shared/cove-auth.js?v=20261218b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -123,7 +123,7 @@ const day = (d) => d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric",
 const when = (d) => d ? new Date(d).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
-const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [] };
+const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false };
 const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
 // The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
 const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
@@ -159,7 +159,7 @@ function gate(html) { $("heroLine").textContent = "Teachers only"; $("app").inne
 /* ---------- Data ---------- */
 async function loadAll() {
   const q = (p) => p.then((r) => r, (e) => ({ error: e }));
-  const [emails, profiles, writing, speaking, consent, stamps, acts] = await Promise.all([
+  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns] = await Promise.all([
     q(db().rpc("teacher_students")),
     q(db().from("profiles").select("id, first_name, surname_initial, nickname, level, member_since, last_active_at")),
     q(db().from("writing_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
@@ -167,6 +167,8 @@ async function loadAll() {
     q(db().from("speaking_consent").select("*")),
     q(db().from("passport_stamps").select("user_id, place_id, level, pct, earned_on")),
     q(db().from("activity_progress").select("user_id, place_id, level, activity, pct, done_on")),
+    q(db().from("story_swaps").select("*").order("updated_at", { ascending: false }).limit(500)),
+    q(db().from("story_turns").select("*").order("turn_no").limit(3000)),
   ]);
   const me = Cove.Auth.state.user.id;
   const byId = {};
@@ -180,6 +182,9 @@ async function loadAll() {
   D.consent = consent.data || [];
   D.stamps = stamps.data || [];
   D.acts = acts.data || [];
+  D.swapsMissing = !!swaps.error; // before update 12 the tables don't exist
+  D.swaps = swaps.data || [];
+  D.turns = turns.data || [];
   const problems = [emails, profiles, writing, speaking, consent, stamps, acts].filter((r) => r.error);
   $("heroLine").textContent = `${D.students.length} student${D.students.length === 1 ? "" : "s"} · ${todo("writing")} writing and ${todo("speaking")} talk${todo("speaking") === 1 ? "" : "s"} waiting for feedback · ${D.consent.filter((c) => !c.approved).length} form(s) to check` + (problems.length ? " · ⚠️ some data didn't load: reload the page" : "");
 }
@@ -210,16 +215,16 @@ function whoHTML(id) {
 /* ---------- Layout ---------- */
 const TABS = [
   ["students", "👩‍🎓 Students"], ["writing", "📝 Writing"], ["speaking", "🎤 Talks"],
-  ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
+  ["stories", "✍️ Story Swap"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
 ];
 function render() {
-  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length };
+  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length };
   $("app").innerHTML = `<nav class="tabs">${TABS.map(([k, label]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${counts[k] ? `<span class="count">${counts[k]}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
   $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => {
     if (b.dataset.tab === "stamps") { location.href = "stamps.html"; return; }
     UI.tab = b.dataset.tab; render();
   });
-  ({ students: renderStudents, writing: () => renderWork("writing"), speaking: () => renderWork("speaking"), consent: renderConsent, backup: renderBackup })[UI.tab]();
+  ({ students: renderStudents, writing: () => renderWork("writing"), speaking: () => renderWork("speaking"), consent: renderConsent, backup: renderBackup, stories: renderStories })[UI.tab]();
 }
 
 /* ---------- Students ---------- */
@@ -560,20 +565,53 @@ async function saveDraftFeedback(b) {
 
 // The student's reward postcard (update 8), shown as a picture
 async function loadPostcard(slot) {
-  if (["B2", "C1", "C2"].includes(slot.dataset.level)) { // B2-C2: a holographic card (made from the piece itself)
-    const t = pieces().find((x) => String(x[0].id) === slot.dataset.piece);
-    const p = (student(slot.dataset.user).profile || {});
-    const card = Cove.Cards.fromPiece(t[0], last(t), p.nickname);
-    slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🃏 Their reward card: ${Cove.Cards.RARITY[card.rarity].name}</p><div style="width:170px">${Cove.Cards.svg(card)}</div>`;
-    return;
-  }
+  // Every level: a holographic card (made from the piece itself). A2 and B1: also the coloured postcard.
+  const t = pieces().find((x) => String(x[0].id) === slot.dataset.piece);
+  const p = (student(slot.dataset.user).profile || {});
+  const card = t ? Cove.Cards.fromPiece(t[0], last(t), p.nickname) : null;
+  const cardHTML = card ? `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🃏 Their reward card: ${Cove.Cards.RARITY[card.rarity].name}</p><div style="width:170px">${Cove.Cards.svg(card)}</div>` : "";
+  if (!["A2", "B1"].includes(slot.dataset.level)) { slot.innerHTML = cardHTML; return; }
   const { data, error } = await db().from("postcards").select("svg, updated_at").eq("piece_id", slot.dataset.piece).eq("user_id", slot.dataset.user).maybeSingle();
-  if (error || !data) { slot.innerHTML = '<p class="muted" style="font-size:13px">🎨 No postcard coloured yet (or it is only on the student\'s device).</p>'; return; }
-  slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🎨 Their reward postcard <span class="muted" style="font-weight:700;font-size:13px">· ${when(data.updated_at)}</span></p>${Cove.Postcard.img(data.svg, "Postcard")}`;
+  if (error || !data) { slot.innerHTML = '<p class="muted" style="font-size:13px">🎨 No postcard coloured yet (or it is only on the student\'s device).</p>' + cardHTML; return; }
+  slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🎨 Their reward postcard <span class="muted" style="font-weight:700;font-size:13px">· ${when(data.updated_at)}</span></p>${Cove.Postcard.img(data.svg, "Postcard")}` + cardHTML;
   const im = slot.querySelector("img"); if (im) im.style.cssText = "width:240px;border-radius:8px;box-shadow:0 6px 16px rgba(7,83,132,.15)";
 }
 
 /* ---------- Permission forms ---------- */
+/* ---------- Story Swap (update 12): read every co-written story, hide or show turns ---------- */
+function renderStories() {
+  if (D.swapsMissing) { $("panel").innerHTML = `<h2>✍️ Story Swap</h2><div class="empty">Story Swap needs database update 12 (012_story_swap.sql). Run it in Supabase → SQL Editor, then reload this page.</div>`; return; }
+  const placeName = (id) => (Cove.PLACES.find((p) => p.id === id) || { name: id }).name;
+  const STATUS = { waiting: '<span class="tag wait">waiting for a partner</span>', active: '<span class="tag">writing</span>', solo: '<span class="tag">finishing alone</span>', finished: '<span class="tag ok">finished</span>' };
+  const shown = D.swaps.filter((w) => showLevel(w.level));
+  const reported = D.turns.filter((t) => t.reported && t.hidden && shown.some((w) => w.id === t.swap_id));
+  const card = (w) => {
+    const turns = D.turns.filter((t) => t.swap_id === w.id);
+    const flagged = turns.some((t) => t.reported && t.hidden);
+    return `<div class="card" style="padding:14px 16px;${flagged ? "border:2px solid #F2A65A" : ""}">
+      <div class="row" style="margin:0;justify-content:space-between"><b>${esc(placeName(w.place_id))} · ${esc(w.level)}</b>${STATUS[w.status] || ""}</div>
+      <p class="muted" style="margin:6px 0">${w.open ? "Random partner" : "Classmates (code " + esc(w.code) + ")"} · duel ${w.a_duel ?? "–"} : ${w.b_duel ?? "–"} · last change ${when(w.updated_at)}</p>
+      <div class="row" style="margin:0;gap:14px">${w.a_id ? whoHTML(w.a_id) : '<span class="muted">(no student)</span>'}${w.b_id ? whoHTML(w.b_id) : '<span class="muted">(no partner yet)</span>'}</div>
+      ${turns.length ? turns.map((t) => `<div style="margin:10px 0 0;padding:8px 12px;border-radius:12px;background:${t.hidden ? "#FFF1E3" : "#F2FAFD"}">
+          <small class="muted"><b>Turn ${t.turn_no}</b> · ${esc(nameOf(student(t.author_id)))}${t.reported ? " · 🚩 reported by the partner" : ""}${t.hidden ? " · hidden from the partner" : ""}</small>
+          <div style="line-height:1.55">${esc(t.text)}</div>
+          <button class="btn ghost small" type="button" data-hide="${t.id}" data-v="${t.hidden ? 0 : 1}" style="margin-top:6px">${t.hidden ? "👁 Show it again" : "🙈 Hide it"}</button></div>`).join("") : '<p class="muted">No turns yet.</p>'}
+    </div>`;
+  };
+  $("panel").innerHTML = `<h2>✍️ Story Swap</h2>
+    <p class="muted">Students who have the same city card write a story together: 3 sentences each, 6 turns. Partners only see each other's nickname and avatar. A reported turn is hidden at once: read it, then show it again or keep it hidden.</p>
+    ${reported.length ? `<h3>🚩 Reported (${reported.length})</h3>${shown.filter((w) => reported.some((t) => t.swap_id === w.id)).map(card).join("")}` : ""}
+    <h3>All stories (${shown.length})</h3>${shown.length ? shown.filter((w) => !reported.some((t) => t.swap_id === w.id)).map(card).join("") : '<div class="empty">No stories yet.</div>'}`;
+  $("panel").querySelectorAll("[data-hide]").forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    const v = b.dataset.v === "1";
+    const { error } = await db().rpc("story_turn_hide", { p_turn: Number(b.dataset.hide), p_hidden: v });
+    if (error) { b.disabled = false; alert("Couldn't save: " + error.message); return; }
+    const t = D.turns.find((x) => x.id === Number(b.dataset.hide)); t.hidden = v; if (!v) t.reported = false;
+    render();
+  });
+}
+
 function renderConsent() {
   const waiting = D.consent.filter((c) => !c.approved), ok = D.consent.filter((c) => c.approved);
   const noForm = D.students.filter((s) => s.profile && !D.consent.some((c) => c.user_id === s.id));

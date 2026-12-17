@@ -149,27 +149,7 @@
     });
   }
 
-  // Confetti all over the screen (skipped if the device asks for less motion)
-  Cove.confetti = function () {
-    if (global.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const c = document.createElement("canvas");
-    c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:100";
-    document.body.appendChild(c);
-    const W = (c.width = innerWidth), H = (c.height = innerHeight), g = c.getContext("2d");
-    const bits = Array.from({ length: 180 }, (_, i) => ({
-      x: i % 2 ? W * .15 : W * .85, y: H * .55,
-      vx: (Math.random() - .5) * 16 + (i % 2 ? 5 : -5), vy: -Math.random() * 17 - 7,
-      r: Math.random() * Math.PI, vr: (Math.random() - .5) * .35, w: 6 + Math.random() * 6, h: 4 + Math.random() * 6,
-      col: COLOURS[Math.floor(Math.random() * 13)],
-    }));
-    const start = performance.now();
-    (function frame(now) {
-      g.clearRect(0, 0, W, H);
-      bits.forEach((b) => { b.vy += .38; b.vx *= .99; b.x += b.vx; b.y += b.vy; b.r += b.vr;
-        g.save(); g.translate(b.x, b.y); g.rotate(b.r); g.fillStyle = b.col; g.fillRect(-b.w / 2, -b.h / 2, b.w, b.h * Math.abs(Math.cos(b.r * 2))); g.restore(); });
-      if (now - start < 3800) requestAnimationFrame(frame); else c.remove();
-    })(start);
-  };
+  // Confetti now lives in cove-kit.js (Cove.confetti), so every page can use it
 
   // Postcards can come back from the database: keep only drawing elements and safe attributes
   const TAGS = new Set(["svg", "g", "rect", "path", "circle", "ellipse", "polygon", "polyline", "line", "text", "tspan", "defs", "clipPath"]);

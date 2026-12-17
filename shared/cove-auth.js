@@ -469,6 +469,14 @@
     return true;
   }
 
+  // Story Swap (update 12): every action goes through a database function (see 012_story_swap.sql)
+  async function story(name, args) {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    const { data, error } = await withTimeout(supabase.rpc(name, args || {}), 12000);
+    if (error) throw error;
+    return data;
+  }
+
   // Reward postcards (update 8): saved to the account so students can carry on from any device
   async function getMyPostcards() {
     if (!supabase || !state.user) return [];
@@ -590,6 +598,7 @@
     getMyWriting,
     saveWritingDraft,
     getMyPostcards,
+    story,
     savePostcard,
     hasSpeakingConsent,
     getSpeakingConsent,

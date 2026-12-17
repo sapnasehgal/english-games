@@ -178,7 +178,7 @@
     addStyle();
     return `<div class="cv-binder">${(Cove.PLACES || []).map((p) => {
       const mine = cards.filter((c) => c.place.id === p.id).sort((a, b) => ORDER.indexOf(b.rarity) - ORDER.indexOf(a.rarity));
-      if (!mine.length) return `<div class="cv-locked"><div><b><svg width="40" height="27" viewBox="0 0 34 23" aria-hidden="true">${Cove.flagSVG ? Cove.flagSVG(p.id, 2, 1.5, 30, 20) : ""}</svg></b>${esc(p.name)}<br><span style="font-weight:700">Finish a B2 or C1 writing here</span></div></div>`;
+      if (!mine.length) return `<div class="cv-locked"><div><b><svg width="40" height="27" viewBox="0 0 34 23" aria-hidden="true">${Cove.flagSVG ? Cove.flagSVG(p.id, 2, 1.5, 30, 20) : ""}</svg></b>${esc(p.name)}<br><span style="font-weight:700">Finish a writing here</span></div></div>`;
       return `<button class="cv-slot" type="button" data-card="${mine[0].id}" aria-label="Open my ${esc(p.name)} card">${svg(mine[0])}${mine.length > 1 ? `<span class="cv-count">×${mine.length} cards</span>` : ""}</button>`;
     }).join("")}</div>`;
   }

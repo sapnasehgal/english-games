@@ -404,4 +404,64 @@
     } catch (e) { file = null; }
     shareBox(blob, filename, text, file);
   };
+
+  /* ---------------- Confetti ----------------
+     Cove.confetti(): a big celebration (two cannons from the bottom corners, then a shower from the top).
+     Sharp on Retina screens, above every pop-up box. With "reduce motion" on: a short, gentle shower instead. */
+  Cove.confetti = function () {
+    if (!global.document) return;
+    const calm = global.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const COLS = ["#1BBBE2", "#075384", "#A8E3F2", "#FFD84D", "#F5C64A", "#F2A65A", "#F28CB1", "#7CC36E", "#8E6CC9", "#FFFFFF", "#E2574C"];
+    const c = document.createElement("canvas");
+    c.setAttribute("aria-hidden", "true");
+    c.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:4000";
+    document.body.appendChild(c);
+    const dpr = Math.min(global.devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    const g = c.getContext("2d"); g.scale(dpr, dpr);
+    const size = Math.max(1, Math.min(W, H) / 700); // bigger pieces on bigger screens
+    const bits = [];
+    const add = (n, make) => { for (let i = 0; i < n; i++) bits.push(make(i)); };
+    const piece = (x, y, vx, vy, delay) => ({
+      x, y, vx, vy, delay, r: Math.random() * Math.PI * 2, vr: (Math.random() - .5) * .3,
+      kind: Math.random() < .55 ? "rect" : Math.random() < .6 ? "ribbon" : Math.random() < .5 ? "circle" : "star",
+      w: (10 + Math.random() * 10) * size, h: (6 + Math.random() * 8) * size,
+      col: COLS[Math.floor(Math.random() * COLS.length)], wob: Math.random() * 10,
+    });
+    if (calm) add(70, () => piece(Math.random() * W, -20 - Math.random() * H * .3, (Math.random() - .5) * 1.5, 1 + Math.random() * 1.5, 0));
+    else {
+      // two cannons
+      add(170, (i) => { const left = i % 2 === 0, sp = 14 + Math.random() * 14, ang = (left ? -60 : -120) + (Math.random() - .5) * 40;
+        return piece(left ? -10 : W + 10, H * .95, Math.cos(ang * Math.PI / 180) * sp * (W / 1200 + .5), Math.sin(ang * Math.PI / 180) * sp * (H / 900 + .4), Math.random() * 250); });
+      // a second, smaller burst
+      add(90, (i) => { const left = i % 2 === 1, sp = 12 + Math.random() * 12, ang = (left ? -70 : -110) + (Math.random() - .5) * 40;
+        return piece(left ? W * .2 : W * .8, H + 10, Math.cos(ang * Math.PI / 180) * sp, Math.sin(ang * Math.PI / 180) * sp * (H / 900 + .5), 600 + Math.random() * 300); });
+      // shower from the top
+      add(160, () => piece(Math.random() * W, -30 - Math.random() * H * .6, (Math.random() - .5) * 3, 2 + Math.random() * 3, 900 + Math.random() * 900));
+    }
+    const star = (r) => { g.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, rr = i % 2 ? r * .45 : r; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.closePath(); g.fill(); };
+    const start = performance.now(), LIFE = calm ? 3500 : 6500;
+    (function frame(now) {
+      const t = now - start;
+      g.clearRect(0, 0, W, H);
+      const fade = t > LIFE - 900 ? Math.max(0, (LIFE - t) / 900) : 1;
+      g.globalAlpha = fade;
+      bits.forEach((b) => {
+        if (t < b.delay) return;
+        b.vy += calm ? .02 : .32; b.vx *= .985; b.vy *= .992;
+        if (b.vy > 4.5) b.vy = 4.5; // flutter down slowly, like paper
+        b.wob += .12; b.x += b.vx + Math.sin(b.wob) * .8; b.y += b.vy; b.r += b.vr;
+        if (b.y > H + 40) return;
+        g.save(); g.translate(b.x, b.y); g.rotate(b.r); g.fillStyle = b.col;
+        if (b.col === "#FFFFFF") { g.strokeStyle = "rgba(7,83,132,.25)"; g.lineWidth = 1; }
+        const flip = Math.abs(Math.cos(b.wob * .7));
+        if (b.kind === "circle") { g.beginPath(); g.ellipse(0, 0, b.h * .7, b.h * .7 * flip + .5, 0, 0, Math.PI * 2); g.fill(); }
+        else if (b.kind === "star") { g.scale(1, flip * .8 + .2); star(b.w * .6); }
+        else if (b.kind === "ribbon") { g.fillRect(-b.w * .9, -b.h * .18, b.w * 1.8, b.h * .36 * (flip + .3)); }
+        else { g.fillRect(-b.w / 2, -b.h / 2 * flip, b.w, b.h * flip + .5); if (b.col === "#FFFFFF") g.strokeRect(-b.w / 2, -b.h / 2 * flip, b.w, b.h * flip + .5); }
+        g.restore();
+      });
+      if (t < LIFE) requestAnimationFrame(frame); else c.remove();
+    })(start);
+  };
 })(typeof window !== "undefined" ? window : globalThis);
