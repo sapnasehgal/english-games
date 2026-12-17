@@ -54,7 +54,7 @@
 /* Permission form for sending speaking recordings to Dr. Sapna.
    Signing adds a row to speaking_consent (approved = false). Dr. Sapna checks it and ticks
    "approved" in Supabase. Withdrawing deletes the form and the student's recordings. */
-const FORM_VERSION = "2026-12-13";
+const FORM_VERSION = "2026-12-18";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
@@ -67,7 +67,7 @@ const FACTS = `<ul class="facts">
   <li>🎤 In Speaking activities, students give short talks (30 seconds to 3 minutes) and can record them. <b>Voice only</b>: no video, no photos.</li>
   <li>📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.</li>
   <li>🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.</li>
-  <li>🗓️ Recordings are <b>deleted at the end of each term</b> at the latest.</li>
+  <li>🗓️ Recordings are <b>deleted at the end of each school year</b> at the latest.</li>
   <li>↩️ You can <b>withdraw</b> permission at any time on this page. That deletes the recordings straight away.</li>
   <li>✅ Without permission, students can still practise and record for themselves: those recordings stay on their device and are never uploaded.</li>
 </ul>

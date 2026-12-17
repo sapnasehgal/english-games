@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>What's my English level? · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css">
+<style>
+  .wrap { position: relative; z-index: 1; width: min(820px, calc(100% - 28px)); margin: 24px auto; }
+  h1, h2 { font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", sans-serif; font-weight: 600; color: var(--deep-sea); }
+  .card { padding: clamp(18px, 3vw, 28px); border-radius: 26px; background: #fffdf8; box-shadow: var(--shadow-lg); border: 2px solid var(--cove-foam); }
+  .intro { display: grid; grid-template-columns: 170px 1fr; gap: 20px; align-items: center; }
+  .intro .otto svg, .result .otto svg { width: 100%; height: auto; display: block; }
+  .intro h1 { margin: 0 0 6px; font-size: clamp(28px, 4vw, 38px); line-height: 1.1; }
+  .intro p, .card li { line-height: 1.55; margin: 6px 0; }
+  .intro ul { margin: 8px 0; padding-left: 20px; }
+  .native { margin-top: 14px; }
+  .native summary { cursor: pointer; font-weight: 800; color: var(--deep-sea); }
+  .start-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+  .steps { display: flex; gap: 6px; justify-content: center; margin: 0 0 14px; padding: 0; list-style: none; }
+  .steps li { width: 54px; padding: 4px 0; border-radius: 999px; text-align: center; font-weight: 900; font-size: 13px; background: #E5F1F6; color: #7a93a5; }
+  .steps li.done { background: var(--cove-foam); color: var(--deep-sea); }
+  .steps li.now { background: var(--deep-sea); color: #fff; }
+  .count { text-align: center; margin: 0 0 6px; color: var(--muted); font-weight: 800; font-size: 14px; }
+  .text { margin: 6px 0 12px; padding: 12px 16px; border-left: 4px solid var(--cove-blue); border-radius: 10px; background: #F2FAFD; line-height: 1.6; font-size: 17px; }
+  .q { margin: 4px 0 14px; font-size: clamp(19px, 2.6vw, 23px); font-weight: 800; line-height: 1.4; color: #1d2b36; }
+  .q .gap { display: inline-block; min-width: 70px; border-bottom: 3px solid var(--cove-blue); }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .opts button { padding: 14px 16px; border-radius: 16px; border: 2px solid var(--cove-foam); background: #fff; font: inherit; font-size: 17px; font-weight: 700; color: #1d2b36; text-align: left; cursor: pointer; transition: background .12s, border-color .12s, transform .12s; }
+  .opts button:hover { border-color: var(--cove-blue); background: #F2FAFD; }
+  .opts button:active { transform: scale(.98); }
+  .opts button.picked { border-color: var(--deep-sea); background: var(--deep-sea); color: #fff; }
+  .dunno { display: block; margin: 12px auto 0; border: 0; background: none; font: inherit; font-weight: 800; color: var(--muted); text-decoration: underline; cursor: pointer; }
+  .between { text-align: center; padding: 26px 10px; font-size: 20px; font-weight: 800; color: var(--deep-sea); }
+  .result { display: grid; grid-template-columns: 160px 1fr; gap: 20px; align-items: center; }
+  .badge { display: inline-grid; place-items: center; width: 110px; height: 110px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #4fd0ef, #075384); color: #fff; font-family: "Fredoka Variable", "Fredoka", sans-serif; font-size: 44px; font-weight: 700; box-shadow: 0 8px 22px rgba(7,83,132,.3); }
+  .result h1 { margin: 10px 0 4px; font-size: clamp(26px, 3.6vw, 34px); }
+  .cando { font-size: 18px; font-weight: 700; }
+  .exam { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #EAF8FC; color: var(--deep-sea); font-weight: 800; font-size: 14px; }
+  .next { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .fine { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .scores { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; font-size: 13px; font-weight: 800; color: var(--muted); }
+  .scores span { padding: 3px 9px; border-radius: 999px; background: #F0F5F8; }
+  @media (max-width: 620px) {
+    .intro, .result { grid-template-columns: 1fr; text-align: center; }
+    .intro .otto, .result .otto { width: 130px; margin: 0 auto; }
+    .intro ul { text-align: left; }
+    .start-row, .next { justify-content: center; }
+    .opts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Level test<small>What's my English level?</small></span></a>
+  <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
+</header>
+<main class="cove-stage"><div class="wrap">
+
+  <section class="card intro" id="intro">
+    <div class="otto" id="otto1"></div>
+    <div>
+      <h1>What's my English level?</h1>
+      <p>Hello! I'm Inspector Otto. Let's investigate your English level together.</p>
+      <ul>
+        <li>It takes <b>5 to 10 minutes</b>.</li>
+        <li>The questions start easy and get <b>harder</b>. Stop when they get too hard: that's fine!</li>
+        <li>Don't know an answer? Press <b>"I don't know"</b>. Please don't guess: your result will be more useful.</li>
+        <li>No dictionary and no help. It's not an exam: nobody sees your answers.</li>
+      </ul>
+      <div class="start-row"><button class="btn primary" id="startBtn" type="button">Start the test</button></div>
+      <details class="native">
+        <summary>Is English your first language?</summary>
+        <p>This test is for people <b>learning</b> English. If English is your first language (or you go to school in English), choose your level by school grade instead:</p>
+        <ul>
+          <li>Grades 3–4 (age 8–10) → <b>A2</b></li>
+          <li>Grades 5–6 (age 10–12) → <b>B1</b></li>
+          <li>Grades 7–9 (age 12–15) → <b>B2</b></li>
+          <li>Grades 10–11 (age 15–17) → <b>C1</b></li>
+          <li>Grade 12 and university (age 17+) → <b>C2</b></li>
+        </ul>
+        <p>Is writing hard for you? Choose <b>one level lower</b>.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="card" id="quiz" hidden>
+    <ol class="steps" id="steps" aria-label="Levels"></ol>
+    <p class="count" id="count"></p>
+    <div id="qBox"></div>
+  </section>
+
+  <section class="card" id="result" hidden></section>
+
+</div></main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js?v=20261218a"></script>
+<script src="shared/passport.js?v=20261218a"></script>
+<script src="shared/characters.js?v=20261217a"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js"></script>
+<script>
+/* The Teaching Cove level test (Dec 18, 2026). Original questions.
+   One block of 6 questions per level; 4 or more right = go on to the next level.
+   Result = the highest level passed (A2 if the first block is not passed: our first level).
+   In every question the FIRST option is correct (shuffled on screen). "___" = the gap. */
+const PASS = 4;
+const BLOCKS = {
+  A2: [
+    { q: "My brother ___ football every Saturday.", o: ["plays", "play", "playing", "is play"] },
+    { q: "There ___ two cafés near my school.", o: ["are", "is", "be", "has"] },
+    { q: "Yesterday we ___ to the beach.", o: ["went", "go", "goed", "going"] },
+    { q: "When it rains, you need an ___.", o: ["umbrella", "oven", "pillow", "envelope"] },
+    { q: "London is ___ than my town.", o: ["bigger", "more big", "biggest", "big"] },
+    { text: "Hi Tom, I can't come to the cinema tonight because I have to help my mum. Can we go on Saturday? Ana", q: "Why can't Ana go to the cinema tonight?", o: ["She has to help her mum.", "She doesn't like films.", "She is at the cinema.", "Tom is busy tonight."] },
+  ],
+  B1: [
+    { q: "I ___ in this town since I was six.", o: ["have lived", "live", "am living", "lived"] },
+    { q: "If it rains tomorrow, we ___ the match.", o: ["will cancel", "would cancel", "cancelled", "are cancel"] },
+    { q: "While I ___ dinner, the phone rang.", o: ["was cooking", "cooked", "am cooking", "have cooked"] },
+    { q: "Can you ___ the music down? I'm trying to study.", o: ["turn", "put", "take", "make"] },
+    { q: "The bridge ___ in 1894.", o: ["was built", "built", "is building", "has built"] },
+    { text: "The museum is free on Sundays, but you must book a ticket online first. Groups of more than ten people should phone the museum.", q: "What must you do to visit the museum on a Sunday?", o: ["Book a ticket online.", "Pay at the door.", "Phone the museum.", "Come with a group."] },
+  ],
+  B2: [
+    { q: "By the time we arrived, the film ___.", o: ["had already started", "already starts", "has already started", "was already start"] },
+    { q: "She suggested ___ the train instead of driving.", o: ["taking", "to take", "take", "us take"] },
+    { q: "I can't ___ this noise any longer!", o: ["put up with", "put off", "put out", "put on"] },
+    { q: "He ___ be at home: his car isn't outside.", o: ["can't", "mustn't", "shouldn't", "needn't"] },
+    { q: "The concert was ___ because the singer was ill.", o: ["called off", "called up", "called in", "called back"] },
+    { text: "Although the new cycle lanes were unpopular at first, local shops now report more customers, as people stop more often when they aren't in a car.", q: "What does the writer say about the cycle lanes?", o: ["They have helped local shops.", "Shop owners still dislike them.", "Fewer people use them now.", "They were popular from the start."] },
+  ],
+  C1: [
+    { q: "Not only ___ late, but he also forgot the tickets.", o: ["was he", "he was", "he has", "did he be"] },
+    { q: "I'd rather you ___ anyone about this yet.", o: ["didn't tell", "don't tell", "not to tell", "won't tell"] },
+    { q: "Her argument doesn't ___ water: there's no evidence for it.", o: ["hold", "carry", "keep", "take"] },
+    { q: "Had I known about the traffic, I ___ earlier.", o: ["would have left", "would leave", "had left", "will have left"] },
+    { q: "We booked the trip on the ___ of the moment.", o: ["spur", "spark", "edge", "point"] },
+    { text: "Critics of the scheme argue that, far from reducing traffic, the new ring road has simply encouraged more people to drive.", q: "What do the critics think?", o: ["The road has increased car use.", "The road has reduced traffic.", "The road was built too late.", "More people now walk."] },
+  ],
+  C2: [
+    { q: "Little ___ she know that the letter would change her life.", o: ["did", "does", "had", "was"] },
+    { q: "___ it not for her quick thinking, the boat would have sunk.", o: ["Were", "Had", "Was", "If"] },
+    { q: "After weeks of arguing, the two neighbours finally decided to bury the ___.", o: ["hatchet", "axe", "sword", "knife"] },
+    { q: "His explanation was so ___ that nobody could follow it.", o: ["convoluted", "concise", "candid", "cogent"] },
+    { q: "It's high time the council ___ something about the potholes.", o: ["did", "does", "will do", "has done"] },
+    { text: "The novel's narrator, for all her apparent candour, is curiously reticent about the one event that would explain her bitterness.", q: "What does the sentence suggest about the narrator?", o: ["She avoids talking about something important.", "She is completely honest about everything.", "She clearly explains why she is bitter.", "She talks too much about the past."] },
+  ],
+};
+const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
+const CAN = {
+  A2: "You can talk about everyday things in simple sentences.",
+  B1: "You can talk about your life, your experiences and your opinions.",
+  B2: "You can understand most films and talk about many topics.",
+  C1: "You can use English easily for school, study or work.",
+  C2: "You can understand almost everything, including literature, and say exactly what you mean.",
+};
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const otto = () => (Cove.chars && Cove.chars.otto ? Cove.chars.otto() : "");
+$("otto1").innerHTML = otto();
+if (Cove.sound) Cove.sound.bindButton($("sound"));
+
+let block = 0, idx = 0, right = 0, items = [], scores = {}, locked = false;
+
+function start() {
+  block = 0; scores = {};
+  $("intro").hidden = true; $("result").hidden = true; $("quiz").hidden = false;
+  startBlock();
+}
+function startBlock() {
+  idx = 0; right = 0;
+  items = BLOCKS[LEVELS[block]].map((it) => ({ ...it, opts: Cove.shuffle(it.o.map((t, i) => ({ t, ok: i === 0 }))) }));
+  $("steps").innerHTML = LEVELS.map((l, i) => `<li class="${i < block ? "done" : i === block ? "now" : ""}">${l}</li>`).join("");
+  show();
+}
+function show() {
+  locked = false;
+  const it = items[idx];
+  $("count").textContent = `Level ${LEVELS[block]} · question ${idx + 1} of ${items.length}`;
+  const q = esc(it.q).replace("___", '<span class="gap" aria-label="gap">&nbsp;</span>');
+  $("qBox").innerHTML = `${it.text ? `<p class="text">${esc(it.text)}</p>` : ""}
+    <p class="q">${q}</p>
+    <div class="opts">${it.opts.map((o, i) => `<button type="button" data-i="${i}">${esc(o.t)}</button>`).join("")}</div>
+    <button class="dunno" type="button" data-i="-1">I don't know</button>`;
+  $("qBox").querySelector(".opts button").focus({ preventScroll: true });
+}
+$("qBox").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-i]");
+  if (!b || locked) return;
+  locked = true;
+  const i = +b.dataset.i;
+  if (i >= 0) { b.classList.add("picked"); if (items[idx].opts[i].ok) right++; }
+  if (Cove.sound) Cove.sound.play("tap");
+  setTimeout(next, 280);
+});
+function next() {
+  idx++;
+  if (idx < items.length) return show();
+  scores[LEVELS[block]] = right;
+  if (right >= PASS && block < LEVELS.length - 1) {
+    block++;
+    $("count").textContent = "";
+    $("qBox").innerHTML = `<p class="between">🔎 Well done! The next questions are a bit harder…</p>`;
+    if (Cove.sound) Cove.sound.play("good");
+    setTimeout(startBlock, 1300);
+    return;
+  }
+  finish();
+}
+function levelFrom(sc) {
+  let lv = "A2";
+  for (const l of LEVELS) { if ((sc[l] || 0) >= PASS) lv = l; else break; }
+  return lv;
+}
+function finish() {
+  const lv = levelFrom(scores);
+  const exam = (Cove.EXAMS || {})[lv] || "";
+  try { localStorage.setItem("cove-level-test", JSON.stringify({ level: lv, date: Cove.localDate ? Cove.localDate() : "", scores })); } catch (e) {}
+  const A = Cove.Auth, loggedIn = A && A.state && A.state.user;
+  if (!loggedIn && Cove.level) Cove.level.set(lv); // logged out: the map and lessons open at this level
+  const profileLevel = loggedIn && A.state.profile ? A.state.profile.level : null;
+  const firstFail = LEVELS.find((l) => scores[l] !== undefined && scores[l] < PASS);
+  $("quiz").hidden = true;
+  const r = $("result"); r.hidden = false;
+  r.innerHTML = `<div class="result">
+      <div class="otto">${otto()}</div>
+      <div>
+        <span class="badge">${lv}</span>
+        <h1>Case closed: your level is ${lv}!</h1>
+        <p class="cando">${CAN[lv]}</p>
+        <p><span class="exam">🎓 Good practice for: Cambridge ${esc(exam)}</span></p>
+        ${firstFail === "A2" ? `<p>A2 is our first level, so it's the perfect place to start. Take your time, and try the test again in a few months!</p>` : lv === "C2" ? `<p>Amazing! That's the top level. Try our C2 lessons: they're based on real literature.</p>` : `<p>The ${firstFail || "next"} questions were harder for you, so ${lv} is a great level to practise now.</p>`}
+        ${profileLevel ? `<p>Your profile level is <b>${esc(profileLevel)}</b>.${profileLevel !== lv ? ` Want to change it? Go to <a href="profile.html">My profile</a> (or ask your teacher).` : " That's a perfect match!"}</p>` : ""}
+        <div class="next">
+          <a class="btn primary" href="lessons/index.html?place=london&level=${lv}">Start in London at ${lv}</a>
+          <a class="btn" href="index.html">Go to the map</a>
+          <button class="btn ghost" type="button" id="shareBtn">📤 Share with my family</button>
+          <button class="btn ghost" type="button" id="againBtn">Try again</button>
+        </div>
+        <div class="scores">${LEVELS.filter((l) => scores[l] !== undefined).map((l) => `<span>${l}: ${scores[l]}/6</span>`).join("")}</div>
+        <p class="fine">This quick test is a guide, not an official exam. Your teacher can help you choose your level too.</p>
+      </div>
+    </div>`;
+  if (Cove.sound) Cove.sound.play("win");
+  if (Cove.confetti) Cove.confetti();
+  $("againBtn").onclick = start;
+  $("shareBtn").onclick = () => Cove.share({ svg: certificate(lv, exam), width: 1080, height: 1080, filename: `my-english-level-${lv}.png`, what: `I did the level test: my English level is ${lv}! 🔎` });
+  r.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function certificate(lv, exam) {
+  const day = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const o = otto().replace("<svg ", '<svg x="380" y="610" width="320" height="320" ');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" font-family="Nunito, 'Helvetica Neue', Arial, sans-serif">
+    <defs><radialGradient id="cb" cx="35%" cy="30%"><stop offset="0" stop-color="#4fd0ef"/><stop offset="1" stop-color="#075384"/></radialGradient></defs>
+    <rect width="1080" height="1080" fill="#FFFDF8"/>
+    <rect x="30" y="30" width="1020" height="1020" rx="40" fill="none" stroke="#A8E3F2" stroke-width="10"/>
+    <rect x="56" y="56" width="968" height="968" rx="28" fill="none" stroke="#D9B48F" stroke-width="3" stroke-dasharray="14 10"/>
+    <text x="540" y="170" text-anchor="middle" font-size="40" font-weight="800" fill="#8A7A66" letter-spacing="4">THE TEACHING COVE</text>
+    <text x="540" y="250" text-anchor="middle" font-size="68" font-weight="900" fill="#075384">My English level</text>
+    <circle cx="540" cy="420" r="120" fill="url(#cb)"/>
+    <text x="540" y="455" text-anchor="middle" font-size="104" font-weight="900" fill="#fff">${lv}</text>
+    <text x="540" y="595" text-anchor="middle" font-size="34" font-weight="800" fill="#0a6a99">Good practice for: Cambridge ${exam}</text>
+    ${o}
+    <text x="540" y="985" text-anchor="middle" font-size="28" font-weight="700" fill="#8A7A66">Level test · ${day}</text>
+  </svg>`;
+}
+$("startBtn").onclick = start;
+</script>
+</body>
+</html>

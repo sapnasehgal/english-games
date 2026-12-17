@@ -604,7 +604,7 @@
   };
 
   // ---------- Login required ----------
-  // FREE without a login: the map, the profile page (to log in), and London + New York
+  // FREE without a login: the map, the profile page (to log in), the level test, the parent page, and London + New York
   // (Sadie's Big City Race and the London / New York lessons).
   // Everything else needs a student login (accounts made by Dr. Sapna).
   // To change what is free (e.g. for a paywall later), edit FREE here.
@@ -618,7 +618,7 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html)$/.test(p);
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;

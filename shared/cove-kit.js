@@ -295,4 +295,113 @@
     // Some helpers attach when a box is focused: make sure the box is marked first.
     document.addEventListener("focusin", (e) => { if (e.target.matches && e.target.matches(SEL)) noHelpers(e.target); }, true);
   }
+
+  /* ---------------- Share with my family ----------------
+     Cove.share({ svg | blob, width, height, filename, what })
+     Opens a small box (with a 'ask a grown-up first' note): phones get 'Share now' (the device's share sheet:
+     WhatsApp, Messages…, picture + a link to the free lessons); every device gets Save picture / Send on WhatsApp / Copy message.
+     Nothing is uploaded or tracked: the picture is made in the browser. */
+  const SITE_URL = (() => {
+    try { const s = document.currentScript && document.currentScript.src; return s ? new URL("../", s).href.split("?")[0] : location.origin + "/"; }
+    catch (e) { return ""; }
+  })();
+  Cove.SITE_URL = SITE_URL;
+  Cove.shareMessage = (what) => `Look what I made on The Teaching Cove! ${what || ""}`.trim() +
+    `\nTry the free English games and lessons (London and New York are free): ${SITE_URL}`;
+
+  // An SVG string -> PNG blob (white background unless bg is null)
+  Cove.svgToBlob = function (svgText, width, height, bg = "#ffffff") {
+    return new Promise((resolve, reject) => {
+      let text = svgText;
+      if (!/^<svg[^>]*\sxmlns=/.test(text)) text = text.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"');
+      text = text.replace(/^<svg([^>]*?)\swidth="[^"]*"/, "<svg$1").replace(/^<svg([^>]*?)\sheight="[^"]*"/, "<svg$1")
+        .replace("<svg", `<svg width="${width}" height="${height}"`);
+      const img = new Image();
+      img.onload = () => {
+        const c = document.createElement("canvas"); c.width = width; c.height = height;
+        const g = c.getContext("2d");
+        if (bg) { g.fillStyle = bg; g.fillRect(0, 0, width, height); }
+        g.drawImage(img, 0, 0, width, height);
+        c.toBlob((b) => b ? resolve(b) : reject(new Error("no picture")), "image/png");
+      };
+      img.onerror = () => reject(new Error("no picture"));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(text);
+    });
+  };
+
+  Cove.downloadBlob = function (blob, filename) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  };
+
+  function shareStyle() {
+    if (document.getElementById("cove-share-style")) return;
+    const st = document.createElement("style"); st.id = "cove-share-style";
+    st.textContent = `
+      .cove-share-bg { position: fixed; inset: 0; z-index: 3000; display: grid; place-items: center; padding: 16px; background: rgba(7,40,64,.55); }
+      .cove-share { position: relative; width: min(440px, 100%); max-height: calc(100vh - 32px); overflow: auto; padding: 22px 20px 18px; border-radius: 22px; background: #fff; box-shadow: 0 18px 50px rgba(7,40,64,.35); text-align: center; font-family: inherit; }
+      .cove-share h2 { margin: 0 0 6px; font-size: 22px; color: var(--deep-sea, #075384); }
+      .cove-share img { display: block; max-width: 100%; max-height: 38vh; margin: 8px auto 10px; border-radius: 12px; box-shadow: 0 3px 12px rgba(7,83,132,.18); }
+      .cove-share .steps { margin: 4px 0 12px; font-size: 14px; color: var(--muted, #4d6475); }
+      .cove-share .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+      .cove-share .row a, .cove-share .row button { flex: 1 1 170px; }
+      .cove-share .safe { margin: 12px 0 0; padding: 8px 10px; border-radius: 12px; background: #EAF8FC; font-size: 13px; color: var(--deep-sea, #075384); font-weight: 700; }
+      .cove-share .x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: #4d6475; padding: 6px; }
+      .cove-share .done { min-height: 1.3em; margin: 8px 0 0; font-weight: 800; color: #1b6b43; font-size: 14px; }`;
+    document.head.appendChild(st);
+  }
+
+  function shareBox(blob, filename, text, file) {
+    shareStyle();
+    const url = URL.createObjectURL(blob);
+    const bg = document.createElement("div");
+    bg.className = "cove-share-bg";
+    bg.innerHTML = `<div class="cove-share" role="dialog" aria-modal="true" aria-label="Share with my family">
+      <button class="x" type="button" aria-label="Close">✕</button>
+      <h2>📤 Share with my family</h2>
+      <img alt="Your picture" src="${url}">
+      <p class="steps">${file ? "Tap “Share now” and choose WhatsApp (or any app)." : "1. Save the picture. &nbsp;2. Send it with the message on WhatsApp (or any app)."}</p>
+      <div class="row">
+        ${file ? `<button class="btn primary" type="button" data-native>📤 Share now</button>` : ""}
+        <button class="btn ${file ? "ghost" : "primary"}" type="button" data-save>⬇️ Save picture</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text)}">💬 Send on WhatsApp</a>
+        <button class="btn ghost" type="button" data-copy>📋 Copy message</button>
+      </div>
+      <p class="done" aria-live="polite"></p>
+      <p class="safe">🛟 Ask a grown-up first, and only share with family and friends you know.</p>
+    </div>`;
+    document.body.appendChild(bg);
+    const done = bg.querySelector(".done");
+    const close = () => { bg.remove(); document.removeEventListener("keydown", esc, true); setTimeout(() => URL.revokeObjectURL(url), 1000); };
+    const esc = (e) => { if (e.key === "Escape") { e.stopPropagation(); close(); } };
+    document.addEventListener("keydown", esc, true);
+    bg.addEventListener("click", (e) => { if (e.target === bg) close(); });
+    bg.querySelector(".x").onclick = close;
+    bg.querySelector("[data-save]").onclick = () => { Cove.downloadBlob(blob, filename); done.textContent = "✓ Picture saved"; };
+    bg.querySelector("[data-copy]").onclick = async () => {
+      try { await navigator.clipboard.writeText(text); done.textContent = "✓ Message copied: paste it into your chat"; }
+      catch (e) { prompt("Copy this message:", text); }
+    };
+    const native = bg.querySelector("[data-native]");
+    if (native) native.onclick = async () => {
+      try { await navigator.share({ files: [file], text }); done.textContent = "✓ Shared!"; }
+      catch (e) { if (!e || e.name !== "AbortError") done.textContent = "Sharing didn't work here: save the picture instead."; }
+    };
+    (native || bg.querySelector("[data-save]")).focus();
+  }
+
+  Cove.share = async function ({ svg, blob, width = 1080, height = 1080, filename = "teaching-cove.png", what = "", bg = "#ffffff" } = {}) {
+    const text = Cove.shareMessage(what);
+    try { if (!blob) blob = await Cove.svgToBlob(svg, width, height, bg); }
+    catch (e) { alert("Sorry, we couldn't make the picture on this device."); return; }
+    let file = null;
+    try {
+      const f = new File([blob], filename, { type: "image/png" });
+      const touch = global.matchMedia && global.matchMedia("(pointer: coarse)").matches;
+      if (touch && navigator.canShare && navigator.canShare({ files: [f] })) file = f;
+    } catch (e) { file = null; }
+    shareBox(blob, filename, text, file);
+  };
 })(typeof window !== "undefined" ? window : globalThis);

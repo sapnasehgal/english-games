@@ -103,15 +103,15 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261216b"></script>
-<script src="shared/passport.js?v=20261216b"></script>
+<script src="shared/cove-kit.js?v=20261218a"></script>
+<script src="shared/passport.js?v=20261218a"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
-<script src="shared/cove-postcard.js?v=20261216b"></script>
-<script src="shared/cove-cards.js?v=20261216b"></script>
+<script src="shared/cove-postcard.js?v=20261218a"></script>
+<script src="shared/cove-cards.js?v=20261218a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261216c"></script>
+<script src="shared/cove-auth.js?v=20261218a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -629,8 +629,8 @@ function renderBackup() {
           <button class="btn small" type="button" data-csv="stamps">Stamps</button>
           <button class="btn small" type="button" data-csv="consent">Permission forms</button>
         </div></div>
-      <div class="box danger"><h3>End of term: delete recordings</h3>
-        <p class="muted">For privacy, delete students' talk recordings at the end of each term. Your written feedback is kept, and so is the list of talks. This can't be undone.</p>
+      <div class="box danger"><h3>End of the school year: delete recordings</h3>
+        <p class="muted">For privacy, delete students' talk recordings at the end of each school year (the privacy notice promises this). Your written feedback is kept, and so is the list of talks. This can't be undone.</p>
         <div class="row"><button class="btn ghost small" id="countRec" type="button">How many recordings are there?</button><span id="recMsg" class="muted"></span></div>
         <div class="row"><button class="btn small" id="delRec" type="button" style="background:#C9772B;border-color:#C9772B">Delete all recordings…</button></div></div>
     </div>`;

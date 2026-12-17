@@ -125,6 +125,11 @@
     .world-head h1 { margin: 0; color: var(--deep-sea); font-size: clamp(24px, 3.2vw, 36px); line-height: 1.1; }
     .world-head p { margin: 4px 0 0; color: var(--muted); font-weight: 700; }
 
+    .level-test-link { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px 10px 12px; border-radius: 999px; background: #FFD84D; color: #3d2e00; text-decoration: none; box-shadow: 0 6px 16px rgba(7,83,132,.18); transition: transform .15s ease; flex: 0 0 auto; }
+    .level-test-link:hover { transform: translateY(-2px); }
+    .level-test-link .lt-ic { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #fff; font-size: 20px; }
+    .level-test-link b { display: block; font-size: 16px; line-height: 1.2; }
+    .level-test-link small { display: block; font-size: 12.5px; font-weight: 800; opacity: .8; }
     .about { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; margin-bottom: 18px; }
     .about-card { padding: 18px 20px; border-radius: 20px; background: rgba(255,255,255,.92); box-shadow: 0 6px 18px rgba(7,83,132,.08); }
     .about-card h2 { margin: 0 0 8px; color: var(--deep-sea); font-size: 19px; }
@@ -389,6 +394,7 @@
           <h1>Choose your next adventure</h1>
           <p id="today">Tap a character to play</p>
         </div>
+        <a class="level-test-link" href="level-test.html"><span class="lt-ic" aria-hidden="true">🔎</span><span><b>What's my English level?</b><small>Free test · 5–10 minutes</small></span></a>
       </div>
 
       <section class="about" aria-label="About The Teaching Cove">
@@ -553,7 +559,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js"></script>
-  <script src="shared/cove-auth.js?v=20261216c"></script>
+  <script src="shared/cove-auth.js?v=20261218a"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];

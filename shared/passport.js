@@ -156,9 +156,69 @@
        { "accessed": "14 December 2026", "levels": { "A2": { "read": [ {who,title,url}, … ], "grammar": […], "writing": ["original", …], "speaking": […] } } }
      "original" = the model text was written for The Teaching Cove. Use ORIGINAL sources (museums, official sites,
      government, UNESCO, encyclopedias), never Wikipedia. The first source is shown; the rest open under "more sources". */
+  /* Cambridge exam labels (Dec 18, 2026). Each level = one Cambridge English Qualification.
+     A writing task gets an exam part ONLY where it really matches that exam's task (checked against the
+     Cambridge handbooks: A2 Key P6 message / P7 story; B1 Preliminary P1 email, P2 article or story;
+     B2 First P1 essay, P2 article/email/letter/report/review; C1 Advanced P1 essay, P2 email/letter/proposal/report/review;
+     C2 Proficiency P1 essay on two texts, P2 article/letter/report/review). Otherwise: "Writing at <exam> level". */
+  Cove.EXAMS = { A2: "A2 Key", B1: "B1 Preliminary", B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
+  const EXAM_WRITING = {
+    london: { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)" },
+    newyork: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)", C2: "Writing Part 2 (article)" },
+    novascotia: { C2: "Writing Part 2 (article)" },
+    seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
+    singapore: { B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
+    malta: { B2: "Writing Part 1 (essay)", C1: "Writing Part 1 (essay)" },
+    gibraltar: { B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
+    jamaica: { B2: "Writing Part 2 (article)", C2: "Writing Part 2 (article)" },
+  };
+  // Shown as "Good practice for: …" so students (and native-speaker children) don't think it IS the exam
+  Cove.examLabel = function (placeId, level, activity) {
+    const exam = Cove.EXAMS[level];
+    if (!exam) return "";
+    const g = `Good practice for: Cambridge ${exam}`;
+    if (activity === "read") return `${g} (Reading and Listening)`;
+    if (activity === "grammar") return `${g} (Grammar)`;
+    if (activity === "writing") { const part = (EXAM_WRITING[placeId] || {})[level]; return part ? `${g} · ${part}` : `${g} (Writing)`; }
+    if (activity === "speaking") return level === "A2" ? `${g} (Speaking)` : `${g} (Speaking: the long turn)`;
+    return "";
+  };
+  // The chip opens a small explanation on hover, keyboard focus or tap (a title tooltip doesn't work on phones)
+  Cove.showExamTag = function (placeId, level, activity) {
+    const text = Cove.examLabel(placeId, level, activity);
+    const after = document.getElementById("sub") || document.getElementById("title");
+    if (!after) return;
+    if (!document.getElementById("examTagStyle")) {
+      const st = document.createElement("style"); st.id = "examTagStyle";
+      st.textContent = `
+        #examTag { position: relative; display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 10px; padding: 4px 12px; border-radius: 999px; background: #EAF8FC; color: var(--deep-sea, #075384); font-size: 13px; font-weight: 800; cursor: help; outline: none; }
+        #examTag:focus-visible { box-shadow: 0 0 0 3px var(--cove-blue, #1BBBE2); }
+        #examTag .i { display: inline-grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; background: var(--deep-sea, #075384); color: #fff; font-size: 11px; font-style: normal; font-weight: 900; }
+        #examTag .tip { display: none; position: absolute; z-index: 50; left: 0; top: calc(100% + 8px); width: min(340px, 80vw); padding: 12px 14px; border-radius: 14px; background: #fff; color: #23384a; box-shadow: 0 10px 28px rgba(7,40,64,.22); font-size: 14px; font-weight: 600; line-height: 1.5; cursor: auto; }
+        #examTag .tip::before { content: ""; position: absolute; left: 22px; top: -7px; border: 7px solid transparent; border-top: 0; border-bottom-color: #fff; }
+        #examTag .tip a { color: var(--deep-sea, #075384); font-weight: 900; }
+        #examTag:hover .tip, #examTag:focus-within .tip, #examTag.open .tip { display: block; }`;
+      document.head.appendChild(st);
+    }
+    let tag = document.getElementById("examTag");
+    if (!tag) {
+      tag = document.createElement("p");
+      tag.id = "examTag"; tag.tabIndex = 0;
+      after.insertAdjacentElement("afterend", tag);
+      tag.addEventListener("click", (e) => { if (!e.target.closest("a")) tag.classList.toggle("open"); });
+      document.addEventListener("click", (e) => { if (!tag.contains(e.target)) tag.classList.remove("open"); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") tag.classList.remove("open"); });
+    }
+    tag.hidden = !text;
+    const test = (Cove.SITE_URL || "../") + "level-test.html";
+    tag.innerHTML = `🎓 <span>${text}</span> <i class="i" aria-hidden="true">i</i>
+      <span class="tip" role="note"><b>What are Cambridge exams?</b><br>They are official English tests that people take all over the world, at five levels: A2 Key, B1 Preliminary, B2 First, C1 Advanced and C2 Proficiency. This activity practises the same skills, at the same level, so it's good practice if you ever take one.<br><a href="${test}">Not sure of your level? Take the free level test →</a></span>`;
+  };
+
   Cove.showSources = async function (placeId, level, activity) {
     const lesson = document.querySelector(".lesson");
     if (!lesson) return;
+    Cove.showExamTag(placeId, level, activity);
     let box = document.getElementById("sourcesCard");
     if (!box) {
       box = document.createElement("section");

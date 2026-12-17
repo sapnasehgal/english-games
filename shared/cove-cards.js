@@ -116,7 +116,7 @@
         <div class="cv-face cv-back">${BACK}</div>
       </div></div></div>
       <p class="cv-tip">${faceDown ? "Tap the card to turn it over." : "Move your mouse over the card (or drag your finger) to see it shine."}</p>
-      <div class="actions"><button class="btn ghost" type="button" data-cv-png>⬇️ Download card</button></div>
+      <div class="actions"><button class="btn ghost" type="button" data-cv-png>⬇️ Download card</button>${Cove.share ? `<button class="btn ghost" type="button" data-cv-share>📤 Share with my family</button>` : ""}</div>
     </div>`;
     overlay.classList.add("open");
     const stage = overlay.querySelector(".cv-stage"), tilt = overlay.querySelector(".cv-tilt"), flip = overlay.querySelector(".cv-flip");
@@ -152,6 +152,9 @@
       }, 650);
     });
     overlay.querySelector("[data-cv-png]").onclick = () => download(card);
+    const shareBtn = overlay.querySelector("[data-cv-share]");
+    if (shareBtn) shareBtn.onclick = () => Cove.share({ svg: svg(card), width: 630, height: 880, bg: null, filename: `cove-card-${card.place.id}.png`,
+      what: `I collected a ${(RARITY[card.rarity] || RARITY.common).name} ${card.place.name} card for my writing 🃏` });
   }
 
   function download(card) {

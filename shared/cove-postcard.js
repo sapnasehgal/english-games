@@ -225,7 +225,7 @@
         <button class="btn ghost" type="button" data-clear>Start again</button>
       </div>
       <p class="pc-auto" style="margin:8px 0 0;font-size:13px;color:var(--muted)">Your colouring saves by itself as you go.</p>
-      <div class="actions"><button class="btn primary" type="button" data-save>💾 Save my postcard</button><button class="btn ghost" type="button" data-png>⬇️ Download picture</button></div>
+      <div class="actions"><button class="btn primary" type="button" data-save>💾 Save my postcard</button><button class="btn ghost" type="button" data-png>⬇️ Download picture</button>${Cove.share ? `<button class="btn ghost" type="button" data-pc-share>📤 Share with my family</button>` : ""}</div>
       <p class="pc-msg" style="margin:8px 0 0;font-weight:800"></p>
     </div>`;
     overlay.classList.add("open");
@@ -326,6 +326,11 @@
     };
     overlay.querySelector("[data-save]").onclick = () => persist(true);
     overlay.querySelector("[data-png]").onclick = () => download(svg, place);
+    const shareBtn = overlay.querySelector("[data-pc-share]");
+    if (shareBtn) shareBtn.onclick = () => {
+      const copy = svg.cloneNode(true); copy.removeAttribute("class");
+      Cove.share({ svg: new XMLSerializer().serializeToString(copy), width: 720, height: 792, filename: `postcard-${place.id}.png`, what: `I coloured my ${place.name} postcard 🎨` });
+    };
   }
 
   function download(svg, place) {

@@ -24,7 +24,8 @@
   .cover img { width: 76px; height: 76px; object-fit: contain; padding: 10px; border-radius: 50%; background: #fff; }
   .cover h1 { margin: 0; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: .02em; }
   .cover p { margin: 4px 0 0; color: var(--cove-foam); font-weight: 700; }
-  .cover .total { margin-left: auto; text-align: center; padding: 10px 18px; border-radius: 18px; background: rgba(255,255,255,.12); }
+  .cover .cover-text { flex: 1; text-align: center; }
+  .cover .total { text-align: center; padding: 10px 18px; border-radius: 18px; background: rgba(255,255,255,.12); }
   .cover .total b { display: block; font-size: 34px; line-height: 1; }
   .cover .total span { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--cove-foam); }
 
@@ -41,6 +42,8 @@
   .place-head h2 { margin: 0; font-size: 22px; }
   .place-head .country { color: var(--muted); font-weight: 700; }
   .place-head .go { margin-left: auto; }
+  .place-head .share + .go { margin-left: 0; }
+  .place-head .share { margin-left: auto; }
   .stamps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
   .slot {
     display: grid; place-items: center; gap: 4px;
@@ -61,6 +64,15 @@
   .slot.postal.got .stamp-art { filter: drop-shadow(0 4px 6px rgba(7,83,132,.18)); }
   .slot.postal.locked .stamp-art { filter: grayscale(1); opacity: .38; transform: rotate(0deg) !important; }
   .slot.postal.locked .lock { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 5px 9px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-sm, 0 2px 6px rgba(0,0,0,.12)); color: var(--deep-sea); font-size: 11px; line-height: 1.2; text-align: center; white-space: nowrap; }
+  .customs { display: flex; gap: 18px; align-items: center; margin: 0 clamp(14px, 3vw, 30px); margin-top: clamp(14px, 3vw, 24px); padding: 16px 20px; border-radius: 22px; background: #EAF8FC; border: 2px solid var(--cove-foam); }
+  .customs .officer { flex: 0 0 150px; }
+  .customs .officer svg { width: 100%; height: auto; display: block; }
+  .customs h2 { margin: 0 0 6px; font-size: 22px; color: var(--deep-sea); }
+  .customs p { margin: 0 0 6px; line-height: 1.5; }
+  .customs ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .customs li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+  .customs li .ic { flex: 0 0 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #fff; font-size: 18px; }
+  @media (max-width: 560px) { .customs { flex-direction: column; text-align: left; } .customs .officer { flex-basis: auto; width: 130px; } }
   .soon .stamps { opacity: .5; }
   .soon-tag { margin-left: auto; padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
   .note { text-align: center; color: var(--muted); font-size: 13px; margin: 0 0 6px; }
@@ -69,6 +81,8 @@
     .stamps { gap: 8px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .slot.postal { grid-column: 1 / -1; justify-self: center; width: 52%; margin-top: 6px; }
     .slot.empty { font-size: 10px; }
+    .cover { flex-direction: column; text-align: center; gap: 12px; }
+    .cover img { width: 60px; height: 60px; }
     .cover .total { margin-left: 0; }
   }
 </style>
@@ -91,12 +105,24 @@
     <div class="book">
       <div class="cover">
         <img src="shared/brand/shell-mark.png" alt="">
-        <div>
+        <div class="cover-text">
           <h1>Cove Passport</h1>
-          <p>Finish every activity at a place and level (80%+ in Listen &amp; read and Grammar, plus Writing and Speaking where they exist) to earn each stamp.</p>
+          <p>Finish every activity at a place and level (80%+ in Listen &amp; read and Grammar, plus Writing and Speaking) to earn each stamp.</p>
         </div>
         <div class="total"><b id="total">0</b><span>of <span id="max">35</span> stamps</span></div>
       </div>
+      <section class="customs" aria-label="How the passport works">
+        <div class="officer" id="officer"></div>
+        <div>
+          <h2>Welcome to passport control!</h2>
+          <p>I'm Henry, the Cove's customs officer. Here's how your passport works:</p>
+          <ul>
+            <li><span class="ic">🔵</span><span><b>Round stamps:</b> finish all the activities for a city at one level. Then I stamp your passport!</span></li>
+            <li><span class="ic">🖼️</span><span><b>Country stamps:</b> get every round stamp for a city, up to your level. Then you win that country's big picture stamp.</span></li>
+            <li><span class="ic">📤</span><span><b>Share:</b> proud of your stamps? Press <b>Share</b> next to a city to send a picture to your family and friends.</span></li>
+          </ul>
+        </div>
+      </section>
       <div class="pages" id="pages"></div>
       <p class="note" id="passportStatus">Complete every available level from A2 up to your profile level for a place to earn its country stamp: a special postal stamp with a famous landmark! Students and teachers can change the profile level later.</p>
     </div>
@@ -105,8 +131,9 @@
 
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js"></script>
-<script src="shared/passport.js"></script>
+<script src="shared/cove-kit.js?v=20261218a"></script>
+<script src="shared/passport.js?v=20261218a"></script>
+<script src="shared/characters.js?v=20261217a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js"></script>
@@ -140,8 +167,10 @@ function renderPassport() {
     : `<div class="slot postal locked" title="Earn all the level stamps from ${available.join(' to ')} to unlock the ${p.country} country stamp">${Cove.flagStampSVG(p, null, { locked: true, levels: range })}<span class="lock">🔒 ${range}</span></div>`;
   slots.push(flagSlot);
 
+  const got = available.some((l) => Cove.passport.get(p.id, l));
+  const share = got && Cove.share ? `<button class="btn ghost share" type="button" data-share="${p.id}">📤 Share</button>` : '';
   const action = p.ready
-    ? `<a class="btn ghost go" href="lessons/index.html?place=${p.id}">Explore ${p.name}</a>`
+    ? `${share}<a class="btn ghost go" href="lessons/index.html?place=${p.id}">Explore ${p.name}</a>`
     : `<span class="soon-tag">Coming soon</span>`;
   return `<section class="place ${p.ready ? '' : 'soon'}">
     <div class="place-head"><h2 style="color:${p.color}">${p.name}</h2><span class="country">${p.country}</span>${action}</div>
@@ -151,6 +180,61 @@ function renderPassport() {
 const status = document.getElementById('passportStatus');
   if (Cove.Auth?.state.user) status.textContent = `Signed in · Profile level ${targetLevel} · Stamps loaded from your Cove account`;
 }
+// Henry the hermit crab dressed as the Cove's customs officer (cap, jacket, badge, rubber stamp)
+(function () {
+  const el = document.getElementById('officer');
+  if (!el || !Cove.chars || !Cove.chars.henry) return;
+  const uniform = `
+    <clipPath id="henryJacket"><ellipse cx="80" cy="140" rx="42" ry="28"/></clipPath>
+    <g clip-path="url(#henryJacket)">
+      <rect x="30" y="153" width="100" height="22" fill="#1F3A5F"/>
+      <path d="M62 153 L80 160 L98 153" fill="none" stroke="#F2C94C" stroke-width="2"/>
+      <circle cx="80" cy="164" r="2.3" fill="#F2C94C"/>
+    </g>
+    <path d="M104 128 l4 -3 4 3 v5 q-4 4 -8 0 z" fill="#F2C94C" stroke="#B9861C" stroke-width="1.3"/>
+    <g transform="translate(0 3)">
+      <path d="M52 56 Q50 34 79 30 Q108 34 106 56 Z" fill="#1F3A5F" stroke="#13263F" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="50" y="49" width="58" height="8" rx="3" fill="#13263F"/>
+      <circle cx="79" cy="41" r="6" fill="#F2C94C" stroke="#B9861C" stroke-width="1.5"/>
+      <circle cx="79" cy="41" r="2.6" fill="#1F3A5F"/>
+      <path d="M48 57 Q79 70 110 57 Q79 62 48 57 Z" fill="#0E1A2B"/>
+    </g>
+    <g transform="rotate(-12 136 150)">
+      <rect x="131" y="128" width="10" height="17" rx="5" fill="#8A5A33"/>
+      <rect x="126" y="144" width="20" height="7" rx="2" fill="#5B3A22"/>
+      <rect x="127" y="151" width="18" height="3" rx="1" fill="#075384"/>
+    </g>`;
+  const svg = Cove.chars.henry();
+  const i = svg.lastIndexOf('</g>');
+  el.innerHTML = (svg.slice(0, i) + uniform + svg.slice(i)).replace('aria-label="Henry the hermit crab"', 'aria-label="Henry the hermit crab in a customs officer uniform"');
+})();
+// Share one place's stamps as a picture (made in the browser, nothing uploaded)
+function stampsPicture(p) {
+  const targetLevel = studentLevel();
+  const levels = Cove.passport.availableLevels(targetLevel).filter((l) => Cove.passport.get(p.id, l));
+  const complete = Cove.passport.countryComplete(p.id, targetLevel);
+  const W = 1200, H = 630, n = levels.length + (complete ? 1 : 0);
+  const R = Math.min(190, (W - 120 - (n - 1) * 26) / (levels.length + (complete ? 1.07 : 0)));
+  const PW = R * 128 / 120, PH = R * 158 / 120;
+  let x = (W - (levels.length * R + (complete ? PW : 0) + (n - 1) * 26)) / 2;
+  const sized = (svg, x, y, w, h, rot) => `<g transform="rotate(${rot} ${x + w / 2} ${y + h / 2})">` + svg.replace('<svg ', `<svg x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" `) + '</g>';
+  const parts = levels.map((l, i) => { const s = sized(Cove.stampSVG(p, l, Cove.passport.get(p.id, l).date), x, 330 - R / 2, R, R, i % 2 ? 7 : -9); x += R + 26; return s; });
+  if (complete) parts.push(sized(Cove.flagStampSVG(p, complete.date, { levels: levels.length > 1 ? levels[0] + '–' + levels[levels.length - 1] : levels[0] }), x, 330 - PH / 2, PW, PH, 4));
+  const lines = Array.from({ length: 22 }, (_, i) => `<line x1="0" x2="${W}" y1="${i * 28 + 27}" y2="${i * 28 + 27}" stroke="rgba(217,180,143,.18)"/>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Nunito, 'Helvetica Neue', Arial, sans-serif">
+    <rect width="${W}" height="${H}" fill="#FFFDF8"/>${lines}
+    <rect x="18" y="18" width="${W - 36}" height="${H - 36}" rx="26" fill="none" stroke="#E7D9C6" stroke-width="3" stroke-dasharray="12 9"/>
+    <text x="${W / 2}" y="92" text-anchor="middle" font-size="46" font-weight="900" fill="#075384">My ${p.name} stamps</text>
+    <text x="${W / 2}" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#8A7A66">${p.country}</text>
+    ${parts.join('')}
+    <text x="${W / 2}" y="${H - 46}" text-anchor="middle" font-size="24" font-weight="800" fill="#0a6a99">Cove Passport · The Teaching Cove</text>
+  </svg>`;
+}
+document.getElementById('pages').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-share]'); if (!b) return;
+  const p = Cove.PLACES.find((x) => x.id === b.dataset.share);
+  Cove.share({ svg: stampsPicture(p), width: 1200, height: 630, filename: `my-${p.id}-stamps.png`, what: `I earned my ${p.name} passport stamps 🛂` });
+});
 renderPassport();
 window.addEventListener("cove-auth", renderPassport);
 </script>
