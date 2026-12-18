@@ -3,7 +3,8 @@
  *
  * Students who own a city's card (a final copy of a writing at that place + level) can write a story with a partner:
  * a random partner with the same card, or a classmate (5-letter code). Partners only see each other's NICKNAME and
- * AVATAR: no chat. First a card duel (8 questions about the city, the same for both), then they take turns,
+ * AVATAR: no chat. First a card duel (8 questions from that city's GRAMMAR lesson, the same for both, played ONCE:
+ * the database counts each question when it appears), then they take turns,
  * 3 sentences each, 6 turns. They don't need to be online together. A partner silent for 5 days can be replaced,
  * or the student finishes alone. Partners can report a turn (hidden at once; the teacher checks it).
  *
@@ -16,6 +17,8 @@
   const placeOf = (id) => (Cove.PLACES || []).find((p) => p.id === id) || { id, name: id, color: "#075384" };
   const flag = (id) => Cove.flagSVG ? `<svg width="26" height="18" viewBox="0 0 34 23" aria-hidden="true" style="vertical-align:-3px">${Cove.flagSVG(id, 2, 1.5, 30, 20)}</svg>` : "";
   const DUEL_N = 8, TURNS = 6;
+  const duelDone = (s) => (s.my_duel_n || 0) >= DUEL_N;
+  const partnerDone = (s) => (s.partner_duel_n || 0) >= DUEL_N;
 
   // Story starters (original, one per city; open enough for every level)
   const STARTERS = {
@@ -80,6 +83,11 @@
       .ss-opts button.wrong{background:#FFE9D6;border-color:#F2A65A}
       .ss-opts button.gone{opacity:.25;pointer-events:none}
       .ss-fb{min-height:1.4em;margin:10px 0 0;font-weight:800}
+      .ss-in{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:2px solid var(--cove-foam);font:inherit;font-size:17px}
+      .ss-tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;margin-top:10px;align-items:center}
+      .ss-tiles.built{padding:8px;border-radius:14px;border:2px dashed var(--cove-foam);background:#F2FAFD}
+      .ss-tile{padding:9px 13px;border-radius:12px;border:2px solid var(--cove-foam);background:#fff;font:inherit;font-weight:800;cursor:pointer}
+      .ss-end{font-size:22px;font-weight:900;color:var(--deep-sea);margin-left:2px}
       .ss-dhead{padding-right:44px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:900;color:var(--muted);font-size:14px}`;
     document.head.appendChild(st);
   }
@@ -129,7 +137,7 @@
     if (!host) return;
     const how = `<div class="ss-how"><h3>How Story Swap works</h3><ol>
         <li>Choose one of your cards. We find a <b>partner</b> who has the same card, or you write with a <b>classmate</b> (share your code).</li>
-        <li>First, play the <b>card duel</b>: 8 quick questions about the city. Who knows more?</li>
+        <li>First, play the <b>card duel</b>: 8 grammar questions from that city. You and your partner get the same questions. You can only play it <b>once</b>, so take your time!</li>
         <li>Then write a story together: <b>3 sentences each</b>, then swap. Six turns, and your story is finished!</li>
         <li>You don't need to be online at the same time. Come back to My work to see your partner's turn.</li>
       </ol><p class="safe">🛟 Your partner only sees your <b>nickname</b> and <b>avatar</b>. No chat, no personal details. If something isn't kind, press <b>🚩 Report</b>.</p></div>`;
@@ -156,11 +164,13 @@
       : `<span class="ss-partner" style="color:var(--muted)">${s.status === "solo" ? "Writing alone" : "Waiting for a partner…"}</span>`;
     const tag = state === "done" ? `<span class="ss-tag done">🏁 Finished</span>` : state === "me" ? `<span class="ss-tag go">✏️ Your turn</span>` : `<span class="ss-tag">⏳ Partner's turn</span>`;
     let duel;
-    if (s.my_duel == null && state !== "done") duel = `<div class="ss-duel"><p>⚔️ <b>Card duel:</b> 8 questions about ${esc(p.name)}. Play it before you write!</p><button class="btn primary" type="button" data-ss-duel="${s.id}">Play the duel</button></div>`;
-    else if (s.my_duel != null) {
-      const res = s.partner_duel == null ? "Waiting for your partner's score…" :
+    if (!duelDone(s) && state !== "done") duel = (s.my_duel_n || 0) > 0
+      ? `<div class="ss-duel"><p>⚔️ <b>Card duel:</b> you're on question ${s.my_duel_n + 1} of ${DUEL_N}. Carry on!</p><button class="btn primary" type="button" data-ss-duel="${s.id}">Carry on the duel</button></div>`
+      : `<div class="ss-duel"><p>⚔️ <b>Card duel:</b> 8 grammar questions from ${esc(p.name)}. You can play it once. Play it before you write!</p><button class="btn primary" type="button" data-ss-duel="${s.id}">Play the duel</button></div>`;
+    else if (duelDone(s)) {
+      const res = !partnerDone(s) ? "Waiting for your partner's score…" :
         s.my_duel > s.partner_duel ? "🏆 You won the duel!" : s.my_duel < s.partner_duel ? `🎉 ${esc(s.partner ? s.partner.nickname : "Your partner")} won this time. Great effort!` : "🤝 It's a draw!";
-      duel = `<div class="ss-duel"><p>⚔️ Duel: <b>you ${s.my_duel}/${DUEL_N}</b>${s.partner_duel != null ? ` · ${esc(s.partner ? s.partner.nickname : "partner")} ${s.partner_duel}/${DUEL_N}` : ""}. ${res}</p></div>`;
+      duel = `<div class="ss-duel"><p>⚔️ Duel: <b>you ${s.my_duel}/${DUEL_N}</b>${partnerDone(s) ? ` · ${esc(s.partner ? s.partner.nickname : "partner")} ${s.partner_duel}/${DUEL_N}` : ""}. ${res}</p></div>`;
     } else duel = "";
     const turns = s.turns.map((t) => `<div class="ss-turn ${t.mine ? "mine" : ""}">${avatar(t.avatar)}<div class="bubble">
         <small>${t.mine ? "You" : esc(t.nickname || "Partner")} · turn ${t.turn_no}${!t.mine && !t.hidden ? `<button class="report" type="button" data-ss-report="${t.id}" title="Report this turn to your teacher">🚩 Report</button>` : ""}</small>
@@ -170,7 +180,7 @@
     if (state === "done") {
       next = `<div class="ss-done">🎉 Your story is finished! ${localStorage.getItem("cove-story-done-" + s.id) ? "" : "+40 points for writing together."}</div>`;
     } else if (state === "me") {
-      if (s.my_duel == null) next = `<div class="ss-wait">✏️ It's your turn: play the duel first, then write your 3 sentences.</div>`;
+      if (!duelDone(s)) next = `<div class="ss-wait">✏️ It's your turn: play the duel first, then write your 3 sentences.</div>`;
       else next = `<div class="ss-write"><b>${s.turns.length ? "Your turn: what happens next?" : "You start the story!"}</b> Write <b>3 sentences</b>.
           <textarea data-ss-text="${s.id}" maxlength="600" placeholder="Write 3 sentences…" spellcheck="false" autocomplete="off"></textarea>
           <div class="row"><span class="count" data-ss-count="${s.id}">0 of 3 sentences</span><button class="btn primary" type="button" data-ss-send="${s.id}">Send my turn</button></div>
@@ -236,7 +246,7 @@
     // Points for stories finished by the partner since the last visit, and for duel results
     swaps.forEach((s) => {
       if (turnState(s) === "done") finished(s, true);
-      if (s.my_duel != null && s.partner_duel != null) {
+      if (duelDone(s) && partnerDone(s)) {
         const pts = s.my_duel > s.partner_duel ? 50 : s.my_duel < s.partner_duel ? 30 : 40;
         award("cove-story-duel-" + s.id, s.level, pts);
       }
@@ -250,71 +260,133 @@
     render();
   }
 
-  /* ---------- The card duel: the same 8 questions for both partners (seeded by the story id) ---------- */
+  /* ---------- The card duel: the same 8 GRAMMAR questions for both partners (seeded by the story id), played ONCE.
+     The database counts a question when it appears (p_right = null), then gets the answer; closing or reloading
+     the page carries on at the next question. ---------- */
   function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
   function seeded(arr, r) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  const norm = (t) => String(t).toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").replace(/\s*([,.!?;:])\s*/g, "$1 ").replace(/[.!?]\s*$/, "").trim();
+  const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
+  const accepted = (q) => [].concat(q.answer, q.accept || []);
   async function questions(s) {
     const base = (Cove.Auth && Cove.Auth.root ? Cove.Auth.root : "") + `lessons/content/${s.place_id}/`;
-    const lv = s.level.toLowerCase();
-    const [g, l] = await Promise.all([fetch(base + `grammar-${lv}.json`).then((r) => r.json()), fetch(base + `${lv}.json`).then((r) => r.json())]);
-    const pool = [];
-    (g.questions || []).filter((q) => q.type === "mcq").forEach((q) => pool.push({ q: q.q, options: q.options, right: q.options[0] }));
-    [...((l.listening || {}).questions || []), ...((l.reading || {}).questions || [])].forEach((q) => {
-      if (q.type === "mcq") pool.push({ q: q.q, options: q.options, right: q.options[0] });
-      if (q.type === "tf") pool.push({ q: "True or false? " + q.q, options: ["True", "False"], right: q.answer === "true" ? "True" : "False" });
-    });
+    const g = await fetch(base + `grammar-${s.level.toLowerCase()}.json`).then((r) => r.json());
     const r = rng(Number(s.id) * 7919 + 17);
-    return seeded(pool, r).slice(0, DUEL_N).map((q) => ({ ...q, options: q.options.length === 2 ? q.options : seeded(q.options, r) }));
+    const all = g.questions || [];
+    // Tap and short-typing questions first (multiple choice, gap, word order); "fix the mistake" only if needed
+    const main = seeded(all.filter((q) => q.type !== "fix"), r), extra = seeded(all.filter((q) => q.type === "fix"), r);
+    const pick = main.concat(extra).slice(0, DUEL_N);
+    return { topic: g.topic || "", qs: seeded(pick, r).map((q) => q.type === "mcq" ? { ...q, answer: q.options[0], options: seeded(q.options, r) } : q.type === "order" ? { ...q, tiles: seeded(q.words.map((w, i) => ({ w, i })), r) } : q) };
   }
 
   async function duel(s) {
-    if (!s) return;
+    if (!s || duelDone(s)) return;
     const card = owned.find((c) => c.place_id === s.place_id && c.level === s.level) || {};
-    let hints = { rare: 1, legendary: 2 }[card.rarity] || 0;
-    let qs;
-    try { qs = await questions(s); } catch (e) { alert("Sorry, we couldn't load the duel questions. Please try again."); return; }
+    const hintKey = "cove-story-hints-" + s.id;
+    const hintsLeft = () => Math.max(0, ({ rare: 1, legendary: 2 }[card.rarity] || 0) - Number(localStorage.getItem(hintKey) || 0));
+    let set;
+    try { set = await questions(s); } catch (e) { alert("Sorry, we couldn't load the duel questions. Please try again."); return; }
+    const qs = set.qs, place = placeOf(s.place_id).name;
     const ov = document.createElement("div");
     ov.className = "overlay open"; ov.setAttribute("data-no-reopen", "");
     document.body.appendChild(ov);
-    let i = 0, score = 0, locked = false;
-    const place = placeOf(s.place_id).name;
-    const show = () => {
+    let i = s.my_duel_n || 0, score = s.my_duel || 0, answered = false;
+    const save = (q, right) => Cove.Auth.story("story_swap_duel_answer", { p_id: Number(s.id), p_q: q, p_right: right });
+    const oops = (e) => {
+      ov.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" style="max-width:460px;text-align:center"><div style="font-size:42px">📡</div>
+        <p style="font-weight:800">We couldn't save that. Please check your internet and press “Carry on the duel” again.</p><p class="muted" style="font-size:13px">${esc(nice(e && e.message))}</p>
+        <button class="btn primary" type="button" data-close>OK</button></div>`;
+      ov.querySelector("[data-close]").onclick = () => ov.remove();
+      refresh();
+    };
+    const show = async () => {
       const q = qs[i];
-      ov.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-label="Card duel" style="max-width:560px;text-align:left">
-        <div class="ss-dhead"><span>⚔️ Card duel · ${esc(place)} ${esc(s.level)}</span><span>Question ${i + 1} of ${qs.length} · ⭐ ${score}</span></div>
-        <p class="ss-q">${esc(q.q).replace("___", "_____")}</p>
-        <div class="ss-opts">${q.options.map((o, k) => `<button type="button" data-k="${k}">${esc(o)}</button>`).join("")}</div>
-        ${hints && q.options.length > 2 ? `<p style="margin:10px 0 0"><button class="btn ghost" type="button" data-hint>✨ Use a card hint (${hints} left)</button> <small style="color:var(--muted)">Your ${esc(card.rarity)} card gives you hints!</small></p>` : ""}
-        <p class="ss-fb" aria-live="polite"></p></div>`;
-      locked = false;
-      ov.querySelectorAll("[data-k]").forEach((b) => b.onclick = () => answer(b));
+      answered = false;
+      try { await save(i, null); } catch (e) { oops(e); return; }   // the question now counts: no second look
+      s.my_duel_n = i + 1; s.my_duel = score;
+      let body = "", prompt = "";
+      if (q.type === "mcq") { prompt = md(q.q); body = `<div class="ss-opts">${q.options.map((o, k) => `<button type="button" data-k="${k}">${esc(o)}</button>`).join("")}</div>`; }
+      else if (q.type === "gap") { prompt = md(q.q).replace(/_{3,}/g, "_____"); body = `<input class="ss-in" id="ssIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer"><p style="margin:10px 0 0"><button class="btn primary" type="button" data-check>Check</button></p>`; }
+      else if (q.type === "fix") { prompt = `There is one mistake. Write the sentence correctly:<br><span style="color:#9A5A1A">${esc(q.q)}</span>`; body = `<input class="ss-in" id="ssIn" autocomplete="off" spellcheck="false" value="${esc(q.q)}"><p style="margin:10px 0 0"><button class="btn primary" type="button" data-check>Check</button></p>`; }
+      else {
+        const end = (accepted(q).map((a) => a.trim().slice(-1)).find((c) => ".?!".includes(c))) || ".";
+        prompt = q.q ? md(q.q) : `Tap the words to make a ${end === "?" ? "question" : "sentence"}:`;
+        body = `<div class="ss-tiles built" id="ssBuilt"><span class="ss-end">${end}</span></div><div class="ss-tiles" id="ssPool">${q.tiles.map((x) => `<button class="ss-tile" type="button" data-i="${x.i}">${esc(x.w)}</button>`).join("")}</div>
+          <p style="margin:10px 0 0"><button class="btn primary" type="button" data-check>Check</button></p>`;
+      }
+      const canHint = hintsLeft() > 0 && q.type !== "fix";
+      ov.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-label="Card duel" style="max-width:580px;text-align:left">
+        <div class="ss-dhead"><span>⚔️ Card duel · ${esc(place)} ${esc(s.level)}${set.topic ? `<br><small style="font-weight:700">${esc(set.topic)}</small>` : ""}</span><span style="white-space:nowrap">Question ${i + 1} of ${qs.length} · ⭐ ${score}</span></div>
+        <p class="ss-q">${prompt}</p>${body}
+        ${canHint ? `<p style="margin:12px 0 0"><button class="btn ghost" type="button" data-hint>✨ Use a card hint (${hintsLeft()} left)</button> <small style="color:var(--muted)">Your ${esc(card.rarity)} card gives you hints!</small></p>` : ""}
+        <p class="ss-fb" aria-live="polite"></p><div class="ss-next"></div></div>`;
+      ov.querySelectorAll("[data-k]").forEach((b) => b.onclick = () => finish(q.options[b.dataset.k] === accepted(q)[0], b));
+      const pool = ov.querySelector("#ssPool"), built = ov.querySelector("#ssBuilt");
+      if (pool) ov.querySelectorAll(".ss-tile").forEach((t) => t.onclick = () => {
+        if (answered) return;
+        if (t.parentElement === pool) built.insertBefore(t, built.querySelector(".ss-end")); else pool.appendChild(t);
+        if (Cove.sound) Cove.sound.play("tap");
+      });
+      const input = ov.querySelector("#ssIn");
+      if (input) { input.focus(); input.onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); check(); } }; input.addEventListener("paste", (e) => e.preventDefault()); }
+      const chk = ov.querySelector("[data-check]"); if (chk) chk.onclick = check;
       const h = ov.querySelector("[data-hint]");
       if (h) h.onclick = () => {
-        const wrong = [...ov.querySelectorAll("[data-k]")].filter((b) => q.options[b.dataset.k] !== q.right && !b.classList.contains("gone"));
-        wrong.slice(0, Math.max(1, wrong.length - 1)).forEach((b) => b.classList.add("gone"));
-        hints--; h.remove();
+        localStorage.setItem(hintKey, String(Number(localStorage.getItem(hintKey) || 0) + 1));
+        const fb = ov.querySelector(".ss-fb");
+        if (q.type === "mcq") {
+          const wrong = [...ov.querySelectorAll("[data-k]")].filter((b) => q.options[b.dataset.k] !== accepted(q)[0]);
+          wrong.slice(0, Math.max(1, wrong.length - 1)).forEach((b) => b.classList.add("gone"));
+        } else if (q.type === "gap") {
+          fb.style.color = "var(--deep-sea)"; fb.textContent = `✨ Hint: ${accepted(q)[0].trim().split(/\s+/).map((w) => w[0] + "…").join(" ")}`;
+        } else if (q.type === "order") {
+          [...built.querySelectorAll(".ss-tile")].forEach((t) => pool.appendChild(t));
+          const first = [...pool.querySelectorAll(".ss-tile")].find((t) => t.dataset.i === "0");
+          if (first) { built.insertBefore(first, built.querySelector(".ss-end")); first.disabled = true; }
+        }
+        h.parentElement.remove();
       };
     };
-    const answer = (b) => {
-      if (locked) return; locked = true;
-      const q = qs[i], ok = q.options[b.dataset.k] === q.right;
-      if (ok) { score++; b.classList.add("right"); if (Cove.sound) Cove.sound.play("good"); }
-      else { b.classList.add("wrong"); ov.querySelectorAll("[data-k]").forEach((x) => { if (q.options[x.dataset.k] === q.right) x.classList.add("right"); }); if (Cove.sound) Cove.sound.play("try"); }
-      ov.querySelector(".ss-fb").textContent = ok ? "✓ Correct!" : `Nice try! The answer is: ${q.right}`;
-      ov.querySelector(".ss-fb").style.color = ok ? "#1b6b43" : "#B4651F";
-      setTimeout(() => { i++; if (i < qs.length) show(); else end(); }, ok ? 900 : 1800);
-    };
+    function check() {
+      if (answered) return;
+      const q = qs[i];
+      let given;
+      if (q.type === "order") { if (ov.querySelector("#ssPool .ss-tile")) { const fb = ov.querySelector(".ss-fb"); fb.style.color = "var(--muted)"; fb.textContent = "Use all the words first."; return; } given = [...ov.querySelectorAll("#ssBuilt .ss-tile")].map((t) => t.textContent).join(" "); }
+      else given = ov.querySelector("#ssIn").value;
+      if (!given.trim()) return;
+      finish(accepted(q).some((a) => norm(a) === norm(given)));
+    }
+    async function finish(ok, btn) {
+      if (answered) return; answered = true;
+      const q = qs[i];
+      ov.querySelectorAll("button[data-k], [data-check], .ss-tile").forEach((b) => b.disabled = true);
+      const hp = ov.querySelector("[data-hint]"); if (hp) hp.parentElement.remove();
+      const inp = ov.querySelector("#ssIn"); if (inp) inp.disabled = true;
+      if (q.type === "mcq") ov.querySelectorAll("[data-k]").forEach((x) => { if (q.options[x.dataset.k] === accepted(q)[0]) x.classList.add("right"); else if (x === btn) x.classList.add("wrong"); });
+      if (ok) score++;
+      if (Cove.sound) Cove.sound.play(ok ? "good" : "try");
+      const right = q.type === "order" ? (accepted(q).find((a) => /[.?!]$/.test(a.trim())) || accepted(q)[0]) : accepted(q)[0];
+      const fb = ov.querySelector(".ss-fb");
+      fb.style.color = ok ? "#1b6b43" : "#B4651F";
+      fb.innerHTML = (ok ? "✓ Correct!" : `Nice try! The answer is: <b>${esc(right)}</b>`) + (q.explain ? `<br><span style="font-weight:600;color:var(--ink,#123)">${md(q.explain)}</span>` : "");
+      try { await save(i, ok); } catch (e) { oops(e); return; }
+      s.my_duel = score;
+      const nx = ov.querySelector(".ss-next");
+      nx.innerHTML = `<p style="margin:12px 0 0;text-align:right"><button class="btn primary" type="button">${i + 1 < qs.length ? "Next question →" : "See my score"}</button></p>`;
+      const b = nx.querySelector("button"); b.focus();
+      b.onclick = () => { i++; if (i < qs.length) show(); else end(); };
+    }
     const end = async () => {
       ov.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" style="max-width:460px;text-align:center"><div style="font-size:48px">⚔️</div>
-        <h2 style="margin:6px 0">You scored ${score} out of ${qs.length}!</h2><p class="ss-fb">Saving…</p></div>`;
-      try {
-        await Cove.Auth.story("story_swap_duel", { p_id: Number(s.id), p_score: score });
-        ov.querySelector(".ss-fb").innerHTML = `Now it's time to write! <br><br><button class="btn primary" type="button" data-close>Go to the story</button>`;
-        if (score >= 6 && Cove.confetti) Cove.confetti();
-      } catch (e) { ov.querySelector(".ss-fb").innerHTML = esc(nice(e.message)) + `<br><br><button class="btn" type="button" data-close>Close</button>`; }
-      const c = ov.querySelector("[data-close]"); if (c) c.onclick = () => ov.remove();
-      await load(); render();
+        <h2 style="margin:6px 0">You scored ${score} out of ${qs.length}!</h2>
+        <p class="ss-fb">${score >= 6 ? "Brilliant grammar! " : ""}Now it's time to write!<br><br><button class="btn primary" type="button" data-close>Go to the story</button></p></div>`;
+      if (score >= 6 && Cove.confetti) Cove.confetti();
+      ov.querySelector("[data-close]").onclick = () => ov.remove();
+      await refresh();
     };
+    // Closing the box (✕ or Esc) keeps the place: the list shows "Carry on the duel"
+    new MutationObserver(() => { if (!ov.classList.contains("open")) { ov.remove(); refresh(); } }).observe(ov, { attributes: true, attributeFilter: ["class"] });
+    if (i >= qs.length) { end(); return; }
     show();
   }
 
