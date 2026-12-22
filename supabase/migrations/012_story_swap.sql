@@ -6,7 +6,7 @@
 -- • A student who has a city's card (a FINAL copy of a writing at that place + level) can start a Story Swap:
 --   with a random partner who has the same card, or with a classmate (5-letter code they share in class).
 -- • Partners only ever see each other's NICKNAME and AVATAR. There is no chat.
--- • They take turns writing a story: 3 sentences each turn, 6 turns (3 each). They don't need to be online together.
+-- • They take turns writing a story: 3-5 sentences each turn (one more per level above A2), 6 turns (3 each). They don't need to be online together.
 -- • Before writing, each plays an 8-question grammar duel (that city's grammar), ONCE: every answer is saved as it is given.
 -- • A partner who doesn't answer for 5 days can be replaced (new partner) or the student can finish alone.
 -- • A student can report a partner's turn: it is hidden at once. Teachers can read everything and hide/show turns.
@@ -39,7 +39,7 @@ create table if not exists public.story_turns (
   swap_id bigint not null references public.story_swaps (id) on delete cascade,
   author_id uuid references auth.users (id) on delete set null,
   turn_no int not null check (turn_no between 1 and 6),
-  text text not null check (char_length(text) between 10 and 600),
+  text text not null check (char_length(text) between 10 and 1500),
   hidden boolean not null default false,
   reported boolean not null default false,
   created_at timestamptz not null default now(),
@@ -143,7 +143,7 @@ begin
     if n > 0 and last_author = me then raise exception 'It''s your partner''s turn.'; end if;
   end if;
   if (s.a_id = me and s.a_duel_n < 8) or (s.b_id = me and s.b_duel_n < 8) then raise exception 'Play the card duel first.'; end if;
-  if char_length(t) < 10 or char_length(t) > 600 then raise exception 'Write 3 sentences (up to 600 characters).'; end if;
+  if char_length(t) < 10 or char_length(t) > 1500 then raise exception 'Write 3 to 5 sentences (a little more at higher levels).'; end if;
   if t ~* '(@|https?:|www\.|\.(com|net|org|es|cat)\M|\d[\d\s\-]{5,}\d|instagram|insta\M|snapchat|tiktok|whatsapp|discord|telegram)' then
     raise exception 'Please don''t share contact details or usernames in the story.'; end if;
   insert into public.story_turns (swap_id, author_id, turn_no, text) values (p_id, me, n + 1, t);

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>Story Swap Wall · The Teaching Cove</title>
+<meta name="description" content="Stories written together by students of The Teaching Cove, taking turns in Story Swap.">
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css">
+<style>
+  .wrap{position:relative;z-index:1;width:min(1040px,calc(100% - 28px));margin:28px auto}
+  h1,h2,h3{font-family:"Fredoka Variable","Fredoka","Nunito Variable",sans-serif;font-weight:600}
+  .hero{padding:28px;border-radius:28px;background:linear-gradient(135deg,#075384,#0b6f9f);color:#fff;box-shadow:var(--shadow-lg)}
+  .hero h1{margin:0;font-size:36px}.hero p{margin:8px 0 0;color:#dff5fb;font-weight:700;max-width:760px;line-height:1.5}
+  .hero a{color:#fff}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 4px}
+  .tools select{height:42px;border:2px solid var(--cove-foam);border-radius:12px;padding:0 10px;font:inherit;font-weight:800;background:#fff;color:var(--deep-sea)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--cove-foam);background:#fff;color:var(--deep-sea);font:inherit;font-weight:900;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--cove-blue);border-color:var(--cove-blue);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:18px;margin-top:16px}
+  .story{display:flex;flex-direction:column;border-radius:24px;background:#fffdf8;box-shadow:var(--shadow-lg);border:2px solid var(--cove-foam);overflow:hidden}
+  .story .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:14px 18px;background:linear-gradient(135deg,#EAF8FC,#fffdf8)}
+  .story h3{margin:0;flex:1;min-width:160px;color:var(--deep-sea);font-size:20px}
+  .tag{padding:3px 10px;border-radius:999px;background:var(--cove-mist);color:var(--deep-sea);font-size:12px;font-weight:900}
+  .tag.lv{background:var(--deep-sea);color:#fff}.tag.st{background:#FFF0D6;color:#8a5a1c}
+  .by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 18px 0;font-weight:800;color:var(--deep-sea)}
+  .av{width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid var(--cove-foam);overflow:hidden;display:inline-grid;place-items:center;vertical-align:middle}
+  .av svg{width:100%;height:100%}
+  .writer{display:inline-flex;align-items:center;gap:6px}
+  .writer.w0 .av{border-color:var(--cove-blue)}.writer.w1 .av{border-color:var(--sand,#D9B48F)}
+  .text{padding:10px 18px 18px;line-height:1.65}
+  .starter{margin:6px 0 10px;padding:8px 12px;border-radius:10px;background:#F2FAFD;font-style:italic;color:#335}
+  .turn{margin:0 0 8px;padding:4px 0 4px 12px;border-left:4px solid var(--cove-blue)}
+  .turn.w1{border-left-color:var(--sand,#D9B48F)}
+  .note{margin:18px 0 0;padding:14px 18px;border-radius:18px;background:#fffdf8;border:2px dashed var(--cove-foam);color:var(--muted);font-weight:700;line-height:1.5}
+  .note a{font-weight:900;color:var(--deep-sea)}
+  .empty{color:var(--muted);font-weight:800;padding:20px;text-align:center;background:#fffdf8;border-radius:20px}
+  @media(max-width:600px){.wrap{margin:14px auto}.hero{padding:22px}.hero h1{font-size:28px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Story Swap Wall<small>Stories our students wrote together</small></span></a>
+  <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
+</header>
+<main class="cove-stage"><div class="wrap">
+  <section class="hero">
+    <h1>📚 Students' Story Swap stories</h1>
+    <p>Two students, one story! In <b>Story Swap</b>, students who finished the same writing take turns: 3 to 5 sentences each, six turns, and they never need to be online at the same time. Here are some of their stories. Every story is shared by both writers, and checked by Dr. Sapna.</p>
+  </section>
+  <p class="note" id="note"></p>
+  <div class="tools">
+    <div class="chips" id="levels" role="group" aria-label="Show level"></div>
+    <select id="city" aria-label="City"><option value="">All cities</option></select>
+  </div>
+  <div class="grid" id="wall"><p class="empty">Loading the stories…</p></div>
+</div></main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js?v=20261218b"></script>
+<script src="shared/passport.js?v=20261218a"></script>
+<script src="shared/characters.js?v=20261217a"></script>
+<script src="shared/avatar-maker.js?v=20261216d"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js?v=20261222a"></script>
+<script src="shared/story-swap.js?v=20261222b"></script>
+<script>
+/* The Story Wall (update 14): finished Story Swap stories that BOTH writers chose to share and Dr. Sapna approved.
+   Everyone sees the public ones; logged-in users also see the ones shared with Cove students only. */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
+let stories = [], level = "all", city = "", loaded = false, missing = false;
+const placeOf = (id) => (Cove.PLACES || []).find((p) => p.id === id) || { id, name: id };
+const flag = (id) => Cove.flagSVG ? `<svg width="28" height="19" viewBox="0 0 34 23" aria-hidden="true" style="vertical-align:-3px">${Cove.flagSVG(id, 2, 1.5, 30, 20)}</svg>` : "";
+const av = (a) => `<span class="av">${Cove.Auth && Cove.Auth.avatarHTML ? Cove.Auth.avatarHTML(a) : ""}</span>`;
+
+$("levels").innerHTML = [["all", "All levels"]].concat(LEVELS.map((l) => [l, l])).map(([k, t]) => `<button class="chip" type="button" data-lv="${k}" aria-pressed="${k === level}">${t}</button>`).join("");
+$("levels").onclick = (e) => { const b = e.target.closest("[data-lv]"); if (!b) return; level = b.dataset.lv; document.querySelectorAll("[data-lv]").forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); };
+$("city").innerHTML += (Cove.PLACES || []).map((p) => `<option value="${p.id}">${esc(p.name)}</option>`).join("");
+$("city").onchange = () => { city = $("city").value; draw(); };
+
+async function load() {
+  const sb = Cove.Auth && Cove.Auth.supabase;
+  if (!sb) { missing = true; loaded = true; return draw(); }
+  try {
+    const { data, error } = await sb.rpc("story_wall");
+    if (error) { if (/story_wall|function|schema cache/i.test(error.message || "")) missing = true; else throw error; }
+    stories = data || [];
+  } catch (e) { stories = []; $("wall").innerHTML = `<p class="empty">We couldn't load the stories just now. Please try again in a moment.</p>`; return; }
+  loaded = true;
+  if (Cove.Auth.avatarReady) await Cove.Auth.avatarReady();
+  draw();
+}
+
+function draw() {
+  const user = Cove.Auth && Cove.Auth.state.user;
+  $("note").innerHTML = user
+    ? `✍️ Want your story here? Finish a <b>Story Swap</b> on <a href="my-writing.html">My work</a>, then you and your partner both press “Yes” to share it.`
+    : `🔑 <a href="index.html?login=1&next=stories.html">Log in</a> to see more stories: some writers share their stories with Cove students only.`;
+  if (!loaded) return;
+  if (missing) { $("wall").innerHTML = `<p class="empty">The Story Wall opens soon. Check back after the next update!</p>`; return; }
+  const shown = stories.filter((s) => (level === "all" || s.level === level) && (!city || s.place_id === city));
+  if (!shown.length) { $("wall").innerHTML = `<p class="empty">${stories.length ? "No stories for this choice yet. Try another level or city!" : "No stories on the wall yet. Finish a Story Swap with a partner, and yours could be the first!"}</p>`; return; }
+  const starters = (Cove.StorySwap && Cove.StorySwap.STARTERS) || {};
+  $("wall").innerHTML = shown.map((s) => {
+    const p = placeOf(s.place_id), w = s.writers || [];
+    return `<article class="story">
+      <div class="top"><h3>${flag(s.place_id)} ${esc(p.name)}</h3><span class="tag lv">${esc(s.level)}</span>${user && s.visibility === "students" ? '<span class="tag st">🔒 Cove students only</span>' : ""}</div>
+      <div class="by">by ${w.map((x, i) => `<span class="writer w${i}">${av(x.avatar)}${esc(x.nickname)}</span>`).join(" & ")}</div>
+      <div class="text"><p class="starter">${esc(starters[s.place_id] || "")}</p>
+        ${(s.turns || []).map((t) => `<p class="turn w${t.w}" title="${esc((w[t.w] || {}).nickname || "")}">${esc(t.text)}</p>`).join("")}</div>
+    </article>`;
+  }).join("");
+}
+
+Cove.sound.bindButton($("sound"));
+let started = false;
+window.addEventListener("cove-auth", () => { if (!started && Cove.Auth.state.checked) { started = true; load(); } else draw(); });
+setTimeout(() => { if (!started) { started = true; load(); } }, 2500);
+</script>
+</body>
+</html>

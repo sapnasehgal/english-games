@@ -292,9 +292,15 @@
       last_active_at: new Date().toISOString(),
       updated_at: new Date().toISOString()
     };
+    // Birthday: month + year (update 14). Students only; before update 14 the columns don't exist (see below).
+    if ("birth_year" in profile) Object.assign(row, { birth_year: profile.birth_year || null, birth_month: profile.birth_month || null });
     // Players' directory (update 11). Before update 11 is run these columns don't exist: save without them.
     if ("blurb" in profile) Object.assign(row, { blurb: profile.blurb || null, in_directory: !!profile.in_directory, directory_fields: profile.directory_fields || [] });
     let { data, error } = await supabase.from("profiles").upsert(row).select().single();
+    if (error && "birth_year" in row && /birth_/i.test(error.message || "")) {
+      delete row.birth_year; delete row.birth_month;
+      ({ data, error } = await supabase.from("profiles").upsert(row).select().single());
+    }
     if (error && "blurb" in row && /blurb|in_directory|directory_fields|column/i.test(error.message || "")) {
       delete row.blurb; delete row.in_directory; delete row.directory_fields;
       ({ data, error } = await supabase.from("profiles").upsert(row).select().single());
@@ -501,24 +507,40 @@
     return data || null;
   }
   async function hasSpeakingConsent() {
-    try { const c = await getSpeakingConsent(); return !!(c && c.approved); } catch (e) { return false; }
+    try { const c = await getSpeakingConsent(); return !!(c && c.approved && c.recordings !== false); } catch (e) { return false; }
   }
-  async function submitConsent({ signed_by, signer_name, relationship, signature, form_version }) {
+  // The form has two parts since update 14: recordings (true/false) and story_share ('none' | 'students' | 'public').
+  // Changing an answer sends the form back to Dr. Sapna (approved = false). Saying no to recordings deletes them.
+  async function submitConsent({ signed_by, signer_name, relationship, signature, form_version, recordings, story_share }, change) {
     if (!supabase || !state.user) throw new Error("Please log in first.");
     const row = { user_id: state.user.id, approved: false, signed_by, signer_name, relationship, signature, form_version, signed_at: new Date().toISOString(), given_on: Cove.localDate() };
-    const { error } = await withTimeout(supabase.from("speaking_consent").insert(row), 12000);
+    if (recordings !== undefined) Object.assign(row, { recordings: !!recordings, story_share: story_share || "none" });
+    if (change && recordings === false) await deleteMyRecordings();
+    const q = change ? supabase.from("speaking_consent").update(row).eq("user_id", state.user.id) : supabase.from("speaking_consent").insert(row);
+    const { error } = await withTimeout(q, 12000);
     if (error) throw error;
     return true;
   }
-  // Withdraw permission: delete the student's recordings (files + rows), then the form
-  async function withdrawConsent() {
-    if (!supabase || !state.user) throw new Error("Please log in first.");
+  async function deleteMyRecordings() {
     const folder = state.user.id;
     const list = await withTimeout(supabase.storage.from("speaking").list(folder, { limit: 1000 }), 12000);
     const files = (list.data || []).map((f) => folder + "/" + f.name);
     if (files.length) { const r = await withTimeout(supabase.storage.from("speaking").remove(files), 20000); if (r.error) throw r.error; }
     const d1 = await withTimeout(supabase.from("speaking_submissions").delete().eq("user_id", state.user.id), 12000);
     if (d1.error) throw d1.error;
+  }
+  // 14 or older? From the profile's birth month + year (counted from the last day of that month). null = not known.
+  function is14Plus(p) {
+    p = p || state.profile;
+    if (!p || !p.birth_year || !p.birth_month) return null;
+    const turns14 = new Date(p.birth_year + 14, p.birth_month, 0);   // last day of the birth month, 14 years on
+    const t = new Date(); t.setHours(0, 0, 0, 0);
+    return turns14 <= t;
+  }
+  // Withdraw permission: delete the student's recordings (files + rows), then the form
+  async function withdrawConsent() {
+    if (!supabase || !state.user) throw new Error("Please log in first.");
+    await deleteMyRecordings();
     const d2 = await withTimeout(supabase.from("speaking_consent").delete().eq("user_id", state.user.id), 12000);
     if (d2.error) throw d2.error;
     return true;
@@ -603,6 +625,7 @@
     hasSpeakingConsent,
     getSpeakingConsent,
     submitConsent,
+    is14Plus,
     withdrawConsent,
     saveSpeaking,
     getMySpeaking,
@@ -627,7 +650,7 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html)$/.test(p);
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;
@@ -643,6 +666,12 @@
       if (state.user && state.isTeacher && /\/passport\.html$/.test(global.location.pathname)) { global.location.replace(ROOT + "stamps.html"); return; }
       if (state.user && state.mustSetPassword && !/\/profile\.html$/.test(global.location.pathname)) {
         global.location.replace(ROOT + "profile.html");
+        return;
+      }
+      // Birthday (month + year) is required for students (update 14): ask for it once the column exists
+      const p = state.profile;
+      if (state.user && p && !state.isTeacher && "birth_year" in p && !p.birth_year && !/\/(profile|privacy|consent)\.html$/.test(global.location.pathname)) {
+        global.location.replace(ROOT + "profile.html?birthday=1");
       }
     });
   }

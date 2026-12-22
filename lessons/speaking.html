@@ -109,7 +109,7 @@
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js"></script>
+<script src="../shared/cove-auth.js?v=20261222a"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -412,6 +412,7 @@ async function renderSend() {
   let c = null;
   try { c = await A.getSpeakingConsent(); } catch (e) { c = null; }
   if (!c) { box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form from a parent or guardian (or from you, if you're 14+). Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">👪 Get a parent</a></div>`; return; }
+  if (c.recordings === false) { box.innerHTML = `📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. A parent or guardian can change this on the <a href="${consentURL()}">permission form</a>. Your practice still counts for your stamp!`; return; }
   if (!c.approved) { box.innerHTML = '⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. Your practice still counts for your stamp!'; return; }
   if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
   box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to Dr. Sapna for feedback?</b> Only you and Dr. Sapna can listen to it.<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;

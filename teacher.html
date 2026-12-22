@@ -111,7 +111,7 @@
 <script src="shared/cove-cards.js?v=20261218b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261218b"></script>
+<script src="shared/cove-auth.js?v=20261222a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -161,7 +161,7 @@ async function loadAll() {
   const q = (p) => p.then((r) => r, (e) => ({ error: e }));
   const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns] = await Promise.all([
     q(db().rpc("teacher_students")),
-    q(db().from("profiles").select("id, first_name, surname_initial, nickname, level, member_since, last_active_at")),
+    q(db().from("profiles").select("*")),
     q(db().from("writing_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
     q(db().from("speaking_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
     q(db().from("speaking_consent").select("*")),
@@ -218,7 +218,7 @@ const TABS = [
   ["stories", "✍️ Story Swap"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
 ];
 function render() {
-  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length };
+  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length };
   $("app").innerHTML = `<nav class="tabs">${TABS.map(([k, label]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${counts[k] ? `<span class="count">${counts[k]}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
   $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => {
     if (b.dataset.tab === "stamps") { location.href = "stamps.html"; return; }
@@ -228,6 +228,13 @@ function render() {
 }
 
 /* ---------- Students ---------- */
+// Age from the birthday (month + year, update 14). 14+ may give permissions themselves.
+function ageHTML(p) {
+  if (!p || !p.birth_year || !p.birth_month) return '<span class="tag none">not given</span>';
+  const t = new Date(); let a = t.getFullYear() - p.birth_year - (t.getMonth() + 1 < p.birth_month ? 1 : 0);
+  return `${a}${a >= 14 ? ' <span class="tag ok" title="Can give permissions themselves">14+</span>' : ""}`;
+}
+const SHARE_TXT = { none: "keep private", students: "🔒 logged-in students", public: "🌍 public + promotion" };
 function renderStudents() {
   const consentOf = (id) => D.consent.find((c) => c.user_id === id);
   const shown = D.students.filter((s) => showLevel(s.profile && s.profile.level));
@@ -240,6 +247,7 @@ function renderStudents() {
     return `<tr>
       <td>${whoHTML(s.id)}</td>
       <td>${p ? `<select data-level="${s.id}" aria-label="Level">${LEVELS.map((l) => `<option${l === p.level ? " selected" : ""}>${l}</option>`).join("")}</select>` : '<span class="tag none">—</span>'}</td>
+      <td>${ageHTML(p)}</td>
       <td>${ago(p && p.last_active_at || s.last_sign_in_at)}</td>
       <td>${stamps.length}</td>
       <td>${w.length}${wTodo ? ` <span class="tag wait">${wTodo} new</span>` : ""}</td>
@@ -247,12 +255,12 @@ function renderStudents() {
       <td>${c ? (c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">to check</span>') : '<span class="tag none">no form</span>'}</td>
       <td><button class="btn ghost small" type="button" data-open="${s.id}">More</button></td>
     </tr>
-    <tr id="more-${s.id}" hidden><td colspan="8">${moreHTML(s)}</td></tr>`;
+    <tr id="more-${s.id}" hidden><td colspan="9">${moreHTML(s)}</td></tr>`;
   }).join("");
   $("panel").innerHTML = `<h2>Students</h2>
     <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).</p>
     <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
-    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Last active</th><th>Stamps</th><th>Writing</th><th>Talks</th><th>Recording permission</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
+    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps</th><th>Writing</th><th>Talks</th><th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
   bindLevelChips(renderStudents);
   $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less"; });
   $("panel").querySelectorAll("[data-level]").forEach((sel) => sel.onchange = async () => {
@@ -585,6 +593,11 @@ function renderStories() {
   const STATUS = { waiting: '<span class="tag wait">waiting for a partner</span>', active: '<span class="tag">writing</span>', solo: '<span class="tag">finishing alone</span>', finished: '<span class="tag ok">finished</span>' };
   const shown = D.swaps.filter((w) => showLevel(w.level));
   const reported = D.turns.filter((t) => t.reported && t.hidden && shown.some((w) => w.id === t.swap_id));
+  const WALL = { students: "🔒 logged-in students", public: "🌍 public" };
+  const wallLine = (w) => !("wall" in w) || (!w.wall && !w.a_share && !w.b_share) ? "" : `<div style="margin:10px 0 0;padding:10px 12px;border-radius:12px;background:${w.wall_status === "pending" ? "#FFF6E0" : "#F2FAFD"}">
+      📚 <b>Story Wall:</b> ${w.wall ? `both writers said yes (${WALL[w.wall]}) · ${{ pending: "<b>waiting for you</b>", approved: "✓ on the wall", rejected: "not shown" }[w.wall_status] || ""}` : `choices so far: ${esc(w.a_share || "–")} / ${esc(w.b_share || "–")}`}
+      ${w.wall ? `<span style="display:inline-flex;gap:6px;margin-left:6px">${w.wall_status !== "approved" ? `<button class="btn small" type="button" data-wall="${w.id}" data-v="1">✓ Show on the wall</button>` : ""}${w.wall_status !== "rejected" ? `<button class="btn ghost small" type="button" data-wall="${w.id}" data-v="0">${w.wall_status === "approved" ? "Take it off the wall" : "Don't show it"}</button>` : ""}</span>` : ""}</div>`;
+  const wallWaiting = shown.filter((w) => w.wall && w.wall_status === "pending" && !reported.some((t) => t.swap_id === w.id));
   const card = (w) => {
     const turns = D.turns.filter((t) => t.swap_id === w.id);
     const flagged = turns.some((t) => t.reported && t.hidden);
@@ -596,12 +609,22 @@ function renderStories() {
           <small class="muted"><b>Turn ${t.turn_no}</b> · ${esc(nameOf(student(t.author_id)))}${t.reported ? " · 🚩 reported by the partner" : ""}${t.hidden ? " · hidden from the partner" : ""}</small>
           <div style="line-height:1.55">${esc(t.text)}</div>
           <button class="btn ghost small" type="button" data-hide="${t.id}" data-v="${t.hidden ? 0 : 1}" style="margin-top:6px">${t.hidden ? "👁 Show it again" : "🙈 Hide it"}</button></div>`).join("") : '<p class="muted">No turns yet.</p>'}
+      ${wallLine(w)}
     </div>`;
   };
   $("panel").innerHTML = `<h2>✍️ Story Swap</h2>
-    <p class="muted">Students who have the same city card write a story together: 3 sentences each, 6 turns. Partners only see each other's nickname and avatar. A reported turn is hidden at once: read it, then show it again or keep it hidden.</p>
+    <p class="muted">Students who have the same city card write a story together: 3 to 5 sentences each (more at higher levels), 6 turns. Partners only see each other's nickname and avatar. A reported turn is hidden at once: read it, then show it again or keep it hidden.</p>
     ${reported.length ? `<h3>🚩 Reported (${reported.length})</h3>${shown.filter((w) => reported.some((t) => t.swap_id === w.id)).map(card).join("")}` : ""}
-    <h3>All stories (${shown.length})</h3>${shown.length ? shown.filter((w) => !reported.some((t) => t.swap_id === w.id)).map(card).join("") : '<div class="empty">No stories yet.</div>'}`;
+    ${wallWaiting.length ? `<h3>📚 Waiting for your OK for the Story Wall (${wallWaiting.length})</h3><p class="muted">Both writers chose to share these. Read them, then show them on the <a href="stories.html" target="_blank">Story Wall</a> or not.</p>${wallWaiting.map(card).join("")}` : ""}
+    <h3>All stories (${shown.length})</h3>${shown.length ? shown.filter((w) => !reported.some((t) => t.swap_id === w.id) && !wallWaiting.includes(w)).map(card).join("") : '<div class="empty">No stories yet.</div>'}`;
+  $("panel").querySelectorAll("[data-wall]").forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    const ok = b.dataset.v === "1";
+    const { error } = await db().rpc("story_wall_review", { p_id: Number(b.dataset.wall), p_ok: ok });
+    if (error) { b.disabled = false; alert("Couldn't save: " + error.message); return; }
+    D.swaps.find((x) => x.id === Number(b.dataset.wall)).wall_status = ok ? "approved" : "rejected";
+    render();
+  });
   $("panel").querySelectorAll("[data-hide]").forEach((b) => b.onclick = async () => {
     b.disabled = true;
     const v = b.dataset.v === "1";
@@ -616,12 +639,13 @@ function renderConsent() {
   const waiting = D.consent.filter((c) => !c.approved), ok = D.consent.filter((c) => c.approved);
   const noForm = D.students.filter((s) => s.profile && !D.consent.some((c) => c.user_id === s.id));
   const formHTML = (c) => `<div class="card" style="padding:14px 16px">
-      <div class="row" style="margin:0;justify-content:space-between">${whoHTML(c.user_id)}${c.approved ? '<span class="tag ok">✓ approved: can send recordings</span>' : '<span class="tag wait">waiting for you</span>'}</div>
-      <p style="margin:10px 0 0;line-height:1.6">${c.signed_at ? `Signed by <b>${esc(c.signer_name || "")}</b> (${c.signed_by === "student14" ? "the student, aged 14+" : esc(c.relationship || "parent/guardian")}) on ${when(c.signed_at)} · typed signature: “${esc(c.signature || "")}” · form ${esc(c.form_version || "")}` : `Added by hand on ${day(c.given_on)} (paper or email form)`}${c.note ? `<br><span class="muted">Note: ${esc(c.note)}</span>` : ""}</p>
+      <div class="row" style="margin:0;justify-content:space-between">${whoHTML(c.user_id)}${c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">waiting for you</span>'}</div>
+      <p style="margin:10px 0 0;line-height:1.6">🎤 Recordings: <b>${c.recordings === false ? "no" : "yes"}</b>${"story_share" in c ? ` · ✍️ Story Wall: <b>${SHARE_TXT[c.story_share] || "keep private"}</b>` : ""} · age ${ageHTML((student(c.user_id) || {}).profile)}</p>
+      <p style="margin:6px 0 0;line-height:1.6">${c.signed_at ? `Signed by <b>${esc(c.signer_name || "")}</b> (${c.signed_by === "student14" ? "the student, aged 14+" : esc(c.relationship || "parent/guardian")}) on ${when(c.signed_at)} · typed signature: “${esc(c.signature || "")}” · form ${esc(c.form_version || "")}` : `Added by hand on ${day(c.given_on)} (paper or email form)`}${c.note ? `<br><span class="muted">Note: ${esc(c.note)}</span>` : ""}</p>
       <div class="row">${c.approved ? `<button class="btn ghost small" type="button" data-approve="${c.user_id}" data-v="0">Switch off</button>` : `<button class="btn small" type="button" data-approve="${c.user_id}" data-v="1">✓ Approve</button>`}
         <button class="btn ghost small" type="button" data-remove="${c.user_id}">Remove form</button></div></div>`;
-  $("panel").innerHTML = `<h2>👪 Permission forms (speaking recordings)</h2>
-    <p class="muted">Families fill in the form on the site. Check it (for example with a quick message to the family), then approve it. Only then can the student send recordings to you.</p>
+  $("panel").innerHTML = `<h2>👪 Permission forms</h2>
+    <p class="muted">Families fill in the form on the site: Part 1 voice recordings, Part 2 Story Swap stories on the Story Wall. Check it (for example with a quick message to the family), then approve it. Only then does it count. If a family changes their answers, the form comes back here to check again. Students aged 14+ can sign it themselves, and can share their own stories without a form.</p>
     <h3>Waiting for you (${waiting.length})</h3>${waiting.length ? waiting.map(formHTML).join("") : '<div class="empty">No forms waiting.</div>'}
     <h3>Approved (${ok.length})</h3>${ok.length ? ok.map(formHTML).join("") : '<div class="empty">None yet.</div>'}
     <h3>Got a paper or emailed form?</h3>

@@ -5,7 +5,7 @@
  * a random partner with the same card, or a classmate (5-letter code). Partners only see each other's NICKNAME and
  * AVATAR: no chat. First a card duel (8 questions from that city's GRAMMAR lesson, the same for both, played ONCE:
  * the database counts each question when it appears), then they take turns,
- * 3 sentences each, 6 turns. They don't need to be online together. A partner silent for 5 days can be replaced,
+ * 3 to 5 sentences each (one more allowed per level above A2: B1 6 … C2 9), 6 turns. They don't need to be online together. A partner silent for 5 days can be replaced,
  * or the student finishes alone. Partners can report a turn (hidden at once; the teacher checks it).
  *
  *   Cove.StorySwap.mount(element, owned)   owned = [{ place_id, level, rarity }] (the student's cards)
@@ -73,6 +73,8 @@
       .ss-write .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
       .ss-write .count{font-weight:800;color:var(--muted);font-size:14px}
       .ss-wait{margin-top:12px;padding:10px 14px;border-radius:14px;background:#F2FAFD;font-weight:700;color:var(--deep-sea)}
+      .ss-wall{margin-top:10px;padding:12px 14px;border-radius:14px;background:#EAF8FC;border:2px solid var(--cove-foam);font-weight:700;line-height:1.5}
+      .ss-wall a{color:var(--deep-sea);font-weight:900}
       .ss-done{margin-top:12px;padding:12px 14px;border-radius:14px;background:#FFF6E0;border:2px solid #F4D58D;font-weight:800}
       .ss-classcode{font-size:20px;font-weight:900;letter-spacing:.2em;color:var(--deep-sea);background:#fff;padding:2px 10px;border-radius:10px;border:2px dashed var(--cove-blue)}
       .ss-q{font-size:20px;font-weight:800;line-height:1.4;margin:6px 0 12px}
@@ -99,6 +101,9 @@
     if (n === 0) return s.me === "a" ? "me" : "partner";
     return last.mine ? (s.partner ? "partner" : "nobody") : "me";
   };
+  // Sentences per turn: at least 3; at most 5 at A2, one more for each level above (B1 6, B2 7, C1 8, C2 9)
+  const MIN_S = 3, maxS = (level) => 5 + Math.max(0, ["A2", "B1", "B2", "C1", "C2"].indexOf(level));
+  const maxChars = (level) => 150 * maxS(level);
   const sentences = (t) => (t.trim().match(/[^.!?…]+[.!?…]+["”’)]*/g) || []).filter((x) => x.trim().length > 1).length;
   const avatar = (a) => `<span class="ss-av">${Cove.Auth && Cove.Auth.avatarHTML ? Cove.Auth.avatarHTML(a) : ""}</span>`;
   const award = (key, level, pts) => {
@@ -138,9 +143,9 @@
     const how = `<div class="ss-how"><h3>How Story Swap works</h3><ol>
         <li>Choose one of your cards. We find a <b>partner</b> who has the same card, or you write with a <b>classmate</b> (share your code).</li>
         <li>First, play the <b>card duel</b>: 8 grammar questions from that city. You and your partner get the same questions. You can only play it <b>once</b>, so take your time!</li>
-        <li>Then write a story together: <b>3 sentences each</b>, then swap. Six turns, and your story is finished!</li>
+        <li>Then write a story together: <b>3 to 5 sentences each</b> (a little more at higher levels), then swap. Six turns, and your story is finished!</li>
         <li>You don't need to be online at the same time. Come back to My work to see your partner's turn.</li>
-      </ol><p class="safe">🛟 Your partner only sees your <b>nickname</b> and <b>avatar</b>. No chat, no personal details. If something isn't kind, press <b>🚩 Report</b>.</p></div>`;
+      </ol><p style="margin:10px 0 0"><a class="btn" href="${(Cove.Auth && Cove.Auth.root) || ""}stories.html">📚 See students' Story Swap stories</a></p><p class="safe">🛟 Your partner only sees your <b>nickname</b> and <b>avatar</b>. No chat, no personal details. If something isn't kind, press <b>🚩 Report</b>.</p></div>`;
     if (missing) { host.innerHTML = how + `<div class="ss-wait">✍️ Story Swap opens after the next update. Check back soon!</div>`; return; }
     if (!owned.length) { host.innerHTML = how + `<div class="ss-wait">Finish a writing (your final copy) to get your first card. Then you can start a Story Swap with it!</div>`; return; }
     const busyKeys = new Set(swaps.filter((s) => turnState(s) !== "done").map((s) => s.place_id + "|" + s.level));
@@ -178,12 +183,12 @@
       </div></div>`).join("");
     let next = "";
     if (state === "done") {
-      next = `<div class="ss-done">🎉 Your story is finished! ${localStorage.getItem("cove-story-done-" + s.id) ? "" : "+40 points for writing together."}</div>`;
+      next = `<div class="ss-done">🎉 Your story is finished! ${localStorage.getItem("cove-story-done-" + s.id) ? "" : "+40 points for writing together."}</div>${wallHTML(s)}`;
     } else if (state === "me") {
-      if (!duelDone(s)) next = `<div class="ss-wait">✏️ It's your turn: play the duel first, then write your 3 sentences.</div>`;
-      else next = `<div class="ss-write"><b>${s.turns.length ? "Your turn: what happens next?" : "You start the story!"}</b> Write <b>3 sentences</b>.
-          <textarea data-ss-text="${s.id}" maxlength="600" placeholder="Write 3 sentences…" spellcheck="false" autocomplete="off"></textarea>
-          <div class="row"><span class="count" data-ss-count="${s.id}">0 of 3 sentences</span><button class="btn primary" type="button" data-ss-send="${s.id}">Send my turn</button></div>
+      if (!duelDone(s)) next = `<div class="ss-wait">✏️ It's your turn: play the duel first, then write your ${MIN_S} to ${maxS(s.level)} sentences.</div>`;
+      else next = `<div class="ss-write"><b>${s.turns.length ? "Your turn: what happens next?" : "You start the story!"}</b> Write <b>${MIN_S} to ${maxS(s.level)} sentences</b>. End each one with <b>.</b> <b>!</b> or <b>?</b>
+          <textarea data-ss-text="${s.id}" data-level="${esc(s.level)}" maxlength="${maxChars(s.level)}" placeholder="Write ${MIN_S} to ${maxS(s.level)} sentences…" spellcheck="false" autocomplete="off"></textarea>
+          <div class="row"><span class="count" data-ss-count="${s.id}">0 sentences</span><button class="btn primary" type="button" data-ss-send="${s.id}" disabled>Send my turn</button></div>
           <p class="ss-msg" data-ss-msg="${s.id}" aria-live="polite"></p></div>`;
     } else {
       const who = s.partner ? esc(s.partner.nickname) : "a partner";
@@ -192,6 +197,29 @@
     }
     return `<article class="ss-swap"><div class="ss-head"><h4>${flag(s.place_id)} ${esc(p.name)} · ${esc(s.level)}</h4>${partner}${tag}</div>
       <div class="ss-body">${!s.open && !s.partner && s.status === "waiting" ? `<div class="ss-wait">🏫 Give your classmate this code: <span class="ss-classcode">${esc(s.code)}</span> They type it in “Have a code from a classmate?” on their My work page (they need the same card).</div>` : ""}${duel}<div class="ss-starter">${esc(STARTERS[s.place_id] || "Once upon a time…")}</div>${turns}${next}</div></article>`;
+  }
+
+  /* ---------- Story Wall (update 14): both writers choose; Dr. Sapna checks; shown on stories.html ---------- */
+  const WALL = { students: "🔒 for logged-in students", public: "🌍 for everyone" };
+  function wallHTML(s) {
+    if (!("wall" in s)) return "";                                   // before update 14
+    const box = (t) => `<div class="ss-wall">${t}<p class="ss-msg" data-ss-wmsg="${s.id}" aria-live="polite"></p></div>`;
+    if (s.writer_left) return box("📚 This story can't go on the Story Wall, because one of the writers left it.");
+    if (s.has_hidden) return box("📚 This story can't go on the Story Wall, because part of it was hidden.");
+    const pn = s.partner ? esc(s.partner.nickname) : "your partner";
+    const partnerWrote = s.turns.some((t) => !t.mine);
+    let status = "";
+    if (s.wall && s.wall_status === "approved") status = `🌊 <b>Your story is on the Story Wall</b> (${WALL[s.wall]})! <a href="${(Cove.Auth && Cove.Auth.root) || ""}stories.html">See it</a>`;
+    else if (s.wall && s.wall_status === "pending") status = `⏳ <b>You both said yes!</b> Dr. Sapna will read your story, then put it on the Story Wall (${WALL[s.wall]}).`;
+    else if (s.wall && s.wall_status === "rejected") status = `📚 Dr. Sapna decided not to put this story on the wall. Keep writing: the next one could be there!`;
+    else if (partnerWrote && s.my_share && s.my_share !== "none" && !s.partner_share) status = `✅ You said yes. Now we're waiting for ${pn} to decide.`;
+    else if (partnerWrote && s.my_share && s.my_share !== "none" && s.partner_share === "none") status = `🙂 ${pn} would like to keep this story private, and that's OK.`;
+    else if (partnerWrote && !s.my_share && s.partner_share && s.partner_share !== "none") status = `🌟 <b>${pn} would like to put your story on the Story Wall!</b> What do you think?`;
+    else status = `🌊 <b>Put your story on the Story Wall?</b> Other students can read it and get ideas. ${partnerWrote ? `You and ${pn} both have to say yes.` : ""} Only your nicknames and avatars are shown.`;
+    if (s.my_allowed === "none") return box(`${status}<br><span style="font-weight:700">To share stories, a parent or guardian first needs to say yes on the <a href="${(Cove.Auth && Cove.Auth.root) || ""}consent.html?back=my-writing.html">permission form</a> (Part 2).</span>`);
+    const opt = (k, label) => `<button class="btn ${s.my_share === k ? "primary" : "ghost"}" type="button" data-ss-share="${s.id}|${k}" aria-pressed="${s.my_share === k}">${label}</button>`;
+    return box(`${status}<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">${opt("students", "🔒 Yes, for logged-in students")}${s.my_allowed === "public" ? opt("public", "🌍 Yes, for everyone") : ""}${opt("none", "No, keep it private")}</div>
+      ${s.my_allowed === "public" ? `<small style="display:block;margin-top:6px;color:var(--muted);font-weight:700">“For everyone” means anyone can read it, and The Teaching Cove may show it to promote the games. Always nickname only.</small>` : ""}`);
   }
 
   function bind() {
@@ -216,6 +244,12 @@
       if (!confirm("Report this turn? It will be hidden, and your teacher will check it.")) return;
       act(() => Cove.Auth.story("story_swap_report", { p_turn: Number(b.dataset.ssReport) }));
     });
+    host.querySelectorAll("[data-ss-share]").forEach((b) => b.onclick = async () => {
+      const [id, choice] = b.dataset.ssShare.split("|"), m = host.querySelector(`[data-ss-wmsg="${id}"]`);
+      b.disabled = true;
+      try { await Cove.Auth.story("story_swap_share", { p_id: Number(id), p_choice: choice }); if (Cove.sound) Cove.sound.play("good"); await load(); render(); }
+      catch (e) { b.disabled = false; if (m) m.textContent = nice(e.message); }
+    });
     host.querySelectorAll("[data-ss-unstick]").forEach((b) => b.onclick = () => {
       const [id, action] = b.dataset.ssUnstick.split("|");
       act(() => Cove.Auth.story("story_swap_unstick", { p_id: Number(id), p_action: action }));
@@ -223,15 +257,23 @@
     host.querySelectorAll("[data-ss-text]").forEach((area) => {
       const id = area.dataset.ssText, key = "cove-story-draft-" + id;
       area.value = localStorage.getItem(key) || "";
-      const count = () => { const n = sentences(area.value); host.querySelector(`[data-ss-count="${id}"]`).textContent = `${n} of 3 sentences`; localStorage.setItem(key, area.value); };
+      const lv = area.dataset.level, send = host.querySelector(`[data-ss-send="${id}"]`), countEl = host.querySelector(`[data-ss-count="${id}"]`);
+      const count = () => {
+        const n = sentences(area.value), max = maxS(lv);
+        countEl.textContent = n < MIN_S ? `${n} sentence${n === 1 ? "" : "s"}: write at least ${MIN_S}` : n > max ? `${n} sentences: that's too many (${max} at most)` : `${n} sentences ✓`;
+        countEl.style.color = n >= MIN_S && n <= max ? "#1b6b43" : n > max ? "#B4651F" : "";
+        send.disabled = n < MIN_S || n > max;
+        localStorage.setItem(key, area.value);
+      };
       area.addEventListener("input", count); count();
       area.addEventListener("paste", (e) => { e.preventDefault(); host.querySelector(`[data-ss-msg="${id}"]`).textContent = "Please type your own sentences (no pasting)."; });
     });
     host.querySelectorAll("[data-ss-send]").forEach((b) => b.onclick = async () => {
       const id = b.dataset.ssSend, area = host.querySelector(`[data-ss-text="${id}"]`), m = host.querySelector(`[data-ss-msg="${id}"]`);
       const text = area.value.trim(), n = sentences(text);
-      if (n < 2 || n > 4) { m.textContent = n < 2 ? "Write 3 sentences (end each one with . ! or ?)." : "That's more than 3 sentences: leave some for your partner!"; return; }
-      const check = global.checkText ? global.checkText(text, 600) : { ok: true };
+      const max = maxS(area.dataset.level);
+      if (n < MIN_S || n > max) { m.textContent = n < MIN_S ? `Write at least ${MIN_S} sentences (end each one with . ! or ?).` : `That's more than ${max} sentences: leave some of the story for your partner!`; return; }
+      const check = global.checkText ? global.checkText(text, maxChars(area.dataset.level)) : { ok: true };
       if (!check.ok) { m.textContent = check.reason; return; }
       b.disabled = true; m.style.color = "var(--muted)"; m.textContent = "Sending…";
       try {
