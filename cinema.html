@@ -158,7 +158,7 @@
     </section>
   </div>
 
-  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Official trailers from the film companies' YouTube channels. Each film's UK age rating (BBFC) is shown on the ticket. Nothing loads from YouTube until you press play.</p>
+  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Official trailers and clips from the film companies' YouTube channels or licensed trailer channels. Each film's UK age rating (BBFC) is shown on the ticket. Nothing loads from YouTube until you press play.</p>
 </main>
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
@@ -244,11 +244,11 @@ function useTicket(el) {
   setTimeout(() => {
     document.body.classList.add('lights');
     $('stage').classList.remove('open');   // curtains close, then open on the film
-    $('screen').innerHTML = `<button type="button" class="play-big" id="playBig" aria-label="Play the trailer for ${esc(f.title)}">
+    $('screen').innerHTML = `<button type="button" class="play-big" id="playBig" aria-label="Play the ${f.kind === 'clip' ? 'film clip' : 'trailer'} for ${esc(f.title)}">
         <span class="disc"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
-        <span class="now">Now showing: ${esc(f.title)}</span></button>`;
+        <span class="now">Now showing: ${esc(f.title)}${f.kind === 'clip' ? ' (film clip)' : ''}</span></button>`;
     $('filmInfo').hidden = false;
-    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · film rated ${esc(f.rating)} (UK) · official trailer from ${esc(f.channel)} on YouTube</small>`;
+    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · film rated ${esc(f.rating)} (UK) · ${f.kind === 'clip' ? 'official film clip' : 'trailer'} from ${esc(f.channel)} on YouTube</small>`;
     $('lightsUp').hidden = false; $('goQuiz').hidden = true;
     document.querySelector('.room').scrollIntoView({ behavior: 'smooth', block: 'start' });
     setTimeout(() => $('stage').classList.add('open'), 1500);
