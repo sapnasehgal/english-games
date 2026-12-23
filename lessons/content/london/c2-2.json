@@ -46,5 +46,8 @@
    { "type": "tfng", "q": "The Hatton Garden gang spent the money from the burglary on houses abroad.", "answer": "ng", "explain": "The text says much of the jewellery has never been found, but nothing about how the money was spent." },
    { "type": "mcq", "q": "According to the writer, when does our sympathy for thieves fade?", "options": ["when we remember the real victims", "when the thieves are caught", "when the stolen goods are very valuable"], "explain": "\"Only when we remember the keeper lying injured on the floor, or the jewellers who lost a lifetime's work, does the charm begin to fade.\"" }
   ]
- }
+ },
+ "clips": [
+  { "title": "King of Thieves (2018): official trailer", "youtube": "AkQHNgeg--Q", "channel": "StudioCanal UK", "rating": "the trailer is rated PG by the BBFC; the film itself is rated 15", "task": "This is the real trailer for a film about the Hatton Garden heist. Which tricks does it use to make you want to see the film? Then listen to Kit's own trailer: does she use the same tricks?" }
+ ]
 }

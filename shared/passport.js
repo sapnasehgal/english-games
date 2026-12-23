@@ -339,6 +339,46 @@
     box.hidden = false;
   };
 
+  /* ---------- Trailer clips (Dec 23, Dr. Sapna) ----------
+     Lesson JSON may have "clips": [{ title, youtube (video id), channel, rating, task }].
+     Only OFFICIAL trailers (the studio's own channel), checked: embeddable + age rating.
+     Nothing loads from YouTube until the student presses play (privacy-enhanced youtube-nocookie). */
+  Cove.showClips = function (clips) {
+    const lesson = document.querySelector(".lesson");
+    if (!lesson) return;
+    lesson.querySelectorAll(".clip-card").forEach((c) => c.remove());
+    if (!Array.isArray(clips) || !clips.length) return;
+    const esc = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const after = lesson.querySelector(".intro") || lesson.firstElementChild;
+    clips.slice().reverse().forEach((c) => {
+      if (!/^[\w-]{11}$/.test(c.youtube || "")) return;
+      const box = document.createElement("section");
+      box.className = "card clip-card";
+      box.innerHTML = `<p class="part-label" style="margin:0 0 4px">🎬 Watch the trailer</p>
+        <h2 style="margin:0 0 6px;font-size:20px">${esc(c.title)}</h2>
+        ${c.task ? `<p style="margin:0 0 12px">${esc(c.task)}</p>` : ""}
+        <div class="clip-frame" style="position:relative;aspect-ratio:16/9;max-width:720px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#075384,#1BBBE2)">
+          <button type="button" class="clip-play" aria-label="Play the trailer: ${esc(c.title)}" style="position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">
+            <span style="width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25)"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
+            <span style="font-weight:900;font-size:17px">Play the trailer</span>
+          </button>
+        </div>
+        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Official trailer from ${esc(c.channel)} on YouTube${c.rating ? ` · ${esc(c.rating)}` : ""}. The video only loads when you press play. <a href="https://www.youtube.com/watch?v=${c.youtube}" target="_blank" rel="noopener" style="color:var(--deep-sea)">Open on YouTube</a></p>`;
+      box.querySelector(".clip-play").addEventListener("click", () => {
+        const f = document.createElement("iframe");
+        f.src = `https://www.youtube-nocookie.com/embed/${c.youtube}?autoplay=1&rel=0&modestbranding=1`;
+        f.title = c.title || "Trailer";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        f.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0";
+        const frame = box.querySelector(".clip-frame");
+        frame.innerHTML = ""; frame.appendChild(f);
+      });
+      after.insertAdjacentElement("afterend", box);
+    });
+  };
+
   /* ---------- Flags (drawn, not emoji: Windows shows emoji flags as letters) ---------- */
   const FLAGS = {
     london: `<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.4"/>`,

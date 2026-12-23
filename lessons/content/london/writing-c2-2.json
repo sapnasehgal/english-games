@@ -33,5 +33,8 @@
   "I used at least two examples of fronting or inversion, correctly.",
   "My recommendation is clear, and my final sentence is memorable."
  ],
- "improve": "Rewrite one ordinary sentence with an inversion for emphasis (for example: *I have rarely laughed so much at a crime film.* → *Rarely have I laughed so much at a crime film.*)."
+ "improve": "Rewrite one ordinary sentence with an inversion for emphasis (for example: *I have rarely laughed so much at a crime film.* → *Rarely have I laughed so much at a crime film.*).",
+ "clips": [
+  { "title": "King of Thieves (2018): official trailer", "youtube": "AkQHNgeg--Q", "channel": "StudioCanal UK", "rating": "the trailer is rated PG by the BBFC; the film itself is rated 15", "task": "Need ideas for your review? Watch a real heist trailer. What does it promise, and how does it make the thieves likeable?" }
+ ]
 }
