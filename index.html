@@ -141,8 +141,22 @@
     .about-card b { color: var(--deep-sea); }
     .about-card a { color: var(--deep-sea); font-weight: 900; }
     .about-card .small { color: var(--muted); font-size: 13px; }
-    .passport-info { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; }
-    .mini-stamp svg { width: 84px; height: auto; transform: rotate(-9deg); }
+    .about-card { position: relative; }
+    .about-card .lead { margin-bottom: 6px; }
+    .quick-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 6px !important; font-size: 14px !important; }
+    .fold { border-top: 1px dashed #CFE6EF; }
+    .fold summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 7px 2px; font-weight: 900; font-size: 15px; color: var(--deep-sea); border-radius: 8px; }
+    .fold summary::-webkit-details-marker { display: none; }
+    .fold summary::after { content: "+"; flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+      background: #EAF8FC; color: var(--deep-sea); font-weight: 900; transition: transform .2s; }
+    .fold[open] summary::after { content: "–"; }
+    .fold summary:hover, .fold summary:focus-visible { background: #F3FBFE; outline: none; }
+    .fold[open] { padding-bottom: 6px; }
+    .fold > p { margin: 2px 2px 8px !important; }
+    .passport-info .mini-stamp { position: absolute; top: 10px; right: 14px; }
+    .passport-info h2, .passport-info .lead { padding-right: 56px; }
+    .mini-stamp svg { width: 52px; height: auto; transform: rotate(-9deg); }
 
     .map-scroll {
       overflow-x: auto;
@@ -250,6 +264,7 @@
     }
 
     .swipe-hint { display: none; margin: 10px 0 0; text-align: center; color: var(--muted); font-size: 13px; font-weight: 800; }
+    .map-note { margin: 8px 0 0; text-align: center; color: var(--muted); font-size: 13px; }
 
     /* ---------- Where is everyone? ---------- */
     .news { margin-top: 28px; }
@@ -325,7 +340,9 @@
 
     @media (max-width: 1020px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trips { grid-template-columns: repeat(3, minmax(0, 1fr)); } .leaderboard-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 820px) { .about { grid-template-columns: 1fr; } }
-    @media (max-width: 600px) { .passport-info { grid-template-columns: 64px 1fr; } .mini-stamp svg { width: 64px; } }
+    @media (max-width: 600px) { .mini-stamp svg { width: 44px; } }
+    /* Phones: the map comes straight after the title, the info boxes after it */
+    @media (max-width: 600px) { .world-inner { display: flex; flex-direction: column; } .world-inner > .about { order: 1; margin-top: 14px; } .world-inner > .explore, .world-inner > .leaderboard-section, .world-inner > .news { order: 2; } }
     @media (max-width: 600px) { .trips { grid-template-columns: repeat(2, minmax(0, 1fr)); } .leaderboard-board { grid-template-columns: 1fr; } .passport-button, .login-button { padding: 0 11px; font-size: 14px; } .top-actions { gap: 6px; } }
     @media (max-width: 820px) {
       :root { --header-height: 118px; }
@@ -403,23 +420,43 @@
       <section class="about" aria-label="About The Teaching Cove">
         <div class="about-card">
           <h2>Welcome to The Teaching Cove</h2>
-          <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, <b>Finn</b> the crab, <b>Stella</b> the starfish, who dreams of Broadway, and <b>Cody</b> the cuttlefish, a master of disguise.</p>
-          <p>They love to travel, so they often go on trips around the world. Join their adventures to learn and improve your English! Look at the map to see where everyone is today.</p>
-          <p class="game-note">🎮 <b>Tap a Cove friend on the map to play their game!</b> Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>.</p>
-          <p class="meet-links"><a class="btn primary meet-link" href="characters.html">Meet the Cove friends →</a> <a class="btn meet-link" href="players.html">🌍 Meet Other Players →</a> <a class="btn meet-link" href="stories.html">📚 See Students' Stories &amp; Writing! →</a></p>
-          <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, around the Cove.</p>
-          <p class="free-note"><span class="free-tag">Free! Try me!</span> Places with this label can be played without logging in. To play all the other games and lessons, you need a login from Dr. Sapna.</p>
-          <p class="small">Our map is a simple drawing of the world, so it isn't 100% accurate. Some places are moved a little so everyone fits.</p>
+          <p class="lead">Join the Cove friends on their trips around the world and practise your English. 🎮 <b>Tap a friend on the map to play their game!</b></p>
+          <p class="quick-links"><a href="characters.html">Meet the Cove friends →</a> <a href="players.html">🌍 Meet Other Players →</a> <a href="stories.html">📚 Students' Stories &amp; Writing →</a></p>
+          <details class="fold" name="about">
+            <summary>🐢 Who are the Cove friends?</summary>
+            <p>The Cove is an island we invented, and it's home to a group of friends: <b>Tess</b> the turtle, <b>Henry</b> the hermit crab, <b>Captain Sadie</b> the seagull pilot, <b>Inspector Otto</b> the otter detective, <b>Samantha</b> the seal, who is a pop star, <b>Finn</b> the crab, <b>Stella</b> the starfish, who dreams of Broadway, and <b>Cody</b> the cuttlefish, a master of disguise.</p>
+            <p>They love to travel, so they often go on trips around the world. Look at the map to see where everyone is today.</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🎮 Games and points</summary>
+            <p>Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>. You can play alone, with a friend on the same device, or online.</p>
+            <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, around the Cove.</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🔓 Free places and logins</summary>
+            <p class="free-note"><span class="free-tag">Free! Try me!</span> Places with this label can be played without logging in. To play all the other games and lessons, you need a login from Dr. Sapna.</p>
+          </details>
         </div>
         <div class="about-card passport-info">
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
-          <div>
-            <h2>How your passport works</h2>
-            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2, C1 or C2) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and 🎤 Speaking (your practice talk).</p>
+          <h2>How your passport works</h2>
+          <p class="lead">Choose a place below the map in <a href="#exploreTitle">Explore the world</a>, finish its activities and collect <b>stamps</b>, <b>cinema tickets</b> and <b>points</b>.</p>
+          <details class="fold" name="about">
+            <summary>🛂 How do I earn a stamp?</summary>
+            <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To earn a stamp for your level (A2, B1, B2, C1 or C2) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and 🎤 Speaking (your practice talk).</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🖼️ Country stamps and upgrades</summary>
             <p>Complete every level from A2 up to your profile level at a place to earn its <b>country stamp</b>. It's yours for good! Move up a level and earn it again to get an <b>upgraded</b> stamp.</p>
-            <p>🎟️ <b>Cove Cinema:</b> each place has its own films at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the official trailer of a film set or filmed there, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🎟️ Cove Cinema and the Trailer challenge</summary>
+            <p>Each place has its own films at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the official trailer of a film set or filmed there, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🔐 Do I need a login?</summary>
             <p><b>The passport is only for students with a login.</b> You can try the free lessons without one, but to collect and keep your stamps, you need a login from Dr. Sapna.</p>
-          </div>
+          </details>
         </div>
       </section>
 
@@ -505,10 +542,11 @@
         </div>
       </div>
       <p class="swipe-hint">Swipe the map to explore the world →</p>
+      <p class="map-note">Our map is a simple drawing of the world, so it isn't 100% accurate. Some places are moved a little so everyone fits.</p>
 
       <section class="explore" aria-labelledby="exploreTitle">
         <h2 id="exploreTitle">Explore the world</h2>
-        <p class="section-sub">Listen, read, practise grammar, write and speak about each place. Finish every activity at a place (80%+ in Listen &amp; read and Grammar, plus Writing and Speaking where they exist) to earn its passport stamp for your level. ✓ = done at your level.</p>
+        <p class="section-sub">Listen, read, practise grammar, write and speak about each place. Finish every activity at a place (80%+ in Listen &amp; read and Grammar, plus Writing and Speaking) to earn its passport stamp for your level. ✓ = done at your level.</p>
         <div class="trips" id="trips"></div>
 
         <aside class="suggest" aria-labelledby="suggestTitle">
