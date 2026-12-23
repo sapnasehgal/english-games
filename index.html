@@ -416,7 +416,8 @@
           <div>
             <h2>How your passport works</h2>
             <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To start, scroll down below the map to <a href="#exploreTitle">Explore the world</a> and choose a place. To earn a stamp for your level (A2, B1, B2, C1 or C2) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and 🎤 Speaking (your practice talk).</p>
-            <p>Complete every available level from A2 up to your profile level at a place to earn its country flag stamp. Your passport always shows the stamps that match your level.</p>
+            <p>Complete every level from A2 up to your profile level at a place to earn its <b>country stamp</b>. It's yours for good! Move up a level and earn it again to get an <b>upgraded</b> stamp.</p>
+            <p>🎟️ <b>Cove Cinema:</b> each place has its own films at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the official trailer of a film set or filmed there, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
             <p><b>The passport is only for students with a login.</b> You can try the free lessons without one, but to collect and keep your stamps, you need a login from Dr. Sapna.</p>
           </div>
         </div>
@@ -562,7 +563,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js?v=20261223d"></script>
-  <script src="shared/cove-auth.js?v=20261223b"></script>
+  <script src="shared/cove-auth.js?v=20261223c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -627,7 +628,7 @@
     }
     // Where to go after logging in (only pages of this site)
     let nextPage = null;
-    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile)\.html$/.test(value) ? value : null);
+    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile|cinema)\.html$/.test(value) ? value : null);
     function openLogin(next) {
       nextPage = safeNext(next);
       document.getElementById("loginMessage").textContent = nextPage ? "Please log in to play." : "";
@@ -648,7 +649,7 @@
       const link = event.target.closest("a[href]");
       if (!link || isLoggedIn()) return;
       const href = link.getAttribute("href");
-      if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html)/.test(href)) return;
+      if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html|cinema\.html)/.test(href)) return;
       if (Cove.isFreePage && Cove.isFreePage(href)) return; // London + New York are free
       event.preventDefault();
       event.stopImmediatePropagation();

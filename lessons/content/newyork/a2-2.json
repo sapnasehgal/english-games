@@ -1,0 +1,145 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 2,
+ "title": "The Library Lions",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Sam, a volunteer guide at the New York Public Library",
+  "script": "Hello, and welcome to the New York Public Library! I'm Sam, and I'm a volunteer here. I usually work on Saturdays, and I always start my tour outside, next to the lions. Visitors often ask me, 'Are they real?' No, they aren't! They're made of stone. Every day, hundreds of people take photos with them. Please don't climb on them, though! In December, the lions usually wear big green wreaths. Now, inside the library there are millions of books, and you never have to pay to come in. It's free for everyone. Ready? Let's go inside!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When does Sam usually work?",
+    "options": [
+     "on Saturdays",
+     "on Mondays",
+     "every evening"
+    ],
+    "explain": "\"I usually work on Saturdays.\""
+   },
+   {
+    "type": "tf",
+    "q": "The lions are real animals.",
+    "answer": "false",
+    "explain": "\"No, they aren't! They're made of stone.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the lions usually wear in December?",
+    "options": [
+     "big green wreaths",
+     "red hats",
+     "warm scarves"
+    ],
+    "explain": "\"In December, the lions usually wear big green wreaths.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How much does it cost to go into the library?",
+    "options": [
+     "nothing, it's free",
+     "five dollars",
+     "one dollar for kids"
+    ],
+    "explain": "\"You never have to pay to come in. It's free for everyone.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Patience, Fortitude and Pooh",
+  "paragraphs": [
+   "On Fifth Avenue in New York, two big stone lions sit in front of a beautiful old library. The library opened in 1911, and the lions have been there since then.",
+   "At first, people called the lions Leo Astor and Leo Lenox, after two men who helped to start the library. Then, in the 1930s, life in New York was very hard and many people had no work. The mayor, Fiorello La Guardia, gave the lions new names: Patience and Fortitude. He said New Yorkers needed these two things to get through the difficult years.",
+   "Inside, the library has a surprise for children. It looks after the real toys of Christopher Robin Milne, the English boy from the Winnie-the-Pooh books: Pooh, Eeyore, Piglet, Kanga and Tigger. Christopher Robin got the little bear for his first birthday in 1921. The toys came to the library in 1987, and visitors often go to see them."
+  ],
+  "glossary": [
+   {
+    "word": "stone",
+    "meaning": "the hard material that rocks are made of",
+    "es": "piedra",
+    "ca": "pedra"
+   },
+   {
+    "word": "mayor",
+    "meaning": "the person who leads a city",
+    "es": "alcalde",
+    "ca": "alcalde"
+   },
+   {
+    "word": "Patience",
+    "meaning": "being able to wait calmly",
+    "es": "paciencia",
+    "ca": "paciència"
+   },
+   {
+    "word": "Fortitude",
+    "meaning": "being brave and strong when things are difficult",
+    "es": "fortaleza",
+    "ca": "fortalesa"
+   },
+   {
+    "word": "looks after",
+    "meaning": "takes care of",
+    "es": "cuida",
+    "ca": "té cura de"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where are the lions?",
+    "options": [
+     "in front of a library on Fifth Avenue",
+     "in a zoo in Central Park",
+     "inside a museum"
+    ],
+    "explain": "\"On Fifth Avenue... two big stone lions sit in front of a beautiful old library.\""
+   },
+   {
+    "type": "tf",
+    "q": "The library opened in 1911.",
+    "answer": "true",
+    "explain": "\"The library opened in 1911.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What were the lions' first names?",
+    "options": [
+     "Leo Astor and Leo Lenox",
+     "Patience and Fortitude",
+     "Pooh and Tigger"
+    ],
+    "explain": "\"At first, people called the lions Leo Astor and Leo Lenox.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the mayor choose the names Patience and Fortitude?",
+    "options": [
+     "New Yorkers needed them in difficult years.",
+     "They were the names of his children.",
+     "Children chose them in a competition."
+    ],
+    "explain": "\"He said New Yorkers needed these two things to get through the difficult years.\""
+   },
+   {
+    "type": "tf",
+    "q": "Christopher Robin Milne was an American boy.",
+    "answer": "false",
+    "explain": "He was \"the English boy from the Winnie-the-Pooh books\"."
+   },
+   {
+    "type": "mcq",
+    "q": "When did Christopher Robin get his bear?",
+    "options": [
+     "for his first birthday, in 1921",
+     "for Christmas, in 1987",
+     "when he was ten"
+    ],
+    "explain": "\"Christopher Robin got the little bear for his first birthday in 1921.\""
+   }
+  ]
+ }
+}

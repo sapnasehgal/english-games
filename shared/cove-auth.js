@@ -185,6 +185,7 @@
     const items = [["👤", "My profile", "profile.html"]];
     if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
     else items.push(["📬", "My work", "my-writing.html"]);
+    items.push(["🎟️", "Cove Cinema", "cinema.html"]);
     items.push(["🌍", "Meet Other Players", "players.html"]);
     const here = location.pathname.replace(/^.*\//, "") || "index.html";
     const m = document.createElement("div");
