@@ -55,6 +55,9 @@
   .howcards .r.c{background:linear-gradient(90deg,#BDEBF7,#1BBBE2);color:#073a5c}
   .howcards .r.r2{background:linear-gradient(90deg,#FFF1B8,#F0C04A);color:#5a4300}
   .howcards .r.l{background:linear-gradient(90deg,#FF7AB6,#FFD166,#6EE7B7,#60A5FA,#C084FC);color:#2b1d3a}
+  .wallbox{margin-top:12px;padding:12px 14px;border-radius:14px;background:#EAF8FC;border:2px solid var(--cove-foam);font-weight:700;line-height:1.5}
+  .wallbox a{color:var(--deep-sea);font-weight:900}.wallbox .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .wallbox small{display:block;margin-top:6px;color:var(--muted)}.wallbox .msg{margin:6px 0 0;color:#B4651F}
 </style>
 </head>
 <body>
@@ -132,14 +135,14 @@ function pieceHTML(t, i) {
   else if (st === "final" && !POSTCARD_LEVELS.includes(first.level)) {
     const c = CARDS.find((x) => x.id === first.id);
     body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
-      (c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 Your reward: the ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn primary" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "");
+      (c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 Your reward: the ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn primary" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "") + wallBoxHTML(r);
   }
   else if (st === "final") {
     const card = newestCard(first.id);
     body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
       `<div class="postcard">${card ? Cove.Postcard.img(card.svg, "My postcard") : ""}<div><p>${card ? "💌 Your postcard from " + esc(placeName(r.place_id)) + "!" : "🎨 Your reward for finishing: a postcard to colour in!"}</p>
         <button class="btn ${card ? "ghost" : "primary"}" type="button" data-postcard="${first.id}" data-place="${esc(r.place_id)}" data-level="${esc(r.level)}">${card ? "🎨 Colour it some more" : "🎨 Colour your postcard"}</button></div></div>` +
-      ((c) => c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 And your ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "")(CARDS.find((x) => x.id === first.id));
+      ((c) => c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 And your ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "")(CARDS.find((x) => x.id === first.id)) + wallBoxHTML(r);
   }
   else {
     const final = st === "approved";
@@ -161,6 +164,29 @@ function pieceHTML(t, i) {
 }
 // Postcards: the newest of this device's copy and the account's copy
 let REMOTE = {};
+/* Story Wall for my own writing (update 15): share the final copy with Cove students or everyone; Dr. Sapna checks it */
+let SHARE_ALLOWED = null;   // 'none' | 'students' | 'public', or null before update 15
+function wallBoxHTML(r) {
+  if (SHARE_ALLOWED == null || !("share" in r)) return "";
+  const W = { students: "🔒 for logged-in students", public: "🌍 for everyone" }, sh = r.share && r.share !== "none" ? r.share : null;
+  let status;
+  if (sh && r.wall_status === "approved") status = `🌊 <b>Your writing is on the Story Wall</b> (${W[sh]})! <a href="stories.html?show=writing">See it</a>`;
+  else if (sh && r.wall_status === "pending") status = `⏳ <b>Thank you!</b> Dr. Sapna will read it, then put it on the Story Wall (${W[sh]}).`;
+  else if (sh && r.wall_status === "rejected") status = `📚 Dr. Sapna decided not to put this one on the wall. Your next piece could be there!`;
+  else status = `🌊 <b>Put your writing on the <a href="stories.html?show=writing">Story Wall</a>?</b> Other students can read it and get ideas. Only your nickname and avatar are shown.`;
+  if (SHARE_ALLOWED === "none") return `<div class="wallbox">${status}<br>To share your writing, a parent or guardian first needs to say yes on the <a href="consent.html?back=my-writing.html">permission form</a> (Part 2).</div>`;
+  const opt = (k, label) => `<button class="btn ${r.share === k ? "primary" : "ghost"}" type="button" data-wshare="${r.id}|${k}" aria-pressed="${r.share === k}">${label}</button>`;
+  return `<div class="wallbox">${status}<div class="row">${opt("students", "🔒 Yes, for logged-in students")}${SHARE_ALLOWED === "public" ? opt("public", "🌍 Yes, for everyone") : ""}${opt("none", "No, keep it private")}</div>
+    ${SHARE_ALLOWED === "public" ? `<small>“For everyone” means anyone can read it, and The Teaching Cove may show it to promote the games. Always nickname only.</small>` : ""}<p class="msg" data-wmsg="${r.id}"></p></div>`;
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-wshare]"); if (!b) return;
+  const [id, choice] = b.dataset.wshare.split("|"), m = document.querySelector(`[data-wmsg="${id}"]`);
+  b.disabled = true;
+  try { await Cove.Auth.story("writing_share", { p_id: Number(id), p_choice: choice }); Cove.sound.play("good"); render(); }
+  catch (err) { b.disabled = false; if (m) m.textContent = (err && err.message) || "Something went wrong. Please try again."; }
+});
+
 function newestCard(id) {
   const local = Cove.Postcard.savedLocal(id), remote = REMOTE[id];
   if (local && remote) return new Date(local.time) >= new Date(remote.time) ? local : remote;
@@ -255,6 +281,7 @@ async function render() {
   busy = true;
   try {
     const rows = await A.getMyWriting();
+    try { SHARE_ALLOWED = await A.story("my_share_allowed"); } catch (e) { SHARE_ALLOWED = null; /* update 15 not run yet */ }
     try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
     // Holographic cards for every final copy

@@ -215,10 +215,10 @@ function whoHTML(id) {
 /* ---------- Layout ---------- */
 const TABS = [
   ["students", "👩‍🎓 Students"], ["writing", "📝 Writing"], ["speaking", "🎤 Talks"],
-  ["stories", "✍️ Story Swap"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
+  ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
 ];
 function render() {
-  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length };
+  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
   $("app").innerHTML = `<nav class="tabs">${TABS.map(([k, label]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${counts[k] ? `<span class="count">${counts[k]}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
   $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => {
     if (b.dataset.tab === "stamps") { location.href = "stamps.html"; return; }
@@ -617,6 +617,26 @@ function renderStories() {
     ${reported.length ? `<h3>🚩 Reported (${reported.length})</h3>${shown.filter((w) => reported.some((t) => t.swap_id === w.id)).map(card).join("")}` : ""}
     ${wallWaiting.length ? `<h3>📚 Waiting for your OK for the Story Wall (${wallWaiting.length})</h3><p class="muted">Both writers chose to share these. Read them, then show them on the <a href="stories.html" target="_blank">Story Wall</a> or not.</p>${wallWaiting.map(card).join("")}` : ""}
     <h3>All stories (${shown.length})</h3>${shown.length ? shown.filter((w) => !reported.some((t) => t.swap_id === w.id) && !wallWaiting.includes(w)).map(card).join("") : '<div class="empty">No stories yet.</div>'}`;
+  // Students' own writing on the wall (update 15)
+  const pieceWall = D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && showLevel(w.level));
+  const wcard = (w) => `<div class="card" style="padding:14px 16px;${w.wall_status === "pending" ? "border:2px solid #F4D58D" : ""}">
+      <div class="row" style="margin:0;justify-content:space-between"><b>${esc(placeName(w.place_id))} · ${esc(w.level)} · final copy</b><span class="tag ${w.wall_status === "approved" ? "ok" : "wait"}">${{ pending: "waiting for you", approved: "✓ on the wall", rejected: "not shown" }[w.wall_status] || ""}</span></div>
+      <div class="row" style="margin:6px 0 0">${whoHTML(w.user_id)}<span class="muted">wants it shown: <b>${WALL[w.share]}</b></span></div>
+      <div style="margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#F2FAFD;line-height:1.6;white-space:pre-line">${esc(w.text)}</div>
+      <div class="row">${w.wall_status !== "approved" ? `<button class="btn small" type="button" data-wwall="${w.id}" data-v="1">✓ Show on the wall</button>` : ""}${w.wall_status !== "rejected" ? `<button class="btn ghost small" type="button" data-wwall="${w.id}" data-v="0">${w.wall_status === "approved" ? "Take it off the wall" : "Don't show it"}</button>` : ""}</div></div>`;
+  const pw = pieceWall.filter((w) => w.wall_status === "pending"), pa = pieceWall.filter((w) => w.wall_status !== "pending");
+  $("panel").insertAdjacentHTML("beforeend", `<h2 style="margin-top:28px">📝 Students' own writing on the Story Wall</h2>
+    <p class="muted">Students can share the final copy of their writing too. Check it doesn't show anything personal (a real name, school, address), then show it or not.</p>
+    <h3>Waiting for your OK (${pw.length})</h3>${pw.length ? pw.map(wcard).join("") : '<div class="empty">Nothing waiting.</div>'}
+    ${pa.length ? `<details><summary style="cursor:pointer;font-weight:800;color:var(--deep-sea)">Already decided (${pa.length})</summary>${pa.map(wcard).join("")}</details>` : ""}`);
+  $("panel").querySelectorAll("[data-wwall]").forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    const ok = b.dataset.v === "1";
+    const { error } = await db().rpc("writing_wall_review", { p_id: Number(b.dataset.wwall), p_ok: ok });
+    if (error) { b.disabled = false; alert("Couldn't save: " + error.message); return; }
+    D.writing.find((x) => x.id === Number(b.dataset.wwall)).wall_status = ok ? "approved" : "rejected";
+    render();
+  });
   $("panel").querySelectorAll("[data-wall]").forEach((b) => b.onclick = async () => {
     b.disabled = true;
     const ok = b.dataset.v === "1";

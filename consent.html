@@ -64,7 +64,7 @@
    ✍️ Story Swap: finished stories may go on the Story Wall: 'none' / 'students' / 'public' (speaking_consent.story_share)
    Signing adds a row (approved = false); Dr. Sapna checks it and approves it on the Teacher page.
    Changing the answers sends it back to her. Withdrawing deletes the form and the recordings. */
-const FORM_VERSION = "2026-12-22";
+const FORM_VERSION = "2026-12-23";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
@@ -72,9 +72,9 @@ const back = /^(lessons\/speaking\.html\?[\w=&-]*|my-writing\.html)$/.test(param
 const backBtn = () => back ? `<a class="btn primary" href="${esc(back)}">← Back</a>` : `<a class="btn primary" href="index.html">Back to the map</a>`;
 const day = (d) => new Date(d).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" });
 const SHARE = {
-  none: "No: keep the stories private (only the writing partner and Dr. Sapna can read them)",
-  students: "Yes, for logged-in students only (other Teaching Cove students can read them on the Story Wall)",
-  public: "Yes, public (anyone can read them on the Story Wall, and The Teaching Cove may show them to promote the games)",
+  none: "No: keep everything private (only Dr. Sapna, and the Story Swap partner, can read it)",
+  students: "Yes, for logged-in students only (other Teaching Cove students can read it on the Story Wall)",
+  public: "Yes, public (anyone can read it on the Story Wall, and The Teaching Cove may show it to promote the games)",
 };
 let busy = false, changing = false;
 
@@ -88,8 +88,9 @@ const REC_FACTS = `<ul class="facts">
 const STORY_FACTS = `<ul class="facts">
   <li>✍️ <b>Story Swap</b> is a writing game. Two students who finished the same writing activity write a story <b>together</b>, taking turns: 3 to 5 sentences each, six turns in all. They don't need to be online at the same time. First they play a short grammar quiz (the “card duel”).</li>
   <li>🛟 Partners only see each other's <b>nickname</b> and <b>avatar</b> (a drawn sea animal, never a photo). There is <b>no chat</b>, emails, links and phone numbers are blocked, students can report anything unkind, and Dr. Sapna can read every story.</li>
-  <li>🌊 When a story is finished, both writers can choose to put it on the <b>Story Wall</b>, a page that shows students' stories to inspire others. <b>Dr. Sapna checks every story</b> before it appears. The wall shows the story, the city, the level and the two nicknames and avatars: never real names, ages, schools or photos.</li>
-  <li>🙋 Even with your permission, the student decides for each story, together with their partner, whether to share it. Without permission, students can still play Story Swap: their stories just stay private.</li>
+  <li>📝 Students also write on their own: in each city's <b>Writing</b> activity they write a story, an article, a blog post or an opinion piece, and improve it with Dr. Sapna's feedback until it is a <b>final copy</b>.</li>
+  <li>🌊 The <b>Story Wall</b> is a page that shows students' work to inspire others: finished Story Swap stories (only when <b>both</b> writers say yes) and final copies of students' own writing. <b>Dr. Sapna checks every piece</b> before it appears, and won't show anything personal. The wall shows the text, the city, the level and the nickname and avatar: never real names, ages, schools or photos.</li>
+  <li>🙋 Even with your permission, the student decides for each piece whether to share it, and can take it off again at any time. Without permission, students can still write and play Story Swap: their work just stays private.</li>
 </ul>`;
 const ENDNOTE = `<p>↩️ You can <b>change your answers or withdraw</b> at any time on this page. Full details: <a href="privacy.html" target="_blank">privacy notice</a>. Questions: ${Cove.PRIVACY_CONTACT}.</p>`;
 
@@ -98,7 +99,7 @@ async function render() {
   if (!A || !A.state.checked || busy) return;
   const doc = $("doc");
   if (!A.state.user) {
-    doc.innerHTML = `<h1>Permission form</h1><div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div><div class="part"><h2>✍️ Story Swap</h2>${STORY_FACTS}</div>
+    doc.innerHTML = `<h1>Permission form</h1><div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div><div class="part"><h2>✍️ Stories and writing</h2>${STORY_FACTS}</div>
       <div class="status none" style="margin-top:18px">🔑 <b>The student needs to log in first</b>, so the form is saved to the right account.<div class="row"><a class="btn primary" href="profile.html">Log in</a></div></div>`;
     return;
   }
@@ -120,9 +121,9 @@ async function render() {
         ? `<div class="status ok">✅ <b>Thank you: Dr. Sapna has checked this form.</b>${c.signed_at ? `<br><small>Signed by ${esc(c.signer_name || "")} on ${day(c.signed_at)}</small>` : ""}</div>`
         : `<div class="status wait">⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.<br><small>Signed by ${esc(c.signer_name || "")} on ${c.signed_at ? day(c.signed_at) : ""}</small></div>`}
       <ul class="answers"><li>🎤 <b>Voice recordings:</b> ${rec ? `Yes, ${student} may send recordings to Dr. Sapna` : "No recordings"}</li>
-        ${twoParts ? `<li>✍️ <b>Story Swap stories:</b> ${esc(SHARE[share])}</li>` : ""}</ul>
+        ${twoParts ? `<li>✍️ <b>Stories and writing on the Story Wall:</b> ${esc(SHARE[share])}</li>` : ""}</ul>
       <div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div>
-      ${twoParts ? `<div class="part"><h2>✍️ Story Swap</h2>${STORY_FACTS}</div>` : ""}
+      ${twoParts ? `<div class="part"><h2>✍️ Stories and writing</h2>${STORY_FACTS}</div>` : ""}
       ${ENDNOTE}
       <div class="row">${backBtn()}${twoParts ? `<button class="btn" type="button" id="change">✏️ Change my answers</button>` : ""}<button class="btn ghost" type="button" id="withdraw">${c.approved ? "Withdraw permission" : "Cancel this form"}</button></div>
       <p class="msg" id="msg"></p>`;
@@ -143,7 +144,7 @@ async function render() {
     <div class="part"><h2>Part 1 · 🎤 Voice recordings</h2>${REC_FACTS}
       <label class="choice"><input type="radio" name="rec" value="yes" ${rec0 ? "checked" : ""}><span>Yes, ${student} may send voice recordings to Dr. Sapna for feedback</span></label>
       <label class="choice"><input type="radio" name="rec" value="no" ${rec0 ? "" : "checked"}><span>No recordings${c && rec0 ? `<small>Recordings already sent will be deleted.</small>` : ""}</span></label></div>
-    ${twoParts ? `<div class="part"><h2>Part 2 · ✍️ Story Swap stories</h2>${STORY_FACTS}
+    ${twoParts ? `<div class="part"><h2>Part 2 · ✍️ Stories and writing on the Story Wall</h2>${STORY_FACTS}
       ${["none", "students", "public"].map((k) => `<label class="choice"><input type="radio" name="share" value="${k}" ${k === share0 ? "checked" : ""}><span>${esc(SHARE[k])}${k === "public" ? "<small>For example on The Teaching Cove's website or social media. Always under the nickname only.</small>" : ""}</span></label>`).join("")}</div>` : ""}
     <h2>Who is filling in this form?</h2>
     <div class="who">

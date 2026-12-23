@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#075384">
-<title>Story Swap Wall · The Teaching Cove</title>
-<meta name="description" content="Stories written together by students of The Teaching Cove, taking turns in Story Swap.">
+<title>Story Wall · The Teaching Cove</title>
+<meta name="description" content="Stories and writing by students of The Teaching Cove: Story Swap stories written in pairs, and students' own writing.">
 <link rel="stylesheet" href="shared/brand/brand.css">
 <link rel="stylesheet" href="shared/cove-game.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
@@ -38,21 +38,27 @@
   .turn.w1{border-left-color:var(--sand,#D9B48F)}
   .note{margin:18px 0 0;padding:14px 18px;border-radius:18px;background:#fffdf8;border:2px dashed var(--cove-foam);color:var(--muted);font-weight:700;line-height:1.5}
   .note a{font-weight:900;color:var(--deep-sea)}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+  .tab{padding:10px 18px;border-radius:999px;border:2px solid var(--cove-foam);background:#fff;color:var(--deep-sea);font:inherit;font-weight:900;font-size:16px;cursor:pointer}
+  .tab[aria-selected="true"]{background:var(--deep-sea);border-color:var(--deep-sea);color:#fff}
+  .task{margin:4px 0 8px;font-weight:900;color:var(--deep-sea)}
+  .piece-text p{margin:0 0 10px}
   .empty{color:var(--muted);font-weight:800;padding:20px;text-align:center;background:#fffdf8;border-radius:20px}
   @media(max-width:600px){.wrap{margin:14px auto}.hero{padding:22px}.hero h1{font-size:28px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Story Swap Wall<small>Stories our students wrote together</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Story Wall<small>Stories and writing by our students</small></span></a>
   <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
   <section class="hero">
-    <h1>📚 Students' Story Swap stories</h1>
-    <p>Two students, one story! In <b>Story Swap</b>, students who finished the same writing take turns: 3 to 5 sentences each, six turns, and they never need to be online at the same time. Here are some of their stories. Every story is shared by both writers, and checked by Dr. Sapna.</p>
+    <h1>📚 Students' stories and writing</h1>
+    <p>Read what Teaching Cove students write! <b>Story Swap stories</b> are written by two students taking turns: 3 to 5 sentences each, six turns. <b>Students' writing</b> is their own final copy of a writing task, after feedback from Dr. Sapna. Every piece is shared by its writers and checked by Dr. Sapna.</p>
   </section>
   <p class="note" id="note"></p>
+  <div class="tabs" role="tablist"><button class="tab" type="button" data-show="swap" role="tab">✍️ Story Swap stories <span id="nSwap"></span></button><button class="tab" type="button" data-show="writing" role="tab">📝 Students' writing <span id="nWriting"></span></button></div>
   <div class="tools">
     <div class="chips" id="levels" role="group" aria-label="Show level"></div>
     <select id="city" aria-label="City"><option value="">All cities</option></select>
@@ -67,14 +73,22 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js?v=20261222a"></script>
-<script src="shared/story-swap.js?v=20261222b"></script>
+<script src="shared/story-swap.js?v=20261223a"></script>
 <script>
 /* The Story Wall (update 14): finished Story Swap stories that BOTH writers chose to share and Dr. Sapna approved.
    Everyone sees the public ones; logged-in users also see the ones shared with Cove students only. */
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
-let stories = [], level = "all", city = "", loaded = false, missing = false;
+let stories = [], writing = [], level = "all", city = "", loaded = false, missing = false, writingMissing = false;
+let show = /[?&]show=writing/.test(location.search) ? "writing" : "swap";
+const TITLES = {};   // writing task titles, from lessons/content/<place>/writing-<level>.json
+async function title(place, lv) {
+  const k = place + "|" + lv;
+  if (!(k in TITLES)) TITLES[k] = fetch(`lessons/content/${place}/writing-${lv.toLowerCase()}.json`).then((r) => r.json()).then((j) => j.title || "").catch(() => "");
+  return TITLES[k];
+}
+document.querySelectorAll("[data-show]").forEach((b) => b.onclick = () => { show = b.dataset.show; draw(); });
 const placeOf = (id) => (Cove.PLACES || []).find((p) => p.id === id) || { id, name: id };
 const flag = (id) => Cove.flagSVG ? `<svg width="28" height="19" viewBox="0 0 34 23" aria-hidden="true" style="vertical-align:-3px">${Cove.flagSVG(id, 2, 1.5, 30, 20)}</svg>` : "";
 const av = (a) => `<span class="av">${Cove.Auth && Cove.Auth.avatarHTML ? Cove.Auth.avatarHTML(a) : ""}</span>`;
@@ -91,6 +105,9 @@ async function load() {
     const { data, error } = await sb.rpc("story_wall");
     if (error) { if (/story_wall|function|schema cache/i.test(error.message || "")) missing = true; else throw error; }
     stories = data || [];
+    const r2 = await sb.rpc("writing_wall");
+    if (r2.error) writingMissing = true; else writing = r2.data || [];
+    await Promise.all(writing.map(async (w) => { w.title = await title(w.place_id, w.level); }));
   } catch (e) { stories = []; $("wall").innerHTML = `<p class="empty">We couldn't load the stories just now. Please try again in a moment.</p>`; return; }
   loaded = true;
   if (Cove.Auth.avatarReady) await Cove.Auth.avatarReady();
@@ -100,9 +117,12 @@ async function load() {
 function draw() {
   const user = Cove.Auth && Cove.Auth.state.user;
   $("note").innerHTML = user
-    ? `✍️ Want your story here? Finish a <b>Story Swap</b> on <a href="my-writing.html">My work</a>, then you and your partner both press “Yes” to share it.`
+    ? `✍️ Want your work here? On <a href="my-writing.html">My work</a>, choose “Yes” under a finished Story Swap story (your partner must say yes too) or under the final copy of your own writing.`
     : `🔑 <a href="index.html?login=1&next=stories.html">Log in</a> to see more stories: some writers share their stories with Cove students only.`;
+  document.querySelectorAll("[data-show]").forEach((b) => b.setAttribute("aria-selected", b.dataset.show === show));
   if (!loaded) return;
+  $("nSwap").textContent = stories.length ? `(${stories.length})` : ""; $("nWriting").textContent = writing.length ? `(${writing.length})` : "";
+  if (show === "writing") return drawWriting();
   if (missing) { $("wall").innerHTML = `<p class="empty">The Story Wall opens soon. Check back after the next update!</p>`; return; }
   const shown = stories.filter((s) => (level === "all" || s.level === level) && (!city || s.place_id === city));
   if (!shown.length) { $("wall").innerHTML = `<p class="empty">${stories.length ? "No stories for this choice yet. Try another level or city!" : "No stories on the wall yet. Finish a Story Swap with a partner, and yours could be the first!"}</p>`; return; }
@@ -114,6 +134,21 @@ function draw() {
       <div class="by">by ${w.map((x, i) => `<span class="writer w${i}">${av(x.avatar)}${esc(x.nickname)}</span>`).join(" & ")}</div>
       <div class="text"><p class="starter">${esc(starters[s.place_id] || "")}</p>
         ${(s.turns || []).map((t) => `<p class="turn w${t.w}" title="${esc((w[t.w] || {}).nickname || "")}">${esc(t.text)}</p>`).join("")}</div>
+    </article>`;
+  }).join("");
+}
+
+function drawWriting() {
+  if (writingMissing) { $("wall").innerHTML = `<p class="empty">Students' writing opens soon. Check back after the next update!</p>`; return; }
+  const user = Cove.Auth && Cove.Auth.state.user;
+  const shown = writing.filter((s) => (level === "all" || s.level === level) && (!city || s.place_id === city));
+  if (!shown.length) { $("wall").innerHTML = `<p class="empty">${writing.length ? "No writing for this choice yet. Try another level or city!" : "No writing on the wall yet. Finish a writing (your final copy), then choose to share it on My work!"}</p>`; return; }
+  $("wall").innerHTML = shown.map((s) => {
+    const p = placeOf(s.place_id);
+    return `<article class="story">
+      <div class="top"><h3>${flag(s.place_id)} ${esc(p.name)}</h3><span class="tag lv">${esc(s.level)}</span>${user && s.visibility === "students" ? '<span class="tag st">🔒 Cove students only</span>' : ""}</div>
+      <div class="by">by <span class="writer w0">${av(s.avatar)}${esc(s.nickname)}</span></div>
+      <div class="text">${s.title ? `<p class="task">📝 ${esc(s.title)}</p>` : ""}<div class="piece-text">${String(s.text || "").split(/\n\s*\n|\n/).filter((x) => x.trim()).map((x) => `<p>${esc(x)}</p>`).join("")}</div></div>
     </article>`;
   }).join("");
 }
