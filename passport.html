@@ -73,6 +73,17 @@
   .customs li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
   .customs li .ic { flex: 0 0 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #fff; font-size: 18px; }
   @media (max-width: 560px) { .customs { flex-direction: column; text-align: left; } .customs .officer { flex-basis: auto; width: 130px; } }
+  .slot.postal .upnext { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); padding: 3px 8px; border-radius: 999px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.12); color: var(--deep-sea); font-size: 10.5px; font-weight: 900; white-space: nowrap; }
+  .cover.tier { background: var(--tier-bg); color: var(--tier-ink); }
+  .cover.tier p, .cover.tier .total span { color: var(--tier-ink); opacity: .85; }
+  .cover.tier .total { background: rgba(255,255,255,.22); }
+  .cover .tier-name { display: inline-block; margin-top: 6px; padding: 4px 14px; border-radius: 999px; background: rgba(255,255,255,.28); border: 1.5px solid rgba(255,255,255,.6); font-weight: 900; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; }
+  .visa { margin: 14px clamp(14px, 3vw, 30px) 0; padding: 16px 20px; border-radius: 22px; background: var(--tier-bg); color: var(--tier-ink); display: flex; gap: 18px; align-items: center; box-shadow: var(--shadow-sm, 0 2px 8px rgba(0,0,0,.12)); }
+  .visa h2 { margin: 0 0 4px; font-size: 21px; color: inherit; }
+  .visa p { margin: 0; line-height: 1.5; font-weight: 700; }
+  .visa .seal { flex: 0 0 92px; }
+  .visa .seal svg { width: 100%; height: auto; display: block; transform: rotate(-10deg); }
+  @media (max-width: 560px) { .visa { flex-direction: column; text-align: center; } }
   .soon .stamps { opacity: .5; }
   .soon-tag { margin-left: auto; padding: 4px 12px; border-radius: 999px; background: var(--cove-mist); color: var(--muted); font-size: 12px; font-weight: 900; }
   .note { text-align: center; color: var(--muted); font-size: 13px; margin: 0 0 6px; }
@@ -111,6 +122,7 @@
         </div>
         <div class="total"><b id="total">0</b><span>of <span id="max">35</span> stamps</span></div>
       </div>
+      <section class="visa" id="visa" hidden aria-label="Explorer visa"></section>
       <section class="customs" aria-label="How the passport works">
         <div class="officer" id="officer"></div>
         <div>
@@ -118,13 +130,14 @@
           <p>I'm Henry, the Cove's customs officer. Here's how your passport works:</p>
           <ul>
             <li><span class="ic">🔵</span><span><b>Round stamps:</b> finish all the activities for a city at one level. Then I stamp your passport!</span></li>
-            <li><span class="ic">🖼️</span><span><b>Country stamps:</b> get every round stamp for a city, up to your level. Then you win that country's big picture stamp.</span></li>
+            <li><span class="ic">🖼️</span><span><b>Country stamps:</b> get every round stamp for a city, up to your level. Then you win that country's big picture stamp. It's yours for good! Move up a level and earn it again to get an <b>upgraded</b> stamp.</span></li>
+            <li><span class="ic">💎</span><span><b>Advanced Explorer:</b> earn your first B2 stamp and your passport gets a new sapphire cover. C1 = platinum, C2 = diamond!</span></li>
             <li><span class="ic">📤</span><span><b>Share:</b> proud of your stamps? Press <b>Share</b> next to a city to send a picture to your family and friends.</span></li>
           </ul>
         </div>
       </section>
       <div class="pages" id="pages"></div>
-      <p class="note" id="passportStatus">Complete every available level from A2 up to your profile level for a place to earn its country stamp: a special postal stamp with a famous landmark! Students and teachers can change the profile level later.</p>
+      <p class="note" id="passportStatus">Complete every available level from A2 up to your profile level for a place to earn its country stamp: a special postal stamp with a famous landmark! Country stamps stay once you earn them.</p>
     </div>
   </div>
 </main>
@@ -132,11 +145,11 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261218b"></script>
-<script src="shared/passport.js?v=20261218a"></script>
+<script src="shared/passport.js?v=20261223b"></script>
 <script src="shared/characters.js?v=20261217a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261222a"></script>
+<script src="shared/cove-auth.js?v=20261223a"></script>
 <script>
 // Logged in: stamps from A2 up to the profile level. Not logged in: every level.
 function studentLevel() {
@@ -162,8 +175,10 @@ function renderPassport() {
 
   const complete = Cove.passport.countryComplete(p.id, targetLevel);
   const range = available.length > 1 ? available[0] + '–' + available[available.length - 1] : available[0];
+  const top = available[available.length - 1];
+  const canUpgrade = complete && Cove.LEVELS.indexOf(complete.top) < Cove.LEVELS.indexOf(top);
   const flagSlot = complete
-    ? `<div class="slot got postal" title="${p.country} complete: ${complete.date}">${Cove.flagStampSVG(p, complete.date, { levels: range })}</div>`
+    ? `<div class="slot got postal" title="${Cove.stampCountry(p)} country stamp (${complete.levels})${complete.times > 1 ? ', upgraded ×' + complete.times : ''}${canUpgrade ? '. Finish every level up to ' + top + ' to upgrade it!' : ''}">${Cove.flagStampSVG(p, complete.date, { levels: complete.levels, times: complete.times, top: complete.top })}${canUpgrade ? `<span class="upnext">⬆ ${top} to upgrade</span>` : ''}</div>`
     : `<div class="slot postal locked" title="Earn all the level stamps from ${available.join(' to ')} to unlock the ${p.country} country stamp">${Cove.flagStampSVG(p, null, { locked: true, levels: range })}<span class="lock">🔒 ${range}</span></div>`;
   slots.push(flagSlot);
 
@@ -177,8 +192,30 @@ function renderPassport() {
     <div class="stamps" style="grid-template-columns:repeat(${available.length + 1},minmax(0,1fr))">${slots.join('')}</div>
   </section>`;
 }).join('');
+renderTier();
 const status = document.getElementById('passportStatus');
   if (Cove.Auth?.state.user) status.textContent = `Signed in · Profile level ${targetLevel} · Stamps loaded from your Cove account`;
+}
+// Advanced Explorer cover + visa (first B2 / C1 / C2 stamp). Confetti the first time on this device.
+function renderTier() {
+  const tier = (Cove.Auth?.state.isTeacher) ? null : Cove.passport.tier();
+  const T = Cove.PASSPORT_TIERS[tier];
+  const cover = document.querySelector('.cover'), visa = document.getElementById('visa');
+  cover.classList.toggle('tier', !!T);
+  document.querySelector('.cover h1').innerHTML = T ? `Cove Passport<br><span class="tier-name">💎 ${T.name}</span>` : 'Cove Passport';
+  if (!T) { visa.hidden = true; return; }
+  cover.style.setProperty('--tier-bg', T.bg); cover.style.setProperty('--tier-ink', T.ink);
+  visa.style.setProperty('--tier-bg', T.bg); visa.style.setProperty('--tier-ink', T.ink);
+  const next = { B2: 'Earn a C1 stamp for a platinum cover, then C2 for diamond.', C1: 'Earn a C2 stamp for a diamond cover.', C2: 'You have the rarest passport in the Cove!' }[tier];
+  const seal = `<svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="60" cy="60" r="54" stroke-width="4"/><circle cx="60" cy="60" r="46" stroke-width="1.5" stroke-dasharray="3 3"/></g>
+    <text x="60" y="50" text-anchor="middle" font-size="12" font-weight="900" fill="currentColor" letter-spacing="1.5">VISA</text>
+    <text x="60" y="74" text-anchor="middle" font-size="24" font-weight="900" fill="currentColor">${tier}</text>
+    <text x="60" y="90" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor" letter-spacing="1">${T.metal.toUpperCase()}</text></svg>`;
+  visa.innerHTML = `<div class="seal">${seal}</div><div><h2>💎 ${T.name} visa</h2><p>Henry stamped this visa when you earned your first ${tier} stamp. Welcome to the advanced part of the Cove! ${next}</p></div>`;
+  visa.hidden = false;
+  const seen = localStorage.getItem('cove-tier-seen');
+  const R = ['B2', 'C1', 'C2'];
+  if (R.indexOf(tier) > R.indexOf(seen)) { localStorage.setItem('cove-tier-seen', tier); if (Cove.confetti) Cove.confetti(); }
 }
 // Henry the hermit crab dressed as the Cove's customs officer (cap, jacket, badge, rubber stamp)
 (function () {
@@ -219,7 +256,7 @@ function stampsPicture(p) {
   let x = (W - (levels.length * R + (complete ? PW : 0) + (n - 1) * 26)) / 2;
   const sized = (svg, x, y, w, h, rot) => `<g transform="rotate(${rot} ${x + w / 2} ${y + h / 2})">` + svg.replace('<svg ', `<svg x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" `) + '</g>';
   const parts = levels.map((l, i) => { const s = sized(Cove.stampSVG(p, l, Cove.passport.get(p.id, l).date), x, 330 - R / 2, R, R, i % 2 ? 7 : -9); x += R + 26; return s; });
-  if (complete) parts.push(sized(Cove.flagStampSVG(p, complete.date, { levels: levels.length > 1 ? levels[0] + '–' + levels[levels.length - 1] : levels[0] }), x, 330 - PH / 2, PW, PH, 4));
+  if (complete) parts.push(sized(Cove.flagStampSVG(p, complete.date, { levels: complete.levels, times: complete.times, top: complete.top }), x, 330 - PH / 2, PW, PH, 4));
   const lines = Array.from({ length: 22 }, (_, i) => `<line x1="0" x2="${W}" y1="${i * 28 + 27}" y2="${i * 28 + 27}" stroke="rgba(217,180,143,.18)"/>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Nunito, 'Helvetica Neue', Arial, sans-serif">
     <rect width="${W}" height="${H}" fill="#FFFDF8"/>${lines}

@@ -558,8 +558,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
-  <script src="shared/passport.js"></script>
-  <script src="shared/cove-auth.js?v=20261222a"></script>
+  <script src="shared/passport.js?v=20261223b"></script>
+  <script src="shared/cove-auth.js?v=20261223a"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -863,7 +863,7 @@
       document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
         const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
         const flag = Cove.passport.countryComplete(p.id, targetLevel);
-        const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got" title="Country complete">${p.flag}</i>` : ""}</div>
+        const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got flagdot" title="${Cove.stampCountry(p)} country stamp (${flag.levels})${flag.times > 1 ? ", upgraded" : ""}">${Cove.flagSVG(p.id, 0, 0, 18, 12)}</i>` : ""}</div>
           ${p.ready ? `<div class="acts">${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const d = Cove.passport.done(p.id, tickLevel)[k] || (k === "read" && Cove.passport.get(p.id, tickLevel)); const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${d ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>` : '<span class="go">Coming soon</span>'}`;
         return p.ready
           ? `<div class="trip go-card" style="--c:${p.color}" data-href="lessons/index.html?place=${p.id}" role="link" tabindex="0" aria-label="${p.name}: Listen &amp; read">${inner}</div>`

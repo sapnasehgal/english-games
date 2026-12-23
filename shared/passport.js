@@ -81,15 +81,45 @@
       localStorage.setItem(KEY, JSON.stringify(p));
       return true;
     },
-    // The country stamp: earned when every level from A2 up to the student's
-    // level has a stamp. Worked out fresh each time, so it disappears when the
-    // level goes up and comes back once the new level is done too.
-    // Its date = the day the last of those level stamps was earned.
-    countryComplete(id, targetLevel) {
+    // The country stamp (Dec 23, Dr. Sapna): earned when every level from A2 up to the student's
+    // level has a stamp, and then KEPT for good (raising the level never takes it away).
+    // Earning it again at a higher level (e.g. A2–B1, later A2–B2) = an UPGRADED stamp.
+    // Each time is saved as a stamp row "country:<id>" with level = the top level of the range,
+    // so it syncs through the passport_stamps table (no new table).
+    countryRecords(id) {
+      const rec = read()["country:" + id] || {};
+      return LEVELS.filter((l) => rec[l]).map((l) => ({ top: l, date: rec[l].date }));
+    },
+    recordCountry(id, targetLevel) {
       const place = read()[id] || {};
       const needed = this.availableLevels(targetLevel);
-      if (!needed.every((l) => place[l])) return null;
-      return { date: needed.map((l) => place[l].date || "").sort().pop() };
+      if (!needed.every((l) => place[l])) return;
+      const top = needed[needed.length - 1];
+      const recs = this.countryRecords(id);
+      if (recs.some((r) => LEVELS.indexOf(r.top) >= LEVELS.indexOf(top))) return;
+      const date = needed.map((l) => place[l].date || "").sort().pop() || Cove.localDate();
+      const p = read();
+      p["country:" + id] = p["country:" + id] || {};
+      p["country:" + id][top] = { pct: 100, date };
+      localStorage.setItem(KEY, JSON.stringify(p));
+      const auth = Cove.Auth;
+      if (auth && auth.state && auth.state.user && auth.saveStamp && !auth.state.isTeacher) auth.saveStamp("country:" + id, top, 100, date).catch(() => {});
+    },
+    // The best country stamp so far: { date, top, levels: "A2–B2", times } or null
+    countryComplete(id, targetLevel) {
+      this.recordCountry(id, targetLevel);
+      const recs = this.countryRecords(id);
+      if (!recs.length) return null;
+      const best = recs[recs.length - 1];
+      return { date: best.date, top: best.top, levels: best.top === "A2" ? "A2" : "A2–" + best.top, times: recs.length };
+    },
+    // Advanced Explorer (Dec 23, Dr. Sapna): the first B2 / C1 / C2 round stamp anywhere gives a new
+    // passport cover: B2 Sapphire "Advanced Explorer", C1 Platinum, C2 Diamond (never gold!).
+    tier() {
+      const p = read();
+      let best = -1;
+      Cove.PLACES.forEach((pl) => LEVELS.forEach((l, i) => { if (p[pl.id] && p[pl.id][l] && i > best) best = i; }));
+      return best >= 4 ? "C2" : best === 3 ? "C1" : best === 2 ? "B2" : null;
     },
     required(id) { return ["read"].concat(EXTRA_ACTIVITIES[id] || []); },
     done(id, level) { const a = readActs(); return (a[id] && a[id][level]) || {}; },
@@ -109,6 +139,8 @@
       }
       result.missing = this.missing(id, level);
       if (!result.already && !result.missing.length) {
+        result.countryBefore = this.countryRecords(id).length;
+        result.tierBefore = this.tier();
         const readPct = (this.done(id, level).read || {}).pct || PASS;
         this.stamp(id, level, readPct);
         result.stamped = true;
@@ -136,10 +168,16 @@
     const stampBox = (svg, w) => `<div class="big-stamp land" style="width:${w}px;margin:6px auto 10px">${svg}</div>`;
     if (result.stamped) {
       const saved = Cove.passport.get(place.id, level) || {};
+      const before = result.countryBefore || 0;
       const flag = Cove.passport.countryComplete(place.id, targetLevel);
+      const newFlag = flag && flag.times > before;
+      const tier = Cove.passport.tier();
+      const newTier = tier && tier === level && (result.tierBefore || null) !== tier;
+      const TIER = Cove.PASSPORT_TIERS[tier] || {};
       return `<div class="stamp-status">${stampBox(Cove.stampSVG(place, level, saved.date), 170)}
         <h2>You earned the ${place.name} ${level} stamp!</h2>
-        ${flag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: ((l) => l.length > 1 ? l[0] + "–" + l[l.length - 1] : l[0])(Cove.passport.availableLevels(targetLevel)) }), 170)}<h2>You earned the ${Cove.stampCountry(place)} country stamp!</h2>` : ""}
+        ${newFlag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: flag.levels, times: flag.times, top: flag.top }), 170)}<h2>${flag.times > 1 ? `Your ${Cove.stampCountry(place)} country stamp is UPGRADED!` : `You earned the ${Cove.stampCountry(place)} country stamp!`}</h2>` : ""}
+        ${newTier ? `<p class="tier-news" style="margin:8px auto;max-width:460px;padding:10px 14px;border-radius:16px;background:${TIER.bg};color:#fff;font-weight:800">🛂 ${TIER.news}</p>` : ""}
         <p><a class="btn primary" href="../passport.html">See my passport</a></p></div>`;
     }
     if (result.already) return `<p class="stamp-status note">🛂 You already have the ${place.name} ${level} stamp.</p>`;
@@ -353,6 +391,24 @@
      opts.locked = faded preview (not earned yet); opts.levels = e.g. "A2–B2". */
   // The landmark picture alone (102 x 104), e.g. for the colouring postcard reward
   Cove.sceneSVG = (id, u) => (SCENES[id] || SCENES.london)(u || "sc" + Math.random().toString(36).slice(2, 7));
+  /* Advanced passports + upgraded country stamps (Dec 23, Dr. Sapna: platinum and diamond (shiny white), NEVER gold or rose gold).
+     Foil colour = the top level of the stamp's range: B1 sea glass, B2 sapphire, C1 platinum, C2 diamond. */
+  Cove.FOILS = {
+    A2: ["#D8E1E8", "#F4F7FA", "#AEBBC6", "#E9EFF4"],
+    B1: ["#7FC8BC", "#E2F6F1", "#3E9C8E", "#B5E3DA"],
+    B2: ["#2F6EB5", "#9CCBF2", "#1D4D8A", "#6FA7DE"],
+    C1: ["#CFD3D6", "#FBFBF9", "#A3AAB0", "#E6E7E5"],
+    C2: ["#DDE8F2", "#FFFFFF", "#8EA3B8", "#F2E8F8"],
+  };
+  Cove.PASSPORT_TIERS = {
+    B2: { name: "Advanced Explorer", metal: "Sapphire", bg: "linear-gradient(135deg,#1D4D8A,#2F6EB5 45%,#6FA7DE 70%,#1D4D8A)", ink: "#DDEFFF",
+          news: "You are now an ADVANCED EXPLORER! Your passport has a new sapphire cover." },
+    C1: { name: "Platinum Explorer", metal: "Platinum", bg: "linear-gradient(135deg,#7F878E,#C9CDD1 35%,#F4F4F2 50%,#B5BBC0 65%,#7F878E)", ink: "#26323C",
+          news: "You are now a PLATINUM EXPLORER! Your passport has a new platinum cover." },
+    C2: { name: "Diamond Explorer", metal: "Diamond",
+          bg: "radial-gradient(circle at 14% 28%,#fff 0 1.5px,transparent 3px),radial-gradient(circle at 78% 22%,#fff 0 2px,transparent 4px),radial-gradient(circle at 62% 78%,#fff 0 1.5px,transparent 3px),radial-gradient(circle at 90% 64%,#fff 0 1px,transparent 2.5px),linear-gradient(135deg,#C9D5E0,#F7FAFD 22%,#FFFFFF 34%,#E4F1FB 44%,#FBF1FA 52%,#EAF9F4 60%,#FFFFFF 70%,#DDE7F0 84%,#B9C7D4)",
+          ink: "#1F3347", news: "You are now a DIAMOND EXPLORER! Your passport has a new sparkling diamond cover." },
+  };
   Cove.flagStampSVG = function (place, date, opts = {}) {
     const u = "p" + Math.random().toString(36).slice(2, 8);
     const c = place.color;
@@ -363,19 +419,25 @@
     const name = Cove.stampCountry(place).toUpperCase();
     const size = Math.min(11, 150 / name.length);
     const scene = (SCENES[place.id] || SCENES.london)(u);
-    return `<svg viewBox="-4 -4 128 158" class="stamp-art postal${opts.locked ? " locked" : ""}" role="img" aria-label="${Cove.stampCountry(place)} country stamp${opts.locked ? " (not earned yet)" : ""}">
+    const up = !opts.locked && (opts.times || 1) > 1;   // earned more than once = upgraded
+    const foil = Cove.FOILS[opts.top] || Cove.FOILS.B1;
+    const stars = up ? Array.from({ length: Math.min(4, opts.times) }, (_, i) => `<path transform="translate(${14 + i * 8} 108) scale(.55)" d="M6 0l1.8 4 4.2.4-3.2 2.8 1 4.2L6 9.2 2.2 11.4l1-4.2L0 4.4 4.2 4z" fill="${foil[2]}" stroke="#fff" stroke-width=".8"/>`).join("") : "";
+    return `<svg viewBox="-4 -4 128 158" class="stamp-art postal${opts.locked ? " locked" : ""}${up ? " upgraded" : ""}" role="img" aria-label="${Cove.stampCountry(place)} country stamp${opts.locked ? " (not earned yet)" : ""}">
       <defs>
         <mask id="${u}m"><rect x="-4" y="-4" width="128" height="158" fill="#fff"/><g fill="#000">${holes.join("")}</g></mask>
         <clipPath id="${u}c"><rect x="0" y="0" width="102" height="104" rx="1.5"/></clipPath>
         <filter id="${u}s" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.6" flood-color="#2b3a4a" flood-opacity=".28"/></filter>
       </defs>
-      <g filter="url(#${u}s)"><rect width="120" height="150" fill="#FFFDF6" mask="url(#${u}m)"/></g>
+      ${up ? `<linearGradient id="${u}f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${foil[0]}"/><stop offset=".42" stop-color="${foil[1]}"/><stop offset=".58" stop-color="${foil[3]}"/><stop offset="1" stop-color="${foil[2]}"/></linearGradient>` : ""}
+      <g filter="url(#${u}s)"><rect width="120" height="150" fill="${up ? `url(#${u}f)` : "#FFFDF6"}" mask="url(#${u}m)"/></g>
+      ${up ? `<rect x="7.5" y="7.5" width="105" height="135" fill="#FFFDF6" stroke="${foil[2]}" stroke-width=".9"/>` : ""}
       <rect x="6.5" y="6.5" width="107" height="137" fill="none" stroke="${c}" stroke-width="1" opacity=".55"/>
       <g transform="translate(9 9)" clip-path="url(#${u}c)">${scene}</g>
       <rect x="9" y="9" width="102" height="104" fill="none" stroke="rgba(0,0,0,.18)" stroke-width=".8"/>
       <rect x="13" y="13" width="17" height="11.6" fill="#fff" rx="1"/>${Cove.flagSVG(place.id, 14, 14, 15, 9.6)}
       <text x="60" y="127" text-anchor="middle" font-family="'Fredoka Variable', Fredoka, Nunito, sans-serif" font-size="${size.toFixed(1)}" font-weight="700" letter-spacing=".6" fill="${c}">${name}</text>
       <text x="60" y="138" text-anchor="middle" font-family="inherit" font-size="5" font-weight="800" letter-spacing=".5" fill="#8A7A66">THE TEACHING COVE${opts.levels ? " · " + opts.levels : ""}</text>
+      ${up ? `${stars}<g transform="rotate(-8 90 104)"><rect x="62" y="98" width="56" height="11" rx="2" fill="${foil[2]}" stroke="#fff" stroke-width=".7"/><text x="90" y="105.5" text-anchor="middle" font-family="inherit" font-size="5.2" font-weight="900" letter-spacing=".3" fill="#fff">UPGRADED ×${opts.times}</text></g>` : ""}
       ${when ? `<g opacity=".6" fill="none" stroke="#24364A" transform="rotate(-14 98 22)">
         <circle cx="98" cy="22" r="14" stroke-width="1.3"/><circle cx="98" cy="22" r="10.8" stroke-width=".6"/>
         <text x="98" y="20.6" text-anchor="middle" font-family="inherit" font-size="4.3" font-weight="900" fill="#24364A" stroke="none">${place.name.toUpperCase().slice(0, 11)}</text>

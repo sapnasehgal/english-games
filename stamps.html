@@ -37,14 +37,19 @@
 <main class="cove-stage">
   <div class="wrap"><div class="panel">
     <h1>Every passport stamp</h1>
-    <p class="intro">Level stamps (A2–C2) are earned at each place and level. The country stamp is earned when a student has every level stamp from A2 up to their profile level. Dates and postmarks below are examples.</p>
+    <p class="intro">Level stamps (A2–C2) are earned at each place and level. The country stamp is earned when a student has every level stamp from A2 up to their profile level, and then it is KEPT (raising the level never takes it away). Earning it again at a higher level gives an UPGRADED country stamp, in the foil of the new top level: B1 sea glass, B2 sapphire, C1 platinum, C2 diamond. Dates and postmarks below are examples.</p>
+    <h2 style="margin:18px 0 6px">Upgraded country stamps</h2>
+    <div class="place" id="upgrades"></div>
+    <h2 style="margin:18px 0 6px">Advanced passports</h2>
+    <p class="intro">A student's first B2 stamp (anywhere) turns the passport cover sapphire: <b>Advanced Explorer</b>, with a visa page from Henry and confetti. First C1 stamp = <b>Platinum Explorer</b>, first C2 stamp = <b>Diamond Explorer</b>.</p>
+    <div id="tiers" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px"></div>
     <div id="list"></div>
     <div class="locked-demo"><div id="lockedOne"></div><p class="intro" style="margin:0">Before it is earned, the passport shows the country stamp faded, with a 🔒 and the levels still needed, so students can see what they're working towards.</p></div>
   </div></div>
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
-<script src="shared/cove-kit.js"></script>
-<script src="shared/passport.js"></script>
+<script src="shared/cove-kit.js?v=20261218b"></script>
+<script src="shared/passport.js?v=20261223b"></script>
 <script>
   const LANDMARK = { london: "Big Ben (Elizabeth Tower) and a red bus", newyork: "The Statue of Liberty", novascotia: "Peggy's Cove lighthouse", seoul: "A palace gate and N Seoul Tower", singapore: "Gardens by the Bay Supertrees and Marina Bay", malta: "Valletta and a luzzu boat", gibraltar: "The Rock and a Barbary macaque", jamaica: "The Blue Mountains and a beach" };
   document.getElementById('list').innerHTML = Cove.PLACES.map((p) => `<section class="place">
@@ -52,6 +57,8 @@
     ${Cove.LEVELS.map((l) => `<div>${Cove.stampSVG(p, l, '2026-12-16')}<div class="label">${l} level stamp</div></div>`).join('')}
     <div><div class="postal">${Cove.flagStampSVG(p, '2026-12-16', { levels: 'A2–C2' })}</div><div class="label">Country stamp</div></div>
   </section>`).join('');
+  document.getElementById('upgrades').innerHTML = [['A2', 1], ['B1', 2], ['B2', 3], ['C1', 4], ['C2', 5]].map(([top, n]) => `<div><div class="postal">${Cove.flagStampSVG(Cove.PLACES[0], '2026-12-16', { levels: top === 'A2' ? 'A2' : 'A2–' + top, times: n, top })}</div><div class="label">${n === 1 ? 'First time (A2)' : 'Earned ' + n + ' times, up to ' + top}</div></div>`).join('');
+  document.getElementById('tiers').innerHTML = ['B2', 'C1', 'C2'].map((t) => { const T = Cove.PASSPORT_TIERS[t]; return `<div style="background:${T.bg};color:${T.ink};border-radius:18px;padding:18px;text-align:center;font-weight:900"><div style="font-size:20px">Cove Passport</div><div style="margin-top:6px;letter-spacing:.12em;text-transform:uppercase;font-size:12px">💎 ${T.name}</div><div style="font-size:12px;opacity:.85;margin-top:4px">first ${t} stamp</div></div>`; }).join('');
   document.getElementById('lockedOne').innerHTML = Cove.flagStampSVG(Cove.PLACES[3], null, { locked: true, levels: 'A2–B1' });
 </script>
 </body>

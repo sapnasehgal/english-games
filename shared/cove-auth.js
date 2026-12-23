@@ -322,9 +322,9 @@
     return true;
   }
 
-  async function saveStamp(placeId, level, pct) {
+  async function saveStamp(placeId, level, pct, date) {
     if (!supabase || !state.user || pct < 80) return false;
-    const row = { user_id: state.user.id, place_id: placeId, level, pct, earned_on: Cove.localDate() };
+    const row = { user_id: state.user.id, place_id: placeId, level, pct, earned_on: date || Cove.localDate() };
     const { error } = await supabase.from("passport_stamps").upsert(row, { onConflict: "user_id,place_id,level" });
     if (error) throw error;
     return true;
