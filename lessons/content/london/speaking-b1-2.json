@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "B1", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "When I Was Little",
+ "task": "Give a short talk about **when you were little** (about five to eight years old). What did you **use to** do, love or be afraid of? Describe one thing you **would** do again and again. Then say how you have changed. Use **used to** and **would**. Don't read: look at your cue cards and talk!",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Grace", "accent": "en-GB", "gender": "female",
+  "title": "The Dinosaur Expert",
+  "parts": [
+   { "label": "Start", "text": "When I was little, I used to be completely crazy about dinosaurs. I knew all their names, and I used to tell everyone the difference between a T. rex and an Allosaurus.", "note": "**used to** for a state or habit that isn't true now." },
+   { "label": "A habit", "text": "Every Sunday, my mum would take me to the Natural History Museum. I would stand under the huge skeleton for ages, and I would always buy the same little plastic dinosaur in the shop. I had about forty of them!", "note": "**would** for repeated actions: it paints a picture." },
+   { "label": "Now", "text": "I didn't use to like reading, but those dinosaur books changed that. Now I'm more into music than dinosaurs, but I still think they're amazing. Thank you for listening!", "note": "Compare **then** and **now** to finish." }
+  ]
+ },
+ "useful": ["When I was little,", "I used to…", "I didn't use to…", "Every … I would…", "I was afraid of…", "Now I…", "I still…", "These days,"],
+ "think": [
+  "What did you use to love when you were little? (a toy, a TV show, an animal…)",
+  "What would you do again and again? When? With who?",
+  "Was there something you used to be afraid of?",
+  "How are you different now?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "What I used to love" },
+  { "label": "A habit", "hint": "Every … I would…" },
+  { "label": "Now", "hint": "How I've changed" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used **used to** and **didn't use to**.",
+  "I used **would** for a repeated action.",
+  "I compared then and now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you think childhood is easier or harder today than 100 years ago? Why?",
+  "Should children do jobs at home to earn pocket money?",
+  "What did your parents use to do that children don't do now?",
+  "Which toy or game from your childhood would you like to keep forever?"
+ ]
+}

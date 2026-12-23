@@ -1,0 +1,37 @@
+{
+ "place": "london", "level": "B2", "lesson": 2,
+ "genre": "Essay",
+ "title": "Should Cities Host the Olympics?",
+ "task": "In your English class you have been talking about big sporting events. Now your teacher has asked you to write an **essay**: **Is hosting the Olympic Games (or another huge event, like the World Cup) good for a city and the people who live there?** Write about: **1. the cost**, **2. what local people get afterwards**, and **3. your own idea**. Give reasons for your opinion.",
+ "words": [180, 230],
+ "model": {
+  "title": "Is It Worth the Party?",
+  "parts": [
+   { "label": "Introduction", "text": "Every few years, cities around the world compete fiercely to host the Olympic Games. However, while the Games last only a few weeks, a city has to live with the results for decades. So is it really worth it?", "note": "Introduce the topic and ask the **question** in your own words." },
+   { "label": "Point 1: cost", "text": "The most obvious problem is the cost. New stadiums, security and transport can cost billions, and the money often comes from taxpayers. In some cities, expensive stadiums have been standing empty ever since.", "note": "One paragraph per point. Start with a clear **topic sentence**." },
+   { "label": "Point 2: afterwards", "text": "On the other hand, a well-planned event can leave something useful behind. After 2012, a neglected area of east London gained new homes, parks and a sports centre that local people still use.", "note": "*On the other hand* shows the other side." },
+   { "label": "Point 3 + conclusion", "text": "Personally, I believe the most important factor is planning. If a city builds what its people actually need, hosting can be worth it. If it builds for the cameras, it is just a very expensive party.", "note": "Your own idea + a clear **opinion** at the end." }
+  ]
+ },
+ "useful": ["However,", "On the other hand,", "The most obvious problem is…", "What is more,", "For instance,", "As a result,", "Personally, I believe…", "To sum up,"],
+ "think": [
+  "Has your city or country ever hosted a big event (sport, music, a festival)? What happened?",
+  "Who pays for a big event? Who earns money from it?",
+  "What could local people get after the event? (sports centres, homes, transport, jobs, pride…)",
+  "Your own idea: tourism? the environment? crowds? noise? feeling proud? What do YOU think overall?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The topic + the question", "starters": ["Every few years, …", "However, …", "So is it really worth it?"] },
+  { "label": "Point 1: cost", "hint": "Topic sentence + example", "starters": ["The most obvious problem is…", "For instance, …", "As a result, …"] },
+  { "label": "Point 2: afterwards", "hint": "What people get afterwards", "starters": ["On the other hand, …", "After the event, …", "Local people…"] },
+  { "label": "Point 3 + conclusion", "hint": "Your idea + your opinion", "starters": ["Another important factor is…", "Personally, I believe…", "To sum up, …"] }
+ ],
+ "checklist": [
+  "I wrote about all three points (cost, afterwards, my own idea).",
+  "Each paragraph has one main idea and a clear first sentence.",
+  "I used linkers like *However, On the other hand, What is more*.",
+  "My opinion is clear in the conclusion.",
+  "I used a formal, neutral style (no *gonna*, no text-speak)."
+ ],
+ "improve": "Make one sentence more precise with a real example from a place you know (for example: *In my town, the new pool built for a competition…*)."
+}

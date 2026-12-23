@@ -1,0 +1,37 @@
+{
+ "place": "london", "level": "B1", "lesson": 2,
+ "genre": "Article",
+ "title": "When They Were Young",
+ "task": "You saw this in an English magazine for teenagers: **Articles wanted! How was life different when your grandparents (or another older person you know) were young?** Ask an older person about their childhood. Then write an **article**: what did they **use to** do every day? What is **better today**, and what **was better then**? Use **used to** and **would**, and give your article a title.",
+ "words": [120, 160],
+ "model": {
+  "title": "No Phones, No Problem?",
+  "parts": [
+   { "label": "Introduction", "text": "Could you live without a phone for a week? My grandad did it for his whole childhood! He grew up in a small town in the 1960s, and life used to be very different.", "note": "Start with a **question** to the reader, then say who you asked." },
+   { "label": "Then", "text": "He didn't use to have a TV in his bedroom, or even in the house at first. After school, he and his friends would play football in the street until it got dark. On Saturdays, he would help his father in the family shop.", "note": "**used to** for habits and states, **would** for repeated actions." },
+   { "label": "Better then, better now", "text": "In some ways, life was better then: children used to spend more time outside, and neighbours knew each other. But today we can learn almost anything online, and medicine is much better.", "note": "Give **both sides**. Linkers: *In some ways… But…*" },
+   { "label": "Conclusion", "text": "So, was it better in the past? My grandad says no, but he still misses those long evenings of street football!", "note": "End with your answer and a nice detail." }
+  ]
+ },
+ "useful": ["Could you imagine…?", "When … was young,", "used to / didn't use to", "would (+ action)", "In those days,", "In some ways…", "On the other hand,", "Nowadays,"],
+ "think": [
+  "Who did you ask? (grandparent, neighbour, teacher…) Where and when did they grow up?",
+  "What did they use to do after school or at weekends?",
+  "What did they NOT have that you have today?",
+  "What was better then? What is better now? What do YOU think?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "A question for the reader + who you asked", "starters": ["Could you live without…?", "My … grew up in…", "Life used to be…"] },
+  { "label": "Then", "hint": "Their habits: used to / would", "starters": ["They didn't use to have…", "After school, they would…", "Every summer, …"] },
+  { "label": "Better then, better now", "hint": "Both sides", "starters": ["In some ways, life was better then:", "But nowadays…", "On the other hand, …"] },
+  { "label": "Conclusion", "hint": "Your answer + a final detail", "starters": ["So, was it better in the past?", "In my opinion, …", "… still misses…"] }
+ ],
+ "checklist": [
+  "My article has a title and an interesting first sentence.",
+  "I used **used to / didn't use to** at least twice.",
+  "I used **would** for a repeated action (not for a state like *be* or *have*).",
+  "I wrote about what was better then AND what is better now.",
+  "I used paragraphs."
+ ],
+ "improve": "Add a short quote from the person you asked (for example: *\"We were never bored,\" my grandad told me.*)."
+}

@@ -67,12 +67,12 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261218b"></script>
-<script src="shared/passport.js?v=20261223b"></script>
+<script src="shared/passport.js?v=20261223c"></script>
 <script src="shared/characters.js?v=20261217a"></script>
 <script src="shared/avatar-maker.js?v=20261216d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223a"></script>
+<script src="shared/cove-auth.js?v=20261223b"></script>
 <script src="shared/story-swap.js?v=20261223a"></script>
 <script>
 /* The Story Wall (update 14): finished Story Swap stories that BOTH writers chose to share and Dr. Sapna approved.
@@ -83,9 +83,9 @@ const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
 let stories = [], writing = [], level = "all", city = "", loaded = false, missing = false, writingMissing = false;
 let show = /[?&]show=writing/.test(location.search) ? "writing" : "swap";
 const TITLES = {};   // writing task titles, from lessons/content/<place>/writing-<level>.json
-async function title(place, lv) {
-  const k = place + "|" + lv;
-  if (!(k in TITLES)) TITLES[k] = fetch(`lessons/content/${place}/writing-${lv.toLowerCase()}.json`).then((r) => r.json()).then((j) => j.title || "").catch(() => "");
+async function title(place, lv, n) {
+  const k = place + "|" + lv + "|" + (n || 1);
+  if (!(k in TITLES)) TITLES[k] = fetch(`lessons/content/${place}/writing-${lv.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).then((r) => r.json()).then((j) => j.title || "").catch(() => "");
   return TITLES[k];
 }
 document.querySelectorAll("[data-show]").forEach((b) => b.onclick = () => { show = b.dataset.show; draw(); });
@@ -107,7 +107,7 @@ async function load() {
     stories = data || [];
     const r2 = await sb.rpc("writing_wall");
     if (r2.error) writingMissing = true; else writing = r2.data || [];
-    await Promise.all(writing.map(async (w) => { w.title = await title(w.place_id, w.level); }));
+    await Promise.all(writing.map(async (w) => { w.title = await title(w.place_id, w.level, w.lesson); }));
   } catch (e) { stories = []; $("wall").innerHTML = `<p class="empty">We couldn't load the stories just now. Please try again in a moment.</p>`; return; }
   loaded = true;
   if (Cove.Auth.avatarReady) await Cove.Auth.avatarReady();

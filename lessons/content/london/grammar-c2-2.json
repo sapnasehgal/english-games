@@ -1,0 +1,32 @@
+{
+ "place": "london", "level": "C2", "lesson": 2,
+ "title": "Never Before Had Anyone Tried",
+ "topic": "Fronting and inversion for dramatic effect",
+ "explain": [
+  "**Negative and restrictive adverbials** at the start of a clause trigger **inversion** (auxiliary + subject), as in a question: ***Never before had** anyone tried. **Not until** the next morning **did** the police arrive. **Only when** we remember the victims **does** the charm fade. **Little did** they know…*",
+  "**So / Such** fronted for emphasis: ***So large was** the haul that…* · ***Such was** his charm that…*",
+  "**Hardly / Scarcely / No sooner**: ***Hardly had** they started drilling **when** the alarm rang.* · ***No sooner had** they left **than**…*",
+  "**Conditional inversion** (formal): ***Had** the keeper's son **not** arrived…* (= If he hadn't arrived…)",
+  "**Fronting a place or movement** with full inversion of the verb (no auxiliary), common in stories and trailers: ***Behind the door lies** a vault. **Into the room walked** a priest.* This does **not** work with a pronoun subject: *Into the room he walked* (not *walked he*)."
+ ],
+ "examples": [
+  { "en": "**Not until** 1671 **did** anyone try to steal the crown itself.", "note": "Not until + time + auxiliary + subject" },
+  { "en": "**Such was** Blood's nerve **that** he demanded to see the King.", "note": "Such + be + noun phrase + that…" },
+  { "en": "**Had** the horse **not** fallen, he might have escaped.", "note": "= If the horse hadn't fallen (formal)" },
+  { "en": "**Down the lift shaft climbed** two of the gang.", "note": "Place / movement fronted + full verb + noun subject" }
+ ],
+ "es": "Igual que en español literario (*Nunca antes había…*), pero en inglés hay que invertir: *Never **had I** seen…* (no *Never I had seen*).",
+ "ca": "Com en català literari (*Mai abans no havia…*), però en anglès cal invertir: *Little **did they** know…* (no *Little they knew* en aquest registre).",
+ "questions": [
+  { "type": "mcq", "q": "Never before ___ such a daring plan.", "options": ["had anyone attempted", "anyone had attempted", "did anyone attempted"], "explain": "Negative adverbial fronted → auxiliary + subject: **had anyone attempted**." },
+  { "type": "mcq", "q": "___ the guards noticed, the thieves would have escaped.", "options": ["Had not", "Not had", "If had not"], "explain": "Conditional inversion: **Had** + subject + **not** + past participle (= If the guards hadn't noticed)." },
+  { "type": "mcq", "q": "Which sentence is correct?", "options": ["Into the vault crawled the youngest member of the gang.", "Into the vault crawled he.", "Into the vault did crawl the gang."], "explain": "Place/movement fronting uses the **full verb**, and the subject must be a noun phrase, not a pronoun." },
+  { "type": "gap", "q": "Little ___ they know that the police were listening.", "answer": ["did"], "explain": "**Little did** + subject + base verb = they had no idea." },
+  { "type": "gap", "q": "So heavy ___ the crown that he had to flatten it.", "answer": ["was"], "explain": "**So** + adjective + **be** + subject + **that**…" },
+  { "type": "gap", "q": "No sooner had they opened the vault ___ the lights went out.", "answer": ["than"], "explain": "**No sooner** … **than** (but **Hardly** … **when**)." },
+  { "type": "fix", "q": "Only when the film ended we realised who the real victims were.", "answer": "Only when the film ended did we realise who the real victims were.", "explain": "After *Only when + clause*, the **main** clause is inverted: **did we realise**." },
+  { "type": "fix", "q": "Hardly they had started drilling when a neighbour knocked.", "answer": "Hardly had they started drilling when a neighbour knocked.", "explain": "**Hardly had** + subject + past participle … **when**." },
+  { "type": "order", "words": ["Not", "until", "years", "later", "did", "the", "truth", "emerge"], "answer": "Not until years later did the truth emerge", "accept": ["Not until years later did the truth emerge."], "explain": "Not until + time + did + subject + base verb." },
+  { "type": "order", "words": ["Such", "was", "his", "charm", "that", "the", "King", "forgave", "him"], "answer": "Such was his charm that the King forgave him", "accept": ["Such was his charm that the King forgave him."], "explain": "Such + be + noun phrase + that + result." }
+ ]
+}

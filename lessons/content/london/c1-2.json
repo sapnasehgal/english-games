@@ -1,0 +1,43 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 2,
+ "title": "The Fog That Changed the Law",
+ "listening": {
+  "accent": "en-US",
+  "speaker": "Dana, host of the American science podcast Clear Skies",
+  "gender": "female",
+  "script": "Welcome to Clear Skies. Today: the deadliest weather event most people have never heard of. On Friday the fifth of December, 1952, a thick fog settled over London. That wasn't unusual in itself. What made this one different was the weather around it. Trapped under a layer of still, cold air, with almost no wind to blow it away, the smoke from millions of coal fires, factories and power stations simply stayed where it was, for five days. The fog turned yellowish-black. Buses crawled along behind people walking in front with lights, and some events had to be cancelled because the audience couldn't see the stage. At the time, officials linked about four thousand deaths to the smog. Researchers looking at the records much later put the figure closer to twelve thousand. If you've watched The Crown, you may have seen it dramatized there. The real legacy, though, was legal: the Clean Air Act of 1956, which created areas where only smokeless fuel could be burned.",
+  "questions": [
+   { "type": "mcq", "q": "According to Dana, what made the 1952 fog different from other London fogs?", "options": ["Still, cold air trapped the smoke for days.", "It came in the summer.", "It was the first fog in London's history."], "explain": "\"Trapped under a layer of still, cold air, with almost no wind… the smoke… simply stayed where it was.\"" },
+   { "type": "tfng", "q": "The smoke came only from factories.", "answer": "false", "explain": "It came from \"millions of coal fires, factories and power stations\"." },
+   { "type": "mcq", "q": "Why does Dana give two different numbers of deaths?", "options": ["Later research found many more deaths than the first estimate.", "Two different cities were affected.", "Some people recovered later."], "explain": "Officials linked about 4,000 deaths at the time; researchers later put it closer to 12,000." },
+   { "type": "tfng", "q": "The Clean Air Act stopped all fogs in London immediately.", "answer": "ng", "explain": "Dana says the Act created smokeless zones, but she doesn't say how quickly fogs stopped. (In fact, smoky fogs continued for some years.)" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "From Pea-Soupers to Invisible Danger",
+  "paragraphs": [
+   "For more than a century, London was famous for its fog. Nicknamed \"pea-soupers\" because of their thick, greenish-yellow colour, these fogs drifted through Victorian novels and Sherlock Holmes stories, where they made a perfect hiding place for criminals. Romantic as they look on the page, they were in reality a deadly mixture of natural fog and the smoke of millions of coal fires.",
+   "The Great Smog of December 1952 was the worst of them all. Lasting five days, it brought the city almost to a standstill. Ambulances struggled to find their way, and people with weak lungs, many of them elderly or very young, filled the hospitals. Having initially blamed an outbreak of flu for the rising number of deaths, officials were eventually forced to accept that the air itself was to blame.",
+   "Pushed into action by public anger, Parliament passed the Clean Air Act in 1956. Councils could now create smoke control areas, in which only smokeless fuels were allowed, and power stations were gradually moved out of the city. The change was not instant: smoky fogs continued for some years, and one in 1962 is thought to have killed around 750 Londoners. But nothing on the scale of 1952 has happened since.",
+   "Today's pollution is harder to see. Produced mainly by road traffic, gases such as nitrogen dioxide and tiny particles float in the air without turning the sky yellow. Seen from a bridge on a clear day, London may look perfectly clean, yet many of its busiest roads still break legal limits. Determined to tackle the problem, the city introduced an Ultra Low Emission Zone, charging drivers of the most polluting vehicles. Expanded to cover all of Greater London in 2023, it divided opinion sharply: supporters pointed to cleaner air, while critics complained about the cost to drivers on low incomes.",
+   "Looking back, the story of the Great Smog teaches an uncomfortable lesson. It took thousands of deaths to change the law, largely because the danger was so familiar that people had stopped noticing it. The question for today's cities is whether an invisible danger can persuade people to act before a disaster does."
+  ],
+  "glossary": [
+   { "word": "pea-souper", "meaning": "(old, informal) a very thick yellowish fog, like pea soup", "es": "niebla muy espesa", "ca": "boira molt espessa" },
+   { "word": "standstill", "meaning": "a situation in which all movement or activity has stopped", "es": "paralización", "ca": "paralització" },
+   { "word": "outbreak", "meaning": "the sudden start of a disease that spreads", "es": "brote", "ca": "brot" },
+   { "word": "tackle", "meaning": "to try to deal with a difficult problem", "es": "abordar, afrontar", "ca": "abordar, afrontar" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "What does the writer suggest about fog in Victorian novels?", "options": ["It looked romantic in fiction, but was really dangerous.", "Writers invented it; it didn't really exist.", "It helped the police catch criminals."], "explain": "\"Romantic as they look on the page, they were in reality a deadly mixture…\"" },
+   { "type": "tfng", "q": "At first, officials thought something other than the smog was causing the deaths.", "answer": "true", "explain": "\"Having initially blamed an outbreak of flu…, officials were eventually forced to accept that the air itself was to blame.\"" },
+   { "type": "mcq", "q": "What did the Clean Air Act allow councils to do?", "options": ["create areas where only smokeless fuels were allowed", "close all factories in London", "ban cars from the city centre"], "explain": "\"Councils could now create smoke control areas, in which only smokeless fuels were allowed.\"" },
+   { "type": "tfng", "q": "Most of London's roads now meet legal pollution limits.", "answer": "ng", "explain": "The text says \"many of its busiest roads still break legal limits\", but it doesn't say whether most roads meet them." },
+   { "type": "mcq", "q": "Why was the Ultra Low Emission Zone controversial?", "options": ["Some people thought it was unfair on drivers with little money.", "It made the air dirtier.", "It only covered one small street."], "explain": "\"Critics complained about the cost to drivers on low incomes.\"" },
+   { "type": "mcq", "q": "What is the \"uncomfortable lesson\" of the Great Smog?", "options": ["People often ignore a familiar danger until a disaster happens.", "Laws never change anything.", "Fog is more dangerous than traffic."], "explain": "\"The danger was so familiar that people had stopped noticing it.\"" }
+  ]
+ }
+}

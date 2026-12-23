@@ -50,12 +50,30 @@
   const ACT_KEY = "cove-activities";
   Cove.ACTIVITY_NAMES = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };
   Cove.ACTIVITY_PAGES = { read: "index.html", grammar: "grammar.html", writing: "writing.html", speaking: "speaking.html" };
+  /* LESSON 2+ (Dec 23, Dr. Sapna): more lessons per place and level. ?lesson=2 on every lesson page;
+     files <level>-2.json, grammar-<level>-2.json, writing-<level>-2.json, speaking-<level>-2.json;
+     sources.json keys "read-2", "grammar-2"…; progress = activity "read-2" etc. Lesson 2+ gives
+     points, ✓ ticks and a writing card, but NO stamp. Add a place here once ALL its levels are built. */
+  Cove.LESSON_COUNT = { london: 2 };
+  Cove.lessonsFor = (id) => Cove.LESSON_COUNT[id] || 1;
+  Cove.lessonNo = function () {
+    const n = parseInt(new URLSearchParams(global.location ? global.location.search : "").get("lesson"), 10) || 1;
+    return n >= 1 && n <= 9 ? n : 1;
+  };
+  Cove.lessonSuffix = (n) => (n > 1 ? "-" + n : "");
+  Cove.lessonQuery = (n) => (n > 1 ? "&lesson=" + n : "");
   // Activity links for the top of a lesson page (relative to lessons/). Speaking only where it exists.
-  Cove.activityLinksHTML = function (id, level, here) {
+  // With more than one lesson at this place: Lesson 1 / Lesson 2 tabs first.
+  Cove.activityLinksHTML = function (id, level, here, n) {
+    n = n || 1;
     const list = ["read", "grammar", "writing"].concat((EXTRA_ACTIVITIES[id] || []).includes("speaking") ? ["speaking"] : []);
-    return list.map((k) => k === here
+    const count = Cove.lessonsFor(id);
+    const tabs = count > 1 ? Array.from({ length: count }, (_, i) => i + 1).map((k) => k === n
+      ? `<a class="here lesson-tab" href="#" style="background:${"#0E8FB3"}">📘 Lesson ${k}</a>`
+      : `<a class="lesson-tab" href="${Cove.ACTIVITY_PAGES[here] || "index.html"}?place=${id}&level=${level}${Cove.lessonQuery(k)}" style="border:2px solid #0E8FB3">📘 Lesson ${k}</a>`).join("") + `<span style="flex-basis:100%;height:0"></span>` : "";
+    return tabs + list.map((k) => k === here
       ? `<a class="here" href="#">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`
-      : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("");
+      : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}${Cove.lessonQuery(n)}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("");
   };
   Cove.hasActivity = (id, activity) => activity === "read" || (EXTRA_ACTIVITIES[id] || []).includes(activity);
   Cove.LEVELS = LEVELS;
@@ -126,7 +144,20 @@
     missing(id, level) { const d = this.done(id, level); return this.required(id).filter((k) => !d[k]); },
     // Record a finished activity. Grammar and Listen & read need 80%; writing counts when finished.
     complete(id, level, activity, pct) {
-      const passed = activity === "writing" || activity === "speaking" || pct >= PASS;
+      const base = String(activity).split("-")[0];
+      const passed = base === "writing" || base === "speaking" || pct >= PASS;
+      if (base !== activity) {   // Lesson 2+: points and ✓ ticks, no stamp
+        if (passed) {
+          const a = readActs();
+          a[id] = a[id] || {}; a[id][level] = a[id][level] || {};
+          const old = a[id][level][activity];
+          a[id][level][activity] = { pct: Math.max(pct || 0, old ? old.pct : 0), date: old ? old.date : Cove.localDate() };
+          localStorage.setItem(ACT_KEY, JSON.stringify(a));
+          const auth = Cove.Auth;
+          if (auth && auth.state && auth.state.user && auth.saveActivity) auth.saveActivity(id, level, activity, pct || 0).catch(() => {});
+        }
+        return { passed, stamped: false, already: false, missing: [], lesson: Number(activity.split("-")[1]) };
+      }
       const result = { passed, stamped: false, already: !!this.get(id, level), missing: [] };
       if (passed) {
         const a = readActs();
@@ -164,6 +195,15 @@
   /* What to show after an activity: the new stamp, or which activities are still needed.
      Links are relative to the lessons/ folder. */
   Cove.stampStatusHTML = function (place, level, result, targetLevel) {
+    if (result.lesson) {
+      if (!result.passed) return "";
+      const n = result.lesson, done = Cove.passport.done(place.id, level);
+      const acts = Cove.passport.required(place.id);
+      const left = acts.filter((k) => !done[k + "-" + n]);
+      return `<div class="stamp-status"><p><b>📘 Lesson ${n}: ${acts.filter((k) => done[k + "-" + n]).map((k) => Cove.ACTIVITY_NAMES[k] + " ✓").join(" · ")}</b></p>
+        ${left.length ? `<p>Still to do in Lesson ${n}:</p><p class="row" style="justify-content:center">${left.map((k) => `<a class="btn ghost" href="${Cove.ACTIVITY_PAGES[k]}?place=${place.id}&level=${level}&lesson=${n}">${Cove.ACTIVITY_NAMES[k]}</a>`).join("")}</p>` : `<p>🎉 You finished every activity in ${place.name} Lesson ${n} (${level})!</p>`}
+        <p class="note">Lesson ${n} gives you points and ✓ ticks (your stamps come from Lesson 1).${acts.includes("writing") ? " A final copy of your writing unlocks a new collector card!" : ""}</p></div>`;
+    }
     const q = `?place=${place.id}&level=${level}`;
     const stampBox = (svg, w) => `<div class="big-stamp land" style="width:${w}px;margin:6px auto 10px">${svg}</div>`;
     if (result.stamped) {
@@ -202,6 +242,7 @@
   Cove.EXAMS = { A2: "A2 Key", B1: "B1 Preliminary", B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
   const EXAM_WRITING = {
     london: { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)" },
+    "london-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (report)", C2: "Writing Part 2 (review)" },
     newyork: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)", C2: "Writing Part 2 (article)" },
     novascotia: { C2: "Writing Part 2 (article)" },
     seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
@@ -212,6 +253,9 @@
   };
   // Shown as "Good practice for: …" so students (and native-speaker children) don't think it IS the exam
   Cove.examLabel = function (placeId, level, activity) {
+    const suf = String(activity).includes("-") ? "-" + String(activity).split("-")[1] : "";
+    activity = String(activity).split("-")[0];
+    if (suf) placeId = placeId + suf;   // EXAM_WRITING["london-2"] for Lesson 2 writing tasks
     const exam = Cove.EXAMS[level];
     if (!exam) return "";
     const g = `Good practice for: Cambridge ${exam}`;
@@ -273,14 +317,17 @@
     if (!refs.length && !orig) return;
     const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     // Harvard-style reference: Who (n.d.) Title. Available at: URL (Accessed: date).
-    const cite = (x) => `${esc(x.who)} (${esc(x.year || "n.d.")}) <i>${esc(x.title)}</i>. Available at: <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--deep-sea);word-break:break-all">${esc(x.url)}</a> (Accessed: ${esc(data.accessed || "")}).`;
-    const intro = activity === "read"
-      ? (list.includes("translated")
+    const cite = (x) => `${esc(x.who)} (${esc(x.year || "n.d.")}) <i>${esc(x.title)}</i>. Available at: <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--deep-sea);word-break:break-all">${esc(x.url)}</a> (Accessed: ${esc(x.accessed || data.accessed || "")}).`;
+    const base = String(activity).split("-")[0];
+    const intro = base === "read"
+      ? (list.includes("quoted")
+        ? "The texts were written for The Teaching Cove. Short quotations from books, films or reviews are used only to discuss and review them; they belong to their authors. Sources:"
+        : list.includes("translated")
         ? "The texts were written for The Teaching Cove. The quoted extracts come from a classic story (public domain), translated into English by The Teaching Cove. Sources:"
         : list.includes("excerpt")
         ? "The texts were written for The Teaching Cove, except the quoted extract from a classic book (public domain, copied exactly). Sources:"
         : "The listening and reading texts were written for The Teaching Cove. The facts in them come from:")
-      : activity === "grammar"
+      : base === "grammar"
         ? "Grammar explanations were written for The Teaching Cove, based on:"
         : (orig ? "The model text was written for The Teaching Cove (it is original)." + (refs.length ? " Facts and grammar come from:" : "") : "Sources:");
     const [first, ...more] = refs;

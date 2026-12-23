@@ -468,7 +468,7 @@
   // Draft 2, 3… after the teacher sent a piece back, or the final copy after "Final draft" (update 7)
   async function saveWritingDraft({ first, text, word_count, draft, final }) {
     if (!supabase || !state.user) throw new Error("Please log in first.");
-    const row = { user_id: state.user.id, place_id: first.place_id, level: first.level, text, word_count, notes: {},
+    const row = { user_id: state.user.id, place_id: first.place_id, level: first.level, text, word_count, notes: Number((first.notes || {}).lesson) > 1 ? { lesson: Number(first.notes.lesson) } : {},
       first_id: first.id, draft, status: final ? "final" : "submitted" };
     const { error } = await withTimeout(supabase.from("writing_submissions").insert(row), 12000);
     if (error) throw error;
@@ -562,7 +562,7 @@
   async function getMySpeaking(limit = 50) {
     if (!supabase || !state.user) return [];
     const { data, error } = await withTimeout(supabase.from("speaking_submissions")
-      .select("id, created_at, place_id, level, seconds, audio_path, feedback, feedback_at")
+      .select("id, created_at, place_id, level, seconds, audio_path, feedback, feedback_at, notes")
       .eq("user_id", state.user.id).order("created_at", { ascending: false }).limit(limit), 12000);
     if (error) throw error;
     const rows = data || [];

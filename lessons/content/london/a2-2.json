@@ -1,0 +1,41 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 2,
+ "title": "Animals with a Story",
+ "listening": {
+  "accent": "en-GB",
+  "speaker": "Priya, a zookeeper at London Zoo",
+  "gender": "female",
+  "script": "Good morning, everyone, and welcome to London Zoo! My name is Priya, and I'm a zookeeper here. This zoo is very old. It opened in 1828, almost two hundred years ago. But at first, only scientists could visit. Ordinary people couldn't come in until 1847. Now, follow me, please. Here are the penguins. They're my favourite animals, because they're very funny and very clever. In a few minutes, we're going to give them their fish. Were you here last year? Then you saw the old penguin pool. This one is much bigger! After the penguins, we're going to see the gorillas. Please don't give the animals any food, and don't knock on the glass. Thank you!",
+  "questions": [
+   { "type": "mcq", "q": "What is Priya's job?", "options": ["zookeeper", "scientist", "bus driver"], "explain": "She says: \"I'm a zookeeper here.\"" },
+   { "type": "mcq", "q": "When did the zoo open?", "options": ["in 1828", "in 1847", "in 1928"], "explain": "\"It opened in 1828.\" Ordinary people could come in from 1847." },
+   { "type": "mcq", "q": "Why does Priya like penguins?", "options": ["They are funny and clever.", "They are big and strong.", "They are quiet and shy."], "explain": "\"They're very funny and very clever.\"" },
+   { "type": "tf", "q": "Visitors can give the animals food.", "answer": "false", "explain": "\"Please don't give the animals any food.\"" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Two Famous Animals",
+  "paragraphs": [
+   "London Zoo is in Regent's Park. It opened in 1828, and it was one of the first zoos for scientists in the world. In 1853, it opened the first public aquarium, a building with fish tanks for visitors.",
+   "One of the zoo's most famous animals was Jumbo, a young African elephant. He arrived in 1865. He was very big and very popular, and he gave rides to children on his back. But in 1882, the zoo sold Jumbo to an American circus. Many people were sad and angry. They didn't want him to go!",
+   "Another famous animal was Winnie, a black bear from Canada. She came to the zoo during the First World War. Winnie was very gentle. A little boy, Christopher Robin Milne, loved her, so he gave her name to his teddy bear. His father, A. A. Milne, wrote stories about that teddy bear: Winnie-the-Pooh!"
+  ],
+  "glossary": [
+   { "word": "scientists", "meaning": "people who study nature, animals, plants and more", "es": "científicos", "ca": "científics" },
+   { "word": "aquarium", "meaning": "a building or a glass box where people can watch fish", "es": "acuario", "ca": "aquari" },
+   { "word": "circus", "meaning": "a travelling show with animals, clowns and acrobats", "es": "circo", "ca": "circ" },
+   { "word": "gentle", "meaning": "kind and calm, not rough", "es": "dócil, tranquilo", "ca": "dòcil, tranquil" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "Where is London Zoo?", "options": ["in Regent's Park", "in Hyde Park", "next to the river"], "explain": "\"London Zoo is in Regent's Park.\"" },
+   { "type": "mcq", "q": "What opened at the zoo in 1853?", "options": ["the first public aquarium", "the first elephant house", "a circus"], "explain": "\"In 1853, it opened the first public aquarium.\"" },
+   { "type": "tf", "q": "Jumbo gave rides to children.", "answer": "true", "explain": "\"He gave rides to children on his back.\"" },
+   { "type": "tf", "q": "People were happy when Jumbo left.", "answer": "false", "explain": "\"Many people were sad and angry.\"" },
+   { "type": "mcq", "q": "Where was Winnie from?", "options": ["Canada", "America", "Africa"], "explain": "\"Winnie, a black bear from Canada.\"" },
+   { "type": "mcq", "q": "Who was Christopher Robin Milne?", "options": ["a boy who loved Winnie", "a zookeeper", "a circus owner"], "explain": "\"A little boy, Christopher Robin Milne, loved her.\"" }
+  ]
+ }
+}

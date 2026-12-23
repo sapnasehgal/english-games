@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "C2", "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Why Do We Root for the Thieves?",
+ "task": "Give a **long turn** on this question: **Why are heist and con-artist stories so popular, and is it harmless fun or do they glamorise crime?** Refer to at least one film, series, book or real case you know. Consider **both sides**, and finish with your own position. Use some **fronting or inversion** for emphasis. Don't read: look at your cue cards and talk!",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Maya", "accent": "en-US", "gender": "female",
+  "title": "The Pleasure of the Perfect Plan",
+  "parts": [
+   { "label": "Why we love them", "text": "I think the appeal of heist stories has very little to do with money. What we really enjoy is competence: watching a group of people who are extremely good at something solve an impossible puzzle. Rarely do we get to see a plan that complicated actually work, so it's deeply satisfying.", "note": "Open with a clear **claim**, then explain it. *Rarely do we…* adds emphasis." },
+   { "label": "The case against", "text": "That said, these stories are carefully built to hide the costs. The victim is usually a bank, a casino or a billionaire, so nobody seems to get hurt. Real cases are messier. Take the Hatton Garden burglary: the films focused on the charming old thieves, but many of the people who lost their valuables were ordinary small business owners.", "note": "Present the **other side** with a concrete example." },
+   { "label": "My position", "text": "So, is it harmless? Mostly, yes, because audiences know the difference between a story and real life. But only when a story shows us the victims does it become something more than a game. The best ones do both: they let us enjoy the plan, and then make us feel slightly guilty about enjoying it. Thank you.", "note": "A **nuanced** conclusion, not just yes or no." }
+  ]
+ },
+ "useful": ["The appeal lies in…", "What we really enjoy is…", "Rarely do we…", "That said,", "Take … for example:", "Only when … does…", "On balance,", "I'd argue that…"],
+ "think": [
+  "Which heist, con-artist or true-crime story will you mention? What happens in it?",
+  "Why do people enjoy these stories? (cleverness, teamwork, rule-breaking, suspense…)",
+  "What do these stories hide or leave out?",
+  "What is your position? Harmless fun, glamorising crime, or something in between?"
+ ],
+ "cards": [
+  { "label": "Why we love them", "hint": "The real appeal" },
+  { "label": "The case against", "hint": "What's hidden + example" },
+  { "label": "My position", "hint": "Nuanced conclusion" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I referred to at least one real film, series, book or case.",
+  "I considered both sides before giving my own position.",
+  "I used fronting or inversion for emphasis at least twice.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should films and series about real crimes need permission from the victims?",
+  "Why do you think Charles II pardoned Colonel Blood?",
+  "Is it ever acceptable to admire a criminal?",
+  "If you were writing a heist story, who would the victim be, and why?"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "place": "london", "level": "A2", "lesson": 2,
+ "genre": "Email",
+ "title": "My Animal Day Out",
+ "task": "Write an **email to a friend** about a day when you saw animals: at a zoo, a farm, an aquarium, a park, the beach or even at home. Say **where you were**, **what animals you saw** and **how you felt**. Use **was / were** and the **past simple**, and ask your friend **one question** at the end.",
+ "words": [60, 90],
+ "model": {
+  "title": "Hi Sam!",
+  "parts": [
+   { "label": "Start", "text": "Hi Sam! How are you? Last Sunday, I was at an aquarium in my town with my grandma.", "note": "Say hello, then **when**, **where** and **who**." },
+   { "label": "What happened", "text": "There were hundreds of fish, and they were all different colours. My favourite animal was a big turtle. It was very old and very slow. Then a man gave food to the sharks. It was scary but exciting!", "note": "*There were*, *was*, *gave*: the past of *be* and the past simple." },
+   { "label": "End", "text": "Were you at home all weekend? Did you see the football match? Write soon! Love, Marta", "note": "End with a **question** for your friend and a friendly goodbye." }
+  ]
+ },
+ "useful": ["Hi …!", "Last weekend, I was at…", "There was / There were…", "My favourite animal was…", "It was…", "Were you…?", "Did you…?", "Write soon!", "Love, / Bye for now,"],
+ "think": [
+  "Where were you? Who was with you?",
+  "Which animals did you see? Choose two or three.",
+  "What was your favourite animal? Why?",
+  "How did you feel? What question can you ask your friend?"
+ ],
+ "plan": [
+  { "label": "Start", "hint": "Hello + when, where, who", "starters": ["Hi …! How are you?", "Last …, I was at…", "I went to … with…"] },
+  { "label": "What happened", "hint": "The animals you saw and your favourite", "starters": ["There were…", "My favourite animal was…", "It was very…"] },
+  { "label": "End", "hint": "How you felt + a question for your friend", "starters": ["It was a … day!", "Were you…?", "Did you…?", "Write soon!"] }
+ ],
+ "checklist": [
+  "My email starts with *Hi* and ends with a friendly goodbye.",
+  "I used **was** and **were** correctly.",
+  "I used the past simple (for example: *saw, went, gave*).",
+  "I asked my friend a question (with *Were you…?* or *Did you…?*).",
+  "Every sentence starts with a capital letter and ends with a full stop or a question mark."
+ ],
+ "improve": "Add a describing word for one animal (for example: *a **tiny** fish*, *a **noisy** parrot*)."
+}

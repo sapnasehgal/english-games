@@ -105,11 +105,11 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
-<script src="../shared/passport.js?v=20261223b"></script>
+<script src="../shared/passport.js?v=20261223c"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261223a"></script>
+<script src="../shared/cove-auth.js?v=20261223b"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -122,6 +122,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
 const params = new URLSearchParams(location.search);
 const placeId = params.get('place') || 'london';
+const LN = Cove.lessonNo(), SUF = Cove.lessonSuffix(LN), LQ = Cove.lessonQuery(LN);   // Lesson 2+ (Dec 23)
 const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
 let targetLvl = 'C2';
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
@@ -129,7 +130,7 @@ let data = null, step = 1, work = null;
 const STEPS = ['Listen', 'Think', 'Cue cards', 'Speak', 'Check'];
 const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#8E74C8', '#D99A1E', '#C95C54'];
 const MAX_CUE_WORDS = 5;
-const saveKey = () => `cove-speaking-${placeId}-${level}`;
+const saveKey = () => `cove-speaking-${placeId}-${level}${SUF}`;
 const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 let takes = [];         // this visit's recordings: { url, blob, seconds } (never saved on the device)
@@ -160,22 +161,22 @@ async function load() {
   $('levels').innerHTML = levels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.onclick = () => {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap'); takes = [];
-    history.replaceState(null, '', `?place=${placeId}&level=${level}`); load();
+    history.replaceState(null, '', `?place=${placeId}&level=${level}${LQ}`); load();
   });
-  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'speaking');
+  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'speaking', LN);
   ['taskCard', 'stepCard', 'discussCard', 'missing'].forEach((id) => $(id).hidden = true);
   try {
-    const res = await fetch(`content/${placeId}/speaking-${level.toLowerCase()}.json`);
+    const res = await fetch(`content/${placeId}/speaking-${level.toLowerCase()}${SUF}.json`);
     if (!res.ok) throw new Error('missing');
     data = await res.json();
-    Cove.showSources(placeId, level, 'speaking');
+    Cove.showSources(placeId, level, 'speaking' + SUF);
   } catch (e) {
     $('title').textContent = `${place.name} speaking`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
   }
   work = loadLocal() || freshWork();
   const [min, max] = data.seconds;
   $('title').textContent = data.title;
-  $('sub').textContent = `${level} · ${data.genre} · ${mmss(min)}–${mmss(max)} minutes`;
+  $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${mmss(min)}–${mmss(max)} minutes`;
   $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
   $('taskCard').hidden = false;
   renderDiscuss();
@@ -392,12 +393,12 @@ async function finish() {
   if (words(work.reflect) < 3) { $('stepMsg').textContent = 'Answer the last question first (a short sentence is fine).'; Cove.sound.play('try'); return; }
   let pointsHTML = '';
   if (!work.done) {
-    const score = new Cove.Score({ game: 'speaking-' + placeId, level });
+    const score = new Cove.Score({ game: 'speaking-' + placeId + SUF, level });
     pointsHTML = Cove.breakdownHTML(score.finish({ perfect: data.checklist.every((c, i) => work.checks[i]) }));
   }
   work.done = true; saveLocal();
   Cove.sound.play('win');
-  const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'speaking', 100), targetLvl);
+  const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'speaking' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You planned, practised and gave your talk. Every time you speak, it gets easier!</div>
     <div class="send-box" id="sendBox">Checking…</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
@@ -419,7 +420,7 @@ async function renderSend() {
   $('sendBtn').onclick = async () => {
     $('sendBtn').disabled = true; $('sendBtn').textContent = 'Sending…';
     try {
-      await A.saveSpeaking({ place: placeId, level, blob: take.blob, seconds: take.seconds, notes: { cards: work.cards, checks: work.checks, reflect: work.reflect } });
+      await A.saveSpeaking({ place: placeId, level, blob: take.blob, seconds: take.seconds, notes: { ...(LN > 1 ? { lesson: LN } : {}), cards: work.cards, checks: work.checks, reflect: work.reflect } });
       box.innerHTML = '✅ Sent! Dr. Sapna\'s feedback will appear on your <a href="../my-writing.html">My work</a> page.';
       take.sent = true;
     } catch (e) {
@@ -430,7 +431,7 @@ async function renderSend() {
 }
 
 /* Permission prompt: logged-in students without a signed form (once per visit) */
-const consentURL = () => `../consent.html?back=${encodeURIComponent(`lessons/speaking.html?place=${placeId}&level=${level}`)}`;
+const consentURL = () => `../consent.html?back=${encodeURIComponent(`lessons/speaking.html?place=${placeId}&level=${level}${LQ}`)}`;
 async function askPermission() {
   const A = Cove.Auth;
   if (!A?.state.user || sessionStorage.getItem('cove-consent-later')) return;

@@ -1,0 +1,50 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 2,
+ "title": "London's Most Audacious Heists",
+ "listening": {
+  "accent": "en-GB",
+  "speaker": "Kit, a film critic on a British radio programme, reading a trailer she has written for an imaginary heist film",
+  "gender": "female",
+  "script": "Every heist film trailer is the same, so I wrote one myself. Ready? In a city of nine million people, one street holds more diamonds than any other. Behind a door that hasn't been opened in years lies a vault no one has ever breached. Four men. Combined age: almost three hundred. One long weekend. Never before had anyone tried something so ridiculous. Only when the drill fell silent did they realise what they had done. Coming soon. Right. Let's take that apart. Notice the grammar first: trailers love putting things in unusual places. Behind a door lies a vault. Never before had anyone tried. Those inversions sound dramatic precisely because nobody talks like that. Then there's the formula: a seemingly impossible target, a team of misfits, one last job. And the twist in this case is that it's mostly true. In April 2015, over the Easter bank holiday, a gang of mostly older men drilled through the concrete wall of a safe deposit vault in Hatton Garden, London's jewellery quarter. The judge said the raid had been described as the largest burglary in English legal history. Films followed, of course, and they cast the thieves as lovable old rogues. What the trailers leave out is everyone else: the people who lost their savings, and the police work, cameras and bugged cars, that caught the gang within weeks.",
+  "questions": [
+   { "type": "mcq", "q": "Why, according to Kit, do trailers use structures like \"Never before had anyone tried\"?", "options": ["Because they sound dramatic and unlike everyday speech.", "Because they are easier for audiences to understand.", "Because they are more grammatically correct."], "explain": "\"Those inversions sound dramatic precisely because nobody talks like that.\"" },
+   { "type": "tfng", "q": "Kit thinks the Hatton Garden story fits the heist-film formula surprisingly well.", "answer": "true", "explain": "After describing the formula, she says \"the twist in this case is that it's mostly true\"." },
+   { "type": "mcq", "q": "What is Kit's main criticism of the films about Hatton Garden?", "options": ["They ignore the victims and the police investigation.", "They change the date of the burglary.", "They make the thieves look too young."], "explain": "\"What the trailers leave out is everyone else: the people who lost their savings, and the police work… that caught the gang.\"" },
+   { "type": "tfng", "q": "All the stolen jewellery was eventually returned to its owners.", "answer": "ng", "explain": "Kit doesn't say. (In reality, much of it was never recovered.)" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Parson Who Stole the Crown",
+  "paragraphs": [
+   "Of all the crimes ever attempted in London, few can match the sheer nerve of Thomas Blood. In the spring of 1671, a clergyman began visiting the Jewel House at the Tower of London, where the elderly keeper, Talbot Edwards, would show the royal regalia to visitors. The \"parson\" was charming, generous and endlessly talkative; he even proposed a marriage between his nephew and the keeper's daughter. On 9 May, he arrived with his \"nephew\", who was in fact his own son, and two companions. Once inside, they struck Edwards down, flattened the crown with a mallet so that it would fit under a cloak, and began filing the sceptre in half. Had the keeper's son not arrived home unexpectedly that very day, they might have got away. Instead, after a chase, Blood was caught, still clutching the crown.",
+   "What happened next is the real mystery. Blood refused to talk to anyone but the King. Charles II saw him in person. A few months later, Blood was not only pardoned but given a pension, and he was soon a familiar face at court. The diarist John Evelyn, who sat at the same dinner table as Blood soon afterwards, was as baffled as anyone:",
+   "> 10th May, 1671. Dined at Mr. Treasurer's,[1] in company with Monsieur De Grammont and several French noblemen, and one Blood, that impudent, bold fellow who had not long before attempted to steal the imperial crown itself out of the Tower, pretending only curiosity of seeing the regalia there, when, stabbing the keeper, though not mortally, he boldly went away with it through all the guards, taken only by the accident of his horse falling down. How he came to be pardoned, and even received into favor, not only after this, but several other exploits almost as daring both in Ireland and here, I could never come to understand. Some believed he became a spy of several parties, being well with the sectaries[2] and enthusiasts, and did his Majesty services that way, which none alive could do so well as he; but it was certainly the boldest attempt, so the only treason of this sort that was ever pardoned. This man had not only a daring but a villanous, unmerciful look, a false countenance, but very well-spoken and dangerously insinuating.",
+   "Notice how Evelyn's version differs from the one above. In his account, Blood gets away \"through all the guards\" and is caught only when his horse falls; the keeper's son plays no part. Diaries feel like eyewitness evidence, but this one is dated the day after the robbery while describing a pardon that came later, which suggests that Evelyn wrote it up afterwards, from gossip, as people often did. Even so, his portrait of Blood, a man with a villainous face who is nonetheless \"dangerously insinuating\", is exactly the figure that later storytellers fell in love with: the charming rogue.",
+   "Fast-forward almost 350 years. Over the Easter weekend of 2015, a gang of mostly older men let themselves into a building in Hatton Garden, London's jewellery quarter, climbed down a lift shaft and drilled through the wall of a safe deposit vault. So large was the haul, estimated at up to £14 million, that the raid was described in court as the largest burglary in English legal history. Within weeks, however, the police had caught them, thanks to cameras, bugged cars and, according to reports, rather too much boasting in the pub. Much of the jewellery has never been found.",
+   "Little did the gang know that they were about to become folk heroes. Newspapers gave them jokey nicknames about their age; films portrayed them as lovable pensioners pulling off one last job. And here lies the uncomfortable question that links 1671 and 2015. We root for the thief when the crime looks like a game of wits against a faceless institution. Only when we remember the keeper lying injured on the floor, or the jewellers who lost a lifetime's work, does the charm begin to fade."
+  ],
+  "footnotes": [
+   "Mr. Treasurer: Sir Thomas Clifford, a royal minister. In his notes on the diary, the editor William Bray pointed out that Blood stole the crown on 9 May, \"the very day before\" this entry, so the \"not long before\" and the pardon cannot really fit a single day.",
+   "sectaries and enthusiasts: in the 1600s, members of radical religious groups outside the Church of England."
+  ],
+  "glossary": [
+   { "word": "audacious", "meaning": "showing a willingness to take bold, surprising risks", "es": "audaz", "ca": "audaç" },
+   { "word": "regalia", "meaning": "the crown, sceptre and other objects used by a king or queen on official occasions", "es": "insignias reales", "ca": "insígnies reials" },
+   { "word": "impudent", "meaning": "rude and lacking respect, with no shame", "es": "insolente, descarado", "ca": "insolent, descarat" },
+   { "word": "insinuating", "meaning": "(here) able to win people's trust in a smooth, sly way", "es": "zalamero, insinuante", "ca": "llagoter, insinuant" },
+   { "word": "countenance", "meaning": "(formal) a person's face or expression", "es": "semblante", "ca": "semblant" },
+   { "word": "haul", "meaning": "a large amount of stolen goods", "es": "botín", "ca": "botí" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "How, according to the writer's own account, was Blood's plan defeated?", "options": ["The keeper's son came home unexpectedly.", "The guards recognised the crown under his cloak.", "Edwards refused to open the Jewel House."], "explain": "\"Had the keeper's son not arrived home unexpectedly that very day, they might have got away.\"" },
+   { "type": "mcq", "q": "What puzzles Evelyn most about Blood?", "options": ["why the King forgave him and even favoured him", "how he managed to enter the Tower", "why he wanted the crown"], "explain": "\"How he came to be pardoned, and even received into favor… I could never come to understand.\"" },
+   { "type": "tfng", "q": "Evelyn suggests that Blood may have been useful to the King as a spy.", "answer": "true", "explain": "\"Some believed he became a spy of several parties… and did his Majesty services that way.\"" },
+   { "type": "mcq", "q": "Why does the writer doubt that Evelyn wrote his entry on 10 May?", "options": ["It mentions a pardon that only came later.", "Evelyn was not in London that year.", "The handwriting is different."], "explain": "The entry is \"dated the day after the robbery while describing a pardon that came later\"." },
+   { "type": "tfng", "q": "The Hatton Garden gang spent the money from the burglary on houses abroad.", "answer": "ng", "explain": "The text says much of the jewellery has never been found, but nothing about how the money was spent." },
+   { "type": "mcq", "q": "According to the writer, when does our sympathy for thieves fade?", "options": ["when we remember the real victims", "when the thieves are caught", "when the stolen goods are very valuable"], "explain": "\"Only when we remember the keeper lying injured on the floor, or the jewellers who lost a lifetime's work, does the charm begin to fade.\"" }
+  ]
+ }
+}

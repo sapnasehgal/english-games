@@ -1,0 +1,32 @@
+{
+ "place": "london", "level": "B2", "lesson": 2,
+ "title": "He'd Been Running for Hours",
+ "topic": "Past perfect continuous vs past perfect simple",
+ "explain": [
+  "**Past perfect continuous** = **had been** + **-ing**. It describes an activity that was **in progress up to** a moment in the past: *He **had been running** for three hours when he collapsed.*",
+  "It often explains the **cause** of a past situation: *She was exhausted because she **had been training** all day.*",
+  "It is common with **for** and **since**, and with **how long**: *How long **had** they **been waiting** when the race started?*",
+  "**Past perfect simple** (**had** + past participle) focuses on a **finished result** or a **number**: *He **had run** 40 kilometres.* (not *had been running 40 kilometres*)",
+  "State verbs (*know, be, have* = possess, *believe*) normally don't use the continuous: *They **had known** each other for years.*"
+ ],
+ "examples": [
+  { "en": "London **had been living** with rationing for years when it hosted the Games.", "note": "An activity in progress up to 1948" },
+  { "en": "Her eyes were red because she **had been crying**.", "note": "Continuous = the cause we can see" },
+  { "en": "By the end of the Games, she **had won** four gold medals.", "note": "A number / completed result → past perfect simple" },
+  { "en": "We **had known** the coach since we were children.", "note": "*know* is a state verb → not continuous" }
+ ],
+ "es": "*had been + -ing* = *había estado + gerundio*: *He had been running* (había estado corriendo). Con cantidades usa *had + participio*: *had won four medals*.",
+ "ca": "*had been + -ing* = *havia estat + gerundi*: *She had been training* (havia estat entrenant). Amb quantitats: *had + participi* (*had scored three goals*).",
+ "questions": [
+  { "type": "mcq", "q": "The runners were tired because they ___ in the heat for hours.", "options": ["had been running", "had run", "were running"], "explain": "Activity in progress up to a past moment + cause → **had been running**." },
+  { "type": "mcq", "q": "By the end of the race, he ___ more than 40 kilometres.", "options": ["had run", "had been running", "has run"], "explain": "A distance / completed result → **had run**." },
+  { "type": "mcq", "q": "They ___ each other for ten years before they became teammates.", "options": ["had known", "had been knowing", "were knowing"], "explain": "*Know* is a state verb → **had known**." },
+  { "type": "gap", "q": "The pitch was wet because it ___ (rain) all morning.", "answer": ["had been raining"], "explain": "A visible result of an activity in progress → **had been raining**." },
+  { "type": "gap", "q": "When the race finally started, the crowd ___ (wait) for over an hour.", "answer": ["had been waiting"], "explain": "An activity in progress up to a past moment, with *for* → **had been waiting**." },
+  { "type": "gap", "q": "By 1948, Britain ___ (not / host) the Olympics for forty years.", "answer": ["hadn't hosted", "had not hosted"], "explain": "A completed period seen from 1948, with a negative → **hadn't hosted**." },
+  { "type": "fix", "q": "She had been winning three races before lunch.", "answer": "She had won three races before lunch.", "explain": "A number of completed actions → **had won**, not the continuous." },
+  { "type": "fix", "q": "I was so hungry because I didn't eat since breakfast.", "answer": "I was so hungry because I hadn't eaten since breakfast.", "explain": "Up to a past moment, with *since* → past perfect: **hadn't eaten**." },
+  { "type": "order", "words": ["He", "had", "been", "waiting", "for", "an", "hour"], "answer": "He had been waiting for an hour", "accept": ["He had been waiting for an hour."], "explain": "Subject + had been + -ing + for + time." },
+  { "type": "order", "words": ["How", "long", "had", "they", "been", "training"], "answer": "How long had they been training", "accept": ["How long had they been training?"], "explain": "How long + had + subject + been + -ing?" }
+ ]
+}

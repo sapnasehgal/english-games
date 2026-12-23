@@ -16,6 +16,7 @@
   .intro { display: grid; grid-template-columns: 120px 1fr; gap: 22px; align-items: center; }
   .intro .stamp-preview { width: 120px; opacity: .35; transform: rotate(-8deg); }
   .intro .stamp-preview.earned { opacity: 1; }
+  .intro.no-stamp { grid-template-columns: 1fr; }   /* Lesson 2+: no stamp picture */
   .intro h1 { margin: 0 0 4px; color: var(--deep-sea); font-size: clamp(26px, 3.6vw, 36px); line-height: 1.1; }
   .intro .sub { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
   .intro-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -188,14 +189,15 @@
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
 <script src="../shared/cove-speech.js"></script>
-<script src="../shared/passport.js?v=20261223b"></script>
+<script src="../shared/passport.js?v=20261223c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261223a"></script>
+<script src="../shared/cove-auth.js?v=20261223b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const placeId = params.get('place') || 'london';
+const LN = Cove.lessonNo(), SUF = Cove.lessonSuffix(LN), LQ = Cove.lessonQuery(LN);   // Lesson 2+ (Dec 23)
 const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 if (!Cove.LEVELS.includes(level)) level = 'A2';
@@ -221,16 +223,18 @@ async function load() {
   }
   const availableLevels = Cove.passport.availableLevels(targetLevel);
   if (!availableLevels.includes(level)) level = targetLevel;
-  $('actLinks').innerHTML = Cove.activityLinksHTML(placeId, level, 'read');
+  $('actLinks').innerHTML = Cove.activityLinksHTML(placeId, level, 'read', LN);
   $('levels').innerHTML = availableLevels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
-    history.replaceState(null, '', `?place=${placeId}&level=${level}`);
+    history.replaceState(null, '', `?place=${placeId}&level=${level}${LQ}`);
     load();
   }));
   const earned = Cove.passport.get(place.id, level);
   $('stampPreview').innerHTML = Cove.stampSVG(place, level, earned && earned.date);
   $('stampPreview').classList.toggle('earned', !!earned);
+  $('stampPreview').hidden = LN > 1;   // Lesson 2+: no stamp
+  $('stampPreview').parentElement.classList.toggle('no-stamp', LN > 1);
 
   if (!place.ready) {
     $('title').textContent = `${place.name} is coming soon`;
@@ -239,10 +243,10 @@ async function load() {
     return;
   }
   try {
-    const r = await fetch(`content/${place.id}/${level.toLowerCase()}.json`);
+    const r = await fetch(`content/${place.id}/${level.toLowerCase()}${SUF}.json`);
     if (!r.ok) throw new Error();
     lesson = await r.json();
-    Cove.showSources(place.id, level, 'read');
+    Cove.showSources(place.id, level, 'read' + SUF);
   } catch (e) {
     $('title').textContent = 'The lesson could not load';
     $('sub').textContent = 'Please open it from the website (not as a file on your computer).';
@@ -250,7 +254,7 @@ async function load() {
   }
   listenScore = readScore = null; plays = 0;
   $('title').textContent = lesson.title;
-  $('sub').textContent = `${place.name}, ${place.country} · Level ${level} · ${earned ? `Stamp earned (${earned.pct}%)` : `Stamp: ${Cove.passport.required(place.id).map((k) => Cove.ACTIVITY_NAMES[k] + (Cove.passport.done(place.id, level)[k] ? ' ✓' : '')).join(' + ')}`}`;
+  $('sub').textContent = LN > 1 ? `${place.name}, ${place.country} · 📘 Lesson ${LN} · Level ${level} · points and ✓ ticks` : `${place.name}, ${place.country} · Level ${level} · ${earned ? `Stamp earned (${earned.pct}%)` : `Stamp: ${Cove.passport.required(place.id).map((k) => Cove.ACTIVITY_NAMES[k] + (Cove.passport.done(place.id, level)[k] ? ' ✓' : '')).join(' + ')}`}`;
   setSteps(1);
   renderListening();
   $('readPart').hidden = true;
@@ -438,7 +442,7 @@ function showResult() {
   const right = listenScore.right + readScore.right;
   const total = listenScore.total + readScore.total;
   const pct = Math.round(right / total * 100);
-  const res = Cove.passport.complete(place.id, level, 'read', pct);
+  const res = Cove.passport.complete(place.id, level, 'read' + SUF, pct);
   const saved = Cove.passport.get(place.id, level);
   const box = $('resultPart');
   setSteps(res.passed ? 4 : 3);
@@ -449,12 +453,12 @@ function showResult() {
       <div class="score">${right} / ${total}</div>
       <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total} · ${pct}%</p>
       <div class="actions"><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
-    if (saved) { $('stampPreview').innerHTML = Cove.stampSVG(place, level, saved.date); $('stampPreview').classList.add('earned'); }
+    if (saved && LN === 1) { $('stampPreview').innerHTML = Cove.stampSVG(place, level, saved.date); $('stampPreview').classList.add('earned'); }
   } else {
     const need = Math.ceil(total * Cove.PASS_MARK / 100);
     box.innerHTML = `<h2>Good effort!</h2>
       <div class="score">${right} / ${total}</div>
-      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total}. You need ${need} out of ${total} (80%) for this part of the stamp. Look at the explanations above, then try again. You can do it!</p>
+      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total}. You need ${need} out of ${total} (80%) ${LN > 1 ? 'to get the ✓ tick' : 'for this part of the stamp'}. Look at the explanations above, then try again. You can do it!</p>
       <div class="actions"><button class="btn primary big" id="retry" type="button">Try again</button><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
     box.querySelector('#retry').addEventListener('click', () => { load(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }

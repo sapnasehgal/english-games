@@ -71,10 +71,10 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
-<script src="../shared/passport.js?v=20261223b"></script>
+<script src="../shared/passport.js?v=20261223c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261223a"></script>
+<script src="../shared/cove-auth.js?v=20261223b"></script>
 <script>
 /* Writing activity. Content: content/<place>/writing-<level>.json
    Five steps: 1 Model (see how good writing works) · 2 Think (your own ideas) · 3 Plan
@@ -86,13 +86,14 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
 const params = new URLSearchParams(location.search);
 const placeId = params.get('place') || 'london';
+const LN = Cove.lessonNo(), SUF = Cove.lessonSuffix(LN), LQ = Cove.lessonQuery(LN);   // Lesson 2+ (Dec 23)
 const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
 let targetLvl = 'C2';   // the student's profile level (for the country flag stamp)
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 let data = null, step = 1, work = null;
 const STEPS = ['Model', 'Think', 'Plan', 'Write', 'Check'];
 const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#8E74C8', '#D99A1E', '#C95C54'];
-const saveKey = () => `cove-writing-${placeId}-${level}`;
+const saveKey = () => `cove-writing-${placeId}-${level}${SUF}`;
 const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
 
 function saveLocal() { localStorage.setItem(saveKey(), JSON.stringify(work)); }
@@ -123,21 +124,21 @@ async function load() {
   $('levels').innerHTML = levels.map((l) => `<button type="button" data-level="${l}" class="${l === level ? 'active' : ''}">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.onclick = () => {
     level = b.dataset.level; Cove.level.set(level); Cove.sound.play('tap');
-    history.replaceState(null, '', `?place=${placeId}&level=${level}`); load();
+    history.replaceState(null, '', `?place=${placeId}&level=${level}${LQ}`); load();
   });
-  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'writing');
+  $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'writing', LN);
   ['taskCard', 'stepCard', 'missing'].forEach((id) => $(id).hidden = true);
   try {
-    const res = await fetch(`content/${placeId}/writing-${level.toLowerCase()}.json`);
+    const res = await fetch(`content/${placeId}/writing-${level.toLowerCase()}${SUF}.json`);
     if (!res.ok) throw new Error('missing');
     data = await res.json();
-    Cove.showSources(placeId, level, 'writing');
+    Cove.showSources(placeId, level, 'writing' + SUF);
   } catch (e) {
     $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
   }
   work = loadLocal() || freshWork();
   $('title').textContent = data.title;
-  $('sub').textContent = `${level} · ${data.genre} · ${data.words[0]}–${data.words[1]} words`;
+  $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${data.words[0]}–${data.words[1]} words`;
   $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
   $('taskCard').hidden = false;
   go(work.step || 1);
@@ -255,7 +256,7 @@ async function finish() {
   const allTicked = data.checklist.every((c, i) => work.checks[i]);
   let pointsHTML = '';
   if (!work.done) {
-    const score = new Cove.Score({ game: 'writing-' + placeId, level });
+    const score = new Cove.Score({ game: 'writing-' + placeId + SUF, level });
     const b = score.finish({ perfect: allTicked });
     pointsHTML = Cove.breakdownHTML(b);
   }
@@ -263,12 +264,12 @@ async function finish() {
   let saved = 'Your writing is saved on this device.';
   if (Cove.Auth?.state.user && Cove.Auth.saveWriting) {
     try {
-      await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect } });
+      await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { ...(LN > 1 ? { lesson: LN } : {}), think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect } });
       saved = 'Your writing is saved to your account, so Dr. Sapna can read it. 📬';
     } catch (e) { saved = "Saved on this device. (We couldn't reach your account just now. Try Save again later.)"; }
   }
   Cove.sound.play('win');
-  const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'writing', 100), targetLvl);
+  const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'writing' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You thought about your ideas, planned, wrote and improved your work. That's what good writers do.<br>${saved}</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="copyBtn">Copy my writing</button><button class="btn ghost" type="button" id="newBtn">Start a new piece</button>
     <a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}">🎤 Speaking</a>` : ''}${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;

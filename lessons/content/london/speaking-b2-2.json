@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "B2", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Moment It All Paid Off",
+ "task": "Talk about a time when **something you had been working towards finally happened**: a match, a concert, an exam, a game level, a performance, a goal you set yourself. Say **what you had been doing** to prepare, **what happened** on the day, and **how you felt**. Use the **past perfect continuous**. Don't read: look at your cue cards and talk!",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Ryan", "accent": "en-US", "gender": "male",
+  "title": "My First Real Concert",
+  "parts": [
+   { "label": "Before", "text": "Last spring, I played guitar in my first real concert, at a youth festival in my town. I'd been practicing the same three songs every evening for about four months, and honestly, my family had been begging me to stop!", "note": "**had been + -ing** for the preparation leading up to the day." },
+   { "label": "The day", "text": "On the day, I was a mess. I hadn't slept well because I'd been worrying all night. Then, halfway through the second song, a string broke. For a second, I just froze.", "note": "Past simple for the events, past perfect for what happened earlier." },
+   { "label": "Afterwards", "text": "But I'd practiced so much that I just kept going on five strings, and nobody even noticed. When we finished, people cheered, and it felt amazing. All those boring evenings had finally paid off. Thanks for listening!", "note": "Finish with your **feelings** and what you learned." }
+  ]
+ },
+ "useful": ["I'd been … for … months", "I'd been working towards…", "I hadn't … because I'd been…", "On the day,", "Halfway through,", "It finally paid off.", "Looking back,"],
+ "think": [
+  "What had you been working towards? (match, exam, concert, game, challenge…)",
+  "What had you been doing to prepare? For how long?",
+  "What happened on the day? Did anything go wrong?",
+  "How did you feel afterwards? What did you learn?"
+ ],
+ "cards": [
+  { "label": "Before", "hint": "I'd been … for …" },
+  { "label": "The day", "hint": "What happened" },
+  { "label": "Afterwards", "hint": "Feelings + lesson" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I used the past perfect continuous (*I'd been practising…*).",
+  "I used the past perfect simple for a finished result (*I had learned…*).",
+  "I told the story in a clear order.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you like your city to host the Olympics or the World Cup? Why (not)?",
+  "Is it more important to win, or to take part?",
+  "Do you prefer playing sport or watching it?",
+  "Dorando Pietri became famous for losing. Can you think of other famous 'losers'?"
+ ]
+}

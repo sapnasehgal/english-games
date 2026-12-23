@@ -104,14 +104,14 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261218b"></script>
-<script src="shared/passport.js?v=20261223b"></script>
+<script src="shared/passport.js?v=20261223c"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261218b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223a"></script>
+<script src="shared/cove-auth.js?v=20261223b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -297,9 +297,12 @@ function flash(el, text) { const s = document.createElement("span"); s.className
 
 /* ---------- Writing and talks ---------- */
 const lessonCache = {};
-function lessonFile(kind, placeId, level) {
-  const key = `${kind}-${placeId}-${level}`;
-  if (!lessonCache[key]) lessonCache[key] = fetch(`lessons/content/${placeId}/${kind}-${level.toLowerCase()}.json`).then((r) => r.ok ? r.json() : null).catch(() => null);
+// Lesson 2+ (Dec 23): the lesson number is saved in Draft 1's notes.lesson
+const lessonNoOf = (kind, r) => { const f = kind === "writing" && r.first_id ? (D.writing.find((x) => x.id === r.first_id) || r) : r; return Number((f.notes || {}).lesson) || 1; };
+const lessonTag = (kind, r) => { const n = lessonNoOf(kind, r); return n > 1 ? ` · Lesson ${n}` : ""; };
+function lessonFile(kind, placeId, level, n) {
+  const key = `${kind}-${placeId}-${level}-${n || 1}`;
+  if (!lessonCache[key]) lessonCache[key] = fetch(`lessons/content/${placeId}/${kind}-${level.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).then((r) => r.ok ? r.json() : null).catch(() => null);
   return lessonCache[key];
 }
 function renderWork(kind) {
@@ -330,7 +333,7 @@ function cardHTML(kind, r) {
   const isW = kind === "writing";
   const has = (r.feedback || "").trim();
   return `<details class="card" data-id="${r.id}">
-    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}</h3>${whoHTML(r.user_id)}
+    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag(kind, r)}</h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${isW ? r.word_count + " words" : Math.floor(r.seconds / 60) + ":" + String(r.seconds % 60).padStart(2, "0") + " min"}</span>
       ${has ? '<span class="tag ok">✓ feedback given</span>' : '<span class="tag wait">needs feedback</span>'}</summary>
     <div class="inside">
@@ -348,7 +351,7 @@ async function openCard(kind, d) {
   if (r && kind === "writing" && r.first_id) r = D.writing.find((x) => x.id === r.first_id) || r; // notes are saved with Draft 1
   if (!r || d.dataset.loaded) return;
   d.dataset.loaded = "1";
-  const lesson = await lessonFile(kind, r.place_id, r.level);
+  const lesson = await lessonFile(kind, r.place_id, r.level, Number((r.notes || {}).lesson) || 1);
   const n = r.notes || {};
   const items = [];
   if (kind === "writing") {
@@ -459,7 +462,7 @@ function pieceHTML(t) {
           <span class="fbmsg">${r.feedback_at && st !== "submitted" ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div>
         <p class="muted" style="font-size:13px;margin:6px 0 0"><b>Send back</b>: the student reads your changes and tips, then writes Draft ${n + 1}. <b>Final Draft</b>: the student makes your last corrections and submits the final copy.</p></div>`;
   return `<details class="card" data-id="${r.id}">
-    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)} <span class="draftno">${draftName(r)}</span></h3>${whoHTML(r.user_id)}
+    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag("writing", r)} <span class="draftno">${draftName(r)}</span></h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${r.word_count} words</span>
       ${DRAFT_TAG[st](n)}</summary>
     <div class="inside">

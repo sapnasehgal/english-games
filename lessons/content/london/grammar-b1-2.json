@@ -1,0 +1,32 @@
+{
+ "place": "london", "level": "B1", "lesson": 2,
+ "title": "Children Used to Work",
+ "topic": "used to and would for past habits",
+ "explain": [
+  "**used to** + base verb = something that happened often in the past, or was true for a long time, but **isn't true now**: *Children **used to** work in factories.*",
+  "Negative: **didn't use to** (no *d*). Question: **Did** you **use to**…? *Did you **use to** have a teddy bear?*",
+  "**would** + base verb = repeated actions in the past, often in stories: *Every morning, the children **would** stand up and say 'Good morning, sir!'*",
+  "**would** is only for **actions**, not states. Use **used to** for states (*be, have, live, like, know*): *This building **used to be** a warehouse* (not *would be*).",
+  "For one action at one time, use the **past simple**: *Dr Barnardo **opened** the school in 1877* (not *used to open*)."
+ ],
+ "examples": [
+  { "en": "Victorian children **used to** write on slates.", "note": "A past habit that isn't true now" },
+  { "en": "We **didn't use to** have homework at my old school.", "note": "Negative: didn't use to (not *didn't used to*)" },
+  { "en": "Every day, my grandma **would** walk two miles to school.", "note": "would = a repeated action in a story" },
+  { "en": "I **used to** love dinosaurs.", "note": "*love* is a state → used to, not would" }
+ ],
+ "es": "**used to** = *solía / antes + verbo*: *I used to play* (yo solía jugar). Ojo: en negativa es *didn't **use** to*.",
+ "ca": "**used to** = *solia / abans + verb*: *She used to live here* (abans vivia aquí). En negativa: *didn't **use** to*.",
+ "questions": [
+  { "type": "mcq", "q": "Many Victorian children ___ sell flowers in the street.", "options": ["used to", "use to", "were use to"], "explain": "Past habit → **used to** + base verb." },
+  { "type": "mcq", "q": "This museum ___ a warehouse.", "options": ["used to be", "would be", "was used to"], "explain": "*Be* is a state, so **used to be**, not *would be*." },
+  { "type": "mcq", "q": "In 1877, Dr Barnardo ___ a free school.", "options": ["opened", "used to open", "would open"], "explain": "One action at one time → past simple **opened**." },
+  { "type": "gap", "q": "When I was little, I ___ (not / like) vegetables.", "answer": ["didn't use to like", "did not use to like"], "explain": "Negative: **didn't use to** + base verb. *Like* is a state, so not *would*." },
+  { "type": "gap", "q": "___ you use to walk to primary school?", "answer": "Did", "explain": "Question: **Did** + subject + **use to** + verb." },
+  { "type": "gap", "q": "Every evening, my grandad ___ (read) us a story. (Use *would*.)", "answer": ["would read"], "explain": "A repeated action → **would read**." },
+  { "type": "fix", "q": "I didn't used to have a phone.", "answer": "I didn't use to have a phone.", "explain": "After *didn't*, use the base form: didn't **use** to." },
+  { "type": "fix", "q": "My family would live in a small flat.", "answer": "My family used to live in a small flat.", "explain": "*Live* is a state here → **used to live** (not *would*)." },
+  { "type": "order", "words": ["Children", "used", "to", "write", "on", "slates"], "answer": "Children used to write on slates", "accept": ["Children used to write on slates."], "explain": "Subject + used to + base verb + rest." },
+  { "type": "order", "words": ["Did", "your", "parents", "use", "to", "play", "outside"], "answer": "Did your parents use to play outside", "accept": ["Did your parents use to play outside?"], "explain": "Did + subject + use to + base verb + rest." }
+ ]
+}

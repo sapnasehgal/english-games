@@ -1,0 +1,32 @@
+{
+ "place": "london", "level": "C1", "lesson": 2,
+ "title": "Trapped Under the Cold Air",
+ "topic": "Participle clauses (-ing, -ed and having + past participle)",
+ "explain": [
+  "A **participle clause** replaces a longer clause and makes writing more concise. The subject is not repeated, so it must be the **same** as the subject of the main clause.",
+  "**Present participle (-ing)**: an action happening at the same time, or a reason: ***Lasting** five days, the smog brought the city to a standstill.* (= Because it lasted five days…)",
+  "**Past participle (-ed / irregular)**: a **passive** meaning: ***Trapped** under cold air, the smoke stayed over the city.* (= The smoke was trapped…)",
+  "**Perfect participle (having + past participle)**: one action **completed before** another: ***Having blamed** the flu at first, officials later changed their minds.*",
+  "Avoid **dangling participles**: *~~Walking to school, the fog was terrible.~~* (The fog wasn't walking!) → *Walking to school, **I** could hardly see the road.*"
+ ],
+ "examples": [
+  { "en": "**Pushed** into action by public anger, Parliament passed a new law.", "note": "Passive meaning: Parliament was pushed" },
+  { "en": "**Looking** back, the story teaches an uncomfortable lesson.", "note": "A fixed expression (also: *Generally speaking, Judging by…*)" },
+  { "en": "**Having read** the report, the minister called a meeting.", "note": "First she read it, then she called the meeting" },
+  { "en": "**Not knowing** what to do, the passengers stayed on the bus.", "note": "Negative: *not* before the participle" }
+ ],
+ "es": "Como en español (*Habiendo leído el informe, …*), el sujeto del participio debe ser el mismo que el de la oración principal.",
+ "ca": "Com en català (*Havent llegit l'informe, …*), el subjecte del participi ha de ser el mateix que el de l'oració principal.",
+ "questions": [
+  { "type": "mcq", "q": "___ under a layer of cold air, the smoke could not escape.", "options": ["Trapped", "Trapping", "Having trapped"], "explain": "The smoke **was** trapped → passive → past participle **Trapped**." },
+  { "type": "mcq", "q": "___ the warning, many people stayed at home.", "options": ["Having heard", "Heard", "Being heard"], "explain": "First they heard the warning, then they stayed at home → **Having heard**." },
+  { "type": "mcq", "q": "Which sentence is correct?", "options": ["Looking out of the window, I couldn't see the street.", "Looking out of the window, the street was invisible.", "Looked out of the window, I couldn't see the street."], "explain": "The subject must be the person looking: **I**. In the second sentence, the street is 'looking' (a dangling participle)." },
+  { "type": "gap", "q": "___ (not / know) how dangerous the air was, people kept their fires burning.", "answer": ["Not knowing"], "explain": "Negative participle clause: **Not knowing**." },
+  { "type": "gap", "q": "___ (build) in the 1930s, the power station burned huge amounts of coal.", "answer": ["Built"], "explain": "The power station **was** built → **Built**." },
+  { "type": "gap", "q": "___ (live) near a busy road, she decided to buy an air purifier.", "answer": ["Living"], "explain": "Reason / same time, active → **Living** (= Because she lived…)." },
+  { "type": "fix", "q": "Driving through the fog, a lamp post appeared in front of us.", "answer": "Driving through the fog, we saw a lamp post appear in front of us.", "accept": ["Driving through the fog, we saw a lamp post in front of us.", "As we were driving through the fog, a lamp post appeared in front of us.", "While we were driving through the fog, a lamp post appeared in front of us."], "explain": "Dangling participle: the lamp post wasn't driving! Make **we** the subject, or use a full clause." },
+  { "type": "fix", "q": "Having finished the report, it was sent to the council.", "answer": "Having finished the report, we sent it to the council.", "accept": ["Having finished the report, they sent it to the council.", "Having finished the report, I sent it to the council.", "Having finished the report, she sent it to the council.", "Having finished the report, he sent it to the council."], "explain": "The report didn't finish itself. The subject must be the **person** who finished it." },
+  { "type": "order", "words": ["Expanded", "in", "2023,", "the", "zone", "divided", "opinion"], "answer": "Expanded in 2023, the zone divided opinion", "accept": ["Expanded in 2023, the zone divided opinion."], "explain": "Past participle clause (passive) + main clause with the same subject." },
+  { "type": "order", "words": ["Having", "seen", "the", "data,", "the", "mayor", "acted", "quickly"], "answer": "Having seen the data, the mayor acted quickly", "accept": ["Having seen the data, the mayor acted quickly."], "explain": "Perfect participle clause (first action) + main clause." }
+ ]
+}

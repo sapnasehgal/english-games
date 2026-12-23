@@ -1,0 +1,32 @@
+{
+ "place": "london", "level": "A2", "lesson": 2,
+ "title": "Was Jumbo Big?",
+ "topic": "was / were and past simple questions",
+ "explain": [
+  "**Was** and **were** are the past of *be*: I / he / she / it **was** · you / we / they **were**.",
+  "Negatives: **wasn't** (was not), **weren't** (were not). *The bear **wasn't** dangerous.*",
+  "Questions with *be*: put **was / were** first. **Was** Jumbo big? **Were** the penguins funny?",
+  "Questions with other verbs: **Did** + subject + base verb. **Did** you **see** the gorillas? **Where did** Winnie **come** from?",
+  "Short answers: Yes, he **was**. / No, they **weren't**. / Yes, I **did**. / No, she **didn't**."
+ ],
+ "examples": [
+  { "en": "Jumbo **was** very popular.", "note": "he / she / it → was" },
+  { "en": "The children **were** sad when he left.", "note": "they → were" },
+  { "en": "**Was** Winnie dangerous? No, she **wasn't**.", "note": "Question: Was + subject…? Short answer: No, she wasn't." },
+  { "en": "**When did** the zoo **open**? It **opened** in 1828.", "note": "Question word + did + subject + base verb" }
+ ],
+ "es": "Con *be* no se usa **did**: *Was it big?* (no *Did it was big?*). Con los otros verbos, sí: *Did you see…?*",
+ "ca": "Amb *be* no es fa servir **did**: *Were they happy?* (no *Did they were happy?*). Amb els altres verbs, sí: *Did you go…?*",
+ "questions": [
+  { "type": "mcq", "q": "Jumbo ___ a very big elephant.", "options": ["was", "were", "did"], "explain": "he / she / it → **was**." },
+  { "type": "mcq", "q": "The penguins ___ very funny yesterday.", "options": ["were", "was", "did"], "explain": "they → **were**." },
+  { "type": "mcq", "q": "___ you at the zoo last Saturday?", "options": ["Were", "Did", "Was"], "explain": "A question with *be* and *you*: **Were** you…?" },
+  { "type": "gap", "q": "___ you see the gorillas? Yes, I did.", "answer": "Did", "explain": "*See* is not *be*, so we use **Did** + subject + base verb." },
+  { "type": "gap", "q": "Was Winnie dangerous? No, she ___.", "answer": "wasn't", "accept": ["was not"], "explain": "Short answer: No, she **wasn't**." },
+  { "type": "gap", "q": "Where ___ Winnie come from? She came from Canada.", "answer": "did", "explain": "Question word + **did** + subject + base verb." },
+  { "type": "fix", "q": "Did the bear was gentle?", "answer": "Was the bear gentle?", "explain": "With *be*, don't use *did*: **Was** the bear gentle?" },
+  { "type": "fix", "q": "The children was sad.", "answer": "The children were sad.", "explain": "*Children* is plural → **were**." },
+  { "type": "order", "words": ["Was", "the", "elephant", "very", "popular"], "answer": "Was the elephant very popular", "accept": ["Was the elephant very popular?"], "explain": "Question with *be*: Was + subject + rest." },
+  { "type": "order", "words": ["When", "did", "Jumbo", "leave", "the", "zoo"], "answer": "When did Jumbo leave the zoo", "accept": ["When did Jumbo leave the zoo?"], "explain": "Question word + did + subject + base verb + rest." }
+ ]
+}

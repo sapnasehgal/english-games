@@ -1,0 +1,37 @@
+{
+ "place": "london", "level": "C1", "lesson": 2,
+ "genre": "Report",
+ "title": "Cleaner Air Where I Live",
+ "task": "Your local council wants young people's views on **air quality and pollution** in your town or neighbourhood. Write a **report** for the council. **Describe** the main causes of pollution where you live, **evaluate** anything that has already been done about it, and **recommend** two or three realistic actions. Use headings, a formal style, and at least two **participle clauses**.",
+ "words": [250, 320],
+ "model": {
+  "title": "Report: Air Quality in Riverside",
+  "parts": [
+   { "label": "Introduction", "text": "The aim of this report is to outline the main sources of air pollution in the Riverside area, to assess recent measures, and to make recommendations. It is based on a survey of 40 students at Riverside Secondary School and on my own observations.", "note": "Say the **aim** and where your information comes from." },
+   { "label": "Main causes", "text": "Situated next to the ring road, the school is surrounded by traffic for most of the day. Students reported that queues of cars dropping children off create clouds of exhaust fumes at the gates every morning. Wood-burning stoves, increasingly popular in nearby houses, add to the problem in winter.", "note": "Headings + facts. *Situated next to…* is a participle clause." },
+   { "label": "Current measures", "text": "Introduced two years ago, the 'school street' scheme, which closes the road outside the gates at peak times, has clearly reduced congestion. However, having simply moved to neighbouring streets, many cars are now causing the same problem a few metres away.", "note": "**Evaluate**: what works, what doesn't." },
+   { "label": "Recommendations", "text": "I would therefore recommend extending the scheme to the surrounding streets, creating a safe cycle route from the town centre, and planting a hedge along the ring road. Taken together, these measures would make a real difference at relatively low cost.", "note": "Clear, realistic recommendations with *I would recommend… / It is suggested that…*" }
+  ]
+ },
+ "useful": ["The aim of this report is to…", "It is based on…", "It appears that…", "A significant number of…", "Having been introduced…, the scheme…", "However,", "I would therefore recommend…", "Taken together,"],
+ "think": [
+  "Where does pollution come from in your area? (traffic, heating, factories, airports, farms…)",
+  "Where do you notice it most? At what time of day?",
+  "Has anything been done about it already? Does it work?",
+  "What two or three realistic things could the council do? Who would pay? Who might object?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "Aim + your information", "starters": ["The aim of this report is to…", "It is based on…"] },
+  { "label": "Main causes", "hint": "Two or three causes with details", "starters": ["Situated…, ", "The main source of pollution is…", "In addition, …"] },
+  { "label": "Current measures", "hint": "What has been done; does it work?", "starters": ["Introduced in…, ", "This has led to…", "However, …"] },
+  { "label": "Recommendations", "hint": "Two or three realistic actions", "starters": ["I would therefore recommend…", "It would also be advisable to…", "Taken together, …"] }
+ ],
+ "checklist": [
+  "My report has a title and headings.",
+  "I described causes, evaluated what has been done, and made recommendations.",
+  "I used at least two participle clauses, with the right subject (no dangling participles).",
+  "My style is formal and impersonal (*It appears that…*, not *I reckon…*).",
+  "My recommendations are realistic and specific."
+ ],
+ "improve": "Turn two short sentences into one with a participle clause (for example: *The scheme was introduced in 2024. It has reduced traffic.* → *Introduced in 2024, the scheme has reduced traffic.*)."
+}

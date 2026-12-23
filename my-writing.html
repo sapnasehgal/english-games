@@ -87,10 +87,10 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261218b"></script>
-<script src="shared/passport.js?v=20261223b"></script>
+<script src="shared/passport.js?v=20261223c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223a"></script>
+<script src="shared/cove-auth.js?v=20261223b"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261218b"></script>
@@ -157,7 +157,7 @@ function pieceHTML(t, i) {
       </div></div>`;
   }
   return `<details class="piece" ${i === 0 || st === "returned" || st === "approved" ? "open" : ""}>
-    <summary><h2>${esc(placeName(r.place_id))} · ${esc(r.level)}<span class="pill">${draftName(r)}</span></h2>
+    <summary><h2>${esc(placeName(r.place_id))} · ${esc(r.level)}${Number((first.notes || {}).lesson) > 1 ? " · Lesson " + Number(first.notes.lesson) : ""}<span class="pill">${draftName(r)}</span></h2>
       <span class="meta">${day(r.created_at)} · ${r.word_count} words</span>${BADGE[st](r)}</summary>
     <div class="inside">${older ? `<p class="meta" style="margin:0 0 6px">Earlier drafts</p>${older}` : ""}${body}</div>
   </details>`;
@@ -303,7 +303,7 @@ async function render() {
     const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
     $("talks").innerHTML = talks.length ? talks.map((t, i) => `
       <details class="piece" ${i === 0 || t.feedback ? "open" : ""}>
-        <summary><h2>${esc(placeName(t.place_id))} · ${esc(t.level)}</h2>
+        <summary><h2>${esc(placeName(t.place_id))} · ${esc(t.level)}${Number((t.notes || {}).lesson) > 1 ? " · Lesson " + Number(t.notes.lesson) : ""}</h2>
           <span class="meta">${day(t.created_at)} · ${mmss(t.seconds)}</span>
           ${t.feedback ? '<span class="badge new">💬 Feedback</span>' : '<span class="badge wait">Waiting for feedback</span>'}</summary>
         <div class="inside">

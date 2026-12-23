@@ -1,0 +1,43 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Growing Up in Victorian London",
+ "listening": {
+  "accent": "en-GB",
+  "speaker": "Mr Hughes, a volunteer who plays a Victorian teacher at a museum in east London",
+  "gender": "male",
+  "script": "Good morning, class! Sit up straight, please. Welcome to our Victorian classroom. This building next to the canal used to be a warehouse. Then, in 1877, Dr Barnardo opened a free school here for poor children from the East End. Children didn't use to write on paper, because paper was expensive. They used to write on small slates with chalk, and then wipe them clean. Lessons were very strict. When the teacher came in, the children would all stand up and say \"Good morning, sir!\" Nobody would talk without permission. But many children didn't come to school every day. Their families needed money, so they would sell flowers or matches in the street instead. Now, take your slates, please, and write your name.",
+  "questions": [
+   { "type": "mcq", "q": "What was the building before it was a school?", "options": ["a warehouse", "a church", "a factory"], "explain": "\"This building next to the canal used to be a warehouse.\"" },
+   { "type": "mcq", "q": "Why didn't children write on paper?", "options": ["It was expensive.", "The teacher didn't allow it.", "There were no pens."], "explain": "\"Paper was expensive.\"" },
+   { "type": "tf", "q": "The children would stand up when the teacher came in.", "answer": "true", "explain": "\"The children would all stand up and say 'Good morning, sir!'\"" },
+   { "type": "mcq", "q": "Why did some children miss school?", "options": ["Their families needed money.", "The school was too far away.", "They were ill."], "explain": "\"Their families needed money, so they would sell flowers or matches in the street.\"" }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Small Hands, Hard Work",
+  "paragraphs": [
+   "Today, children in Britain must go to school. But 170 years ago, in Victorian London, many children didn't go to school at all. Instead, they used to work, often for many hours a day.",
+   "Some children used to sweep the road. Streets were dirty and full of horses, so a crossing sweeper would clean a path for rich people, and hope for a coin. Others would sell newspapers, flowers or matches. Mudlarks used to search the mud of the River Thames for things to sell, like coal, rope or old metal.",
+   "One of the worst jobs was climbing chimneys. Chimney sweeps used to send small boys up inside narrow chimneys to clean them. It was dark, dirty and very dangerous. After many years of campaigns, a law in 1875 finally stopped this.",
+   "Slowly, things changed. A law in 1870 built many new schools, and from 1880, all children aged five to ten had to go to school. It wasn't easy at first: many poor families still needed their children's money.",
+   "So next time you don't feel like going to school, remember the children who never had the chance!"
+  ],
+  "glossary": [
+   { "word": "sweep", "meaning": "to clean the floor or the ground with a brush", "es": "barrer", "ca": "escombrar" },
+   { "word": "coin", "meaning": "a small round piece of metal money", "es": "moneda", "ca": "moneda" },
+   { "word": "narrow", "meaning": "not wide; there is only a little space from one side to the other", "es": "estrecho", "ca": "estret" },
+   { "word": "campaigns", "meaning": "organised work by people to change something, for example a law", "es": "campañas", "ca": "campanyes" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "What did many Victorian children do instead of going to school?", "options": ["They worked.", "They played in parks.", "They stayed at home."], "explain": "\"Instead, they used to work, often for many hours a day.\"" },
+   { "type": "mcq", "q": "What did a crossing sweeper do?", "options": ["cleaned a path across the road", "cleaned chimneys", "sold newspapers"], "explain": "\"A crossing sweeper would clean a path for rich people.\"" },
+   { "type": "tf", "q": "Mudlarks searched the river mud for things to sell.", "answer": "true", "explain": "\"Mudlarks used to search the mud of the River Thames for things to sell.\"" },
+   { "type": "mcq", "q": "Why were small boys used to clean chimneys?", "options": ["The chimneys were narrow.", "They were stronger than men.", "They were paid more."], "explain": "Small boys could fit inside \"narrow chimneys\"." },
+   { "type": "tf", "q": "From 1870, all children had to go to school.", "answer": "false", "explain": "The 1870 law built schools. School became compulsory for children aged five to ten from 1880." },
+   { "type": "tf", "q": "After 1880, every poor family was happy to send their children to school.", "answer": "false", "explain": "\"It wasn't easy at first: many poor families still needed their children's money.\"" }
+  ]
+ }
+}

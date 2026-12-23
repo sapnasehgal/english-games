@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "A2", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "An Old Photo",
+ "task": "Choose an **old photo** of you or your family (or imagine one). Give a short talk about it: **who was there**, **where you were**, and **what happened that day**. Use **was / were** and the past simple. Don't read: look at your cue cards and talk!",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Leo", "accent": "en-GB", "gender": "male",
+  "title": "Me and My Dad at the Beach",
+  "parts": [
+   { "label": "Start", "text": "Hello! This is an old photo of me and my dad. I was four years old, and we were at the beach in summer.", "note": "Say **who** and **where** at the start: *I was… We were…*" },
+   { "label": "What happened", "text": "It was very hot. First, we made a big sandcastle. Then a dog ran onto it and broke it! I was angry, but my dad was laughing.", "note": "Tell the story of the photo with the past simple: *made, ran, broke*." },
+   { "label": "End", "text": "I love this photo because my dad looks so happy. It was a great day. Thank you for listening!", "note": "Say **why** you like the photo, then finish politely." }
+  ]
+ },
+ "useful": ["This is a photo of…", "I was … years old.", "We were at…", "It was…", "First,", "Then", "I love this photo because…", "Thank you for listening!"],
+ "think": [
+  "Who is in the photo? How old were you?",
+  "Where were you? What was the weather like?",
+  "What happened that day?",
+  "Why do you like this photo?"
+ ],
+ "cards": [
+  { "label": "Start", "hint": "Who? Where? How old?" },
+  { "label": "What happened", "hint": "Two things that day" },
+  { "label": "End", "hint": "Why I like it" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **was** and **were** (*I was four. We were at the beach.*).",
+  "I used the past simple for what happened.",
+  "I looked up from my cue cards (I didn't read).",
+  "I said why I like the photo."
+ ],
+ "discuss": [
+  "Do you have a favourite old photo? Who is in it?",
+  "Were you a noisy child or a quiet child?",
+  "Which animal was your favourite when you were little?",
+  "Do you prefer photos on a phone or printed photos? Why?"
+ ]
+}

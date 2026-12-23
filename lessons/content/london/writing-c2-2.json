@@ -1,0 +1,37 @@
+{
+ "place": "london", "level": "C2", "lesson": 2,
+ "genre": "Review",
+ "title": "Rooting for the Thieves",
+ "task": "A website for young people is running a series called **Crime on Screen and Page**. Write a **review** of a heist, mystery, con-artist or true-crime **film, series or book** that you know well. Don't just retell the plot: evaluate **how it makes us sympathise with (or judge) the criminals**, what it **leaves out**, and whether you would **recommend** it. Use at least two examples of **fronting or inversion** for effect.",
+ "words": [300, 380],
+ "model": {
+  "title": "Charming, Clever and Completely Dishonest",
+  "parts": [
+   { "label": "Hook", "text": "Rarely does a film make you want a gang of burglars to succeed quite as much as this one does. Within ten minutes, you know every member of the crew, their debts, their jokes and their one weakness, and you are hoping, against all your principles, that the vault door will open.", "note": "Open with a **fronted** structure that makes the reader curious. No plot summary yet." },
+   { "label": "What works", "text": "The script is sharp, the pacing relentless, and the final twist genuinely clever. What makes it work, though, is the casting: so likeable are the thieves that the security guards, all faceless and humourless, become the villains almost by default.", "note": "**Evaluate** with precise vocabulary (*relentless, genuinely, by default*)." },
+   { "label": "What it leaves out", "text": "And that is precisely the problem. Nowhere in two hours do we meet the people whose savings were in those boxes. The film invites us to admire the plan while carefully hiding its cost, a trick as skilful as any the gang pulls off.", "note": "The critical **angle**: what the story makes invisible." },
+   { "label": "Verdict", "text": "Should you watch it? Absolutely, but with your eyes open. Enjoy the craft, then ask yourself who the film wanted you to forget.", "note": "A clear **recommendation** with a memorable final line." }
+  ]
+ },
+ "useful": ["Rarely does…", "Not until the final scene do we…", "So convincing is… that…", "What makes it work is…", "Nowhere does the film…", "It invites us to…", "a guilty pleasure", "Should you watch it?"],
+ "think": [
+  "Which heist, mystery or true-crime film, series or book will you review? Why did you choose it?",
+  "How does it make you like (or dislike) the criminals? (casting, humour, music, their reasons…)",
+  "What or who does it leave out? Victims? Police? Consequences?",
+  "Would you recommend it? To whom? With what warning?"
+ ],
+ "plan": [
+  { "label": "Hook", "hint": "A fronted/inverted opening; no plot summary", "starters": ["Rarely does…", "Seldom have I…", "Never has a…"] },
+  { "label": "What works", "hint": "Evaluate craft: script, acting, pacing, style", "starters": ["What makes it work is…", "So … is … that…"] },
+  { "label": "What it leaves out", "hint": "Your critical angle", "starters": ["And that is precisely the problem.", "Nowhere do we…", "It invites us to…"] },
+  { "label": "Verdict", "hint": "Clear recommendation + final line", "starters": ["Should you watch it?", "Only if…", "Ultimately, …"] }
+ ],
+ "checklist": [
+  "My review evaluates; it doesn't just retell the plot.",
+  "I explained how the story makes us feel about the criminals.",
+  "I discussed what the story leaves out.",
+  "I used at least two examples of fronting or inversion, correctly.",
+  "My recommendation is clear, and my final sentence is memorable."
+ ],
+ "improve": "Rewrite one ordinary sentence with an inversion for emphasis (for example: *I have rarely laughed so much at a crime film.* → *Rarely have I laughed so much at a crime film.*)."
+}

@@ -1,0 +1,41 @@
+{
+ "place": "london", "level": "C1", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "A Rule That Changed Everything",
+ "task": "Choose a **rule or law** that changed everyday life: in your school, your town or your country (for example a phone ban at school, a smoking ban, a plastic bag charge, a car-free zone). Explain **what changed**, **how people reacted**, and **whether it worked**. Use a few **participle clauses** to sound fluent and precise. Don't read: look at your cue cards and talk!",
+ "seconds": [120, 180],
+ "model": {
+  "speaker": "Oliver", "accent": "en-GB", "gender": "male",
+  "title": "The Day Our Phones Went in a Box",
+  "parts": [
+   { "label": "The rule", "text": "I'd like to talk about the phone ban at my school. Introduced at the start of last year, it means that every phone goes into a locked pouch at the gate and stays there until the end of the day.", "note": "Start with the rule. *Introduced at…* = participle clause." },
+   { "label": "Reactions", "text": "Not surprisingly, people were furious at first. Having had our phones with us all day for years, we felt as if we'd lost a limb. Some parents complained too, worried that they couldn't reach their kids in an emergency.", "note": "Describe **different** reactions: students, parents, teachers." },
+   { "label": "Did it work?", "text": "Looking back, though, I think it's worked better than anyone expected. Lunchtimes are noisy again, in a good way: people actually talk to each other. That said, it hasn't solved everything, because the problems simply start again at four o'clock. Thank you.", "note": "**Evaluate**: positives, limits, your opinion." }
+  ]
+ },
+ "useful": ["I'd like to talk about…", "Introduced in…,", "Not surprisingly,", "Having…,", "Looking back,", "That said,", "On balance,", "It remains to be seen whether…"],
+ "think": [
+  "Which rule or law will you talk about? When was it introduced?",
+  "What exactly changed in everyday life?",
+  "How did different people react (students, parents, shop owners, drivers…)?",
+  "Has it worked? What are its limits? What's your opinion?"
+ ],
+ "cards": [
+  { "label": "The rule", "hint": "What + when" },
+  { "label": "Reactions", "hint": "Who felt what" },
+  { "label": "Did it work?", "hint": "Results + my view" }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I used at least two participle clauses (*Introduced in…, Having…, Looking back…*).",
+  "I described different people's reactions.",
+  "I evaluated the rule: positives, limits and my opinion.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should cities ban cars from their centres? Who would win and who would lose?",
+  "Is it fair to charge drivers of older cars, if they can't afford new ones?",
+  "Why do people often ignore dangers they can't see?",
+  "Which law would you introduce tomorrow if you could?"
+ ]
+}
