@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "A2", "lesson": 2,
+ "title": "How Often Do the Lions Get Wreaths?",
+ "topic": "Adverbs of frequency (always, usually, often, sometimes, never)",
+ "explain": [
+  "Adverbs of frequency say **how often**: **always** (100%) · **usually** · **often** · **sometimes** · **hardly ever** · **never** (0%).",
+  "Put them **before** the main verb: *Sam **usually works** on Saturdays.* *Visitors **often take** photos.*",
+  "Put them **after** *be* (am / is / are): *The library **is always** free.* *The lions **are never** hungry!*",
+  "Questions: *How often do you…?* and *Do you **ever**…?* → *Do you **ever** go to the library? Yes, I **sometimes** do.*",
+  "**Never** is already negative: *I **never** climb on the lions.* (not *I don't never…*)"
+ ],
+ "examples": [
+  { "en": "The lions **usually wear** wreaths in December.", "note": "Adverb before the main verb" },
+  { "en": "The library **is always** free.", "note": "After *is*" },
+  { "en": "**How often** do you read? I read **every day**.", "note": "Longer phrases (*every day, once a week*) usually go at the end." },
+  { "en": "We **never** pay to go in.", "note": "*Never* = not ever. Don't add *don't*." }
+ ],
+ "es": "El adverbio va **antes** del verbo principal (*I **often** read*), pero **después** de *be* (*It **is often** cold*). Ojo: *never* ya es negativo: *I never go* (no *I don't never go*).",
+ "ca": "L'adverbi va **abans** del verb principal (*She **usually** walks*), però **després** de *be* (*They **are always** late*). Compte: *never* ja és negatiu: *I never eat it* (no *I don't never eat it*).",
+ "questions": [
+  { "type": "mcq", "q": "Sam ___ on Saturdays.", "options": ["usually works", "works usually", "usually is work"], "explain": "The adverb goes **before** the main verb: *usually works*." },
+  { "type": "mcq", "q": "The library ___ free.", "options": ["is always", "always is", "always"], "explain": "With *be*, the adverb goes **after** it: *is always*." },
+  { "type": "mcq", "q": "I ___ climb on the lions. It isn't allowed!", "options": ["never", "don't never", "always"], "explain": "*Never* is already negative, so we don't add *don't*." },
+  { "type": "gap", "q": "How ___ do you go to the library? Once a week.", "answer": "often", "explain": "The question is **How often…?**" },
+  { "type": "gap", "q": "Do you ___ read comics? Yes, sometimes.", "answer": "ever", "explain": "**Do you ever…?** asks if something happens at any time." },
+  { "type": "gap", "q": "Visitors take photos with the lions every day. They ___ take photos. (100%)", "answer": "always", "explain": "Every day = 100% = **always**." },
+  { "type": "fix", "q": "She reads often in the park.", "answer": "She often reads in the park.", "explain": "Put the adverb before the main verb: *often reads*." },
+  { "type": "fix", "q": "The lions are made of stone, so they hungry are never.", "answer": "The lions are made of stone, so they are never hungry.", "explain": "With *be*: subject + *are* + **never** + adjective." },
+  { "type": "order", "words": ["We", "sometimes", "go", "to", "the", "library"], "answer": "We sometimes go to the library", "accept": ["We sometimes go to the library."], "explain": "Subject + adverb + main verb + rest." },
+  { "type": "order", "words": ["How", "often", "do", "you", "visit", "New", "York"], "answer": "How often do you visit New York", "accept": ["How often do you visit New York?"], "explain": "How often + do + subject + verb?" }
+ ]
+}

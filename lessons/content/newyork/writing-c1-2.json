@@ -1,0 +1,37 @@
+{
+ "place": "newyork", "level": "C1", "lesson": 2,
+ "genre": "Proposal",
+ "title": "A Show for Everyone",
+ "task": "Your school (or English academy) wants to put on an **end-of-year show**, and the principal has invited students to send in **proposals**. Write a **proposal** suggesting **what kind of show** it should be, **how as many students as possible can take part** (on stage and behind the scenes, including understudies or swings), **what you would need**, and **why the school would benefit**. Use headings. Use at least **three verbs that change meaning** with *-ing* or *to* (*remember, stop, try, regret, go on, mean, need…*).",
+ "words": [250, 320],
+ "model": {
+  "title": "Proposal: \"Lights Up!\", a Variety Show for the Whole School",
+  "parts": [
+   { "label": "Introduction", "text": "The aim of this proposal is to suggest a format for this year's show that involves far more students than in previous years. Many of us remember sitting in the audience last June, wishing we had been given the chance to take part.", "note": "State the **aim** clearly in the first sentence. *Remember sitting* = a memory." },
+   { "label": "The show", "text": "I propose a variety show built around a single theme, such as \"A Night on Broadway\". Short acts, from dance and drama to comedy and music, would mean giving every class the opportunity to contribute, rather than relying on a small group of experienced performers.", "note": "Your main **suggestion**, with a reason. *Mean giving* = involve." },
+   { "label": "Taking part", "text": "To avoid last-minute cancellations, each act should have at least one understudy, and older students could act as swings, learning several smaller parts. Equally important are the roles behind the scenes: lighting, costumes, set design and publicity. Students who are reluctant to perform should be encouraged to try working backstage before ruling it out.", "note": "Show you've thought about **who** and **how**. *Try working* = experiment." },
+   { "label": "Resources and benefits", "text": "We would need the hall for three weekly rehearsals from April, plus a modest budget for costumes. In my view, the benefits clearly outweigh the costs: students would develop confidence and teamwork, and nobody would regret not having had the chance. I hope the committee will consider this proposal and go on to make the show an annual tradition.", "note": "Be **practical**, then **persuade**. *Go on to make* = the next step." }
+  ]
+ },
+ "useful": ["The aim of this proposal is to…", "I propose that… / I would recommend…", "This would mean…", "To ensure that…", "Equally important is / are…", "Students should be encouraged to…", "We would need…", "The benefits clearly outweigh the costs.", "I hope the committee will consider…"],
+ "think": [
+  "What kind of show would suit your school? Musical, play, variety show, talent show, concert?",
+  "How could shy students take part? What jobs are there behind the scenes?",
+  "What could go wrong (illness, nerves, time) and how would understudies or swings help?",
+  "What would you need (space, time, money, adults)? Why is it worth it?"
+ ],
+ "plan": [
+  { "label": "Introduction", "hint": "The aim of the proposal", "starters": ["The aim of this proposal is to…", "Many of us remember…"] },
+  { "label": "The show", "hint": "Your main idea + why", "starters": ["I propose…", "This would mean…"] },
+  { "label": "Taking part", "hint": "On stage, understudies/swings, backstage", "starters": ["Each act should…", "Equally important are…", "Students should be encouraged to try…"] },
+  { "label": "Resources and benefits", "hint": "What's needed + persuasive conclusion", "starters": ["We would need…", "The benefits clearly outweigh…", "I hope the committee will…"] }
+ ],
+ "checklist": [
+  "My proposal has a title and clear headings.",
+  "The aim is stated in the first sentence.",
+  "I made specific, practical suggestions (who, what, when, what's needed).",
+  "I used at least three verbs that change meaning with *-ing* / *to*, correctly.",
+  "I used a formal, persuasive tone and ended with a recommendation."
+ ],
+ "improve": "Turn one plain suggestion into a more formal one, for example: *We should have understudies* → *It would be advisable for every act to have an understudy*."
+}

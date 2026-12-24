@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "B1", "lesson": 2,
+ "title": "Has the Train Come Yet?",
+ "topic": "Present perfect with just, already, yet and still",
+ "explain": [
+  "We use the present perfect (**have / has + past participle**) for recent news and for things that are (or aren't) finished **up to now**.",
+  "**just** = a very short time ago. It goes between *have* and the participle: *The train **has just** left.*",
+  "**already** = sooner than expected. Usually between *have* and the participle: *I've **already** bought my ticket.*",
+  "**yet** = up to now. Use it in **questions** and **negatives**, at the **end**: *Has the train come **yet**? It hasn't come **yet**.*",
+  "**still** = something is continuing, often longer than expected. In negatives it goes **before** *haven't / hasn't*: *We **still haven't** found the right platform.*"
+ ],
+ "examples": [
+  { "en": "Hurry! The doors **have just** closed.", "note": "just: a moment ago" },
+  { "en": "Luis **has already** done two auditions.", "note": "already: between *has* and the participle" },
+  { "en": "**Have** you played at Times Square **yet**? No, not **yet**.", "note": "yet: questions and negatives, at the end" },
+  { "en": "It's midnight and Mom **still hasn't** called.", "note": "still + negative: before *hasn't*" }
+ ],
+ "es": "*Yet* va al **final** (*Have you finished **yet**?*), pero *just* y *already* van **en medio** (*I've **just** arrived*). En inglés no se dice *I've finished it yesterday*: con una hora o fecha pasada, usa el pasado simple.",
+ "ca": "*Yet* va al **final** (*She hasn't arrived **yet***), però *just* i *already* van **al mig** (*We've **already** eaten*). En anglès no es diu *I've seen it last week*: amb un moment passat, fes servir el passat simple.",
+ "questions": [
+  { "type": "mcq", "q": "Oh no! Our train ___ left. We'll have to wait for the next one.", "options": ["has just", "just has", "has yet"], "explain": "*just* goes between *has* and the participle: **has just left**." },
+  { "type": "mcq", "q": "Have you bought your ticket ___?", "options": ["yet", "already", "just"], "explain": "In questions about whether something has happened, use **yet** at the end." },
+  { "type": "mcq", "q": "We've been on this train for an hour and we ___ reached Brooklyn.", "options": ["still haven't", "haven't still", "already haven't"], "explain": "*still* goes **before** *haven't* in negatives: **still haven't**." },
+  { "type": "gap", "q": "\"Do you want to see the ghost station?\" \"No, thanks. I've ___ seen it twice!\"", "answer": "already", "explain": "Sooner than you expected / no need to do it again: **already**." },
+  { "type": "gap", "q": "The concert hasn't started ___. The musicians are still tuning up.", "answer": "yet", "explain": "Negative + up to now: **yet** at the end." },
+  { "type": "gap", "q": "Listen! Luis has ___ started playing. The first song began a moment ago.", "answer": "just", "explain": "A very short time ago: **just** (and no finished time word like *yesterday* in the same sentence)." },
+  { "type": "fix", "q": "Have you yet found the right platform?", "answer": "Have you found the right platform yet?", "explain": "*yet* goes at the **end** of the question." },
+  { "type": "fix", "q": "I have already bought my ticket yesterday.", "answer": "I bought my ticket yesterday.", "accept": ["I already bought my ticket yesterday."], "explain": "With a finished time (*yesterday*), use the **past simple**, not the present perfect." },
+  { "type": "order", "words": ["The", "doors", "have", "just", "closed"], "answer": "The doors have just closed", "accept": ["The doors have just closed."], "explain": "have + **just** + past participle." },
+  { "type": "order", "words": ["She", "still", "hasn't", "found", "her", "phone"], "answer": "She still hasn't found her phone", "accept": ["She still hasn't found her phone."], "explain": "**still** + hasn't + past participle." }
+ ]
+}

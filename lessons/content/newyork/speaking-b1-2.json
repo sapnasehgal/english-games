@@ -1,0 +1,41 @@
+{
+ "place": "newyork", "level": "B1", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "My Bucket List",
+ "task": "A **bucket list** is a list of things you want to do in your life. Give a short talk about yours: **one thing you've already done** and are proud of, **two things you haven't done yet**, and **why** they are on your list. Use the present perfect with **just, already, yet** and **still**. Don't read: look at your cue cards and talk!",
+ "seconds": [60, 90],
+ "model": {
+  "speaker": "Nia", "accent": "en-US", "gender": "female",
+  "title": "Small Dreams, Big Dreams",
+  "parts": [
+   { "label": "Already done", "text": "Hi, I'm Nia. My bucket list is quite long, but I've already done one thing on it. Last summer, I swam in the ocean at Coney Island. The water was freezing, but I did it!", "note": "Start with something you've **already** done. Then give details in the **past simple** (*Last summer, I swam*)." },
+   { "label": "Not yet", "text": "I haven't been to another country yet. I'd love to see Seoul, because I really like Korean food. And I still haven't learned to ride a bike, which is a bit embarrassing!", "note": "Two things you **haven't done yet** / **still haven't** done, each with a reason." },
+   { "label": "Why", "text": "I've just started saving money for my trip. I think bucket lists are great, because they help you remember your dreams. Thanks for listening!", "note": "Finish with what you've **just** started doing, and your opinion." }
+  ]
+ },
+ "useful": ["Something I've already done is…", "I've just…", "I haven't … yet.", "I still haven't…", "It's on my list because…", "I'd love to…", "One day, I hope to…", "Thanks for listening!"],
+ "think": [
+  "What have you already done that you're proud of?",
+  "What two things haven't you done yet? Why do you want to do them?",
+  "Is there something you still haven't learned?",
+  "Have you just started doing something to get closer to a dream?"
+ ],
+ "cards": [
+  { "label": "Already done", "hint": "One thing + when" },
+  { "label": "Not yet", "hint": "Two dreams + why" },
+  { "label": "Why", "hint": "Just started… · my opinion" }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I used **already**, **yet** and **just** or **still** with the present perfect.",
+  "I used the past simple when I said *when* (*Last summer, I…*).",
+  "I gave a reason for each thing on my list.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What's the most unusual thing on your bucket list?",
+  "Have you ever done something that scared you? Was it worth it?",
+  "Is there anything you've already done that's on your parents' bucket lists?",
+  "Would you like to play music in the subway? Why or why not?"
+ ]
+}

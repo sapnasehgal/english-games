@@ -1,0 +1,137 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Coney Island: Hot Dogs and Screams",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Marcus, the host of a New York food and fun podcast, recording at Coney Island",
+  "script": "Hey everyone, Marcus here, and today I'm at Coney Island, right at the end of the subway line in Brooklyn. It's a gorgeous summer day and the beach looks packed. I'm having lunch first, obviously, so I'm standing outside Nathan's. Okay, first bite. Honestly, this hot dog tastes exactly the way I remember it from when I was a kid. My producer is tasting the fries right now, and from her face, I think she approves. Now, I have a confession. I'm thinking about riding the Cyclone after lunch, which is maybe not the smartest order to do things in. The Cyclone is the wooden roller coaster from 1927, and from here it looks tiny and harmless. It isn't. I can hear the screams from here, and that rattling sound the wooden track makes. People always ask me why I do this, because I don't actually like heights. I suppose the truth is that I love the moment when it's over. My legs are shaking, my heart is pounding, and I feel completely alive. Right, wish me luck.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does Marcus describe the taste of his hot dog?",
+    "options": [
+     "It tastes the same as when he was a child.",
+     "It's much better than he expected.",
+     "It's too spicy for him."
+    ],
+    "explain": "\"This hot dog tastes exactly the way I remember it from when I was a kid.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Marcus say his plan is \"maybe not the smartest\"?",
+    "options": [
+     "He's going to ride a roller coaster straight after eating.",
+     "The Cyclone is closed for repairs.",
+     "His producer doesn't want him to ride it."
+    ],
+    "explain": "\"I'm thinking about riding the Cyclone after lunch, which is maybe not the smartest order to do things in.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Marcus enjoys being high up.",
+    "answer": "false",
+    "explain": "\"I don't actually like heights.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Marcus's producer is going to ride the Cyclone with him.",
+    "answer": "ng",
+    "explain": "We only hear that she is tasting the fries. Marcus doesn't say if she will ride the Cyclone."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "A Nickel for a Hot Dog, Ninety Feet of Fear",
+  "paragraphs": [
+   "For more than a century, Coney Island, on the southern edge of Brooklyn, has been where New Yorkers go to escape the summer heat. Around 1920, new subway lines reached the beach, and suddenly anyone with a nickel could get there. By 1925, an average Sunday afternoon brought around a million visitors. Most of them wanted the same three things: the ocean, something cheap to eat and something to scream about.",
+   "The cheap food came first. In 1916, a young Polish immigrant called Nathan Handwerker, who had been slicing bread rolls at a famous Coney Island restaurant, opened his own hot dog stand with his wife, Ida. Their recipe used Ida's spices, and their price was half what the competition charged: just five cents. According to a story that is still told today, the stand struggled at first because people thought a hot dog that cheap couldn't be good, so Nathan offered free food to anyone who came in wearing a doctor's white coat. Whether or not that really happened, the stand became Nathan's Famous, and a hot-dog-eating contest is held outside the original shop every Fourth of July.",
+   "The screaming was provided by the rides. The Wonder Wheel opened in 1920, and it still surprises first-time riders: some of its cars don't just hang from the wheel but slide along curved rails as it turns. Seven years later came the Cyclone, a wooden roller coaster that opened on June 26, 1927. Its first drop is about ninety feet, at an angle that feels almost vertical, and the wooden track makes a rattling sound that riders either love or dread.",
+   "Of the roughly two dozen roller coasters that were built at Coney Island, the Cyclone is the only one still running. In 1988, the city made it an official landmark, and the report that recommended this pointed out something remarkable: the city's building code no longer allows roller coasters with timber supports to be built. In other words, if the Cyclone were ever lost, it could not legally be replaced.",
+   "So why do people still wait in line for a ride that lasts under two minutes and leaves them shaking? Perhaps because, on a ride like this, your mind knows you're completely safe, but your body doesn't believe it."
+  ],
+  "glossary": [
+   {
+    "word": "immigrant",
+    "meaning": "a person who comes to live in a country from another country",
+    "es": "inmigrante",
+    "ca": "immigrant"
+   },
+   {
+    "word": "dread",
+    "meaning": "to feel very worried or afraid about something that will happen",
+    "es": "temer",
+    "ca": "témer"
+   },
+   {
+    "word": "landmark",
+    "meaning": "(here) a building or structure that is officially protected because of its history",
+    "es": "monumento protegido",
+    "ca": "monument protegit"
+   },
+   {
+    "word": "timber",
+    "meaning": "wood used for building",
+    "es": "madera (de construcción)",
+    "ca": "fusta (de construcció)"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What changed Coney Island around 1920?",
+    "options": [
+     "New subway lines made it cheap and easy to reach.",
+     "The beach was made much bigger.",
+     "The first roller coaster was built there."
+    ],
+    "explain": "\"New subway lines reached the beach, and suddenly anyone with a nickel could get there.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was Nathan's hot dog stand popular?",
+    "options": [
+     "Its hot dogs were half the price of the competition's.",
+     "It was the only place on the beach that sold food.",
+     "Doctors said its hot dogs were healthy."
+    ],
+    "explain": "\"Their price was half what the competition charged: just five cents.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The writer is certain that the story about the doctors' white coats is true.",
+    "answer": "false",
+    "explain": "\"Whether or not that really happened…\": the writer isn't sure."
+   },
+   {
+    "type": "mcq",
+    "q": "What is unusual about some of the Wonder Wheel's cars?",
+    "options": [
+     "They slide along rails while the wheel turns.",
+     "They are made of wood.",
+     "They go underwater."
+    ],
+    "explain": "\"Some of its cars don't just hang from the wheel but slide along curved rails as it turns.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The Cyclone was the fastest roller coaster in the world when it opened.",
+    "answer": "ng",
+    "explain": "The text gives the height of the first drop, but says nothing about world speed records."
+   },
+   {
+    "type": "mcq",
+    "q": "Why couldn't the Cyclone be replaced if it were lost?",
+    "options": [
+     "New roller coasters with timber supports aren't allowed in the city.",
+     "Nobody knows how it was designed.",
+     "The land now belongs to a different owner."
+    ],
+    "explain": "\"The city's building code no longer allows roller coasters with timber supports to be built.\""
+   }
+  ]
+ }
+}

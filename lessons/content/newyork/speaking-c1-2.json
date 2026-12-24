@@ -1,0 +1,79 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Star or Swing?",
+ "task": "Would you rather be the **star** everyone comes to see, or the **swing** who quietly keeps the show running? (You can think about the theater, sports teams, school projects or work.) Give a talk: **compare the two roles**, give **examples**, and **say which you would choose and why**. Use at least three verbs that change meaning with *-ing* or *to* (*remember, stop, try, regret, go on, mean…*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Grace",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Quiet Hero",
+  "parts": [
+   {
+    "label": "The two roles",
+    "text": "At first glance, it seems obvious: everyone wants to be the star. Being the star means having your name on the poster, the applause, the attention. But it also means carrying enormous pressure every single night. The swing, on the other hand, might sit in the dressing room for weeks, and then be told fifteen minutes before curtain-up to go on in a part they've never performed in front of an audience.",
+    "note": "**Compare** the two roles, with the advantages and disadvantages of each. *Means having* = involves."
+   },
+   {
+    "label": "Examples",
+    "text": "I remember reading about a swing who knew eleven different tracks in one show. That's an incredible skill. And it isn't only in the theatre: think of the substitute who comes off the bench in a football final, or the student who steps in to finish a group project when someone's ill.",
+    "note": "Give **examples** from different areas. *Remember reading* = a memory."
+   },
+   {
+    "label": "My choice",
+    "text": "If I'm honest, I'd choose to be a swing, at least to start with. I'd rather be the person everyone relies on than the person everyone looks at. And plenty of swings go on to play leading roles, so I don't think I'd regret choosing it. Thank you.",
+    "note": "Give **your choice** with reasons. *Go on to play* = the next step; *regret choosing* = feel sorry about a past choice."
+   }
+  ]
+ },
+ "useful": [
+  "At first glance, it seems…",
+  "Being the star means…",
+  "On the other hand,",
+  "I remember reading / hearing about…",
+  "It isn't only in the theater:",
+  "If I'm honest,",
+  "I'd rather … than …",
+  "Plenty of … go on to…",
+  "I don't think I'd regret…"
+ ],
+ "think": [
+  "What does each role involve? What are the pros and cons?",
+  "Can you think of a \"swing\" in sport, school or work?",
+  "Have you ever stepped in for someone at the last minute? What happened?",
+  "Which would you choose? Why? Could you change your mind later?"
+ ],
+ "cards": [
+  {
+   "label": "The two roles",
+   "hint": "Pros + cons of each"
+  },
+  {
+   "label": "Examples",
+   "hint": "Theater · sport · school"
+  },
+  {
+   "label": "My choice",
+   "hint": "I'd rather… because…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I compared both roles fairly before choosing.",
+  "I gave examples from more than one area of life.",
+  "I used at least three verbs that change meaning with *-ing* / *to* correctly.",
+  "I gave a clear choice with reasons, and I didn't read from my cards."
+ ],
+ "discuss": [
+  "Why do we usually remember the star and forget the team behind them?",
+  "Should understudies and swings get more recognition? How?",
+  "Is it better to be good at one thing or good enough at many things?",
+  "Would you go to a show if you knew the star wasn't performing that night? Why or why not?"
+ ]
+}

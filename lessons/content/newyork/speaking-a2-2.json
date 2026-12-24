@@ -1,0 +1,41 @@
+{
+ "place": "newyork", "level": "A2", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "My Favorite Place to Relax",
+ "task": "Give a short talk about **your favorite place to relax**: a room, a park, a library, the beach, your grandma's kitchen… Say **where it is**, **what you usually do there** and **how you feel**. Use **always, usually, often, sometimes** or **never**. Don't read: look at your cue cards and talk!",
+ "seconds": [30, 60],
+ "model": {
+  "speaker": "Ava", "accent": "en-US", "gender": "female",
+  "title": "The Reading Room",
+  "parts": [
+   { "label": "Where", "text": "Hi! My favorite place to relax is the big library on Fifth Avenue, in New York. It's very old and very beautiful.", "note": "Say **what** and **where** at the start." },
+   { "label": "What I do", "text": "I usually go there on Saturday mornings. I always say hello to the stone lions outside! Inside, I often read comics, and sometimes I go to see the Winnie-the-Pooh toys.", "note": "Say what you do with **adverbs of frequency**: *usually go, always say, often read*." },
+   { "label": "How I feel", "text": "It's never noisy, so I always feel calm there. Thank you for listening!", "note": "Say **how you feel**, then finish politely." }
+  ]
+ },
+ "useful": ["My favorite place to relax is…", "It's in…", "I usually go there…", "I always…", "I often…", "Sometimes I…", "It's never…", "I feel calm / happy / sleepy there.", "Thank you for listening!"],
+ "think": [
+  "Where is your favorite place to relax?",
+  "When do you usually go there? Who with?",
+  "What do you often do there?",
+  "How do you feel there? Why?"
+ ],
+ "cards": [
+  { "label": "Where", "hint": "My place + where it is" },
+  { "label": "What I do", "hint": "Usually, often, sometimes" },
+  { "label": "How I feel", "hint": "Calm? Happy? Why?" }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used at least three adverbs of frequency.",
+  "I said where the place is and what I do there.",
+  "I looked up from my cue cards (I didn't read).",
+  "I said how I feel there."
+ ],
+ "discuss": [
+  "Do you prefer to relax at home or outside? Why?",
+  "How often do you go to a library?",
+  "What do you never do when you want to relax?",
+  "Is it easy or difficult to find a quiet place in your town?"
+ ]
+}

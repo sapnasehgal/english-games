@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "C2", "lesson": 2,
+ "title": "Allegedly, It Would Appear…",
+ "topic": "Hedging and stance: showing how sure you are, and what you think",
+ "explain": [
+  "**Hedging** shows that you are not 100% sure, or that a claim comes from someone else. Writers use it to sound careful, fair and (sometimes) safely deniable.",
+  "**Stance adverbs**: *allegedly / reportedly / supposedly* (someone else says so; *supposedly* often suggests doubt) · *apparently / seemingly* (it looks that way) · *presumably* (I guess logically) · *arguably* (a case can be made) · *admittedly* (I accept this, even though it weakens my point).",
+  "**Tentative verbs**: *it **would appear / seem** that…* (softer than *it appears*) · *she **appears to have** left* · *he **is said / thought / reported to have** + past participle* for an earlier event.",
+  "**Distancing phrases**: *so the story goes* · *if the rumors are to be believed* · *according to…* · *there is some evidence to suggest that…* · *to all appearances*.",
+  "Don't over-hedge: *It might possibly perhaps seem that…* sounds evasive. One hedge per claim is usually enough."
+ ],
+ "examples": [
+  { "en": "The ballroom **supposedly** held exactly four hundred people.", "note": "Someone says so, and the writer has doubts." },
+  { "en": "**It would appear that** nobody actually wrote the rules down.", "note": "Tentative: softer than *It appears*." },
+  { "en": "Ellen **is said to have left** her husband in Europe.", "note": "be said to have + past participle: an earlier event that others report" },
+  { "en": "**Admittedly**, the comparison is a stretch, but the mechanism is the same.", "note": "Conceding a point before making yours" }
+ ],
+ "es": "*Supuestamente* puede ser **allegedly** (algo no probado, a menudo un delito) o **supposedly** (con cierta duda). Para un hecho anterior, usa el infinitivo perfecto: *She is said **to have left*** (no *to leave*).",
+ "ca": "*Suposadament* pot ser **allegedly** (una cosa no provada, sovint un delicte) o **supposedly** (amb un cert dubte). Per a un fet anterior, fes servir l'infinitiu perfet: *He is thought **to have stolen*** (no *to steal*).",
+ "questions": [
+  { "type": "mcq", "q": "The senator ___ accepted the bribe, but nothing has been proved in court.", "options": ["allegedly", "admittedly", "arguably"], "explain": "A claim that hasn't been proved (especially a crime): **allegedly**." },
+  { "type": "mcq", "q": "___, my evidence is limited, but the pattern is hard to ignore.", "options": ["Admittedly", "Allegedly", "Presumably"], "explain": "Conceding a weakness in your own argument: **Admittedly**." },
+  { "type": "mcq", "q": "Wharton is ___ the sharpest observer New York society ever had.", "options": ["arguably", "allegedly", "reportedly"], "explain": "A strong opinion that a case can be made for: **arguably**." },
+  { "type": "gap", "q": "The countess is thought ___ (leave) her husband several months ago.", "answer": "to have left", "explain": "An earlier event reported by others: **be thought to have + past participle**." },
+  { "type": "gap", "q": "It would ___ that the invitation was never sent. (= It seems, but I'm being careful)", "answer": "appear", "accept": ["seem"], "explain": "Tentative: **It would appear / seem that…**" },
+  { "type": "gap", "q": "If the rumors are ___ be believed, the couple have already separated.", "answer": "to", "explain": "Fixed phrase: **if the rumors are to be believed**." },
+  { "type": "fix", "q": "He is reported to steal the jewels last year.", "answer": "He is reported to have stolen the jewels last year.", "explain": "For an earlier event, use the perfect infinitive: **to have stolen**." },
+  { "type": "fix", "q": "It might possibly perhaps seem that the jury was overruled.", "answer": "It would appear that the jury was overruled.", "accept": ["It seems that the jury was overruled.", "It appears that the jury was overruled.", "It would seem that the jury was overruled.", "The jury was apparently overruled.", "Apparently, the jury was overruled."], "explain": "Too many hedges sound evasive. One is enough: **It would appear that…**" },
+  { "type": "order", "words": ["She", "appears", "to", "have", "left", "without", "a", "word"], "answer": "She appears to have left without a word", "accept": ["She appears to have left without a word."], "explain": "appear + **to have** + past participle for an earlier action." },
+  { "type": "order", "words": ["So", "the", "story", "goes,", "the", "ballroom", "held", "four", "hundred"], "answer": "So the story goes, the ballroom held four hundred", "accept": ["So the story goes, the ballroom held four hundred."], "explain": "A distancing phrase at the start: **So the story goes,…**" }
+ ]
+}

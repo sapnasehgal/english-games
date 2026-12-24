@@ -1,0 +1,37 @@
+{
+ "place": "newyork", "level": "C2", "lesson": 2,
+ "genre": "Letter to the editor",
+ "title": "In Defense of a Little Gossip?",
+ "task": "An online magazine for young people has published an opinion piece called **\"Gossip Is Harmless Fun: Stop Pretending You Don't Love It\"**. The writer argues that gossip about celebrities, classmates and neighbors is a natural, even healthy, part of social life. Write a **letter to the editor** responding to the article. You may agree, disagree or take a middle position, but you must **engage with the writer's arguments**, give **examples** (from life, the media or literature, such as *The Age of Innocence*), and reach a clear **conclusion**. Use **hedging and stance** language effectively (*arguably, admittedly, it would appear, is said to have…*), without over-hedging.",
+ "words": [300, 380],
+ "model": {
+  "title": "Dear Editor,",
+  "parts": [
+   { "label": "Opening", "text": "Dear Editor, I read last week's article, \"Gossip Is Harmless Fun\", with a mixture of recognition and unease. The writer is, admittedly, right about one thing: almost all of us gossip, and pretending otherwise would be dishonest.", "note": "Say **which article** you are responding to and your **overall reaction**. *Admittedly* concedes a point." },
+   { "label": "Engaging with the argument", "text": "Where I part company with the writer is the word \"harmless\". There is, it would appear, a good deal of research suggesting that gossip helps groups bond and enforce their norms. But that is precisely the problem: a group bonds by agreeing on who is outside it.", "note": "Take the writer's **strongest point** seriously, then turn it. *It would appear* and *suggesting* hedge the research claim." },
+   { "label": "Example", "text": "Edith Wharton understood this a century ago. In the opening of The Age of Innocence, a young woman is arguably condemned before she has even sat down, by a turned opera glass and one dry remark. Nobody accuses her of anything; nobody needs to. Today the opera glass is a group chat, and the dry remark is a screenshot, but the effect on the person being discussed is, if anything, more lasting.", "note": "A **literary example**, then a link to the present. *Arguably* marks your interpretation." },
+   { "label": "Conclusion", "text": "None of this means we should all take a vow of silence. Sharing news about people we care about is part of being human. My suggestion is simply this: before passing a story on, ask whether you would repeat it in front of the person concerned. If not, it is presumably not as harmless as your article claims. Yours faithfully, Alex Moreno", "note": "A **nuanced conclusion** with a practical test, then a formal sign-off." }
+  ]
+ },
+ "useful": ["I read your article … with interest / unease.", "The writer is, admittedly, right that…", "Where I part company with the writer is…", "There is some evidence to suggest that…", "It would appear that…", "This is arguably…", "If the rumors are to be believed,…", "That is precisely the problem:", "None of this means that…", "Yours faithfully,"],
+ "think": [
+  "Do you agree that gossip is \"harmless fun\"? Completely, partly, not at all?",
+  "What is the writer's strongest argument? How will you respond to it?",
+  "Which example will you use: personal, from the news, from social media, from a book or film?",
+  "What practical conclusion or advice can you offer readers?"
+ ],
+ "plan": [
+  { "label": "Opening", "hint": "The article + your overall reaction", "starters": ["Dear Editor,", "I read your article … with…", "The writer is, admittedly, right that…"] },
+  { "label": "Engaging with the argument", "hint": "Their best point, then your counter-argument", "starters": ["Where I part company with the writer is…", "It would appear that…", "But that is precisely the problem:"] },
+  { "label": "Example", "hint": "One developed example (life, media, literature)", "starters": ["… understood this long ago.", "This is arguably…", "Today, …"] },
+  { "label": "Conclusion", "hint": "Nuanced position + practical suggestion", "starters": ["None of this means that…", "My suggestion is simply this:", "Yours faithfully,"] }
+ ],
+ "checklist": [
+  "My letter responds to the article's actual arguments, not just to the topic.",
+  "I used a formal register, an appropriate opening and a sign-off.",
+  "I supported my view with at least one well-developed example.",
+  "I used hedging and stance language precisely (and didn't over-hedge).",
+  "My conclusion is clear and more nuanced than simply \"gossip is bad\"."
+ ],
+ "improve": "Find your boldest unsupported claim and either hedge it (*it would appear*, *arguably*) or support it with evidence."
+}

@@ -1,0 +1,37 @@
+{
+ "place": "newyork", "level": "B1", "lesson": 2,
+ "genre": "Story",
+ "title": "Wrong Train!",
+ "task": "Your English teacher has asked you to write a **story**. It must **begin** with this sentence: ***As soon as the doors closed, I knew I was on the wrong train.*** (It can be a train, a bus, a tram or a boat, in any city: real or imagined.) Say what happened, how you felt and how the story ended. Include at least **two sentences of speech** with **just, already, yet** or **still** (for example: *\"We've just missed our stop!\"*).",
+ "words": [120, 160],
+ "model": {
+  "title": "The Express",
+  "parts": [
+   { "label": "Beginning", "text": "As soon as the doors closed, I knew I was on the wrong train. It was an express, and it didn't stop at my station. My little brother looked at me. \"We've just missed our stop, haven't we?\" he said.", "note": "Start with the given sentence, then **set the scene** quickly. Speech makes it come alive." },
+   { "label": "Problem", "text": "The train raced under the city. Ten minutes later, it still hadn't stopped. I called Mom, but there was no signal. My brother started to cry. \"I haven't had my lunch yet!\" he said.", "note": "Make things **worse**. Notice *still hadn't* in the past and *haven't… yet* in his words." },
+   { "label": "Turning point", "text": "Then a woman with a guitar smiled at us. \"Don't worry,\" she said. \"I've already done this a hundred times. Get off at the next stop and take the local train back.\"", "note": "Someone or something **helps**. Use *already* in the speech." },
+   { "label": "Ending", "text": "We did, and Mom was waiting at the station. Now, every time we take the subway, my brother checks the map twice.", "note": "A short, satisfying **ending**, with a little smile." }
+  ]
+ },
+ "useful": ["As soon as…", "Suddenly,", "At first, I thought…", "I felt nervous / embarrassed / relieved.", "\"We've just…!\"", "\"I haven't … yet.\"", "\"We still haven't…\"", "\"I've already…\"", "In the end,", "Luckily,"],
+ "think": [
+  "Where were you going? Who was with you?",
+  "What went wrong after the doors closed?",
+  "How did you feel? What did people say?",
+  "Who or what helped? How did it end?"
+ ],
+ "plan": [
+  { "label": "Beginning", "hint": "The given sentence + where, who, why", "starters": ["As soon as the doors closed, I knew I was on the wrong train.", "I was going to…", "\"We've just…!\""] },
+  { "label": "Problem", "hint": "What made it worse?", "starters": ["Then…", "Suddenly,", "\"We still haven't…\""] },
+  { "label": "Turning point", "hint": "Help arrives or you have an idea", "starters": ["Just then,", "Luckily,", "\"I've already…\""] },
+  { "label": "Ending", "hint": "How it ended + how you felt", "starters": ["In the end,", "I felt so…", "Now, every time…"] }
+ ],
+ "checklist": [
+  "My story begins with the sentence given.",
+  "It has a beginning, a problem and an ending.",
+  "I used past tenses to tell the story (*was, raced, called…*).",
+  "I included at least two sentences of speech with **just, already, yet** or **still**.",
+  "I used quotation marks (\" \") and a comma or question mark inside them."
+ ],
+ "improve": "Add one **feeling** word in the middle of the story (for example: *I was **embarrassed**, but I tried to stay calm*)."
+}

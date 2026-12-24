@@ -1,0 +1,37 @@
+{
+ "place": "newyork", "level": "B2", "lesson": 2,
+ "genre": "Review",
+ "title": "Worth the Wait?",
+ "task": "A website for teenagers is asking readers to send in **reviews** of a **ride, attraction or day out** they have tried: a roller coaster, a water park, an escape room, a museum, a zoo, a festival… Write a **review**. Describe **what it is like**, say **what you liked and didn't like**, and say **who you would recommend it to**. Use **state verbs** correctly (*seem, look, taste, feel, prefer, believe…*), and include at least one verb with **two meanings** (*think / I'm thinking, have / I'm having…*).",
+ "words": [180, 230],
+ "model": {
+  "title": "The Haunted Mine: Five Minutes of Pure Panic",
+  "parts": [
+   { "label": "Hook", "text": "If you think you're brave, the Haunted Mine at our local theme park will make you think again. From outside, it looks like a harmless old shed. It isn't.", "note": "Catch the reader's attention. Notice *think* (opinion) and *looks* (seems)." },
+   { "label": "What it's like", "text": "You sit in a tiny cart that rattles through the dark, and the air smells of damp earth. Actors in miner's helmets jump out when you least expect it. The special effects seem quite simple, but the sound design is brilliant: you hear footsteps behind you the whole time.", "note": "Describe it with the **senses**: *smells of, seem, hear*. All state verbs, all in the simple form." },
+   { "label": "Good and bad", "text": "What I loved most was the final drop in total darkness. On the other hand, the line was over an hour long, and the snack bar outside was disappointing: the pizza tasted like cardboard.", "note": "Balance: what you **liked** and what you **didn't**." },
+   { "label": "Recommendation", "text": "I'd definitely recommend it to anyone over twelve who enjoys a scare. Go early, though. And if you're having lunch there, bring your own sandwiches. Actually, I'm thinking of going back next month!", "note": "Say **who** it's for and give a tip. *Having lunch* and *I'm thinking of* = action meanings." }
+  ]
+ },
+ "useful": ["If you think…, think again.", "From outside, it looks…", "It seems…", "It smells / tastes / feels like…", "What I loved most was…", "On the other hand,", "The only downside was…", "I'd (definitely) recommend it to…", "It's not for anyone who…", "I'm thinking of going back."],
+ "think": [
+  "Which ride, attraction or day out will you review? When did you go?",
+  "What did it look, sound, smell or feel like?",
+  "What was the best part? What was disappointing?",
+  "Who would love it? Who should stay away?"
+ ],
+ "plan": [
+  { "label": "Hook", "hint": "A title + an opening line that makes people curious", "starters": ["If you think…, …", "From outside, it looks…", "Have you ever…?"] },
+  { "label": "What it's like", "hint": "Describe it with your senses", "starters": ["You…", "It smells of / sounds like…", "It seems…"] },
+  { "label": "Good and bad", "hint": "Best part + downside", "starters": ["What I loved most was…", "On the other hand,", "The only downside was…"] },
+  { "label": "Recommendation", "hint": "Who for + a tip", "starters": ["I'd recommend it to…", "It's not for…", "Top tip:"] }
+ ],
+ "checklist": [
+  "My review has a title and an opening that catches the reader's attention.",
+  "I described the attraction with at least two senses.",
+  "I used state verbs in the **simple** form (*seems, tastes, prefer*).",
+  "I used at least one verb with two meanings correctly (*think / am thinking, have / am having…*).",
+  "I gave a clear recommendation: who it is for (and who it is not for)."
+ ],
+ "improve": "Replace one ordinary adjective with a stronger one (for example: *good* → *unforgettable*, *bad* → *disappointing*, *scary* → *terrifying*)."
+}

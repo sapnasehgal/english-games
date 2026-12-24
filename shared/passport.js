@@ -54,7 +54,7 @@
      files <level>-2.json, grammar-<level>-2.json, writing-<level>-2.json, speaking-<level>-2.json;
      sources.json keys "read-2", "grammar-2"…; progress = activity "read-2" etc. Lesson 2+ gives
      points, ✓ ticks and a writing card, but NO stamp. Add a place here once ALL its levels are built. */
-  Cove.LESSON_COUNT = { london: 2 };
+  Cove.LESSON_COUNT = { london: 2, newyork: 2 };
   Cove.lessonsFor = (id) => Cove.LESSON_COUNT[id] || 1;
   Cove.lessonNo = function () {
     const n = parseInt(new URLSearchParams(global.location ? global.location.search : "").get("lesson"), 10) || 1;
@@ -244,6 +244,7 @@
     london: { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)" },
     "london-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (report)", C2: "Writing Part 2 (review)" },
     newyork: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)", C2: "Writing Part 2 (article)" },
+    "newyork-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (review)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (letter)" },
     novascotia: { C2: "Writing Part 2 (article)" },
     seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     singapore: { B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },

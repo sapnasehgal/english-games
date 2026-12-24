@@ -1,0 +1,35 @@
+{
+ "place": "newyork", "level": "A2", "lesson": 2,
+ "genre": "Email",
+ "title": "Hello, New E-pal!",
+ "task": "You have a new **e-pal** in New York. Write your **first email** to them. Say **who you are**, **what you usually do** after school or at the weekend, and **your favorite place to relax**. Use at least **three adverbs of frequency** (*always, usually, often, sometimes, never*), and ask your e-pal **one question** at the end.",
+ "words": [60, 90],
+ "model": {
+  "title": "Hi Jayden!",
+  "parts": [
+   { "label": "Start", "text": "Hi Jayden! My name is Lucía and I'm twelve. I live in a small town near the sea.", "note": "Say hello, then **your name**, **your age** and **where you live**." },
+   { "label": "My week", "text": "I usually walk to school with my sister. After school, I often play basketball, and I sometimes help my dad in his café. I never watch TV in the morning!", "note": "Your routine with **adverbs of frequency**: *usually walk, often play, never watch*." },
+   { "label": "Relax + question", "text": "My favorite place to relax is the beach. I always feel happy there. What do you usually do on Sundays? Write soon! Lucía", "note": "Your favorite place, then a **question** for your e-pal and a friendly goodbye." }
+  ]
+ },
+ "useful": ["Hi …!", "My name is…", "I live in…", "I usually…", "After school, I often…", "I sometimes…", "I never…", "My favorite place to relax is…", "What do you usually…?", "Do you ever…?", "Write soon!"],
+ "think": [
+  "What do you want your e-pal to know about you?",
+  "What do you usually do after school? And at the weekend?",
+  "What do you never do? (Something funny is OK!)",
+  "Where do you relax? What question can you ask your e-pal?"
+ ],
+ "plan": [
+  { "label": "Start", "hint": "Hello + name, age, where you live", "starters": ["Hi …!", "My name is … and I'm…", "I live in…"] },
+  { "label": "My week", "hint": "Three things you do, with how often", "starters": ["I usually…", "After school, I often…", "I sometimes…", "I never…"] },
+  { "label": "Relax + question", "hint": "Your favorite place + a question", "starters": ["My favorite place to relax is…", "I always feel … there.", "What do you usually…?", "Write soon!"] }
+ ],
+ "checklist": [
+  "My email starts with *Hi* and ends with a friendly goodbye.",
+  "I used at least **three** adverbs of frequency.",
+  "I put the adverbs **before** the main verb (*I often play*) or **after** *be* (*I am always happy*).",
+  "I asked my e-pal a question.",
+  "Every sentence starts with a capital letter and ends with a period (.) or a question mark."
+ ],
+ "improve": "Add **when** or **where** to one sentence (for example: *I often play basketball **in the park on Fridays***)."
+}

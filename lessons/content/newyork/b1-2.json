@@ -1,0 +1,137 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 2,
+ "title": "The City Under the City",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Luis, a guitarist who plays in New York subway stations",
+  "script": "Hi, I'm Luis, and I play guitar in the subway. Lots of musicians play down here, but I'm part of a special program called Music Under New York. To join, you have to pass an audition. Every year, musicians play for a group of judges in front of a big crowd at Grand Central. I've already done two auditions. The first time, I failed! But I tried again the next year, and I got in. I've just finished my first year in the program, and I've played in more than twenty stations. I haven't played at Times Square yet. That's my dream, because it's the busiest station of all. People often ask me if it's hard to play when trains are so loud. Yes, it is! When a train comes in, I just stop and smile. The best part? Yesterday a little girl danced in front of me for ten minutes. She's still in my head. That's why I love this job.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do musicians join Music Under New York?",
+    "options": [
+     "They pass an audition.",
+     "They pay to join.",
+     "They send a video to the subway company."
+    ],
+    "explain": "\"To join, you have to pass an audition.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened at Luis's first audition?",
+    "options": [
+     "He failed.",
+     "He won first prize.",
+     "He was too nervous to play."
+    ],
+    "explain": "\"I've already done two auditions. The first time, I failed!\""
+   },
+   {
+    "type": "tf",
+    "q": "Luis has already played at Times Square.",
+    "answer": "false",
+    "explain": "\"I haven't played at Times Square yet. That's my dream.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Luis do when a train comes in?",
+    "options": [
+     "He stops and smiles.",
+     "He plays louder.",
+     "He moves to another station."
+    ],
+    "explain": "\"When a train comes in, I just stop and smile.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Ghost Station and the Nickel Ride",
+  "paragraphs": [
+   "On October 27, 1904, New Yorkers lined up to try something completely new: a train that ran under the streets. The first subway line went from City Hall, in the south of Manhattan, up to 145th Street in Harlem. It had 28 stations, and posters promised \"City Hall to Harlem in 15 minutes!\" A ride cost just a nickel (five cents). The price didn't go up until 1948, when it became ten cents.",
+   "The most beautiful of those first stations was City Hall. It had curved walls, colored tiles, glass skylights and elegant lights. But there was a problem: the platform was on a tight curve. Over the years, trains got longer, and the new trains didn't fit. In 1945, the station closed.",
+   "Today, City Hall is a \"ghost station\". No passengers get on or off there, but it hasn't disappeared. The 6 train still uses it to turn around at the end of the line. The New York Transit Museum sometimes runs tours of the station for its members, and you can also take a virtual tour online.",
+   "The subway has grown a lot since 1904. It now has hundreds of stations, and it runs 24 hours a day, every day of the year, so you can catch a train at three in the morning.",
+   "It's also one of the city's biggest stages. Since 1987, a program called Music Under New York has held auditions every year to choose musicians who play in the stations. Thousands of passengers hear them every day, often while they're waiting for a late train."
+  ],
+  "glossary": [
+   {
+    "word": "a nickel",
+    "meaning": "(American English) a five-cent coin",
+    "es": "una moneda de cinco centavos",
+    "ca": "una moneda de cinc cèntims"
+   },
+   {
+    "word": "curve",
+    "meaning": "a line that bends, like part of a circle",
+    "es": "curva",
+    "ca": "corba"
+   },
+   {
+    "word": "skylight",
+    "meaning": "a window in a roof or ceiling",
+    "es": "claraboya",
+    "ca": "claraboia"
+   },
+   {
+    "word": "audition",
+    "meaning": "a short performance to show if you are good enough for a job or a role",
+    "es": "audición, prueba",
+    "ca": "audició, prova"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where did the first subway line go?",
+    "options": [
+     "from City Hall to 145th Street",
+     "from Brooklyn to Manhattan",
+     "from Times Square to Central Park"
+    ],
+    "explain": "\"The first subway line went from City Hall… up to 145th Street in Harlem.\""
+   },
+   {
+    "type": "tf",
+    "q": "A subway ride cost ten cents in 1904.",
+    "answer": "false",
+    "explain": "\"A ride cost just a nickel (five cents).\" It became ten cents in 1948."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did City Hall station close?",
+    "options": [
+     "The new, longer trains didn't fit the curved platform.",
+     "Too few people used it.",
+     "A fire damaged the tiles."
+    ],
+    "explain": "\"The platform was on a tight curve… the new trains didn't fit.\""
+   },
+   {
+    "type": "tf",
+    "q": "Trains still go through City Hall station.",
+    "answer": "true",
+    "explain": "\"The 6 train still uses it to turn around at the end of the line.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When can you take the subway today?",
+    "options": [
+     "at any time, day or night",
+     "only from 6 a.m. to midnight",
+     "only on weekdays"
+    ],
+    "explain": "\"It runs 24 hours a day, every day of the year.\""
+   },
+   {
+    "type": "tf",
+    "q": "Music Under New York started in 1904.",
+    "answer": "false",
+    "explain": "\"Since 1987, a program called Music Under New York has held auditions every year.\""
+   }
+  ]
+ }
+}

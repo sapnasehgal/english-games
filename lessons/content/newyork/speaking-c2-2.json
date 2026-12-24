@@ -1,0 +1,41 @@
+{
+ "place": "newyork", "level": "C2", "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Is Gossip Always Bad?",
+ "task": "Give a talk on the question: **Is gossip always bad?** Consider **why people gossip**, **when it can be harmful** and **whether it can ever be useful or kind**. Refer to at least one example (from life, the media or literature). Use hedging and stance language (*arguably, admittedly, it would seem, reportedly…*) to sound precise and fair. Don't read: look at your cue cards and talk!",
+ "seconds": [180, 240],
+ "model": {
+  "speaker": "Priya", "accent": "en-GB", "gender": "female",
+  "title": "The Uses and Abuses of Gossip",
+  "parts": [
+   { "label": "Why we gossip", "text": "I'd like to start by admitting something: I gossip, and I suspect most of us do. Some anthropologists have argued that gossip is to humans what grooming is to apes, a way of bonding with the people around us. Whether or not that's true, it would seem that talking about absent people is one of the oldest things we do. It tells us who can be trusted, who's in trouble and, arguably, what the rules of our group really are.", "note": "Open with an **honest concession**, then explain the **purpose** of gossip. *It would seem* and *arguably* hedge your claims." },
+   { "label": "When it harms", "text": "The trouble is that those rules are enforced on someone. In Edith Wharton's The Age of Innocence, a woman walks into an opera box and is, to all appearances, judged guilty before she's said a word. Nothing is proved; nothing needs to be. And today, of course, the whispers last for ever: a rumour that might once have faded by the next week is now screenshotted and shared with hundreds of people.", "note": "Develop **one example** in detail, then connect it to **today**." },
+   { "label": "Can it be good?", "text": "Admittedly, not all gossip is cruel. Warning a friend about someone who's reportedly been treating people badly can protect them. So my answer would be: gossip isn't always bad, but it's rarely as innocent as we pretend. A useful test is whether you'd be comfortable if the person could hear you. Thank you.", "note": "A **balanced conclusion** with a memorable test. *Admittedly* concedes; *reportedly* distances." }
+  ]
+ },
+ "useful": ["I'd like to start by admitting…", "Some … have argued that…", "Whether or not that's true,…", "It would seem that…", "Arguably,…", "To all appearances,…", "Admittedly,…", "… is reportedly…", "So my answer would be:", "A useful test is…"],
+ "think": [
+  "Why do people gossip? What need does it meet?",
+  "When does gossip become harmful? Think of a real or fictional example.",
+  "Can gossip ever protect someone or be kind?",
+  "Where do you stand? What simple test or rule could you offer?"
+ ],
+ "cards": [
+  { "label": "Why we gossip", "hint": "Bonding · trust · group rules" },
+  { "label": "When it harms", "hint": "Wharton · screenshots" },
+  { "label": "Can it be good?", "hint": "Warnings · my test" }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I explained why people gossip before judging it.",
+  "I developed at least one example in detail.",
+  "I used hedging and stance language precisely, without over-hedging.",
+  "My conclusion was balanced and clear, and I didn't read from my cards."
+ ],
+ "discuss": [
+  "Is there a difference between gossip about celebrities and gossip about people we know?",
+  "Do social media make gossip more dangerous, or simply more visible?",
+  "Should schools have rules about gossip and group chats? Could they work?",
+  "Why do you think stories about scandal, from Wharton to modern TV series, remain so popular?"
+ ]
+}

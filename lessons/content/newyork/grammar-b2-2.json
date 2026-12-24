@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "B2", "lesson": 2,
+ "title": "This Hot Dog Tastes Amazing!",
+ "topic": "State verbs (and verbs with a state and an action meaning)",
+ "explain": [
+  "**State verbs** describe thoughts, feelings, senses and possession, not actions. We don't normally use them in continuous forms: *I **know** the way* (not *I'm knowing*). Common ones: **know, believe, understand, like, love, hate, want, need, prefer, seem, belong, own, mean, remember**.",
+  "Some verbs have a **state** meaning and an **action** meaning. **think**: *I **think** it's scary* (= opinion) · *I'**m thinking** about riding it* (= considering).",
+  "**have**: *I **have** a ticket* (= own) · *We'**re having** lunch* (= eating). **see**: *I **see** what you mean* (= understand) · *She'**s seeing** the doctor tomorrow* (= meeting).",
+  "**taste / smell / look / feel**: *This hot dog **tastes** great* (= it has that taste) · *He'**s tasting** the fries* (= he's trying them). *The ride **looks** tiny* · *Why **are** you **looking** at me?*",
+  "**be** + continuous = behaving in a way that isn't usual: *You'**re being** very brave today!*"
+ ],
+ "examples": [
+  { "en": "I **don't understand** why people love this ride.", "note": "understand: always a state verb" },
+  { "en": "I **think** the Cyclone is terrifying, but I**'m thinking** of trying it.", "note": "opinion vs. considering" },
+  { "en": "The fries **smell** delicious. The chef **is smelling** the sauce.", "note": "has a smell vs. the action of smelling" },
+  { "en": "My little brother **is being** really annoying today.", "note": "be + -ing = behaving this way now" }
+ ],
+ "es": "En español decimos *estoy pensando* en los dos casos, pero en inglés **I think** = opino y **I'm thinking** = estoy considerando. No digas *I'm knowing* ni *I'm wanting*.",
+ "ca": "En català diem *estic pensant* en els dos casos, però en anglès **I think** = opino i **I'm thinking** = m'ho estic plantejant. No diguis *I'm knowing* ni *I'm wanting*.",
+ "questions": [
+  { "type": "mcq", "q": "I ___ the answer to this question.", "options": ["know", "am knowing", "have known now"], "explain": "*know* is a state verb: **I know**." },
+  { "type": "mcq", "q": "\"Where's Dad?\" \"He ___ lunch at Nathan's.\"", "options": ["is having", "has", "have"], "explain": "*have* = eat (an action) → continuous: **is having**." },
+  { "type": "mcq", "q": "This lemonade ___ really sour!", "options": ["tastes", "is tasting", "taste"], "explain": "*taste* here = has a taste (a state) → **tastes**." },
+  { "type": "gap", "q": "I ___ (think) about going on the Cyclone, but I'm not sure yet.", "answer": "am thinking", "accept": ["'m thinking"], "explain": "*think about* = consider (an action) → **am thinking**." },
+  { "type": "gap", "q": "This old bike ___ (belong) to my grandfather.", "answer": "belongs", "explain": "*belong* is a state verb: **belongs**." },
+  { "type": "gap", "q": "Shh! The chef ___ (taste) the new sauce. Let's see if she likes it.", "answer": "is tasting", "accept": ["'s tasting"], "explain": "*taste* here = the action of trying something → continuous: **is tasting**." },
+  { "type": "fix", "q": "I'm not believing that story about the doctors.", "answer": "I don't believe that story about the doctors.", "explain": "*believe* is a state verb: **I don't believe**." },
+  { "type": "fix", "q": "Are you wanting a hot dog or some fries?", "answer": "Do you want a hot dog or some fries?", "explain": "*want* is a state verb: **Do you want…?**" },
+  { "type": "order", "words": ["The", "Wonder", "Wheel", "looks", "much", "bigger", "up", "close"], "answer": "The Wonder Wheel looks much bigger up close", "accept": ["The Wonder Wheel looks much bigger up close."], "explain": "*look* = seem (a state) → simple form: **looks**." },
+  { "type": "order", "words": ["We", "are", "seeing", "our", "cousins", "on", "Saturday"], "answer": "We are seeing our cousins on Saturday", "accept": ["We are seeing our cousins on Saturday."], "explain": "*see* = meet (an action, a plan) → continuous: **are seeing**." }
+ ]
+}

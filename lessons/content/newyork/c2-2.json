@@ -1,0 +1,85 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 2,
+ "title": "The Original Gossip Girl",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Dana, a guide on a Gilded Age walking tour of Fifth Avenue",
+  "script": "Okay, everybody, gather round. We're standing more or less where New York's most exclusive ballroom used to be. It belonged to Caroline Astor, known simply as the Mrs. Astor, and in the 1880s, being invited to her annual ball was, it would appear, the only thing that really mattered. Her adviser on who was in and who was out was a man called Ward McAllister. In 1892, he gave a newspaper a list of New York's true society, supposedly partly to answer a rival paper that had claimed society numbered only a hundred and fifty. The list became known as the Four Hundred. Why four hundred? Well, so the story goes, that's how many people Mrs. Astor's ballroom could hold. Historians are fairly skeptical about that, I should say, but it's far too good a story for tour guides to give up. McAllister himself had reportedly said that if you went beyond that number, you'd find people who weren't at ease in a ballroom, or who made other people uneasy. Charming. Now, a young woman called Edith Wharton grew up in precisely this world, and decades later she put it in a novel. Arguably, nobody has ever described it more ruthlessly.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does Dana present the explanation that the number came from the size of the ballroom?",
+    "options": [
+     "as a popular story that historians doubt",
+     "as a fact confirmed by McAllister's list",
+     "as a myth invented by modern tour guides"
+    ],
+    "explain": "\"So the story goes… Historians are fairly skeptical about that.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Dana is certain about why McAllister gave his list to the newspaper.",
+    "answer": "false",
+    "explain": "She says he did it \"supposedly partly to answer a rival paper\": \"supposedly\" shows she isn't certain."
+   },
+   {
+    "type": "mcq",
+    "q": "What is Dana's attitude to McAllister's comment about people beyond the four hundred?",
+    "options": [
+     "She finds it snobbish and says \"Charming\" ironically.",
+     "She thinks it was a fair point.",
+     "She doesn't believe he said it."
+    ],
+    "explain": "\"Charming.\" is said with irony: she clearly disapproves."
+   },
+   {
+    "type": "tfng",
+    "q": "Edith Wharton was one of the people on McAllister's list.",
+    "answer": "ng",
+    "explain": "Dana says Wharton grew up in that world, but not whether her name was on the list."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Opera Glasses at the Ready",
+  "paragraphs": [
+   "Long before television gave us an anonymous blogger exposing the secrets of rich teenagers on Manhattan's Upper East Side, New York's upper class already had its gossip machine, and it already had its chronicler. Edith Wharton, born in 1862 into one of the old families she would later dissect, published The Age of Innocence in 1920. Set in the 1870s, it won the Pulitzer Prize in 1921, making Wharton the first woman to win the prize for a novel, although the jury, it later emerged, had reportedly preferred another book and been overruled.",
+   "The novel opens at the opera. Newland Archer, a young lawyer from an impeccable family, is about to become engaged to the equally impeccable May Welland. From the \"club box\", the young men of society turn their opera glasses not on the stage but on each other, until a stranger enters the box where May is sitting:",
+   "> \"Well—upon my soul!\" exclaimed Lawrence Lefferts, turning his opera-glass abruptly away from the stage. Lawrence Lefferts was, on the whole, the foremost authority on \"form\"[1] in New York. […]",
+   "> \"My God!\" he said; and silently handed his glass to old Sillerton Jackson.",
+   "> Newland Archer, following Lefferts's glance, saw with surprise that his exclamation had been occasioned by the entry of a new figure into old Mrs. Mingott's box. It was that of a slim young woman, a little less tall than May Welland, with brown hair growing in close curls about her temples and held in place by a narrow band of diamonds. […] The wearer of this unusual dress, who seemed quite unconscious of the attention it was attracting, stood a moment in the centre of the box […]",
+   "Sillerton Jackson, now holding the opera glass, is the man who knows everyone's family history and, crucially, everyone's secrets:",
+   "> In addition to this forest of family trees, Mr. Sillerton Jackson carried between his narrow hollow temples, and under his soft thatch of silver hair, a register of most of the scandals and mysteries that had smouldered under the unruffled surface of New York society within the last fifty years. […] But these mysteries, and many others, were closely locked in Mr. Jackson's breast; for not only did his keen sense of honour forbid his repeating anything privately imparted, but he was fully aware that his reputation for discretion increased his opportunities of finding out what he wanted to know.",
+   "> The club box, therefore, waited in visible suspense while Mr. Sillerton Jackson handed back Lawrence Lefferts's opera-glass. For a moment he silently scrutinised the attentive group out of his filmy blue eyes overhung by old veined lids; then he gave his moustache a thoughtful twist, and said simply: \"I didn't think the Mingotts would have tried it on.\"[2]",
+   "The woman is May's cousin, Ellen Olenska, who has apparently left her husband, a European count, and come home; that is all anyone needs to know to condemn her. What makes the scene so sharp is how little is actually said. A turned opera glass, an exclamation, one dry sentence from an old man: in this world, a reputation can be destroyed without a single accusation being made. And Wharton's irony about Jackson is delicious. His \"keen sense of honour\" stops him from repeating secrets, she tells us, but the next clause quietly reveals the real motive: discretion is simply the best way to collect more of them.",
+   "Calling Wharton \"the original Gossip Girl\" is, admittedly, a stretch: her gossips whisper rather than post, and nobody in her New York would dream of writing anything down. Yet the mechanism is uncannily familiar. Then as now, the gossip is less about the person being discussed than about the group doing the discussing, reminding everyone where the boundaries are and what happens to those who cross them."
+  ],
+  "footnotes": [
+   "\"form\": the unwritten rules of correct behavior, manners and dress in high society. The extracts are copied from the Project Gutenberg text, which uses British spellings (honour, centre, scrutinised).",
+   "tried it on: (informal, old-fashioned) dared to do something, hoping to get away with it. Here: dared to bring Ellen to the opera in public."
+  ],
+  "glossary": [
+   { "word": "chronicler", "meaning": "a person who records events, especially the life of a group or period", "es": "cronista", "ca": "cronista" },
+   { "word": "impeccable", "meaning": "perfect, with no faults (here: with a perfect social reputation)", "es": "impecable", "ca": "impecable" },
+   { "word": "occasioned", "meaning": "(formal) caused", "es": "ocasionado", "ca": "ocasionat" },
+   { "word": "smouldered", "meaning": "(here) existed in a hidden way, ready to burst out, like a fire burning slowly without flames", "es": "ardían sin llama, latentes", "ca": "cremaven sense flama, latents" },
+   { "word": "discretion", "meaning": "the ability to keep private information secret", "es": "discreción", "ca": "discreció" },
+   { "word": "scrutinised", "meaning": "examined very carefully", "es": "escudriñó", "ca": "escrutà" }
+  ],
+  "questions": [
+   { "type": "mcq", "q": "What is the first sign in the extract that something surprising has happened?", "options": ["Lefferts suddenly turns his opera glass away from the stage.", "The singers stop performing.", "Newland Archer leaves the club box."], "explain": "\"Exclaimed Lawrence Lefferts, turning his opera-glass abruptly away from the stage.\"" },
+   { "type": "mcq", "q": "According to Wharton, what is the real reason Sillerton Jackson keeps secrets?", "options": ["Being known as discreet helps him learn even more secrets.", "He is afraid of the families involved.", "He has forgotten most of them."], "explain": "\"His reputation for discretion increased his opportunities of finding out what he wanted to know.\"" },
+   { "type": "tfng", "q": "The young woman in Mrs. Mingott's box realizes that everyone is staring at her.", "answer": "false", "explain": "She \"seemed quite unconscious of the attention it was attracting\"." },
+   { "type": "mcq", "q": "What does the commentary say about Wharton's Pulitzer Prize?", "options": ["The jury reportedly wanted to give it to a different book.", "She refused to accept it.", "It was awarded many years after the novel was published."], "explain": "\"The jury, it later emerged, had reportedly preferred another book and been overruled.\"" },
+   { "type": "tfng", "q": "Lawrence Lefferts was based on a real New Yorker whom Wharton knew.", "answer": "ng", "explain": "The text doesn't say whether any character was based on a real person." },
+   { "type": "mcq", "q": "What, according to the writer, do Wharton's gossips and modern gossip have in common?", "options": ["Both mainly reinforce the group's rules about who belongs.", "Both depend on written evidence.", "Both are mostly harmless entertainment."], "explain": "\"The gossip is less about the person being discussed than about the group doing the discussing, reminding everyone where the boundaries are.\"" }
+  ]
+ },
+ "clips": [
+  { "title": "The Age of Innocence (1993): trailer", "youtube": "0uPg36iMlGU", "channel": "Rotten Tomatoes Classic Trailers", "rating": "the trailer is rated U by the BBFC; the film itself is rated 12A", "task": "Martin Scorsese filmed Wharton's novel in 1993. Watch the trailer: how does it show that everyone is watching everyone else? Look for eyes, glances and whispers." }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Broadway's Secret Cast",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Rosa, a swing in a Broadway musical, interviewed on a theater podcast",
+  "script": "People always ask what a swing actually does, so here goes. I'm not in the show most nights. Instead, I know eleven different ensemble tracks, and if anyone in the ensemble is sick or injured, I go on in their place. I remember sitting in the stage manager's office on my first day, staring at eleven sets of choreography and thinking, there's no way. What helped? I stopped trying to memorize everything at once and started learning one track a week. I've got notebooks full of diagrams: who I'm next to, which exit I take, when I grab a prop. The scariest night? I was called during intermission to replace someone who'd twisted her ankle in Act One. I had about fifteen minutes. I tried breathing slowly, which didn't help at all, so I just got dressed and went on. Do I regret not chasing lead roles? Honestly, no. Being a swing means being ready for anything, and every night is different. Plenty of swings have gone on to play leads, too, so it's hardly a dead end.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What changed Rosa's approach to learning the show?",
+    "options": [
+     "She gave up learning everything together and took one track at a time.",
+     "She asked another swing to teach her.",
+     "She watched videos of every performance."
+    ],
+    "explain": "\"I stopped trying to memorize everything at once and started learning one track a week.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Rosa found that slow breathing calmed her down before her emergency performance.",
+    "answer": "false",
+    "explain": "\"I tried breathing slowly, which didn't help at all.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does Rosa feel about not playing lead roles?",
+    "options": [
+     "She has no regrets about it.",
+     "She is disappointed but accepts it.",
+     "She plans to stop being a swing next year."
+    ],
+    "explain": "\"Do I regret not chasing lead roles? Honestly, no.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Rosa was paid extra for going on during the interval.",
+    "answer": "ng",
+    "explain": "Rosa says nothing about pay."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Show Must Go On (And Someone Has to Make Sure It Does)",
+  "paragraphs": [
+   "Officially, a \"Broadway\" show is one that plays in one of about forty large theaters, each with more than five hundred seats, most of them clustered around Times Square. Eight performances a week, every week, for months or even years: in a cast of dozens, the odds that everyone will be fit, healthy and present on any given night are slim. That is why Broadway audiences so often find a small slip of paper in their program, or hear an announcement they tend to dread: \"At this performance, the role of… will be played by…\".",
+   "The people who make those announcements possible fall into several categories, and the differences matter. An understudy has a role of their own, often in the ensemble, but has also learned one or more other parts and steps into them when needed. A standby, by contrast, is not on stage at all most nights; their only job is to be ready to cover a leading role, often one played by a star. An alternate plays a lead on a fixed, announced schedule, typically when a role is too demanding to perform eight times a week. And then there is the swing.",
+   "Swings are offstage performers who cover the ensemble: not one part but several \"tracks\", sometimes a dozen or more. Each track is a precise sequence of movements, positions, costume changes and props. A swing has to remember exactly where to stand in every version of the same number, and must be able to switch between them at short notice, occasionally in the middle of a performance. It is a job that rarely gets applause from the audience but earns enormous respect from everyone backstage.",
+   "Every so often, covering for someone becomes the start of a legend. In May 1954, a few weeks into the musical The Pajama Game, the featured dancer Carol Haney injured her ankle. Her understudy, a young chorus dancer named Shirley MacLaine, went on in her place and continued to play the role for several weeks. The Hollywood producer Hal Wallis saw her and offered her a film contract, and MacLaine went on to become one of the best-known actresses of her generation, eventually winning an Academy Award.",
+   "Theater historians are quick to point out that the real story is rather less instant than the legend, and that most understudies and swings never get such a dramatic break. Yet the system exists for a reason far more important than discovering stars. Without it, a single sprained ankle could cancel a show for hundreds of people who may have saved for months to be there. The phrase \"the show must go on\" sounds romantic; in practice, it means paying talented people to learn a show they may never get to perform."
+  ],
+  "glossary": [
+   {
+    "word": "the odds are slim",
+    "meaning": "it is very unlikely",
+    "es": "las probabilidades son escasas",
+    "ca": "les probabilitats són escasses"
+   },
+   {
+    "word": "ensemble",
+    "meaning": "the group of performers who sing and dance together, apart from the main characters",
+    "es": "el conjunto, el coro",
+    "ca": "el conjunt, el cor"
+   },
+   {
+    "word": "track",
+    "meaning": "(theater) everything one ensemble performer does during a show: moves, places, costume changes",
+    "es": "recorrido, papel de conjunto",
+    "ca": "recorregut, paper de conjunt"
+   },
+   {
+    "word": "break",
+    "meaning": "(informal) a chance that leads to success",
+    "es": "oportunidad",
+    "ca": "oportunitat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What makes a theater a \"Broadway\" theater, according to the text?",
+    "options": [
+     "It is one of about forty large theaters with over five hundred seats.",
+     "It is on the street called Broadway.",
+     "It only shows musicals."
+    ],
+    "explain": "\"One of about forty large theaters, each with more than five hundred seats.\""
+   },
+   {
+    "type": "tfng",
+    "q": "A standby usually performs a small role in the show while waiting to cover a lead.",
+    "answer": "false",
+    "explain": "\"A standby… is not on stage at all most nights.\" That describes an understudy."
+   },
+   {
+    "type": "mcq",
+    "q": "Why might a show use an alternate?",
+    "options": [
+     "The role is too demanding to perform every night.",
+     "The star is often late.",
+     "The theater wants two different versions of the show."
+    ],
+    "explain": "\"Typically when a role is too demanding to perform eight times a week.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Swings sometimes have to replace a performer during a show.",
+    "answer": "true",
+    "explain": "They switch \"at short notice, occasionally in the middle of a performance\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about Shirley MacLaine's story?",
+    "options": [
+     "It happened more gradually than the legend suggests.",
+     "It was invented by a Hollywood studio.",
+     "It is the usual experience of understudies."
+    ],
+    "explain": "\"The real story is rather less instant than the legend, and… most understudies and swings never get such a dramatic break.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's main point in the final paragraph?",
+    "options": [
+     "The system mainly exists to protect audiences from cancellations.",
+     "Understudies should be paid more than stars.",
+     "Shows should have fewer performances each week."
+    ],
+    "explain": "\"Without it, a single sprained ankle could cancel a show for hundreds of people…\""
+   }
+  ]
+ }
+}

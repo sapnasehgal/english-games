@@ -1,0 +1,41 @@
+{
+ "place": "newyork", "level": "B2", "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Why Do We Like Being Scared?",
+ "task": "Roller coasters, horror films, haunted houses, scary stories… Why do so many people **enjoy being frightened**? Give a short talk: **an example** from your own life (or someone you know), **two reasons** why people enjoy it, and **your own opinion**. Use **state verbs** correctly (*seem, feel, believe, prefer, I think…*). Don't read: look at your cue cards and talk!",
+ "seconds": [90, 120],
+ "model": {
+  "speaker": "Marcus", "accent": "en-US", "gender": "male",
+  "title": "Safe Fear",
+  "parts": [
+   { "label": "Example", "text": "I don't actually like heights, but last summer I rode the Cyclone at Coney Island. On the way up, I was absolutely terrified. Two minutes later, I was laughing and asking to go again.", "note": "Start with a **real example**: it makes your talk come alive." },
+   { "label": "Two reasons", "text": "I think there are two reasons why we enjoy this. First, our body reacts as if we're in danger, so our heart races and we feel incredibly alive. But at the same time, our brain knows we're safe, so it seems exciting rather than horrible. Second, it's often a shared experience. When you scream together with your friends, you feel closer to them afterwards.", "note": "Two clear reasons, with **First** and **Second**. Notice *think, feel, knows, seems*: all state verbs in the simple form." },
+   { "label": "My opinion", "text": "Personally, I believe a little bit of safe fear is good for us. That said, I prefer roller coasters to horror films, because when the ride is over, it's really over. Thanks for listening.", "note": "Give **your view**, and a small contrast with *That said,*." }
+  ]
+ },
+ "useful": ["Last year, I…", "I was absolutely terrified.", "I think there are two reasons…", "First, … Second, …", "Our brain knows we're safe.", "It seems…", "It feels…", "Personally, I believe…", "That said,", "I prefer … to …"],
+ "think": [
+  "When were you (or someone you know) scared, but in a fun way?",
+  "What happens in your body when you're frightened?",
+  "Why might it feel good when it's over? Why is it more fun with friends?",
+  "Do you enjoy being scared? Which kind: rides, films, stories, games?"
+ ],
+ "cards": [
+  { "label": "Example", "hint": "When? What happened?" },
+  { "label": "Two reasons", "hint": "Body vs brain · friends" },
+  { "label": "My opinion", "hint": "I believe… · That said,…" }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I gave a personal example.",
+  "I gave two clear reasons (*First… Second…*).",
+  "I used state verbs in the simple form (*I think, it seems, I prefer*).",
+  "I gave my own opinion and looked up from my cue cards."
+ ],
+ "discuss": [
+  "Is there a difference between fun fear and real fear? Where is the line?",
+  "Should there be age limits for scary rides and films? Who should decide?",
+  "Why do you think some people hate being scared, even in a safe way?",
+  "Would you rather ride a wooden roller coaster from 1927 or a brand-new steel one? Why?"
+ ]
+}

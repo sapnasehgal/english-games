@@ -1,0 +1,32 @@
+{
+ "place": "newyork", "level": "C1", "lesson": 2,
+ "title": "Remember to Learn Every Track",
+ "topic": "Verbs that change meaning with -ing or to + infinitive (remember, forget, stop, try, regret, go on, mean, need)",
+ "explain": [
+  "**remember / forget + -ing** = a memory of an earlier action: *I'll never **forget walking** onto that stage.* **remember / forget + to** = a duty, something you need to do: ***Remember to check** your props.*",
+  "**stop + -ing** = end an activity: *She **stopped dancing** at 30.* **stop + to** = pause one thing *in order to* do another: *He **stopped to tie** his shoe.*",
+  "**try + -ing** = experiment, see if it helps: ***Try breathing** slowly.* **try + to** = make an effort (often difficult): *I **tried to learn** all eleven tracks.*",
+  "**regret + -ing** = be sorry about the past: *I **regret not auditioning**.* **regret + to** (formal) = be sorry to announce: *We **regret to inform** you that…*",
+  "**go on + -ing** = continue: *She **went on dancing** despite the pain.* **go on + to** = do something next: *She **went on to win** an Oscar.* · **mean + -ing** = involve · **mean + to** = intend · **need + -ing** = needs to be done (passive meaning): *The costume **needs fixing**.*"
+ ],
+ "examples": [
+  { "en": "I **remember sitting** in the stage manager's office on my first day.", "note": "a memory" },
+  { "en": "I **stopped trying** to memorize everything at once.", "note": "ended that habit" },
+  { "en": "MacLaine **went on to become** a film star.", "note": "the next stage of her life" },
+  { "en": "Being a swing **means being** ready for anything.", "note": "mean + -ing = involve" }
+ ],
+ "es": "Ojo: *stop smoking* = dejar de fumar, pero *stop to smoke* = parar para fumar. *Remember to call* = acordarse de llamar (no olvidarlo); *remember calling* = recordar haber llamado.",
+ "ca": "Compte: *stop eating* = deixar de menjar, però *stop to eat* = aturar-se per menjar. *Remember to call* = recordar-se de trucar; *remember calling* = recordar haver trucat.",
+ "questions": [
+  { "type": "mcq", "q": "Halfway to the theater, she stopped ___ a coffee.", "options": ["to buy", "buying", "buy"], "explain": "She paused her walk **in order to** buy a coffee: **stop to buy**." },
+  { "type": "mcq", "q": "I'll never forget ___ my name on the cast list for the first time.", "options": ["seeing", "to see", "see"], "explain": "A memory of a past moment: **forget seeing**." },
+  { "type": "mcq", "q": "After years in the chorus, he went on ___ the lead in a hit musical.", "options": ["to play", "playing", "play"], "explain": "The next stage in his career: **go on to play**." },
+  { "type": "gap", "q": "If you can't sleep before a big show, try ___ (read) something light.", "answer": "reading", "explain": "An experiment to see if it helps: **try reading**." },
+  { "type": "gap", "q": "We regret ___ (inform) audiences that tonight's performance is canceled.", "answer": "to inform", "explain": "Formal announcement: **regret to inform**." },
+  { "type": "gap", "q": "Several of these costumes need ___ (repair) before Friday.", "answer": "repairing", "accept": ["to be repaired"], "explain": "**need + -ing** has a passive meaning: they need to be repaired." },
+  { "type": "fix", "q": "Please remember switching off your phones before the show starts.", "answer": "Please remember to switch off your phones before the show starts.", "explain": "A duty, something still to do: **remember to switch off**." },
+  { "type": "fix", "q": "I didn't mean upsetting you; I was only joking.", "answer": "I didn't mean to upset you; I was only joking.", "accept": ["I didn't mean to upset you. I was only joking."], "explain": "Intention: **mean to upset**." },
+  { "type": "order", "words": ["She", "went", "on", "dancing", "despite", "the", "pain"], "answer": "She went on dancing despite the pain", "accept": ["She went on dancing despite the pain."], "explain": "**go on + -ing** = continue the same activity." },
+  { "type": "order", "words": ["Being", "a", "swing", "means", "learning", "eleven", "different", "tracks"], "answer": "Being a swing means learning eleven different tracks", "accept": ["Being a swing means learning eleven different tracks."], "explain": "**mean + -ing** = involve." }
+ ]
+}
