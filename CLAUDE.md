@@ -325,6 +325,13 @@ Reminders for Dr. Sapna: delete recordings at the end of each school year (Stora
 - Every option must be wrong for one clear reason: check each wrong option in the sentence (is it also possible English?).
 - Tests: games-play.mjs (plays every question of every game with the real buttons; --phone), games-online.mjs (two players, same questions), cards-fit.mjs (Tide Pools texts at ten screen widths).
 
+## CARDS, BOXES AND PHONES (24 Dec 2026, Dr. Sapna)
+- "Rare" collector card = SAPPHIRE BLUE (was golden): RARITY in shared/cove-cards.js, and the label on My work. No card is gold.
+- Teacher page tab "🛂 Stamps & Cards" → stamps.html (two tabs; stamps.html#cards): every stamp, and every city's card as Common / Rare / Legendary with the chance of each (Cove.Cards.odds). The Students tab counts stamps and cards; "More" shows the cards that a student has won.
+- Every pop-up box gets its ✕ each time it is filled again (cards, postcards, card duel): the MutationObserver in cove-auth.js. Before, only the first card could be closed.
+- Phones: the long names in the top bar become icons (.bar-icon / .bar-word / .wide-only in cove-game.css; index.html has its own copy). No page may be wider than the screen: run width-test.mjs after every change to a top bar.
+- The homepage date shows the year.
+
 ## DOCUMENTS for Dr. Sapna (teacher-notes/ and business/ are private: never publish them)
 - Build: python3 teacher-notes/make-docs.py [facts|next]
 - "Fact-check to-do (all cities).pdf": facts from <city>-lesson1-, -lesson2- and -lesson3-factcheck.md + games-factcheck.md ("★" = check first), notes / corrections / Korean side by side in teacher-notes/parts/. ADD every new lesson's facts and every new fact in a game.
@@ -335,4 +342,3 @@ Reminders for Dr. Sapna: delete recordings at the end of each school year (Stora
 - No real students have accounts yet: her own students start in JANUARY 2027 (free accounts). Payments later (plan: March).
 - Before families can pay (details in What's Next, part 5): GitHub Pages does not allow paid or commercial sites, so the site moves to Dr. Sapna's own web hosting, on its own subdomain next to WordPress (play.teachingcove.com; she wants to do it LATER, after trying ElevenLabs and the rest of her list, but before the first family pays; steps in What's Next, part 1); the paid lessons need a real lock (today the lesson files are public, the login only hides the pages); email service; self sign-up with parent consent; Stripe (card + Bizum); members without feedback must be able to finish a writing without Dr. Sapna's approval (today cards + Story Swap depend on her "final draft"). Verifactu for autónomos starts only in October 2028.
 - Then: ElevenLabs voices (pilot Jiwoo A2) · open Lesson 3, one city a month.
-- Open question for her: the "Rare" collector card still has golden colours (shared/cove-cards.js); she dislikes gold.

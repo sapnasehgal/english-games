@@ -791,7 +791,10 @@
     };
     const startCloseButtons = () => {
       addWelcomeClose(); addCloseButtons();
-      new MutationObserver(addCloseButtons).observe(document.body, { childList: true });
+      // New boxes get their ✕, and so do boxes that a script fills again (cards, postcards, the card duel)
+      new MutationObserver((list) => {
+        if (list.some((m) => m.target === document.body || m.target.matches(".overlay, .modal-backdrop"))) addCloseButtons();
+      }).observe(document.body, { childList: true, subtree: true });
       // Esc closes the open box (the start box has its own Esc rule above)
       document.addEventListener("keydown", (e) => {
         if (e.key !== "Escape") return;

@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="shared/brand/brand.css">
 <link rel="stylesheet" href="shared/cove-game.css">
 <style>
-  .wrap { position: relative; z-index: 1; max-width: 1020px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); display: grid; gap: 20px; }
+  .wrap { position: relative; z-index: 1; max-width: 1020px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
 
   /* ---------- The room ---------- */
   .room { position: relative; border-radius: 28px; overflow: hidden; padding: clamp(16px, 3vw, 28px) clamp(12px, 3vw, 28px) 0;
@@ -91,7 +91,7 @@
   .toearn .lvls i { font-style: normal; font-size: 12px; font-weight: 900; padding: 3px 7px; border-radius: 8px; background: #E6EEF2; color: #6d8797; }
   .toearn .lvls i.got { background: #DDF4EC; color: #1f7a60; }
   .toearn .how { grid-column: 1 / -1; font-size: 13.5px; font-weight: 700; color: #4d7087; }
-  @media (max-width: 420px) { .toearn ul { grid-template-columns: 1fr; } }
+  @media (max-width: 420px) { .toearn ul { grid-template-columns: minmax(0, 1fr); } }
   .empty-note { padding: 14px 16px; border-radius: 16px; background: #F1FAFD; color: var(--deep-sea); font-weight: 700; margin: 0 0 14px; }
 
   /* ---------- Words + challenge ---------- */
@@ -120,7 +120,7 @@
   </a>
   <div class="cove-actions">
     <button class="btn ghost icon-btn" id="sound" type="button"></button>
-    <a class="btn ghost" href="passport.html">🛂 Passport</a>
+    <a class="btn ghost" href="passport.html" aria-label="My passport">🛂<span class="bar-word"> Passport</span></a>
     <a class="btn" href="index.html">Map</a>
   </div>
 </header>
@@ -175,7 +175,7 @@
 <script src="shared/passport.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224c"></script>
+<script src="shared/cove-auth.js?v=20261224d"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

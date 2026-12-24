@@ -314,6 +314,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--cove-blue); out
 @media (max-width: 420px) {
   .cove-brand img { display: none; }
 }
+/* Top bar on phones: long names become icons (aria-label keeps the name for screen readers) */
+.bar-icon { display: none; }
+@media (max-width: 640px) { .bar-icon { display: inline; } .bar-word, .wide-only { display: none !important; } }
+@media (max-width: 345px) { .cove-actions { gap: 4px; } .cove-header .btn:not(.icon-btn) { padding: 0 10px; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

@@ -63,6 +63,7 @@
     .header-avatar svg { width: 120%; height: auto; margin: -8% 0 0 -10%; display: block; }
     .passport-button { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
     .passport-button span:empty { display: none; }
+    .bar-icon { display: none; font-style: normal; } .bar-word { font-weight: inherit; }
     .passport-button span { min-width: 22px; height: 22px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px; background: var(--deep-sea); color: #fff; font-size: 12px; }
 
     /* Explore the world */
@@ -356,6 +357,18 @@
       .places { grid-template-columns: 1fr; }
       .level-button { min-width: 42px; }
     }
+    /* Phones: the long names in the top bar become icons, so that every button fits on the screen */
+    @media (max-width: 640px) {
+      .topbar { padding: 8px 12px; gap: 8px; }
+      .brand img { height: 40px; }
+      .top-actions { gap: 5px; }
+      .bar-icon { display: inline; font-size: 17px; } .bar-word, .profile-button.in #loginName { display: none; }
+      .icon-button, .top-actions .login-button { min-width: 42px; height: 42px; } .icon-button { width: 42px; }
+      .top-actions .login-button { padding: 0 9px; } .profile-button.in { padding: 0 6px; gap: 5px; }
+      .passport-button { position: relative; gap: 0; }
+      .passport-button span { position: absolute; top: -6px; right: -5px; min-width: 19px; height: 19px; padding: 0 5px; font-size: 11px; }
+    }
+    @media (max-width: 345px) { .top-actions a[href="leaderboard.html"] { display: none; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
@@ -399,11 +412,11 @@
 
     <div class="top-actions">
       <button class="icon-button" id="soundButton" type="button" aria-label="Turn sound off" title="Sound on"></button>
-      <a class="login-button passport-button" href="passport.html">Passport <span id="stampCount"></span></a>
-      <a class="login-button" id="teacherLink" href="teacher.html" hidden>🧑‍🏫 Teacher</a>
-      <a class="login-button" href="leaderboard.html">Leaderboard</a>
+      <a class="login-button passport-button" href="passport.html" aria-label="My passport"><i class="bar-icon" aria-hidden="true">🛂</i><b class="bar-word">Passport</b> <span id="stampCount"></span></a>
+      <a class="login-button" id="teacherLink" href="teacher.html" aria-label="Teacher page" hidden>🧑‍🏫<b class="bar-word">&nbsp;Teacher</b></a>
+      <a class="login-button" href="leaderboard.html" aria-label="Leaderboard"><i class="bar-icon" aria-hidden="true">🏆</i><b class="bar-word">Leaderboard</b></a>
       <button class="login-button profile-button" id="loginButton" type="button"><span class="header-avatar" id="headerAvatar" hidden></span><span id="loginName">Log in</span><span class="cove-caret" id="loginCaret" aria-hidden="true" hidden> ▾</span></button>
-      <button class="login-button" id="logoutButton" type="button" hidden>Log out</button>
+      <button class="login-button" id="logoutButton" type="button" aria-label="Log out" title="Log out" hidden><i class="bar-icon" aria-hidden="true">⎋</i><b class="bar-word">Log out</b></button>
     </div>
   </header>
 
@@ -605,7 +618,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
   <script src="shared/passport.js?v=20261224c"></script>
-  <script src="shared/cove-auth.js?v=20261224c"></script>
+  <script src="shared/cove-auth.js?v=20261224d"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -655,6 +668,8 @@
         headerAvatar.hidden = false;
         headerAvatar.innerHTML = studentAvatarHTML(profile.avatar);
         loginButton.title = "My profile and my work";
+        loginButton.setAttribute("aria-label", "My profile and my work");
+        loginButton.classList.add("in");
         loginButton.setAttribute("aria-haspopup", "menu");
         document.getElementById("loginCaret").hidden = false;
         logoutButton.hidden = false;
@@ -663,6 +678,8 @@
         headerAvatar.hidden = true;
         headerAvatar.innerHTML = "";
         loginButton.title = "";
+        loginButton.removeAttribute("aria-label");
+        loginButton.classList.remove("in");
         loginButton.removeAttribute("aria-haspopup");
         document.getElementById("loginCaret").hidden = true;
         logoutButton.hidden = true;
@@ -744,7 +761,7 @@
     const draw = (id) => (window.Cove && Cove.chars && Cove.chars[id] ? Cove.chars[id]() : "");
 
     document.getElementById("today").textContent =
-      now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + " · Tap a character to play a game, or a 🎧 place name for lessons";
+      now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + " · Tap a character to play a game, or a 🎧 place name for lessons";
 
     function localTime(tz) {
       const d = new Date();

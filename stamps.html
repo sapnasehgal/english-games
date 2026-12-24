@@ -5,24 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#075384">
-<title>All the stamps · The Teaching Cove</title>
+<title>All the stamps and cards · The Teaching Cove</title>
 <link rel="stylesheet" href="shared/brand/brand.css">
 <link rel="stylesheet" href="shared/cove-game.css">
 <style>
-  /* Teacher view: every passport stamp (level stamps + country postal stamps). Will be linked from the teacher page. */
+  /* Teacher view: every passport stamp and every collector card. Linked from the Teacher page (tab "Stamps & Cards"). stamps.html#cards opens the cards. */
   .wrap { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); }
   .panel { background: #FFFDF8; border-radius: 24px; box-shadow: var(--shadow-lg); padding: clamp(16px, 3vw, 28px); }
   h1 { margin: 0 0 4px; }
-  .intro { color: var(--muted); margin: 0 0 18px; }
-  .place { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.15fr); gap: 14px; align-items: center; padding: 16px 0; border-top: 2px dashed #E7D9C6; }
-  .place h2 { grid-column: 1 / -1; margin: 0; font-size: 20px; }
-  .place h2 small { color: var(--muted); font-weight: 700; font-size: 14px; margin-left: 8px; }
-  .place .stamp-art { width: 100%; height: auto; }
-  .place .postal { transform: rotate(3deg); filter: drop-shadow(0 4px 6px rgba(7,83,132,.18)); }
+  .intro { color: var(--muted); margin: 0 0 18px; line-height: 1.5; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+  .tabs button { min-height: 44px; padding: 0 20px; border: 2px solid var(--cove-foam); border-radius: 999px; background: #fff; color: var(--deep-sea); font: inherit; font-weight: 900; cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--deep-sea); border-color: var(--deep-sea); color: #fff; }
+  .place, .upgrades { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(0, 1.15fr); gap: 14px; align-items: center; padding: 16px 0; border-top: 2px dashed #E7D9C6; }
+  .upgrades { grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; }
+  .place h2, .cards h2 { grid-column: 1 / -1; margin: 0; font-size: 20px; }
+  .place h2 small, .cards h2 small { color: var(--muted); font-weight: 700; font-size: 14px; margin-left: 8px; }
+  .place .stamp-art, .upgrades .stamp-art { width: 100%; height: auto; }
+  .place .postal, .upgrades .postal { transform: rotate(3deg); filter: drop-shadow(0 4px 6px rgba(7,83,132,.18)); }
   .label { text-align: center; font-size: 12px; font-weight: 800; color: var(--muted); margin-top: 4px; }
   .locked-demo { display: flex; gap: 18px; align-items: center; margin-top: 10px; padding-top: 16px; border-top: 2px dashed #E7D9C6; }
   .locked-demo .stamp-art { width: 130px; filter: grayscale(1); opacity: .38; }
-  @media (max-width: 640px) { .place { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .howto { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 14px 28px; align-items: start; margin-bottom: 20px; }
+  .howto .intro { margin: 0 0 10px; }
+  .howto b { color: var(--deep-sea); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  caption { text-align: left; font-weight: 900; color: var(--deep-sea); padding-bottom: 6px; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid #E3EEF3; text-align: right; font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; }
+  thead th { font-size: 13px; color: var(--muted); }
+  tbody th { color: var(--deep-sea); }
+  .cardlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 34px; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 16px 0 20px; border-top: 2px dashed #E7D9C6; }
+  .cards .cv-slot { display: block; width: 100%; }
+  .cards .cv-slot:focus-visible { outline: 3px solid var(--cove-blue); outline-offset: 3px; }
+  .cards .label { margin-top: 8px; font-size: 13px; }
+  @media (max-width: 800px) { .cardlist, .howto { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 640px) { .place, .upgrades { grid-template-columns: repeat(3, minmax(0, 1fr)); } .place h2 small, .cards h2 small { display: block; margin: 2px 0 0; } }
 </style>
 </head>
 <body>
@@ -30,36 +49,83 @@
   <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
     <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
     <span class="divider"></span>
-    <span class="game-name">All the stamps<small>Teacher view</small></span>
+    <span class="game-name">All the stamps and cards<small>Teacher view</small></span>
   </a>
-  <div class="cove-actions"><a class="btn ghost" href="teacher.html">🧑‍🏫 Teacher page</a><a class="btn" href="passport.html">Passport</a></div>
+  <div class="cove-actions"><a class="btn ghost" href="teacher.html">🧑‍🏫 Teacher page</a><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage">
   <div class="wrap"><div class="panel">
-    <h1>Every passport stamp</h1>
-    <p class="intro">Level stamps (A2–C2) are earned at each place and level. The country stamp is earned when a student has every level stamp from A2 up to their profile level, and then it is KEPT (raising the level never takes it away). Earning it again at a higher level gives an UPGRADED country stamp, in the foil of the new top level: B1 sea glass, B2 sapphire, C1 platinum, C2 diamond. Dates and postmarks below are examples.</p>
-    <h2 style="margin:18px 0 6px">Upgraded country stamps</h2>
-    <div class="place" id="upgrades"></div>
-    <h2 style="margin:18px 0 6px">Advanced passports</h2>
-    <p class="intro">A student's first B2 stamp (anywhere) turns the passport cover sapphire: <b>Advanced Explorer</b>, with a visa page from Henry and confetti. First C1 stamp = <b>Platinum Explorer</b>, first C2 stamp = <b>Diamond Explorer</b>.</p>
-    <div id="tiers" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px"></div>
-    <div id="list"></div>
-    <div class="locked-demo"><div id="lockedOne"></div><p class="intro" style="margin:0">Before it is earned, the passport shows the country stamp faded, with a 🔒 and the levels still needed, so students can see what they're working towards.</p></div>
+    <div class="tabs" role="tablist" aria-label="Stamps or cards">
+      <button type="button" role="tab" id="tab-stamps" aria-controls="stamps" data-show="stamps">🛂 Stamps</button>
+      <button type="button" role="tab" id="tab-cards" aria-controls="cards" data-show="cards">🃏 Cards</button>
+    </div>
+
+    <section id="stamps" role="tabpanel" aria-labelledby="tab-stamps">
+      <h1>Every passport stamp</h1>
+      <p class="intro">Level stamps (A2–C2) are earned at each place and level. The country stamp is earned when a student has every level stamp from A2 up to their profile level, and then it is KEPT (raising the level never takes it away). Earning it again at a higher level gives an UPGRADED country stamp, in the foil of the new top level: B1 sea glass, B2 sapphire, C1 platinum, C2 diamond. Dates and postmarks below are examples.</p>
+      <h2 style="margin:18px 0 6px">Upgraded country stamps</h2>
+      <div class="upgrades" id="upgrades"></div>
+      <h2 style="margin:18px 0 6px">Advanced passports</h2>
+      <p class="intro">A student's first B2 stamp (anywhere) turns the passport cover sapphire: <b>Advanced Explorer</b>, with a visa page from Henry and confetti. First C1 stamp = <b>Platinum Explorer</b>, first C2 stamp = <b>Diamond Explorer</b>.</p>
+      <div id="tiers" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px"></div>
+      <div id="list"></div>
+      <div class="locked-demo"><div id="lockedOne"></div><p class="intro" style="margin:0">Before it is earned, the passport shows the country stamp faded, with a 🔒 and the levels still needed, so students can see what they're working towards.</p></div>
+    </section>
+
+    <section id="cards" role="tabpanel" aria-labelledby="tab-cards" hidden>
+      <h1>Every collector card</h1>
+      <div class="howto">
+        <div>
+          <p class="intro"><b>Cards are the prize for writing.</b> You mark a piece as the final draft, the student sends the final copy, and that city's card is theirs. Every finished piece gives a card, so a city's next lesson is another chance to win a better one.</p>
+          <p class="intro">Nobody knows which card it will be until it turns over. A2 and B1 students colour in a postcard first, and get their card after that. In a Story Swap duel, a Rare card gives one hint and a Legendary card gives two.</p>
+          <p class="intro" style="margin:0">Click a card to see it big and shiny, as your students see it. The names and dates are examples.</p>
+        </div>
+        <table><caption>The chance of each card</caption><thead><tr><th scope="col">Level</th><th scope="col">★ Common</th><th scope="col">★★ Rare</th><th scope="col">★★★ Legendary</th></tr></thead><tbody id="odds"></tbody></table>
+      </div>
+      <div class="cardlist" id="cardList"></div>
+    </section>
   </div></div>
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
 <script src="shared/passport.js?v=20261224c"></script>
+<script src="shared/cove-cards.js?v=20261224d"></script>
 <script>
+  const $ = (id) => document.getElementById(id);
   const LANDMARK = { london: "Big Ben (Elizabeth Tower) and a red bus", newyork: "The Statue of Liberty", novascotia: "Peggy's Cove lighthouse", seoul: "A palace gate and N Seoul Tower", singapore: "Gardens by the Bay Supertrees and Marina Bay", malta: "Valletta and a luzzu boat", gibraltar: "The Rock and a Barbary macaque", jamaica: "The Blue Mountains and a beach" };
-  document.getElementById('list').innerHTML = Cove.PLACES.map((p) => `<section class="place">
+
+  /* ---------- Stamps ---------- */
+  $('list').innerHTML = Cove.PLACES.map((p) => `<section class="place">
     <h2 style="color:${p.color}">${p.name}<small>${p.country} · ${LANDMARK[p.id] || ''}</small></h2>
     ${Cove.LEVELS.map((l) => `<div>${Cove.stampSVG(p, l, '2026-12-16')}<div class="label">${l} level stamp</div></div>`).join('')}
     <div><div class="postal">${Cove.flagStampSVG(p, '2026-12-16', { levels: 'A2–C2' })}</div><div class="label">Country stamp</div></div>
   </section>`).join('');
-  document.getElementById('upgrades').innerHTML = [['A2', 1], ['B1', 2], ['B2', 3], ['C1', 4], ['C2', 5]].map(([top, n]) => `<div><div class="postal">${Cove.flagStampSVG(Cove.PLACES[0], '2026-12-16', { levels: top === 'A2' ? 'A2' : 'A2–' + top, times: n, top })}</div><div class="label">${n === 1 ? 'First time (A2)' : 'Earned ' + n + ' times, up to ' + top}</div></div>`).join('');
-  document.getElementById('tiers').innerHTML = ['B2', 'C1', 'C2'].map((t) => { const T = Cove.PASSPORT_TIERS[t]; return `<div style="background:${T.bg};color:${T.ink};border-radius:18px;padding:18px;text-align:center;font-weight:900"><div style="font-size:20px">Cove Passport</div><div style="margin-top:6px;letter-spacing:.12em;text-transform:uppercase;font-size:12px">💎 ${T.name}</div><div style="font-size:12px;opacity:.85;margin-top:4px">first ${t} stamp</div></div>`; }).join('');
-  document.getElementById('lockedOne').innerHTML = Cove.flagStampSVG(Cove.PLACES[3], null, { locked: true, levels: 'A2–B1' });
+  $('upgrades').innerHTML = [['A2', 1], ['B1', 2], ['B2', 3], ['C1', 4], ['C2', 5]].map(([top, n]) => `<div><div class="postal">${Cove.flagStampSVG(Cove.PLACES[0], '2026-12-16', { levels: top === 'A2' ? 'A2' : 'A2–' + top, times: n, top })}</div><div class="label">${n === 1 ? 'First time (A2)' : 'Earned ' + n + ' times, up to ' + top}</div></div>`).join('');
+  $('tiers').innerHTML = ['B2', 'C1', 'C2'].map((t) => { const T = Cove.PASSPORT_TIERS[t]; return `<div style="background:${T.bg};color:${T.ink};border-radius:18px;padding:18px;text-align:center;font-weight:900"><div style="font-size:20px">Cove Passport</div><div style="margin-top:6px;letter-spacing:.12em;text-transform:uppercase;font-size:12px">💎 ${T.name}</div><div style="font-size:12px;opacity:.85;margin-top:4px">first ${t} stamp</div></div>`; }).join('');
+  $('lockedOne').innerHTML = Cove.flagStampSVG(Cove.PLACES[3], null, { locked: true, levels: 'A2–B1' });
+
+  /* ---------- Cards: every place as Common, Rare and Legendary ---------- */
+  const KINDS = ['common', 'rare', 'legendary'];
+  const EXAMPLES = {};
+  $('cardList').innerHTML = Cove.PLACES.map((p) => `<section class="cards">
+    <h2 style="color:${p.color}">${p.name}<small>${p.country}</small></h2>
+    ${KINDS.map((k) => {
+      const R = Cove.Cards.RARITY[k], card = EXAMPLES[p.id + '-' + k] = { id: p.id + '-' + k, place: p, level: 'A2–C2', rarity: k, nickname: 'a Cove student', date: new Date(2026, 11, 24) };
+      return `<div>${Cove.Cards.slotHTML(card, `See the ${R.name} ${p.name} card big`)}<div class="label">${R.stars} ${R.name}</div></div>`;
+    }).join('')}
+  </section>`).join('');
+  $('cardList').addEventListener('click', (e) => { const b = e.target.closest('[data-card]'); if (b) Cove.Cards.show(EXAMPLES[b.dataset.card], { actions: false }); });
+  // The chances come from cove-cards.js; levels with the same chances share a row
+  const rows = [];
+  Cove.LEVELS.forEach((l) => { const o = Cove.Cards.odds(l), same = rows.find((r) => KINDS.every((k) => r.odds[k] === o[k])); if (same) same.levels.push(l); else rows.push({ levels: [l], odds: o }); });
+  $('odds').innerHTML = rows.map((r) => `<tr><th scope="row">${r.levels.join(', ')}</th>${KINDS.map((k) => `<td>${r.odds[k]}%</td>`).join('')}</tr>`).join('');
+
+  /* ---------- Tabs ---------- */
+  function show(which) {
+    ['stamps', 'cards'].forEach((k) => { $(k).hidden = k !== which; $('tab-' + k).setAttribute('aria-selected', String(k === which)); });
+  }
+  document.querySelectorAll('[data-show]').forEach((b) => b.onclick = () => { show(b.dataset.show); history.replaceState(null, '', b.dataset.show === 'cards' ? '#cards' : location.pathname); });
+  show(location.hash === '#cards' ? 'cards' : 'stamps');
 </script>
 </body>
 </html>

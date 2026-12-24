@@ -18,7 +18,7 @@
   .hero h1 { margin: 0; color: #fff; font-size: 30px; }
   .hero p { margin: 6px 0 0; color: #dff5fb; font-weight: 700; }
   .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px; }
-  .tabs button { border: 2px solid var(--cove-foam); background: #fff; color: var(--deep-sea); font: 800 15px/1 inherit; padding: 10px 16px; border-radius: 999px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+  .tabs button { border: 2px solid var(--cove-foam); background: #fff; color: var(--deep-sea); font: 800 15px/1 inherit; font-size: 15px; padding: 10px 12px; border-radius: 999px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
   .tabs button.on { background: var(--deep-sea); border-color: var(--deep-sea); color: #fff; }
   .count { min-width: 22px; padding: 3px 7px; border-radius: 999px; background: #FFD84D; color: #5a4300; font-size: 12px; text-align: center; }
   .count:empty, .count[data-n="0"] { display: none; }
@@ -57,11 +57,13 @@
   .saved { color: #17714A; font-weight: 800; font-size: 14px; }
   .oops { color: #B4651F; font-weight: 800; font-size: 14px; }
   audio { width: 100%; margin-top: 4px; }
-  .stampgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 8px; }
+  .stampgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 8px; }
   .stampgrid div { padding: 8px 10px; border-radius: 12px; background: #f4fbfd; font-size: 13px; }
   .stampgrid b { display: block; color: var(--deep-sea); }
   .lv { display: inline-block; width: 28px; text-align: center; border-radius: 6px; font-weight: 900; font-size: 11px; padding: 2px 0; margin-right: 2px; background: #EEF3F5; color: #9AA9B3; }
   .lv.got { background: var(--cove-blue); color: #fff; }
+  .cardrow { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .cardrow .cv-slot { width: 96px; }
   .boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
   .box { border: 2px solid var(--cove-foam); border-radius: 18px; padding: 16px; background: #fff; }
   .box h3 { margin: 0 0 6px; }
@@ -108,10 +110,10 @@
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
-<script src="shared/cove-cards.js?v=20261218b"></script>
+<script src="shared/cove-cards.js?v=20261224d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224c"></script>
+<script src="shared/cove-auth.js?v=20261224d"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -199,6 +201,8 @@ function pieces() {
 }
 const last = (t) => t[t.length - 1];
 const todo = (k) => k === "writing" && draftsOn() ? pieces().filter((t) => statusOf(last(t)) === "submitted").length : D[k].filter((r) => !(r.feedback || "").trim()).length;
+// Collector cards: one for every finished piece, the same as on the student's My work page
+const cardsOf = (id) => draftsOn() ? pieces().filter((t) => t[0].user_id === id && statusOf(last(t)) === "final").map((t) => Cove.Cards.fromPiece(t[0], last(t), (student(id).profile || {}).nickname)) : [];
 function nameOf(s) {
   if (!s) return "Unknown student";
   const p = s.profile;
@@ -215,7 +219,7 @@ function whoHTML(id) {
 /* ---------- Layout ---------- */
 const TABS = [
   ["students", "👩‍🎓 Students"], ["writing", "📝 Writing"], ["speaking", "🎤 Talks"],
-  ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps"],
+  ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps & Cards"],
 ];
 function render() {
   const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
@@ -251,7 +255,7 @@ function renderStudents() {
       <td>${p ? `<select data-level="${s.id}" aria-label="Level">${LEVELS.map((l) => `<option${l === p.level ? " selected" : ""}>${l}</option>`).join("")}</select>` : '<span class="tag none">—</span>'}</td>
       <td>${ageHTML(p)}</td>
       <td>${ago(p && p.last_active_at || s.last_sign_in_at)}</td>
-      <td>${stamps.length}</td>
+      <td style="white-space:nowrap">🛂 ${stamps.length} · 🃏 ${cardsOf(s.id).length}</td>
       <td>${w.length}${wTodo ? ` <span class="tag wait">${wTodo} new</span>` : ""}</td>
       <td>${t.length}${tTodo ? ` <span class="tag wait">${tTodo} new</span>` : ""}</td>
       <td>${c ? (c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">to check</span>') : '<span class="tag none">no form</span>'}</td>
@@ -262,9 +266,12 @@ function renderStudents() {
   $("panel").innerHTML = `<h2>Students</h2>
     <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).</p>
     <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
-    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps</th><th>Writing</th><th>Talks</th><th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
+    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th><th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
   bindLevelChips(renderStudents);
-  $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less"; });
+  $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
+    const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less";
+    const box = r.querySelector("[data-cards]"); if (box && !r.hidden) showCards(box);
+  });
   $("panel").querySelectorAll("[data-level]").forEach((sel) => sel.onchange = async () => {
     sel.disabled = true;
     const { error } = await db().from("profiles").update({ level: sel.value }).eq("id", sel.dataset.level);
@@ -292,8 +299,15 @@ function moreHTML(s) {
     return `<div><b>${esc(pl.name)}</b>${got}</div>`;
   }).join("");
   return `<div class="stampgrid">${placesHTML}</div>
+    <div class="cardrow" data-cards="${s.id}"></div>
     ${p ? `<div class="row" style="margin-top:12px"><label for="nick-${s.id}"><b>Nickname</b></label><input id="nick-${s.id}" value="${esc(p.nickname)}" maxlength="16"><button class="btn small" type="button" data-nick="${s.id}">Rename</button><span id="nickmsg-${s.id}"></span></div>
     <p class="muted" style="margin:8px 0 0;font-size:13px">Member since ${day(p.member_since)}${s.email ? " · login: " + esc(s.email) : ""}</p>` : `<p class="muted">No profile yet${s.email ? " · login: " + esc(s.email) : ""}${s.created_at ? " · account made " + day(s.created_at) : ""}.</p>`}`;
+}
+// The cards that this student has won (drawn when you open "More"); click = the big card
+function showCards(box) {
+  const cards = cardsOf(box.dataset.cards);
+  box.innerHTML = cards.length ? cards.map((c) => Cove.Cards.slotHTML(c, `See the ${Cove.Cards.RARITY[c.rarity].name} ${c.place.name} card big`)).join("") : '<span class="muted">🃏 No cards yet. A card comes with every final copy of a writing.</span>';
+  box.onclick = (e) => { const b = e.target.closest("[data-card]"), c = b && cards.find((x) => String(x.id) === b.dataset.card); if (c) Cove.Cards.show(c, { actions: false }); };
 }
 function flash(el, text) { const s = document.createElement("span"); s.className = "saved"; s.textContent = " " + text; el.after(s); setTimeout(() => s.remove(), 1800); }
 
