@@ -13,6 +13,7 @@
   .wrap{position:relative;z-index:1;width:min(860px,calc(100% - 28px));margin:28px auto}
   .hero{padding:26px 28px;border-radius:28px;background:linear-gradient(135deg,#075384,#0b6f9f);color:#fff;box-shadow:var(--shadow-lg)}
   .hero h1{margin:0;font-size:34px}.hero p{margin:6px 0 0;color:#dff5fb;font-weight:700;line-height:1.5}
+  .hero .nb-link{display:inline-block;margin-top:8px;padding:9px 16px;border-radius:999px;background:#fff;color:var(--deep-sea);font-weight:900;text-decoration:none}
   h1,h2{font-family:"Fredoka Variable","Fredoka","Nunito Variable",sans-serif;font-weight:600}
   .list{display:grid;gap:16px;margin-top:20px}
   .piece{border-radius:22px;background:#fffdf8;box-shadow:var(--shadow-lg);border:2px solid var(--cove-foam);overflow:hidden}
@@ -66,7 +67,7 @@
   <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
-  <section class="hero"><h1>My work 📬</h1><p>Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!</p></section>
+  <section class="hero"><h1>My work 📬</h1><p>Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!</p><p><a class="nb-link" href="notebook.html">📒 My vocabulary notebook</a></p></section>
   <h2 class="sec">📝 My writing</h2>
   <div id="list" class="list"><div class="empty">Loading your writing…</div></div>
   <div id="collection" hidden><h2 class="sec">🃏 My card collection <span id="cardCount" class="meta" style="font-size:16px"></span></h2>
@@ -90,7 +91,7 @@
 <script src="shared/passport.js?v=20261224b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223c"></script>
+<script src="shared/cove-auth.js?v=20261224a"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261218b"></script>

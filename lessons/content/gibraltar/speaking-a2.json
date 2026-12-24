@@ -9,7 +9,7 @@
   "title": "My Day on the Rock",
   "parts": [
    { "label": "When and where", "text": "Hi, I'm Claire. Last Saturday, I went to the top of the Rock of Gibraltar with my brother, Mark.", "note": "**When**, **where**, **who**." },
-   { "label": "What we did", "text": "We took the cable car up. At the top, we saw lots of monkeys. One monkey tried to take my brother's sandwich! Then we walked down and visited St Michael's Cave.", "note": "**What you did**: *first, then*." },
+   { "label": "What we did", "text": "We took a taxi up. At the top, we saw lots of monkeys. One monkey tried to take my brother's sandwich! Then we walked down and visited St Michael's Cave.", "note": "**What you did**: *first, then*." },
    { "label": "Why I liked it", "text": "I loved it because the view was amazing. We could see Spain and Africa! Thank you.", "note": "**Why** you liked it." }
   ]
  },

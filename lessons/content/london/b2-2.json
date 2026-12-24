@@ -28,7 +28,7 @@
   "glossary": [
    { "word": "rationing", "meaning": "when a government limits how much food or fuel each person can buy", "es": "racionamiento", "ca": "racionament" },
    { "word": "bankrupt", "meaning": "without enough money to pay what you owe", "es": "en bancarrota", "ca": "en fallida" },
-   { "word": "Austerity", "meaning": "a time when a government spends as little money as possible", "es": "austeridad", "ca": "austeritat" },
+   { "word": "austerity", "meaning": "a time when a government spends as little money as possible", "es": "austeridad", "ca": "austeritat" },
    { "word": "disputes", "meaning": "says that something is not true; argues about it", "es": "discute, pone en duda", "ca": "discuteix, posa en dubte" }
   ],
   "questions": [

@@ -133,6 +133,7 @@
     writeCache(null);
     localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
     localStorage.removeItem("cove-activities");
+    localStorage.removeItem("cove-vocab");
     if (supabase) { try { await supabase.auth.signOut(); } catch (e) { /* still logged out on this device */ } }
     announce();
   }
@@ -185,6 +186,7 @@
     const items = [["👤", "My profile", "profile.html"]];
     if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
     else items.push(["📬", "My work", "my-writing.html"]);
+    items.push(["📒", state.isTeacher ? "Vocabulary" : "My vocabulary", "notebook.html"]);
     items.push(["🎟️", "Cove Cinema", "cinema.html"]);
     items.push(["🌍", "Meet Other Players", "players.html"]);
     const here = location.pathname.replace(/^.*\//, "") || "index.html";
@@ -498,6 +500,20 @@
     return true;
   }
 
+  // Vocabulary notebook (update 17): one row per student. missing = the update has not been run yet
+  async function getVocab() {
+    if (!supabase || !state.user) return { data: null };
+    const { data, error } = await withTimeout(supabase.from("vocab_notebooks").select("data").eq("user_id", state.user.id).maybeSingle(), 10000);
+    if (error) { if (/vocab_notebooks|schema cache|does not exist/i.test(error.message || "")) return { missing: true }; throw error; }
+    return { data: data ? data.data : null };
+  }
+  async function saveVocab(data) {
+    if (!supabase || !state.user) return false;
+    const { error } = await withTimeout(supabase.from("vocab_notebooks").upsert({ user_id: state.user.id, data, updated_at: new Date().toISOString() }, { onConflict: "user_id" }), 12000);
+    if (error) throw error;
+    return true;
+  }
+
   // ---------- Speaking ----------
   // Permission form for speaking recordings (consent.html; tables in migrations 004 + 005).
   // Returns null (no form), or { approved, signed_at, signed_by, … }.
@@ -623,6 +639,8 @@
     getMyPostcards,
     story,
     savePostcard,
+    getVocab,
+    saveVocab,
     hasSpeakingConsent,
     getSpeakingConsent,
     submitConsent,

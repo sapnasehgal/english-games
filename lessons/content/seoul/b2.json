@@ -6,17 +6,17 @@
   "accent": "en-US",
   "gender": "female",
   "speaker": "Jess, an American travel podcaster from Seattle",
-  "script": "Hi everyone, it's Jess, and welcome back to the podcast. I'm in Seoul this week, and right now I'm sitting with my feet almost in the water of a stream called Cheonggyecheon, which runs for nearly eleven kilometers through downtown. What's amazing is that twenty-five years ago, you couldn't have done this. As the city grew after the Korean War, the stream became polluted and was covered over with concrete, and then, in the 1970s, an elevated highway was built on top of it. In the early 2000s, the city made the bold decision to tear the highway down and bring the stream back. It reopened in 2005, and it's now a favorite place for office workers to eat lunch. Locals tell me that on hot summer days, the area around the stream feels noticeably cooler than the streets nearby.",
+  "script": "Hi everyone, it's Jess, and welcome back to the podcast. I'm in Seoul this week, and right now I'm sitting with my feet almost in the water of a stream called Cheonggyecheon, which runs for almost six kilometers through downtown. What's amazing is that twenty-five years ago, you couldn't have done this. As the city grew after the Korean War, the stream became polluted and was covered over with concrete, and then, in the 1970s, an elevated highway was built on top of it. In the early 2000s, the city made the bold decision to tear the highway down and bring the stream back. It reopened in 2005, and it's now a favorite place for office workers to eat lunch. Locals tell me that on hot summer days, the area around the stream feels noticeably cooler than the streets nearby.",
   "questions": [
    {
     "type": "mcq",
-    "q": "How long is the Cheonggyecheon stream?",
+    "q": "How long is the part of the stream that Jess describes?",
     "options": [
-     "nearly eleven kilometers",
+     "almost six kilometers",
      "about one kilometer",
      "over a hundred kilometers"
     ],
-    "explain": "It \"runs for nearly eleven kilometers through downtown\"."
+    "explain": "It \"runs for almost six kilometers through downtown\"."
    },
    {
     "type": "mcq",

@@ -5,7 +5,7 @@
  "listening": {
   "accent": "en-GB",
   "speaker": "The audio guide at the Monument",
-  "script": "Welcome to the Monument. This tall stone column was built to remember the Great Fire of London. The fire started on the second of September, 1666, in a baker's shop on Pudding Lane. At that time, most houses were made of wood, and the summer had been very dry, so the fire spread quickly. It burned for about four days. More than thirteen thousand houses were destroyed, along with around eighty-seven churches, including the old St Paul's Cathedral. Surprisingly, only a few deaths were recorded. After the fire, London was rebuilt with brick and stone. If you climb the three hundred and eleven steps to the top of the Monument, you'll get a wonderful view of the city.",
+  "script": "Welcome to the Monument. This tall stone column was built to remember the Great Fire of London. The fire started on the second of September, 1666, in a baker's shop on Pudding Lane. At that time, most houses were made of wood, and the summer had been very dry, so the fire spread quickly. It burned for about four days. More than thirteen thousand houses were destroyed, along with around eighty-seven churches and the old St Paul's Cathedral. Surprisingly, only a few deaths were recorded. After the fire, London was rebuilt with brick and stone. If you climb the three hundred and eleven steps to the top of the Monument, you'll get a wonderful view of the city.",
   "questions": [
    {
     "type": "mcq",

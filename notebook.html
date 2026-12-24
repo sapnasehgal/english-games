@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>My vocabulary notebook · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  main { flex: 1; overflow-x: clip; }
+  .wrap { width: min(980px, calc(100% - 28px)); margin: 0 auto; padding: clamp(18px, 3vw, 34px) 0 48px; }
+  .nb-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
+  .nb-head h1 { margin: 0; color: var(--deep-sea); font-size: clamp(28px, 4.4vw, 38px); line-height: 1.1; }
+  .nb-head p { margin: 7px 0 0; max-width: 54ch; color: var(--muted); font-weight: 700; line-height: 1.5; }
+
+  /* ---------- How many words, and the quiz button ---------- */
+  .strip { margin-top: 20px; display: grid; grid-template-columns: 1fr auto; gap: 16px 30px; align-items: center; padding: 18px 22px; border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); }
+  .meter { display: flex; gap: 2px; height: 14px; border-radius: 99px; overflow: hidden; background: #E1F1F7; }
+  .meter i { display: block; transition: width .5s ease; }
+  .meter .k { background: var(--success); } .meter .l { background: var(--cove-blue); }
+  .counts { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 10px 0 0; padding: 0; list-style: none; color: var(--muted); font-weight: 700; font-size: 15px; }
+  .counts b { color: var(--deep-sea); font-variant-numeric: tabular-nums; }
+  .counts li::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 7px; border-radius: 50%; background: var(--dot); }
+  .rule { margin: 8px 0 0; color: var(--muted); font-weight: 700; font-size: 14px; }
+  .go { text-align: center; }
+  .go small { display: block; margin-top: 7px; color: var(--muted); font-weight: 700; font-size: 13.5px; }
+
+  /* ---------- The notebook: a ring-bound vocabulary book (word | meaning) ---------- */
+  .book { position: relative; margin-top: 66px; padding: 10px 10px 12px 0; border-radius: 10px 22px 22px 10px; background: var(--deep-sea); box-shadow: var(--shadow-lg); }
+  .tess { position: absolute; right: clamp(18px, 6vw, 60px); top: -62px; width: 112px; height: 72px; overflow: hidden; pointer-events: none; }
+  .tess svg { width: 112px; height: auto; display: block; }
+  .paper { --rule: #D5EBF4; --margin: rgba(217, 180, 143, .6); position: relative; min-height: 300px; padding: 20px clamp(16px, 3vw, 30px) 28px 70px; border-radius: 4px 14px 14px 4px; background: #FFFDF8; }
+  .paper::before { content: ""; position: absolute; left: -9px; top: 14px; bottom: 14px; width: 56px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 46'%3E%3Ccircle cx='43' cy='25' r='6.5' fill='%23CFE3EC'/%3E%3Cpath d='M43 25C38 11 12 9 4 19' fill='none' stroke='%237FA9BE' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M41 20C35 11 14 10 6 16' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y 0 0 / 56px 46px; }
+  /* Quiz pages turn like a page; the long word list only fades in */
+  .paper.turn { animation: turn .45s ease; transform-origin: 0 50%; } .paper.fade > * { animation: soft .3s ease; }
+  @keyframes turn { from { transform: perspective(1400px) rotateY(-12deg); opacity: .3; } to { transform: none; opacity: 1; } }
+  @keyframes soft { from { opacity: 0; } to { opacity: 1; } }
+
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 14px; border-bottom: 2px solid var(--rule); }
+  .chip { min-height: 38px; padding: 0 14px; border: 0; border-radius: 99px; background: var(--cove-mist); color: var(--deep-sea); font-weight: 800; font-size: 14px; box-shadow: inset 0 0 0 1px var(--line); }
+  .chip[aria-pressed="true"] { background: var(--deep-sea); color: #fff; }
+  .chip:disabled { opacity: .45; cursor: default; }
+  select.chip { appearance: none; -webkit-appearance: none; padding-right: 34px; font-family: inherit; cursor: pointer;
+    background: var(--cove-mist) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23075384' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center / 11px; }
+  .gap { flex: 1; }
+
+  .lesson > h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 24px 0 2px; color: var(--deep-sea); font-size: 20px; line-height: 1.25; }
+  .lesson > h2 svg { width: 30px; height: 20px; border-radius: 3px; flex: none; }
+  .lesson > h2 a { color: inherit; text-decoration: none; }
+  .lesson > h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .lesson > h2 small { color: var(--muted); font: 700 14px/1.3 var(--font); }
+  .fresh { padding: 3px 10px; border-radius: 99px; background: var(--cove-foam); color: var(--deep-sea); font: 900 12px/1.4 var(--font); }
+
+  .w { display: grid; grid-template-columns: minmax(150px, 31%) minmax(0, 1fr); border-bottom: 1px solid var(--rule); }
+  .w .left { padding: 13px 14px 13px 0; border-right: 2px solid var(--margin); }
+  .w .right { position: relative; padding: 13px 0 13px 18px; }
+  .word { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; color: var(--deep-sea); font: 600 21px/1.25 var(--font-display); overflow-wrap: anywhere; }
+  .say { flex: none; width: 34px; height: 34px; margin: -4px 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--cove-mist); color: var(--deep-sea); }
+  .say:hover, .say.on { background: var(--cove-foam); }
+  .say svg { width: 18px; height: 18px; }
+  .how { display: flex; align-items: center; gap: 8px; margin-top: 7px; color: var(--muted); font-weight: 800; font-size: 13px; line-height: 1; }
+  .shells { display: inline-flex; gap: 3px; }
+  .shells svg { width: 19px; height: 17px; }
+  .shells .off { fill: #EAF4F8; stroke: #B9D6E2; } .shells .on { fill: var(--cove-blue); stroke: #0E8FB3; }
+  .shells.known .on { fill: var(--success); stroke: #008C67; }
+  .mean { margin: 0; color: var(--ink); font-weight: 700; font-size: 16.5px; line-height: 1.45; }
+  .ex { margin: 5px 0 0; color: #486775; font-size: 15px; line-height: 1.5; }
+  .ex b { color: var(--deep-sea); }
+  .tr { margin: 5px 0 0; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .tr span { display: inline-block; margin-right: 14px; } .tr i { margin-right: 5px; font-style: normal; font-weight: 900; font-size: 11.5px; color: #0E8FB3; }
+  .cover .right > * { visibility: hidden; }
+  .cover .right { cursor: pointer; background: repeating-linear-gradient(135deg, #EAF6FA 0 10px, #F4FBFD 10px 20px); background-clip: content-box; }
+  .cover .right::after { content: "Tap to see the meaning"; position: absolute; inset: 0 0 0 18px; display: grid; place-items: center; color: var(--deep-sea); font-weight: 800; font-size: 14px; }
+  .cover .right.peek { background: none; cursor: default; } .cover .right.peek > * { visibility: visible; } .cover .right.peek::after { content: none; }
+
+  .none { padding: 34px 10px 18px; text-align: center; color: var(--muted); font-weight: 700; line-height: 1.55; }
+  .none b { display: block; margin-bottom: 4px; color: var(--deep-sea); font: 600 23px/1.25 var(--font-display); }
+  .none .btn { margin-top: 16px; }
+  .teacher { margin: 14px 0 0; padding: 11px 16px; border-radius: 14px; background: #E8F7FC; color: var(--deep-sea); font-weight: 700; line-height: 1.5; }
+
+  /* ---------- The quiz page ---------- */
+  .qtop { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--muted); font-weight: 800; }
+  .dots { display: flex; gap: 6px; margin: 10px 0 0; }
+  .dots i { flex: 1; max-width: 46px; height: 9px; border-radius: 99px; background: #DCEDF4; }
+  .dots .right { background: var(--success); } .dots .wrong { background: var(--try-again); } .dots .now { background: var(--cove-blue); }
+  .ask { margin: 26px 0 6px; color: var(--muted); font-weight: 800; }
+  .prompt { margin: 0 0 18px; color: var(--deep-sea); font: 600 clamp(20px, 3vw, 26px)/1.35 var(--font-display); text-wrap: balance; }
+  .prompt.text { font: 700 clamp(18px, 2.4vw, 21px)/1.5 var(--font); text-wrap: pretty; }
+  .prompt .say { display: inline-grid; margin: 0 0 0 8px; vertical-align: middle; }
+  .hint .hole, .prompt .hole { display: inline-block; min-width: 92px; border-bottom: 3px solid var(--cove-blue); line-height: .9; }
+  .hint { margin: -8px 0 18px; color: #486775; font-weight: 700; line-height: 1.5; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .opts.long { grid-template-columns: 1fr; }
+  .opts button { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 16px; border: 2px solid #CBE5EF; border-radius: 16px; background: #fff; color: var(--deep-sea); font: 800 17px/1.35 var(--font); text-align: left; transition: border-color .15s, background .15s; }
+  .opts button span { flex: none; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--cove-mist); font-size: 13px; font-weight: 900; }
+  .opts button:hover:not(:disabled) { border-color: var(--cove-blue); }
+  .opts .right { border-color: var(--success); background: #E9F9F3; } .opts .right span { background: var(--success); color: #fff; }
+  .opts .wrong { border-color: var(--try-again); background: #FFF5EB; } .opts button:disabled { cursor: default; }
+  .opts button:disabled:not(.right):not(.wrong) { opacity: .55; }
+  .write { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .write input { flex: 1 1 230px; min-width: 0; height: 54px; padding: 0 18px; border: 2px solid #CBE5EF; border-radius: 16px; background: #fff; color: var(--deep-sea); font: 800 20px var(--font); }
+  .write input:focus { outline: 3px solid rgba(27, 187, 226, .35); border-color: var(--cove-blue); }
+  .letters { margin: 0 0 14px; color: var(--deep-sea); font: 700 22px/1.3 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .22em; overflow-wrap: anywhere; }
+  .fb { margin: 18px 0 0; padding: 15px 18px; border-radius: 16px; background: #E9F9F3; line-height: 1.5; }
+  .fb.no { background: #FFF3E6; }
+  .fb p { margin: 0; } .fb p + p { margin-top: 5px; }
+  .fb .say { display: inline-grid; margin: 0 0 0 6px; vertical-align: middle; background: #fff; }
+  .fb .btn { margin-top: 14px; }
+
+  .score { margin: 8px 0 0; color: var(--deep-sea); font: 600 clamp(26px, 4.4vw, 36px)/1.15 var(--font-display); }
+  .said { margin: 8px 0 18px; max-width: 60ch; color: #486775; font-weight: 700; font-size: 17px; line-height: 1.5; }
+  .res { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 290px); gap: 20px 28px; align-items: start; }
+  .res ul { margin: 0; padding: 0; list-style: none; }
+  .res li { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+  .res li strong { color: var(--deep-sea); font: 600 18px/1.3 var(--font-display); } .res li .shells { margin: 0 0 0 auto; }
+  .res li p { flex-basis: 100%; margin: 0; color: #486775; font-size: 15px; }
+  .res li.wrong strong::before { content: "↺ "; color: var(--try-again); }
+  .res li:not(.wrong) strong::before { content: "✓ "; color: var(--success); }
+  .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .no-points { padding: 14px 16px; border-radius: var(--radius-sm); background: var(--cove-mist); color: var(--deep-sea); font-weight: 700; line-height: 1.5; }
+
+  @media (max-width: 720px) {
+    .strip { grid-template-columns: 1fr; } .go .btn { width: 100%; }
+    .res { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .paper { padding: 18px 14px 24px 44px; } .paper::before { left: -12px; width: 46px; background-size: 46px 38px; }
+    .w { grid-template-columns: 1fr; padding: 11px 0; } .w .left { padding: 0; border: 0; } .w .right { padding: 6px 0 0; }
+    .cover .right { min-height: 52px; } .cover .right::after { inset: 0; }
+    .word { justify-content: flex-start; } .opts { grid-template-columns: 1fr; } .gap { display: none; }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="shell" viewBox="0 0 38 34"><path d="M13 30.5c-1-3.200-3.500-5.500-6.800-8.300C2.600 19 1.500 15.600 2.400 12.200c.8-3 3.200-4.700 5.600-4.900C9.300 4 12.200 2.200 15 2.700 16.500 1.700 17.700 1.300 19 1.300s2.500.4 4 1.400c2.800-.5 5.700 1.300 7 4.600 2.400.2 4.800 1.900 5.600 4.900.9 3.400-.2 6.800-3.800 10-3.300 2.800-5.800 5.100-6.800 8.300-.5 1.500-1.500 2.200-3 2.200h-6c-1.500 0-2.500-.7-3-2.200Z" stroke-width="2.200" stroke-linejoin="round"/><path d="M15.500 27 9.500 11M22.500 27l6-16M19 26.500V8" fill="none" stroke-width="2" stroke-linecap="round"/></symbol></svg>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
+    <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">My vocabulary<small>New words from your lessons</small></span>
+  </a>
+  <div class="cove-actions">
+    <button class="btn ghost icon-btn" id="sound" type="button"></button>
+    <a class="btn" href="index.html">Map</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="nb-head">
+      <div>
+        <h1 id="pageTitle">My vocabulary notebook</h1>
+        <p id="intro">When you finish a Listen &amp; read lesson, the new words from its text go into this notebook. Learn them, then test yourself.</p>
+      </div>
+      <div class="segmented" id="levels" role="group" aria-label="Level"></div>
+    </div>
+    <p class="teacher" id="teacherNote" hidden></p>
+    <section class="strip" id="strip" aria-label="Your progress" hidden>
+      <div>
+        <div class="meter" id="meter" aria-hidden="true"></div>
+        <ul class="counts" id="counts"></ul>
+        <p class="rule" id="rule">Every good quiz fills one shell next to a word. Three shells = you know it!</p>
+      </div>
+      <div class="go"><button class="btn primary big" id="quizBtn" type="button">Quiz me</button><small id="quizNote"></small></div>
+    </section>
+    <section class="book" aria-label="Notebook">
+      <div class="tess" id="tess" aria-hidden="true"></div>
+      <div class="paper" id="paper"><p class="none">Opening your notebook…</p></div>
+    </section>
+  </div>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+
+<script src="shared/cove-kit.js?v=20261218b"></script>
+<script src="shared/passport.js?v=20261224b"></script>
+<script src="shared/characters.js?v=20261224a"></script>
+<script src="shared/cove-speech.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js?v=20261224a"></script>
+<script src="shared/vocab.js?v=20261224a"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const V = Cove.Vocab, LV = Cove.LEVELS;
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.500 8.500a5 5 0 0 1 0 7"/><path d="M18.400 5.600a9 9 0 0 1 0 12.800"/></svg>';
+const STATUS = { new: 'New', learning: 'Learning', known: 'Known' };
+Cove.sound.bindButton($('sound'));
+$('tess').innerHTML = Cove.chars.tess();
+
+let teacher = false, level = null, list = [], quiz = null, opened = 0;
+const show = { status: 'all', city: 'all', cover: false, tr: localStorage.getItem('cove-vocab-tr') !== 'off' };
+const place = (id) => Cove.PLACES.find((p) => p.id === id);
+const flag = (id) => Cove.flagSVG(id, 0, 0, 30, 20).replace('<svg ', '<svg aria-hidden="true" ');
+const shells = (s) => `<span class="shells${s >= V.KNOWN ? ' known' : ''}" aria-hidden="true">${[1, 2, 3].map((n) => `<svg class="${s >= n ? 'on' : 'off'}"><use href="#shell"/></svg>`).join('')}</span>`;
+const sayBtn = (w) => `<button type="button" class="say" data-say="${esc(w.key)}" aria-label="Listen to: ${esc(w.word)}">${ICON}</button>`;
+const sentence = (w) => (w.example ? `${esc(w.example.before)}<b>${esc(w.example.hit)}</b>${esc(w.example.after)}` : '');
+
+/* ---------- Which words ---------- */
+function mine() { return level && list.filter((w) => (show.status === 'all' || V.status(w) === show.status) && (show.city === 'all' || w.from.some((f) => f.place === show.city))); }
+
+async function openLevel(l) {
+  const turn = ++opened;
+  level = l; quiz = null; show.status = 'all'; show.city = 'all';
+  Cove.speech.stop();
+  if (!teacher) Cove.level.set(l);
+  history.replaceState(null, '', '?level=' + l);
+  document.querySelectorAll('#levels button').forEach((b) => { b.classList.toggle('active', b.dataset.level === l); b.setAttribute('aria-pressed', b.dataset.level === l); });
+  const got = await V.words(l, { all: teacher });
+  if (turn !== opened) return;   // another level was chosen meanwhile
+  list = got;
+  render(true);
+}
+
+function render(turnPage) {
+  quiz = null;
+  document.title = 'My vocabulary notebook · The Teaching Cove';
+  const n = { new: 0, learning: 0, known: 0 };
+  list.forEach((w) => n[V.status(w)]++);
+  $('strip').hidden = !list.length;
+  if (list.length) {
+    if (teacher) { $('meter').hidden = $('rule').hidden = true; $('counts').innerHTML = `<li style="--dot:var(--cove-blue)"><b>${list.length}</b> words in ${V.allLessons(level).length} lessons at ${level}</li>`; }
+    else $('meter').innerHTML = `<i class="k" style="width:${n.known / list.length * 100}%"></i><i class="l" style="width:${n.learning / list.length * 100}%"></i>`;
+    if (!teacher) $('counts').innerHTML = `<li style="--dot:var(--success)"><b>${n.known}</b> known</li><li style="--dot:var(--cove-blue)"><b>${n.learning}</b> learning</li><li style="--dot:#C5DFE9"><b>${n.new}</b> new</li>`;
+  }
+  const paper = $('paper');
+  if (!list.length) {
+    paper.innerHTML = list.failed
+      ? `<p class="none"><b>Your words could not load</b>Please check your internet connection and open this page again.</p>`
+      : `<p class="none"><b>No ${level} words yet</b>Finish a Listen &amp; read lesson at ${level}, and its new words will be waiting for you here.<br><a class="btn primary" href="index.html#exploreTitle">Choose a lesson</a></p>`;
+    return;
+  }
+  const cities = Cove.PLACES.filter((p) => list.some((w) => w.from.some((f) => f.place === p.id)));
+  paper.innerHTML = `<div class="tools">
+      ${(teacher ? [] : [['all', 'All', list.length], ['new', 'New', n.new], ['learning', 'Learning', n.learning], ['known', 'Known', n.known]]).map(([k, t, c]) => `<button type="button" class="chip" data-status="${k}" aria-pressed="${show.status === k}"${c || k === show.status ? '' : ' disabled'}>${t} ${c}</button>`).join('')}
+      ${cities.length > 1 ? `<select class="chip" id="city" aria-label="City"><option value="all">All cities</option>${cities.map((p) => `<option value="${p.id}"${show.city === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('')}</select>` : ''}
+      <span class="gap"></span>
+      <button type="button" class="chip" id="coverBtn" aria-pressed="${show.cover}">Hide meanings</button>
+      <button type="button" class="chip" id="trBtn" aria-pressed="${show.tr}" title="Spanish and Catalan">ES · CA</button>
+    </div><div id="rows"></div>`;
+  if (turnPage) turn('fade');
+  paper.querySelectorAll('[data-status]').forEach((b) => b.addEventListener('click', () => { show.status = b.dataset.status; paper.querySelectorAll('[data-status]').forEach((x) => x.setAttribute('aria-pressed', x === b)); Cove.sound.play('tap'); rows(); }));
+  if ($('city')) $('city').addEventListener('change', (e) => { show.city = e.target.value; rows(); });
+  $('coverBtn').addEventListener('click', () => { show.cover = !show.cover; $('coverBtn').setAttribute('aria-pressed', show.cover); Cove.sound.play('flip'); rows(); });
+  $('trBtn').addEventListener('click', () => { show.tr = !show.tr; localStorage.setItem('cove-vocab-tr', show.tr ? 'on' : 'off'); $('trBtn').setAttribute('aria-pressed', show.tr); Cove.sound.play('tap'); rows(); });
+  rows();
+}
+
+function rows() {
+  const words = mine(), today = Cove.localDate();
+  // Newest lesson first; each word sits under one lesson
+  const groups = new Map();
+  words.forEach((w) => { const f = (show.city !== 'all' && w.from.find((x) => x.place === show.city)) || w.from[0], k = f.place + f.n; if (!groups.has(k)) groups.set(k, { f, words: [] }); groups.get(k).words.push(w); });
+  const order = [...groups.values()];
+  if (!teacher) order.sort((a, b) => b.f.date.localeCompare(a.f.date));
+  const box = $('rows');
+  box.className = show.cover ? 'cover' : '';
+  box.innerHTML = order.map(({ f, words }) => {
+    const p = place(f.place);
+    return `<section class="lesson"><h2>${flag(f.place)}<a href="lessons/index.html?place=${f.place}&level=${level}${Cove.lessonQuery(f.n)}">${esc(p.name)}</a><small>${Cove.lessonsFor(f.place) > 1 ? `Lesson ${f.n} · ` : ''}${esc(f.title)}</small>${f.date === today && !teacher ? '<span class="fresh">New today</span>' : ''}</h2>
+      ${words.map((w) => { const s = V.strength(w), st = V.status(w); return `<div class="w"><div class="left"><div class="word"><span>${esc(w.word)}</span>${sayBtn(w)}</div>${teacher ? '' : `<div class="how">${shells(s)}${STATUS[st]}</div>`}</div>
+        <div class="right"><p class="mean">${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : ''}${show.tr ? `<p class="tr"><span lang="es"><i>ES</i>${esc(w.es)}</span><span lang="ca"><i>CA</i>${esc(w.ca)}</span></p>` : ''}</div></div>`; }).join('')}</section>`;
+  }).join('') || `<p class="none"><b>No words here</b>Choose another list above.</p>`;
+  if (show.cover) box.querySelectorAll('.right').forEach((r) => { r.tabIndex = 0; const look = () => r.classList.add('peek'); r.addEventListener('click', look); r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); look(); } }); });
+  const n = words.length, enough = n >= V.MIN_WORDS;
+  $('quizBtn').disabled = !enough;
+  $('quizBtn').textContent = words.length < list.length && enough ? `Quiz me on these ${n}` : 'Quiz me';
+  $('quizNote').textContent = !enough ? `Choose at least ${V.MIN_WORDS} words for a quiz.` : teacher ? 'Preview: teachers get no points.' : 'Get 80% right to win points.';
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-say]');
+  if (!b) return;
+  e.stopPropagation();
+  const w = list.find((x) => x.key === b.dataset.say);
+  if (!w) return;
+  document.querySelectorAll('.say.on').forEach((x) => x.classList.remove('on'));
+  b.classList.add('on');
+  Cove.speech.speak(w.word, { lang: w.lang, gender: w.gender, rate: 0.85, onEnd: () => b.classList.remove('on') });
+});
+
+/* ---------- The quiz: up to 10 questions; points only with 80% or more ---------- */
+const ASK = { word: 'What does this word mean?', meaning: 'Which word is it?', gap: 'Which word completes the sentence?', type: 'Write the word.' };
+function startQuiz() {
+  const qs = V.makeQuiz(mine(), list);
+  if (!qs.length) return;
+  quiz = { qs, i: 0, results: [], right: 0, before: new Map(qs.map((q) => [q.key, V.strength(q.w)])), score: new Cove.Score({ game: 'vocabulary', level, counts: !teacher }) };
+  $('strip').hidden = true;
+  document.title = 'Vocabulary quiz · The Teaching Cove';
+  ask();
+  turn('turn');
+  toTop();
+}
+function turn(how) { const p = $('paper'); p.classList.remove('turn', 'fade'); void p.offsetWidth; p.classList.add(how); }
+function toTop() { const y = document.querySelector('.book').getBoundingClientRect().top + scrollY - (document.querySelector('.cove-header').offsetHeight || 0) - 70; if (Math.abs(y - scrollY) > 60) window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
+$('quizBtn').addEventListener('click', () => { Cove.sound.play('flip'); startQuiz(); });
+
+// The sentence with a gap (every time the word appears in it)
+function holes(w) {
+  const re = new RegExp('(^|[^\\p{L}])' + w.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\p{L})', 'giu');
+  const hole = '<span class="hole">&nbsp;</span>', cut = (t) => esc(t.replace(re, '$1\u0000')).replace(/\u0000/g, hole);
+  return cut(w.example.before) + hole + cut(w.example.after);
+}
+
+function ask() {
+  const q = quiz.qs[quiz.i], w = q.w, n = quiz.qs.length, need = Math.ceil(n * V.PASS / 100);
+  const gap = w.example && w.example.exact;
+  let body;
+  if (q.type === 'word') body = `<p class="prompt">${esc(w.word)} ${sayBtn(w)}</p>`;
+  else if (q.type === 'meaning') body = `<p class="prompt text">${esc(w.meaning)}</p>`;
+  else if (q.type === 'gap') body = `<p class="prompt text">${holes(w)}</p><p class="hint">Meaning: ${esc(w.meaning)}</p>`;
+  else body = `<p class="prompt text">${esc(w.meaning)}</p>${gap ? `<p class="hint">${holes(w)}</p>` : ''}<p class="letters" aria-label="${w.word.length} letters, the first letter is ${esc(w.word[0])}">${esc(w.word[0])}${[...w.word].slice(1).map((c) => (c === '-' ? '-' : '_')).join('')}</p>`;
+  $('paper').innerHTML = `<div class="qtop"><span>Question ${quiz.i + 1} of ${n}</span><button type="button" class="chip" id="stop">Stop</button></div>
+    <div class="dots" aria-hidden="true">${quiz.qs.map((_, k) => `<i class="${k === quiz.i ? 'now' : k < quiz.i ? (quiz.results[k].right ? 'right' : 'wrong') : ''}"></i>`).join('')}</div>
+    <p class="ask">${ASK[q.type]}</p>${body}
+    ${q.options ? `<div class="opts${q.type === 'word' ? ' long' : ''}">${q.options.map((o, k) => `<button type="button" data-k="${k}"><span aria-hidden="true">${k + 1}</span>${esc(o.text)}</button>`).join('')}</div>`
+      : `<form class="write" id="write"><input id="typed" type="text" aria-label="Your answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="40"><button class="btn primary big" type="submit">Check</button></form>`}
+    <div id="fb" aria-live="polite"></div>`;
+  $('stop').addEventListener('click', () => { Cove.speech.stop(); render(true); });
+  quiz.score.speedWindowMs = q.options ? 12000 : 20000;
+  quiz.score.startClock();
+  quiz.tries = 0; quiz.need = need;
+  if (q.options) $('paper').querySelectorAll('.opts button').forEach((b) => b.addEventListener('click', () => choose(+b.dataset.k)));
+  else {
+    $('write').addEventListener('submit', (e) => { e.preventDefault(); check(); });
+    $('typed').focus({ preventScroll: true });
+  }
+}
+function choose(k) {
+  const q = quiz.qs[quiz.i], bs = [...$('paper').querySelectorAll('.opts button')];
+  if (!bs[k] || bs[k].disabled) return;
+  bs.forEach((b, i) => { b.disabled = true; if (q.options[i].ok) b.classList.add('right'); });
+  if (!q.options[k].ok) bs[k].classList.add('wrong');
+  answered(q.options[k].ok);
+}
+function check() {
+  const q = quiz.qs[quiz.i], typed = $('typed').value;
+  if (!typed.trim()) { $('typed').focus(); return; }
+  const r = V.checkSpelling(typed, q.w.word);
+  if (r === 'nearly' && !quiz.tries) {   // one letter wrong: one more try
+    quiz.tries++;
+    Cove.sound.play('try');
+    $('fb').innerHTML = `<div class="fb no"><p><b>So close!</b> Check your spelling: one letter is different. Try once more.</p></div>`;
+    $('typed').select();
+    return;
+  }
+  $('typed').disabled = true; $('write').querySelector('button').disabled = true;
+  answered(r === 'right');
+}
+function answered(right) {
+  const q = quiz.qs[quiz.i], w = q.w, last = quiz.i === quiz.qs.length - 1;
+  quiz.results.push({ key: w.key, right });
+  if (right) { quiz.right++; quiz.score.correct(); } else quiz.score.wrong();
+  Cove.sound.play(right ? 'good' : 'try');
+  $('paper').querySelectorAll('.dots i')[quiz.i].className = right ? 'right' : 'wrong';
+  $('fb').innerHTML = `<div class="fb${right ? '' : ' no'}"><p><b>${right ? 'Yes!' : 'Not this time.'}</b> <b>${esc(w.word)}</b>${sayBtn(w)} = ${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : ''}
+    <button type="button" class="btn primary" id="next">${last ? 'See my result' : 'Next question'}</button></div>`;
+  $('next').addEventListener('click', () => { Cove.speech.stop(); if (last) finish(); else { quiz.i++; ask(); } });
+  $('next').focus({ preventScroll: true });
+  const r = $('fb').getBoundingClientRect();
+  if (r.bottom > innerHeight - 12) window.scrollBy({ top: r.bottom - innerHeight + 24, behavior: 'smooth' });
+}
+document.addEventListener('keydown', (e) => {
+  if (!quiz || !quiz.qs[quiz.i].options || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = '1234'.indexOf(e.key);
+  if (k >= 0 && !$('next')) choose(k);
+});
+
+async function finish() {
+  const { qs, results, right, score, before, need } = quiz, n = qs.length, pass = right / n * 100 >= V.PASS;
+  let points = '';
+  if (pass) {
+    const b = score.finish({ perfect: right === n });
+    points = teacher ? '<p class="no-points">Preview: a student would now get points on the leaderboard.</p>' : Cove.breakdownHTML(b);
+    Cove.sound.play('win');
+    if (right === n && Cove.confetti) Cove.confetti();
+  } else points = `<p class="no-points">You need ${need} right answers to get points for this quiz. The words you missed will come back in your next quiz.</p>`;
+  V.record(results).then(() => {}, () => {});
+  if (!teacher) list = await V.words(level);
+  const now = new Map(list.map((w) => [w.key, V.strength(w)])), seen = new Set();
+  const words = qs.map((q) => q.w).filter((w) => !seen.has(w.key) && seen.add(w.key));
+  const missed = new Set(results.filter((r) => !r.right).map((r) => r.key));
+  words.sort((a, b) => missed.has(b.key) - missed.has(a.key));
+  const known = words.filter((w) => now.get(w.key) >= V.KNOWN && before.get(w.key) < V.KNOWN).length;
+  $('paper').innerHTML = `<p class="score">${right === n ? `Perfect! ${right} out of ${n}` : pass ? `Well done! ${right} out of ${n}` : `Good practice! ${right} out of ${n}`}</p>
+    <p class="said">${known ? `${known === 1 ? 'One word is' : known + ' words are'} now in your Known list. ` : ''}${missed.size ? 'Look at the words marked ↺ once more, then try again.' : 'Every answer was right.'}</p>
+    <div class="res"><ul>${words.map((w) => `<li class="${missed.has(w.key) ? 'wrong' : ''}"><strong>${esc(w.word)}</strong>${teacher ? '' : shells(now.get(w.key) || 0)}${missed.has(w.key) ? `<p>${esc(w.meaning)}</p>` : ''}</li>`).join('')}</ul><div>${points}</div></div>
+    <div class="acts"><button type="button" class="btn primary big" id="again">Another quiz</button><button type="button" class="btn ghost big" id="back">Back to my notebook</button></div>`;
+  quiz = null;
+  $('again').addEventListener('click', startQuiz);
+  $('back').addEventListener('click', () => render(true));
+  turn('turn');
+  toTop();
+}
+
+/* ---------- Start ---------- */
+let started = false;
+async function start() {
+  if (started || !Cove.Auth.state.user) return;
+  started = true;
+  const s = Cove.Auth.state;
+  teacher = !!s.isTeacher;
+  if (teacher) {
+    $('pageTitle').textContent = 'Vocabulary notebook';
+    $('intro').innerHTML = 'Every new word from every Listen &amp; read lesson. Students see only the words from lessons they have finished.';
+    const got = await Cove.Auth.getVocab().catch(() => ({}));
+    if (got.missing) { $('teacherNote').hidden = false; $('teacherNote').innerHTML = 'For Dr. Sapna: students\' notebooks are saved only on their own device until <b>update 17</b> (017_vocabulary_notebook.sql) is run in Supabase.'; }
+  } else await V.sync();
+  $('levels').innerHTML = LV.map((l) => `<button type="button" data-level="${l}" aria-pressed="false">${l}</button>`).join('');
+  $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { Cove.sound.play('tap'); openLevel(b.dataset.level); }));
+  const max = teacher ? 'C2' : Cove.level.max() || Cove.level.get();
+  const can = LV.slice(0, LV.indexOf(max) + 1), want = (new URLSearchParams(location.search).get('level') || '').toUpperCase();
+  const has = can.filter((l) => V.doneLessons(l).length);
+  openLevel(can.includes(want) ? want : teacher ? 'A2' : has.includes(Cove.level.get()) ? Cove.level.get() : has[has.length - 1] || max);
+}
+window.addEventListener('cove-auth', start);
+Cove.Auth.refresh().then(start);
+window.addEventListener('pagehide', () => Cove.speech.stop());
+</script>
+</body>
+</html>

@@ -260,18 +260,20 @@
   }
 
   const cast = [
-    { id: "pebble", name: "Henry the Hermit", species: "hermit crab", gender: "boy", role: "Henry guides Sandcastle Rescue and collects shells as you earn points.", draw: pebble },
-    { id: "otto", name: "Inspector Otto", species: "otter", gender: "boy", role: "The Cove's detective. He needs your help to solve mysteries.", draw: otto },
-    { id: "marina", name: "Samantha the Seal", species: "seal singer", gender: "girl", role: "Samantha hosts the Cove Sound Stage.", draw: marina },
-    { id: "gus", name: "Sadie the Seagull", species: "seagull pilot", gender: "girl", role: "Sadie flies the Big City Race route through London and New York.", draw: gus },
-    { id: "tilly", name: "Tess the Turtle", species: "sea turtle", gender: "girl", role: "Tess is 100 years old and never forgets anything.", draw: tilly },
-    { id: "stella", name: "Stella the Starfish", species: "starfish", gender: "girl", role: "Stella runs Deli Dash in New York while she dreams of Broadway.", draw: stella },
-    { id: "cuthbert", name: "Cody the Cuttlefish", species: "cuttlefish", gender: "boy", role: "Cody changes colour, and words, in Colour Change in Malta.", draw: cuthbert },
-    { id: "finn", name: "Finn the Crab", species: "crab", gender: "boy", role: "Finn leads Splash Dash across the floating platforms.", draw: finn },
+    { id: "pebble", name: "Henry the Hermit", species: "hermit crab", gender: "boy", age: 10, role: "Henry guides Sandcastle Rescue and collects shells as you earn points.", draw: pebble },
+    { id: "otto", name: "Inspector Otto", species: "otter", gender: "boy", age: 13, role: "The Cove's detective. He needs your help to solve mysteries.", draw: otto },
+    { id: "marina", name: "Samantha the Seal", species: "seal singer", gender: "girl", age: 15, role: "Samantha hosts the Cove Sound Stage.", draw: marina },
+    { id: "gus", name: "Sadie the Seagull", species: "seagull pilot", gender: "girl", age: 16, role: "Sadie flies the Big City Race route through London and New York.", draw: gus },
+    { id: "tilly", name: "Tess the Turtle", species: "sea turtle", gender: "girl", age: 100, role: "Tess is 100 years old and never forgets anything.", draw: tilly },
+    { id: "stella", name: "Stella the Starfish", species: "starfish", gender: "girl", age: 17, role: "Stella runs Deli Dash in New York while she dreams of Broadway.", draw: stella },
+    { id: "cuthbert", name: "Cody the Cuttlefish", species: "cuttlefish", gender: "boy", age: 12, role: "Cody changes colour, and words, in Colour Change in Malta.", draw: cuthbert },
+    { id: "finn", name: "Finn the Crab", species: "crab", gender: "boy", age: 11, role: "Finn leads Splash Dash across the floating platforms.", draw: finn },
   ];
 
   global.Cove = global.Cove || {};
   global.Cove.SHELLS = SHELLS;
   global.Cove.chars = { pebble, henry: pebble, otto, marina, samantha: marina, gus, sadie: gus, tilly, tess: tilly, finn, stella, cuthbert };
   global.Cove.cast = cast;
+  // How old is a friend? (Dec 24, a student's idea.) Shown on characters.html and on the map's hover cards.
+  global.Cove.friendAge = (char) => (cast.find((c) => c.draw === global.Cove.chars[char]) || {}).age;
 })(typeof window !== "undefined" ? window : globalThis);

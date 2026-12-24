@@ -24,6 +24,8 @@
   .friend h2{margin:0;color:var(--deep-sea);font-size:24px}
   .friend .where{margin:0;color:var(--muted);font-weight:900;font-size:14px}
   .friend p{margin:0;line-height:1.55}
+  .friend .age{padding:8px 12px;border-radius:14px;background:#E9F8FD;font-size:15px}
+  .friend .age b{color:var(--deep-sea);white-space:nowrap}
   .friend .fact{padding:10px 12px;border-radius:14px;background:#FFF6E0;font-size:14px}
   .friend .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
   .friend .links .btn{font-size:14px}
@@ -55,48 +57,56 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js"></script>
-<script src="shared/characters.js?v=20261217a"></script>
+<script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223c"></script>
+<script src="shared/cove-auth.js?v=20261224a"></script>
 <script>
 const FRIENDS = [
   { char: "henry", name: "Henry the Hermit Crab", where: "🏝️ At home on the Cove",
+    age: "Ten and a half, actually. The half is very important to him!",
     about: "Henry is a young hermit crab and the only friend who almost never leaves the Cove. He says somebody has to look after the island! He spends his days building amazing sandcastles on the beach, but the waves keep trying to wash them away.",
     more: "Like all hermit crabs, Henry lives in a shell, and when he grows he needs a new one. He collects beautiful shells and changes them when he wants a new look.",
     fact: "Henry has more than 50 shells, but his favourite is still the first one he found.",
     game: { name: "Henry's Sandcastle Rescue", href: "games/sandcastle-rescue/index.html" } },
   { char: "tess", name: "Tess the Turtle", where: "🇯🇲 Kingston, Jamaica", place: "jamaica",
+    age: "There were 100 candles on her last birthday cake. She needed three tries to blow them out!",
     about: "Tess is a sea turtle and the oldest of the friends. She is calm, kind and very patient. She has swum across whole oceans, and she has an amazing memory: she never forgets a face, a place or a word!",
     more: "Right now Tess is in Jamaica. She is visiting the beaches where sea turtles lay their eggs, and she is enjoying the music, the mountains and the food.",
     fact: "Tess always finds her way back to the beaches where she grew up. Real sea turtles often return to the area where they hatched, sometimes even the same beach, to lay their eggs!",
     game: { name: "Tess's Tide Pools", href: "games/tide-pools/index.html" } },
   { char: "sadie", name: "Captain Sadie the Seagull", where: "🇬🇧 London ↔ 🇺🇸 New York", place: "london", place2: "newyork",
+    age: "She could fly a plane before she could ride a bike.",
     about: "Sadie is a seagull and a real pilot, so everyone calls her Captain Sadie. She flies the friends around the world in her little plane. She wears a pilot's cap with her goggles on top, because she likes to see everything clearly.",
     more: "Sadie's favourite route is between London and New York. She loves comparing the two cities: British and American words, food, famous buildings and history.",
     fact: "Sadie says 'chips' in London and 'fries' in New York. She likes both!",
     game: { name: "Sadie's Big City Race", href: "games/city-race/index.html" } },
   { char: "otto", name: "Inspector Otto", where: "🇨🇦 Halifax, Nova Scotia (Canada)", place: "novascotia",
+    age: "He solved his first case when he was six. Somebody had eaten the last biscuit. (It was Otto.)",
     about: "Otto is an otter and a clever detective. He notices tiny details that other people miss, like a wet footprint or a word in the wrong tense. When someone tells a lie, Otto usually finds out!",
     more: "Otto works near the famous lighthouse at Peggy's Cove in Nova Scotia, Canada. Strange things keep happening there, so he is always busy with a new case.",
     fact: "Otto always carries a notebook and a magnifying glass, and he writes every clue in the past tense.",
     game: { name: "The Lighthouse Mystery", href: "games/lighthouse-mystery/index.html" } },
   { char: "samantha", name: "Samantha the Seal", where: "🇰🇷 Seoul, South Korea", place: "seoul",
+    age: "She wrote her first song when she was five. It was about fish.",
     about: "Samantha is a seal and a pop star! She writes her own songs, and she loves singing them on big stages with bright lights. She is friendly and full of energy, and she always has a new song in her head.",
     more: "Samantha is on a world tour, and today she is performing in Seoul. Her songs are about everyday topics, and she is always looking for the perfect word to finish a line.",
     fact: "Samantha practises singing every morning, even underwater!",
     game: { name: "Cove Sound Stage", href: "games/sound-stage/index.html" } },
   { char: "finn", name: "Finn the Crab", where: "🇸🇬 Marina Bay, Singapore", place: "singapore",
+    age: "He can't wait to be twelve, but even Finn can't run that fast!",
     about: "Finn is a crab who loves sport and speed. He can run very fast, but only sideways! He is cheerful and loud, and he always cheers for every player, even when they fall in the water.",
     more: "Finn is the host of Splash Dash, a race across floating platforms in Marina Bay, Singapore. He races against his friends Coral, Pip and Sandy, and he wants you to join them.",
     fact: "Finn's favourite word is 'Splash!' He says it every time somebody jumps into the wrong place.",
     game: { name: "Finn's Splash Dash", href: "games/splash-dash/index.html" } },
   { char: "stella", name: "Stella the Starfish", where: "📍 New York, USA", place: "newyork",
+    age: "On stage, she can be anyone from 7 to 70.",
     about: "Stella is a starfish with a big dream: she wants to be a Broadway star! She sings, she dances, and she knows every song from every musical. She is funny, chatty and very good with people.",
     more: "While she waits for her big break, Stella works at a busy deli in New York. Customers want bagels, pickles and coffee, and they want them fast! She practises her lines between orders.",
     fact: "Real starfish can grow back a lost arm. Stella says that's useful when you carry five trays at once!",
     game: { name: "Stella's Deli Dash", href: "games/deli-dash/index.html" } },
   { char: "cuthbert", name: "Cody the Cuttlefish", where: "📍 Valletta, Malta", place: "malta",
+    age: "When he wears his fake moustache, he says he's 35. Nobody believes him.",
     about: "Cody is a cuttlefish and a master of disguise. He can change his colour and his pattern in less than a second, so he can hide almost anywhere: next to a rock, a boat or a golden wall.",
     more: "Cody lives in the Grand Harbour in Malta. He loves words because they can change too: happy, unhappy, happiness! He always carries a fake moustache, just in case he needs a new disguise.",
     fact: "Real cuttlefish have three hearts and blue-green blood!",
@@ -112,6 +122,7 @@ document.getElementById("friends").innerHTML = FRIENDS.map((f) => {
     <div class="body">
       <h2>${f.name}</h2>
       <p class="where">${f.where}</p>
+      <p class="age"><b>🎂 ${Cove.friendAge(f.char)} years old.</b> ${f.age}</p>
       <p>${f.about}</p>
       <p>${f.more}</p>
       <p class="fact">⭐ <b>Fun fact:</b> ${f.fact}</p>

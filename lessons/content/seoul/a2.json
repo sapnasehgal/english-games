@@ -50,7 +50,7 @@
   "accent": "en-US",
   "title": "Kimchi Time",
   "paragraphs": [
-   "Seoul is the capital of South Korea. About ten million people live in the city. It has tall buildings, fast trains and lots of very old palaces and temples.",
+   "Seoul is the capital of South Korea. More than nine million people live in the city. It has tall buildings, fast trains and lots of very old palaces and temples.",
    "If you eat a meal in Korea, you will almost always see kimchi on the table. Kimchi is a spicy side dish. People usually make it with cabbage, chili, garlic and salt. They put it in jars, and it changes its taste slowly over weeks or months.",
    "In late autumn, many Korean families do something special called kimjang. Parents, grandparents, children and neighbors meet and make a lot of kimchi together. It's hard work, but it's also a happy time to talk, laugh and share food. Kimjang is so important that UNESCO added it to its list of world cultural heritage in 2013.",
    "Many Korean homes even have a special fridge just for kimchi. It keeps the kimchi at the perfect temperature, so it tastes great all winter."
@@ -92,11 +92,11 @@
     "type": "mcq",
     "q": "How many people live in Seoul?",
     "options": [
-     "about ten million",
-     "about one million",
-     "about a hundred million"
+     "more than nine million",
+     "more than one million",
+     "more than ninety million"
     ],
-    "explain": "\"About ten million people live in the city.\""
+    "explain": "\"More than nine million people live in the city.\""
    },
    {
     "type": "mcq",

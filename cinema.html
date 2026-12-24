@@ -81,10 +81,17 @@
   .ticket .title { display: block; margin: 5px 0 3px; font-family: var(--font-display, inherit); font-weight: 700; font-size: 19px; line-height: 1.15; }
   .ticket .meta { font-size: 12.5px; font-weight: 800; color: #5b7c91; }
   .ticket .watched { position: absolute; right: 10px; bottom: 8px; font-size: 12px; font-weight: 900; color: #2c8c74; }
-  .ticket.locked { cursor: default; filter: grayscale(1) opacity(.62); }
-  .ticket.locked:hover { transform: none; }
-  .ticket.locked .title { font-size: 16px; }
-  .ticket.soon .title { color: #6d8797; }
+  /* Tickets still to earn: one row per city */
+  .toearn h3 { margin: 22px 0 8px; color: var(--deep-sea); font-size: 19px; }
+  .toearn ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 10px; }
+  .toearn li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; padding: 11px 14px; border-radius: 16px; background: #F6FBFD; border: 2px dashed #CFE6EF; }
+  .toearn .place { display: flex; align-items: center; gap: 8px; font-weight: 900; color: var(--deep-sea); }
+  .toearn .place svg { width: 24px; height: 16px; border-radius: 3px; flex: none; }
+  .toearn .lvls { display: flex; gap: 4px; }
+  .toearn .lvls i { font-style: normal; font-size: 12px; font-weight: 900; padding: 3px 7px; border-radius: 8px; background: #E6EEF2; color: #6d8797; }
+  .toearn .lvls i.got { background: #DDF4EC; color: #1f7a60; }
+  .toearn .how { grid-column: 1 / -1; font-size: 13.5px; font-weight: 700; color: #4d7087; }
+  @media (max-width: 420px) { .toearn ul { grid-template-columns: 1fr; } }
   .empty-note { padding: 14px 16px; border-radius: 16px; background: #F1FAFD; color: var(--deep-sea); font-weight: 700; margin: 0 0 14px; }
 
   /* ---------- Words + challenge ---------- */
@@ -148,6 +155,7 @@
     <p id="ticketsIntro">Earn a country stamp to get a ticket. Upgrade the stamp at a higher level to unlock more films.</p>
     <div class="empty-note" id="emptyNote" hidden></div>
     <div class="tickets" id="tickets"></div>
+    <div class="toearn" id="toEarn" hidden></div>
   </section>
 
   <div>
@@ -158,7 +166,7 @@
     </section>
   </div>
 
-  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Official trailers and clips from the film companies' YouTube channels or licensed trailer channels. Each film's UK age rating (BBFC) is shown on the ticket. Nothing loads from YouTube until you press play.</p>
+  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Trailers and clips come from the film and TV companies' own YouTube channels or licensed trailer channels (any exception is named under the screen). Each ticket shows the UK age rating (BBFC), if there is one. Nothing loads from YouTube until you press play.</p>
 </main>
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
@@ -167,7 +175,7 @@
 <script src="shared/passport.js?v=20261224b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261223c"></script>
+<script src="shared/cove-auth.js?v=20261224a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -179,6 +187,8 @@ $('ukFlag').innerHTML = flag('london'); $('usFlag').innerHTML = flag('newyork');
 const WORDS = [['cinema', 'movie theater'], ['film', 'movie'], ['go to the cinema', 'go to the movies'], ['queue', 'line'], ['sweets', 'candy'], ['crisps', 'chips'], ['interval', 'intermission'], ['ticket office', 'box office']];
 $('words').innerHTML = `<tr><th>${flag('london')}UK</th><th>${flag('newyork')}US</th></tr>` + WORDS.map(([uk, us]) => `<tr><td>${uk}</td><td>${us}</td></tr>`).join('');
 
+// "Rated PG" / "TV series · Rated 12" / "TV series"
+const rated = (f) => [f.tv ? 'TV series' : '', f.rating ? 'Rated ' + f.rating : f.note ? 'Rated ' + f.note : ''].filter(Boolean).join(' · ');
 const WATCHED_KEY = 'cove-cinema-watched';
 const watched = () => { try { return JSON.parse(localStorage.getItem(WATCHED_KEY)) || {}; } catch (e) { return {}; } };
 let data = null, current = null;
@@ -204,30 +214,29 @@ function render() {
   const seen = watched();
   const byPlace = {};
   data.films.forEach((f) => (byPlace[f.place] = byPlace[f.place] || []).push(f));
-  let earned = 0, html = '';
+  let earned = 0, html = '', more = '';
   Cove.PLACES.filter((p) => p.ready).forEach((p) => {
     const films = (byPlace[p.id] || []).sort((a, b) => LV.indexOf(a.level) - LV.indexOf(b.level));
-    const top = tops[p.id];
-    if (!films.length) {
-      html += `<div class="ticket locked soon" aria-disabled="true"><div class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">A film from ${esc(p.name)}: coming soon</span><span class="meta">We're choosing one for you!</span></div><div class="stub"><b>COMING SOON</b></div></div>`;
-      return;
-    }
-    films.forEach((f) => {
-      const open = top && LV.indexOf(f.level) <= LV.indexOf(top);
+    const top = tops[p.id], isOpen = (f) => top && LV.indexOf(f.level) <= LV.indexOf(top);
+    films.filter(isOpen).forEach((f) => {
       const foil = (Cove.FOILS && Cove.FOILS[f.level]) || ['#A8E3F2', '#E8F8FC'];
-      if (open) {
-        earned++;
-        html += `<button type="button" class="ticket" data-id="${f.id}" style="--band:${foil[0]};--band2:${foil[1]}" aria-label="Use your ticket: ${esc(f.title)}">
-          <span class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">${esc(f.title)}</span>
-          <span class="meta">${esc(f.year)} · Rated ${esc(f.rating)}</span>${seen[f.id] ? '<span class="watched">✓ Watched</span>' : ''}</span>
-          <span class="stub"><b>ADMIT ONE</b><span class="lv">${f.level}</span></span></button>`;
-      } else {
-        const need = top ? `Upgrade your ${esc(Cove.stampCountry(p))} country stamp to ${f.level}` : `Earn the ${esc(Cove.stampCountry(p))} country stamp (${f.level === 'A2' ? 'A2' : 'A2–' + f.level})`;
-        html += `<div class="ticket locked" aria-disabled="true"><div class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">🔒 ${f.level} ticket</span><span class="meta">${need}</span></div><div class="stub"><b>ADMIT ONE</b><span class="lv">${f.level}</span></div></div>`;
-      }
+      earned++;
+      html += `<button type="button" class="ticket" data-id="${f.id}" style="--band:${foil[0]};--band2:${foil[1]}" aria-label="Use your ticket: ${esc(f.title)}">
+        <span class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">${esc(f.title)}</span>
+        <span class="meta">${esc(f.year)} · ${esc(rated(f))}</span>${seen[f.id] ? '<span class="watched">✓ Watched</span>' : ''}</span>
+        <span class="stub"><b>ADMIT ONE</b><span class="lv">${f.level}</span></span></button>`;
     });
+    // Still to earn: one row per city, with a chip for every level
+    const next = films.find((f) => !isOpen(f));
+    if (!films.length || next) {
+      const land = esc(Cove.stampCountry(p));
+      more += `<li><span class="place">${flag(p.id)}${esc(p.name)}</span><span class="lvls">${films.map((f) => (isOpen(f) ? `<i class="got" title="You have this ticket">${f.level} ✓</i>` : `<i>${f.level}</i>`)).join('')}</span>
+        <span class="how">${!films.length ? 'Films coming soon: we are choosing them for you!' : top ? `🔒 Upgrade your ${land} country stamp to ${next.level} for the next film.` : `🔒 Earn the ${land} country stamp to get your first ticket.`}</span></li>`;
+    }
   });
   $('tickets').innerHTML = html;
+  $('toEarn').hidden = !more;
+  $('toEarn').innerHTML = more ? `<h3>Tickets to earn</h3><ul>${more}</ul>` : '';
   $('emptyNote').hidden = earned > 0 || teacher;
   $('emptyNote').innerHTML = `You don't have a ticket yet. Finish every activity at one place, up to your level, to earn its <b>country stamp</b>: it comes with a cinema ticket! <a href="passport.html" style="color:var(--deep-sea)">See my passport →</a>`;
   $('ticketsIntro').textContent = teacher ? 'Teacher view: every ticket is open so you can preview the films.' : 'Earn a country stamp to get a ticket. Upgrade the stamp at a higher level to unlock more films.';
@@ -248,7 +257,7 @@ function useTicket(el) {
         <span class="disc"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
         <span class="now">Now showing: ${esc(f.title)}${f.kind === 'clip' ? ' (film clip)' : ''}</span></button>`;
     $('filmInfo').hidden = false;
-    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · film rated ${esc(f.rating)} (UK) · ${f.kind === 'clip' ? 'official film clip' : 'trailer'} from ${esc(f.channel)} on YouTube</small>`;
+    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · ${f.tv ? 'TV series' + (f.rating || f.note ? ' rated ' : '') : 'film rated '}${f.rating ? esc(f.rating) + ' (UK)' : esc(f.note || '')} · ${f.unofficial ? `trailer uploaded by ${esc(f.channel)}, a film website (not the film company), on YouTube` : `${f.kind === 'clip' ? 'official clip' : 'trailer'} from ${esc(f.channel)} on YouTube`}</small>`;
     $('lightsUp').hidden = false; $('goQuiz').hidden = true;
     document.querySelector('.room').scrollIntoView({ behavior: 'smooth', block: 'start' });
     setTimeout(() => $('stage').classList.add('open'), 1500);

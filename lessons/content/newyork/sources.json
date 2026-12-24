@@ -65,7 +65,7 @@
     {
      "who": "The New York Public Library",
      "title": "Winnie-the-Pooh and Friends Return to The New York Public Library (press release)",
-     "url": "https://web.nypl.org/press/press-release/august-3-2016/winnie-pooh-and-friends-return-new-york-public-library-fully",
+     "url": "https://www.nypl.org/press/press-release/august-3-2016/winnie-pooh-and-friends-return-new-york-public-library-fully",
      "accessed": "23 December 2026",
      "year": "2016"
     }
@@ -249,6 +249,12 @@
      "who": "National Geographic",
      "title": "New York's High Line",
      "url": "https://www.nationalgeographic.com/magazine/article/new-york-highline"
+    },
+    {
+     "who": "John Canning & Co. (the ceiling's restorers)",
+     "title": "Sky mural restoration at Grand Central Terminal",
+     "url": "https://johncanningco.com/blog/sky-mural-restoration-at-grand-central-terminal/",
+     "accessed": "24 December 2026"
     }
    ],
    "grammar": [

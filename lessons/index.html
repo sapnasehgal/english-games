@@ -94,6 +94,8 @@
   .result h2 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(22px, 3vw, 30px); }
   .result p { margin: 0 auto 6px; max-width: 520px; color: var(--muted); line-height: 1.5; }
   .result .score { font-size: 44px; font-weight: 900; color: var(--deep-sea); line-height: 1; margin: 8px 0; }
+  .result .nb-note { margin: 14px auto 0; padding: 11px 16px; border-radius: 14px; background: var(--cove-mist); color: var(--deep-sea); font-weight: 700; }
+  .result .nb-note a { color: var(--deep-sea); font-weight: 900; white-space: nowrap; }
   .result .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 
   @media (max-width: 640px) {
@@ -192,7 +194,8 @@
 <script src="../shared/passport.js?v=20261224b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261223c"></script>
+<script src="../shared/cove-auth.js?v=20261224a"></script>
+<script src="../shared/vocab.js?v=20261224a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -450,11 +453,22 @@ $('checkRead').addEventListener('click', () => {
   showResult();
 });
 
+/* ---------- Vocabulary notebook (Dec 24): the words of this text go into it, whatever the score ---------- */
+function notebookHTML() {
+  const list = lesson.reading.glossary, n = list.length;
+  const auth = Cove.Auth && Cove.Auth.state;
+  if (!Cove.Vocab || !n || (auth && auth.isTeacher)) return '';
+  if (!auth || !auth.user) return `<p class="nb-note">📒 Students with a login keep the ${n} new words from this text in their own <b>vocabulary notebook</b>, with quizzes to learn them.</p>`;
+  const r = Cove.Vocab.addLesson(place.id, level, LN, list);
+  return `<p class="nb-note">📒 ${r.added ? `<b>${n} new words</b> from this text are now in your vocabulary notebook.` : `The ${n} new words from this text are in your vocabulary notebook.`} <a href="../notebook.html?level=${level}">Learn them →</a></p>`;
+}
+
 /* ---------- Result + stamp ---------- */
 function showResult() {
   const right = listenScore.right + readScore.right;
   const total = listenScore.total + readScore.total;
   const pct = Math.round(right / total * 100);
+  const words = notebookHTML();   // before the tick is saved: it knows if the words are new
   const res = Cove.passport.complete(place.id, level, 'read' + SUF, pct);
   const saved = Cove.passport.get(place.id, level);
   const box = $('resultPart');
@@ -464,14 +478,14 @@ function showResult() {
     box.innerHTML = `${res.stamped ? '' : '<h2>Great listening and reading! 🎉</h2>'}
       ${Cove.stampStatusHTML(place, level, res, targetLevel)}
       <div class="score">${right} / ${total}</div>
-      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total} · ${pct}%</p>
+      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total} · ${pct}%</p>${words}
       <div class="actions"><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
     if (saved && LN === 1) { $('stampPreview').innerHTML = Cove.stampSVG(place, level, saved.date); $('stampPreview').classList.add('earned'); }
   } else {
     const need = Math.ceil(total * Cove.PASS_MARK / 100);
     box.innerHTML = `<h2>Good effort!</h2>
       <div class="score">${right} / ${total}</div>
-      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total}. You need ${need} out of ${total} (80%) ${LN > 1 ? 'to get the ✓ tick' : 'for this part of the stamp'}. Look at the explanations above, then try again. You can do it!</p>
+      <p>Listening ${listenScore.right}/${listenScore.total} · Reading ${readScore.right}/${readScore.total}. You need ${need} out of ${total} (80%) ${LN > 1 ? 'to get the ✓ tick' : 'for this part of the stamp'}. Look at the explanations above, then try again. You can do it!</p>${words}
       <div class="actions"><button class="btn primary big" id="retry" type="button">Try again</button><a class="btn ghost big" href="../index.html">Back to the map</a></div>`;
     box.querySelector('#retry').addEventListener('click', () => { load(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }

@@ -450,8 +450,12 @@
             <p>Complete every level from A2 up to your profile level at a place to earn its <b>country stamp</b>. It's yours for good! Move up a level and earn it again to get an <b>upgraded</b> stamp.</p>
           </details>
           <details class="fold" name="about">
+            <summary>📒 My vocabulary notebook</summary>
+            <p>When you finish a 🎧 Listen &amp; read lesson, its new words go into your own <a href="notebook.html"><b>vocabulary notebook</b></a> (open the menu next to your name). Listen to the words, learn them, then take a quiz: get <b>80% or more</b> to win points.</p>
+          </details>
+          <details class="fold" name="about">
             <summary>🎟️ Cove Cinema and the Trailer challenge</summary>
-            <p>Each place has its own films at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the official trailer of a film set or filmed there, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
+            <p>Each place has its own films and TV series at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the trailer of a film with a link to that place, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
           </details>
           <details class="fold" name="about">
             <summary>🔐 Do I need a login?</summary>
@@ -594,14 +598,14 @@
     </div>
   </div>
 
-  <script src="shared/characters.js?v=20261217a"></script>
+  <script src="shared/characters.js?v=20261224a"></script>
   <script src="shared/avatar-maker.js?v=20261216d"></script>
   <script src="shared/world-map.js?v=20261217a"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js"></script>
   <script src="shared/passport.js?v=20261224b"></script>
-  <script src="shared/cove-auth.js?v=20261223c"></script>
+  <script src="shared/cove-auth.js?v=20261224a"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -832,7 +836,7 @@
         <span class="face">${draw(p.char)}</span>
         ${!p.locked && isFree(p.href) ? FREE_TAG : ""}
         <span class="name">${p.name.replace("Captain ", "").replace("Inspector ", "")}</span>
-        <span class="more" aria-hidden="true"><span class="big">${draw(p.char)}</span><strong>${p.name}</strong><span class="pl">📍 ${where}</span><span class="st">${p.status}</span><span class="gm">🎮 ${p.locked ? p.game + ": coming soon" : "Tap to play " + p.game}</span></span>
+        <span class="more" aria-hidden="true"><span class="big">${draw(p.char)}</span><strong>${p.name}</strong><span class="pl">📍 ${where}<br>🎂 ${Cove.friendAge(p.char)} years old</span><span class="st">${p.status}</span><span class="gm">🎮 ${p.locked ? p.game + ": coming soon" : "Tap to play " + p.game}</span></span>
       </${tag}>`;
     }).join("");
 

@@ -18,7 +18,7 @@
  "ca": "*S'està restaurant el vaixell* → **The ship is being restored**. *S'han venut totes les entrades* → **All the tickets have been sold**.",
  "questions": [
   { "type": "mcq", "q": "A new visitor centre ___ at the moment.", "options": ["is being built", "is building", "has being built"], "explain": "Happening now + passive → **is being built**." },
-  { "type": "mcq", "q": "Over a million immigrants ___ through Pier 21 between 1928 and 1971.", "options": ["were processed", "have been processed", "are processed"], "explain": "A finished period in the past → past simple passive: **were processed**." },
+  { "type": "mcq", "q": "About a million immigrants ___ through Pier 21 between 1928 and 1971.", "options": ["were processed", "have been processed", "are processed"], "explain": "A finished period in the past → past simple passive: **were processed**." },
   { "type": "mcq", "q": "Visitors ___ to stay off the dark rocks near the sea.", "options": ["are warned", "warn", "are warning"], "explain": "Visitors don't warn: they **are warned** (present passive)." },
   { "type": "gap", "q": "The lighthouse ___ (photograph) millions of times since it was built.", "answer": "has been photographed", "explain": "From the past until now → present perfect passive: **has been photographed**." },
   { "type": "gap", "q": "Next year, the old pier ___ (replace) with a new one.", "answer": "will be replaced", "accept": ["is going to be replaced"], "explain": "Future passive: **will be replaced**." },
