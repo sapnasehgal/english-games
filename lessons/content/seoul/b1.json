@@ -54,7 +54,7 @@
    "Before Sejong's time, Koreans wrote using Chinese characters. There were thousands of them, and they took many years to learn, so most ordinary people could not read or write. Only rich and educated men had time to study them.",
    "Sejong wanted to change this. In 1443, he and a group of scholars created a completely new alphabet, which was presented to the people in 1446. Today it is called Hangeul. It has just 24 basic letters: 14 consonants and 10 vowels.",
    "What makes Hangeul special is that it was carefully designed. The shapes of the consonants show the position of the mouth and tongue when you make the sound. The letters are then grouped into blocks, with one block for each syllable.",
-   "A book from 1446 says that a clever person could learn it in one morning, and even a slow learner in ten days. Today, South Koreans celebrate Hangeul Day every year on 9 October, and it is a national holiday."
+   "A book from 1446 says that a clever person could learn it in one morning, and even a slow learner in ten days. Today, South Koreans celebrate Hangeul Day every year on October 9, and it is a national holiday."
   ],
   "glossary": [
    {
@@ -135,11 +135,11 @@
     "type": "mcq",
     "q": "When is Hangeul Day?",
     "options": [
-     "on 9 October",
-     "on 1 January",
+     "on October 9",
+     "on January 1",
      "in 1443"
     ],
-    "explain": "\"Every year on 9 October.\""
+    "explain": "\"Every year on October 9.\""
    }
   ]
  }

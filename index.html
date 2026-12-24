@@ -460,7 +460,7 @@
           </details>
           <details class="fold" name="about">
             <summary>🖼️ Country stamps and upgrades</summary>
-            <p>Complete every level from A2 up to your profile level at a place to earn its <b>country stamp</b>. It's yours for good! Move up a level and earn it again to get an <b>upgraded</b> stamp.</p>
+            <p>Earn the A2 stamp at a place and you get its <b>country stamp</b> too. It's yours for good! Then it goes up one level at a time: finish B1, then B2, and so on. Each new level gives you an <b>upgraded</b> stamp.</p>
           </details>
           <details class="fold" name="about">
             <summary>📒 My vocabulary notebook</summary>
@@ -468,7 +468,7 @@
           </details>
           <details class="fold" name="about">
             <summary>🎟️ Cove Cinema and the Trailer challenge</summary>
-            <p>Each place has its own films and TV series at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the trailer of a film with a link to that place, and upgraded stamps unlock more films. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
+            <p>Each place has its own films and TV series at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the trailer of a film with a link to that place, and every upgrade gives you a new ticket. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
           </details>
           <details class="fold" name="about">
             <summary>🔐 Do I need a login?</summary>
@@ -617,7 +617,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
-  <script src="shared/passport.js?v=20261224c"></script>
+  <script src="shared/passport.js?v=20261224d"></script>
   <script src="shared/cove-auth.js?v=20261224d"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
@@ -935,7 +935,7 @@
       document.getElementById("stampCount").textContent = Cove.passport.count(targetLevel) || "";
       document.getElementById("trips").innerHTML = Cove.PLACES.map((p) => {
         const dots = available.map((l) => `<i class="${Cove.passport.get(p.id, l) ? "got" : ""}" title="${l}">${l}</i>`).join("");
-        const flag = Cove.passport.countryComplete(p.id, targetLevel);
+        const flag = Cove.passport.countryComplete(p.id);
         const inner = `${p.ready && isFree("lessons/index.html?place=" + p.id) ? FREE_TAG : ""}<h3>${p.name}</h3><span class="country">${p.country}</span><div class="dots">${dots}${flag ? `<i class="got flagdot" title="${Cove.stampCountry(p)} country stamp (${flag.levels})${flag.times > 1 ? ", upgraded" : ""}">${Cove.flagSVG(p.id, 0, 0, 18, 12)}</i>` : ""}</div>
           ${p.ready ? `<div class="acts">${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const d = Cove.passport.done(p.id, tickLevel)[k] || (k === "read" && Cove.passport.get(p.id, tickLevel)); const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${d ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>${lessonRows(p, tickLevel)}` : '<span class="go">Coming soon</span>'}`;
         return p.ready

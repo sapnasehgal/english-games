@@ -114,33 +114,33 @@
       localStorage.setItem(KEY, JSON.stringify(p));
       return true;
     },
-    // The country stamp (Dec 23, Dr. Sapna): earned when every level from A2 up to the student's
-    // level has a stamp, and then KEPT for good (raising the level never takes it away).
-    // Earning it again at a higher level (e.g. A2–B1, later A2–B2) = an UPGRADED stamp.
-    // Each time is saved as a stamp row "country:<id>" with level = the top level of the range,
+    // The country stamp comes with a city's A2 stamp and is KEPT for good. It goes up ONE LEVEL AT A TIME (Dec 24, Dr. Sapna):
+    // each next level finished there (B1, then B2…) = an UPGRADED stamp and a new Cove Cinema ticket. (Before, it needed every
+    // level up to the student's own level at once.) No gaps: C1 counts only when A2, B1 and B2 are done too.
+    // Each step is saved as a stamp row "country:<id>" with level = the top level of the range,
     // so it syncs through the passport_stamps table (no new table).
     countryRecords(id) {
       const rec = read()["country:" + id] || {};
       return LEVELS.filter((l) => rec[l]).map((l) => ({ top: l, date: rec[l].date }));
     },
-    recordCountry(id, targetLevel) {
-      const place = read()[id] || {};
-      const needed = this.availableLevels(targetLevel);
-      if (!needed.every((l) => place[l])) return;
-      const top = needed[needed.length - 1];
-      const recs = this.countryRecords(id);
-      if (recs.some((r) => LEVELS.indexOf(r.top) >= LEVELS.indexOf(top))) return;
-      const date = needed.map((l) => place[l].date || "").sort().pop() || Cove.localDate();
-      const p = read();
-      p["country:" + id] = p["country:" + id] || {};
-      p["country:" + id][top] = { pct: 100, date };
+    recordCountry(id) {
+      const p = read(), place = p[id] || {}, country = Object.assign({}, p["country:" + id]), added = [];
+      let date = "";
+      for (const level of LEVELS) {
+        if (!place[level]) break;
+        if ((place[level].date || "") > date) date = place[level].date;   // the day the last of these levels was finished
+        if (!country[level]) { country[level] = { pct: 100, date: date || Cove.localDate() }; added.push(level); }
+      }
+      if (!added.length) return;
+      p["country:" + id] = country;
       localStorage.setItem(KEY, JSON.stringify(p));
       const auth = Cove.Auth;
-      if (auth && auth.state && auth.state.user && auth.saveStamp && !auth.state.isTeacher) auth.saveStamp("country:" + id, top, 100, date).catch(() => {});
+      if (auth && auth.state && auth.state.user && auth.saveStamp && !auth.state.isTeacher)
+        added.forEach((level) => auth.saveStamp("country:" + id, level, 100, country[level].date).catch(() => {}));
     },
     // The best country stamp so far: { date, top, levels: "A2–B2", times } or null
-    countryComplete(id, targetLevel) {
-      this.recordCountry(id, targetLevel);
+    countryComplete(id) {
+      this.recordCountry(id);
       const recs = this.countryRecords(id);
       if (!recs.length) return null;
       const best = recs[recs.length - 1];
@@ -201,7 +201,7 @@
       let total = 0;
       Cove.PLACES.forEach((place) => {
         available.forEach((level) => { if (p[place.id] && p[place.id][level]) total++; });
-        if (this.countryComplete(place.id, targetLevel)) total++;
+        if (this.countryComplete(place.id)) total++;
       });
       return total;
     },
@@ -224,14 +224,15 @@
     if (result.stamped) {
       const saved = Cove.passport.get(place.id, level) || {};
       const before = result.countryBefore || 0;
-      const flag = Cove.passport.countryComplete(place.id, targetLevel);
+      const flag = Cove.passport.countryComplete(place.id);
       const newFlag = flag && flag.times > before;
       const tier = Cove.passport.tier();
       const newTier = tier && tier === level && (result.tierBefore || null) !== tier;
       const TIER = Cove.PASSPORT_TIERS[tier] || {};
       return `<div class="stamp-status">${stampBox(Cove.stampSVG(place, level, saved.date), 170)}
         <h2>You earned the ${place.name} ${level} stamp!</h2>
-        ${newFlag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: flag.levels, times: flag.times, top: flag.top }), 170)}<h2>${flag.times > 1 ? `Your ${Cove.stampCountry(place)} country stamp is UPGRADED!` : `You earned the ${Cove.stampCountry(place)} country stamp!`}</h2>` : ""}
+        ${newFlag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: flag.levels, times: flag.times, top: flag.top }), 170)}<h2>${flag.times > 1 ? `Your ${Cove.stampCountry(place)} country stamp is UPGRADED!` : `You earned the ${Cove.stampCountry(place)} country stamp!`}</h2>
+          ${Cove.Auth && Cove.Auth.state.user ? `<p>🎟️ It comes with a new ticket for the <a href="../cinema.html" style="color:var(--deep-sea);font-weight:900">Cove Cinema</a>!</p>` : ""}` : ""}
         ${newTier ? `<p class="tier-news" style="margin:8px auto;max-width:460px;padding:10px 14px;border-radius:16px;background:${TIER.bg};color:#fff;font-weight:800">🛂 ${TIER.news}</p>` : ""}
         <p><a class="btn primary" href="../passport.html">See my passport</a></p></div>`;
     }
@@ -531,7 +532,7 @@
   Cove.flagStampSVG = function (place, date, opts = {}) {
     const u = "p" + Math.random().toString(36).slice(2, 8);
     const c = place.color;
-    const when = date ? new Date(date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase() : "";
+    const when = date ? new Date(date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }).toUpperCase() : "";
     const holes = [];
     for (let x = 6; x <= 114; x += 9) holes.push(`<circle cx="${x}" cy="0" r="3.3"/><circle cx="${x}" cy="150" r="3.3"/>`);
     for (let y = 6; y <= 144; y += 9) holes.push(`<circle cx="0" cy="${y}" r="3.3"/><circle cx="120" cy="${y}" r="3.3"/>`);
@@ -560,7 +561,7 @@
       ${when ? `<g opacity=".6" fill="none" stroke="#24364A" transform="rotate(-14 98 22)">
         <circle cx="98" cy="22" r="14" stroke-width="1.3"/><circle cx="98" cy="22" r="10.8" stroke-width=".6"/>
         <text x="98" y="20.6" text-anchor="middle" font-family="inherit" font-size="4.3" font-weight="900" fill="#24364A" stroke="none">${place.name.toUpperCase().slice(0, 11)}</text>
-        <text x="98" y="26.4" text-anchor="middle" font-family="inherit" font-size="3.6" font-weight="800" fill="#24364A" stroke="none">${when}</text></g>` : ""}
+        <text x="98" y="26.4" text-anchor="middle" font-family="inherit" font-size="3.3" font-weight="800" fill="#24364A" stroke="none">${when}</text></g>` : ""}
     </svg>`;
   };
 
@@ -568,7 +569,7 @@
   Cove.stampSVG = function (place, level, date) {
     const uid = "s" + Math.random().toString(36).slice(2, 8);
     const c = place.color;
-    const when = date ? new Date(date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase() : "";
+    const when = date ? new Date(date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }).toUpperCase() : "";
     return `<svg viewBox="0 0 120 120" class="stamp-art" role="img" aria-label="${place.name} ${level} stamp">
       <defs><path id="${uid}" d="M60 60 m-41 0 a41 41 0 1 1 82 0 a41 41 0 1 1 -82 0"/></defs>
       <g fill="none" stroke="${c}" opacity=".92">

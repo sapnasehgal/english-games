@@ -47,7 +47,7 @@
     const R = RARITY[card.rarity] || RARITY.common, u = "cd" + (++uid) + Math.random().toString(36).slice(2, 5);
     const n = (Cove.PLACES || []).findIndex((p) => p.id === card.place.id) + 1, total = (Cove.PLACES || []).length || 8;
     const stops = R.stops.map((c, i) => `<stop offset="${i / (R.stops.length - 1)}" stop-color="${c}"/>`).join("");
-    const day = card.date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+    const day = card.date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     const name = card.place.name || "", label = R.wide ? 76 : 50;
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 176" role="img" aria-label="${esc(R.name)} card: ${esc(name)}">
       <defs><linearGradient id="${u}b" x1="0" y1="0" x2="1" y2="1">${stops}</linearGradient>

@@ -99,7 +99,7 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224c"></script>
+<script src="shared/passport.js?v=20261224d"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
@@ -254,7 +254,7 @@ function finish() {
   r.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function certificate(lv, exam) {
-  const day = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const day = new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
   const o = otto().replace("<svg ", '<svg x="380" y="610" width="320" height="320" ');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" font-family="Nunito, 'Helvetica Neue', Arial, sans-serif">
     <defs><radialGradient id="cb" cx="35%" cy="30%"><stop offset="0" stop-color="#4fd0ef"/><stop offset="1" stop-color="#075384"/></radialGradient></defs>

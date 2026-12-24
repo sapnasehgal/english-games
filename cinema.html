@@ -152,7 +152,7 @@
 
   <section class="card tickets-card">
     <h2>🎟️ My tickets</h2>
-    <p id="ticketsIntro">Earn a country stamp to get a ticket. Upgrade the stamp at a higher level to unlock more films.</p>
+    <p id="ticketsIntro">Every country stamp gives you a ticket. Finish the next level in that city to upgrade the stamp and get a new one!</p>
     <div class="empty-note" id="emptyNote" hidden></div>
     <div class="tickets" id="tickets"></div>
     <div class="toearn" id="toEarn" hidden></div>
@@ -172,7 +172,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224c"></script>
+<script src="shared/passport.js?v=20261224d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
 <script src="shared/cove-auth.js?v=20261224d"></script>
@@ -197,20 +197,31 @@ let data = null, current = null;
 function stampTops() {
   const auth = Cove.Auth && Cove.Auth.state;
   const teacher = !!(auth && auth.isTeacher);
-  const target = Cove.level.max() || Cove.level.get();
+  // Level not known yet (new phone, slow connection) = C2, as on the map and the passport
+  const target = Cove.level.max() || 'C2';
   const tops = {};
   Cove.PLACES.filter((p) => p.ready).forEach((p) => {
     if (teacher) { tops[p.id] = 'C2'; return; }
-    Cove.passport.countryComplete(p.id, target);   // records a newly earned stamp
+    Cove.passport.countryComplete(p.id);   // records a newly earned stamp
     const recs = Cove.passport.countryRecords(p.id);
     if (recs.length) tops[p.id] = recs.reduce((m, r) => (LV.indexOf(r.top) > LV.indexOf(m) ? r.top : m), recs[0].top);
   });
-  return { tops, teacher };
+  return { tops, teacher, target };
+}
+
+// How to get the next ticket: a country stamp goes up one level at a time and every step gives the film of that level
+// (Dec 24, Dr. Sapna), up to the student's own level: the same rule and the same level as on the passport
+function nextTicket(p, films, top, target) {
+  const land = esc(Cove.stampCountry(p)), next = films.find((f) => LV.indexOf(f.level) > LV.indexOf(top));
+  if (!next) return 'Films coming soon: we are choosing them for you!';
+  if (!top) return `🔒 Finish A2 to earn the ${land} country stamp and your first ticket.`;
+  return LV.indexOf(next.level) <= LV.indexOf(target) ? `🔒 Finish ${next.level} to upgrade your ${land} country stamp and get your next ticket.`
+    : `✓ You have every ticket up to ${top}. When you move up to ${next.level}, you can earn the next one!`;
 }
 
 function render() {
   if (!data) return;
-  const { tops, teacher } = stampTops();
+  const { tops, teacher, target } = stampTops();
   const seen = watched();
   const byPlace = {};
   data.films.forEach((f) => (byPlace[f.place] = byPlace[f.place] || []).push(f));
@@ -229,17 +240,16 @@ function render() {
     // Still to earn: one row per city, with a chip for every level
     const next = films.find((f) => !isOpen(f));
     if (!films.length || next) {
-      const land = esc(Cove.stampCountry(p));
       more += `<li><span class="place">${flag(p.id)}${esc(p.name)}</span><span class="lvls">${films.map((f) => (isOpen(f) ? `<i class="got" title="You have this ticket">${f.level} ✓</i>` : `<i>${f.level}</i>`)).join('')}</span>
-        <span class="how">${!films.length ? 'Films coming soon: we are choosing them for you!' : top ? `🔒 Upgrade your ${land} country stamp to ${next.level} for the next film.` : `🔒 Earn the ${land} country stamp to get your first ticket.`}</span></li>`;
+        <span class="how">${nextTicket(p, films, top, target)}</span></li>`;
     }
   });
   $('tickets').innerHTML = html;
   $('toEarn').hidden = !more;
   $('toEarn').innerHTML = more ? `<h3>Tickets to earn</h3><ul>${more}</ul>` : '';
   $('emptyNote').hidden = earned > 0 || teacher;
-  $('emptyNote').innerHTML = `You don't have a ticket yet. Finish every activity at one place, up to your level, to earn its <b>country stamp</b>: it comes with a cinema ticket! <a href="passport.html" style="color:var(--deep-sea)">See my passport →</a>`;
-  $('ticketsIntro').textContent = teacher ? 'Teacher view: every ticket is open so you can preview the films.' : 'Earn a country stamp to get a ticket. Upgrade the stamp at a higher level to unlock more films.';
+  $('emptyNote').innerHTML = `You don't have a ticket yet. Earn the A2 stamp in any city and you get its <b>country stamp</b> too: it comes with a cinema ticket! <a href="passport.html" style="color:var(--deep-sea)">See my passport →</a>`;
+  $('ticketsIntro').textContent = teacher ? 'Teacher view: every ticket is open so you can preview the films.' : 'Every country stamp gives you a ticket. Finish the next level in that city to upgrade the stamp and get a new one!';
   document.querySelectorAll('.ticket[data-id]').forEach((t) => t.addEventListener('click', () => useTicket(t)));
 }
 
