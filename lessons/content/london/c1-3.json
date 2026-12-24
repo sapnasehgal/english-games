@@ -1,0 +1,148 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 3,
+ "title": "Banksy's Secret Zoo",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Imogen, who runs street-art walks",
+  "script": "Right, gather round, and do mind the bicycles. For those of you who've just joined us, I'm Imogen, and I've been running street-art walks in London for eleven years. In all that time, I've never had a week like the second week of August 2024. It began with a goat, in Kew. The next day, two elephants. By the time three monkeys turned up on a bridge in the East End, my phone hadn't stopped ringing. Every morning, for nine days, there was a new animal somewhere in the city, and nobody, including me, had the faintest idea where the next one would be. People demanded that I explain what it all meant. Was it about the climate? Loneliness? The zoo? Oh, I had theories. I still have them, and they're excellent. But according to people close to the artist, he simply wanted to cheer everybody up. What I remember most, though, is the wolf. It had been painted on a satellite dish on a roof in Peckham, and that same day two masked men turned up with a ladder, took it down and walked off with it, in broad daylight. So if anyone ever offers you a wolf at a very good price, do insist that they show you the paperwork.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Imogen say that her phone \"hadn't stopped ringing\"?",
+    "options": [
+     "Everyone wanted to know about the new pictures.",
+     "The police kept asking her questions.",
+     "She had lost her walking group."
+    ],
+    "explain": "New animals kept appearing, and people \"demanded that I explain what it all meant\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is Imogen's attitude to her own theories?",
+    "options": [
+     "She laughs at herself for having them.",
+     "She is certain that they are right.",
+     "She is ashamed of them."
+    ],
+    "explain": "\"I still have them, and they're excellent\" is said with a smile, because the real answer seems to be much simpler."
+   },
+   {
+    "type": "tfng",
+    "q": "Imogen saw the men who took the wolf.",
+    "answer": "ng",
+    "explain": "She describes what happened, but she doesn't say that she was there."
+   },
+   {
+    "type": "mcq",
+    "q": "What does she mean by \"do insist that they show you the paperwork\"?",
+    "options": [
+     "The wolf would almost certainly be stolen.",
+     "Art is always sold with a receipt.",
+     "The wolf is not worth very much."
+    ],
+    "explain": "The dish was taken \"in broad daylight\", so somebody who sells it can't really own it."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Nine Animals in Nine Days",
+  "paragraphs": [
+   "On the fifth of August 2024, a goat appeared on a ledge in west London. It was not a real goat, although for a moment it looked alarmingly like one, balanced high above the road with stones falling from under its feet. The following day, two elephants were leaning out of two bricked-up windows. Then came three monkeys, a wolf, a pair of pelicans, a cat, a tank full of piranhas and a rhinoceros. On the ninth day, at the entrance to London Zoo, a gorilla was seen lifting the shutter to let the other animals out. Only then did the city understand that it had been watching a single joke, told very slowly. The artist, as you may have guessed, was Banksy.",
+   "What happened next was almost more interesting than the pictures themselves. The wolf, painted on a satellite dish, was stolen within hours. The rhinoceros was sprayed with a white tag by a man in a mask, while people who had come to admire it booed. The pelicans, which were helping themselves to the sign above a fish and chip shop, made the owners briefly famous. The piranhas had been painted on the glass of a police sentry box near the Old Bailey, London's best-known criminal court; the City authorities quickly had it moved to a safe place, and the box has since been given to the London Museum. The gorilla was taken away by the zoo for its own protection, which must be the first time that anyone has said that about a gorilla.",
+   "All of this leaves the law looking slightly foolish. In England, painting on somebody else's property without permission is criminal damage, and councils spend a good deal of public money on cleaning walls. If a teenager had decorated that police box, the authorities would probably have insisted that it be scrubbed clean by lunchtime. Because the name was Banksy, they sent for a museum expert instead. The paint was no more legal. It was simply worth more.",
+   "Is that hypocrisy or common sense? Those who defend street art point out that galleries are full of works which shocked people at the time, and that a wolf on a rooftop reaches people who would never dream of entering a museum. Those who object suggest that the owner of a wall be asked first, however charming the goat. Both sides have a point. But perhaps the most honest reaction came from the crowds who turned up every day with children, sandwiches and cameras. For nine days, Londoners did something they normally go to great lengths to avoid. They looked up, and they talked to strangers."
+  ],
+  "glossary": [
+   {
+    "word": "ledge",
+    "meaning": "a narrow flat surface sticking out from a wall or cliff",
+    "es": "cornisa, repisa",
+    "ca": "cornisa, lleixa"
+   },
+   {
+    "word": "shutter",
+    "meaning": "a metal cover that is pulled down over a door or window",
+    "es": "persiana metálica",
+    "ca": "persiana metàl·lica"
+   },
+   {
+    "word": "tag",
+    "meaning": "a graffiti artist's painted name or sign",
+    "es": "firma de grafitero",
+    "ca": "firma de grafiter"
+   },
+   {
+    "word": "booed",
+    "meaning": "shouted \"boo\" to show disapproval",
+    "es": "abuchearon",
+    "ca": "van escridassar"
+   },
+   {
+    "word": "scrubbed",
+    "meaning": "cleaned by rubbing hard",
+    "es": "fregado, restregado",
+    "ca": "fregat"
+   },
+   {
+    "word": "hypocrisy",
+    "meaning": "pretending to have standards that you don't really follow",
+    "es": "hipocresía",
+    "ca": "hipocresia"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did people realise on the ninth day?",
+    "options": [
+     "All the pictures belonged together.",
+     "The animals had escaped from the zoo.",
+     "Several artists had been competing."
+    ],
+    "explain": "The city understood \"that it had been watching a single joke, told very slowly\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The man who sprayed the rhinoceros was arrested.",
+    "answer": "ng",
+    "explain": "We learn that he wore a mask and that people booed, but not what happened to him."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention a teenager?",
+    "options": [
+     "to show that the rules depend on who is painting",
+     "to show that young people paint better",
+     "to prove that the police box was worthless"
+    ],
+    "explain": "A teenager's painting would have been \"scrubbed clean by lunchtime\"."
+   },
+   {
+    "type": "tfng",
+    "q": "According to the text, Banksy's paint was more legal than a teenager's would have been.",
+    "answer": "false",
+    "explain": "\"The paint was no more legal. It was simply worth more.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The police box now belongs to a museum's collection.",
+    "answer": "true",
+    "explain": "\"The box has since been given to the London Museum.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer admire most at the end?",
+    "options": [
+     "the way strangers shared the experience",
+     "the high price of the pictures",
+     "the patience of the police"
+    ],
+    "explain": "\"They looked up, and they talked to strangers.\""
+   }
+  ]
+ }
+}

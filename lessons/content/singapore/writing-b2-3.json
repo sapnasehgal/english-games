@@ -1,0 +1,100 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Letter",
+ "title": "One Rule We Should Change",
+ "task": "Your local newspaper has asked its readers this question: **Which rule in our town (or in your school) should be changed?** Write a **letter to the editor**. Explain **what the rule is**, **why it doesn't work**, and **what you would do instead**. Use a real rule from **your own life**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Let the Ball Roll",
+  "parts": [
+   {
+    "label": "The rule",
+    "text": "Dear Editor,\nI'm writing about the big red sign in Orchard Square that bans children from playing ball games. I'm sixteen, so I'm not sure whether I'm a child, but last Saturday I was asked to leave. So was my grandmother.",
+    "note": "Say **which rule** you're writing about and **why you care**."
+   },
+   {
+    "label": "Why it doesn't work",
+    "text": "I understand why the rule exists. Two years ago, a ball broke the window of the bakery, and nobody wants that to happen again. However, the sign hasn't stopped anybody from playing. It has only moved us to the car park, where there are more windows, and they have wheels. Meanwhile, the square is empty, except for the pigeons, which nobody has managed to ban.",
+    "note": "Be **fair** first, then explain the **problem**."
+   },
+   {
+    "label": "A better idea",
+    "text": "Instead of preventing everyone from playing, I would give the game a time and a place. For example, ball games could be allowed between five and seven o'clock in the corner by the trees, and a simple net would keep the ball from reaching the shops. The baker has already agreed, as long as we buy our snacks from him.",
+    "note": "Suggest **your own solution**, with **details**."
+   },
+   {
+    "label": "Ending",
+    "text": "Rules should solve problems, not just move them round the corner. I hope that the council will think again. Until then, you'll find us in the car park.\nYours faithfully,\nLeonie Marsh",
+    "note": "Finish with **one strong sentence** and a polite ending."
+   }
+  ]
+ },
+ "useful": [
+  "I'm writing about the rule that…",
+  "I understand why the rule exists.",
+  "However, it hasn't stopped anybody from…",
+  "It only prevents us from…",
+  "Instead of banning people from…, I would…",
+  "For example,…",
+  "…, as long as…",
+  "I hope that the council will think again.",
+  "Yours faithfully,"
+ ],
+ "think": [
+  "Which rule in your town or school annoys you most?",
+  "Why was it made? Who wanted it?",
+  "What does it stop people from doing? Does it really work?",
+  "What would you do instead? Who would be happy with that?"
+ ],
+ "plan": [
+  {
+   "label": "The rule",
+   "hint": "What is it? Why do you care?",
+   "starters": [
+    "Dear Editor,",
+    "I'm writing about…",
+    "Last…, I…"
+   ]
+  },
+  {
+   "label": "Why it doesn't work",
+   "hint": "Be fair, then explain",
+   "starters": [
+    "I understand why…",
+    "However,…",
+    "It hasn't stopped…"
+   ]
+  },
+  {
+   "label": "A better idea",
+   "hint": "Your solution + details",
+   "starters": [
+    "Instead of…, I would…",
+    "For example,…",
+    "as long as…"
+   ]
+  },
+  {
+   "label": "Ending",
+   "hint": "One strong sentence",
+   "starters": [
+    "Rules should…",
+    "I hope that…",
+    "Yours faithfully,"
+   ]
+  }
+ ],
+ "checklist": [
+  "It starts and finishes like a real letter.",
+  "I explained why the rule exists before I criticised it.",
+  "I suggested a better idea, with details.",
+  "I used **stop, prevent** or **ban** with **from + -ing**.",
+  "My tone is polite, even where I'm annoyed."
+ ],
+ "improve": "Find a sentence with *can't* and rewrite it with **stop** or **prevent** (for example: *We can't sleep because of the noise.* → *The noise **prevents us from sleeping**.*)."
+}

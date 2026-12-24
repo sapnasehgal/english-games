@@ -1,0 +1,134 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Let's Go! Shall We?",
+ "topic": "suggestions: Let's, Shall we, Why don't we, How about",
+ "explain": [
+  "**Let's** + verb = an idea for you and me: *Let's **go** to the concert!*",
+  "**Shall we** + verb = a friendly question: ***Shall we** take the bus?*",
+  "**Why don't we** (or **you**) + verb = an idea, too. It isn't a real question: ***Why don't we** ask your mum?*",
+  "**How about / What about** + **-ing** or a noun: *How about **walking**? What about **Saturday**?*",
+  "**Answers:** *Good idea! · Yes, let's! · I'm sorry, I can't.* And for a bad idea: ***Let's not** do that.*"
+ ],
+ "examples": [
+  {
+   "en": "**Let's** eat first!",
+   "note": "Let's + verb"
+  },
+  {
+   "en": "**Shall we** meet at six?",
+   "note": "a question about you and me"
+  },
+  {
+   "en": "**Why don't you** bring a friend?",
+   "note": "a friendly idea for you"
+  },
+  {
+   "en": "**How about** playing a game?",
+   "note": "How about + -ing"
+  }
+ ],
+ "es": "*Let's go!* = *¡Vamos!* · *Shall we dance?* = *¿Bailamos?* · *Why don't we…?* = *¿Por qué no…?* Después de estas expresiones, el verbo va **sin** *to*: *Let's **eat*** (no *let's to eat*). Pero con **How about**, usa *-ing*: *How about **eating** outside?*",
+ "ca": "*Let's go!* = *Anem-hi!* · *Shall we dance?* = *Ballem?* · *Why don't we…?* = *Per què no…?* Després d'aquestes expressions, el verb va **sense** *to*: *Let's **eat*** (no *let's to eat*). Però amb **How about**, fes servir *-ing*: *How about **eating** outside?*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It's so sunny! ___ go to the beach!",
+   "options": [
+    "Let's",
+    "Shall",
+    "How about"
+   ],
+   "explain": "**Let's** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "___ we invite your cousin?",
+   "options": [
+    "Shall",
+    "Let's",
+    "How about"
+   ],
+   "explain": "**Shall we** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "How about ___ a film tonight?",
+   "options": [
+    "watching",
+    "watch",
+    "to watch"
+   ],
+   "explain": "**How about** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "___ don't we make a cake for her? (Why / What)",
+   "answer": "Why",
+   "explain": "**Why don't we** + verb = an idea."
+  },
+  {
+   "type": "gap",
+   "q": "Let's ___ a photo here! (take / taking)",
+   "answer": "take",
+   "explain": "**Let's** + verb, without *to* and without *-ing*."
+  },
+  {
+   "type": "gap",
+   "q": "I'm hungry. ___ we have lunch now? (Shall / Let's)",
+   "answer": "Shall",
+   "explain": "A question about you and me: **Shall we…?**"
+  },
+  {
+   "type": "fix",
+   "q": "Let's to play a game.",
+   "answer": "Let's play a game.",
+   "explain": "**Let's** + verb, without *to*."
+  },
+  {
+   "type": "fix",
+   "q": "How about go by bus?",
+   "answer": "How about going by bus?",
+   "accept": [
+    "What about going by bus?"
+   ],
+   "explain": "**How about** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Shall",
+    "we",
+    "meet",
+    "in",
+    "front",
+    "of",
+    "the",
+    "cinema"
+   ],
+   "answer": "Shall we meet in front of the cinema",
+   "accept": [
+    "Shall we meet in front of the cinema?"
+   ],
+   "explain": "**Shall we** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Why",
+    "don't",
+    "you",
+    "bring",
+    "a",
+    "warm",
+    "jacket"
+   ],
+   "answer": "Why don't you bring a warm jacket",
+   "accept": [
+    "Why don't you bring a warm jacket?"
+   ],
+   "explain": "**Why don't you** + verb = a friendly idea."
+  }
+ ]
+}

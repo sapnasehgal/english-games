@@ -1,0 +1,142 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Sword in Hand",
+ "topic": "Verbless clauses",
+ "explain": [
+  "**Adjectives first:** *He was tired and hungry, so he stopped.* → ***Tired and hungry**, he stopped.* The missing subject is always the subject of the main clause.",
+  "**A noun first:** ***A brilliant painter**, he was also a terrible neighbour.* You don't need *being*.",
+  "**Things in hand, parts of the body:** *He left, **sword in hand**. She listened, **arms folded, eyes closed**.* No *with* and no article. (The longer version: *with his sword in his hand*.)",
+  "**After *if, when, though, however, whatever***: ***If possible**, call me. **When in doubt**, ask. **Though famous**, he was poor. **Whatever the weather**, we'll be there.*",
+  "**Don't let it dangle!** *Tired and hungry, **the inn** looked wonderful* says that the inn was hungry. Say *Tired and hungry, **he** thought that the inn looked wonderful.*"
+ ],
+ "examples": [
+  {
+   "en": "**Hat in hand**, he apologised to the whole room.",
+   "note": "fixed pattern: noun + in hand, without an article"
+  },
+  {
+   "en": "**Though small**, the picture fills the wall.",
+   "note": "= though it is small"
+  },
+  {
+   "en": "**A born liar**, he never told the same story twice.",
+   "note": "a noun phrase that describes he"
+  },
+  {
+   "en": "She sat there, **head on one side**, and waited.",
+   "note": "= with her head on one side"
+  }
+ ],
+ "es": "Muy parecido al español: *espada en mano* = ***sword in hand***; *cansado y hambriento, se detuvo* = ***tired and hungry**, he stopped*; *si es posible* = ***if possible*** (no *if is possible*). La trampa: el sujeto de la frase principal tiene que ser la persona **cansada**, no el hotel.",
+ "ca": "Molt semblant al català: *espasa en mà* = ***sword in hand***; *cansat i afamat, es va aturar* = ***tired and hungry**, he stopped*; *si és possible* = ***if possible*** (no *if is possible*). La trampa: el subjecte de la frase principal ha de ser la persona **cansada**, no l'hotel.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ in hand, the guide led us down into the dark.",
+   "options": [
+    "Torch",
+    "The torch",
+    "With torch"
+   ],
+   "explain": "**noun + in hand**, without an article."
+  },
+  {
+   "type": "mcq",
+   "q": "Though ___, the painting was never signed.",
+   "options": [
+    "famous",
+    "it famous",
+    "of fame"
+   ],
+   "explain": "**though** + adjective = *though it was famous*."
+  },
+  {
+   "type": "mcq",
+   "q": "Tired and hungry, ___.",
+   "options": [
+    "we were glad to see the inn",
+    "the inn was a welcome sight",
+    "it was good to see the inn"
+   ],
+   "explain": "**We** were tired and hungry, so **we** must be the subject of the main clause."
+  },
+  {
+   "type": "gap",
+   "q": "When in ___, ask somebody who knows. (= when you aren't sure)",
+   "answer": "doubt",
+   "explain": "**when in doubt**: a fixed phrase."
+  },
+  {
+   "type": "gap",
+   "q": "He listened to the judge, arms ___, eyes on the floor. (fold)",
+   "answer": "folded",
+   "explain": "noun + past participle: **arms folded**."
+  },
+  {
+   "type": "gap",
+   "q": "___ born storyteller, she could never resist a better ending. (a / an / the)",
+   "answer": "A",
+   "explain": "A noun phrase that describes *she*: **A born storyteller, she…**"
+  },
+  {
+   "type": "fix",
+   "q": "If it possible, bring your own cup.",
+   "answer": "If possible, bring your own cup.",
+   "accept": [
+    "If it is possible, bring your own cup.",
+    "If it's possible, bring your own cup."
+   ],
+   "explain": "**if possible** = if it is possible."
+  },
+  {
+   "type": "fix",
+   "q": "The thief walked out, the picture in the hand.",
+   "answer": "The thief walked out, picture in hand.",
+   "accept": [
+    "The thief walked out, with the picture in his hand.",
+    "The thief walked out with the picture in his hand."
+   ],
+   "explain": "**noun + in hand**, without articles."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "charming",
+    "when",
+    "calm",
+    "and",
+    "dangerous",
+    "when",
+    "hungry"
+   ],
+   "answer": "She was charming when calm and dangerous when hungry",
+   "accept": [
+    "She was charming when calm and dangerous when hungry."
+   ],
+   "explain": "**when calm** = when she was calm."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "left",
+    "through",
+    "the",
+    "window",
+    "with",
+    "nobody",
+    "the",
+    "wiser"
+   ],
+   "answer": "They left through the window with nobody the wiser",
+   "accept": [
+    "They left through the window with nobody the wiser."
+   ],
+   "explain": "**with nobody the wiser** = and no one noticed."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "What My Family Loves Doing",
+ "task": "Give a short talk about **your family (or your friends) and what they love doing**. Say **who they are**, **what each person loves or hates doing**, and **one thing that you all enjoy**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Tara",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Pancakes Like Maps",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi, I'm Tara. There are five people in my family, and we all love doing different things.",
+    "note": "Say **who** you are going to talk about."
+   },
+   {
+    "label": "What they love doing",
+    "text": "My mum loves driving, but my dad hates being in the car with her! My grandma enjoys playing video games, and she's really good. My brother likes making pancakes. They look like maps. I love swimming, and I don't mind getting up early for it.",
+    "note": "Talk about **three or four people**. Use *love, enjoy, hate* + **-ing**."
+   },
+   {
+    "label": "Together",
+    "text": "On Sundays, we all do one thing together: we enjoy eating my brother's maps. Thank you!",
+    "note": "Finish with something that **everybody** enjoys."
+   }
+  ]
+ },
+ "useful": [
+  "There are … people in my family.",
+  "My … loves …-ing.",
+  "My … hates …-ing.",
+  "… enjoys …-ing, and she's really good.",
+  "I don't mind …-ing.",
+  "Together, we all enjoy…",
+  "Thank you!"
+ ],
+ "think": [
+  "Who are you going to talk about?",
+  "What does each person love doing? What do they hate doing?",
+  "Is there something funny?",
+  "What do you all enjoy together?"
+ ],
+ "cards": [
+  {
+   "label": "Start",
+   "hint": "How many people?"
+  },
+  {
+   "label": "What they love doing",
+   "hint": "3 or 4 people"
+  },
+  {
+   "label": "Together",
+   "hint": "1 thing we all enjoy"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I talked about at least three people.",
+  "I used **love, enjoy, hate** + **-ing**.",
+  "I told a funny detail.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What do you love doing at the weekend?",
+  "Which job at home do you hate doing?",
+  "Which wild animals live near you?",
+  "Would you like to have otters in your street? Why or why not?"
+ ]
+}

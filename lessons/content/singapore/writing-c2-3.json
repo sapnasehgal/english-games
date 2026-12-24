@@ -1,0 +1,99 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "News report",
+ "title": "A Very Serious Report about Something Silly",
+ "task": "Write a **completely serious news report about something very silly** that happened (or could happen) **at home, at school or in your town**. Give it a **headline with a double meaning**, stick to the facts, quote **at least two witnesses**, and **never admit that it's funny**. The more serious you sound, the better it gets.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Family of Five Loses Connection",
+  "parts": [
+   {
+    "label": "Headline and opening",
+    "text": "FAMILY OF FIVE LOSES CONNECTION\nA family of five was forced to speak to one another for forty-seven minutes on Sunday evening, after the internet failed without warning at their home in Birch Lane. Nobody was hurt, although one person was described as \"extremely bored\".",
+    "note": "A headline with **two meanings**. Then **who, what, where, when** in one or two sentences."
+   },
+   {
+    "label": "What happened",
+    "text": "The alarm was raised at 7.04 p.m. by the youngest son, aged nine, whose cartoon had frozen at a critical moment. A search of the property soon revealed a second victim, aged fifteen, who was sitting on the stairs and holding her phone above her head. By ten past seven, all five members of the household had gathered in the kitchen. According to neighbours, this had not happened since the spring.",
+    "note": "Tell the story **in order**, with exact times and ages. Stay **serious**."
+   },
+   {
+    "label": "Witnesses",
+    "text": "\"At first, we simply stared at the router,\" said the father, who has asked not to be named, because his colleagues believe that he is good with computers. \"Then somebody suggested turning it off and on again. That was the last of our ideas.\" His wife confirmed this account. \"We had no choice,\" she said quietly. \"We asked each other about our day.\"\nIn the course of the discussion, it emerged that the eldest daughter has been learning the trombone since September. \"I did wonder about the noise,\" said her grandmother, who lives on the ground floor and had assumed that it was the pipes.",
+    "note": "Quote **two or more people**. Let them say absurd things **very calmly**."
+   },
+   {
+    "label": "What happens next",
+    "text": "Service was restored at 7.51 p.m. Witnesses report that nobody moved. One source claims that a game of cards had by then reached an advanced stage, and that the grandmother was winning by a suspicious margin.\nThe internet company has apologised for the interruption, which it blames on a squirrel. The family has so far refused compensation, and a second failure is planned for next Sunday. The squirrel could not be reached for comment.",
+    "note": "Finish with the **consequences**, and save your best line for last."
+   }
+  ]
+ },
+ "useful": [
+  "…was forced to…",
+  "…without warning…",
+  "The alarm was raised by…",
+  "According to neighbours,…",
+  "…, who has asked not to be named,…",
+  "In the course of the discussion, it emerged that…",
+  "One source claims that…",
+  "…has so far refused to…",
+  "…could not be reached for comment"
+ ],
+ "think": [
+  "What silly thing has happened at home, at school or in your town lately?",
+  "What would a serious newspaper call the people involved: victims, witnesses, experts?",
+  "Which word in your story has two meanings? Could it go in the headline?",
+  "What would your witnesses say, very seriously?"
+ ],
+ "plan": [
+  {
+   "label": "Headline and opening",
+   "hint": "Two meanings + who, what, where, when",
+   "starters": [
+    "…LOSES/FINDS/RAISES…",
+    "A … was forced to… on…, after…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "In order, with exact details",
+   "starters": [
+    "The alarm was raised at… by…",
+    "A search of… soon revealed…",
+    "According to…,…"
+   ]
+  },
+  {
+   "label": "Witnesses",
+   "hint": "At least two quotations",
+   "starters": [
+    "\"…,\" said…, who…",
+    "His/Her … confirmed this account.",
+    "It emerged that…"
+   ]
+  },
+  {
+   "label": "What happens next",
+   "hint": "Consequences + your best line",
+   "starters": [
+    "Service was restored at…",
+    "One source claims that…",
+    "… could not be reached for comment."
+   ]
+  }
+ ],
+ "checklist": [
+  "My headline has a double meaning.",
+  "My first sentences say who, what, where and when.",
+  "I quoted at least two witnesses.",
+  "I sound serious from beginning to end.",
+  "I saved my best line for the last sentence."
+ ],
+ "improve": "Find a sentence that sounds amused, and make it **more serious** (for example: *It was really funny when the cat jumped out.* → *The cat left the scene by the window.*)."
+}

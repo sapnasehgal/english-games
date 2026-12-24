@@ -1,0 +1,153 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Strangest Park in Singapore",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Nadine, a guide at Haw Par Villa",
+  "script": "Hello, everybody, and welcome to Haw Par Villa. I'm Nadine, and I should warn you: this isn't a normal park. Most visitors are a bit confused at first, so let me help. Two rich brothers made their money from a famous ointment called Tiger Balm. You put it on your neck when you're stiff and tired. The older brother wanted to teach people to be good, but he knew that long lessons are boring. So he used statues. There are animals in human clothes, there's a crab with a woman's head, and there's a whole room that shows what might happen to you after you die if you lie, steal or cheat in exams. Yes, in exams! My son was so shocked when he saw it that he did his homework every day for a month. Some people find it frightening, and some people find it very funny. But I've worked here for eleven years, and I've never seen anybody look bored. OK, shall we start? And if you copied your homework this week, you may prefer to wait outside.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do most visitors feel at first?",
+    "options": [
+     "confused",
+     "bored",
+     "angry"
+    ],
+    "explain": "\"Most visitors are a bit confused at first.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the older brother use statues?",
+    "options": [
+     "He thought that long lessons were boring.",
+     "He was tired of selling Tiger Balm.",
+     "He wanted to frighten his brother."
+    ],
+    "explain": "\"He knew that long lessons are boring. So he used statues.\""
+   },
+   {
+    "type": "tf",
+    "q": "Nadine's son worked harder after his visit.",
+    "answer": "true",
+    "explain": "\"He did his homework every day for a month.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What has Nadine never seen in the park?",
+    "options": [
+     "a visitor who was bored",
+     "a visitor who laughed",
+     "a visitor who was afraid"
+    ],
+    "explain": "\"I've never seen anybody look bored.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Crab with a Human Face",
+  "paragraphs": [
+   "Singapore is famous for shiny towers and clean streets. So visitors are often surprised when they reach a green hill in the west of the city and meet a giant crab with a human face. Welcome to Haw Par Villa, the strangest park on the island.",
+   "The story starts with a small glass jar. Two brothers, Aw Boon Haw and Aw Boon Par, became rich because millions of people bought Tiger Balm, their strong-smelling ointment for headaches and tired muscles. In 1937, Boon Haw built a beautiful house for his younger brother, with a big garden. Then he started to fill the garden with statues.",
+   "They weren't relaxing to look at. Boon Haw loved old Chinese stories, and he wanted to teach visitors to be honest and kind. But he didn't want to be boring! So he used bright colours, monsters, heroes, and animals that behave like people. Today, there are more than a thousand figures. The most famous part, the Ten Courts of Hell, shows what might happen to thieves, liars and cheats. Many Singaporeans remember going there as small children. They were terrified. Strangely, years later, they often take their own children to see it.",
+   "The park has had a surprising life, too. It was damaged in the Second World War, and Boon Haw repaired it. Much later, it became a theme park, with a boat ride into the stomach of a dragon. Now the statues are old, and workers are often busy with repairs. In 2026, a large part of the park was closed, so check the website before you go.",
+   "Is it beautiful? Not exactly. Is it relaxing? Not at all. But a hundred years after those first jars of Tiger Balm, nobody has ever called it boring, and that's exactly what Boon Haw wanted."
+  ],
+  "glossary": [
+   {
+    "word": "ointment",
+    "meaning": "a thick cream that you put on your body when it hurts",
+    "es": "pomada, ungüento",
+    "ca": "pomada, ungüent"
+   },
+   {
+    "word": "statues",
+    "meaning": "figures of people or animals made of stone, metal or concrete",
+    "es": "estatuas",
+    "ca": "estàtues"
+   },
+   {
+    "word": "honest",
+    "meaning": "always telling the truth and never stealing",
+    "es": "honrado, sincero",
+    "ca": "honrat, sincer"
+   },
+   {
+    "word": "cheats",
+    "meaning": "people who break the rules in order to win",
+    "es": "tramposos",
+    "ca": "trampósos"
+   },
+   {
+    "word": "terrified",
+    "meaning": "extremely frightened",
+    "es": "aterrorizados",
+    "ca": "aterrits"
+   },
+   {
+    "word": "repairs",
+    "meaning": "work that is done to fix something",
+    "es": "reparaciones, obras",
+    "ca": "reparacions, obres"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why are visitors often surprised?",
+    "options": [
+     "The park is very different from the rest of Singapore.",
+     "The park is much smaller than they expected.",
+     "The park is full of shiny towers."
+    ],
+    "explain": "\"Singapore is famous for shiny towers and clean streets\", and then they \"meet a giant crab with a human face\"."
+   },
+   {
+    "type": "mcq",
+    "q": "How did the two brothers become rich?",
+    "options": [
+     "They sold an ointment.",
+     "They built theme parks.",
+     "They bought old statues."
+    ],
+    "explain": "\"Millions of people bought Tiger Balm.\""
+   },
+   {
+    "type": "tf",
+    "q": "Boon Haw wanted his statues to teach people something.",
+    "answer": "true",
+    "explain": "\"He wanted to teach visitors to be honest and kind.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do many Singaporeans do years after their first visit?",
+    "options": [
+     "They bring their own children.",
+     "They write to the park.",
+     "They still refuse to go back."
+    ],
+    "explain": "\"Strangely, years later, they often take their own children to see it.\""
+   },
+   {
+    "type": "tf",
+    "q": "The whole park was open in 2026.",
+    "answer": "false",
+    "explain": "\"In 2026, a large part of the park was closed.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the park?",
+    "options": [
+     "It's strange, but it's never boring.",
+     "It's beautiful and relaxing.",
+     "It's too frightening for visitors."
+    ],
+    "explain": "\"Nobody has ever called it boring, and that's exactly what Boon Haw wanted.\""
+   }
+  ]
+ }
+}

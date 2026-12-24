@@ -1,0 +1,139 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 3,
+ "title": "What You Can Leave Out (and What You Can't)",
+ "topic": "Ellipsis: leaving words out",
+ "explain": [
+  "**In conversation, the beginning can disappear** if it's obvious: *(Do you) **want** some? (Have you) **ever** been there? (I) **couldn't** agree more. (It) **sounds** good.*",
+  "**After *and, but, or***, don't repeat what is the same: *She wrote the film and **directed** it. He ordered noodles, and **she soup**. I can read Korean, but **not speak** it.*",
+  "**After an auxiliary or *to***, you can stop: *I haven't seen it, but my sister **has**. You can stay if you **want to**. \"Are you coming?\" \"I'd **love to**.\"*",
+  "**Short answers and agreement:** *\"I loved it.\" \"**So did I**.\" \"I can't read that fast.\" \"**Neither can I**.\" \"Will it win?\" \"I **hope so**.\" / \"I **hope not**.\"*",
+  "**What you can't leave out:** the object after *like, love, enjoy, want, need*: *\"Did you like it?\" \"Yes, I **liked it**.\"* or *\"Yes, I **did**.\"* (never *Yes, I liked*). And a full sentence needs its subject: ***It** is late.*"
+ ],
+ "examples": [
+  {
+   "en": "\"**Seen** my glasses?\" \"**On** your head.\"",
+   "note": "(Have you) seen…? (They're) on…"
+  },
+  {
+   "en": "I'd help you if I **could**, but I **can't**.",
+   "note": "the verb help is understood"
+  },
+  {
+   "en": "My brother likes subtitles, and **my parents** dubbing.",
+   "note": "and my parents (like) dubbing"
+  },
+  {
+   "en": "\"Is it a good film?\" \"I **think so**. My sister **enjoyed it**.\"",
+   "note": "think so = think that it's good; enjoy needs an object"
+  }
+ ],
+ "es": "¡El objeto no desaparece! *¿Te gustó? Sí, me gustó* = *Yes, I liked **it*** o *Yes, I **did*** (nunca *Yes, I liked*). Y el sujeto tampoco: *Es tarde* = ***It's** late*. *Yo también* = **So do I**; *yo tampoco* = **Neither do I**; *espero que sí / que no* = **I hope so / I hope not**.",
+ "ca": "L'objecte no desapareix! *T'ha agradat? Sí, m'ha agradat* = *Yes, I liked **it*** o *Yes, I **did*** (mai *Yes, I liked*). I el subjecte tampoc: *És tard* = ***It's** late*. *Jo també* = **So do I**; *jo tampoc* = **Neither do I**; *espero que sí / que no* = **I hope so / I hope not**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "\"Did you enjoy the film?\" \"Yes, I ___. Every minute!\"",
+   "options": [
+    "enjoyed it",
+    "enjoyed",
+    "have enjoyed"
+   ],
+   "explain": "*enjoy* needs an object: **enjoyed it** (or just *I did*)."
+  },
+  {
+   "type": "mcq",
+   "q": "\"I can't stand horror films.\" \"Neither ___.\"",
+   "options": [
+    "can I",
+    "I can",
+    "do I"
+   ],
+   "explain": "**Neither** + the same auxiliary + subject."
+  },
+  {
+   "type": "mcq",
+   "q": "My sister ordered the noodles, and ___ the soup.",
+   "options": [
+    "I",
+    "I did",
+    "me too"
+   ],
+   "explain": "The verb is understood: *and I (ordered) the soup*."
+  },
+  {
+   "type": "gap",
+   "q": "\"Will they change the ending?\" \"I ___ so. It was awful!\"",
+   "answer": "hope",
+   "explain": "**I hope so** = I hope that they will."
+  },
+  {
+   "type": "gap",
+   "q": "I haven't read the book, but my brother ___. He talks about nothing else.",
+   "answer": "has",
+   "explain": "Stop after the auxiliary: *has (read it)*."
+  },
+  {
+   "type": "gap",
+   "q": "You don't have to explain it if you don't want ___.",
+   "answer": "to",
+   "explain": "Stop after **to**: *want to (explain it)*."
+  },
+  {
+   "type": "fix",
+   "q": "Everybody recommended the film, so I saw last night.",
+   "answer": "Everybody recommended the film, so I saw it last night.",
+   "accept": [
+    "Everybody recommended the film, so I did last night."
+   ],
+   "explain": "*see* needs its object: **it**."
+  },
+  {
+   "type": "fix",
+   "q": "I would love to help you, but I can't to.",
+   "answer": "I would love to help you, but I can't.",
+   "accept": [
+    "I'd love to help you, but I can't."
+   ],
+   "explain": "After *can't*, just stop. There is no **to**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "can",
+    "read",
+    "Korean,",
+    "but",
+    "her",
+    "husband",
+    "can't"
+   ],
+   "answer": "She can read Korean, but her husband can't",
+   "accept": [
+    "She can read Korean, but her husband can't."
+   ],
+   "explain": "**can't** (read it): stop after the auxiliary."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "wanted",
+    "to",
+    "laugh,",
+    "but",
+    "I",
+    "was",
+    "afraid",
+    "to"
+   ],
+   "answer": "I wanted to laugh, but I was afraid to",
+   "accept": [
+    "I wanted to laugh, but I was afraid to."
+   ],
+   "explain": "Stop after **to**: *afraid to (laugh)*."
+  }
+ ]
+}

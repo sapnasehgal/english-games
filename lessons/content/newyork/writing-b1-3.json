@@ -1,0 +1,100 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "You're All Invited!",
+ "task": "Think of something that **your school, club, team or neighborhood really needs**. You are planning a **party or event** to raise the money for it. Write an **email** to invite people. Say **why** you are organizing it, give **the plan**, say **what people should bring**, and ask them to **answer**. Use words like **everyone, someone, anything** and **nobody**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Save the Drum!",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi everyone! Does anybody remember our school band's drum, the one with the big hole? Well, someone sat on it again, and this time nobody can fix it. So I'm organizing a party to buy a new one, and you're all invited!",
+    "note": "Say hello, explain the **problem** and give the good news."
+   },
+   {
+    "label": "The plan",
+    "text": "It's on Friday, June 5, at six o'clock, in the school gym. Tickets are two dollars. My cousin is going to be the DJ, and he says he'll play anything except love songs. There's a dance contest, too, and no one is allowed to stand near the wall.",
+    "note": "Give the **day, time, place and price**, and something fun."
+   },
+   {
+    "label": "What to bring",
+    "text": "Please bring something to eat or drink, but nothing with nuts, because someone in our class is allergic. If anybody has a good speaker, please tell me. Ours sounds like a cat in a box.",
+    "note": "Say clearly what people **should and shouldn't bring**."
+   },
+   {
+    "label": "End",
+    "text": "Can you come? Let me know by Wednesday. If everybody brings one friend, we'll have a new drum by Monday! See you there, Jordan",
+    "note": "Ask for an **answer** and finish with energy."
+   }
+  ]
+ },
+ "useful": [
+  "Hi everyone!",
+  "Does anybody remember…?",
+  "I'm organizing … to…",
+  "It's on… at… in…",
+  "Please bring something…",
+  "If anyone has…, please tell me.",
+  "Nobody has to…",
+  "Let me know by…",
+  "See you there,"
+ ],
+ "think": [
+  "What does your school, club, team or neighborhood need?",
+  "What kind of event will people want to come to? When and where is it?",
+  "What should people bring? What shouldn't they bring?",
+  "What makes your event different from other parties?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "The problem and the invitation",
+   "starters": [
+    "Hi everyone! Does anybody…?",
+    "Someone…, and now…",
+    "So I'm organizing…"
+   ]
+  },
+  {
+   "label": "The plan",
+   "hint": "Day, time, place, price, fun",
+   "starters": [
+    "It's on…",
+    "Tickets are…",
+    "There's going to be…"
+   ]
+  },
+  {
+   "label": "What to bring",
+   "hint": "Food, drinks, help",
+   "starters": [
+    "Please bring something…",
+    "…but nothing with…",
+    "If anyone has…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Ask for an answer",
+   "starters": [
+    "Can you come?",
+    "Let me know by…",
+    "If everybody…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I explained why I'm organizing the event.",
+  "I gave the day, the time and the place.",
+  "I used at least four words like **everyone, someone, anything, nobody**.",
+  "I didn't use two negatives together (*don't* + *nobody*).",
+  "I asked people to answer me."
+ ],
+ "improve": "Find a general sentence and make it more exact (for example: *Bring something.* → *Bring something cold to drink.*)."
+}

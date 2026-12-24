@@ -1,0 +1,147 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Woman Who, the Place Where",
+ "topic": "relative clauses with who, which, that, where",
+ "explain": [
+  "**who** = people, **which** = things, **that** = people or things: *the woman **who / that** lives here, the stone **which / that** fell*.",
+  "**where** = a place where something happens: *This is the door **where** people came in.*",
+  "You can leave out *who, which* or *that* when a **new subject** follows: *the story **(that) my grandmother told** me*. But not here: *the woman **who told** me the story*.",
+  "Don't say it twice! *This is the book **that I bought**.* (never *that I bought it*)",
+  "After **everything, something, nothing** and **all**, use **that**, never *what*: *Everything **that** you see here is very old.*"
+ ],
+ "examples": [
+  {
+   "en": "The people **who** built this weren't giants.",
+   "note": "people: who (or that)"
+  },
+  {
+   "en": "There's a café **that** sells bean soup.",
+   "note": "a thing: that (or which)"
+  },
+  {
+   "en": "This is the field **where** they found the stones.",
+   "note": "a place: where"
+  },
+  {
+   "en": "I love the story **you told me**.",
+   "note": "you = a new subject, so that isn't necessary"
+  }
+ ],
+ "es": "*Que* = **who** (personas), **which** (cosas) o **that** (las dos). *Todo lo que ves* = *everything **that** you see* (no *everything what*). Y no repitas el pronombre: *el libro que compré* = *the book that I bought* (no *that I bought it*).",
+ "ca": "*Que* = **who** (persones), **which** (coses) o **that** (totes dues). *Tot el que veus* = *everything **that** you see* (no *everything what*). I no repeteixis el pronom: *el llibre que vaig comprar* = *the book that I bought* (no *that I bought it*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The man ___ found the old map is my neighbour.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "explain": "A person: **who**."
+  },
+  {
+   "type": "mcq",
+   "q": "This is the café ___ we met for the first time.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "explain": "We met **there**: **where**."
+  },
+  {
+   "type": "mcq",
+   "q": "Everything ___ you see here is older than the pyramids.",
+   "options": [
+    "that",
+    "what",
+    "where"
+   ],
+   "explain": "After *everything*: **that**."
+  },
+  {
+   "type": "gap",
+   "q": "The stones ___ are over there weigh fifty tons. (who / which)",
+   "answer": "which",
+   "accept": [
+    "that"
+   ],
+   "explain": "Things: **which** (or *that*)."
+  },
+  {
+   "type": "gap",
+   "q": "That's the house ___ my grandmother was born. (which / where)",
+   "answer": "where",
+   "explain": "She was born **there**: **where**."
+  },
+  {
+   "type": "gap",
+   "q": "The girl ___ sits next to me draws dragons. (who / which)",
+   "answer": "who",
+   "accept": [
+    "that"
+   ],
+   "explain": "A person: **who** (or *that*)."
+  },
+  {
+   "type": "fix",
+   "q": "The book that I bought it is boring.",
+   "answer": "The book that I bought is boring.",
+   "accept": [
+    "The book which I bought is boring.",
+    "The book I bought is boring."
+   ],
+   "explain": "Don't repeat the object."
+  },
+  {
+   "type": "fix",
+   "q": "Everything what he said was true.",
+   "answer": "Everything that he said was true.",
+   "accept": [
+    "Everything he said was true."
+   ],
+   "explain": "After *everything*: **that**, not *what*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "know",
+    "a",
+    "place",
+    "where",
+    "nobody",
+    "will",
+    "find",
+    "us"
+   ],
+   "answer": "I know a place where nobody will find us",
+   "accept": [
+    "I know a place where nobody will find us."
+   ],
+   "explain": "A place: **where**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She's",
+    "the",
+    "teacher",
+    "who",
+    "helped",
+    "me",
+    "with",
+    "my",
+    "project"
+   ],
+   "answer": "She's the teacher who helped me with my project",
+   "accept": [
+    "She's the teacher who helped me with my project."
+   ],
+   "explain": "A person: **who**."
+  }
+ ]
+}

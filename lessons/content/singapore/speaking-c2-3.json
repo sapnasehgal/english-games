@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "Should the News Tell Us Everything?",
+ "task": "Should the news tell us **everything**? Give your **position**, take **the other side** seriously, and say **where you would draw the line**. Use a real example of news that you needed, or didn't need. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Adaeze",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Hippo Is Still Wet",
+  "parts": [
+   {
+    "label": "My position",
+    "text": "Last week, my news app sent me nineteen alerts in one day. One was about an election. One was about a footballer's sandwich. They made exactly the same sound. So, should the news tell us everything? My answer is no, and I'm going to blame a hippo. In 1974, one escaped from Singapore Zoo, and the papers reported that he was out, where he'd been seen, and what was being done. That's information. You could act on it. You could, for instance, not go swimming. What nobody printed was a live blog: \"10.42. The hippo is still wet.\" Today, we'd have one, and I'd be reading it in class. News used to end. Now it simply refreshes.",
+    "note": "Give a **clear position** and make it **concrete**."
+   },
+   {
+    "label": "The other side",
+    "text": "Now, the other side deserves a hearing. Who decides what I don't need to know? Every government that has ever hidden something has said that it was for our own good. That worries me more than any number of sandwiches. I'd rather be bored by ten stupid stories than kept in the dark about one important one.",
+    "note": "Take the **best argument against you** seriously."
+   },
+   {
+    "label": "Where I'd draw the line",
+    "text": "So here's my line. Tell me everything that I could do something about, and everything that powerful people would prefer me not to know. But a stranger's worst day, filmed by somebody who could have helped instead? That isn't news. That's just staring. The question shouldn't be \"Is it true?\", because plenty of things are true and none of our business. It should be \"Who is better off for knowing it?\" If the answer is nobody, leave it. And if it's a sandwich, eat it. Thank you.",
+    "note": "Draw **your line**, and test it with an example."
+   }
+  ]
+ },
+ "useful": [
+  "My answer is…, and I'm going to blame…",
+  "That's information. You could act on it.",
+  "The other side deserves a hearing.",
+  "Who decides what…?",
+  "I'd rather … than …",
+  "Here's where I'd draw the line.",
+  "…is true and none of our business",
+  "Who is better off for knowing it?"
+ ],
+ "think": [
+  "Which news did you really need this month? Which didn't you need at all?",
+  "Who should decide what goes in the news?",
+  "When is it dangerous to hide something? When is it unkind to show it?",
+  "Where exactly is your line? Can you put it in one sentence?"
+ ],
+ "cards": [
+  {
+   "label": "My position",
+   "hint": "Yes/no + a real example"
+  },
+  {
+   "label": "The other side",
+   "hint": "Their best argument"
+  },
+  {
+   "label": "Where I'd draw the line",
+   "hint": "One rule + a test case"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "My position was clear in the first minute.",
+  "I treated the other side fairly.",
+  "I used at least one concrete example.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What was the last piece of news that you really needed?",
+  "Should newspapers make jokes about the news? When should they stop?",
+  "Do you know a pun in your own language? Can you explain it in English?",
+  "Would you rather have too much news or too little?"
+ ]
+}

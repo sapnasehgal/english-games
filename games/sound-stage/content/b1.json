@@ -1,264 +1,654 @@
 {
- "songs": [
-  {
-   "title": "Home",
-   "topic": "Home",
-   "grammar": "Present perfect (have / has + past participle)",
-   "lines": [
-    "I've travelled far and I've seen the sea,",
-    "I've ___ in cities as big as can be.",
-    "But nothing ___ ever felt like this,",
-    "The kitchen light and my mother's ___.",
-    "I haven't ___ my old blue door,",
-    "The creaky stairs, the wooden ___.",
-    "Wherever I go, whatever I do,",
-    "Home is the place I've always come back ___."
-   ],
-   "gaps": [
+  "songs": [
     {
-     "options": [
-      "lived",
-      "living",
-      "leaved"
-     ],
-     "why": "Have + past participle: I've lived."
+      "title": "Home",
+      "topic": "Home",
+      "grammar": "Present perfect (have / has + past participle)",
+      "lines": [
+        "I've travelled far and I've seen the sea,",
+        "I've ___ in cities as big as can be.",
+        "But nothing ___ ever felt like this,",
+        "The kitchen light and my mother's ___.",
+        "I haven't ___ my old blue door,",
+        "The creaky stairs, the wooden ___.",
+        "Wherever I go, whatever I do,",
+        "Home is the place I've always come back ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "lived",
+            "living",
+            "leaved"
+          ],
+          "why": "Have + past participle: I've lived."
+        },
+        {
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "why": "\"Nothing\" is singular: nothing has ever felt."
+        },
+        {
+          "options": [
+            "kiss",
+            "hug",
+            "face"
+          ],
+          "why": "\"Kiss\" rhymes with \"this\"."
+        },
+        {
+          "options": [
+            "forgotten",
+            "forgot",
+            "forget"
+          ],
+          "why": "Have + past participle: I haven't forgotten."
+        },
+        {
+          "options": [
+            "floor",
+            "ground",
+            "room"
+          ],
+          "why": "\"Floor\" rhymes with \"door\"."
+        },
+        {
+          "options": [
+            "to",
+            "at",
+            "in"
+          ],
+          "why": "\"Come back to\" a place, and \"to\" rhymes with \"do\"."
+        }
+      ]
     },
     {
-     "options": [
-      "has",
-      "have",
-      "is"
-     ],
-     "why": "\"Nothing\" is singular: nothing has ever felt."
+      "title": "Some Day",
+      "topic": "Dreams",
+      "grammar": "First conditional and will / going to",
+      "lines": [
+        "If I work hard, I ___ find my way,",
+        "If I believe, I'll be fine some ___.",
+        "If it ___ tomorrow, I won't stay in,",
+        "I'll dance in the puddles with a great big grin.",
+        "When I'm older, I'm going ___ fly,",
+        "I'll paint my name across the ___.",
+        "And if you call me, I ___ be there,",
+        "With a song in my heart and the wind in my hair."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "will",
+            "would",
+            "am"
+          ],
+          "why": "First conditional: if + present, will + verb."
+        },
+        {
+          "options": [
+            "day",
+            "week",
+            "year"
+          ],
+          "why": "\"Some day\" means in the future, and \"day\" rhymes with \"way\"."
+        },
+        {
+          "options": [
+            "rains",
+            "will rain",
+            "rained"
+          ],
+          "why": "After \"if\" in the first conditional, use the present simple: if it rains."
+        },
+        {
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "why": "Going to + verb: I'm going to fly."
+        },
+        {
+          "options": [
+            "sky",
+            "air",
+            "clouds"
+          ],
+          "why": "\"Sky\" rhymes with \"fly\"."
+        },
+        {
+          "options": [
+            "will",
+            "would",
+            "am"
+          ],
+          "why": "If + present, will + verb: I will be there."
+        }
+      ]
     },
     {
-     "options": [
-      "kiss",
-      "hug",
-      "face"
-     ],
-     "why": "\"Kiss\" rhymes with \"this\"."
+      "title": "That Rainy Day",
+      "topic": "Meeting someone",
+      "grammar": "Past continuous and past simple",
+      "lines": [
+        "I ___ walking home when the rain began,",
+        "The street lights flickered, and I ___.",
+        "While the thunder ___ above the town,",
+        "A stranger's umbrella came blowing down.",
+        "We ___ laughing hard as we chased it away,",
+        "And that's how we met on that rainy ___.",
+        "Now every time I hear the rain,",
+        "I ___ that we will meet again."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "why": "Past continuous with \"I\": I was walking."
+        },
+        {
+          "options": [
+            "ran",
+            "run",
+            "running"
+          ],
+          "why": "Past simple: I ran. It rhymes with \"began\"."
+        },
+        {
+          "options": [
+            "was rolling",
+            "were rolling",
+            "is rolling"
+          ],
+          "why": "\"While\" + past continuous for the longer action: the thunder was rolling."
+        },
+        {
+          "options": [
+            "were",
+            "was",
+            "are"
+          ],
+          "why": "\"We\" + past continuous: we were laughing."
+        },
+        {
+          "options": [
+            "day",
+            "week",
+            "time"
+          ],
+          "why": "\"Day\" rhymes with \"away\"."
+        },
+        {
+          "options": [
+            "hope",
+            "hopes",
+            "hoping"
+          ],
+          "why": "\"I\" + present simple: I hope."
+        }
+      ]
     },
     {
-     "options": [
-      "forgotten",
-      "forgot",
-      "forget"
-     ],
-     "why": "Have + past participle: I haven't forgotten."
+      "title": "We Used To",
+      "topic": "Growing up",
+      "grammar": "Used to",
+      "lines": [
+        "We used to ___ in the park all day,",
+        "Our bikes would fly, we'd shout \"Hooray!\"",
+        "I ___ to be scared of the dark,",
+        "Now I walk the dog at night in the ___.",
+        "You didn't ___ to like the sea,",
+        "Now you swim each morning, as happy as can ___.",
+        "Things change and people grow, it's true,",
+        "But I'm still the same old friend to ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "play",
+            "playing",
+            "played"
+          ],
+          "why": "Used to + infinitive: used to play."
+        },
+        {
+          "options": [
+            "used",
+            "use",
+            "using"
+          ],
+          "why": "Positive past habit: I used to be."
+        },
+        {
+          "options": [
+            "park",
+            "garden",
+            "street"
+          ],
+          "why": "\"Park\" rhymes with \"dark\"."
+        },
+        {
+          "options": [
+            "use",
+            "used",
+            "using"
+          ],
+          "why": "In negatives, \"did\" already shows the past: didn't use to."
+        },
+        {
+          "options": [
+            "be",
+            "is",
+            "being"
+          ],
+          "why": "\"As happy as can be\" is a fixed phrase."
+        },
+        {
+          "options": [
+            "you",
+            "me",
+            "them"
+          ],
+          "why": "\"You\" rhymes with \"true\", and the song is talking to a friend."
+        }
+      ]
     },
     {
-     "options": [
-      "floor",
-      "ground",
-      "room"
-     ],
-     "why": "\"Floor\" rhymes with \"door\"."
+      "title": "Is Anybody There?",
+      "topic": "Feeling lonely",
+      "grammar": "Somebody, anybody, nobody, everything",
+      "lines": [
+        "I called your name, but ___ came,",
+        "And every street just looked the ___.",
+        "Is ___ out there tonight?",
+        "I can't see ___ without a light!",
+        "Then everything ___ quiet, dark and slow,",
+        "And ___ near me, I heard \"Hello!\"",
+        "You had been right behind me all along,",
+        "And now we're singing the very same song."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "nobody",
+            "anybody",
+            "somebody"
+          ],
+          "why": "No person came = nobody came."
+        },
+        {
+          "options": [
+            "same",
+            "like",
+            "equal"
+          ],
+          "why": "\"The same\" = not different. It rhymes with \"came\"."
+        },
+        {
+          "options": [
+            "anybody",
+            "anywhere",
+            "any people"
+          ],
+          "why": "A question about people: is anybody there?"
+        },
+        {
+          "options": [
+            "anything",
+            "nothing",
+            "something"
+          ],
+          "why": "Can't + anything. Don't use two negatives!"
+        },
+        {
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "why": "Everything + singular verb: everything was."
+        },
+        {
+          "options": [
+            "somewhere",
+            "nowhere",
+            "anywhere"
+          ],
+          "why": "In a place, but we don't know where: somewhere."
+        }
+      ]
     },
     {
-     "options": [
-      "to",
-      "at",
-      "in"
-     ],
-     "why": "\"Come back to\" a place, and \"to\" rhymes with \"do\"."
+      "title": "If I Were a Bird",
+      "topic": "Dreams and freedom",
+      "grammar": "Second conditional",
+      "lines": [
+        "If I ___ a bird, I'd fly to the sun,",
+        "I'd race with the wind, and we'd see who won.",
+        "If I ___ a boat, I ___ sail to the moon,",
+        "And I'd send you a postcard to say, \"See you ___!\"",
+        "But I ___ got wings, and I haven't got sails,",
+        "I've just got two feet and some wonderful tales.",
+        "If you ___ me to walk with you, slowly and far,",
+        "I'd be happier here than the highest star."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "why": "Second conditional: if + past. We often say \"if I were\"."
+        },
+        {
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "why": "Second conditional: if + past simple."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "why": "Second conditional: would + base verb."
+        },
+        {
+          "options": [
+            "soon",
+            "later",
+            "there"
+          ],
+          "why": "\"Soon\" rhymes with \"moon\"."
+        },
+        {
+          "options": [
+            "haven't",
+            "hadn't",
+            "don't"
+          ],
+          "why": "The real situation now: I haven't got wings."
+        },
+        {
+          "options": [
+            "asked",
+            "ask",
+            "will ask"
+          ],
+          "why": "If + past simple, would: if you asked me, I'd be happy."
+        }
+      ]
+    },
+    {
+      "title": "Take It Slow",
+      "topic": "A healthy life",
+      "grammar": "Should, must, have to",
+      "lines": [
+        "You ___ run when the day is done,",
+        "You ___ sit by the window and look at the ___.",
+        "You ___ forget who is waiting for you,",
+        "Your phone can be quiet for an hour or ___.",
+        "Breathe in, breathe out, let the minutes go slow,",
+        "There's nowhere on earth that you ___ to go.",
+        "The world keeps on turning, the stars always shine,",
+        "So put down your bag, and your hand in mine."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "don't have to",
+            "don't must",
+            "haven't to"
+          ],
+          "why": "It isn't necessary = you don't have to."
+        },
+        {
+          "options": [
+            "should",
+            "ought",
+            "have"
+          ],
+          "why": "Advice: should + base verb."
+        },
+        {
+          "options": [
+            "sun",
+            "moon",
+            "sea"
+          ],
+          "why": "\"Sun\" rhymes with \"done\"."
+        },
+        {
+          "options": [
+            "mustn't",
+            "don't have to",
+            "needn't to"
+          ],
+          "why": "It's important that you don't = you mustn't."
+        },
+        {
+          "options": [
+            "two",
+            "three",
+            "more"
+          ],
+          "why": "\"Two\" rhymes with \"you\"."
+        },
+        {
+          "options": [
+            "have",
+            "must",
+            "should"
+          ],
+          "why": "\"To go\" comes next: have to go."
+        }
+      ]
+    },
+    {
+      "title": "Made of Sand",
+      "topic": "Things that don't last",
+      "grammar": "The passive",
+      "lines": [
+        "This castle was ___ by the sea, out of sand,",
+        "The windows were ___ with the tip of a ___.",
+        "A flag ___ put up on the tallest tower,",
+        "And the doors were all closed in less than an hour.",
+        "Then our castle was ___ away by the tide,",
+        "But nobody shouted, and nobody ___.",
+        "Some things are just made for a day in the sun,",
+        "And tomorrow we'll build us a better one."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "built",
+            "build",
+            "building"
+          ],
+          "why": "Passive: was + past participle. Build → built."
+        },
+        {
+          "options": [
+            "drawn",
+            "drew",
+            "draw"
+          ],
+          "why": "Passive: were + past participle. Draw → drawn."
+        },
+        {
+          "options": [
+            "hand",
+            "stick",
+            "foot"
+          ],
+          "why": "\"Hand\" rhymes with \"sand\"."
+        },
+        {
+          "options": [
+            "was",
+            "were",
+            "has"
+          ],
+          "why": "One flag: a flag was put up."
+        },
+        {
+          "options": [
+            "taken",
+            "took",
+            "taking"
+          ],
+          "why": "Passive: was + past participle. Take → taken."
+        },
+        {
+          "options": [
+            "cried",
+            "cry",
+            "crying"
+          ],
+          "why": "Past simple. \"Cried\" rhymes with \"tide\"."
+        }
+      ]
+    },
+    {
+      "title": "The Song That You Sang",
+      "topic": "Memories",
+      "grammar": "Relative clauses: who, that, where, whose",
+      "lines": [
+        "This is the café ___ we used to meet,",
+        "That's the man ___ sold flowers at the end of the ___.",
+        "This is the song ___ you sang out of tune,",
+        "On the bench where we sat and looked at the ___.",
+        "You're the only person ___ laugh I still know,",
+        "In a room full of people, wherever I go.",
+        "Some things that we lose are not really gone,",
+        "They turn into songs, and the songs go on."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "where",
+            "which",
+            "who"
+          ],
+          "why": "A place where something happens."
+        },
+        {
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "why": "A person who does something."
+        },
+        {
+          "options": [
+            "street",
+            "road",
+            "park"
+          ],
+          "why": "\"Street\" rhymes with \"meet\"."
+        },
+        {
+          "options": [
+            "that",
+            "who",
+            "where"
+          ],
+          "why": "A thing that: the song that you sang."
+        },
+        {
+          "options": [
+            "moon",
+            "stars",
+            "sea"
+          ],
+          "why": "\"Moon\" rhymes with \"tune\"."
+        },
+        {
+          "options": [
+            "whose",
+            "who",
+            "which"
+          ],
+          "why": "Your laugh → a person whose laugh I know."
+        }
+      ]
+    },
+    {
+      "title": "Good Enough",
+      "topic": "Being yourself",
+      "grammar": "Too, enough, so, such",
+      "lines": [
+        "I'm ___ tall for my bed, I'm too short for the team,",
+        "I'm not old ___ to drive, but I'm old enough to ___.",
+        "It was ___ a long day, and I came home so late,",
+        "That my dinner had feet, and it ran off the ___!",
+        "But you said, \"You're funny, you're kind, and you're you,",
+        "And that's good ___ for me, and it should be for you.\"",
+        "So I looked in the mirror, and what did I see?",
+        "Somebody cool, and that somebody's me!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "too",
+            "enough",
+            "such"
+          ],
+          "why": "More than is good: too tall for my bed."
+        },
+        {
+          "options": [
+            "enough",
+            "too",
+            "so"
+          ],
+          "why": "Adjective + enough: old enough."
+        },
+        {
+          "options": [
+            "dream",
+            "sleep",
+            "sing"
+          ],
+          "why": "\"Dream\" rhymes with \"team\"."
+        },
+        {
+          "options": [
+            "such",
+            "so",
+            "too"
+          ],
+          "why": "Such a + adjective + noun: such a long day."
+        },
+        {
+          "options": [
+            "plate",
+            "table",
+            "floor"
+          ],
+          "why": "\"Plate\" rhymes with \"late\"."
+        },
+        {
+          "options": [
+            "enough",
+            "too",
+            "very"
+          ],
+          "why": "Good enough = it doesn't have to be better."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Some Day",
-   "topic": "Dreams",
-   "grammar": "First conditional and will / going to",
-   "lines": [
-    "If I work hard, I ___ find my way,",
-    "If I believe, I'll be fine some ___.",
-    "If it ___ tomorrow, I won't stay in,",
-    "I'll dance in the puddles with a great big grin.",
-    "When I'm older, I'm going ___ fly,",
-    "I'll paint my name across the ___.",
-    "And if you call me, I ___ be there,",
-    "With a song in my heart and the wind in my hair."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "will",
-      "would",
-      "am"
-     ],
-     "why": "First conditional: if + present, will + verb."
-    },
-    {
-     "options": [
-      "day",
-      "week",
-      "year"
-     ],
-     "why": "\"Some day\" means in the future, and \"day\" rhymes with \"way\"."
-    },
-    {
-     "options": [
-      "rains",
-      "will rain",
-      "rained"
-     ],
-     "why": "After \"if\" in the first conditional, use the present simple: if it rains."
-    },
-    {
-     "options": [
-      "to",
-      "for",
-      "at"
-     ],
-     "why": "Going to + verb: I'm going to fly."
-    },
-    {
-     "options": [
-      "sky",
-      "air",
-      "clouds"
-     ],
-     "why": "\"Sky\" rhymes with \"fly\"."
-    },
-    {
-     "options": [
-      "will",
-      "would",
-      "am"
-     ],
-     "why": "If + present, will + verb: I will be there."
-    }
-   ]
-  },
-  {
-   "title": "That Rainy Day",
-   "topic": "Meeting someone",
-   "grammar": "Past continuous and past simple",
-   "lines": [
-    "I ___ walking home when the rain began,",
-    "The street lights flickered, and I ___.",
-    "While the thunder ___ above the town,",
-    "A stranger's umbrella came blowing down.",
-    "We ___ laughing hard as we chased it away,",
-    "And that's how we met on that rainy ___.",
-    "Now every time I hear the rain,",
-    "I ___ that we will meet again."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "was",
-      "were",
-      "am"
-     ],
-     "why": "Past continuous with \"I\": I was walking."
-    },
-    {
-     "options": [
-      "ran",
-      "run",
-      "running"
-     ],
-     "why": "Past simple: I ran. It rhymes with \"began\"."
-    },
-    {
-     "options": [
-      "was rolling",
-      "were rolling",
-      "is rolling"
-     ],
-     "why": "\"While\" + past continuous for the longer action: the thunder was rolling."
-    },
-    {
-     "options": [
-      "were",
-      "was",
-      "are"
-     ],
-     "why": "\"We\" + past continuous: we were laughing."
-    },
-    {
-     "options": [
-      "day",
-      "week",
-      "time"
-     ],
-     "why": "\"Day\" rhymes with \"away\"."
-    },
-    {
-     "options": [
-      "hope",
-      "hopes",
-      "hoping"
-     ],
-     "why": "\"I\" + present simple: I hope."
-    }
-   ]
-  },
-  {
-   "title": "We Used To",
-   "topic": "Growing up",
-   "grammar": "Used to",
-   "lines": [
-    "We used to ___ in the park all day,",
-    "Our bikes would fly, we'd shout \"Hooray!\"",
-    "I ___ to be scared of the dark,",
-    "Now I walk the dog at night in the ___.",
-    "You didn't ___ to like the sea,",
-    "Now you swim each morning, as happy as can ___.",
-    "Things change and people grow, it's true,",
-    "But I'm still the same old friend to ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "play",
-      "playing",
-      "played"
-     ],
-     "why": "Used to + infinitive: used to play."
-    },
-    {
-     "options": [
-      "used",
-      "use",
-      "using"
-     ],
-     "why": "Positive past habit: I used to be."
-    },
-    {
-     "options": [
-      "park",
-      "garden",
-      "street"
-     ],
-     "why": "\"Park\" rhymes with \"dark\"."
-    },
-    {
-     "options": [
-      "use",
-      "used",
-      "using"
-     ],
-     "why": "In negatives, \"did\" already shows the past: didn't use to."
-    },
-    {
-     "options": [
-      "be",
-      "is",
-      "being"
-     ],
-     "why": "\"As happy as can be\" is a fixed phrase."
-    },
-    {
-     "options": [
-      "you",
-      "me",
-      "them"
-     ],
-     "why": "\"You\" rhymes with \"true\", and the song is talking to a friend."
-    }
-   ]
-  }
- ]
+  ]
 }

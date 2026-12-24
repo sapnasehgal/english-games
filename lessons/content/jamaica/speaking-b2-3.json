@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "I Saw It with My Own Eyes",
+ "task": "Talk about **something surprising that you saw or heard yourself**. Say **where you were**, **exactly what you saw and heard**, and **whether people believed you**. (No secrets about other people, please.) Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Fabian",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Heron on the Number 12",
+  "parts": [
+   {
+    "label": "Where I was",
+    "text": "Two winters ago, I was sitting on the number 12 bus at seven in the morning. It was dark, and everybody looked half asleep. So I can't prove any of this.",
+    "note": "**Where** and **when** was it? Make your listeners curious."
+   },
+   {
+    "label": "What I saw",
+    "text": "At the market, the doors opened, and I saw a heron get on. You know, one of those tall grey birds that look like a disappointed teacher. I watched it walk down the bus, very slowly, past all those feet. I heard one woman say \"Excuse me\", and she took her bag off the seat. It stood by the window for two stops. Then the doors opened at the river, and I saw it get off.",
+    "note": "Tell it **step by step**: what you saw, what you heard."
+   },
+   {
+    "label": "Did they believe me?",
+    "text": "At school, nobody believed me. My best friend asked whether I'd heard it buy a ticket. I'd begun to doubt it myself, when, about a month later, I heard two drivers talking at the bus station. \"He's on the twelve again,\" said one of them. I know what I saw. And I'm quite glad that I haven't got a photo, because it's a much better story without one. Thank you.",
+    "note": "How did people **react**? What do you think about it today?"
+   }
+  ]
+ },
+ "useful": [
+  "I was sitting… when…",
+  "I can't prove any of this.",
+  "I saw a… get on.",
+  "I watched it walk…",
+  "I heard one woman say…",
+  "Nobody believed me.",
+  "I'd begun to doubt it myself, when…",
+  "I know what I saw."
+ ],
+ "think": [
+  "What have you seen or heard that surprised you?",
+  "Where were you? Who else was there?",
+  "What exactly did you see and hear, step by step?",
+  "Did people believe you? Would you have believed it?"
+ ],
+ "cards": [
+  {
+   "label": "Where I was",
+   "hint": "Place, time, atmosphere"
+  },
+  {
+   "label": "What I saw",
+   "hint": "Step by step, + sounds"
+  },
+  {
+   "label": "Did they believe me?",
+   "hint": "Reactions + my opinion"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I told the story step by step.",
+  "I used **saw / watched / heard + person + verb** or **-ing**.",
+  "I said how people reacted.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you be a good witness? Why or why not?",
+  "Why do people prefer the famous version of the pirates' story?",
+  "What do you think happened to Anne Bonny?",
+  "Should people film everything they see on their phones?"
+ ]
+}

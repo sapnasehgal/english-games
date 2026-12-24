@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Time I Needed Help",
+ "task": "Talk about **a time when you couldn't do something on your own**. Say **what the problem was**, **who helped you and how**, and **what you learned about asking for help**. Choose something that you're happy to share. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Flora",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Tent That Flew",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "I'm the kind of person who says \"I can do it myself\". I said it when I was two, and I was still saying it last summer, when I went camping with my cousins. Everybody else worked in pairs. I put up my tent on my own, in the dark, without reading the instructions. It looked perfect. And then the wind came, and it took off like a kite.",
+    "note": "Say **what you were trying to do**, and why it went wrong."
+   },
+   {
+    "label": "Who helped me",
+    "text": "I ran after it across three fields, in my pyjamas. An old man was out with his dog. He didn't ask me any questions. He caught one side, I caught the other, and we looked at each other and just laughed. Then he showed me how to tie one simple knot. It took him about ten seconds.",
+    "note": "**Who** helped you? **What** exactly did they do?"
+   },
+   {
+    "label": "What I learned",
+    "text": "I used to think that asking for help was a kind of failure. Now I think it's the opposite. If I hadn't lost that tent, I'd never have learned that knot, and he told me that I'd made his evening. So we helped each other, really. Thank you.",
+    "note": "What do you think about **asking for help** now?"
+   }
+  ]
+ },
+ "useful": [
+  "I'm the kind of person who…",
+  "I tried to do it on my own.",
+  "It looked perfect, and then…",
+  "He didn't ask me any questions.",
+  "He showed me how to…",
+  "I used to think that asking for help…",
+  "If I hadn't…, I'd never have…",
+  "So we helped each other, really."
+ ],
+ "think": [
+  "What were you trying to do? Why couldn't you do it by yourself?",
+  "Who helped you? Did you ask, or did they offer?",
+  "How did you feel before and after?",
+  "Is it easy for you to ask for help? Why or why not?"
+ ],
+ "cards": [
+  {
+   "label": "The problem",
+   "hint": "What was I trying to do?"
+  },
+  {
+   "label": "Who helped me",
+   "hint": "Who, how, one detail"
+  },
+  {
+   "label": "What I learned",
+   "hint": "About asking for help"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained why I couldn't do it on my own.",
+  "I used **by myself / on my own** or **each other**.",
+  "I said what I learned.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it harder to ask for help or to offer it?",
+  "What can you do on your own now that you couldn't do two years ago?",
+  "Do people in your building or street help each other?",
+  "When is it better not to help somebody?"
+ ]
+}

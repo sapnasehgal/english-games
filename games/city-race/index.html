@@ -385,10 +385,10 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script>
@@ -435,7 +435,7 @@ function syncButtons() {
 function drawQuestion(city) {
   if (!pools[city].length) {
     const list = bank.filter((q) => q.city === city);
-    pools[city] = rng ? Cove.Room.shuffle(list, rng) : Cove.shuffle(list);   // online: same order for everyone
+    pools[city] = rng ? Cove.Room.shuffle(list, rng) : Cove.freshOrder('city-race-' + level, list).reverse();   // online: same order for everyone; alone: new questions first (pop() takes the last one)
   }
   return pools[city].pop();
 }
@@ -489,6 +489,7 @@ function nextQuestion() {
 function choose(button) {
   if (answered) return;
   answered = true;
+  Cove.markSeen('city-race-' + level, current);   // seen = answered (a race also waits behind the welcome box)
   Cove.sound.unlock();
   const p = players[active];
   const right = button.dataset.value === current.answer;

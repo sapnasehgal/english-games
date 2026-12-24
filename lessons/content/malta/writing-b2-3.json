@@ -1,0 +1,98 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "We Couldn't Do It Alone",
+ "task": "Write a **story** that ends with this sentence: **None of us could have done it alone.** It can be a true story or an invented one: a broken-down car, a school play, a lost dog, a cake for ninety people… Show **the problem**, **what went wrong at first**, and **how people helped each other**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "The Piano and the Stairs",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "The lift had been broken since Tuesday, and on Saturday morning, there was a piano in front of our building. Mrs Vella from the fifth floor was standing next to it in her best coat. \"It was my sister's,\" she said. \"I can't play it myself. I just want to have it near me.\"",
+    "note": "Start in the **middle of the problem**. Who needs help, and why?"
+   },
+   {
+    "label": "On our own",
+    "text": "My brother and I decided to carry it up by ourselves. We got as far as the third step. Then the piano began to move by itself, in the wrong direction. We looked at each other, jumped, and listened to it roll back to the door with a long, sad chord.",
+    "note": "What did you try first? Why did it **go wrong**?"
+   },
+   {
+    "label": "Together",
+    "text": "\"Need a hand?\" said the man from the second floor, who had never spoken to anybody. Then came a postwoman, and two students who weren't talking to each other because of a bicycle. We turned the piano on its side, counted to three, and started again. On the fourth floor, everybody had to stop, because the postwoman couldn't stop laughing.",
+    "note": "**Who** came to help? Add a detail that makes the reader smile."
+   },
+   {
+    "label": "The end",
+    "text": "It took fifty minutes. Mrs Vella made tea for six people in four cups, so we had to share. Then the man who never spoke sat down and played, beautifully, with his eyes closed. The lift works again now, but I still take the stairs. None of us could have done it alone.",
+    "note": "Finish with the **sentence from the task**."
+   }
+  ]
+ },
+ "useful": [
+  "It had been broken since…",
+  "We decided to do it by ourselves.",
+  "Then, all by itself, it…",
+  "We looked at each other, and…",
+  "\"Need a hand?\" said…",
+  "…who had never spoken to anybody",
+  "In the end,…",
+  "None of us could have done it alone."
+ ],
+ "think": [
+  "When did somebody help you with something difficult?",
+  "What went wrong when you tried on your own?",
+  "Who came to help? Was there anybody that you didn't expect?",
+  "What was different afterwards?"
+ ],
+ "plan": [
+  {
+   "label": "The problem",
+   "hint": "Who, where, what?",
+   "starters": [
+    "It was…, and…",
+    "\"…,\" she said."
+   ]
+  },
+  {
+   "label": "On our own",
+   "hint": "The first try",
+   "starters": [
+    "We decided to… by ourselves.",
+    "Then it began to…",
+    "We looked at each other…"
+   ]
+  },
+  {
+   "label": "Together",
+   "hint": "Who helped, and how?",
+   "starters": [
+    "\"Need a hand?\" said…",
+    "Then came…",
+    "We counted to three, and…"
+   ]
+  },
+  {
+   "label": "The end",
+   "hint": "What changed + the last sentence",
+   "starters": [
+    "It took…",
+    "Now I…",
+    "None of us could have done it alone."
+   ]
+  }
+ ],
+ "checklist": [
+  "My story ends with the sentence from the task.",
+  "I used **by myself / on our own** and **each other**.",
+  "Somebody speaks in my story.",
+  "There's at least one detail that makes the reader smile.",
+  "The people at the end aren't quite the same as at the beginning."
+ ],
+ "improve": "Find a sentence with *alone* or *without help* and try another way to say it (for example: *I did it alone.* → *I did it **all by myself**.*)."
+}

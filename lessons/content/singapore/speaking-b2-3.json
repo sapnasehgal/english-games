@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Rule I'd Bring In",
+ "task": "If you could **bring in one new rule** for everybody, what would it be? It can be serious or silly. Say **what problem it would solve**, **how it would work**, and **what people would say about it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Reuben",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Five Minutes Away",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "There's a sentence that has ruined more afternoons than the rain. It's \"I'm five minutes away\". My best friend says it when he's still in the shower. I can hear the water! Last winter, I waited outside a cinema for forty minutes, and by the time he arrived, he'd missed the start of the film. So had I.",
+    "note": "Describe a **problem** that everybody knows."
+   },
+   {
+    "label": "My rule",
+    "text": "So I would ban people from saying how far away they are. Instead, they'd have to send a photo of exactly what they can see. A bus stop? Fine. A bathroom? Now we know. It wouldn't stop anybody from being late, but it would prevent them from lying about it. And if you broke the rule, you'd have to buy the popcorn.",
+    "note": "Explain **how your rule would work**, with examples."
+   },
+   {
+    "label": "What people would say",
+    "text": "Some people would say that I should just find more punctual friends. I've thought about it. But he's funny, he's kind, and he always remembers my birthday. He just remembers it a day late. Thank you.",
+    "note": "Answer the **critics**, and finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "There's a sentence that…",
+  "So I would ban people from…",
+  "Instead, they'd have to…",
+  "It wouldn't stop anybody from…, but…",
+  "It would prevent them from…",
+  "If you broke the rule, you'd have to…",
+  "Some people would say that…",
+  "But I think that…"
+ ],
+ "think": [
+  "What do people do that really annoys you?",
+  "What would your rule stop them from doing?",
+  "What would happen if somebody broke it?",
+  "Who would be against your rule? What would you answer?"
+ ],
+ "cards": [
+  {
+   "label": "The problem",
+   "hint": "What annoys everybody?"
+  },
+  {
+   "label": "My rule",
+   "hint": "How it works + the punishment"
+  },
+  {
+   "label": "What people would say",
+   "hint": "Critics + my answer"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained the problem with a real example.",
+  "I said how my rule would work.",
+  "I used **stop, prevent** or **ban** with **from + -ing**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which rule at your school makes no sense?",
+  "Is it fair to stop everyone from doing something because a few people behave badly?",
+  "Which small things annoy people in your town? What should be done about them?",
+  "When are strict rules a good idea?"
+ ]
+}

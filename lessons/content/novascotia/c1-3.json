@@ -1,0 +1,150 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 3,
+ "title": "Joy in a Tiny House",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Colin, a British art critic on a radio show",
+  "script": "I'd like to begin with a sandwich, if I may. In the nineteen seventies, there was a restaurant in London. Not that one. London, Ontario. A painter used to come in for lunch, and he always ordered the same thing, a grilled cheese sandwich, as though the rest of the menu were a personal insult. Now, he didn't always pay with money. Sometimes he paid with pictures. And one day, he turned up with a whole pile by somebody else, a woman in Nova Scotia whom he'd been helping with paint and boards. He set them out on the chairs. The owner's wife, who was also the cook, thought that somebody was playing a joke on her. They looked as if a child had painted them. But she was expecting a baby, and there was a little black truck that would look nice in his room, so she took that one. Fifty years later, in 2022, that little black truck came up for sale. The experts had said thirty-five thousand dollars, at the very most. It went for three hundred and fifty thousand. And the artist? She'd sold her pictures at the side of a road for as little as two dollars. People often ask me whether that's a funny story or a sad one, and I always answer, as if I knew, that it's both.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Colin suggest about the painter's lunch?",
+    "options": [
+     "He refused to try anything else.",
+     "He thought it was too expensive.",
+     "He was never quite satisfied with it."
+    ],
+    "explain": "He ordered the same thing \"as though the rest of the menu were a personal insult\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was the cook's first reaction to the pictures?",
+    "options": [
+     "She suspected that it was a joke.",
+     "She recognized the artist's style.",
+     "She wanted to buy all of them."
+    ],
+    "explain": "She \"thought that somebody was playing a joke on her\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The truck sold for ten times the highest price that experts had predicted.",
+    "answer": "true",
+    "explain": "They had said \"thirty-five thousand dollars, at the very most\", and it \"went for three hundred and fifty thousand\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"as if I knew\" tell us?",
+    "options": [
+     "Colin isn't certain that he's right.",
+     "Colin was a friend of the artist.",
+     "Colin is tired of the question."
+    ],
+    "explain": "\"As if I knew\" means that he doesn't really know. He only answers with confidence."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The House That Was a Painting",
+  "paragraphs": [
+   "There was no electricity in the house where Maud Lewis lived, and no running water. It measured about four metres by four, it had one room and a ladder's worth of attic, and it stood beside a highway in Marshalltown, Nova Scotia. From there, for more than thirty years, a woman whose hands hurt every day sold pictures of a world in which it always seems to be the first morning of spring.",
+   "Born in 1901, she was small, shy and often in pain from the arthritis that would slowly close her fingers. As a girl, she painted Christmas cards with her mother and sold them door to door. In 1937, with both her parents dead, she came across an advertisement by a fish seller, Everett Lewis, who was looking for a woman to \"live-in or keep house\". She walked about ten kilometres to his door. The meeting did not go well, and she walked home again. A few days later, she was back, as though nothing had gone wrong, with a condition of her own: she would come not as a housekeeper but as a wife.",
+   "As a housekeeper, in fact, she would have been a disaster. Her hands could not manage the work, so Everett did it, and Maud painted. She painted cards, then boards, and then, as if the boards had run out, she painted the house itself: the walls, the window, the stairs, the stove, the bread box, even the dustpan. Tulips climbed the glass. Swans floated across the wall. When the colours faded, she painted them all over again. Nobody was paying her for that.",
+   "The pictures that did earn money cost two dollars at first, and five by the middle of the 1960s. That was when a newspaper, and then a television crew, discovered her, and letters began to arrive from all over the country. Friends begged her to raise her prices. She refused. Nor did she change her subjects: cats, oxen, boats, sleighs, the same yellow birds in the same blossom. \"I put the same things in, I never change,\" she told the television audience, as if it were nothing to be proud of, and nothing to be ashamed of either.",
+   "It is tempting to tell this story as though the paintings proved that she was happy. Her biographers are more careful. She was poor, and in pain, for most of her life. Very few of her pictures have any shadows in them, and that, after all, is not how the world looks. It is how it looks to somebody who has decided where to look.",
+   "Maud Lewis died in 1970. In 1984, the province took over the little house, which was falling apart, and today it stands, restored, inside the Art Gallery of Nova Scotia in Halifax. Visitors tend to lower their voices when they reach it, as if somebody were asleep inside."
+  ],
+  "glossary": [
+   {
+    "word": "arthritis",
+    "meaning": "an illness that makes the joints of the body painful and stiff",
+    "es": "artritis",
+    "ca": "artritis"
+   },
+   {
+    "word": "housekeeper",
+    "meaning": "a person who is paid to clean and cook in somebody's house",
+    "es": "ama de llaves, empleada del hogar",
+    "ca": "majordoma, empleada de la llar"
+   },
+   {
+    "word": "dustpan",
+    "meaning": "a flat container that you sweep dust into",
+    "es": "recogedor",
+    "ca": "recollidor"
+   },
+   {
+    "word": "faded",
+    "meaning": "became less bright",
+    "es": "se desvanecían, perdían color",
+    "ca": "s'esvaïen, perdien color"
+   },
+   {
+    "word": "sleighs",
+    "meaning": "vehicles pulled over the snow by horses",
+    "es": "trineos",
+    "ca": "trineus"
+   },
+   {
+    "word": "blossom",
+    "meaning": "the flowers on a tree in spring",
+    "es": "flor (de los árboles)",
+    "ca": "flor (dels arbres)"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the first paragraph contrast?",
+    "options": [
+     "a hard life and cheerful pictures",
+     "the city and the countryside",
+     "the artist's youth and old age"
+    ],
+    "explain": "Her \"hands hurt every day\", but in her pictures \"it always seems to be the first morning of spring\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Everett was delighted with Maud the first time they met.",
+    "answer": "false",
+    "explain": "\"The meeting did not go well, and she walked home again.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Maud not do the housework?",
+    "options": [
+     "Her hands made it impossible.",
+     "She was too busy with visitors.",
+     "Everett preferred to cook alone."
+    ],
+    "explain": "\"Her hands could not manage the work, so Everett did it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Everett helped her to paint some of the larger pictures.",
+    "answer": "ng",
+    "explain": "The text says only that he did the housework."
+   },
+   {
+    "type": "tfng",
+    "q": "Fame made Maud ask for more money for her pictures.",
+    "answer": "false",
+    "explain": "\"Friends begged her to raise her prices. She refused.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest about the missing shadows?",
+    "options": [
+     "They were a choice about what to see.",
+     "They show that she had never studied art.",
+     "They prove that she was always happy."
+    ],
+    "explain": "\"It is how it looks to somebody who has decided where to look.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "My Pumpkin Boat",
+ "task": "You are in a race with a **giant pumpkin boat**! Write a short, funny **story**. **What does your boat look like? What happens on the lake? How does the race finish?** Use words like *slowly, badly, well* to say how people did things.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Fastest Cow on the Lake",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Last October, I raced in a pumpkin boat. I painted it black and white, like a cow, and I called it *Moo*.",
+    "note": "Say **when** it was, and describe your **boat**."
+   },
+   {
+    "label": "The race",
+    "text": "The race started badly. My boat turned round and round, and I paddled hard in the wrong direction. A duck swam past me easily! Then my sister jumped into the water. She can swim very well, so she pushed me slowly to the other side.",
+    "note": "Tell the **funny part**. Say **how** people did things: *badly, easily, slowly*."
+   },
+   {
+    "label": "End",
+    "text": "In the end, we came last. The duck came first. Everybody laughed loudly, and we ate pumpkin soup happily for a week.",
+    "note": "Say **how it finished**. One more joke is a good ending."
+   }
+  ]
+ },
+ "useful": [
+  "Last…, I raced in…",
+  "I painted it…",
+  "The race started well / badly.",
+  "…turned round and round",
+  "…paddled quickly / slowly",
+  "Suddenly,",
+  "In the end,",
+  "Everybody laughed loudly."
+ ],
+ "think": [
+  "What colour is your boat? Does it look like an animal, a car, a face?",
+  "Is it a good boat or a terrible boat?",
+  "What goes wrong on the lake? Who helps you?",
+  "How does the race finish?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "When? What does your boat look like?",
+   "starters": [
+    "Last…, I raced in…",
+    "I painted it…",
+    "I called it…"
+   ]
+  },
+  {
+   "label": "The race",
+   "hint": "What happens on the lake?",
+   "starters": [
+    "The race started…",
+    "My boat turned…",
+    "Then…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "How it finished",
+   "starters": [
+    "In the end,…",
+    "We came first / last.",
+    "Everybody…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I described my boat.",
+  "Something funny happens on the lake.",
+  "I used at least three adverbs (for example: *badly, slowly, well*).",
+  "My verbs are in the past (for example: *swam, jumped, came*).",
+  "My story has an ending."
+ ],
+ "improve": "Find a sentence that doesn't say **how**, and add an adverb (for example: *I paddled.* → *I paddled **slowly***)."
+}

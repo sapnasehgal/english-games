@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "Genius, or Just Badly Behaved?",
+ "task": "Do we forgive talented people too much? Think of **artists, athletes, chefs, inventors or somebody in your own family**. Give **an example**, explain **what you think is going on**, and finish with **your verdict**. Be fair to real people: stick to what is known. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Gideon",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Genius Discount",
+  "parts": [
+   {
+    "label": "My example",
+    "text": "My uncle is the best cook in our family, and he's unbearable. Apron on, spoon in hand, he shouts at the oven, at the onions, and at anyone who happens to be holding a plate. And what do we say? \"Oh, well, he's an artist.\" My aunt cooks every other day of the year. She once dropped a pan and said a single word that I can't repeat here, and we're still talking about it.",
+    "note": "Start with a **scene** that everybody can see."
+   },
+   {
+    "label": "What's going on",
+    "text": "So here's my question: is he a genius, or just badly behaved? I think we've got the whole thing the wrong way round. We meet a few brilliant people who are horrible, and we decide that they're brilliant because they're horrible. But nobody ever counts the others: the brilliant and polite, who are dull to talk about, and the horrible and useless, who are everywhere. Caravaggio was a genius, and he threw artichokes. I've got a neighbour who throws things, too. I'm still waiting for the paintings.",
+    "note": "Explain **why** we forgive talent. Where is the **mistake**?"
+   },
+   {
+    "label": "My verdict",
+    "text": "So, if possible, I'd like to abolish the genius discount. Enjoy the painting, by all means. Enjoy my uncle's lasagne. I certainly do. But judge the talent at the table and the behaviour in the kitchen, and send each of them its own bill. A great gift is a reason to expect more of somebody, not less. Last Sunday, I tried it out. \"This is wonderful,\" I told him, \"and you owe Grandma an apology.\" Long silence. Fork in mid-air. And then he went and apologised. The lasagne tasted exactly the same. Thank you.",
+    "note": "Give your **verdict** in one line, and prove that it works."
+   }
+  ]
+ },
+ "useful": [
+  "…, and he's unbearable.",
+  "And what do we say?",
+  "So here's my question:…",
+  "We've got the whole thing the wrong way round.",
+  "Nobody ever counts the others:…",
+  "Enjoy…, by all means. But…",
+  "…is a reason to expect more of somebody, not less.",
+  "Last…, I tried it out."
+ ],
+ "think": [
+  "Who gets away with bad behaviour because they're talented?",
+  "What do people say to excuse them? Do you believe it?",
+  "Is there a talented person who is also kind? Do we talk about them less?",
+  "What exactly would you change?"
+ ],
+ "cards": [
+  {
+   "label": "My example",
+   "hint": "A scene, 3 details"
+  },
+  {
+   "label": "What's going on",
+   "hint": "Why do we forgive talent?"
+  },
+  {
+   "label": "My verdict",
+   "hint": "One line + proof"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I started with a concrete scene.",
+  "I explained why people make excuses for talent.",
+  "I was fair to real people.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Can you enjoy a song if you don't like the singer?",
+  "Would you go to a brilliant doctor who was rude to everyone?",
+  "Should museums tell visitors about an artist's bad behaviour? How?",
+  "If you had to steal one painting in the world (and give it back on Monday), which one would you choose?"
+ ]
+}

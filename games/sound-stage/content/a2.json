@@ -1,224 +1,614 @@
 {
- "songs": [
-  {
-   "title": "My Best Friend",
-   "topic": "Friendship",
-   "grammar": "Present simple (he / she + -s)",
-   "lines": [
-    "My best friend lives across the street,",
-    "She always ___ me with a smile so sweet.",
-    "We walk to school when the sky is grey,",
-    "And she ___ me laugh every day.",
-    "When I feel sad, she knows what to say,",
-    "She ___ my hand and the clouds go away.",
-    "Some friends come and some friends go,",
-    "But she's my best friend, and I ___ it's so."
-   ],
-   "gaps": [
+  "songs": [
     {
-     "options": [
-      "greets",
-      "greet",
-      "greeting"
-     ],
-     "why": "\"She\" needs -s in the present simple: she greets."
+      "title": "My Best Friend",
+      "topic": "Friendship",
+      "grammar": "Present simple (he / she + -s)",
+      "lines": [
+        "My best friend lives across the street,",
+        "She always ___ me with a smile so sweet.",
+        "We walk to school when the sky is grey,",
+        "And she ___ me laugh every day.",
+        "When I feel sad, she knows what to say,",
+        "She ___ my hand and the clouds go away.",
+        "Some friends come and some friends go,",
+        "But she's my best friend, and I ___ it's so."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "greets",
+            "greet",
+            "greeting"
+          ],
+          "why": "\"She\" needs -s in the present simple: she greets."
+        },
+        {
+          "options": [
+            "makes",
+            "make",
+            "making"
+          ],
+          "why": "\"Every day\" = a habit, so present simple with -s: she makes."
+        },
+        {
+          "options": [
+            "holds",
+            "hold",
+            "holding"
+          ],
+          "why": "She + present simple: she holds."
+        },
+        {
+          "options": [
+            "know",
+            "knows",
+            "no"
+          ],
+          "why": "\"I\" has no -s: I know. (\"No\" sounds the same but means something different!)"
+        }
+      ]
     },
     {
-     "options": [
-      "makes",
-      "make",
-      "making"
-     ],
-     "why": "\"Every day\" = a habit, so present simple with -s: she makes."
+      "title": "Summer by the Sea",
+      "topic": "Summer",
+      "grammar": "Present continuous (am / is / are + -ing)",
+      "lines": [
+        "The sun is high, the sky is blue,",
+        "The waves ___ waving hello to you.",
+        "My little brother is playing in the sand,",
+        "He's building a castle with a bucket in his ___.",
+        "Mum is reading under a tree,",
+        "And Dad is swimming far out at ___.",
+        "Everyone's smiling, the day is long,",
+        "And I'm ___ my favourite summer song."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "are",
+            "is",
+            "be"
+          ],
+          "why": "\"The waves\" is plural, so: the waves are waving."
+        },
+        {
+          "options": [
+            "hand",
+            "foot",
+            "hat"
+          ],
+          "why": "\"Hand\" rhymes with \"sand\", and you hold a bucket in your hand."
+        },
+        {
+          "options": [
+            "sea",
+            "beach",
+            "water"
+          ],
+          "why": "\"Sea\" rhymes with \"tree\": out at sea."
+        },
+        {
+          "options": [
+            "singing",
+            "sing",
+            "sang"
+          ],
+          "why": "I'm + -ing: I'm singing (it's happening now)."
+        }
+      ]
     },
     {
-     "options": [
-      "holds",
-      "hold",
-      "holding"
-     ],
-     "why": "She + present simple: she holds."
+      "title": "Yesterday at the Market",
+      "topic": "Shopping",
+      "grammar": "Past simple (regular and irregular)",
+      "lines": [
+        "Yesterday I ___ to the market in town,",
+        "The streets were busy, people walking up and ___.",
+        "I ___ some apples, red and bright,",
+        "And a little lamp to give me ___.",
+        "I met my teacher next to the bread,",
+        "\"How lovely to see you!\" she smiled and said.",
+        "We ___ some tea and talked for hours,",
+        "Then I walked home with a bunch of ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "went",
+            "go",
+            "goed"
+          ],
+          "why": "\"Go\" is irregular. Past simple: went."
+        },
+        {
+          "options": [
+            "down",
+            "in",
+            "around"
+          ],
+          "why": "\"Up and down\" is a fixed phrase, and \"down\" rhymes with \"town\"."
+        },
+        {
+          "options": [
+            "bought",
+            "buyed",
+            "buy"
+          ],
+          "why": "\"Buy\" is irregular. Past simple: bought."
+        },
+        {
+          "options": [
+            "light",
+            "night",
+            "white"
+          ],
+          "why": "A lamp gives you light, and \"light\" rhymes with \"bright\"."
+        },
+        {
+          "options": [
+            "drank",
+            "drinked",
+            "drink"
+          ],
+          "why": "\"Drink\" is irregular. Past simple: drank."
+        },
+        {
+          "options": [
+            "flowers",
+            "flower",
+            "trees"
+          ],
+          "why": "\"A bunch of\" needs a plural, and \"flowers\" rhymes with \"hours\"."
+        }
+      ]
     },
     {
-     "options": [
-      "know",
-      "knows",
-      "no"
-     ],
-     "why": "\"I\" has no -s: I know. (\"No\" sounds the same but means something different!)"
+      "title": "In My Dreams",
+      "topic": "Dreams",
+      "grammar": "Can / can't",
+      "lines": [
+        "At night I close my eyes and then,",
+        "I ___ fly above the mountains again.",
+        "I can't swim very well, it's true,",
+        "But in my dreams I ___ with dolphins too.",
+        "I ___ talk to birds up in the trees,",
+        "They sing to me on the summer ___.",
+        "When morning comes, I can't fly away,",
+        "But I ___ dream again another day!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "can",
+            "cans",
+            "can to"
+          ],
+          "why": "After \"I\": can + verb, with no -s and no \"to\"."
+        },
+        {
+          "options": [
+            "swim",
+            "swims",
+            "swimming"
+          ],
+          "why": "\"I\" + present simple: I swim."
+        },
+        {
+          "options": [
+            "can",
+            "cans",
+            "am"
+          ],
+          "why": "Can + verb: I can talk."
+        },
+        {
+          "options": [
+            "breeze",
+            "wind",
+            "rain"
+          ],
+          "why": "\"Breeze\" rhymes with \"trees\"."
+        },
+        {
+          "options": [
+            "can",
+            "can't",
+            "cans"
+          ],
+          "why": "\"But\" shows a contrast: I can't fly in the morning, but I can dream again."
+        }
+      ]
+    },
+    {
+      "title": "Nobody Like You",
+      "topic": "Friends",
+      "grammar": "Nobody, somebody, everybody",
+      "lines": [
+        "Everybody ___ a sunny day,",
+        "Everybody comes outside to ___.",
+        "But when it rains, they go away,",
+        "And nobody ___ to stay.",
+        "Then ___ knocks at my front door,",
+        "You're cold, you're wet, you laugh some ___!",
+        "I know a lot of people, it's true,",
+        "But there's ___ in the world like you!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "likes",
+            "like",
+            "liking"
+          ],
+          "why": "Everybody + verb with -s: everybody likes."
+        },
+        {
+          "options": [
+            "play",
+            "run",
+            "swim"
+          ],
+          "why": "\"Play\" rhymes with \"day\"."
+        },
+        {
+          "options": [
+            "wants",
+            "want",
+            "wanting"
+          ],
+          "why": "Nobody + verb with -s: nobody wants."
+        },
+        {
+          "options": [
+            "somebody",
+            "anybody",
+            "nobody"
+          ],
+          "why": "One person, but we don't know who: somebody."
+        },
+        {
+          "options": [
+            "more",
+            "much",
+            "again"
+          ],
+          "why": "\"Some more\" = a little longer. \"More\" rhymes with \"door\"."
+        },
+        {
+          "options": [
+            "nobody",
+            "somebody",
+            "anybody"
+          ],
+          "why": "Nobody like you = you're the only one!"
+        }
+      ]
+    },
+    {
+      "title": "My Street",
+      "topic": "Places",
+      "grammar": "There is, there are, some, any",
+      "lines": [
+        "There ___ a shop with a small green door,",
+        "There ___ three cats on the kitchen ___.",
+        "There isn't ___ snow, and there isn't a hill,",
+        "But there's an old tree that is never still.",
+        "There are some children on the stairs,",
+        "With two guitars and seven ___.",
+        "Is there a better place? Oh, no!",
+        "This is my street, and I won't ___!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "is",
+            "are",
+            "have"
+          ],
+          "why": "There is + one thing: there is a shop."
+        },
+        {
+          "options": [
+            "are",
+            "is",
+            "have"
+          ],
+          "why": "There are + plural: there are three cats."
+        },
+        {
+          "options": [
+            "floor",
+            "table",
+            "chair"
+          ],
+          "why": "\"Floor\" rhymes with \"door\"."
+        },
+        {
+          "options": [
+            "any",
+            "some",
+            "a"
+          ],
+          "why": "Not… any: there isn't any snow."
+        },
+        {
+          "options": [
+            "chairs",
+            "tables",
+            "hats"
+          ],
+          "why": "\"Chairs\" rhymes with \"stairs\"."
+        },
+        {
+          "options": [
+            "go",
+            "leave",
+            "move"
+          ],
+          "why": "\"Go\" rhymes with \"no\"."
+        }
+      ]
+    },
+    {
+      "title": "Better and Better",
+      "topic": "Me and my family",
+      "grammar": "Comparatives and superlatives",
+      "lines": [
+        "I'm ___ than my little brother,",
+        "He's louder than my dad and mother.",
+        "My cat is ___ than me,",
+        "She sleeps all day in the apple ___.",
+        "My bike is old, but it's ___ than new,",
+        "It knows every street, and it's bright, bright ___.",
+        "My room is small, and my dreams are tall,",
+        "And singing with you is the ___ of all!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "taller",
+            "more tall",
+            "tall"
+          ],
+          "why": "Short word + -er: tall → taller."
+        },
+        {
+          "options": [
+            "lazier",
+            "more lazy",
+            "lazyer"
+          ],
+          "why": "y → ier: lazy → lazier."
+        },
+        {
+          "options": [
+            "tree",
+            "house",
+            "garden"
+          ],
+          "why": "\"Tree\" rhymes with \"me\"."
+        },
+        {
+          "options": [
+            "better",
+            "gooder",
+            "more good"
+          ],
+          "why": "good → better"
+        },
+        {
+          "options": [
+            "blue",
+            "red",
+            "green"
+          ],
+          "why": "\"Blue\" rhymes with \"new\"."
+        },
+        {
+          "options": [
+            "best",
+            "better",
+            "goodest"
+          ],
+          "why": "good → better → the best"
+        }
+      ]
+    },
+    {
+      "title": "Going to Fly",
+      "topic": "Dreams",
+      "grammar": "Going to for plans",
+      "lines": [
+        "I'm ___ to travel, I'm going to fly,",
+        "I'm going to ___ the clouds in the sky.",
+        "My sister ___ going to sail to Spain,",
+        "And I'm going to meet her in the ___!",
+        "We ___ going to be sad or slow,",
+        "We're going to dance in the falling ___.",
+        "The world is big, and so are we,",
+        "Just wait a little, and you will see!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "going",
+            "go",
+            "goes"
+          ],
+          "why": "A plan: I'm going to travel."
+        },
+        {
+          "options": [
+            "touch",
+            "touching",
+            "touched"
+          ],
+          "why": "Going to + base verb: going to touch."
+        },
+        {
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "why": "My sister is going to sail."
+        },
+        {
+          "options": [
+            "rain",
+            "sun",
+            "snow"
+          ],
+          "why": "\"Rain\" rhymes with \"Spain\"."
+        },
+        {
+          "options": [
+            "aren't",
+            "don't",
+            "isn't"
+          ],
+          "why": "We aren't going to + base verb."
+        },
+        {
+          "options": [
+            "snow",
+            "rain",
+            "leaves"
+          ],
+          "why": "\"Snow\" rhymes with \"slow\"."
+        }
+      ]
+    },
+    {
+      "title": "How Much Is the Moon?",
+      "topic": "Shopping",
+      "grammar": "How much, how many, some, any",
+      "lines": [
+        "How ___ stars are in the sky?",
+        "How ___ is the moon? I'd like to buy!",
+        "Have you got ___ time for me today?",
+        "There's ___ cake on the table, so please, please ___!",
+        "I haven't got money, I haven't got fame,",
+        "But I've got a song, and it's got your ___.",
+        "How much is a smile? I really don't know,",
+        "But I'll give you a hundred before you go!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "many",
+            "much",
+            "long"
+          ],
+          "why": "How many + things that you can count: stars."
+        },
+        {
+          "options": [
+            "much",
+            "many",
+            "old"
+          ],
+          "why": "How much is…? asks about the price."
+        },
+        {
+          "options": [
+            "any",
+            "an",
+            "many"
+          ],
+          "why": "Questions + uncountable: any time."
+        },
+        {
+          "options": [
+            "some",
+            "any",
+            "many"
+          ],
+          "why": "Positive + uncountable: some cake."
+        },
+        {
+          "options": [
+            "stay",
+            "eat",
+            "sit"
+          ],
+          "why": "\"Stay\" rhymes with \"today\"."
+        },
+        {
+          "options": [
+            "name",
+            "face",
+            "voice"
+          ],
+          "why": "\"Name\" rhymes with \"fame\"."
+        }
+      ]
+    },
+    {
+      "title": "Kitchen Disco",
+      "topic": "Free time",
+      "grammar": "Like, love and hate + -ing",
+      "lines": [
+        "I love ___ in the kitchen at night,",
+        "I ___ like sleeping, so turn on the light!",
+        "My dad hates dancing, but look at his ___,",
+        "They always start moving when they hear the ___!",
+        "My grandma ___ singing, she sings like a bird,",
+        "She sings very loudly, and forgets every ___!",
+        "So come to my kitchen, there's cake on the chair,",
+        "We're all in pyjamas, and nobody will care!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "dancing",
+            "dance",
+            "danced"
+          ],
+          "why": "Love + -ing: I love dancing."
+        },
+        {
+          "options": [
+            "don't",
+            "doesn't",
+            "am not"
+          ],
+          "why": "Present simple negative: I don't like."
+        },
+        {
+          "options": [
+            "feet",
+            "hands",
+            "nose"
+          ],
+          "why": "\"Feet\" rhymes with \"beat\"."
+        },
+        {
+          "options": [
+            "beat",
+            "song",
+            "radio"
+          ],
+          "why": "\"Beat\" rhymes with \"feet\"."
+        },
+        {
+          "options": [
+            "likes",
+            "like",
+            "liking"
+          ],
+          "why": "She + verb with -s: my grandma likes."
+        },
+        {
+          "options": [
+            "word",
+            "song",
+            "line"
+          ],
+          "why": "\"Word\" rhymes with \"bird\"."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Summer by the Sea",
-   "topic": "Summer",
-   "grammar": "Present continuous (am / is / are + -ing)",
-   "lines": [
-    "The sun is high, the sky is blue,",
-    "The waves ___ waving hello to you.",
-    "My little brother is playing in the sand,",
-    "He's building a castle with a bucket in his ___.",
-    "Mum is reading under a tree,",
-    "And Dad is swimming far out at ___.",
-    "Everyone's smiling, the day is long,",
-    "And I'm ___ my favourite summer song."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "are",
-      "is",
-      "be"
-     ],
-     "why": "\"The waves\" is plural, so: the waves are waving."
-    },
-    {
-     "options": [
-      "hand",
-      "foot",
-      "hat"
-     ],
-     "why": "\"Hand\" rhymes with \"sand\", and you hold a bucket in your hand."
-    },
-    {
-     "options": [
-      "sea",
-      "beach",
-      "water"
-     ],
-     "why": "\"Sea\" rhymes with \"tree\": out at sea."
-    },
-    {
-     "options": [
-      "singing",
-      "sing",
-      "sang"
-     ],
-     "why": "I'm + -ing: I'm singing (it's happening now)."
-    }
-   ]
-  },
-  {
-   "title": "Yesterday at the Market",
-   "topic": "Shopping",
-   "grammar": "Past simple (regular and irregular)",
-   "lines": [
-    "Yesterday I ___ to the market in town,",
-    "The streets were busy, people walking up and ___.",
-    "I ___ some apples, red and bright,",
-    "And a little lamp to give me ___.",
-    "I met my teacher next to the bread,",
-    "\"How lovely to see you!\" she smiled and said.",
-    "We ___ some tea and talked for hours,",
-    "Then I walked home with a bunch of ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "went",
-      "go",
-      "goed"
-     ],
-     "why": "\"Go\" is irregular. Past simple: went."
-    },
-    {
-     "options": [
-      "down",
-      "in",
-      "around"
-     ],
-     "why": "\"Up and down\" is a fixed phrase, and \"down\" rhymes with \"town\"."
-    },
-    {
-     "options": [
-      "bought",
-      "buyed",
-      "buy"
-     ],
-     "why": "\"Buy\" is irregular. Past simple: bought."
-    },
-    {
-     "options": [
-      "light",
-      "night",
-      "white"
-     ],
-     "why": "A lamp gives you light, and \"light\" rhymes with \"bright\"."
-    },
-    {
-     "options": [
-      "drank",
-      "drinked",
-      "drink"
-     ],
-     "why": "\"Drink\" is irregular. Past simple: drank."
-    },
-    {
-     "options": [
-      "flowers",
-      "flower",
-      "trees"
-     ],
-     "why": "\"A bunch of\" needs a plural, and \"flowers\" rhymes with \"hours\"."
-    }
-   ]
-  },
-  {
-   "title": "In My Dreams",
-   "topic": "Dreams",
-   "grammar": "Can / can't",
-   "lines": [
-    "At night I close my eyes and then,",
-    "I ___ fly above the mountains again.",
-    "I can't swim very well, it's true,",
-    "But in my dreams I ___ with dolphins too.",
-    "I ___ talk to birds up in the trees,",
-    "They sing to me on the summer ___.",
-    "When morning comes, I can't fly away,",
-    "But I ___ dream again another day!"
-   ],
-   "gaps": [
-    {
-     "options": [
-      "can",
-      "cans",
-      "can to"
-     ],
-     "why": "After \"I\": can + verb, with no -s and no \"to\"."
-    },
-    {
-     "options": [
-      "swim",
-      "swims",
-      "swimming"
-     ],
-     "why": "\"I\" + present simple: I swim."
-    },
-    {
-     "options": [
-      "can",
-      "cans",
-      "am"
-     ],
-     "why": "Can + verb: I can talk."
-    },
-    {
-     "options": [
-      "breeze",
-      "wind",
-      "rain"
-     ],
-     "why": "\"Breeze\" rhymes with \"trees\"."
-    },
-    {
-     "options": [
-      "can",
-      "can't",
-      "cans"
-     ],
-     "why": "\"But\" shows a contrast: I can't fly in the morning, but I can dream again."
-    }
-   ]
-  }
- ]
+  ]
 }

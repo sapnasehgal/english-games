@@ -1,0 +1,98 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Spoof letter",
+ "title": "The Worst Apology in the World",
+ "task": "Somebody (a hotel, a school, a neighbour, a cat) has done something **clearly wrong**, and now writes a letter that **apologizes for nothing at all**. Write that letter. Use **at least four techniques** from the lesson: a passive with no person, *if*, nouns instead of verbs, *but*, weakening words. Then, in the **P.S.**, let the **truth** come out. Base it on a type of letter or message that **you have really received**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Regarding the Water",
+  "parts": [
+   {
+    "label": "A smooth opening",
+    "text": "Dear Valued Guest,\nIt has come to our attention that a certain amount of water may have been experienced in your cabin on the night of August 4. At Lazy Loon Cabins, we take the dryness of our guests extremely seriously, and we were saddened to learn that some of them had noticed.",
+    "note": "Open in **perfect formal style**. The problem should sound very small."
+   },
+   {
+    "label": "What happened",
+    "text": "We would like to be completely transparent. At some point during the evening, a tap was left open. A towel was placed in the sink. It is also true that the key to the water supply had been temporarily relocated to another province. Mistakes were made, and they have since been spoken to.",
+    "note": "\"Explain\" with **passives and nouns**. Nobody did anything."
+   },
+   {
+    "label": "Moving the blame",
+    "text": "We are sorry if you feel that your suitcase should not have been floating. Many guests ask for a cabin with a view of the lake, and only a few are fortunate enough to receive the lake itself. Should you have suffered any slight inconvenience, such as the loss of your shoes, your phone or your faith in other people, please accept our regret that you see it in this way. We note, however, that the cabin was described in our brochure as \"refreshing\".",
+    "note": "Use *if*, *should you…* and *however* to make it the **reader's problem**."
+   },
+   {
+    "label": "Closing and P.S.",
+    "text": "As a gesture of goodwill, we are delighted to offer you ten percent off your next stay, subject to availability, weather and the beaver. We are confident that lessons will be learned, and we hope that you will be among those who learn them.\nYours truly,\nThe Management\nP.S. This is Dale. I was the one fixing your tap. I stopped for a sandwich, and I forgot to come back. It was my fault. I've bought you new shoes, and they're in this box. I hope they fit.",
+    "note": "End with an **absurd offer**, and then let one honest person speak."
+   }
+  ]
+ },
+ "useful": [
+  "It has come to our attention that…",
+  "We were saddened to learn that…",
+  "Mistakes were made.",
+  "We are sorry if you feel that…",
+  "Should you have suffered any…",
+  "We note, however, that…",
+  "As a gesture of goodwill,…",
+  "Lessons will be learned.",
+  "P.S. It was my fault."
+ ],
+ "think": [
+  "What clearly went wrong? Who should apologize?",
+  "Which formal phrases have you seen in real letters or messages?",
+  "How can the writer make it sound like the reader's problem?",
+  "Who tells the truth in the P.S., and what do they offer?"
+ ],
+ "plan": [
+  {
+   "label": "A smooth opening",
+   "hint": "The problem sounds tiny",
+   "starters": [
+    "It has come to our attention that…",
+    "We were saddened to learn that…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "Passives and nouns, no people",
+   "starters": [
+    "At some point,… was left…",
+    "It is also true that…",
+    "Mistakes were made,…"
+   ]
+  },
+  {
+   "label": "Moving the blame",
+   "hint": "It's the reader's problem",
+   "starters": [
+    "We are sorry if you feel that…",
+    "Should you have suffered…",
+    "We note, however,…"
+   ]
+  },
+  {
+   "label": "Closing and P.S.",
+   "hint": "An absurd offer + the truth",
+   "starters": [
+    "As a gesture of goodwill,…",
+    "P.S. This is… I was the one who…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The formal style never breaks until the P.S.",
+  "I used at least four techniques for avoiding blame.",
+  "The details are exact and absurd.",
+  "The P.S. is a real apology: *I* + what I did + an offer to repair it.",
+  "My letter is based on a type of message that really exists."
+ ],
+ "improve": "Find a sentence with a person who acts, and make the person disappear (for example: *Our driver lost your parcel.* → *The parcel is currently enjoying an extended journey.*)."
+}

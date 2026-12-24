@@ -1,0 +1,100 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Proposal",
+ "title": "A Wild Idea That Might Work",
+ "task": "Your town council has some money left for **one unusual idea**, and it is asking young people for **proposals**. The wilder, the better, as long as it might work. Write a **proposal** in which you describe **a problem you've noticed where you live**, **your idea**, and **the effects you expect**, including **one thing that could go wrong** and what you would do about it.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Story Bus: A Proposal",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "This proposal concerns the number 9 bus, which crosses our town every twenty minutes, half empty. It also concerns the residents of Garden Court, a home for older people at the end of the line, many of whom receive no more than one visit a month. These two problems have never been discussed at the same meeting. I would like to suggest that they are one problem, and that they could solve each other.",
+    "note": "Describe a **real problem** near you. Why has nobody solved it?"
+   },
+   {
+    "label": "The idea",
+    "text": "Every Wednesday afternoon, the number 9 would become the Story Bus. The two seats at the front would be reserved for \"tellers\": older residents who travel free of charge and, in return, tell a story to whoever sits down next to them. There would be no microphone and no programme. A small sign would simply say, \"Ask me about 1962.\"",
+    "note": "Explain the idea **clearly**. How would it work on an ordinary day?"
+   },
+   {
+    "label": "Expected effects",
+    "text": "The scheme would result in a fuller bus at almost no cost. It would give rise to conversations between people who would otherwise never meet, and it might lead to some of them meeting again. There is one risk. In a trial with my own grandfather, two passengers missed their stop owing to the fact that he had not finished. I therefore propose that the bus should go round in a circle on Wednesdays, so that nobody has to miss the ending.",
+    "note": "Say **what would change**, and be honest about **what could go wrong**."
+   },
+   {
+    "label": "Recommendation",
+    "text": "I recommend a trial of three months, beginning in the autumn, when the evenings are long and the bus is warm. If it fails, the council will have lost the price of a sign. If it succeeds, other towns will claim that it was their idea. That, in my view, is how you recognise a good one.",
+    "note": "Recommend a **first step** that nobody could be afraid of."
+   }
+  ]
+ },
+ "useful": [
+  "This proposal concerns…",
+  "I would like to suggest that…",
+  "…would become…",
+  "…free of charge and, in return,…",
+  "The scheme would result in…",
+  "It might lead to… (+ -ing)",
+  "owing to the fact that…",
+  "There is one risk:…",
+  "I therefore propose that…",
+  "I recommend a trial of…"
+ ],
+ "think": [
+  "What have you noticed near you that doesn't work, or that nobody uses?",
+  "What is the wildest solution you can think of? And which part of it could really work?",
+  "What would it change, and for whom?",
+  "What could go wrong? What would the first small step be?"
+ ],
+ "plan": [
+  {
+   "label": "The problem",
+   "hint": "What, where, who?",
+   "starters": [
+    "This proposal concerns…",
+    "At present,…",
+    "I would like to suggest that…"
+   ]
+  },
+  {
+   "label": "The idea",
+   "hint": "How it would work",
+   "starters": [
+    "Every…, the… would become…",
+    "In return,…"
+   ]
+  },
+  {
+   "label": "Expected effects",
+   "hint": "Good effects + one risk",
+   "starters": [
+    "The scheme would result in…",
+    "It might lead to…",
+    "There is one risk:…"
+   ]
+  },
+  {
+   "label": "Recommendation",
+   "hint": "A small first step",
+   "starters": [
+    "I recommend…",
+    "If it fails,…",
+    "If it succeeds,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My problem is real and concrete.",
+  "I explained how the idea would work on a normal day.",
+  "I used at least three expressions of **cause and effect**.",
+  "I was honest about one risk and offered a solution.",
+  "The style is formal, but the idea isn't boring."
+ ],
+ "improve": "Underline your cause-and-effect verbs. If you've used *cause* or *because* more than twice, replace one of them (for example: *This would cause more noise* → *This would **result in** more noise*)."
+}

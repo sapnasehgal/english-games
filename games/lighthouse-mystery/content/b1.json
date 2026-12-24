@@ -1,122 +1,612 @@
 {
- "title": "The Night the Light Went Out",
- "intro": "Last night, the lighthouse light went out for one hour. That's dangerous for ships! Maggie, the keeper, says somebody switched it off. Inspector Otto needs your help.",
- "suspects": [
-  {
-   "id": "owen",
-   "name": "Owen",
-   "role": "the café owner",
-   "icon": "☕"
-  },
-  {
-   "id": "chen",
-   "name": "Ms Chen",
-   "role": "a photographer",
-   "icon": "📷"
-  },
-  {
-   "id": "maggie",
-   "name": "Maggie",
-   "role": "the lighthouse keeper",
-   "icon": "🗝️"
-  }
- ],
- "clues": [
-  {
-   "spot": "desk",
-   "label": "The control desk",
-   "sentence": "When the light went out, the radio ___. (play)",
-   "options": [
-    "was playing",
-    "played",
-    "is playing"
-   ],
-   "found": "When the light went out, the radio was playing. Someone was in the control room."
-  },
-  {
-   "spot": "shelf",
-   "label": "The switch panel",
-   "sentence": "Someone ___ the main switch off. (turn)",
-   "options": [
-    "turned",
-    "turns",
-    "turning"
-   ],
-   "found": "Someone turned the main switch off. It didn't break by itself."
-  },
-  {
-   "spot": "stairs",
-   "label": "The stairs",
-   "sentence": "Otto has just ___ a camera lens cap on the stairs. (find)",
-   "options": [
-    "found",
-    "find",
-    "founded"
-   ],
-   "found": "Otto has just found a camera lens cap on the stairs."
-  },
-  {
-   "spot": "window",
-   "label": "The window",
-   "sentence": "While Otto ___ outside, he saw marks from a tripod in the grass. (look)",
-   "options": [
-    "was looking",
-    "looked",
-    "is looking"
-   ],
-   "found": "While Otto was looking outside, he saw marks from a tripod in the grass."
-  },
-  {
-   "spot": "door",
-   "label": "The logbook by the door",
-   "sentence": "At 8:45, Maggie ___ \"Light OK\" in the logbook. (write)",
-   "options": [
-    "wrote",
-    "has wrote",
-    "writed"
-   ],
-   "found": "At 8:45, Maggie wrote \"Light OK\" in the logbook. So the light went out after that."
-  }
- ],
- "interviews": [
-  {
-   "suspect": "owen",
-   "statements": [
-    "I was serving hot chocolate in my café all evening.",
-    "I have closed the café at ten.",
-    "Lots of customers were talking about the stars."
-   ],
-   "wrong": 1,
-   "fix": "I closed the café at ten."
-  },
-  {
-   "suspect": "chen",
-   "statements": [
-    "I was taking photos on the beach all evening.",
-    "I have never went inside the lighthouse.",
-    "The sky was very clear last night."
-   ],
-   "wrong": 1,
-   "fix": "I have never been inside the lighthouse."
-  },
-  {
-   "suspect": "maggie",
-   "statements": [
-    "I was sleeping when the light went out.",
-    "I've worked here for twenty years.",
-    "I wake up when the alarm rang."
-   ],
-   "wrong": 2,
-   "fix": "I woke up when the alarm rang."
-  }
- ],
- "timeline": [
-  "Maggie wrote \"Light OK\" in the logbook.",
-  "Ms Chen went into the control room.",
-  "She turned off the light to take photos of the stars.",
-  "The alarm rang and Maggie woke up."
- ],
- "culprit": "chen",
- "solution": "Ms Chen said she had never been inside the lighthouse, but Otto found her lens cap on the stairs and tripod marks outside. She switched off the light to take photos of the stars. Ships need that light, so she has promised never to do it again!",
- "hint": "Look again at the lens cap and the tripod marks. Who uses a camera?"
+  "title": "The Night the Light Went Out",
+  "intro": "Last night, the lighthouse light went out for one hour. That's dangerous for ships! Maggie, the keeper, says somebody switched it off. Inspector Otto needs your help.",
+  "suspects": [
+    {
+      "id": "owen",
+      "name": "Owen",
+      "role": "the café owner",
+      "icon": "☕"
+    },
+    {
+      "id": "chen",
+      "name": "Ms Chen",
+      "role": "a photographer",
+      "icon": "📷"
+    },
+    {
+      "id": "maggie",
+      "name": "Maggie",
+      "role": "the lighthouse keeper",
+      "icon": "🗝️"
+    }
+  ],
+  "clues": [
+    {
+      "spot": "desk",
+      "label": "The control desk",
+      "sentence": "When the light went out, the radio ___. (play)",
+      "options": [
+        "was playing",
+        "played",
+        "is playing"
+      ],
+      "found": "When the light went out, the radio was playing. Someone was in the control room."
+    },
+    {
+      "spot": "shelf",
+      "label": "The switch panel",
+      "sentence": "Someone ___ the main switch off. (turn)",
+      "options": [
+        "turned",
+        "turns",
+        "turning"
+      ],
+      "found": "Someone turned the main switch off. It didn't break by itself."
+    },
+    {
+      "spot": "stairs",
+      "label": "The stairs",
+      "sentence": "Otto has just ___ a camera lens cap on the stairs. (find)",
+      "options": [
+        "found",
+        "find",
+        "founded"
+      ],
+      "found": "Otto has just found a camera lens cap on the stairs."
+    },
+    {
+      "spot": "window",
+      "label": "The window",
+      "sentence": "While Otto ___ outside, he saw marks from a tripod in the grass. (look)",
+      "options": [
+        "was looking",
+        "looked",
+        "is looking"
+      ],
+      "found": "While Otto was looking outside, he saw marks from a tripod in the grass."
+    },
+    {
+      "spot": "door",
+      "label": "The logbook by the door",
+      "sentence": "At 8:45, Maggie ___ \"Light OK\" in the logbook. (write)",
+      "options": [
+        "wrote",
+        "has wrote",
+        "writed"
+      ],
+      "found": "At 8:45, Maggie wrote \"Light OK\" in the logbook. So the light went out after that."
+    }
+  ],
+  "interviews": [
+    {
+      "suspect": "owen",
+      "statements": [
+        "I was serving hot chocolate in my café all evening.",
+        "I have closed the café at ten.",
+        "Lots of customers were talking about the stars."
+      ],
+      "wrong": 1,
+      "fix": "I closed the café at ten."
+    },
+    {
+      "suspect": "chen",
+      "statements": [
+        "I was taking photos on the beach all evening.",
+        "I have never went inside the lighthouse.",
+        "The sky was very clear last night."
+      ],
+      "wrong": 1,
+      "fix": "I have never been inside the lighthouse."
+    },
+    {
+      "suspect": "maggie",
+      "statements": [
+        "I was sleeping when the light went out.",
+        "I've worked here for twenty years.",
+        "I wake up when the alarm rang."
+      ],
+      "wrong": 2,
+      "fix": "I woke up when the alarm rang."
+    }
+  ],
+  "timeline": [
+    "Maggie wrote \"Light OK\" in the logbook.",
+    "Ms Chen went into the control room.",
+    "She turned off the light to take photos of the stars.",
+    "The alarm rang and Maggie woke up."
+  ],
+  "culprit": "chen",
+  "solution": "Ms Chen said she had never been inside the lighthouse, but Otto found her lens cap on the stairs and tripod marks outside. She switched off the light to take photos of the stars. Ships need that light, so she has promised never to do it again!",
+  "hint": "Look again at the lens cap and the tripod marks. Who uses a camera?",
+  "more": [
+    {
+      "title": "The Boat That Came Back",
+      "intro": "Captain Reid's little boat disappeared on Friday night. On Saturday morning, it was back in its place, but it was full of seaweed. Somebody had borrowed it without asking. Who was it, and why?",
+      "suspects": [
+        {
+          "id": "grace",
+          "name": "Grace",
+          "role": "the owner of the ice cream shop",
+          "icon": "🍦"
+        },
+        {
+          "id": "leo",
+          "name": "Leo",
+          "role": "a young diver",
+          "icon": "🤿"
+        },
+        {
+          "id": "potts",
+          "name": "Mr Potts",
+          "role": "the man who feeds the seagulls",
+          "icon": "🐦"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "While Maggie ___ her teeth, she saw a light on the water. (brush)",
+          "options": [
+            "was brushing",
+            "has brushed",
+            "is brushing"
+          ],
+          "found": "While Maggie was brushing her teeth, she saw a light on the water. It was almost midnight."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Somebody ___ the sea map without asking. (borrow)",
+          "options": [
+            "has borrowed",
+            "has borrow",
+            "is borrowed"
+          ],
+          "found": "Somebody has borrowed the sea map without asking. There's a wet ring where the map was."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The first-aid box, ___ is usually full, is nearly empty.",
+          "options": [
+            "which",
+            "who",
+            "what"
+          ],
+          "found": "The first-aid box, which is usually full, is nearly empty. Somebody needed bandages."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "The wet marks on the stairs ___ by rubber flippers. (make)",
+          "options": [
+            "were made",
+            "made",
+            "was made"
+          ],
+          "found": "The wet marks on the stairs were made by rubber flippers."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "There's ___ behind the door: an old fishing net with a big hole in it.",
+          "options": [
+            "something",
+            "anything",
+            "nothing"
+          ],
+          "found": "There's something behind the door: an old fishing net with a big hole in it. Somebody has cut it!"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "grace",
+          "statements": [
+            "I was making banana ice cream on Friday night.",
+            "Nobody didn't come to my shop.",
+            "I've never sailed a boat in my life."
+          ],
+          "wrong": 1,
+          "fix": "Nobody came to my shop."
+        },
+        {
+          "suspect": "leo",
+          "statements": [
+            "I've been a diver since two years.",
+            "I was at home on Friday night.",
+            "I love all the animals that live in the sea."
+          ],
+          "wrong": 0,
+          "fix": "I've been a diver for two years."
+        },
+        {
+          "suspect": "potts",
+          "statements": [
+            "I was feeding the seagulls when the sun went down.",
+            "I used to have a boat, but I sold it.",
+            "I didn't knew that the boat was missing."
+          ],
+          "wrong": 2,
+          "fix": "I didn't know that the boat was missing."
+        }
+      ],
+      "timeline": [
+        "Leo saw a turtle that was caught in a net.",
+        "He borrowed the captain's boat and a map.",
+        "He cut the net and looked after the turtle.",
+        "He brought the boat back before the sun came up."
+      ],
+      "culprit": "leo",
+      "solution": "Leo said that he was at home, but the flippers, the net and the bandages tell a different story. He borrowed the boat to save a turtle! Captain Reid isn't angry with him any more, but next time, Leo will ask first.",
+      "hint": "Who wears flippers? And who would go out at night to help a sea animal?"
+    },
+    {
+      "title": "The Message in the Bottle",
+      "intro": "A tourist found an old bottle on the beach with a message inside: \"Dig near the lighthouse, and you'll be rich!\" Since then, everybody has been digging holes in Maggie's garden. But the message is a fake! Who wrote it?",
+      "suspects": [
+        {
+          "id": "pearl",
+          "name": "Pearl",
+          "role": "the owner of the beach shop",
+          "icon": "🏖️"
+        },
+        {
+          "id": "hugo",
+          "name": "Hugo",
+          "role": "a history teacher",
+          "icon": "📜"
+        },
+        {
+          "id": "nick",
+          "name": "Nick",
+          "role": "the tourist who found the bottle",
+          "icon": "🎒"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The paper looks old, but somebody ___ tea on it to make it brown. (put)",
+          "options": [
+            "has put",
+            "has putted",
+            "have put"
+          ],
+          "found": "The paper looks old, but somebody has put tea on it to make it brown."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The message ___ with a modern pen. (write)",
+          "options": [
+            "was written",
+            "was wrote",
+            "wrote"
+          ],
+          "found": "The message was written with a modern pen, just like the one on the shelf."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "If you look out of the window, you ___ twenty people with new spades. (see)",
+          "options": [
+            "will see",
+            "would see",
+            "saw"
+          ],
+          "found": "If you look out of the window, you will see twenty people with new spades. Where did they buy them?"
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Otto has found ___ on the stairs: a price label from the beach shop.",
+          "options": [
+            "something",
+            "anything",
+            "someone"
+          ],
+          "found": "Otto has found something on the stairs: a price label from the beach shop."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "People have dug fifty holes outside the door, but ___ has found any treasure.",
+          "options": [
+            "nobody",
+            "anybody",
+            "everybody"
+          ],
+          "found": "People have dug fifty holes outside the door, but nobody has found any treasure. Only worms!"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "pearl",
+          "statements": [
+            "I've sold a hundred spades this week!",
+            "I don't know nothing about the message.",
+            "I was working in my shop when Nick found the bottle."
+          ],
+          "wrong": 1,
+          "fix": "I don't know anything about the message."
+        },
+        {
+          "suspect": "hugo",
+          "statements": [
+            "I've taught history since 2010.",
+            "Real pirates didn't write messages like that.",
+            "If there was a real treasure, I will know about it."
+          ],
+          "wrong": 2,
+          "fix": "If there was a real treasure, I would know about it."
+        },
+        {
+          "suspect": "nick",
+          "statements": [
+            "I was walking on the beach when I saw the bottle.",
+            "I've already bought two spades.",
+            "I am here since Monday."
+          ],
+          "wrong": 2,
+          "fix": "I've been here since Monday."
+        }
+      ],
+      "timeline": [
+        "Pearl ordered too many spades for her shop.",
+        "She wrote a message and put tea on the paper.",
+        "She threw the bottle into the sea.",
+        "Nick found it, and everybody started to dig."
+      ],
+      "culprit": "pearl",
+      "solution": "Pearl had hundreds of spades that nobody wanted, so she invented a treasure. But she lost a price label on the lighthouse stairs! Now, she has to fill in all the holes in Maggie's garden, with one of her own spades.",
+      "hint": "Who gets richer when everybody starts to dig?"
+    },
+    {
+      "title": "The Singing Ghost",
+      "intro": "Every night this week, people in the village have heard a beautiful voice at midnight. It comes from the lighthouse! Some people think that it's a ghost. Inspector Otto doesn't believe in ghosts. Who's singing?",
+      "suspects": [
+        {
+          "id": "ivy",
+          "name": "Ivy",
+          "role": "a police officer",
+          "icon": "👮"
+        },
+        {
+          "id": "frank",
+          "name": "Frank",
+          "role": "the man who drives the rubbish truck",
+          "icon": "🚛"
+        },
+        {
+          "id": "dora",
+          "name": "Dora",
+          "role": "an opera singer on holiday",
+          "icon": "🎭"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "If you ___ on the stairs, you hear a wonderful echo. (sing)",
+          "options": [
+            "sing",
+            "will sing",
+            "sang"
+          ],
+          "found": "If you sing on the stairs, you hear a wonderful echo. It's a perfect place to practise!"
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "There's a form for the village talent show on the desk. ___ has filled it in with a false name.",
+          "options": [
+            "Somebody",
+            "Anybody",
+            "Nobody"
+          ],
+          "found": "There's a form for the village talent show on the desk. Somebody has filled it in with a false name: \"The Voice\"."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "A cup of tea with honey ___ on the shelf. (leave)",
+          "options": [
+            "was left",
+            "was leave",
+            "left"
+          ],
+          "found": "A cup of tea with honey was left on the shelf. That's good for your voice."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "At midnight, a big truck ___ outside the window. (stand)",
+          "options": [
+            "was standing",
+            "were standing",
+            "stands"
+          ],
+          "found": "At midnight, a big truck was standing outside the window."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Otto has found a pair of gloves ___ somebody uses for dirty work.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "found": "Otto has found a pair of gloves which somebody uses for dirty work. They were behind the door."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "ivy",
+          "statements": [
+            "I was driving around the village when I heard the voice.",
+            "I ran to the lighthouse, but I didn't see anybody.",
+            "I've never hear anything so beautiful."
+          ],
+          "wrong": 2,
+          "fix": "I've never heard anything so beautiful."
+        },
+        {
+          "suspect": "frank",
+          "statements": [
+            "I start work at five o'clock every morning.",
+            "I used to sang at school, but I stopped.",
+            "I'm too shy to sing in front of people."
+          ],
+          "wrong": 1,
+          "fix": "I used to sing at school, but I stopped."
+        },
+        {
+          "suspect": "dora",
+          "statements": [
+            "My doctor has told me to rest my voice.",
+            "I went to bed at ten every night.",
+            "That singer is more better than me!"
+          ],
+          "wrong": 2,
+          "fix": "That singer is better than me!"
+        }
+      ],
+      "timeline": [
+        "Frank saw a poster for the village talent show.",
+        "He started to practise in the lighthouse at midnight.",
+        "People heard his voice and thought that it was a ghost.",
+        "Otto found his gloves behind the door."
+      ],
+      "culprit": "frank",
+      "solution": "It wasn't a ghost, and it wasn't the opera singer. It was Frank! His truck was outside, and his work gloves were behind the door. He was too shy to sing in front of people, so he practised at night. On Saturday, everybody is going to listen to him.",
+      "hint": "Who drives a truck and wears gloves at work? And who's too shy to sing in front of people?"
+    },
+    {
+      "title": "The Secret Soup",
+      "intro": "Rita's fish soup has won first prize five times. Yesterday, she left her secret recipe on the desk in the lighthouse for two minutes. This morning, every café in the village was selling the same soup! Somebody has shared the recipe.",
+      "suspects": [
+        {
+          "id": "carlos",
+          "name": "Carlos",
+          "role": "a waiter in Rita's restaurant",
+          "icon": "🍽️"
+        },
+        {
+          "id": "penny",
+          "name": "Penny",
+          "role": "a woman who writes a food blog",
+          "icon": "💻"
+        },
+        {
+          "id": "stan",
+          "name": "Stan",
+          "role": "the man who sells Rita her fish",
+          "icon": "🐟"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The recipe ___ on the desk for only two minutes. (leave)",
+          "options": [
+            "was left",
+            "left",
+            "is leaving"
+          ],
+          "found": "The recipe was left on the desk for only two minutes."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "While Rita ___ to the captain outside, somebody came in. (talk)",
+          "options": [
+            "was talking",
+            "talks",
+            "has talked"
+          ],
+          "found": "While Rita was talking to the captain outside, somebody came in. She could see him through the window, but she couldn't see the desk."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "___ has moved the lamp from the shelf to the desk.",
+          "options": [
+            "Somebody",
+            "Anybody",
+            "Nobody"
+          ],
+          "found": "Somebody has moved the lamp from the shelf to the desk. You need good light to take a photo!"
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Otto has ___ a page from a notebook on the stairs. (discover)",
+          "options": [
+            "discovered",
+            "discover",
+            "discovering"
+          ],
+          "found": "Otto has discovered a page from a notebook on the stairs: \"Ideas for Monday: the best soup in Canada!\""
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The person ___ took the photo forgot to close the door.",
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "found": "The person who took the photo forgot to close the door. They were in a hurry!"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "carlos",
+          "statements": [
+            "I've worked for Rita since five years.",
+            "I was serving customers at that time.",
+            "Nobody works harder than Rita."
+          ],
+          "wrong": 0,
+          "fix": "I've worked for Rita for five years."
+        },
+        {
+          "suspect": "penny",
+          "statements": [
+            "I've been interested in food all my life.",
+            "I haven't wrote anything about Rita's soup.",
+            "I wasn't near the lighthouse yesterday."
+          ],
+          "wrong": 1,
+          "fix": "I haven't written anything about Rita's soup."
+        },
+        {
+          "suspect": "stan",
+          "statements": [
+            "Rita buys her fish from me every morning.",
+            "I've known the recipe for years, but I've never told anyone.",
+            "If somebody asked me, I won't say anything."
+          ],
+          "wrong": 2,
+          "fix": "If somebody asked me, I wouldn't say anything."
+        }
+      ],
+      "timeline": [
+        "Rita left her recipe on the desk and went outside.",
+        "Penny came in and took a photo of it.",
+        "She put the recipe on her blog.",
+        "Every café started to sell the same soup."
+      ],
+      "culprit": "penny",
+      "solution": "Penny said that she wasn't near the lighthouse, but a page from her notebook was on the stairs. She only wanted more readers! Now she has written something new: \"Nobody makes it like Rita.\" And it's true: nobody does.",
+      "hint": "How did every café get the recipe on the same day? Who writes for lots of readers?"
+    }
+  ]
 }

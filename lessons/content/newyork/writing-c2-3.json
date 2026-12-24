@@ -1,0 +1,97 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Report",
+ "title": "Report from a Very Small Adventure",
+ "task": "A travel website wants to prove that adventures don't have to be big. Write a **report** on **a small journey or experiment that you really made** (or make one this week): a bus to the last stop, a day without your phone, a walk in the rain, lunch with a neighbor. Use **headings**, describe **what you did and what you observed**, include **something that surprised you**, and **recommend** (or don't recommend) the experience to others. Keep the format serious and the tone light.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Report on a Journey to the End of the Number 9",
+  "parts": [
+   {
+    "label": "Purpose",
+    "text": "The aim of this report is to describe a journey on the number 9 bus from my street to its last stop, which I had never seen in seventeen years of living beside its first one. The research was carried out on a wet Saturday, with a sandwich, an umbrella and no particular ambition.",
+    "note": "State the **aim** and the **method**, as in a real report. The humor comes from the serious format."
+   },
+   {
+    "label": "Observations",
+    "text": "The journey lasts fifty-two minutes. For the first ten, passengers avoid each other's eyes with great skill. After the hospital, however, the atmosphere changes. A woman with a birthday cake on her lap was asked about it by four different strangers, and by the industrial park everyone knew that it was carrot and that her brother did not deserve it. It struck me that I had learned more about my town in twenty minutes than in two years of looking at it through headphones.",
+    "note": "Report **what you saw** in order, with exact, slightly absurd details."
+   },
+   {
+    "label": "An unexpected finding",
+    "text": "The last stop consists of a bench, a goat and a view. I had taken it for granted that the end of the line would be ugly, since nobody ever mentions it. In fact, you can see the entire town from there, including, if you know where to look, my own bedroom window with the light left on. It had never occurred to me that my life was visible from anywhere. I ate the sandwich. The goat declined to comment.",
+    "note": "The heart of the report: something that **changed how you see** a familiar thing."
+   },
+   {
+    "label": "Recommendations",
+    "text": "On the basis of this research, I would recommend that all residents take their own bus to the end at least once, preferably without a phone. The cost is low, the risks are minimal (see: goat), and the view is excellent. A follow-up study of the number 14 is planned for the spring.",
+    "note": "Finish with **recommendations** in formal style, and one last smile."
+   }
+  ]
+ },
+ "useful": [
+  "The aim of this report is to…",
+  "The research was carried out…",
+  "It struck me that…",
+  "I had taken it for granted that…",
+  "It had never occurred to me that…",
+  "In fact,…",
+  "On the basis of this research,…",
+  "I would recommend that…",
+  "A follow-up study is planned."
+ ],
+ "think": [
+  "Which small journey or experiment can you report on? What did you really do?",
+  "Which exact details did you notice (times, objects, sentences you overheard)?",
+  "What had you taken for granted? What surprised you?",
+  "Who should try it, and under what conditions?"
+ ],
+ "plan": [
+  {
+   "label": "Purpose",
+   "hint": "Aim and method",
+   "starters": [
+    "The aim of this report is to…",
+    "The research was carried out…"
+   ]
+  },
+  {
+   "label": "Observations",
+   "hint": "What you did and saw, in order",
+   "starters": [
+    "The journey lasted…",
+    "For the first…",
+    "It struck me that…"
+   ]
+  },
+  {
+   "label": "An unexpected finding",
+   "hint": "What surprised you",
+   "starters": [
+    "I had taken it for granted that…",
+    "It had never occurred to me that…"
+   ]
+  },
+  {
+   "label": "Recommendations",
+   "hint": "Who should try it, and how",
+   "starters": [
+    "On the basis of this research,…",
+    "I would recommend that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My report is based on something I really did.",
+  "I used headings and a formal report style.",
+  "I included exact, observed details.",
+  "I used at least two patterns like *it struck me that, it never occurred to me that*.",
+  "My recommendation is clear, and the tone stays light."
+ ],
+ "improve": "Choose one plain sentence about a thought and let the thought *arrive* (for example: *I realized I was lost.* → *It slowly dawned on me that I was lost.*)."
+}

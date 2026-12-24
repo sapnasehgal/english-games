@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "I Practised So Much That…",
+ "task": "Tell the class about **something that you practised a lot**: a sport, a song, a video game, a recipe. Say **what it was**, **how and where you practised**, and **what happened in the end** (it can be funny!). Use **so … that** or **such … that**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Noah",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Trumpet in the Car",
+  "parts": [
+   {
+    "label": "What it was",
+    "text": "When I was eleven, I started to play the trumpet, and I was terrible. I was so bad that our neighbour gave me a book called *The Joy of Silence*.",
+    "note": "Say **what** you practised and **how good (or bad)** you were at first."
+   },
+   {
+    "label": "How I practised",
+    "text": "So my parents found a solution: the car. Every evening, I sat in our car, in the garage, with the windows closed, and I played the same song. It was such a small space that my arm hit the horn all the time. I practised so much that the dog refused to get into that car.",
+    "note": "**Where, when and how** did you practise? Give two or three details."
+   },
+   {
+    "label": "In the end",
+    "text": "A year later, I played at the school concert. Our neighbour was in the front row, and she clapped so hard that she lost a ring. I still play today, but now I'm allowed in the living room. Thank you!",
+    "note": "Tell the **result** and finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "When I was…, I started to…",
+  "I was so bad that…",
+  "Every evening, I…",
+  "It was such a … that…",
+  "I practised so much that…",
+  "A year later,…",
+  "In the end,…",
+  "Now I…"
+ ],
+ "think": [
+  "What did you practise a lot? How old were you?",
+  "Where did you practise? Did it annoy anybody?",
+  "What was difficult? What was funny?",
+  "What happened in the end?"
+ ],
+ "cards": [
+  {
+   "label": "What it was",
+   "hint": "What? How bad at first?"
+  },
+  {
+   "label": "How I practised",
+   "hint": "Where, when, funny details"
+  },
+  {
+   "label": "In the end",
+   "hint": "The result"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I said how I practised, with details.",
+  "I used **so … that** or **such … that** at least twice.",
+  "I told the end of the story.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What's more important: talent or practice? Why?",
+  "Have you ever broken something while you were practising?",
+  "Which of your things could be in a museum one day?",
+  "Is it good to see other people's mistakes? Why?"
+ ]
+}

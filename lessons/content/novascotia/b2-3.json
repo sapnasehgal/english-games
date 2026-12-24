@@ -1,0 +1,150 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 3,
+ "title": "One Cent",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Simone, a history teacher in Halifax",
+  "script": "Before we start, has anybody got a ten-dollar bill? Nobody? OK, luckily, someone in this room gets paid. Look at it. Everyone thinks they know who belongs on Canadian money: kings, queens, prime ministers. But the woman on this one ran a beauty school here in Halifax. Her name was Viola Desmond, and one evening in 1946, she went to see a film. That's all. That's the whole crime. Her car had broken down in New Glasgow, she had an evening to fill, and there was a theatre. She sat downstairs. Then somebody came and told her that she was in the wrong seat. Now, it wasn't the wrong seat. It was the wrong rule. The good seats were for white people only, and nobody had warned her, because it wasn't written in any law. It was just something that people did. My grandmother grew up in this province in those days, and she once told me something that I've never forgotten. She said, \"Everybody knew, and hardly anyone said a word.\" So today, everyone in this class is going to say a few words about it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Simone mention kings and prime ministers?",
+    "options": [
+     "They're the people we expect to see on money.",
+     "They made the rules for theatres.",
+     "They're the people her students admire."
+    ],
+    "explain": "\"Everyone thinks they know who belongs on Canadian money.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was Viola Desmond in New Glasgow that evening?",
+    "options": [
+     "She was having trouble with her car.",
+     "She was opening a new beauty school.",
+     "She was visiting a friend's theatre."
+    ],
+    "explain": "\"Her car had broken down in New Glasgow.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Simone's grandmother mean?",
+    "options": [
+     "People knew about the rule but kept quiet.",
+     "People had never heard of the rule.",
+     "People complained about the rule all the time."
+    ],
+    "explain": "\"Everybody knew, and hardly anyone said a word.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Simone's grandmother once met Viola Desmond.",
+    "answer": "ng",
+    "explain": "We only know that she \"grew up in this province in those days\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Price of a Seat",
+  "paragraphs": [
+   "On November 8, 1946, a businesswoman from Halifax was driving across Nova Scotia when her car broke down in the town of New Glasgow. The garage had to order a part, and nobody could do anything until the next morning. Viola Desmond ran a beauty school and sold her own products, and she hardly ever had an evening off. So she went to see a film at the Roseland Theatre.",
+   "She asked for a seat downstairs, paid, and sat down. A few minutes later, somebody told her that her ticket was for the balcony. Thinking that someone had made a mistake, she went back to change it. \"I'm not permitted to sell downstairs tickets to you people,\" the cashier replied. Viola Desmond was Black, and in this theatre, everyone who was Black was expected to sit upstairs.",
+   "There was no law about this. Canada had no official rules about where anyone could sit, but many theatres, shops and restaurants had made their own. Desmond understood exactly what was happening. She walked back in, took a seat on the main floor, and refused to move. The manager called the police. She was dragged out, arrested, and kept in jail overnight.",
+   "In court, there was a problem. If no law had been broken, what had she done? Somebody found an answer in the price of the ticket. A seat downstairs included three cents of tax, and a seat in the balcony only two. She had bought one and used the other, so she was found guilty of cheating the government of one cent. She was fined twenty-six dollars. Officially, nobody had done anything because of the colour of her skin. It was all about tax.",
+   "Desmond took the case to a higher court, with the support of her community, and lost. She closed her business, left the province, and died in 1965. Not everyone forgot, however. Her younger sister, Wanda Robson, went back to school at the age of seventy-three, and told Viola's story to anyone who would listen. In 2010, Nova Scotia finally granted Viola Desmond a free pardon, the kind that says a person was innocent all along.",
+   "Eight years later, her face appeared on Canada's ten-dollar bill. One cent had become a thousand. Anyone can carry her in their pocket now, and no one can tell them where to sit."
+  ],
+  "glossary": [
+   {
+    "word": "balcony",
+    "meaning": "the seats upstairs in a theatre",
+    "es": "anfiteatro, gallinero",
+    "ca": "amfiteatre, galliner"
+   },
+   {
+    "word": "cashier",
+    "meaning": "the person who takes your money in a shop or theatre",
+    "es": "taquillera, cajera",
+    "ca": "taquillera, caixera"
+   },
+   {
+    "word": "refused",
+    "meaning": "said that she would not do it",
+    "es": "se negó",
+    "ca": "s'hi va negar"
+   },
+   {
+    "word": "dragged",
+    "meaning": "pulled along with force",
+    "es": "arrastrada",
+    "ca": "arrossegada"
+   },
+   {
+    "word": "fined",
+    "meaning": "made to pay money as a punishment",
+    "es": "multada",
+    "ca": "multada"
+   },
+   {
+    "word": "pardon",
+    "meaning": "an official decision to forgive or clear a person",
+    "es": "indulto",
+    "ca": "indult"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Viola Desmond go to the Roseland Theatre?",
+    "options": [
+     "She had time to fill while her car was being repaired.",
+     "She had heard about its rules and wanted to protest.",
+     "She was invited there by a customer."
+    ],
+    "explain": "\"Nobody could do anything until the next morning.\""
+   },
+   {
+    "type": "tfng",
+    "q": "When she bought her ticket, she knew that she would have to sit upstairs.",
+    "answer": "false",
+    "explain": "She thought \"that someone had made a mistake\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The rule in the theatre was not an official law.",
+    "answer": "true",
+    "explain": "\"Canada had no official rules about where anyone could sit.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was she found guilty of?",
+    "options": [
+     "not paying enough tax",
+     "shouting at the manager",
+     "entering without a ticket"
+    ],
+    "explain": "\"She was found guilty of cheating the government of one cent.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The manager of the theatre later said sorry to her family.",
+    "answer": "ng",
+    "explain": "The text doesn't tell us anything about the manager after the arrest."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"One cent had become a thousand\"?",
+    "options": [
+     "The person punished over a cent is now honoured on a banknote.",
+     "Theatre tickets have become much more expensive.",
+     "Her sister was paid a thousand dollars."
+    ],
+    "explain": "Ten dollars = a thousand cents: \"her face appeared on Canada's ten-dollar bill\"."
+   }
+  ]
+ }
+}

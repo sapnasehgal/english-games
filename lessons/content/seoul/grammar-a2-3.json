@@ -1,0 +1,138 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 3,
+ "title": "What Would You Like to Be?",
+ "topic": "want to be, would like to be",
+ "explain": [
+  "Use **want to** + verb and **would like to** + verb to talk about plans and dreams: *I **want to be** a vet. I **would like to be** a vet.*",
+  "**would like** is more polite. The short form is **'d like**: *She **would like** to travel.* = *She'd like to travel.*",
+  "With *he* and *she*, only **want** changes: *He **wants** to be a chef.* but *He **would like** to be a chef.*",
+  "Questions: ***Do** you **want** to be famous? **Would** you **like** to be famous? What **would** you **like** to be?*",
+  "**I like** = I enjoy it. **I'd like** = I want it: *I **like** animals, so **I'd like to be** a vet.* With jobs, use **a / an**: *an actor, a teacher*."
+ ],
+ "examples": [
+  {
+   "en": "I **want to be** a pilot.",
+   "note": "want + to + verb"
+  },
+  {
+   "en": "My brother **wants to be** an actor.",
+   "note": "he wants, with -s"
+  },
+  {
+   "en": "**Would** you **like to be** a teacher?",
+   "note": "a polite question"
+  },
+  {
+   "en": "**I'd like to live** in Seoul one day.",
+   "note": "I'd like = I would like"
+  }
+ ],
+ "es": "*Quiero ser médico* = *I want to be **a** doctor* (con **a / an**). *Me gustaría ser…* = ***I'd like to be**…* ¡Ojo! *I like* = me gusta; *I'd like* = me gustaría.",
+ "ca": "*Vull ser metge* = *I want to be **a** doctor* (amb **a / an**). *M'agradaria ser…* = ***I'd like to be**…* Compte! *I like* = m'agrada; *I'd like* = m'agradaria.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My sister ___ to be a scientist.",
+   "options": [
+    "wants",
+    "want",
+    "would"
+   ],
+   "explain": "She **wants**, with *-s*."
+  },
+  {
+   "type": "mcq",
+   "q": "What ___ you like to be?",
+   "options": [
+    "would",
+    "do",
+    "are"
+   ],
+   "explain": "**What would you like to be?** = a question about your dream."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ dogs, so I'd like to be a vet.",
+   "options": [
+    "like",
+    "would like to",
+    "wants"
+   ],
+   "explain": "**I like** = I enjoy it."
+  },
+  {
+   "type": "gap",
+   "q": "My cousin wants to be ___ actor.",
+   "answer": "an",
+   "explain": "With jobs, use **a / an**. *Actor* starts with a vowel sound: **an**."
+  },
+  {
+   "type": "gap",
+   "q": "Would you like ___ be famous?",
+   "answer": "to",
+   "explain": "**would like** + **to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "He ___ like to be a cook one day.",
+   "answer": "would",
+   "accept": [
+    "'d"
+   ],
+   "explain": "**would like** + **to be**."
+  },
+  {
+   "type": "fix",
+   "q": "I want be a singer.",
+   "answer": "I want to be a singer.",
+   "explain": "**want** + **to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "She would likes to be a pilot.",
+   "answer": "She would like to be a pilot.",
+   "accept": [
+    "She'd like to be a pilot."
+   ],
+   "explain": "**would like** never changes."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "little",
+    "brother",
+    "wants",
+    "to",
+    "be",
+    "a",
+    "dinosaur"
+   ],
+   "answer": "My little brother wants to be a dinosaur",
+   "accept": [
+    "My little brother wants to be a dinosaur."
+   ],
+   "explain": "He **wants** + **to be** + **a**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "would",
+    "you",
+    "like",
+    "to",
+    "be",
+    "one",
+    "day"
+   ],
+   "answer": "What would you like to be one day",
+   "accept": [
+    "What would you like to be one day?"
+   ],
+   "explain": "**What** + **would** + you + **like to be**?"
+  }
+ ]
+}

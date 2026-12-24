@@ -1,0 +1,149 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 3,
+ "title": "The Country That Keeps Growing",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Rahim, a retired taxi driver in Singapore",
+  "script": "People used to get into my taxi and say, \"Beach Road, please.\" And then the tourists would look out of the window and ask, \"So where's the beach?\" Well, madam, there was one. Then we moved the sea. I drove in this city for roughly forty years, and I never trusted a map that was more than ten years old. When I was a boy, my uncle had a house on the east coast, and you could practically fish from the kitchen window. He never moved. The sea did. By the time I got married, it was a good twenty minutes' walk away, with a motorway in between. And the hill where we used to fly our kites? Gone. They dug it up, put it on a conveyor belt and dropped it into the water. So I suppose that my childhood is still there. It's just lying down. My daughter's flat is on the new land, on the fourteenth floor, and whenever she complains about the size of it, I remind her that the fish had even less. Do I mind? About half of me does. The other half has always needed somewhere to park.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why were the tourists confused?",
+    "options": [
+     "There's no beach on Beach Road any more.",
+     "Rahim was driving in the wrong direction.",
+     "Their maps were more than ten years old."
+    ],
+    "explain": "\"So where's the beach?\" \"Well, madam, there was one. Then we moved the sea.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Rahim mean by \"He never moved. The sea did.\"?",
+    "options": [
+     "New land was built in front of the house.",
+     "The house was damaged by a storm.",
+     "His uncle refused to learn to swim."
+    ],
+    "explain": "The sea was soon \"a good twenty minutes' walk away, with a motorway in between\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The hill from Rahim's childhood was used to make new land.",
+    "answer": "true",
+    "explain": "\"They dug it up, put it on a conveyor belt and dropped it into the water.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does Rahim feel about the changes?",
+    "options": [
+     "He's in two minds about them.",
+     "He's firmly against them.",
+     "He wishes they had been faster."
+    ],
+    "explain": "\"About half of me does. The other half has always needed somewhere to park.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Country That Keeps Growing",
+  "paragraphs": [
+   "Most countries measure themselves once and leave it at that. Singapore has to keep checking. In 1960, it measured 581.5 square kilometres. By the end of 2025, according to the government's own statistics, it had reached 744.3. In other words, the country has grown by just over a quarter, without taking a single field from anybody else. It has simply pushed back the sea.",
+   "The idea is older than the country. In 1822, the British levelled a small hill and used the earth to fill in a marsh beside the river. The job took around 300 workers and roughly four months, and the result, Boat Quay, is still there. During the whole colonial period, about three square kilometres were added. Then came independence, and with it a very different pace. Between 1965 and 2015, Singapore reclaimed 138 square kilometres: more than forty times as much, in less than half the time.",
+   "Where does all that land come from? To begin with, it came from the island itself. Hills in the east were dug up, sent to the coast on conveyor belts, and dropped into the water round the clock. Tens of thousands of people now live where fishermen used to work, beside a motorway and a park with a beach that isn't quite as old as it looks. Part of Changi Airport stands on reclaimed land, too. When there were no more hills to spare, Singapore bought sand from its neighbours, until several of them restricted the trade.",
+   "That shortage has led to a clever solution, borrowed from the Dutch. Off the north-east coast, engineers have built a dyke about ten kilometres long round a shallow piece of sea, and pumped the water out. The result, called a polder, was announced in 2025. It covers some 800 hectares, it lies just over a metre below sea level, and it needed only about half as much sand as the traditional method. Nobody is going to live there, though. It will be used for military training, which should leave more room for homes on the main island.",
+   "There is a price, of course. New land covers old seabed, together with everything that was living on it. And the sea, for its part, is rising. So the next big project, nicknamed Long Island, is supposed to do two jobs at once: to add roughly 800 hectares off the east coast, and to protect the low-lying streets behind it. It will take several decades. By then, today's seaside cafés will be nowhere near the sea, and the taxi drivers will need a whole new set of jokes."
+  ],
+  "glossary": [
+   {
+    "word": "levelled",
+    "meaning": "made flat",
+    "es": "allanaron",
+    "ca": "van aplanar"
+   },
+   {
+    "word": "marsh",
+    "meaning": "low land that is always soft and wet",
+    "es": "marisma, pantano",
+    "ca": "aiguamoll, maresma"
+   },
+   {
+    "word": "conveyor belts",
+    "meaning": "long moving bands that carry things from one place to another",
+    "es": "cintas transportadoras",
+    "ca": "cintes transportadores"
+   },
+   {
+    "word": "shallow",
+    "meaning": "not deep",
+    "es": "poco profundo",
+    "ca": "poc profund"
+   },
+   {
+    "word": "seabed",
+    "meaning": "the ground at the bottom of the sea",
+    "es": "fondo marino",
+    "ca": "fons marí"
+   },
+   {
+    "word": "low-lying",
+    "meaning": "not much higher than the sea",
+    "es": "de poca altitud, bajas",
+    "ca": "de poca altitud, baixos"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the main point of the first paragraph?",
+    "options": [
+     "Singapore is much bigger than it used to be.",
+     "Singapore is smaller than most people think.",
+     "Singapore has never been measured properly."
+    ],
+    "explain": "\"The country has grown by just over a quarter.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The first project used earth from a hill in Singapore.",
+    "answer": "true",
+    "explain": "\"The British levelled a small hill and used the earth to fill in a marsh.\""
+   },
+   {
+    "type": "tfng",
+    "q": "More land was added in colonial times than in the fifty years after independence.",
+    "answer": "false",
+    "explain": "In colonial times it was \"about three square kilometres\"; after independence, it was 138."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Singapore need a new method?",
+    "options": [
+     "Sand was becoming harder to buy.",
+     "The sea had become too deep.",
+     "The Dutch had offered to pay for it."
+    ],
+    "explain": "Several neighbours \"restricted the trade\" in sand. \"That shortage has led to a clever solution.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The polder was more expensive than traditional reclamation.",
+    "answer": "ng",
+    "explain": "The text compares the amount of sand, but it doesn't say anything about the total cost."
+   },
+   {
+    "type": "mcq",
+    "q": "What is special about the Long Island project?",
+    "options": [
+     "It's also meant to defend the coast.",
+     "It's going to replace the polder.",
+     "It's already used for military training."
+    ],
+    "explain": "It is supposed \"to protect the low-lying streets behind it\"."
+   }
+  ]
+ }
+}

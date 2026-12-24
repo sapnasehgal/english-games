@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "What Makes a Picture Valuable?",
+ "task": "Choose **one picture that matters to you**: a painting, a photo, a drawing on the fridge. **Describe it** so that we can see it, say **what somebody would pay for it (or why nobody would)**, and answer the question: **what really makes a picture valuable?** Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Freya",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Artist Has Moved On to Football",
+  "parts": [
+   {
+    "label": "The picture",
+    "text": "There's a drawing on our fridge that's been there for eleven years. It's held up by a magnet in the shape of a prawn. It shows five people and a dog, all the same height, smiling as if they'd just won the lottery. My brother drew it when he was four. One of the people has seven fingers, and nobody has ever dared to ask which of us it is.",
+    "note": "**Describe** the picture with exact, funny details."
+   },
+   {
+    "label": "What it's worth",
+    "text": "Now, what's it worth? On the market, nothing. The paper's yellow, there's jam in the sky, and the artist has moved on to football. But think about that little black truck that somebody swapped for a sandwich. The picture didn't change in fifty years. We did. We'd heard the story, we'd seen the film, and we looked at it as though we'd known her. So when people say that a painting is worth a fortune, I think they're often paying for the story.",
+    "note": "Think about **price**: who would pay, and for what?"
+   },
+   {
+    "label": "My answer",
+    "text": "And that's exactly why ours will never be for sale. When we moved house, the television went in the van. The drawing went in the car, on my mother's knees, as if it were made of glass. So here's my answer. A picture is valuable if it's the first thing that somebody would save. Everything else is just a price. Thank you.",
+    "note": "Answer the **big question** with an image, not with a theory."
+   }
+  ]
+ },
+ "useful": [
+  "It shows…",
+  "smiling as if they'd just…",
+  "On the market, it's worth…",
+  "The picture didn't change. We did.",
+  "I think people are often paying for…",
+  "as though it were made of…",
+  "So here's my answer.",
+  "Everything else is just…"
+ ],
+ "think": [
+  "Which picture will you choose? Where is it now?",
+  "Which details would help us to see it?",
+  "Would a stranger pay for it? Why, or why not?",
+  "What is the difference between price and value?"
+ ],
+ "cards": [
+  {
+   "label": "The picture",
+   "hint": "What we can see"
+  },
+  {
+   "label": "What it's worth",
+   "hint": "Price? For whom?"
+  },
+  {
+   "label": "My answer",
+   "hint": "Value = …"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described the picture so that people could see it.",
+  "I talked about the difference between price and value.",
+  "I used **as if** or **as though** at least once.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you be happy if your work became famous only after your death?",
+  "Is a painting better when you know the artist's story?",
+  "Should museums show the houses of artists? What do we learn from them?",
+  "Is it fair that a two-dollar picture is now worth a fortune? Who should get the money?"
+ ]
+}

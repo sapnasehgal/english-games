@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Music I've Loved for Years",
+ "task": "Tell the class about **a song, a band or a kind of music** that you have loved for a long time. Say **what it is**, tell **a story** about it, and explain **why it matters to you**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Andre",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Ice Cream Song",
+  "parts": [
+   {
+    "label": "The music",
+    "text": "I've loved one song for about ten years, and I'm sorry, but it isn't cool. It's the music from the ice cream truck on my street. Everybody knows the song, and nobody knows its name.",
+    "note": "Say **what** the music is and **how long** you've loved it."
+   },
+   {
+    "label": "My story",
+    "text": "When I was four, I thought the truck was playing it just for me. One day, I ran outside in my pajamas to catch it, but I didn't have any money. The driver gave me an ice cream anyway, and he told me not to tell anyone. Sorry, sir!",
+    "note": "Tell **one short story**. Small details make it real."
+   },
+   {
+    "label": "Why it matters",
+    "text": "Now someone else drives the truck, but the song is the same. When I hear it, I'm four years old again. That's what music does: it keeps things for you. So what's your ice cream song? Thanks for listening.",
+    "note": "Explain **what it means to you**, and maybe ask your listeners a question."
+   }
+  ]
+ },
+ "useful": [
+  "I've loved … for … years.",
+  "I first heard it when…",
+  "Everybody knows…",
+  "Nobody in my family…",
+  "It reminds me of…",
+  "When I hear it,…",
+  "There's nothing else like it.",
+  "Thanks for listening."
+ ],
+ "think": [
+  "Which song, band or kind of music will you talk about?",
+  "How long have you loved it? Who were you with when you first heard it?",
+  "Is there a funny or special story about it?",
+  "How does it make you feel? Would anyone else understand why?"
+ ],
+ "cards": [
+  {
+   "label": "The music",
+   "hint": "What? How long?"
+  },
+  {
+   "label": "My story",
+   "hint": "Where? Who? What happened?"
+  },
+  {
+   "label": "Why it matters",
+   "hint": "How it makes me feel"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I said how long I've loved it (*for…* or *since…*).",
+  "I told a short story with details.",
+  "I used words like *everyone, nobody, something* correctly.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is there a song that everyone in your family knows?",
+  "Can anyone become a good dancer, or is it something you're born with?",
+  "Do you like listening to something new, or the same songs again and again?",
+  "If you could ask any musician to play at your school, who would it be?"
+ ]
+}

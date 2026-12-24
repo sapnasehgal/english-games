@@ -1,0 +1,155 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 3,
+ "title": "As If Nobody Had Told Her",
+ "topic": "as if, as though",
+ "explain": [
+  "**as if** and **as though** mean the same (*as though* is slightly more formal). They compare what we see with something **imagined**: *She painted **as if** winter didn't exist.*",
+  "If it's **real or likely**, use a normal tense: *It looks as if **it's going to snow**. You sound as though **you've caught** a cold.*",
+  "If it's **not true**, step one tense back. About now: *He talks as if he **owned** the place* (he doesn't). With *be*, careful English uses **were**: *as if she **were** asleep*.",
+  "If it's **not true and earlier**, use the **past perfect**: *They stared at me as though I **had landed** from Mars.*",
+  "Short forms: *He raised his hand **as if to speak**. The door opened **as if by magic**.* In conversation: ***As if I'd forget!*** (= of course I wouldn't) and ***It's not as if** anyone asked me.*"
+ ],
+ "examples": [
+  {
+   "en": "You look **as if you haven't slept**.",
+   "note": "probably true: normal tense"
+  },
+  {
+   "en": "She spoke to me **as though I were** five years old.",
+   "note": "not true now: past form (were)"
+  },
+  {
+   "en": "He walked in **as if nothing had happened**.",
+   "note": "not true, and earlier: past perfect"
+  },
+  {
+   "en": "The cat lifted a paw **as if to wave**.",
+   "note": "as if + to + verb"
+  }
+ ],
+ "es": "*Como si* = **as if / as though** (nunca *like if*). El tiempo cambia igual que en español: *como si fuera el jefe* = **as if he were** *the boss*; *como si no hubiera pasado nada* = **as if nothing had happened**. *Ni que fuera…* = **It's not as if…**",
+ "ca": "*Com si* = **as if / as though** (mai *like if*). El temps canvia igual que en català: *com si fos el cap* = **as if he were** *the boss*; *com si no hagués passat res* = **as if nothing had happened**. *Ni que fos…* = **It's not as if…**",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "He spends money as if it ___ on trees.",
+   "options": [
+    "grew",
+    "has grown",
+    "will grow"
+   ],
+   "explain": "Not true now: use a past form."
+  },
+  {
+   "type": "mcq",
+   "q": "She looked at me as though I ___ her car. I'd only said good morning!",
+   "options": [
+    "had stolen",
+    "stole",
+    "have stolen"
+   ],
+   "explain": "Not true, and earlier: past perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "He raised his hand as if ___ a question, and then lowered it again.",
+   "options": [
+    "to ask",
+    "ask",
+    "he asks"
+   ],
+   "explain": "**as if** + **to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "You talk to me as though you ___ my boss. You're my brother! (be)",
+   "answer": "were",
+   "accept": [
+    "was"
+   ],
+   "explain": "Not true now: **were** (or *was* in conversation)."
+  },
+  {
+   "type": "gap",
+   "q": "This soup tastes as if somebody ___ dropped a bag of salt in it.",
+   "answer": "has",
+   "accept": [
+    "had",
+    "'s"
+   ],
+   "explain": "It's probably true: a normal tense."
+  },
+  {
+   "type": "gap",
+   "q": "Why are you surprised? It isn't as ___ nobody warned you!",
+   "answer": "if",
+   "accept": [
+    "though"
+   ],
+   "explain": "**It isn't as if** … = you can't say that…"
+  },
+  {
+   "type": "fix",
+   "q": "He behaves like if he was the king.",
+   "answer": "He behaves as if he were the king.",
+   "accept": [
+    "He behaves as if he was the king.",
+    "He behaves as though he were the king.",
+    "He behaves as though he was the king.",
+    "He behaves like he was the king.",
+    "He behaves like he's the king."
+   ],
+   "explain": "**as if / as though**, never *like if*."
+  },
+  {
+   "type": "fix",
+   "q": "She greeted me as if nothing happened.",
+   "answer": "She greeted me as if nothing had happened.",
+   "accept": [
+    "She greeted me as though nothing had happened."
+   ],
+   "explain": "Earlier + not true: past perfect."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "ate",
+    "as",
+    "though",
+    "he",
+    "hadn't",
+    "eaten",
+    "for",
+    "a",
+    "week"
+   ],
+   "answer": "He ate as though he hadn't eaten for a week",
+   "accept": [
+    "He ate as though he hadn't eaten for a week."
+   ],
+   "explain": "Not true, and earlier: past perfect."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "looks",
+    "as",
+    "if",
+    "it's",
+    "going",
+    "to",
+    "snow",
+    "tonight"
+   ],
+   "answer": "It looks as if it's going to snow tonight",
+   "accept": [
+    "It looks as if it's going to snow tonight."
+   ],
+   "explain": "Likely, so a normal tense."
+  }
+ ]
+}

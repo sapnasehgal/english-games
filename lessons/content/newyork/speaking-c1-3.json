@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Why Do We Share Things That Aren't True?",
+ "task": "**Why do people share stories that aren't true**, even when they are intelligent and mean well? Give **two reasons**, illustrate them with **examples from your own experience**, and suggest **what schools, families or websites could do** about it. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Lena",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Family Group Chat",
+  "parts": [
+   {
+    "label": "The first reason",
+    "text": "I'd like to begin by defending my aunt, who shares approximately nine false stories a week. People assume that she's careless. She isn't. She's affectionate. When she sends us a message saying that lemon juice cures everything, what she really means is \"I love you, please stay alive\". So my first reason is that sharing is social. We're not passing on information. We're waving at each other.",
+    "note": "Start with a **surprising angle** and a real person."
+   },
+   {
+    "label": "The second reason",
+    "text": "The second reason is less charming. We share things because they make us look good, or because they prove that we were right. If I already believe that my neighbors are hopelessly noisy, and I read that noisy people are less intelligent, I'm highly unlikely to check the source. I'm far too busy enjoying it. The more a story flatters us, the more carefully we ought to read it, and of course we do the exact opposite.",
+    "note": "Develop a **contrasting** reason, and include yourself."
+   },
+   {
+    "label": "What could be done",
+    "text": "So what could be done? Schools can teach checking as a habit, like brushing your teeth, and websites could make us pause for ten seconds before we share. But families can do something, too. We can ask kindly. I've started replying to my aunt with \"How interesting! Where's it from?\" It took her a month, but last Sunday she wrote back: \"I checked. It's nonsense. The lemon is still good for you.\" I call that progress. Thank you.",
+    "note": "End with **practical suggestions** and a small, hopeful result."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to begin by defending…",
+  "People assume that…",
+  "What she really means is…",
+  "The second reason is less…",
+  "I'm highly unlikely to…",
+  "The more…, the more…",
+  "So what could be done?",
+  "I call that progress."
+ ],
+ "think": [
+  "Who do you know who shares things without checking? Why do they do it?",
+  "When were you fooled yourself?",
+  "Which of your two reasons is more important?",
+  "What would really help: rules, lessons, technology or good questions?"
+ ],
+ "cards": [
+  {
+   "label": "The first reason",
+   "hint": "A person + why they share"
+  },
+  {
+   "label": "The second reason",
+   "hint": "Something less nice"
+  },
+  {
+   "label": "What could be done",
+   "hint": "School / family / websites"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I gave two different reasons, each with an example.",
+  "I included myself, not only \"other people\".",
+  "I used natural adverb + adjective pairs.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it ever funny to fool a whole country?",
+  "Should a newspaper be punished for printing something false?",
+  "Which is worse: believing everything or believing nothing?",
+  "How can you correct a friend without embarrassing them?"
+ ]
+}

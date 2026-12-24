@@ -1,0 +1,77 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "My Lucky Thing",
+ "task": "Give a short talk about **something that brings you luck** (or something that you always have with you). Say **what it is**, **what it looks like**, and **if it really works**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Kezia",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "My Grandmother's Spoon",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "Hello, I'm Kezia, and I'm going to tell you about my lucky thing. It's a spoon!",
+    "note": "Say **what it is**. Surprise your listeners!"
+   },
+   {
+    "label": "What it looks like",
+    "text": "It's a small silver spoon with a bird on it, and it was my grandmother's. I keep it in my school bag. When I'm nervous, I hold it in my hand.",
+    "note": "Describe it. **Where** do you keep it? **When** do you use it?"
+   },
+   {
+    "label": "Does it work?",
+    "text": "Well, last month I played the piano in a concert, and I didn't make any mistakes. After the concert, there was ice cream, and nobody had a spoon. Nobody but me! Thank you.",
+    "note": "Tell a **short story** about it."
+   }
+  ]
+ },
+ "useful": [
+  "I'm going to tell you about…",
+  "It's a small…",
+  "It was my grandmother's.",
+  "I keep it in…",
+  "When I'm nervous, I…",
+  "Last month, I…",
+  "Does it work? I think so!"
+ ],
+ "think": [
+  "What is your lucky thing?",
+  "What does it look like? Who gave it to you?",
+  "When do you use it?",
+  "What happened one day when you had it with you?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "Say its name"
+  },
+  {
+   "label": "What it looks like",
+   "hint": "Colour, size, where I keep it"
+  },
+  {
+   "label": "Does it work?",
+   "hint": "A short story"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I described my lucky thing.",
+  "I told a short story about it.",
+  "I used **a** and **the** correctly.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you believe in good luck and bad luck?",
+  "Which colours do you like for a boat?",
+  "What do people in your country do for good luck?",
+  "What name would you give to a boat?"
+ ]
+}

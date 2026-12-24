@@ -671,10 +671,10 @@
 
   // ---------- Login required ----------
   // FREE without a login: the map, the profile page (to log in), the level test, the parent page, and London + New York
-  // (Sadie's Big City Race and the London / New York lessons).
+  // (Sadie's Big City Race and the London / New York lessons 1 and 2; Lesson 3 is for members in EVERY city: Dr. Sapna, Dec 24).
   // Everything else needs a student login (accounts made by Dr. Sapna).
   // To change what is free (e.g. for a paywall later), edit FREE here.
-  const FREE = { places: ["london", "newyork"], games: ["city-race", "deli-dash"] };
+  const FREE = { places: ["london", "newyork"], lessons: 2, games: ["city-race", "deli-dash"] };
   Cove.FREE = FREE;
   // Is this page free? Takes a full URL or a path relative to the site root
   // (e.g. "lessons/index.html?place=london").
@@ -683,7 +683,7 @@
     const p = url.pathname;
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
-    if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london");
+    if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london") && (parseInt(url.searchParams.get("lesson"), 10) || 1) <= FREE.lessons;
     return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html)$/.test(p);
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;

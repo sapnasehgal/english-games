@@ -1,172 +1,62 @@
 [
- {
-  "type": "order",
-  "says": "A baker's dozen bagels, please. I've got a big family.",
-  "want": {
-   "bagel": 13
-  },
-  "tip": "A baker's dozen = 13! Bakers once added one extra to avoid being accused of cheating.",
-  "who": "🧑‍💼"
- },
- {
-  "type": "order",
-  "says": "I'll go for the soup… on second thought, it's way too hot out. A salad instead.",
-  "want": {
-   "salad": 1
-  },
-  "tip": "On second thought = I've changed my mind.",
-  "show": [
-   "soup"
-  ],
-  "who": "👵"
- },
- {
-  "type": "order",
-  "says": "Two coffees: one for me and one for my boss, who'll kill me if I forget.",
-  "want": {
-   "coffee": 2
-  },
-  "tip": "'Kill me' is an exaggeration (hyperbole)!",
-  "who": "🧒"
- },
- {
-  "type": "order",
-  "says": "I'm torn between the cheesecake and the muffin, so I'll treat myself to one of each.",
-  "want": {
-   "cheesecake": 1,
-   "muffin": 1
-  },
-  "tip": "Torn between = can't decide. One of each = one cheesecake, one muffin.",
-  "who": "👮‍♀️"
- },
- {
-  "type": "order",
-  "says": "No caffeine for me after noon, so tea's out of the question too. Just an orange juice.",
-  "want": {
-   "juice": 1
-  },
-  "tip": "Out of the question = impossible.",
-  "show": [
-   "coffee",
-   "tea"
-  ],
-  "who": "🧑‍🎨"
- },
- {
-  "type": "order",
-  "says": "A couple of hot dogs and, since you're asking, a pickle on the side.",
-  "want": {
-   "hotdog": 2,
-   "pickle": 1
-  },
-  "tip": "A couple of = two. On the side = separately.",
-  "who": "👨‍🍳"
- },
- {
-  "type": "order",
-  "says": "My kids are such picky eaters: three plain bagels, nothing on them, and three bananas.",
-  "want": {
-   "bagel": 3,
-   "banana": 3
-  },
-  "tip": "Picky eaters = children who don't like many foods.",
-  "who": "🕺"
- },
- {
-  "type": "order",
-  "says": "Let's see… a round of sodas for the four of us.",
-  "want": {
-   "soda": 4
-  },
-  "tip": "A round = one drink for everyone in the group.",
-  "who": "👩‍🎤"
- },
- {
-  "type": "reply",
-  "says": "I'm absolutely starving. What would you suggest?",
-  "options": [
-   "If you're that hungry, the pastrami on rye should do the trick.",
-   "If you'd be that hungry, I'd suggest to eat pastrami.",
-   "You should have suggested the pastrami."
-  ],
-  "tip": "Do the trick = solve the problem. Suggest + -ing or a noun, never 'suggest to'.",
-  "who": "🧑‍🚒"
- },
- {
-  "type": "reply",
-  "says": "Didn't I see you in a musical last month?",
-  "options": [
-   "You might have! I was in the chorus of a small off-Broadway show.",
-   "You might saw me!",
-   "You must see me."
-  ],
-  "tip": "Might have + past participle (here 'seen' is understood).",
-  "who": "👩‍💻"
- },
- {
-  "type": "reply",
-  "says": "I can't believe the price of coffee these days.",
-  "options": [
-   "Tell me about it! Prices have gone up a lot this year.",
-   "Tell me it! Prices have rose.",
-   "Don't tell me! Prices went up since this year."
-  ],
-  "tip": "'Tell me about it!' = I agree completely.",
-  "who": "🧔"
- },
- {
-  "type": "reply",
-  "says": "Would it be possible to split the check?",
-  "options": [
-   "Of course. Shall I put the bagels on one and the drinks on the other?",
-   "Of course. Shall I to split it?",
-   "Of course, it would be possibly."
-  ],
-  "tip": "Shall I + base verb for an offer. (Americans say 'the check', British people 'the bill'.)",
-  "who": "👩‍🦰"
- },
- {
-  "type": "reply",
-  "says": "I was hoping you might have gluten-free bread.",
-  "options": [
-   "I'm afraid we've run out, but we should be getting more in tomorrow.",
-   "I'm afraid we've run it out.",
-   "I'm afraid we run out since tomorrow."
-  ],
-  "tip": "Run out = have none left.",
-  "who": "🧑‍🎓"
- },
- {
-  "type": "reply",
-  "says": "Not to be rude, but this is the slowest service I've ever had.",
-  "options": [
-   "I completely understand, and I apologize. We're a little short-staffed today.",
-   "Not to be rude, but you're wrong.",
-   "I apologize for to be slow."
-  ],
-  "tip": "Short-staffed = not enough workers.",
-  "who": "👨‍🦳"
- },
- {
-  "type": "reply",
-  "says": "Had I known it was this good, I'd have come here years ago!",
-  "options": [
-   "Well, better late than never! Come back any time.",
-   "Well, you should come years ago.",
-   "Had you know, you'd come."
-  ],
-  "tip": "'Better late than never' = it's good that it happened, even late.",
-  "who": "👩‍⚕️"
- },
- {
-  "type": "reply",
-  "says": "Any chance you could squeeze in one more order before you close?",
-  "options": [
-   "Go on then, as long as it's something quick!",
-   "Go on then, as long as it will be quick.",
-   "Squeeze yourself in."
-  ],
-  "tip": "As long as + present tense (not 'will').",
-  "who": "🧑‍🔧"
- }
+  {"type": "order", "says": "A baker's dozen bagels, please. I've got a big family.", "want": {"bagel": 13}, "tip": "A baker's dozen = 13! Bakers once added one extra to avoid being accused of cheating.", "who": "🧑‍💼"},
+  {"type": "order", "says": "I'll go for the soup… on second thought, it's way too hot out. A salad instead.", "want": {"salad": 1}, "tip": "On second thought = I've changed my mind.", "show": ["soup"], "who": "👵"},
+  {"type": "order", "says": "Two coffees: one for me and one for my boss, who'll kill me if I forget.", "want": {"coffee": 2}, "tip": "'Kill me' is an exaggeration (hyperbole)!", "who": "🧒"},
+  {"type": "order", "says": "I'm torn between the cheesecake and the muffin, so I'll treat myself to one of each.", "want": {"cheesecake": 1, "muffin": 1}, "tip": "Torn between = can't decide. One of each = one cheesecake, one muffin.", "who": "👮‍♀️"},
+  {"type": "order", "says": "No caffeine for me after noon, so tea's out of the question too. Just an orange juice.", "want": {"juice": 1}, "tip": "Out of the question = impossible.", "show": ["coffee", "tea"], "who": "🧑‍🎨"},
+  {"type": "order", "says": "A couple of hot dogs and, since you're asking, a pickle on the side.", "want": {"hotdog": 2, "pickle": 1}, "tip": "A couple of = two. On the side = separately.", "who": "👨‍🍳"},
+  {"type": "order", "says": "My kids are such picky eaters: three plain bagels, nothing on them, and three bananas.", "want": {"bagel": 3, "banana": 3}, "tip": "Picky eaters = children who don't like many foods.", "who": "🕺"},
+  {"type": "order", "says": "Let's see… a round of sodas for the four of us.", "want": {"soda": 4}, "tip": "A round = one drink for everyone in the group.", "who": "👩‍🎤"},
+  {"type": "reply", "says": "I'm absolutely starving. What would you suggest?", "options": ["If you're that hungry, the pastrami on rye should do the trick.", "If you'd be that hungry, I'd suggest to eat pastrami.", "You should have suggested the pastrami."], "tip": "Do the trick = solve the problem. Suggest + -ing or a noun, never 'suggest to'.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "Didn't I see you in a musical last month?", "options": ["You might have! I was in the chorus of a small off-Broadway show.", "You might saw me!", "You must see me."], "tip": "Might have + past participle (here 'seen' is understood).", "who": "👩‍💻"},
+  {"type": "reply", "says": "I can't believe the price of coffee these days.", "options": ["Tell me about it! Prices have gone up a lot this year.", "Tell me it! Prices have rose.", "Don't tell me! Prices went up since this year."], "tip": "'Tell me about it!' = I agree completely.", "who": "🧔"},
+  {"type": "reply", "says": "Would it be possible to split the check?", "options": ["Of course. Shall I put the bagels on one and the drinks on the other?", "Of course. Shall I to split it?", "Of course, it would be possibly."], "tip": "Shall I + base verb for an offer. (Americans say 'the check', British people 'the bill'.)", "who": "👩‍🦰"},
+  {"type": "reply", "says": "I was hoping you might have gluten-free bread.", "options": ["I'm afraid we've run out, but we should be getting more in tomorrow.", "I'm afraid we've run it out.", "I'm afraid we run out since tomorrow."], "tip": "Run out = have none left.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "Not to be rude, but this is the slowest service I've ever had.", "options": ["I completely understand, and I apologize. We're a little short-staffed today.", "Not to be rude, but you're wrong.", "I apologize for to be slow."], "tip": "Short-staffed = not enough workers.", "who": "👨‍🦳"},
+  {"type": "reply", "says": "Had I known it was this good, I'd have come here years ago!", "options": ["Well, better late than never! Come back any time.", "Well, you should come years ago.", "Had you know, you'd come."], "tip": "'Better late than never' = it's good that it happened, even late.", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "Any chance you could squeeze in one more order before you close?", "options": ["Go on then, as long as it's something quick!", "Go on then, as long as it will be quick.", "Squeeze yourself in."], "tip": "As long as + present tense (not 'will').", "who": "🧑‍🔧"},
+  {"type": "order", "says": "I'd kill for a coffee. In fact, make it two, so that I can pretend that I'm sharing.", "want": {"coffee": 2}, "tip": "I'd kill for… = I want it very much (an exaggeration!).", "who": "🧑‍💼"},
+  {"type": "order", "says": "Were it not for my doctor, I'd be having the pizza. The salad, I suppose.", "want": {"salad": 1}, "tip": "Were it not for = if it weren't for. So no pizza!", "who": "👵", "show": ["pizza"]},
+  {"type": "order", "says": "I was going to have whatever she's having, but I see that it's soup. Just a tea, then.", "want": {"tea": 1}, "tip": "I was going to = a plan that changed.", "who": "🧒", "show": ["soup"]},
+  {"type": "order", "says": "Sixteen bagels for the orchestra… no, the trumpets are on strike, so a quarter fewer.", "want": {"bagel": 12}, "tip": "A quarter of 16 is 4: 16 - 4 = 12. 'Fewer' is for things that you can count.", "who": "👮‍♀️"},
+  {"type": "order", "says": "I'd love to order everything, but my wallet begs to differ. A pretzel it is.", "want": {"pretzel": 1}, "tip": "Beg to differ = disagree politely. 'A pretzel it is' = that's my decision.", "who": "🧑‍🎨"},
+  {"type": "order", "says": "Hot dogs for everybody: me, my husband and our three bottomless pits… sorry, teenagers.", "want": {"hotdog": 5}, "tip": "A bottomless pit = somebody who's always hungry. 1 + 1 + 3 = 5.", "who": "👨‍🍳"},
+  {"type": "order", "says": "No cake for me, as much as I'd love some. I'll stick to fruit: an apple, and one of those bananas.", "want": {"apple": 1, "banana": 1}, "tip": "As much as I'd love some = although I'd really like it.", "who": "🕺", "show": ["cheesecake"]},
+  {"type": "order", "says": "Nothing for me, thanks, but she'd love a juice, and so would he.", "want": {"juice": 2}, "tip": "So would he = he'd love one, too.", "who": "👩‍🎤"},
+  {"type": "order", "says": "He'll have the soup, and I will, too, if there's any left. There is? Splendid!", "want": {"soup": 2}, "tip": "I will, too = I'll have the soup, too. The verb is left out.", "who": "🧑‍🚒"},
+  {"type": "order", "says": "I'd ordered three sandwiches, but one guest is fasting. And so, it turns out, is another.", "want": {"sandwich": 1}, "tip": "To fast = not to eat. 3 - 1 - 1 = 1.", "who": "👩‍💻"},
+  {"type": "order", "says": "I'm spoiled for choice! A muffin, I think, and a water to wash it down.", "want": {"muffin": 1, "water": 1}, "tip": "Spoiled for choice = there are too many good things to choose from.", "who": "🧔"},
+  {"type": "order", "says": "Six apples, please, and while you're at it, could you polish them? They're for a painting.", "want": {"apple": 6}, "tip": "While you're at it = at the same time.", "who": "👩‍🦰"},
+  {"type": "order", "says": "A water, please. Sparkling. No, still. Oh, one of each, and we'll see.", "want": {"water": 2}, "tip": "One of each = one sparkling and one still.", "who": "🧑‍🎓"},
+  {"type": "order", "says": "A pot of tea would be lovely. You don't do pots? Two teas, then.", "want": {"tea": 2}, "tip": "You don't do pots? = You don't sell them?", "who": "👨‍🦳"},
+  {"type": "order", "says": "I said that I'd only have a bite, and I meant it. One pickle.", "want": {"pickle": 1}, "tip": "Have a bite = eat a little.", "who": "👩‍⚕️"},
+  {"type": "order", "says": "Everyone tells me to treat myself. Two slices of cheesecake, and no, I'm not sharing.", "want": {"cheesecake": 2}, "tip": "Treat yourself = buy something nice just for you.", "who": "🧑‍🔧"},
+  {"type": "order", "says": "A sandwich with fries. You don't have fries? Then the same order, minus the disappointment.", "want": {"sandwich": 1}, "tip": "Minus = without. Only the sandwich is left.", "who": "👴"},
+  {"type": "order", "says": "My better half says that she only wants a salad, but she'll steal my pizza, so two slices, please.", "want": {"salad": 1, "pizza": 2}, "tip": "My better half = my wife, husband or partner.", "who": "👩‍🏫"},
+  {"type": "order", "says": "Somebody has to eat those bananas before they turn brown. I'll take all four of them off your hands.", "want": {"banana": 4}, "tip": "Take something off somebody's hands = take it, so that it's no longer their problem.", "who": "🧑‍🚀"},
+  {"type": "order", "says": "I wouldn't say no to a cookie. I wouldn't say no to three, to be honest. Go on, then.", "want": {"cookie": 3}, "tip": "I wouldn't say no to… = I'd like…", "who": "👩‍🌾"},
+  {"type": "order", "says": "Sodas for the kids, while their mother isn't looking. There are three of them. Five, if you count the neighbors', which we'd better.", "want": {"soda": 5}, "tip": "Which we'd better (do) = we should count them, too.", "who": "🧑‍✈️"},
+  {"type": "order", "says": "Not a single pickle for me, but a generous slice of pizza, and then another.", "want": {"pizza": 2}, "tip": "Not a single = not even one. Another = one more.", "who": "👨‍🎨", "show": ["pickle"]},
+  {"type": "reply", "says": "I'd like to try the matzo ball soup, but I'm not sure whether I should.", "options": ["You really should. It's my grandmother's recipe.", "You really should to. It's my grandmother's recipe.", "You should really try. It's a grandmother."], "tip": "You really should (try it): the rest is understood.", "who": "👩‍🦰"},
+  {"type": "reply", "says": "Are you coming to the audition on Friday?", "options": ["I'd like to, but I can't get the day off.", "I'd like, but I can't get the day off.", "I'd like it to, but I can't get the day off."], "tip": "I'd like to (come): keep the 'to'.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "Is the chef coming back today?", "options": ["I'm afraid not. He's off until Monday.", "I'm afraid he isn't so. He's off until Monday.", "I'm not afraid. He's off until Monday."], "tip": "I'm afraid not = sorry, but no.", "who": "👨‍🦳"},
+  {"type": "reply", "says": "Somebody's left their phone on the table.", "options": ["They'll be back for it. People always are.", "They'll be back for it. People always is.", "Somebody will be back for their."], "tip": "We use 'they' for 'somebody'. 'People always are' = are back for it.", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "There's hardly anyone here tonight!", "options": ["I know. It must be the storm.", "I know. There's hardly no one.", "I know. It's always this full."], "tip": "Hardly anyone = almost no one. Never add a second negative.", "who": "🧑‍🔧"},
+  {"type": "reply", "says": "If only I'd known that you close at nine!", "options": ["Order quickly, and I'll see what I can do.", "If only you know it tomorrow!", "Then you'd have come later than nine."], "tip": "If only I'd known = but I didn't know.", "who": "👴"},
+  {"type": "reply", "says": "I wish you'd told me that it was so spicy!", "options": ["I'm so sorry, I should have. Here's some water.", "I'm so sorry, I should. Here's some water.", "I'm so sorry, I should have tell you. Here's some water."], "tip": "I should have (told you): the past participle is left out.", "who": "👩‍🏫"},
+  {"type": "reply", "says": "What I really need is a quiet corner.", "options": ["There's one at the back, by the pickles.", "What you need it's at the back.", "A corner is what you really quiet."], "tip": "What I need is… = a stronger way to say 'I need…'", "who": "🧑‍🚀"},
+  {"type": "reply", "says": "You couldn't lend me a dollar, could you?", "options": ["I could, but then everybody would want one.", "I could, but then I'd borrow everybody one.", "Yes, I couldn't, but everybody would want one."], "tip": "You lend something TO somebody. You borrow something FROM somebody.", "who": "👩‍🌾"},
+  {"type": "reply", "says": "Not only was the soup cold, but there was also a hair in it.", "options": ["I'm so sorry! The next bowl is on the house.", "Not only it was cold? I'm so sorry!", "Thank you! The hair is on the house."], "tip": "On the house = free. 'Not only' + inversion: was the soup.", "who": "🧑‍✈️"},
+  {"type": "reply", "says": "I'm of two minds about dessert.", "options": ["Have half now, and take the rest home.", "Then two people can choose for you.", "Do you mind it twice?"], "tip": "Be of two minds (British: in two minds) = you can't decide.", "who": "👨‍🎨"},
+  {"type": "reply", "says": "Rumor has it that you're in a new musical.", "options": ["Who told you? Nobody's supposed to know!", "Who did tell you? Nobody's supposed to know!", "Who told you? Nobody isn't supposed to know!"], "tip": "'Who' is the subject here, so no 'did': Who told you?", "who": "🧑‍💼"},
+  {"type": "reply", "says": "I take it that the coffee's free with breakfast?", "options": ["It is, and so are the refills.", "It is, and so the refills are.", "It is, and so do the refills."], "tip": "I take it that… = I suppose that…", "who": "👵"},
+  {"type": "reply", "says": "Nine dollars for a sandwich? That's highway robbery!", "options": ["I hear you. It's the rent around here, I'm afraid.", "Oh no! Shall I call the police for you right away?", "Yes, that highway is very expensive to drive on."], "tip": "Highway robbery (British: daylight robbery) = far too expensive.", "who": "🧒"},
+  {"type": "reply", "says": "Would you rather I paid in cash?", "options": ["I'd rather you did, if you don't mind.", "I'd rather you do, if you don't mind.", "I'd rather you to pay, if you don't mind."], "tip": "I'd rather you + past simple: I'd rather you did.", "who": "👮‍♀️"},
+  {"type": "reply", "says": "I've got a bone to pick with you.", "options": ["Oh dear. What have I done?", "Great! I'll get you a plate.", "No, thanks. I'm a vegetarian."], "tip": "A bone to pick with somebody = something that you're annoyed about.", "who": "🧑‍🎨"},
+  {"type": "reply", "says": "The food's divine. The chairs, less so.", "options": ["I'll pass that on, both halves of it!", "Thank you! I'm glad you like the chairs.", "Less so? Then I'll bring you more chairs."], "tip": "Less so = not so divine. The adjective is left out.", "who": "👨‍🍳"},
+  {"type": "reply", "says": "No sooner had I sat down than my phone rang.", "options": ["Isn't that always the way? I'll keep your soup warm.", "Then you should sit down much sooner next time.", "No sooner than that, please. We open at nine."], "tip": "No sooner had I… than… = as soon as I sat down, it rang.", "who": "🕺"},
+  {"type": "reply", "says": "Do you ever get tired of bagels?", "options": ["Never have, never will.", "Never did have, never will do have.", "Never haven't, never won't."], "tip": "Never have (got tired), never will (get tired): ellipsis!", "who": "👩‍🎤"},
+  {"type": "reply", "says": "Whoever made this pastrami deserves a medal.", "options": ["I'll tell him that you said so.", "I'll say him that you said so.", "I'll tell whoever that you said it so."], "tip": "Tell + person. 'You said so' = you said that he deserves a medal.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "Forgive me for asking, but are you an actress?", "options": ["I'm trying to be! Until then, it's bagels.", "I'm trying to! Until then, it's bagels.", "I'm trying being! Until then, it's bagels."], "tip": "Are you…? → I'm trying to BE (one). You can't leave out 'be'.", "who": "👩‍💻"},
+  {"type": "reply", "says": "Suppose I wanted to propose to my girlfriend here.", "options": ["I'd be honored! Just don't hide the ring in the soup.", "I'll be honor! When do you want to propose her?", "I suppose so. Would you both like some coffee, then?"], "tip": "Suppose + past = imagine this situation.", "who": "🧔"}
 ]

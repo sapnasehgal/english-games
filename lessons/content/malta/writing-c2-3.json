@@ -1,0 +1,99 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Essay",
+ "title": "The Artist and the Art",
+ "task": "Read these two short texts. **Text 1:** \"A painting doesn't know who painted it. In front of a great picture, we are alone with light, colour and feeling. If only good people were allowed on our walls, most museums would have to close. Let us judge the work, and leave the life to the historians.\" **Text 2:** \"Every poster and every coffee mug tells the world whom we admire. We may enjoy the picture, but its story doesn't end at the frame. When we call a man a genius and smile at the harm he did, we tell the people he hurt that they matter less than a piece of canvas.\" Write an **essay** that **summarises and evaluates** the key points of both texts **in your own words**, and add **your own ideas and examples**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Truth beside the Frame",
+  "parts": [
+   {
+    "label": "The two views",
+    "text": "Both texts ask what we owe to the person behind a masterpiece. The first argues that a work of art stands on its own: a picture knows nothing about its painter, and if only saints could be exhibited, our galleries would be empty. The second replies that admiration is never private. Whom we celebrate, it claims, shows everyone else what we are prepared to overlook.",
+    "note": "Summarise **both texts** in your **own words**."
+   },
+   {
+    "label": "Where the first is right",
+    "text": "The first writer has history on their side. Few of the artists we love would have made pleasant neighbours, and most of their faults are simply lost to us. Besides, beauty has a way of ignoring our opinions. I once spent a whole afternoon in front of a landscape, delighted, sandwich forgotten in my bag, and only learned later that the painter had treated his own brother abominably. The clouds didn't get any worse.",
+    "note": "**Evaluate** the first text. Use an example."
+   },
+   {
+    "label": "Where the second is right",
+    "text": "And yet something did change, and here the second text is harder to dismiss. What troubles me isn't that we hang the picture, but the little smile with which we tell the story. We call the man \"difficult\" or \"larger than life\". Nobody who stood on the other side of all that life ever gets a label on the wall. Talent, in other words, buys a discount that no ordinary person is offered, and those who paid the difference are seldom mentioned in the catalogue.",
+    "note": "**Evaluate** the second text. What does it notice that the first one doesn't?"
+   },
+   {
+    "label": "My own conclusion",
+    "text": "The mistake, I think, is to believe that we have to choose. Taking the picture down teaches us nothing, and leaving it up in silence teaches us something false. Far better to keep the work on the wall and the truth beside it, in letters large enough to read without glasses. We are perfectly capable of holding two thoughts at once: that a hand could do this, and that the same hand did that. Art doesn't make people good. At its best, however, it makes us look more carefully, and there's no reason why we should stop looking at the edge of the frame.",
+    "note": "Add **your own idea**: more than \"both are right\"."
+   }
+  ]
+ },
+ "useful": [
+  "Both texts ask what…",
+  "The first argues that…",
+  "The second replies that…",
+  "…has history on their side",
+  "And yet…, and here the second text is harder to dismiss.",
+  "What troubles me isn't that…, but…",
+  "The mistake, I think, is to believe that…",
+  "Far better to…",
+  "We are perfectly capable of…"
+ ],
+ "think": [
+  "What is the main idea of each text? Can you say it in one sentence each?",
+  "Do you love a song, a book or a film by somebody you wouldn't like to meet?",
+  "Is there a difference between enjoying a work and celebrating its author?",
+  "What should a museum, a radio station or a school do?"
+ ],
+ "plan": [
+  {
+   "label": "The two views",
+   "hint": "Summary in your own words",
+   "starters": [
+    "Both texts ask…",
+    "The first argues that…",
+    "The second replies that…"
+   ]
+  },
+  {
+   "label": "Where the first is right",
+   "hint": "Evaluate + example",
+   "starters": [
+    "The first writer…",
+    "Besides,…",
+    "I once…"
+   ]
+  },
+  {
+   "label": "Where the second is right",
+   "hint": "Evaluate + example",
+   "starters": [
+    "And yet…",
+    "What troubles me is…"
+   ]
+  },
+  {
+   "label": "My own conclusion",
+   "hint": "A third idea",
+   "starters": [
+    "The mistake is to believe that…",
+    "Far better to…",
+    "At its best,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I summarised both texts in my own words (no copying!).",
+  "I evaluated them: where are they strong, and where are they weak?",
+  "I added at least one idea and one example of my own.",
+  "I used at least one **verbless clause** (*Tired and hungry,… / hat in hand*).",
+  "My conclusion says more than \"both are right\"."
+ ],
+ "improve": "Shorten one sentence with a **verbless clause** (for example: *He was a brilliant painter, but he was a terrible neighbour.* → ***A brilliant painter**, he was a terrible neighbour.*)."
+}

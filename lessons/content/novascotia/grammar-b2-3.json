@@ -1,0 +1,151 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 3,
+ "title": "Not Everyone Could Sit Where They Liked",
+ "topic": "everyone, not everyone, no one, hardly anyone + singular verb + they",
+ "explain": [
+  "**everyone, someone, anyone, no one** (and **-body, -thing**) take a **singular** verb, but we say **they / them / their** for the same person: *Everyone **has their** own story. If anyone **calls**, tell **them** I'm out.*",
+  "***Not everyone** liked it* = some people liked it, some didn't. ***No one** liked it* = zero people. To avoid confusion, don't say *Everyone didn't like it*.",
+  "After a negative word (*not, never, hardly, without*), use **any-**: *I **didn't** see **anyone**. **Hardly anyone** came. She left **without** telling **anybody**.* With **no one / nobody**, the verb is positive: *No one **came**.*",
+  "In a positive sentence, **anyone / anybody / anything** = it doesn't matter who or what: ***Anyone** can join. Ask **anybody**. I'll eat **anything**.*",
+  "Add **else** (= other) or an adjective **after** the pronoun: *someone **else**, nobody **famous**, something **strange***. Before *of*, write two words: ***every one of** them, **any one of** us*."
+ ],
+ "examples": [
+  {
+   "en": "**Everybody wants** a good seat, but **not everybody gets** one.",
+   "note": "singular verbs; not everybody = some people don't"
+  },
+  {
+   "en": "**Hardly anyone knew** her name.",
+   "note": "= almost nobody; hardly is already negative"
+  },
+  {
+   "en": "**Someone** has left **their** umbrella on the bus.",
+   "note": "one person, but we say their"
+  },
+  {
+   "en": "**No one else** would do that.",
+   "note": "no one + else = no other person"
+  }
+ ],
+ "es": "*Todo el mundo* = **everyone** + verbo singular: *Everyone **is** here*. *No todo el mundo* = **not everyone**. Sin doble negación: *No vi a nadie* = *I **didn't** see **anybody*** o *I saw **nobody***. *Casi nadie* = **hardly anyone**. *Cualquiera* = **anyone**.",
+ "ca": "*Tothom* = **everyone** + verb singular: *Everyone **is** here*. *No tothom* = **not everyone**. Sense doble negació: *No vaig veure ningú* = *I **didn't** see **anybody*** o *I saw **nobody***. *Gairebé ningú* = **hardly anyone**. *Qualsevol* = **anyone**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ can join our club. You don't need any experience.",
+   "options": [
+    "Anyone",
+    "No one",
+    "Not everyone"
+   ],
+   "explain": "Positive sentence, it doesn't matter who: **anyone**."
+  },
+  {
+   "type": "mcq",
+   "q": "Hardly ___ laughed at his joke.",
+   "options": [
+    "anyone",
+    "no one",
+    "everyone"
+   ],
+   "explain": "*Hardly* is already negative, so use **any-**."
+  },
+  {
+   "type": "mcq",
+   "q": "Everybody should bring ___ own lunch.",
+   "options": [
+    "their",
+    "its",
+    "theirs"
+   ],
+   "explain": "**everybody … their**."
+  },
+  {
+   "type": "gap",
+   "q": "Everyone in the room ___ waiting for an answer. (be)",
+   "answer": "was",
+   "accept": [
+    "is"
+   ],
+   "explain": "Singular verb after **everyone**."
+  },
+  {
+   "type": "gap",
+   "q": "I didn't tell ___ about the party, not even my sister.",
+   "answer": "anyone",
+   "accept": [
+    "anybody"
+   ],
+   "explain": "Negative verb + **any-**."
+  },
+  {
+   "type": "gap",
+   "q": "Not ___ agrees with me, but most people do.",
+   "answer": "everyone",
+   "accept": [
+    "everybody"
+   ],
+   "explain": "**not everyone** = some people don't."
+  },
+  {
+   "type": "fix",
+   "q": "Everybody have their own opinion.",
+   "answer": "Everybody has their own opinion.",
+   "accept": [
+    "Everyone has their own opinion.",
+    "Everybody has got their own opinion."
+   ],
+   "explain": "Singular verb after **everybody**."
+  },
+  {
+   "type": "fix",
+   "q": "I didn't see nobody in the corridor.",
+   "answer": "I didn't see anybody in the corridor.",
+   "accept": [
+    "I didn't see anyone in the corridor.",
+    "I saw nobody in the corridor.",
+    "I saw no one in the corridor.",
+    "I did not see anybody in the corridor."
+   ],
+   "explain": "Only one negative: **didn't … anybody** or **saw nobody**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Is",
+    "there",
+    "anyone",
+    "else",
+    "who",
+    "needs",
+    "a",
+    "ticket"
+   ],
+   "answer": "Is there anyone else who needs a ticket",
+   "accept": [
+    "Is there anyone else who needs a ticket?"
+   ],
+   "explain": "**anyone** + **else** + singular verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Someone",
+    "has",
+    "left",
+    "their",
+    "phone",
+    "in",
+    "the",
+    "kitchen"
+   ],
+   "answer": "Someone has left their phone in the kitchen",
+   "accept": [
+    "Someone has left their phone in the kitchen."
+   ],
+   "explain": "**someone has** … **their**."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "The Superstition I Secretly Believe",
+ "task": "Most of us are perfectly rational, except for one thing. Tell us about **a superstition, a lucky object or a small ritual** that you (or somebody in your family) can't give up. Say **what it is**, **where it comes from**, and **what you really believe**. Aim for honest, not magical. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Clara",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Good Morning, Mr. Magpie",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "I have a degree in physics. I'd like that on the record before I go any further, because every morning, I say good morning to a bird. It has to be a magpie, and it has to be alone. Where I come from, one magpie is bad luck and two are good luck, and the only way to repair the damage is to greet the single one politely and, if possible, ask after his wife. So I do. I do it quietly. I've been known to pretend that I'm on the phone.",
+    "note": "**Confess**. The contrast between you and the habit is what makes it funny."
+   },
+   {
+    "label": "Where it comes from",
+    "text": "It came from my grandfather, who wasn't a foolish man. He drove a bus, and he used to touch his cap to them through the windscreen, with forty people on board. When I was about seven, I asked him whether it really worked. He thought about it for the length of an entire roundabout, and then he said, \"I don't know, love. But I've been polite to a lot of birds, and it's cost me nothing.\"",
+    "note": "Tell the **origin** as a scene, with somebody's exact words."
+   },
+   {
+    "label": "What I really believe",
+    "text": "So do I believe it? No. And yet, if I walk past one without a word, something in my stomach makes a note of it. I used to be ashamed of that. Now I think that a superstition is just a very small ceremony for admitting that we're not in charge. And there's something else. Every time I greet that ridiculous bird, for about half a second, I'm sitting at the front of a bus with my grandfather, and that's worth looking silly for. Good morning, Mr. Magpie. How's your wife? Thank you.",
+    "note": "Be **honest**. What does the habit really give you?"
+   }
+  ]
+ },
+ "useful": [
+  "I'd like that on the record before…",
+  "I've been known to…",
+  "The only way to … is to…",
+  "He wasn't a foolish man.",
+  "It's cost me nothing.",
+  "So do I believe it? No. And yet,…",
+  "I used to be ashamed of…",
+  "That's worth looking silly for."
+ ],
+ "think": [
+  "Which superstition, object or ritual will you choose? How often do you do it?",
+  "Where does it come from? Who taught you?",
+  "What happens, or what do you feel, if you don't do it?",
+  "What does it really give you?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "My confession"
+  },
+  {
+   "label": "Where it comes from",
+   "hint": "A scene + exact words"
+  },
+  {
+   "label": "What I really believe",
+   "hint": "No… and yet…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I described the habit with exact, funny details.",
+  "I told where it comes from as a scene.",
+  "I was honest about what I believe.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is there a difference between a tradition and a superstition?",
+  "Why do rational people still avoid the number thirteen?",
+  "Is it better to be afraid of goblins or to feed them?",
+  "Which modern habits will look like superstitions in two hundred years?"
+ ]
+}

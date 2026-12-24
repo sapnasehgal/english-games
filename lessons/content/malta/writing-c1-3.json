@@ -1,0 +1,97 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Essay",
+ "title": "What Makes Someone a Citizen?",
+ "task": "Your class has discussed **what makes someone a citizen** of a country. You made these notes: **where you were born · how long you have lived there · taking part in the life of the place**. Write an **essay** about **two** of these ideas. Say **which one matters more, and why**. Support your ideas with **examples from your own town or experience**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Man Who Knows Everybody's Name",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "When we ask what makes someone a citizen, the easiest answer is printed on the first page of a passport. A passport, however, only tells us what a state believes. It says nothing about what the neighbours think. In this essay, I will compare two other answers: being born in a place, and taking part in its life.",
+    "note": "Introduce the question and your **two ideas**."
+   },
+   {
+    "label": "Being born there",
+    "text": "Birth has one great advantage: it is simple. No one has to pass an exam, and no one can be told that they are not good enough. Every child starts with the same rights, whoever their parents are. On the other hand, birth is pure chance. I was born in this town because my mother's train was late, and I can hardly take the credit for that.",
+    "note": "What speaks **for** the first idea? What speaks **against** it?"
+   },
+   {
+    "label": "Taking part",
+    "text": "Taking part, by contrast, is a choice, and it is made again every day. In my street lives Mr Adeyemi, who arrived eleven years ago and is still waiting for his papers. He cannot vote. He does, however, know everybody's name, he sweeps the pavement after storms, and when our library was going to close, no one collected more signatures than he did. If anyone deserves to be called a citizen, it is surely someone who behaves like one. Of course, it would be unfair to ask the old, the ill or the shy to prove themselves every week.",
+    "note": "Use a **real example**. Admit **one weakness**."
+   },
+   {
+    "label": "Conclusion",
+    "text": "To conclude, both answers are needed, but they do different jobs. Birth, or a fixed number of years, should be enough to give people their rights, because nobody ought to have to earn those. Taking part is what turns a person with rights into a neighbour. None of us can choose where we are born. All of us can choose whether to sweep the pavement.",
+    "note": "**Which matters more?** Finish with a strong sentence."
+   }
+  ]
+ },
+ "useful": [
+  "When we ask what makes someone…, the easiest answer is…",
+  "In this essay, I will compare…",
+  "It has one great advantage:…",
+  "On the other hand,…",
+  "…, by contrast, is a choice.",
+  "If anyone deserves…, it is…",
+  "Of course, it would be unfair to…",
+  "To conclude, both…, but…",
+  "None of us can choose…"
+ ],
+ "think": [
+  "What does being a citizen mean to you: rights, duties, or a feeling?",
+  "Do you know anyone who belongs to a place without being born there?",
+  "What could be unfair about each of your two ideas?",
+  "Which idea matters more? Can you say why in one sentence?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The question + two ideas",
+   "starters": [
+    "When we ask…",
+    "In this essay, I will compare…"
+   ]
+  },
+  {
+   "label": "Being born there",
+   "hint": "For and against",
+   "starters": [
+    "It has one great advantage:…",
+    "On the other hand,…"
+   ]
+  },
+  {
+   "label": "Taking part",
+   "hint": "A real example + one weakness",
+   "starters": [
+    "By contrast,…",
+    "In my street,…",
+    "Of course,…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "Your answer",
+   "starters": [
+    "To conclude,…",
+    "… matters more because…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I discussed two of the three ideas.",
+  "I said clearly which one matters more.",
+  "I used an example from my own town or experience.",
+  "I used **everyone, no one, anyone** or **none of us** with the right verb.",
+  "My tone is formal and respectful."
+ ],
+ "improve": "Find a sentence with *people* and make it more formal with an indefinite pronoun (for example: *People who want to apply must…* → ***Anyone who wishes** to apply must…*)."
+}

@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Month Without My Phone",
+ "task": "Could you live **without your phone for a month**? Say **what you'd miss most**, **what you'd do instead**, and **whether it would be good for you**. Be honest! Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Dominic",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Nine Days in the Real World",
+  "parts": [
+   {
+    "label": "What I'd miss",
+    "text": "Last summer, my phone fell into a lake, and for nine days, I didn't have one. So I know exactly what I'd miss, and it isn't the games. It's the small things: the map, the weather, and being able to look busy at a party when I don't know anybody.",
+    "note": "What would you **really** miss? Start with something surprising."
+   },
+   {
+    "label": "What I'd do instead",
+    "text": "On the second day, I got lost, and I had to ask a stranger the way. She walked with me for ten minutes and told me all about her parrot. On the fourth day, I was so bored that I repaired my bike. And I read a whole book, up a tree. I'd rather not say how often I still put my hand in my empty pocket.",
+    "note": "Give **two or three examples**."
+   },
+   {
+    "label": "Would it be good for me?",
+    "text": "Would I do it for a month? I'd rather do two weeks, to be honest, and I'd rather my friends did it with me. The hard part isn't being without a phone. It's being the only one without a phone. But it's time I learned to be bored again, because that's when I have my best ideas. Thank you.",
+    "note": "Give your **honest answer** and a **reason**."
+   }
+  ]
+ },
+ "useful": [
+  "What I'd miss most is…",
+  "It isn't…, it's…",
+  "On the second day,…",
+  "I'd rather… than…",
+  "I'd rather not say…",
+  "I'd rather my friends…",
+  "The hard part isn't…, it's…",
+  "It's time I learned to…"
+ ],
+ "think": [
+  "What do you use your phone for every day?",
+  "What would you miss after one hour? And after one week?",
+  "What would you do with the extra time?",
+  "Would it be good for you? Would you do it alone or with friends?"
+ ],
+ "cards": [
+  {
+   "label": "What I'd miss",
+   "hint": "The small things"
+  },
+  {
+   "label": "What I'd do instead",
+   "hint": "Two examples"
+  },
+  {
+   "label": "Would it be good for me?",
+   "hint": "My honest answer"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I gave concrete examples, not only opinions.",
+  "I used **I'd rather** or **it's time** at least once.",
+  "I gave an honest answer at the end.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which five kinds of people would you like in a room for a month?",
+  "Should schools have one day a week without screens?",
+  "What can people learn from being bored?",
+  "Would you rather keep a secret for sixty years or tell it straight away?"
+ ]
+}

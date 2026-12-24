@@ -1,0 +1,86 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "A Day in the Life of a Raven",
+ "task": "You are a **raven at the Tower of London**, or another animal in a **famous place that you know**. Write a short **story** about your day. What **can** you do? What happened **yesterday**? Give your story a **funny or surprising ending**. Use **can / can't** and **could / couldn't**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Biscuit's Big Day",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "My name is Biscuit, and I'm a raven. I live at the Tower of London. I can say \"Hello!\", and I can open bags.",
+    "note": "Say **who** you are, **where** you live and what you **can** do."
+   },
+   {
+    "label": "What happened",
+    "text": "Yesterday morning, I was very hungry. I saw a boy with a big blue bag, and I could smell cheese! He was looking at his phone, so he couldn't see me. I walked behind him and opened the bag.",
+    "note": "Tell the story in the past: *saw, walked, opened* + **could / couldn't**."
+   },
+   {
+    "label": "End",
+    "text": "Suddenly, something said \"Miaow!\" It was only a toy cat, but I flew to the roof very fast. Now the other ravens call me Chicken!",
+    "note": "Finish with a **surprise**. (*Chicken* also means a person who is afraid!)"
+   }
+  ]
+ },
+ "useful": [
+  "My name is…, and I live…",
+  "I can…, but I can't…",
+  "Yesterday morning,",
+  "I could see / hear / smell…",
+  "He couldn't see me.",
+  "Suddenly,",
+  "In the end,",
+  "Now I always…"
+ ],
+ "think": [
+  "Which animal are you? Where do you live?",
+  "What can you do? What can't you do?",
+  "What happened yesterday? Who did you meet?",
+  "What is the surprise at the end?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Who you are, where you live, what you can do",
+   "starters": [
+    "My name is…, and I'm a…",
+    "I live…",
+    "I can…, but I can't…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "Yesterday: one small adventure",
+   "starters": [
+    "Yesterday morning,…",
+    "I saw…",
+    "I could smell…",
+    "He / She couldn't…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "A surprise!",
+   "starters": [
+    "Suddenly,…",
+    "It was only…",
+    "Now everybody calls me…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said who I am and where I live.",
+  "I used **can** or **can't** at the start.",
+  "I used **could** or **couldn't** in the story.",
+  "My verbs are in the past (for example: *saw, went, opened*).",
+  "My story has a funny or surprising ending."
+ ],
+ "improve": "Add a sound or something that somebody says (for example: *\"Kraa!\" I said. \"That's my sandwich!\"*)."
+}

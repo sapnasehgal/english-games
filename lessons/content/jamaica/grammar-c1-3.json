@@ -1,0 +1,141 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 3,
+ "title": "It Wasn't Until… That",
+ "topic": "Emphasis with time: it wasn't until, it was only when, not until",
+ "explain": [
+  "**It wasn't until + time + that** = only then, and not before: *It **wasn't until 1965 that** the law was passed.*",
+  "**It was only when… that:** *It was **only when she laughed that** I recognised her.*",
+  "**More formal: Not until / Only when** at the beginning, and then **question order**: ***Not until** she laughed **did I recognise** her.*",
+  "**It was… that** can put any part of the sentence in the light: *It wasn't the cold **that** surprised me. It was the chimneys.*",
+  "**until + present** for the future, and no extra *not*: *I won't leave until he **comes**.* (never *until he will come* or *until he doesn't come*)"
+ ],
+ "examples": [
+  {
+   "en": "It wasn't **until** midnight **that** the train arrived.",
+   "note": "= it arrived at midnight, and that was late"
+  },
+  {
+   "en": "**Only when** I got home **did I read** the letter.",
+   "note": "formal: question order in the main clause"
+  },
+  {
+   "en": "It was **in the kitchen that** they made friends.",
+   "note": "the place gets the emphasis"
+  },
+  {
+   "en": "Wait here **until I call** you.",
+   "note": "future meaning, present form"
+  }
+ ],
+ "es": "*No fue hasta 1965 **cuando** se aprobó la ley* = *It wasn't until 1965 **that** the law was passed* (con *that*, no con *when*). Y cuidado con el *no* de *hasta que no*: *No me iré hasta que **no** venga* = *I won't leave until he **comes*** (sin negación y en presente).",
+ "ca": "*No va ser fins al 1965 **que** es va aprovar la llei* = *It wasn't until 1965 **that** the law was passed*. I compte amb el *no* de *fins que no*: *No marxaré fins que **no** vingui* = *I won't leave until he **comes*** (sense negació i en present).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It wasn't until the lights came on ___ we saw the cat.",
+   "options": [
+    "that",
+    "than",
+    "what"
+   ],
+   "explain": "**It wasn't until… that**…"
+  },
+  {
+   "type": "mcq",
+   "q": "Not until the next morning ___ that the door had been open all night.",
+   "options": [
+    "did we notice",
+    "we noticed",
+    "we did notice"
+   ],
+   "explain": "**Not until** at the beginning: question order in the main clause."
+  },
+  {
+   "type": "mcq",
+   "q": "I won't say a word until she ___.",
+   "options": [
+    "arrives",
+    "will arrive",
+    "doesn't arrive"
+   ],
+   "explain": "**until** + present, without *not*."
+  },
+  {
+   "type": "gap",
+   "q": "It was only ___ I tried to pay that I noticed my wallet was gone. (one word)",
+   "answer": "when",
+   "explain": "**It was only when… that**…"
+  },
+  {
+   "type": "gap",
+   "q": "It ___ until 1968 that the law covered housing. (be, negative)",
+   "answer": "wasn't",
+   "accept": [
+    "was not"
+   ],
+   "explain": "**It wasn't until… that**…"
+  },
+  {
+   "type": "gap",
+   "q": "It wasn't the price ___ worried her. It was the colour. (one word)",
+   "answer": "that",
+   "accept": [
+    "which"
+   ],
+   "explain": "Emphasis: **It wasn't… that**…"
+  },
+  {
+   "type": "fix",
+   "q": "It wasn't until midnight when the music stopped.",
+   "answer": "It wasn't until midnight that the music stopped.",
+   "explain": "**It wasn't until… that**, not *when*."
+  },
+  {
+   "type": "fix",
+   "q": "Don't open it until I don't tell you.",
+   "answer": "Don't open it until I tell you.",
+   "explain": "No extra negative after **until**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "only",
+    "then",
+    "that",
+    "I",
+    "understood",
+    "the",
+    "joke"
+   ],
+   "answer": "It was only then that I understood the joke",
+   "accept": [
+    "It was only then that I understood the joke."
+   ],
+   "explain": "**It was only then that**…"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Not",
+    "until",
+    "I",
+    "got",
+    "home",
+    "did",
+    "I",
+    "open",
+    "the",
+    "letter"
+   ],
+   "answer": "Not until I got home did I open the letter",
+   "accept": [
+    "Not until I got home did I open the letter."
+   ],
+   "explain": "**Not until…** + question order."
+  }
+ ]
+}

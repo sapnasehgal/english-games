@@ -1,0 +1,77 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "An Animal with a Job",
+ "task": "Choose an animal that **helps people** or **has a job** (a guide dog, a police horse, a sheepdog… or your own pet!). Give a short talk: **what it can do**, **what it can't do** and **why you like it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Ruby",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "My Dog, the Doorbell",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi! I'd like to tell you about my dog, Waffle. He's small, brown and very noisy. He has a job in our house: he's the doorbell!",
+    "note": "Say **who** the animal is and what its **job** is."
+   },
+   {
+    "label": "The job",
+    "text": "Waffle can hear people before they come to the door. He can find my dad's keys, too. But he can't open doors, and he can't keep a secret. When I eat in my bedroom, he tells everybody!",
+    "note": "Say what it **can** and **can't** do. Two or three things are enough."
+   },
+   {
+    "label": "End",
+    "text": "I like Waffle because he always works hard, and he never asks for money. He only wants cheese. Thank you for listening!",
+    "note": "Say **why** you like the animal. A joke is a good ending."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to tell you about…",
+  "Its job is…",
+  "It can…",
+  "It can't…, but it can…",
+  "I like it because…",
+  "It always / never…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "Which animal will you talk about? What is its name?",
+  "What is its job?",
+  "What can it do? What can't it do?",
+  "Why do you like it?"
+ ],
+ "cards": [
+  {
+   "label": "Start",
+   "hint": "Which animal? What job?"
+  },
+  {
+   "label": "The job",
+   "hint": "2 things it can do, 1 it can't"
+  },
+  {
+   "label": "End",
+   "hint": "Why I like it"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **can** and **can't**.",
+  "I didn't say *to* after **can**.",
+  "I looked up from my cue cards (I didn't read).",
+  "I said why I like the animal."
+ ],
+ "discuss": [
+  "Which animals have jobs in your country?",
+  "What could you do when you were five? What couldn't you do?",
+  "Can animals understand people? How do you know?",
+  "Would you like to be the Ravenmaster? Why, or why not?"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 3,
+ "title": "By and Large, High and Dry",
+ "topic": "Fixed pairs and idioms from the sea",
+ "explain": [
+  "**Fixed pairs** have a **fixed order**: *safe and sound, high and dry, by and large*. Nobody has ever come home *sound and safe*.",
+  "**From the sea:** *by and large* = on the whole, *high and dry* = left without help, *hard and fast* = that can't be changed, *the bitter end* = the very end, however unpleasant",
+  "**More from the sea:** *be taken aback* = be surprised, often unpleasantly, *know the ropes* = know how things work, *plain sailing* = easy, *sink or swim* = succeed or fail without help",
+  "**Position:** at the beginning: *By and large, it works.* After the verb: *They left us **high and dry**.* Before a noun, with hyphens: *There are no **hard-and-fast** rules.*",
+  "**Handle with care:** one idiom is a spice, and three are a soup. *By and large, it was touch and go, but we're all in the same boat* sounds like a parody."
+ ],
+ "examples": [
+  {
+   "en": "**By and large**, people prefer the legend.",
+   "note": "= on the whole; originally about sailing in different winds"
+  },
+  {
+   "en": "The airline collapsed and left us **high and dry**.",
+   "note": "= without help, like a ship on a beach"
+  },
+  {
+   "en": "I was **taken aback** by her answer.",
+   "note": "a passive: something takes you aback"
+  },
+  {
+   "en": "Ask Nadia. She **knows the ropes**.",
+   "note": "always the ropes: plural, with the"
+  }
+ ],
+ "es": "En las parejas fijas, el orden no se puede cambiar: *sano y salvo* = *safe and sound* (literalmente, «salvo y sano»). *By and large* = *en general*; *leave somebody high and dry* = *dejar a alguien en la estacada*; *know the ropes* = *conocer el oficio*; *plain sailing* = *coser y cantar*; *a hard-and-fast rule* = *una regla inamovible*.",
+ "ca": "En les parelles fixes, l'ordre no es pot canviar: *sa i estalvi* = *safe and sound* (literalment, «estalvi i sa»). *By and large* = *en general*; *leave somebody high and dry* = *deixar algú a l'estacada*; *know the ropes* = *conèixer l'ofici*; *plain sailing* = *bufar i fer ampolles*; *a hard-and-fast rule* = *una regla inamovible*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The company went bankrupt and left hundreds of travellers high and ___.",
+   "options": [
+    "dry",
+    "low",
+    "wet"
+   ],
+   "explain": "**high and dry** = without help. (*High and low* = everywhere: *I searched high and low.*)"
+  },
+  {
+   "type": "mcq",
+   "q": "There's no hard-and-___ rule about when to use a semicolon.",
+   "options": [
+    "fast",
+    "strong",
+    "firm"
+   ],
+   "explain": "**hard-and-fast** = that can't be changed."
+  },
+  {
+   "type": "mcq",
+   "q": "___, the experiment was a success, although two of the rabbits escaped.",
+   "options": [
+    "By and large",
+    "Large and by",
+    "By the large"
+   ],
+   "explain": "**By and large** = on the whole, in this order."
+  },
+  {
+   "type": "gap",
+   "q": "I was quite taken ___ when the judge burst into song.",
+   "answer": "aback",
+   "explain": "**be taken aback** = be surprised."
+  },
+  {
+   "type": "gap",
+   "q": "Every new member gets a partner who can show them the ___.",
+   "answer": "ropes",
+   "explain": "**show somebody the ropes** = teach them how things work."
+  },
+  {
+   "type": "gap",
+   "q": "The first year was hard, but after that it was plain ___.",
+   "answer": "sailing",
+   "explain": "**plain sailing** = easy, without problems."
+  },
+  {
+   "type": "fix",
+   "q": "After a night in the mountains, they came home sound and safe.",
+   "answer": "After a night in the mountains, they came home safe and sound.",
+   "explain": "A fixed pair: **safe and sound**."
+  },
+  {
+   "type": "fix",
+   "q": "There were problems, but she stayed to the bitter ending.",
+   "answer": "There were problems, but she stayed to the bitter end.",
+   "accept": [
+    "There were problems, but she stayed until the bitter end."
+   ],
+   "explain": "The idiom is **the bitter end**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "told",
+    "me",
+    "anything",
+    "and",
+    "it",
+    "was",
+    "sink",
+    "or",
+    "swim"
+   ],
+   "answer": "Nobody told me anything and it was sink or swim",
+   "accept": [
+    "Nobody told me anything and it was sink or swim."
+   ],
+   "explain": "**sink or swim** = succeed or fail without help."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Getting",
+    "the",
+    "piano",
+    "upstairs",
+    "was",
+    "anything",
+    "but",
+    "plain",
+    "sailing"
+   ],
+   "answer": "Getting the piano upstairs was anything but plain sailing",
+   "accept": [
+    "Getting the piano upstairs was anything but plain sailing."
+   ],
+   "explain": "**anything but plain sailing** = very difficult."
+  }
+ ]
+}

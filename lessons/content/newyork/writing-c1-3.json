@@ -1,0 +1,99 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "How to Spot a False Story",
+ "task": "Your school's website is starting a page called **\"Think Before You Share\"**. Write an **article** for people of your age with the title **\"How to Spot a False Story\"**. Begin with **something false that you, your friends or your family once believed**, explain **why it was so easy to believe**, and give **three or four practical tips**. Your tone should be **helpful and humorous**, never superior.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "My Mother and the Free Giraffe",
+  "parts": [
+   {
+    "label": "Hook",
+    "text": "Last spring, my mother told the whole family that a local zoo was giving away a baby giraffe. All you had to do was share the post. She is a dentist. She has a university degree and an extremely good memory. For two days, she measured our yard.",
+    "note": "Begin with a **true, specific story**. Laugh with people, not at them."
+   },
+   {
+    "label": "Why we fall for it",
+    "text": "How does a highly intelligent person end up measuring a yard for a giraffe? Easily, as it turns out. The post had an adorable photo, it came from a friend, and it asked her to act fast. False stories rarely look false. They look like good news, or like proof that we were right all along. The moment we feel delighted, furious or afraid, we stop checking.",
+    "note": "Explain the **psychology** simply. Include yourself: *we*, not *they*."
+   },
+   {
+    "label": "What to do",
+    "text": "So here is what my mother and I do now. First, we wait. If a story still seems important after ten minutes and a glass of water, it may be worth sharing. Second, we look for the original source, not a friend of a friend of a zoo. Third, we ask who gains something if we believe it. And finally, we search for the picture itself. Our giraffe had been \"given away\" by nine different zoos since 2016, and it was suspiciously small in every one of them.",
+    "note": "Give **practical tips** that people can remember. Order them clearly."
+   },
+   {
+    "label": "Ending",
+    "text": "None of this makes you a cynic. It is perfectly possible to love amazing stories and still ask them for identification at the door. My mother, I should add, has completely recovered. The yard is still available.",
+    "note": "Return to your **opening story** and leave the reader smiling."
+   }
+  ]
+ },
+ "useful": [
+  "How does a highly intelligent person…?",
+  "as it turns out",
+  "False stories rarely…",
+  "The moment we feel…, we…",
+  "First, …; second, …; finally, …",
+  "Who gains something if…?",
+  "suspiciously…",
+  "It is perfectly possible to…",
+  "None of this makes you…"
+ ],
+ "think": [
+  "What false story did you, a friend or a family member once believe? What happened?",
+  "What made it so believable? (a photo, a famous name, a strong emotion…)",
+  "Which three or four tips would really help people of your age?",
+  "How can you end without sounding like a teacher?"
+ ],
+ "plan": [
+  {
+   "label": "Hook",
+   "hint": "A true, specific, funny story",
+   "starters": [
+    "Last…, my… told everyone that…",
+    "For two days,…"
+   ]
+  },
+  {
+   "label": "Why we fall for it",
+   "hint": "The psychology, with *we*",
+   "starters": [
+    "How does…?",
+    "The moment we feel…, we…",
+    "False stories rarely look…"
+   ]
+  },
+  {
+   "label": "What to do",
+   "hint": "3 or 4 clear, practical tips",
+   "starters": [
+    "So here is what I do now.",
+    "First,…",
+    "Ask yourself who…"
+   ]
+  },
+  {
+   "label": "Ending",
+   "hint": "Return to your story",
+   "starters": [
+    "None of this makes you…",
+    "It is perfectly possible to…",
+    "As for my…,"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article begins with a specific, true story.",
+  "I explained why false stories are easy to believe.",
+  "I gave three or four tips that people can really use.",
+  "I used at least three natural adverb + adjective pairs (*highly unlikely, suspiciously cheap…*).",
+  "I sound helpful, not superior."
+ ],
+ "improve": "Replace one *very* with a better partner (for example: *very unlikely* → *highly unlikely*; *very cheap* → *suspiciously cheap*)."
+}

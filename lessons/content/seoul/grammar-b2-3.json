@@ -1,0 +1,142 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 3,
+ "title": "If Only!",
+ "topic": "I wish, if only",
+ "explain": [
+  "**wish + past simple** = you want the **present** to be different: *I wish I **knew** the answer* (I don't). *I wish it **weren't** Monday* (or *wasn't*).",
+  "**wish + past perfect** = you're sorry about the **past**: *I wish I **had slept** more* (I didn't). *I wish I **hadn't said** that* (I did).",
+  "**wish + would** = you want somebody or something **else** to change, often because you're annoyed: *I wish you **would listen**. I wish it **would stop** raining.* About yourself, use **could**: *I wish I **could** sing.*",
+  "**If only** means the same, but it's stronger: ***If only** I **had** more time! **If only** she **had told** me!*",
+  "For something that is really possible, use **hope**, not *wish*: *I **hope** you **pass** your exam.* But with a noun: *I **wish you luck**.*"
+ ],
+ "examples": [
+  {
+   "en": "I **wish I had** a dog.",
+   "note": "present: I don't have one"
+  },
+  {
+   "en": "I **wish I hadn't eaten** the whole pizza.",
+   "note": "past: I ate it, and now I'm sorry"
+  },
+  {
+   "en": "I **wish they would turn** the music down.",
+   "note": "I'm annoyed, and I want them to change"
+  },
+  {
+   "en": "**If only we had left** earlier!",
+   "note": "past, and stronger than I wish"
+  }
+ ],
+ "es": "*Ojalá* = **I wish / if only**, y el tiempo da un paso atrás: *Ojalá supiera* = ***I wish I knew***; *Ojalá hubiera dormido más* = ***I wish I had slept more***. Para algo posible, **hope**: *Ojalá apruebes* = *I **hope** you pass* (no *I wish you pass*).",
+ "ca": "*Tant de bo* = **I wish / if only**, i el temps fa un pas enrere: *Tant de bo ho sabés* = ***I wish I knew***; *Tant de bo hagués dormit més* = ***I wish I had slept more***. Per a una cosa possible, **hope**: *Tant de bo aprovis* = *I **hope** you pass* (no *I wish you pass*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I wish I ___ how to swim. Everybody's in the pool!",
+   "options": [
+    "knew",
+    "know",
+    "would know"
+   ],
+   "explain": "Present: **wish** + past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "If only we ___ earlier! The last train has just left.",
+   "options": [
+    "had left",
+    "left",
+    "would leave"
+   ],
+   "explain": "Past: **if only** + past perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "I wish you ___ singing that song. It's been two hours!",
+   "options": [
+    "would stop",
+    "stop",
+    "will stop"
+   ],
+   "explain": "You want somebody else to change: **wish … would**."
+  },
+  {
+   "type": "gap",
+   "q": "Those shoes were a mistake. I wish I ___ bought them. (negative)",
+   "answer": "hadn't",
+   "accept": [
+    "had not"
+   ],
+   "explain": "Past: **wish** + past perfect."
+  },
+  {
+   "type": "gap",
+   "q": "I ___ you feel better tomorrow. (hope / wish)",
+   "answer": "hope",
+   "explain": "It's really possible, so use **hope**."
+  },
+  {
+   "type": "gap",
+   "q": "It's raining again. If only it ___ sunny! (be)",
+   "answer": "were",
+   "accept": [
+    "was"
+   ],
+   "explain": "Present: **if only** + past simple. *Was* is common in conversation."
+  },
+  {
+   "type": "fix",
+   "q": "I wish I can come to your party.",
+   "answer": "I wish I could come to your party.",
+   "explain": "**wish** + past form: *can → **could***."
+  },
+  {
+   "type": "fix",
+   "q": "I wish I studied more for yesterday's test.",
+   "answer": "I wish I had studied more for yesterday's test.",
+   "accept": [
+    "I wish I'd studied more for yesterday's test.",
+    "I wish that I had studied more for yesterday's test."
+   ],
+   "explain": "*Yesterday* is past: **wish** + past perfect."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "wish",
+    "I",
+    "had",
+    "listened",
+    "to",
+    "your",
+    "advice"
+   ],
+   "answer": "I wish I had listened to your advice",
+   "accept": [
+    "I wish I had listened to your advice."
+   ],
+   "explain": "**wish** + past perfect = I didn't listen."
+  },
+  {
+   "type": "order",
+   "words": [
+    "If",
+    "only",
+    "somebody",
+    "had",
+    "told",
+    "me",
+    "the",
+    "truth"
+   ],
+   "answer": "If only somebody had told me the truth",
+   "accept": [
+    "If only somebody had told me the truth!"
+   ],
+   "explain": "**If only** + past perfect."
+  }
+ ]
+}

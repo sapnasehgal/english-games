@@ -1,0 +1,141 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 3,
+ "title": "They've Got Used to It",
+ "topic": "be used to, get used to (and used to)",
+ "explain": [
+  "**be used to + -ing / noun** = something is normal for you now: *She's **used to getting up** early. I'm **used to the noise**.*",
+  "**get used to + -ing / noun** = it is becoming normal: *I'm slowly **getting used to driving** on the left. You'll soon **get used to it**.*",
+  "Here, **to** is a preposition, so a verb after it takes **-ing**: *I'm used to **studying** alone* (not *used to study*).",
+  "Don't confuse them with **used to + infinitive**, for past habits that are finished: *He **used to work** in a shoe shop* (= he doesn't now).",
+  "You can change the tense of *be* and *get*: *I **wasn't used to** it. I've **got used to** it. I'll never **get used to** it!*"
+ ],
+ "examples": [
+  {
+   "en": "I'm **used to working** at night.",
+   "note": "= it's normal for me; I don't find it strange"
+  },
+  {
+   "en": "It took me a month to **get used to** my new glasses.",
+   "note": "= they slowly became normal"
+  },
+  {
+   "en": "We **used to live** in Leeds.",
+   "note": "= in the past, but not now"
+  },
+  {
+   "en": "**Are** you **used to** the weather yet?",
+   "note": "a question about what feels normal now"
+  }
+ ],
+ "es": "*Estar acostumbrado a* = **be used to + -ing**; *acostumbrarse a* = **get used to + -ing**; *solía / antes vivía* = **used to + infinitivo**: *I used to live here*.",
+ "ca": "*Estar acostumat a* = **be used to + -ing**; *acostumar-se a* = **get used to + -ing**; *solia / abans vivia* = **used to + infinitiu**: *I used to live here*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'm not used to ___ up so early!",
+   "options": [
+    "getting",
+    "get",
+    "got"
+   ],
+   "explain": "**be used to** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "At first the noise annoyed us, but we soon got used ___ it.",
+   "options": [
+    "to",
+    "with",
+    "at"
+   ],
+   "explain": "**get used to** something."
+  },
+  {
+   "type": "mcq",
+   "q": "My mum ___ drive a taxi, but now she's a teacher.",
+   "options": [
+    "used to",
+    "is used to",
+    "gets used to"
+   ],
+   "explain": "A past habit or job that is finished: **used to** + infinitive."
+  },
+  {
+   "type": "gap",
+   "q": "Don't worry! You'll soon ___ used to your new school.",
+   "answer": "get",
+   "accept": [
+    "become",
+    "grow"
+   ],
+   "explain": "**get used to** = become comfortable with something new."
+  },
+  {
+   "type": "gap",
+   "q": "Night nurses are used to ___ during the day. (sleep)",
+   "answer": "sleeping",
+   "explain": "**be used to** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "There ___ to be a cinema here, but now it's a gym.",
+   "answer": "used",
+   "explain": "**used to** + infinitive for something in the past that is different now."
+  },
+  {
+   "type": "fix",
+   "q": "I'm used to drive on the left now.",
+   "answer": "I'm used to driving on the left now.",
+   "accept": [
+    "I am used to driving on the left now.",
+    "Now I'm used to driving on the left."
+   ],
+   "explain": "**be used to** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "He got used to live without a car.",
+   "answer": "He got used to living without a car.",
+   "explain": "**get used to** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Are",
+    "you",
+    "used",
+    "to",
+    "studying",
+    "without",
+    "your",
+    "phone"
+   ],
+   "answer": "Are you used to studying without your phone",
+   "accept": [
+    "Are you used to studying without your phone?"
+   ],
+   "explain": "**be used to** + **-ing** in a question."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I'll",
+    "never",
+    "get",
+    "used",
+    "to",
+    "the",
+    "taste",
+    "of",
+    "coffee"
+   ],
+   "answer": "I'll never get used to the taste of coffee",
+   "accept": [
+    "I'll never get used to the taste of coffee."
+   ],
+   "explain": "**get used to** + noun."
+  }
+ ]
+}

@@ -1,312 +1,702 @@
 {
- "songs": [
-  {
-   "title": "Never Had I",
-   "topic": "Wonder",
-   "grammar": "Inversion for emphasis",
-   "lines": [
-    "Never ___ I seen a sky so wide,",
-    "Nor felt the pull of such a ___.",
-    "Not until you called my name",
-    "___ I know I'd never be the same.",
-    "Rarely ___ the stars align,",
-    "But tonight they're yours and ___.",
-    "Little ___ I know that from that night",
-    "My world would fill with so much ___."
-   ],
-   "gaps": [
+  "songs": [
     {
-     "options": [
-      "had",
-      "I had",
-      "did"
-     ],
-     "why": "Never + had + subject: Never had I seen."
+      "title": "Never Had I",
+      "topic": "Wonder",
+      "grammar": "Inversion for emphasis",
+      "lines": [
+        "Never ___ I seen a sky so wide,",
+        "Nor felt the pull of such a ___.",
+        "Not until you called my name",
+        "___ I know I'd never be the same.",
+        "Rarely ___ the stars align,",
+        "But tonight they're yours and ___.",
+        "Little ___ I know that from that night",
+        "My world would fill with so much ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "had",
+            "I had",
+            "did"
+          ],
+          "why": "Never + had + subject: Never had I seen."
+        },
+        {
+          "options": [
+            "tide",
+            "wave",
+            "storm"
+          ],
+          "why": "\"Tide\" rhymes with \"wide\", and a tide pulls."
+        },
+        {
+          "options": [
+            "did",
+            "had",
+            "do"
+          ],
+          "why": "Not until … + did + subject + verb: did I know."
+        },
+        {
+          "options": [
+            "do",
+            "are",
+            "does"
+          ],
+          "why": "Rarely + do + subject: Rarely do the stars align (\"stars\" is plural)."
+        },
+        {
+          "options": [
+            "mine",
+            "my",
+            "me"
+          ],
+          "why": "Possessive pronoun: yours and mine. It rhymes with \"align\"."
+        },
+        {
+          "options": [
+            "did",
+            "had",
+            "do"
+          ],
+          "why": "Little + did + subject: Little did I know."
+        },
+        {
+          "options": [
+            "light",
+            "bright",
+            "lights"
+          ],
+          "why": "Uncountable \"light\" after \"so much\". It rhymes with \"night\"."
+        }
+      ]
     },
     {
-     "options": [
-      "tide",
-      "wave",
-      "storm"
-     ],
-     "why": "\"Tide\" rhymes with \"wide\", and a tide pulls."
+      "title": "If I Had Listened",
+      "topic": "Regret",
+      "grammar": "Mixed conditionals",
+      "lines": [
+        "If I ___ listened when you spoke,",
+        "I ___ be laughing at your joke.",
+        "If I were braver, I ___ have tried,",
+        "Instead of watching from the ___.",
+        "Had we ___ on that crowded train,",
+        "We might be dancing in the ___.",
+        "But \"if\" is such a little word,",
+        "And half my songs were never ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "had",
+            "have",
+            "would"
+          ],
+          "why": "Past condition: if I had listened."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "had"
+          ],
+          "why": "Mixed conditional: past condition → present result: I would be laughing (now). \"Joke\" rhymes with \"spoke\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "had"
+          ],
+          "why": "Mixed conditional: present trait (I'm not brave) → past result: I would have tried."
+        },
+        {
+          "options": [
+            "side",
+            "back",
+            "door"
+          ],
+          "why": "\"Watching from the side\" means not taking part. It rhymes with \"tried\"."
+        },
+        {
+          "options": [
+            "met",
+            "meet",
+            "meeting"
+          ],
+          "why": "Inverted third conditional: Had we met (= If we had met)."
+        },
+        {
+          "options": [
+            "rain",
+            "snow",
+            "sun"
+          ],
+          "why": "\"Rain\" rhymes with \"train\"."
+        },
+        {
+          "options": [
+            "heard",
+            "hear",
+            "hearing"
+          ],
+          "why": "Passive: were never heard. It rhymes with \"word\"."
+        }
+      ]
     },
     {
-     "options": [
-      "did",
-      "had",
-      "do"
-     ],
-     "why": "Not until … + did + subject + verb: did I know."
+      "title": "Should Have Known",
+      "topic": "Heartbreak",
+      "grammar": "Past modals of deduction and regret",
+      "lines": [
+        "I should have ___ when the lights went low,",
+        "You must have ___ me there, but you let me go.",
+        "You might have ___, you could have tried,",
+        "But you ___ have felt what I felt inside.",
+        "I needn't have ___ all night by the phone,",
+        "I could have ___ that I'd end up alone.",
+        "Now all the words we ___ have said",
+        "Are echoes dancing in my ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "known",
+            "knew",
+            "know"
+          ],
+          "why": "Modal + have + past participle: should have known."
+        },
+        {
+          "options": [
+            "seen",
+            "saw",
+            "see"
+          ],
+          "why": "Must have + past participle: you must have seen me (I'm sure you did)."
+        },
+        {
+          "options": [
+            "called",
+            "call",
+            "calling"
+          ],
+          "why": "Might have + past participle: might have called."
+        },
+        {
+          "options": [
+            "can't",
+            "mustn't",
+            "shouldn't"
+          ],
+          "why": "Can't have = I'm sure it didn't happen. \"Mustn't have\" isn't used for deduction."
+        },
+        {
+          "options": [
+            "waited",
+            "wait",
+            "waiting"
+          ],
+          "why": "Needn't have + past participle: I waited, but it wasn't necessary."
+        },
+        {
+          "options": [
+            "guessed",
+            "guess",
+            "guessing"
+          ],
+          "why": "Could have + past participle: could have guessed."
+        },
+        {
+          "options": [
+            "should",
+            "must",
+            "can"
+          ],
+          "why": "\"The words we should have said\" is a regret about the past."
+        },
+        {
+          "options": [
+            "head",
+            "bed",
+            "heart"
+          ],
+          "why": "\"Head\" rhymes with \"said\", and echoes are in your head."
+        }
+      ]
     },
     {
-     "options": [
-      "do",
-      "are",
-      "does"
-     ],
-     "why": "Rarely + do + subject: Rarely do the stars align (\"stars\" is plural)."
+      "title": "Two Languages",
+      "topic": "A new life abroad",
+      "grammar": "Participle clauses",
+      "lines": [
+        "___ crossed the ocean, I stood on the shore,",
+        "A stranger to all I had known ___.",
+        "___ by the city, its noise and its light,",
+        "I wandered the streets till the edge of the ___.",
+        "___ nothing at first, I learned word by word,",
+        "Till songs in a new tongue were finally ___.",
+        "Now, ___ in two languages, both of them true,",
+        "I'm singing this song from my heart back to ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "Having",
+            "Had",
+            "Have"
+          ],
+          "why": "Perfect participle clause: Having crossed = after I had crossed."
+        },
+        {
+          "options": [
+            "before",
+            "ago",
+            "again"
+          ],
+          "why": "\"All I had known before\". \"Before\" rhymes with \"shore\"."
+        },
+        {
+          "options": [
+            "Dazzled",
+            "Dazzling",
+            "Dazzle"
+          ],
+          "why": "Past participle clause (passive meaning): I was dazzled by the city."
+        },
+        {
+          "options": [
+            "night",
+            "day",
+            "dark"
+          ],
+          "why": "\"The edge of the night\". \"Night\" rhymes with \"light\"."
+        },
+        {
+          "options": [
+            "Knowing",
+            "Known",
+            "Knew"
+          ],
+          "why": "Present participle clause (active meaning): Because I knew nothing → Knowing nothing."
+        },
+        {
+          "options": [
+            "heard",
+            "hear",
+            "hearing"
+          ],
+          "why": "Passive: were finally heard. It rhymes with \"word\"."
+        },
+        {
+          "options": [
+            "living",
+            "lived",
+            "live"
+          ],
+          "why": "Present participle clause: living = as I live now."
+        },
+        {
+          "options": [
+            "you",
+            "me",
+            "them"
+          ],
+          "why": "\"You\" rhymes with \"true\", and the singer is speaking to the listener."
+        }
+      ]
     },
     {
-     "options": [
-      "mine",
-      "my",
-      "me"
-     ],
-     "why": "Possessive pronoun: yours and mine. It rhymes with \"align\"."
+      "title": "Never Have, Never Will",
+      "topic": "A promise",
+      "grammar": "Ellipsis: leaving words out",
+      "lines": [
+        "You say I'll forget you. I never ___,",
+        "You say I should run, but I'm standing here ___.",
+        "They told me to leave. I said, \"I'd rather ___.\"",
+        "They told me to give you the little I've ___.",
+        "Will somebody wait for you? Yes, I hope ___.",
+        "And will I be there? Well, I think that you know.",
+        "I've never told lies, and I'm not going ___,",
+        "The one thing I've got is the truth, and it's you."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "will",
+            "won't",
+            "am"
+          ],
+          "why": "I never will (forget you): the main verb is left out."
+        },
+        {
+          "options": [
+            "still",
+            "now",
+            "up"
+          ],
+          "why": "\"Still\" rhymes with \"will\"."
+        },
+        {
+          "options": [
+            "not",
+            "don't",
+            "no"
+          ],
+          "why": "I'd rather not (leave)."
+        },
+        {
+          "options": [
+            "got",
+            "have",
+            "own"
+          ],
+          "why": "\"Got\" rhymes with \"not\"."
+        },
+        {
+          "options": [
+            "so",
+            "it",
+            "that"
+          ],
+          "why": "I hope so = I hope that they will."
+        },
+        {
+          "options": [
+            "to",
+            "it",
+            "so"
+          ],
+          "why": "I'm not going to (tell lies): keep the \"to\"."
+        }
+      ]
     },
     {
-     "options": [
-      "did",
-      "had",
-      "do"
-     ],
-     "why": "Little + did + subject: Little did I know."
+      "title": "What I Remember",
+      "topic": "Thank you",
+      "grammar": "Cleft sentences",
+      "lines": [
+        "___ I remember is not what you said,",
+        "It's the soup that you brought when I stayed in my ___.",
+        "It wasn't the flowers, it wasn't the card,",
+        "It was you ___ stayed on when the staying was ___.",
+        "All I ___ was be sad, all you did was be there,",
+        "With a terrible joke and a comb for my ___.",
+        "What friendship comes down to, when all's said and done,",
+        "Is two people laughing at jokes made for one."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "What",
+            "That",
+            "Which"
+          ],
+          "why": "What I remember = the thing that I remember."
+        },
+        {
+          "options": [
+            "bed",
+            "room",
+            "house"
+          ],
+          "why": "\"Bed\" rhymes with \"said\"."
+        },
+        {
+          "options": [
+            "who",
+            "whose",
+            "what"
+          ],
+          "why": "It was you who… puts the focus on \"you\"."
+        },
+        {
+          "options": [
+            "hard",
+            "tough",
+            "long"
+          ],
+          "why": "\"Hard\" rhymes with \"card\"."
+        },
+        {
+          "options": [
+            "did",
+            "was",
+            "made"
+          ],
+          "why": "All I did was + base verb."
+        },
+        {
+          "options": [
+            "hair",
+            "head",
+            "face"
+          ],
+          "why": "\"Hair\" rhymes with \"there\"."
+        }
+      ]
     },
     {
-     "options": [
-      "light",
-      "bright",
-      "lights"
-     ],
-     "why": "Uncountable \"light\" after \"so much\". It rhymes with \"night\"."
+      "title": "I'd Rather You Didn't",
+      "topic": "Living together",
+      "grammar": "I'd rather, it's time, I wish",
+      "lines": [
+        "I'd rather you ___ play drums before eight,",
+        "I'd rather not find your old socks on my ___.",
+        "It's time that you ___ how to close the front door,",
+        "And I wish that you ___ leave crumbs on the floor.",
+        "But now that you've gone, it's as quiet as ___,",
+        "And I'd rather you ___ decided to go.",
+        "So come back tomorrow, and bring all your noise,",
+        "Your drums and your crumbs and your mountain of toys."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "didn't",
+            "don't",
+            "won't"
+          ],
+          "why": "I'd rather you + past simple."
+        },
+        {
+          "options": [
+            "plate",
+            "chair",
+            "floor"
+          ],
+          "why": "\"Plate\" rhymes with \"eight\"."
+        },
+        {
+          "options": [
+            "learned",
+            "are learning",
+            "will learn"
+          ],
+          "why": "It's time + past simple."
+        },
+        {
+          "options": [
+            "wouldn't",
+            "don't",
+            "won't"
+          ],
+          "why": "I wish you wouldn't + base verb: an annoying habit."
+        },
+        {
+          "options": [
+            "snow",
+            "night",
+            "dust"
+          ],
+          "why": "\"Snow\" rhymes with \"go\"."
+        },
+        {
+          "options": [
+            "hadn't",
+            "haven't",
+            "wouldn't"
+          ],
+          "why": "I'd rather + past perfect: about the past."
+        }
+      ]
+    },
+    {
+      "title": "Nothing but Blue",
+      "topic": "A quiet day",
+      "grammar": "Hardly any, nothing but, anything but, anyone… they",
+      "lines": [
+        "There's hardly ___ cloud, there is nothing but blue,",
+        "There's no one I'd rather be sitting next ___.",
+        "It's anything ___ easy to be on your own,",
+        "But nothing's as cold as a heart made of ___.",
+        "So if anyone asks you, tell ___ that I'm gone,",
+        "And I've left all the lights in the living room ___.",
+        "I'm off to wherever the evening is warm,",
+        "With nobody's umbrella and no sign of storm."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "a",
+            "no",
+            "none"
+          ],
+          "why": "Hardly a cloud = almost no clouds. \"Hardly\" is already negative, so never \"hardly no\"."
+        },
+        {
+          "options": [
+            "to",
+            "by",
+            "of"
+          ],
+          "why": "Next to somebody. \"To\" rhymes with \"blue\"."
+        },
+        {
+          "options": [
+            "but",
+            "than",
+            "as"
+          ],
+          "why": "Anything but easy = not easy at all."
+        },
+        {
+          "options": [
+            "stone",
+            "ice",
+            "iron"
+          ],
+          "why": "\"Stone\" rhymes with \"own\"."
+        },
+        {
+          "options": [
+            "them",
+            "they",
+            "it"
+          ],
+          "why": "We don't know who it is, so: anyone → them."
+        },
+        {
+          "options": [
+            "on",
+            "up",
+            "out"
+          ],
+          "why": "\"On\" rhymes with \"gone\"."
+        }
+      ]
+    },
+    {
+      "title": "However Long It Takes",
+      "topic": "Never giving up",
+      "grammar": "However, whatever, much as",
+      "lines": [
+        "___ long it takes me, I'll get there, you'll see,",
+        "No matter how rough or how far it may ___.",
+        "___ they tell me, I'll keep walking on,",
+        "I'll still be here singing when they are long ___.",
+        "Much ___ I'd like to arrive there today,",
+        "The best of the view is the view on the ___.",
+        "So whoever you are, and wherever you've been,",
+        "Come walk with me now through the grey and the green."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "However",
+            "Whatever",
+            "Whenever"
+          ],
+          "why": "However + adjective or adverb: however long."
+        },
+        {
+          "options": [
+            "be",
+            "go",
+            "run"
+          ],
+          "why": "May + base verb. \"Be\" rhymes with \"see\"."
+        },
+        {
+          "options": [
+            "Whatever",
+            "However",
+            "Whoever"
+          ],
+          "why": "Whatever they tell me = it doesn't matter what they tell me."
+        },
+        {
+          "options": [
+            "gone",
+            "left",
+            "away"
+          ],
+          "why": "Long gone = they left a long time ago. It rhymes with \"on\"."
+        },
+        {
+          "options": [
+            "as",
+            "than",
+            "that"
+          ],
+          "why": "Much as I'd like to = although I'd like to."
+        },
+        {
+          "options": [
+            "way",
+            "road",
+            "path"
+          ],
+          "why": "\"Way\" rhymes with \"today\"."
+        }
+      ]
+    },
+    {
+      "title": "They Say",
+      "topic": "Rumours",
+      "grammar": "Reporting structures: I'm said to, it's believed that",
+      "lines": [
+        "I'm said ___ have a secret, I'm thought to be rich,",
+        "There are rumours about me, I'll never know ___.",
+        "It's ___ that I danced with a queen in the rain,",
+        "And I'm known to have slept on an overnight ___.",
+        "I'm reported to ___ swum with a whale and a shark,",
+        "The truth is, I'm frightened to walk in the ___.",
+        "So tell them I'm brave, tell them all that I flew:",
+        "I'd rather have rumours than nothing from you."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "to",
+            "that",
+            "for"
+          ],
+          "why": "I'm said to have… = people say that I have…"
+        },
+        {
+          "options": [
+            "which",
+            "who",
+            "that"
+          ],
+          "why": "Which (of them). It rhymes with \"rich\"."
+        },
+        {
+          "options": [
+            "believed",
+            "believing",
+            "believe"
+          ],
+          "why": "It is believed that… = people believe that…"
+        },
+        {
+          "options": [
+            "train",
+            "bus",
+            "boat"
+          ],
+          "why": "\"Train\" rhymes with \"rain\"."
+        },
+        {
+          "options": [
+            "have",
+            "had",
+            "having"
+          ],
+          "why": "To have + past participle: about the past."
+        },
+        {
+          "options": [
+            "dark",
+            "night",
+            "fog"
+          ],
+          "why": "\"Dark\" rhymes with \"shark\"."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "If I Had Listened",
-   "topic": "Regret",
-   "grammar": "Mixed conditionals",
-   "lines": [
-    "If I ___ listened when you spoke,",
-    "I ___ be laughing at your joke.",
-    "If I were braver, I ___ have tried,",
-    "Instead of watching from the ___.",
-    "Had we ___ on that crowded train,",
-    "We might be dancing in the ___.",
-    "But \"if\" is such a little word,",
-    "And half my songs were never ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "had",
-      "have",
-      "would"
-     ],
-     "why": "Past condition: if I had listened."
-    },
-    {
-     "options": [
-      "would",
-      "will",
-      "had"
-     ],
-     "why": "Mixed conditional: past condition → present result: I would be laughing (now). \"Joke\" rhymes with \"spoke\"."
-    },
-    {
-     "options": [
-      "would",
-      "will",
-      "had"
-     ],
-     "why": "Mixed conditional: present trait (I'm not brave) → past result: I would have tried."
-    },
-    {
-     "options": [
-      "side",
-      "back",
-      "door"
-     ],
-     "why": "\"Watching from the side\" means not taking part. It rhymes with \"tried\"."
-    },
-    {
-     "options": [
-      "met",
-      "meet",
-      "meeting"
-     ],
-     "why": "Inverted third conditional: Had we met (= If we had met)."
-    },
-    {
-     "options": [
-      "rain",
-      "snow",
-      "sun"
-     ],
-     "why": "\"Rain\" rhymes with \"train\"."
-    },
-    {
-     "options": [
-      "heard",
-      "hear",
-      "hearing"
-     ],
-     "why": "Passive: were never heard. It rhymes with \"word\"."
-    }
-   ]
-  },
-  {
-   "title": "Should Have Known",
-   "topic": "Heartbreak",
-   "grammar": "Past modals of deduction and regret",
-   "lines": [
-    "I should have ___ when the lights went low,",
-    "You must have ___ me there, but you let me go.",
-    "You might have ___, you could have tried,",
-    "But you ___ have felt what I felt inside.",
-    "I needn't have ___ all night by the phone,",
-    "I could have ___ that I'd end up alone.",
-    "Now all the words we ___ have said",
-    "Are echoes dancing in my ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "known",
-      "knew",
-      "know"
-     ],
-     "why": "Modal + have + past participle: should have known."
-    },
-    {
-     "options": [
-      "seen",
-      "saw",
-      "see"
-     ],
-     "why": "Must have + past participle: you must have seen me (I'm sure you did)."
-    },
-    {
-     "options": [
-      "called",
-      "call",
-      "calling"
-     ],
-     "why": "Might have + past participle: might have called."
-    },
-    {
-     "options": [
-      "can't",
-      "mustn't",
-      "shouldn't"
-     ],
-     "why": "Can't have = I'm sure it didn't happen. \"Mustn't have\" isn't used for deduction."
-    },
-    {
-     "options": [
-      "waited",
-      "wait",
-      "waiting"
-     ],
-     "why": "Needn't have + past participle: I waited, but it wasn't necessary."
-    },
-    {
-     "options": [
-      "guessed",
-      "guess",
-      "guessing"
-     ],
-     "why": "Could have + past participle: could have guessed."
-    },
-    {
-     "options": [
-      "should",
-      "must",
-      "can"
-     ],
-     "why": "\"The words we should have said\" is a regret about the past."
-    },
-    {
-     "options": [
-      "head",
-      "bed",
-      "heart"
-     ],
-     "why": "\"Head\" rhymes with \"said\", and echoes are in your head."
-    }
-   ]
-  },
-  {
-   "title": "Two Languages",
-   "topic": "A new life abroad",
-   "grammar": "Participle clauses",
-   "lines": [
-    "___ crossed the ocean, I stood on the shore,",
-    "A stranger to all I had known ___.",
-    "___ by the city, its noise and its light,",
-    "I wandered the streets till the edge of the ___.",
-    "___ nothing at first, I learned word by word,",
-    "Till songs in a new tongue were finally ___.",
-    "Now, ___ in two languages, both of them true,",
-    "I'm singing this song from my heart back to ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "Having",
-      "Had",
-      "Have"
-     ],
-     "why": "Perfect participle clause: Having crossed = after I had crossed."
-    },
-    {
-     "options": [
-      "before",
-      "ago",
-      "again"
-     ],
-     "why": "\"All I had known before\". \"Before\" rhymes with \"shore\"."
-    },
-    {
-     "options": [
-      "Dazzled",
-      "Dazzling",
-      "Dazzle"
-     ],
-     "why": "Past participle clause (passive meaning): I was dazzled by the city."
-    },
-    {
-     "options": [
-      "night",
-      "day",
-      "dark"
-     ],
-     "why": "\"The edge of the night\". \"Night\" rhymes with \"light\"."
-    },
-    {
-     "options": [
-      "Knowing",
-      "Known",
-      "Knew"
-     ],
-     "why": "Present participle clause (active meaning): Because I knew nothing → Knowing nothing."
-    },
-    {
-     "options": [
-      "heard",
-      "hear",
-      "hearing"
-     ],
-     "why": "Passive: were finally heard. It rhymes with \"word\"."
-    },
-    {
-     "options": [
-      "living",
-      "lived",
-      "live"
-     ],
-     "why": "Present participle clause: living = as I live now."
-    },
-    {
-     "options": [
-      "you",
-      "me",
-      "them"
-     ],
-     "why": "\"You\" rhymes with \"true\", and the singer is speaking to the listener."
-    }
-   ]
-  }
- ]
+  ]
 }

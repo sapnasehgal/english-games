@@ -1,0 +1,144 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 3,
+ "title": "By Far the Tallest",
+ "topic": "Making comparisons stronger: by far, nowhere near as, twice as",
+ "explain": [
+  "**Stronger superlatives:** *by far / easily the tallest*. **Ranking:** *the second tallest, one of the tallest*. Notice the plural: *one of the tallest **buildings***.",
+  "**Not equal at all:** *nowhere near as tall as, not nearly as tall as, not half as good as*. **Almost equal:** *not quite as tall as, almost as tall as*.",
+  "**Numbers:** *twice as high as, three times as expensive as, half as long as*. Put the number **before** *as … as*: *It's **twice as** big **as** ours.*",
+  "**With nouns:** *twice as **many** people, half as **much** time, nowhere near as **many** visitors*.",
+  "After a superlative, use **in** for places and **of** for groups, and often the present perfect with *ever*: *the tallest building **in** the world, the best **of** all, the funniest story **I've ever** heard*."
+ ],
+ "examples": [
+  {
+   "en": "It's **by far the best** pizza in the neighborhood.",
+   "note": "by far + superlative = no other pizza is close"
+  },
+  {
+   "en": "My room is **nowhere near as tidy as** yours.",
+   "note": "= yours is much tidier"
+  },
+  {
+   "en": "The new gym is **twice as big as** the old one.",
+   "note": "twice + as … as"
+  },
+  {
+   "en": "I have **half as much homework as** you.",
+   "note": "half + as much + uncountable noun"
+  }
+ ],
+ "es": "*El doble de grande que* = **twice as big as**; *tres veces más caro* = **three times as expensive as**. *Con diferencia el más alto* = **by far the tallest**. *El más alto del mundo* = *the tallest **in** the world* (no *of the world*).",
+ "ca": "*El doble de gran que* = **twice as big as**; *tres vegades més car* = **three times as expensive as**. *Amb diferència el més alt* = **by far the tallest**. *El més alt del món* = *the tallest **in** the world* (no *of the world*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "This is ___ far the funniest book I've ever read.",
+   "options": [
+    "by",
+    "so",
+    "in"
+   ],
+   "explain": "**by far** + superlative."
+  },
+  {
+   "type": "mcq",
+   "q": "The sequel is nowhere ___ as good as the first movie.",
+   "options": [
+    "near",
+    "close",
+    "far"
+   ],
+   "explain": "**nowhere near as** … **as** = much less."
+  },
+  {
+   "type": "mcq",
+   "q": "Their apartment is ___ big as ours.",
+   "options": [
+    "twice as",
+    "two times",
+    "double more"
+   ],
+   "explain": "**twice as** + adjective + **as**."
+  },
+  {
+   "type": "gap",
+   "q": "It's one of the oldest ___ in the city. (building)",
+   "answer": "buildings",
+   "explain": "**one of the** + superlative + **plural** noun."
+  },
+  {
+   "type": "gap",
+   "q": "My brother eats three ___ as much as I do.",
+   "answer": "times",
+   "explain": "**three times as much as**."
+  },
+  {
+   "type": "gap",
+   "q": "Mount Everest is the highest mountain ___ the world.",
+   "answer": "in",
+   "explain": "After a superlative: **in** + place."
+  },
+  {
+   "type": "fix",
+   "q": "My phone was the double expensive than yours.",
+   "answer": "My phone was twice as expensive as yours.",
+   "accept": [
+    "My phone was twice as expensive as yours was.",
+    "My phone was two times as expensive as yours."
+   ],
+   "explain": "**twice as** + adjective + **as**."
+  },
+  {
+   "type": "fix",
+   "q": "It was the most boring movie that I ever saw in my life of all.",
+   "answer": "It was the most boring movie I've ever seen in my life.",
+   "accept": [
+    "It was the most boring movie that I've ever seen in my life.",
+    "It was the most boring movie I have ever seen in my life.",
+    "It was the most boring movie that I have ever seen in my life.",
+    "It was the most boring movie I ever saw in my life."
+   ],
+   "explain": "Superlative + present perfect with **ever**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "test",
+    "wasn't",
+    "half",
+    "as",
+    "hard",
+    "as",
+    "I",
+    "expected"
+   ],
+   "answer": "The test wasn't half as hard as I expected",
+   "accept": [
+    "The test wasn't half as hard as I expected."
+   ],
+   "explain": "**not half as** … **as** = much less."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "easily",
+    "the",
+    "best",
+    "player",
+    "on",
+    "the",
+    "team"
+   ],
+   "answer": "She is easily the best player on the team",
+   "accept": [
+    "She is easily the best player on the team."
+   ],
+   "explain": "**easily** + superlative = without any doubt."
+  }
+ ]
+}

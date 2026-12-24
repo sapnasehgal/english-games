@@ -1,122 +1,612 @@
 {
- "title": "The Missing Telescope",
- "intro": "Yesterday evening, the old brass telescope disappeared from the top of the lighthouse at Peggy's Cove. Maggie, the lighthouse keeper, is very worried. Can you help Inspector Otto find it?",
- "suspects": [
-  {
-   "id": "maggie",
-   "name": "Maggie",
-   "role": "the lighthouse keeper",
-   "icon": "🗝️"
-  },
-  {
-   "id": "liam",
-   "name": "Liam",
-   "role": "a fisherman",
-   "icon": "🎣"
-  },
-  {
-   "id": "nora",
-   "name": "Nora",
-   "role": "a painter",
-   "icon": "🎨"
-  }
- ],
- "clues": [
-  {
-   "spot": "stairs",
-   "label": "The stairs",
-   "sentence": "Someone ___ sand on the stairs. (leave)",
-   "options": [
-    "left",
-    "leaved",
-    "leaving"
-   ],
-   "found": "Someone left sand on the stairs. They came from the beach!"
-  },
-  {
-   "spot": "window",
-   "label": "The window",
-   "sentence": "Someone ___ the window at the top. (open)",
-   "options": [
-    "opened",
-    "open",
-    "opens"
-   ],
-   "found": "Someone opened the window at the top to look at the sea."
-  },
-  {
-   "spot": "desk",
-   "label": "The desk",
-   "sentence": "A visitor ___ a note: \"Back at 6!\" (write)",
-   "options": [
-    "wrote",
-    "writed",
-    "written"
-   ],
-   "found": "A visitor wrote a note: \"Back at 6!\" There is blue paint on it."
-  },
-  {
-   "spot": "shelf",
-   "label": "The empty shelf",
-   "sentence": "Otto ___ a blue paintbrush next to the shelf. (find)",
-   "options": [
-    "found",
-    "finded",
-    "find"
-   ],
-   "found": "Otto found a blue paintbrush next to the empty shelf."
-  },
-  {
-   "spot": "door",
-   "label": "The door",
-   "sentence": "The door ___ locked at 5 p.m. (be)",
-   "options": [
-    "was",
-    "were",
-    "is"
-   ],
-   "found": "The door was locked at 5 p.m., so the thief came before five."
-  }
- ],
- "interviews": [
-  {
-   "suspect": "maggie",
-   "statements": [
-    "I was in the café from 5 to 7.",
-    "I locked the door at five o'clock.",
-    "I didn't saw anyone on the stairs."
-   ],
-   "wrong": 2,
-   "fix": "I didn't see anyone on the stairs."
-  },
-  {
-   "suspect": "liam",
-   "statements": [
-    "I was on my boat all afternoon.",
-    "I catched ten fish yesterday.",
-    "I don't like painting."
-   ],
-   "wrong": 1,
-   "fix": "I caught ten fish yesterday."
-  },
-  {
-   "suspect": "nora",
-   "statements": [
-    "I painted the beach yesterday afternoon.",
-    "I didn't go up the lighthouse.",
-    "I goed home at six."
-   ],
-   "wrong": 2,
-   "fix": "I went home at six."
-  }
- ],
- "timeline": [
-  "Nora painted pictures on the beach.",
-  "She climbed the lighthouse stairs at four o'clock.",
-  "She took the telescope to look at the boats.",
-  "She dropped her paintbrush and went home."
- ],
- "culprit": "nora",
- "solution": "Nora said she didn't go up the lighthouse, but Otto found her blue paintbrush next to the shelf, and her note has blue paint on it. She took the telescope to look at the boats. She's sorry, and she's giving it back!",
- "hint": "Look again at the paintbrush and the note. Who uses paint?"
+  "title": "The Missing Telescope",
+  "intro": "Yesterday evening, the old brass telescope disappeared from the top of the lighthouse at Peggy's Cove. Maggie, the lighthouse keeper, is very worried. Can you help Inspector Otto find it?",
+  "suspects": [
+    {
+      "id": "maggie",
+      "name": "Maggie",
+      "role": "the lighthouse keeper",
+      "icon": "🗝️"
+    },
+    {
+      "id": "liam",
+      "name": "Liam",
+      "role": "a fisherman",
+      "icon": "🎣"
+    },
+    {
+      "id": "nora",
+      "name": "Nora",
+      "role": "a painter",
+      "icon": "🎨"
+    }
+  ],
+  "clues": [
+    {
+      "spot": "stairs",
+      "label": "The stairs",
+      "sentence": "Someone ___ sand on the stairs. (leave)",
+      "options": [
+        "left",
+        "leaved",
+        "leaving"
+      ],
+      "found": "Someone left sand on the stairs. They came from the beach!"
+    },
+    {
+      "spot": "window",
+      "label": "The window",
+      "sentence": "Someone ___ the window at the top. (open)",
+      "options": [
+        "opened",
+        "open",
+        "opens"
+      ],
+      "found": "Someone opened the window at the top to look at the sea."
+    },
+    {
+      "spot": "desk",
+      "label": "The desk",
+      "sentence": "A visitor ___ a note: \"Back at 6!\" (write)",
+      "options": [
+        "wrote",
+        "writed",
+        "written"
+      ],
+      "found": "A visitor wrote a note: \"Back at 6!\" There is blue paint on it."
+    },
+    {
+      "spot": "shelf",
+      "label": "The empty shelf",
+      "sentence": "Otto ___ a blue paintbrush next to the shelf. (find)",
+      "options": [
+        "found",
+        "finded",
+        "find"
+      ],
+      "found": "Otto found a blue paintbrush next to the empty shelf."
+    },
+    {
+      "spot": "door",
+      "label": "The door",
+      "sentence": "The door ___ locked at 5 p.m. (be)",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "found": "The door was locked at 5 p.m., so the thief came before five."
+    }
+  ],
+  "interviews": [
+    {
+      "suspect": "maggie",
+      "statements": [
+        "I was in the café from 5 to 7.",
+        "I locked the door at five o'clock.",
+        "I didn't saw anyone on the stairs."
+      ],
+      "wrong": 2,
+      "fix": "I didn't see anyone on the stairs."
+    },
+    {
+      "suspect": "liam",
+      "statements": [
+        "I was on my boat all afternoon.",
+        "I catched ten fish yesterday.",
+        "I don't like painting."
+      ],
+      "wrong": 1,
+      "fix": "I caught ten fish yesterday."
+    },
+    {
+      "suspect": "nora",
+      "statements": [
+        "I painted the beach yesterday afternoon.",
+        "I didn't go up the lighthouse.",
+        "I goed home at six."
+      ],
+      "wrong": 2,
+      "fix": "I went home at six."
+    }
+  ],
+  "timeline": [
+    "Nora painted pictures on the beach.",
+    "She climbed the lighthouse stairs at four o'clock.",
+    "She took the telescope to look at the boats.",
+    "She dropped her paintbrush and went home."
+  ],
+  "culprit": "nora",
+  "solution": "Nora said she didn't go up the lighthouse, but Otto found her blue paintbrush next to the shelf, and her note has blue paint on it. She took the telescope to look at the boats. She's sorry, and she's giving it back!",
+  "hint": "Look again at the paintbrush and the note. Who uses paint?",
+  "more": [
+    {
+      "title": "Who Ate the Birthday Cake?",
+      "intro": "It's Maggie's birthday! This morning, there was a big chocolate cake on her desk in the lighthouse. Now, there's only an empty plate. Who ate the cake?",
+      "suspects": [
+        {
+          "id": "ben",
+          "name": "Ben",
+          "role": "the postman",
+          "icon": "✉️"
+        },
+        {
+          "id": "lily",
+          "name": "Lily",
+          "role": "a nurse",
+          "icon": "🩺"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "role": "a football player",
+          "icon": "⚽"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Somebody ___ all the cake! (eat)",
+          "options": [
+            "ate",
+            "eated",
+            "eat"
+          ],
+          "found": "Somebody ate all the cake! There's only a plate on the desk."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The thief ___ a fork from the shelf. (take)",
+          "options": [
+            "took",
+            "taked",
+            "take"
+          ],
+          "found": "The thief took a fork from the shelf. It's under the desk now."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "There ___ some chocolate on the window. (be)",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "found": "There was some chocolate on the window. Somebody ate the cake and looked at the sea."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Otto ___ a letter on the stairs. (find)",
+          "options": [
+            "found",
+            "finded",
+            "find"
+          ],
+          "found": "Otto found a letter on the stairs. Who dropped it?"
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Somebody ___ a big blue bag next to the door. (leave)",
+          "options": [
+            "left",
+            "leaved",
+            "leave"
+          ],
+          "found": "Somebody left a big blue bag next to the door. It's very heavy!"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "ben",
+          "statements": [
+            "I came to the lighthouse at nine o'clock.",
+            "I didn't went up the stairs.",
+            "My bag was very heavy today."
+          ],
+          "wrong": 1,
+          "fix": "I didn't go up the stairs."
+        },
+        {
+          "suspect": "lily",
+          "statements": [
+            "I was at the hospital all morning.",
+            "I like fruit, but I don't like cake.",
+            "Nobody didn't give me any cake."
+          ],
+          "wrong": 2,
+          "fix": "Nobody gave me any cake."
+        },
+        {
+          "suspect": "sam",
+          "statements": [
+            "I played football this morning.",
+            "I eated an apple after the match.",
+            "I don't like chocolate."
+          ],
+          "wrong": 1,
+          "fix": "I ate an apple after the match."
+        }
+      ],
+      "timeline": [
+        "Maggie put her birthday cake on the desk.",
+        "Ben went up the stairs with the letters.",
+        "He ate the cake, because he was very hungry.",
+        "Maggie came back and saw an empty plate."
+      ],
+      "culprit": "ben",
+      "solution": "Ben said that he didn't go up the stairs, but Otto found a letter there, and Ben's blue bag was next to the door. He was very hungry! He said sorry, and now he's making a new cake for Maggie.",
+      "hint": "Look at the letter and the blue bag. Who needs them for work?"
+    },
+    {
+      "title": "The Cat in the Lighthouse",
+      "intro": "Surprise! There's a little cat in Maggie's bed. Maggie hasn't got a cat, and the door was closed last night. Somebody brought the cat to the lighthouse. But who?",
+      "suspects": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "role": "the baker",
+          "icon": "🥖"
+        },
+        {
+          "id": "ruby",
+          "name": "Ruby",
+          "role": "a teacher",
+          "icon": "📚"
+        },
+        {
+          "id": "jack",
+          "name": "Jack",
+          "role": "the gardener",
+          "icon": "🌱"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There ___ white footprints on the stairs. (be)",
+          "options": [
+            "were",
+            "was",
+            "is"
+          ],
+          "found": "There were white footprints on the stairs. Was it snow? No, it was flour!"
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Somebody ___ the cat some milk. (give)",
+          "options": [
+            "gave",
+            "gived",
+            "give"
+          ],
+          "found": "Somebody gave the cat some milk. The bowl is on the desk."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "Somebody ___ a note. (write)",
+          "options": [
+            "wrote",
+            "writed",
+            "write"
+          ],
+          "found": "Somebody wrote a note: \"This is Muffin. She can't live in my shop. Please be nice to her!\""
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "It was cold, so somebody ___ the window. (close)",
+          "options": [
+            "closed",
+            "close",
+            "closes"
+          ],
+          "found": "It was cold, so somebody closed the window. This person is kind!"
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Nobody ___ the door. (break)",
+          "options": [
+            "broke",
+            "breaked",
+            "break"
+          ],
+          "found": "Nobody broke the door. Maggie's friends Tom, Ruby and Jack all have a key."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "tom",
+          "statements": [
+            "I made two hundred bagels this morning.",
+            "I love animals.",
+            "My shop were open all day."
+          ],
+          "wrong": 2,
+          "fix": "My shop was open all day."
+        },
+        {
+          "suspect": "ruby",
+          "statements": [
+            "I teached English yesterday.",
+            "I had dinner with my sister.",
+            "I like dogs, but I don't like cats."
+          ],
+          "wrong": 0,
+          "fix": "I taught English yesterday."
+        },
+        {
+          "suspect": "jack",
+          "statements": [
+            "I worked in the garden all day.",
+            "I saw a little cat near the bakery.",
+            "I didn't heard anything last night."
+          ],
+          "wrong": 2,
+          "fix": "I didn't hear anything last night."
+        }
+      ],
+      "timeline": [
+        "Tom found a little cat in his shop.",
+        "He took the cat to the lighthouse at night.",
+        "He gave the cat some milk and wrote a note.",
+        "Maggie came home and found Muffin in her bed."
+      ],
+      "culprit": "tom",
+      "solution": "There was flour on the stairs, and the note says \"my shop\". Tom loves animals, but he can't have a cat in a bakery. Maggie isn't angry. She loves Muffin, and now Muffin is the lighthouse cat!",
+      "hint": "Read the note again. Who has a shop, and who uses flour every day?"
+    },
+    {
+      "title": "The Pink Door",
+      "intro": "Yesterday, the lighthouse door was blue. This morning, it was pink! Somebody painted it last night. Maggie wants to know who it was, and why.",
+      "suspects": [
+        {
+          "id": "kim",
+          "name": "Kim",
+          "role": "an artist",
+          "icon": "🖌️"
+        },
+        {
+          "id": "bill",
+          "name": "Bill",
+          "role": "the bus driver",
+          "icon": "🚌"
+        },
+        {
+          "id": "zoe",
+          "name": "Zoe",
+          "role": "a singer",
+          "icon": "🎤"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The paint is still wet. Somebody ___ here at night. (come)",
+          "options": [
+            "came",
+            "comed",
+            "come"
+          ],
+          "found": "The paint is still wet. Somebody came here at night."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Maggie heard a noise, but she didn't ___ out of the window. (look)",
+          "options": [
+            "look",
+            "looked",
+            "looks"
+          ],
+          "found": "Maggie heard a noise, but she didn't look out of the window. She thinks that it was something big, like a bus or a lorry."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There ___ a bus ticket on the stairs. (be)",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "found": "There was a bus ticket on the stairs. It's from last night."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "There isn't ___ pink paint on Maggie's shelf.",
+          "options": [
+            "any",
+            "some",
+            "a"
+          ],
+          "found": "There isn't any pink paint on Maggie's shelf. The painter brought it from somewhere."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Somebody ___ a birthday card on the desk. (leave)",
+          "options": [
+            "left",
+            "leaved",
+            "leave"
+          ],
+          "found": "Somebody left a birthday card on the desk: \"Happy birthday, Zoe! Pink is for you!\""
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "kim",
+          "statements": [
+            "I paint pictures, but I don't paint doors.",
+            "I was at home last night.",
+            "I sleeped for ten hours."
+          ],
+          "wrong": 2,
+          "fix": "I slept for ten hours."
+        },
+        {
+          "suspect": "bill",
+          "statements": [
+            "I drove my bus until midnight.",
+            "Then I goed to bed.",
+            "My bus is pink. It's a beautiful colour!"
+          ],
+          "wrong": 1,
+          "fix": "Then I went to bed."
+        },
+        {
+          "suspect": "zoe",
+          "statements": [
+            "Yesterday was my birthday.",
+            "I sang at a party until one o'clock.",
+            "Everybody were very nice to me."
+          ],
+          "wrong": 2,
+          "fix": "Everybody was very nice to me."
+        }
+      ],
+      "timeline": [
+        "Bill finished work at midnight.",
+        "He drove his pink bus to the lighthouse.",
+        "He painted the door pink for Zoe's birthday.",
+        "Maggie woke up and saw a pink door."
+      ],
+      "culprit": "bill",
+      "solution": "Kim is an artist, but she was at home. Bill drives a pink bus, so he has a lot of pink paint! He wanted to give Zoe a birthday surprise, because she loves pink. Maggie likes her new door, too.",
+      "hint": "Who has a lot of pink paint at work? And look at the ticket!"
+    },
+    {
+      "title": "The Missing Medal",
+      "intro": "Lucy won the big swimming race yesterday. Last night, she put her medal on the desk in the lighthouse. This morning, it isn't there! Lucy's party is at five o'clock. Can you find the medal?",
+      "suspects": [
+        {
+          "id": "max",
+          "name": "Max",
+          "role": "a swimmer",
+          "icon": "🏊"
+        },
+        {
+          "id": "hill",
+          "name": "Mrs Hill",
+          "role": "the cleaner",
+          "icon": "🧹"
+        },
+        {
+          "id": "dan",
+          "name": "Dan",
+          "role": "a photographer",
+          "icon": "📸"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The desk was dirty yesterday, but now it ___ very clean. (be)",
+          "options": [
+            "is",
+            "are",
+            "were"
+          ],
+          "found": "The desk was dirty yesterday, but now it is very clean. The medal isn't there."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Somebody ___ the windows this morning. (wash)",
+          "options": [
+            "washed",
+            "wash",
+            "washes"
+          ],
+          "found": "Somebody washed the windows this morning. You can see the sea again!"
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Otto ___ a yellow glove on the stairs. (see)",
+          "options": [
+            "saw",
+            "seed",
+            "see"
+          ],
+          "found": "Otto saw a yellow glove on the stairs. It smells of lemons."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "There ___ two bottles on the shelf, but now there's only one. (be)",
+          "options": [
+            "were",
+            "was",
+            "is"
+          ],
+          "found": "There were two bottles on the shelf, but now there's only one. It says: \"For shiny metal\"."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Somebody ___ a message on the door. (put)",
+          "options": [
+            "put",
+            "putted",
+            "puts"
+          ],
+          "found": "Somebody put a message on the door: \"Back at five! I have a surprise for Lucy!\""
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "max",
+          "statements": [
+            "I was second in the race, but I wasn't angry.",
+            "I swimmed very fast.",
+            "Lucy is my friend."
+          ],
+          "wrong": 1,
+          "fix": "I swam very fast."
+        },
+        {
+          "suspect": "hill",
+          "statements": [
+            "I was in the lighthouse this morning.",
+            "I didn't saw anything strange.",
+            "I love beautiful, shiny things!"
+          ],
+          "wrong": 1,
+          "fix": "I didn't see anything strange."
+        },
+        {
+          "suspect": "dan",
+          "statements": [
+            "I took photos of the race.",
+            "I buyed a new camera last week.",
+            "I didn't go to the lighthouse."
+          ],
+          "wrong": 1,
+          "fix": "I bought a new camera last week."
+        }
+      ],
+      "timeline": [
+        "Lucy won the race and got a medal.",
+        "She put the medal on the desk.",
+        "Mrs Hill came to clean the lighthouse.",
+        "She took the medal home and cleaned it, too."
+      ],
+      "culprit": "hill",
+      "solution": "The yellow glove was Mrs Hill's. She didn't steal the medal: she took it home and cleaned it for Lucy's party. She came back at five o'clock, and the medal was very, very shiny!",
+      "hint": "Who washes windows and wears yellow gloves?"
+    }
+  ]
 }

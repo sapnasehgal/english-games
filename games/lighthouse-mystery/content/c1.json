@@ -1,122 +1,612 @@
 {
- "title": "The Forged Map",
- "intro": "An old map showing where a famous ship sank was donated to the lighthouse museum. This morning, the curator realised that the map on display is a fake: the real one must have been swapped. Inspector Otto suspects it was done during the night.",
- "suspects": [
-  {
-   "id": "isla",
-   "name": "Dr Isla Fraser",
-   "role": "the museum curator",
-   "icon": "🏛️"
-  },
-  {
-   "id": "callum",
-   "name": "Callum",
-   "role": "an antique dealer",
-   "icon": "🏺"
-  },
-  {
-   "id": "nora",
-   "name": "Nora",
-   "role": "a painter",
-   "icon": "🎨"
-  }
- ],
- "clues": [
-  {
-   "spot": "shelf",
-   "label": "The map frame",
-   "sentence": "The frame must ___ recently; the screws are brand new. (open)",
-   "options": [
-    "have been opened",
-    "be opening",
-    "had opened"
-   ],
-   "found": "The frame must have been opened recently; the screws are brand new."
-  },
-  {
-   "spot": "desk",
-   "label": "The ink",
-   "sentence": "This ink can't ___ in 1890; it contains modern chemicals. (use)",
-   "options": [
-    "have been used",
-    "be used",
-    "had used"
-   ],
-   "found": "This ink can't have been used in 1890; it contains modern chemicals."
-  },
-  {
-   "spot": "window",
-   "label": "The paper against the light",
-   "sentence": "The paper must ___ in tea to make it look old. (soak)",
-   "options": [
-    "have been soaked",
-    "have soaked",
-    "soak"
-   ],
-   "found": "The paper must have been soaked in tea to make it look old."
-  },
-  {
-   "spot": "stairs",
-   "label": "The bin by the stairs",
-   "sentence": "Had the receipt not ___ in the bin, we'd never have known. (leave)",
-   "options": [
-    "been left",
-    "left",
-    "leaving"
-   ],
-   "found": "Had the receipt not been left in the bin, we'd never have known: it's for antique-style paper from Callum's Curiosities."
-  },
-  {
-   "spot": "door",
-   "label": "The poster by the door",
-   "sentence": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have ___ back by nine. (drive)",
-   "options": [
-    "driven",
-    "drove",
-    "drive"
-   ],
-   "found": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have driven back by nine."
-  }
- ],
- "interviews": [
-  {
-   "suspect": "isla",
-   "statements": [
-    "I'd been working late that night, but I left at eight.",
-    "Had I noticed anything odd, I would have reported it.",
-    "I must have forget to lock my office door."
-   ],
-   "wrong": 2,
-   "fix": "I must have forgotten to lock my office door."
-  },
-  {
-   "suspect": "callum",
-   "statements": [
-    "I couldn't have been there; I was at an auction in Halifax.",
-    "Never I have sold a forged item.",
-    "I haven't set foot in the museum for months."
-   ],
-   "wrong": 1,
-   "fix": "Never have I sold a forged item."
-  },
-  {
-   "suspect": "nora",
-   "statements": [
-    "If I'd known the map was fake, I would have went to the police.",
-    "I was painting at home all evening.",
-    "I'd rather you didn't search my studio, but go ahead."
-   ],
-   "wrong": 0,
-   "fix": "If I'd known the map was fake, I would have gone to the police."
-  }
- ],
- "timeline": [
-  "Callum bought antique-style paper for his shop.",
-  "He made a copy of the map and soaked it in tea.",
-  "After the auction had finished, he drove back from Halifax.",
-  "He slipped in through Isla's unlocked office and swapped the maps."
- ],
- "culprit": "callum",
- "solution": "Callum insisted he couldn't have been there because of the auction, but it had finished by 6 p.m., leaving plenty of time to drive back. The receipt for antique-style paper came from his own shop, and Isla had forgotten to lock her office. Had he thrown the receipt away somewhere else, he might have got away with it!",
- "hint": "Which suspect's alibi doesn't hold up once you check the time on the auction poster?"
+  "title": "The Forged Map",
+  "intro": "An old map showing where a famous ship sank was donated to the lighthouse museum. This morning, the curator realised that the map on display is a fake: the real one must have been swapped. Inspector Otto suspects it was done during the night.",
+  "suspects": [
+    {
+      "id": "isla",
+      "name": "Dr Isla Fraser",
+      "role": "the museum curator",
+      "icon": "🏛️"
+    },
+    {
+      "id": "callum",
+      "name": "Callum",
+      "role": "an antique dealer",
+      "icon": "🏺"
+    },
+    {
+      "id": "nora",
+      "name": "Nora",
+      "role": "a painter",
+      "icon": "🎨"
+    }
+  ],
+  "clues": [
+    {
+      "spot": "shelf",
+      "label": "The map frame",
+      "sentence": "The frame must ___ recently; the screws are brand new. (open)",
+      "options": [
+        "have been opened",
+        "be opening",
+        "had opened"
+      ],
+      "found": "The frame must have been opened recently; the screws are brand new."
+    },
+    {
+      "spot": "desk",
+      "label": "The ink",
+      "sentence": "This ink can't ___ in 1890; it contains modern chemicals. (use)",
+      "options": [
+        "have been used",
+        "be used",
+        "had used"
+      ],
+      "found": "This ink can't have been used in 1890; it contains modern chemicals."
+    },
+    {
+      "spot": "window",
+      "label": "The paper against the light",
+      "sentence": "The paper must ___ in tea to make it look old. (soak)",
+      "options": [
+        "have been soaked",
+        "have soaked",
+        "soak"
+      ],
+      "found": "The paper must have been soaked in tea to make it look old."
+    },
+    {
+      "spot": "stairs",
+      "label": "The bin by the stairs",
+      "sentence": "Had the receipt not ___ in the bin, we'd never have known. (leave)",
+      "options": [
+        "been left",
+        "left",
+        "leaving"
+      ],
+      "found": "Had the receipt not been left in the bin, we'd never have known: it's for antique-style paper from Callum's Curiosities."
+    },
+    {
+      "spot": "door",
+      "label": "The poster by the door",
+      "sentence": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have ___ back by nine. (drive)",
+      "options": [
+        "driven",
+        "drove",
+        "drive"
+      ],
+      "found": "The auction in Halifax had finished by 6 p.m., so anyone there could easily have driven back by nine."
+    }
+  ],
+  "interviews": [
+    {
+      "suspect": "isla",
+      "statements": [
+        "I'd been working late that night, but I left at eight.",
+        "Had I noticed anything odd, I would have reported it.",
+        "I must have forget to lock my office door."
+      ],
+      "wrong": 2,
+      "fix": "I must have forgotten to lock my office door."
+    },
+    {
+      "suspect": "callum",
+      "statements": [
+        "I couldn't have been there; I was at an auction in Halifax.",
+        "Never I have sold a forged item.",
+        "I haven't set foot in the museum for months."
+      ],
+      "wrong": 1,
+      "fix": "Never have I sold a forged item."
+    },
+    {
+      "suspect": "nora",
+      "statements": [
+        "If I'd known the map was fake, I would have went to the police.",
+        "I was painting at home all evening.",
+        "I'd rather you didn't search my studio, but go ahead."
+      ],
+      "wrong": 0,
+      "fix": "If I'd known the map was fake, I would have gone to the police."
+    }
+  ],
+  "timeline": [
+    "Callum bought antique-style paper for his shop.",
+    "He made a copy of the map and soaked it in tea.",
+    "After the auction had finished, he drove back from Halifax.",
+    "He slipped in through Isla's unlocked office and swapped the maps."
+  ],
+  "culprit": "callum",
+  "solution": "Callum insisted he couldn't have been there because of the auction, but it had finished by 6 p.m., leaving plenty of time to drive back. The receipt for antique-style paper came from his own shop, and Isla had forgotten to lock her office. Had he thrown the receipt away somewhere else, he might have got away with it!",
+  "hint": "Which suspect's alibi doesn't hold up once you check the time on the auction poster?",
+  "more": [
+    {
+      "title": "The Anonymous Poet",
+      "intro": "Every Monday for two months, a love poem has been pinned to the lighthouse door, signed \"Nobody\". The whole village is desperate to know who's behind the poems. Maggie, to whom they seem to be addressed, claims that she isn't curious in the least.",
+      "suspects": [
+        {
+          "id": "walter",
+          "name": "Walter",
+          "role": "a retired postman",
+          "icon": "📮"
+        },
+        {
+          "id": "finch",
+          "name": "Dr Finch",
+          "role": "an English teacher",
+          "icon": "📖"
+        },
+        {
+          "id": "igor",
+          "name": "Igor",
+          "role": "the man who mends the boats",
+          "icon": "🔩"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Pinned to the door ___ this week's poem, written on the back of a tide table.",
+          "options": [
+            "is",
+            "it is",
+            "has"
+          ],
+          "found": "Pinned to the door is this week's poem, written on the back of a tide table. Only people who work at sea need those."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Not until Otto smelled the paper ___ that it had been lying next to engine oil. (realise)",
+          "options": [
+            "did he realise",
+            "he realised",
+            "he did realise"
+          ],
+          "found": "Not until Otto smelled the paper did he realise that it had been lying next to engine oil."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The rhyming dictionary on the shelf is borrowed regularly, ___ by the black thumbprints. (judge)",
+          "options": [
+            "judging",
+            "judged",
+            "to judge"
+          ],
+          "found": "The rhyming dictionary on the shelf is borrowed regularly, judging by the black thumbprints."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "___ out of the window, Otto would have missed the newly painted boat called \"Maggie\".",
+          "options": [
+            "Had he not looked",
+            "Hadn't he looked",
+            "If he wouldn't look"
+          ],
+          "found": "Had he not looked out of the window, Otto would have missed the newly painted boat called \"Maggie\"."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Whoever climbs these stairs every Monday ___ be afraid of being seen: the light bulb has been unscrewed.",
+          "options": [
+            "must",
+            "can't",
+            "needn't"
+          ],
+          "found": "Whoever climbs these stairs every Monday must be afraid of being seen: the light bulb has been unscrewed."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "walter",
+          "statements": [
+            "I've delivered thousands of love letters, but I've never written one.",
+            "Were I to write a poem, it would be about my dog.",
+            "I'd love to have a talent like that, but I don't have."
+          ],
+          "wrong": 2,
+          "fix": "I'd love to have a talent like that, but I don't."
+        },
+        {
+          "suspect": "finch",
+          "statements": [
+            "The poems are full of feeling, and full of spelling mistakes.",
+            "Had I wrote them, there wouldn't have been any mistakes.",
+            "I'd rather my students wrote like that than not at all."
+          ],
+          "wrong": 1,
+          "fix": "Had I written them, there wouldn't have been any mistakes."
+        },
+        {
+          "suspect": "igor",
+          "statements": [
+            "Poems? I mend boats, and so my father did.",
+            "On Mondays, I always finish late.",
+            "I painted a name on a boat last week, but it's a very common name."
+          ],
+          "wrong": 0,
+          "fix": "Poems? I mend boats, and so did my father."
+        }
+      ],
+      "timeline": [
+        "Igor fell in love with the lighthouse keeper.",
+        "He borrowed a rhyming dictionary.",
+        "He unscrewed the light bulb and pinned up his first poem.",
+        "He named a boat after her."
+      ],
+      "culprit": "igor",
+      "solution": "The oil, the tide table and the boat called \"Maggie\" all point to Igor. He had been too shy to sign his own name. \"If only I'd invited you to dinner in the first place,\" he said. \"You still could,\" said Maggie. So he did.",
+      "hint": "Who works with oil and tide tables? And whose boat is that?"
+    },
+    {
+      "title": "The Great Lobster Escape",
+      "intro": "Larry, a lobster of remarkable size, was to be the main course at the Lobster Festival. On the morning of the festival, his tank was found empty, with a note: \"Gone swimming.\" Had it not been for the note, everybody would have suspected the chef.",
+      "suspects": [
+        {
+          "id": "antoine",
+          "name": "Chef Antoine",
+          "role": "the man who was going to cook Larry",
+          "icon": "👨‍🍳"
+        },
+        {
+          "id": "mills",
+          "name": "Sergeant Mills",
+          "role": "the man who guarded the tank",
+          "icon": "💂"
+        },
+        {
+          "id": "tibbs",
+          "name": "Mrs Tibbs",
+          "role": "president of the Knitting Club",
+          "icon": "🧶"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The lock hadn't been forced, so whoever freed Larry ___ have had a key.",
+          "options": [
+            "must",
+            "can't",
+            "needn't"
+          ],
+          "found": "The lock hadn't been forced, so whoever freed Larry must have had a key."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The guard's notebook is blank between two and four, ___ is odd for such a careful man.",
+          "options": [
+            "which",
+            "what",
+            "that"
+          ],
+          "found": "The guard's notebook is blank between two and four, which is odd for such a careful man."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "On the shelf lies a tiny scarf, clearly ___ for somebody with claws. (intend)",
+          "options": [
+            "intended",
+            "intending",
+            "having intended"
+          ],
+          "found": "On the shelf lies a tiny scarf, clearly intended for somebody with claws. It was made by the Knitting Club, but who ordered it?"
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There's a puddle on every third step, as if somebody ___ stopping to rest. (keep)",
+          "options": [
+            "had kept",
+            "has kept",
+            "were kept"
+          ],
+          "found": "There's a puddle on every third step, as if somebody had kept stopping to rest. Larry is heavy!"
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "What the camera by the window shows ___ a man in uniform, waving goodbye to the sea.",
+          "options": [
+            "is",
+            "it is",
+            "are"
+          ],
+          "found": "What the camera by the window shows is a man in uniform, waving goodbye to the sea. A chef's uniform, or another one?"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "antoine",
+          "statements": [
+            "I've cooked lobster all my life, but never one with a name.",
+            "I'd sooner serve soup than go through this again.",
+            "No sooner I had lit the stove than I heard the news."
+          ],
+          "wrong": 2,
+          "fix": "No sooner had I lit the stove than I heard the news."
+        },
+        {
+          "suspect": "mills",
+          "statements": [
+            "I didn't take my eyes off the tank all night.",
+            "If I'd seen anything, I'd have written it down.",
+            "He was a very good listener. I mean, it was only a lobster, isn't it?"
+          ],
+          "wrong": 2,
+          "fix": "He was a very good listener. I mean, it was only a lobster, wasn't it?"
+        },
+        {
+          "suspect": "tibbs",
+          "statements": [
+            "Somebody asked me for a very small scarf, but wouldn't say why.",
+            "Hardly nobody in our club eats seafood.",
+            "I'd love to have met him."
+          ],
+          "wrong": 1,
+          "fix": "Hardly anybody in our club eats seafood."
+        }
+      ],
+      "timeline": [
+        "Sergeant Mills was told to guard the tank every night.",
+        "Night after night, he told Larry all his problems.",
+        "He asked Mrs Tibbs for a very small scarf.",
+        "He carried Larry down to the sea and let him go."
+      ],
+      "culprit": "mills",
+      "solution": "After a week of night shifts, Larry had become the best listener that Sergeant Mills had ever had. He couldn't bear to see him on a plate, and neither, it turned out, could the chef. They served soup at the festival, and nobody complained. Well, hardly anybody.",
+      "hint": "The notebook is blank for two hours. Who spent every night with Larry?"
+    },
+    {
+      "title": "The Mayor's Speech",
+      "intro": "The mayor was supposed to thank Lady Pym, whose soup company had paid for the whole evening. Instead, she told three hundred guests that the soup tasted of old socks. The mayor swears that she only read out what was in front of her. Somebody had rewritten her speech.",
+      "suspects": [
+        {
+          "id": "oscar",
+          "name": "Oscar",
+          "role": "the mayor's speechwriter",
+          "icon": "✒️"
+        },
+        {
+          "id": "pym",
+          "name": "Lady Pym",
+          "role": "the owner of the soup company",
+          "icon": "🥫"
+        },
+        {
+          "id": "felix",
+          "name": "Felix",
+          "role": "the mayor's twelve-year-old son",
+          "icon": "♟️"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The speech ___ have been changed at the last minute: the printer is still warm.",
+          "options": [
+            "must",
+            "can't",
+            "should"
+          ],
+          "found": "The speech must have been changed at the last minute: the printer is still warm."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "On the shelf is a folder of jokes, every one of ___ has been marked \"NOT FUNNY\".",
+          "options": [
+            "which",
+            "them",
+            "whom"
+          ],
+          "found": "On the shelf is a folder of jokes, every one of which has been marked \"NOT FUNNY\" in the mayor's handwriting."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "In the pocket of a jacket behind the door ___ a card: \"You're the funniest man in the building. Nobody knows it but me.\"",
+          "options": [
+            "is",
+            "it is",
+            "there it is"
+          ],
+          "found": "In the pocket of a jacket behind the door is a card: \"You're the funniest man in the building. Nobody knows it but me. Love, Mum.\""
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Felix was playing chess online on the stairs all evening, so he ___ have done it.",
+          "options": [
+            "can't",
+            "mustn't",
+            "needn't"
+          ],
+          "found": "Felix was playing chess online on the stairs all evening, so he can't have done it. He lost eleven games."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Only when the applause had stopped ___ somebody laughing outside the window. (hear)",
+          "options": [
+            "did Otto hear",
+            "Otto heard",
+            "Otto did hear"
+          ],
+          "found": "Only when the applause had stopped did Otto hear somebody laughing outside the window. It was a man's laugh."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "oscar",
+          "statements": [
+            "I write the speeches, and she takes out the jokes.",
+            "It's high time somebody laughed at one of mine.",
+            "Not for one moment I thought that she'd read it out."
+          ],
+          "wrong": 2,
+          "fix": "Not for one moment did I think that she'd read it out."
+        },
+        {
+          "suspect": "pym",
+          "statements": [
+            "I've never been so insulted, and neither has my soup.",
+            "I'd rather they tell me about the socks in private last night.",
+            "That said, we've sold twice as much since then."
+          ],
+          "wrong": 1,
+          "fix": "I'd rather they had told me about the socks in private last night."
+        },
+        {
+          "suspect": "felix",
+          "statements": [
+            "I was busy losing at chess.",
+            "I wish I'd thought of it, but I hadn't.",
+            "Mum's speeches are normally so dull that everyone falls asleep."
+          ],
+          "wrong": 1,
+          "fix": "I wish I'd thought of it, but I didn't."
+        }
+      ],
+      "timeline": [
+        "The mayor crossed out every one of Oscar's jokes.",
+        "Oscar printed a second version of the speech.",
+        "The mayor read it out without having checked it.",
+        "Three hundred guests laughed until they cried."
+      ],
+      "culprit": "oscar",
+      "solution": "Years of rejected jokes had been too much for Oscar. He'd meant to swap the pages back, but by then, the mayor was already on stage. He needn't have worried: Lady Pym has never sold so much soup, and from now on, the jokes are staying in.",
+      "hint": "Whose jokes never made it into the speech?"
+    },
+    {
+      "title": "The Morning Everyone Overslept",
+      "intro": "For a hundred years, the lighthouse bell has woken the village at seven. On Tuesday, the entire village overslept. The bell had been wrapped in a thick woollen blanket! Rarely has a village been so rested, or so annoyed.",
+      "suspects": [
+        {
+          "id": "nadia",
+          "name": "Nadia",
+          "role": "a nurse who works nights",
+          "icon": "🌙"
+        },
+        {
+          "id": "gus",
+          "name": "Gus",
+          "role": "the baker, who gets up at three",
+          "icon": "🍞"
+        },
+        {
+          "id": "bell",
+          "name": "Mr Bell",
+          "role": "the bell-ringer",
+          "icon": "🔔"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There's dust on every stair except the top three, ___ suggests that nobody came up from below.",
+          "options": [
+            "which",
+            "that",
+            "what"
+          ],
+          "found": "There's dust on every stair except the top three, which suggests that nobody came up from below. The bell-ringer's flat is on the top floor."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "___ the blanket been any thinner, the bell would still have been heard in the village.",
+          "options": [
+            "Had",
+            "If",
+            "Were"
+          ],
+          "found": "Had the blanket been any thinner, the bell would still have been heard in the village. It's hanging out of the window now."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "In a leaflet about sleep, one line has been underlined: \"You deserve a rest, and you know you ___.\"",
+          "options": [
+            "do",
+            "are",
+            "have"
+          ],
+          "found": "In a leaflet about sleep, one line has been underlined: \"You deserve a rest, and you know you do.\""
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The alarm clock on the shelf appears ___ switched off for the first time in forty years. (be)",
+          "options": [
+            "to have been",
+            "having been",
+            "that it was"
+          ],
+          "found": "The alarm clock on the shelf appears to have been switched off for the first time in forty years."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Nadia's bicycle was outside the hospital until eight, not outside this door, so it ___ have been her.",
+          "options": [
+            "can't",
+            "mustn't",
+            "needn't"
+          ],
+          "found": "Nadia's bicycle was outside the hospital until eight, not outside this door, so it can't have been her."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "nadia",
+          "statements": [
+            "I was at work until eight, as anybody at the hospital will tell you.",
+            "I've often wished that the bell would stop.",
+            "If only I had the courage to do it years ago!"
+          ],
+          "wrong": 2,
+          "fix": "If only I'd had the courage to do it years ago!"
+        },
+        {
+          "suspect": "gus",
+          "statements": [
+            "I'm up at three, bell or no bell.",
+            "Everybody were late, so I didn't sell any bread until nine.",
+            "I must admit that it was a very peaceful morning."
+          ],
+          "wrong": 1,
+          "fix": "Everybody was late, so I didn't sell any bread until nine."
+        },
+        {
+          "suspect": "bell",
+          "statements": [
+            "In forty years, never once I have missed a morning.",
+            "People set their watches by me.",
+            "I'd love to sleep until nine, just to see what it's like. Not that I ever would."
+          ],
+          "wrong": 0,
+          "fix": "In forty years, never once have I missed a morning."
+        }
+      ],
+      "timeline": [
+        "Mr Bell rang the bell at seven every day for forty years.",
+        "He read a leaflet about sleep.",
+        "He wrapped the bell in a blanket and went back to bed.",
+        "The whole village woke up late."
+      ],
+      "culprit": "bell",
+      "solution": "Nobody had come up the stairs, because the culprit was already at the top. After forty years, all that Mr Bell wanted was one long lie-in. The village has voted: at weekends, the bell will stay silent until ten. Nobody was happier than Mr Bell. Well, nobody except Nadia.",
+      "hint": "Who didn't need to climb the stairs, because he was already at the top?"
+    }
+  ]
 }

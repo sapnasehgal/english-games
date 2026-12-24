@@ -1,0 +1,99 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Review",
+ "title": "Small, Strange and Worth the Trip",
+ "task": "An international student magazine is collecting **reviews of small things that are worth a journey**. Review **a very small museum, gallery or exhibition** that you have visited, or **a film about an artist or an unusual person**. Describe it, say **what works and what doesn't**, and explain **who would enjoy it**. The magazine is read by students from many countries.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Radio Room",
+  "parts": [
+   {
+    "label": "First impression",
+    "text": "You could walk past the Radio Room without noticing it, and most of my town does. It is up a flight of stairs above a bakery, it opens on Thursdays and Saturdays, and it smells permanently of cinnamon. If I were giving stars for the smell alone, this review would end here.",
+    "note": "Catch your reader with a **strong first image** and a light tone."
+   },
+   {
+    "label": "What is there",
+    "text": "The collection consists of two hundred and eleven radios, all of them broken when they arrived. The owner, a retired bus driver, has repaired about half. The others sit on the shelves as though they were waiting for the doctor. There are no labels; he tells you the stories himself. One radio came from a lighthouse, another from a hen house, where it is said to have increased the number of eggs. The best moment comes when he switches on twenty sets at once, and the room fills with voices, as if a small crowd had just walked in.",
+    "note": "**Select**: a few exact details are better than a full list."
+   },
+   {
+    "label": "What works, and what doesn't",
+    "text": "What I admired most was the tone. Nobody tells you that the past was better; you are simply allowed to touch it. Practical matters, on the other hand, are treated as if they were none of the museum's business. The stairs are steep, there is no elevator, and the heating is the owner's cardigan. Be warned, too, that if he likes you, a visit of twenty minutes can take an entire afternoon.",
+    "note": "Give a **balanced evaluation**, with reasons."
+   },
+   {
+    "label": "Who should go",
+    "text": "Should you go? If you need a gift shop, probably not. If, however, you have ever looked at an old object and felt as if it were about to say something, take the stairs. Entry is free, although it isn't as if anyone will let you leave without buying a bun. Four stars, and a fifth for the hens.",
+    "note": "Finish with a **clear recommendation** for a particular reader."
+   }
+  ]
+ },
+ "useful": [
+  "You could easily walk past…",
+  "The collection consists of…",
+  "as though they were…",
+  "The best moment comes when…",
+  "What I admired most was…",
+  "On the other hand,…",
+  "Be warned that…",
+  "If you need…, this is not for you.",
+  "Four stars, and a fifth for…"
+ ],
+ "think": [
+  "Which small place or film will you review? What did you see, hear and smell first?",
+  "Which two or three details show what it's really like?",
+  "What works well? What would you change?",
+  "Who would love it? Who should stay at home?"
+ ],
+ "plan": [
+  {
+   "label": "First impression",
+   "hint": "A strong first image",
+   "starters": [
+    "You could walk past…",
+    "The first thing you notice is…"
+   ]
+  },
+  {
+   "label": "What is there",
+   "hint": "Two or three exact details",
+   "starters": [
+    "The collection consists of…",
+    "The film follows…",
+    "as if / as though…"
+   ]
+  },
+  {
+   "label": "What works, and what doesn't",
+   "hint": "Balanced evaluation",
+   "starters": [
+    "What I admired most was…",
+    "On the other hand,…",
+    "Be warned that…"
+   ]
+  },
+  {
+   "label": "Who should go",
+   "hint": "Recommendation",
+   "starters": [
+    "Should you go?",
+    "If you have ever…,",
+    "…stars, because…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I chose details instead of describing everything.",
+  "I evaluated both what works and what doesn't.",
+  "I used **as if** or **as though** at least twice, with the right tense.",
+  "My recommendation is for a particular kind of reader.",
+  "The tone is lively, but the review is useful."
+ ],
+ "improve": "Turn one plain description into an image with **as if** or **as though** (for example: *The chairs were old.* → *The chairs creaked as if they were telling secrets.*)."
+}

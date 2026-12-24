@@ -1,0 +1,129 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 3,
+ "title": "A Boat, the Boat, Boats",
+ "topic": "a / an, the, or nothing",
+ "explain": [
+  "**a / an** = one, and we don't know which one yet: *I've got **a** boat.* Use it for **jobs**, too: *She's **a** doctor.*",
+  "**the** = we know which one: *I've got a boat. **The** boat is blue.* Or there is only one: ***the** sun, **the** sea*.",
+  "**Nothing** = things **in general**: ***Fishermen** get up early. I love **coffee**.* (all fishermen, all coffee)",
+  "**Nothing** with most meals, sports, languages and countries: *have **breakfast**, play **football**, speak **English**, live in **Malta***.",
+  "Learn these: ***at home, at school, go to bed, by bus**,* but ***in the** morning* and *play **the** guitar*."
+ ],
+ "examples": [
+  {
+   "en": "I saw **a** boat. **The** boat had eyes!",
+   "note": "first time: a; second time: the"
+  },
+  {
+   "en": "**Cats** love **fish**.",
+   "note": "in general: nothing"
+  },
+  {
+   "en": "My mum is **a** teacher.",
+   "note": "a job: a / an"
+  },
+  {
+   "en": "Can you close **the** door, please?",
+   "note": "we know which door"
+  }
+ ],
+ "es": "En español decimos *Me gusta **el** café* o ***Los** gatos duermen mucho*, pero en inglés, para hablar en general, **no se pone nada**: *I like coffee. Cats sleep a lot.* Con las profesiones es al revés: *Soy profesora* = *I'm **a** teacher*.",
+ "ca": "En català diem *M'agrada **el** cafè* o ***Els** gats dormen molt*, però en anglès, per parlar en general, **no s'hi posa res**: *I like coffee. Cats sleep a lot.* Amb les professions és al revés: *Soc professora* = *I'm **a** teacher*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My uncle is ___ fisherman.",
+   "options": [
+    "a",
+    "the",
+    "(nothing)"
+   ],
+   "explain": "A job: **a / an**."
+  },
+  {
+   "type": "mcq",
+   "q": "I love ___ chocolate!",
+   "options": [
+    "(nothing)",
+    "the",
+    "a"
+   ],
+   "explain": "In general: **nothing**."
+  },
+  {
+   "type": "mcq",
+   "q": "We saw a dog and a cat. ___ dog was very friendly.",
+   "options": [
+    "The",
+    "A",
+    "This is"
+   ],
+   "explain": "The second time, we know which dog: **the**."
+  },
+  {
+   "type": "gap",
+   "q": "There's ___ egg on your head! (a / an / the)",
+   "answer": "an",
+   "explain": "One egg, and *egg* starts with a vowel: **an**."
+  },
+  {
+   "type": "gap",
+   "q": "Look at ___ moon! It's so big tonight. (a / an / the)",
+   "answer": "the",
+   "explain": "There is only one moon: **the**."
+  },
+  {
+   "type": "gap",
+   "q": "My sister plays ___ guitar in a band. (a / an / the)",
+   "answer": "the",
+   "explain": "**play the** + instrument."
+  },
+  {
+   "type": "fix",
+   "q": "My brother is student.",
+   "answer": "My brother is a student.",
+   "explain": "With jobs and *student*: **a / an**."
+  },
+  {
+   "type": "fix",
+   "q": "We had the lunch at one o'clock.",
+   "answer": "We had lunch at one o'clock.",
+   "explain": "Meals: **nothing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "grandfather",
+    "has",
+    "a",
+    "very",
+    "old",
+    "boat"
+   ],
+   "answer": "My grandfather has a very old boat",
+   "accept": [
+    "My grandfather has a very old boat."
+   ],
+   "explain": "One boat, the first time: **a**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "speak",
+    "English",
+    "at",
+    "home"
+   ],
+   "answer": "Do you speak English at home",
+   "accept": [
+    "Do you speak English at home?"
+   ],
+   "explain": "Languages and *at home*: **nothing**."
+  }
+ ]
+}

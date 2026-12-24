@@ -1,0 +1,162 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 3,
+ "title": "A Handbag?",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Hugo, an actor",
+  "script": "There are two words in English theatre that every actor dreads, and they aren't Shakespeare's. They're \"a handbag?\" I'm Hugo, and last winter I spent eleven weeks in a corset playing Lady Bracknell, which I'm told is wonderful for the posture and rather less so for the digestion. Now, the trouble with the handbag line is that Edith Evans got there first. She said it on film in 1952, as though somebody had handed her a live fish, and nobody has been able to say it normally since. The audience are practically mouthing it along with you. So what do you do? I tried whispering it. I tried shouting it. One night I left such a magnificent pause that the stage manager assumed I'd forgotten my line, and kindly shouted it for me. In the end, an older colleague took me aside and gave me the best note I've ever had. \"Darling,\" she said, \"do stop trying to be funny. Lady Bracknell hasn't the slightest idea that she's in a comedy.\" And that, I think, is the whole secret of the play. Nobody on that stage is joking. They're discussing marriage, money and cucumber sandwiches with the utmost seriousness. It's not entirely unlike Christmas with my own family.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is the handbag line so difficult?",
+    "options": [
+     "A famous earlier performance is still in everyone's ears.",
+     "The words are hard to pronounce clearly.",
+     "Modern audiences no longer understand it."
+    ],
+    "explain": "Edith Evans \"got there first\", and nobody \"has been able to say it normally since\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What went wrong with Hugo's long pause?",
+    "options": [
+     "Someone thought he needed help.",
+     "The audience began to leave.",
+     "He really forgot the words."
+    ],
+    "explain": "\"The stage manager assumed I'd forgotten my line, and kindly shouted it for me.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hugo's colleague had played Lady Bracknell herself.",
+    "answer": "ng",
+    "explain": "She is older and gives him excellent advice, but he doesn't say which parts she has played."
+   },
+   {
+    "type": "mcq",
+    "q": "What does he imply about his family?",
+    "options": [
+     "They take small things far too seriously.",
+     "They all work in the theatre.",
+     "They refuse to celebrate Christmas."
+    ],
+    "explain": "The characters discuss \"cucumber sandwiches with the utmost seriousness\", and he says it's \"not entirely unlike Christmas with my own family\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Most Terrifying Interview in London",
+  "paragraphs": [
+   "Suppose that you wish to marry somebody, and that their mother has a few questions. She sits down, takes out a pencil and a notebook, and informs you that \"you are not down on my list of eligible young men\". She is, however, \"quite ready to enter your name\", should your answers be satisfactory. This is how respectable London goes courting in Oscar Wilde's *The Importance of Being Earnest*, first performed on St Valentine's Day, 1895. The mother is Lady Bracknell. The unfortunate young man is Jack Worthing, who has so far passed every test. He has money, he owns a house in the right square (if on the unfashionable side), and he admits that he knows nothing, which she is delighted to hear. Only then do they turn to what she calls \"minor matters\".",
+   "> LADY BRACKNELL. […] Are your parents living?",
+   "> JACK. I have lost both my parents.",
+   "> LADY BRACKNELL. To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness. […]",
+   "> JACK. […] The fact is, Lady Bracknell, I said I had lost my parents. It would be nearer the truth to say that my parents seem to have lost me… I don't actually know who I am by birth. I was… well, I was found.",
+   "> LADY BRACKNELL. Found!",
+   "> JACK. The late Mr. Thomas Cardew, an old gentleman of a very charitable and kindly disposition, found me, and gave me the name of Worthing, because he happened to have a first-class ticket for Worthing in his pocket at the time. Worthing is a place in Sussex. It is a seaside resort.",
+   "> LADY BRACKNELL. Where did the charitable gentleman who had a first-class ticket for this seaside resort find you?",
+   "> JACK. [Gravely.] In a hand-bag.",
+   "> LADY BRACKNELL. A hand-bag?[1]",
+   "Notice what she objects to. It is not cruel fate, or the thought of a baby abandoned in a railway station. It is the bag. Jack helpfully explains that it was large, black and leather, \"with handles to it\", as though handles might improve matters. When he adds that it was left in the cloakroom at Victoria Station, on the Brighton line, Lady Bracknell delivers one of the coldest sentences in English comedy: \"The line is immaterial.\" To be born in a hand-bag, she continues, shows a contempt for family life that \"reminds one of the worst excesses of the French Revolution\".",
+   "The joke works because everything is the wrong size. Losing one's parents is treated like losing one's gloves, while a piece of luggage brings down civilisation. At no point does her tone change, and it is the tone that does the damage. Wilde's characters say trivial things gravely and grave things trivially, and they never, ever smile. Her closing advice is a masterpiece of the kind:",
+   "> I would strongly advise you, Mr. Worthing, to try and acquire some relations as soon as possible, and to make a definite effort to produce at any rate one parent, of either sex, before the season is quite over.[2]",
+   "Wilde called his play a trivial comedy for serious people, and it is not quite as harmless as it looks. The audience on that first night consisted largely of people with squares, seasons and lists of their own, and they adored it. What they were applauding was the suggestion that their entire world, in which a person's worth could be read off an address and a surname, rested on nothing more solid than a cloakroom ticket. Within months, the society that had laughed so happily at itself had turned its back on the man who made it laugh. The play, one is not altogether sorry to report, has outlived every name on Lady Bracknell's list."
+  ],
+  "footnotes": [
+   "Say it as if you had found something unpleasant in your soup. Wilde spells the word *hand-bag*; it means a travelling bag here, not a small bag for a purse and keys.",
+   "*The season*: the months of parties, balls and theatre visits when wealthy families came to London, partly to find husbands and wives for their children."
+  ],
+  "glossary": [
+   {
+    "word": "eligible",
+    "meaning": "considered suitable to marry",
+    "es": "buen partido, casadero",
+    "ca": "bon partit, casador"
+   },
+   {
+    "word": "courting",
+    "meaning": "trying to win somebody's love, with a view to marriage (old-fashioned)",
+    "es": "cortejando",
+    "ca": "festejant"
+   },
+   {
+    "word": "carelessness",
+    "meaning": "not taking enough care",
+    "es": "descuido",
+    "ca": "descuit"
+   },
+   {
+    "word": "disposition",
+    "meaning": "a person's natural character",
+    "es": "carácter, temperamento",
+    "ca": "caràcter, temperament"
+   },
+   {
+    "word": "immaterial",
+    "meaning": "not important, not relevant",
+    "es": "irrelevante",
+    "ca": "irrellevant"
+   },
+   {
+    "word": "outlived",
+    "meaning": "lived or lasted longer than",
+    "es": "ha sobrevivido a",
+    "ca": "ha sobreviscut a"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does the writer introduce Lady Bracknell's questions?",
+    "options": [
+     "as if marriage were a job interview",
+     "as a sign of a mother's love",
+     "as a tradition that nobody followed"
+    ],
+    "explain": "She takes out \"a pencil and a notebook\" and has a \"list of eligible young men\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Lady Bracknell is pleased to hear how little Jack knows.",
+    "answer": "true",
+    "explain": "\"He admits that he knows nothing, which she is delighted to hear.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Lady Bracknell find most shocking?",
+    "options": [
+     "the object in which Jack was found",
+     "the cruelty of leaving a baby",
+     "the class of the train ticket"
+    ],
+    "explain": "\"It is not cruel fate, or the thought of a baby abandoned in a railway station. It is the bag.\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, what is the main source of the comedy?",
+    "options": [
+     "Important and trivial things swap places.",
+     "The characters laugh at each other.",
+     "Jack tells his story very badly."
+    ],
+    "explain": "\"Wilde's characters say trivial things gravely and grave things trivially.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The first audience was offended by the play.",
+    "answer": "false",
+    "explain": "They came from the world that the play laughs at, and \"they adored it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Wilde based Lady Bracknell on a woman who had interviewed him.",
+    "answer": "ng",
+    "explain": "The text says nothing about a real model for the character."
+   }
+  ]
+ }
+}

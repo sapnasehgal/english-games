@@ -1,284 +1,64 @@
 [
- {
-  "s": "His explanation of the timetable was utterly ___.",
-  "base": "COMPREHEND",
-  "answer": "incomprehensible",
-  "pre": "in",
-  "suf": [
-   "ible"
-  ],
-  "preOpts": [
-   "in",
-   "un",
-   "mis"
-  ],
-  "sufOpts": [
-   "ible",
-   "able",
-   "ive"
-  ],
-  "note": "comprehend → comprehensible (the d becomes s)."
- },
- {
-  "s": "Byron's sarcasm in 'Farewell to Malta' is ___.",
-  "base": "MISTAKE",
-  "answer": "unmistakable",
-  "pre": "un",
-  "suf": [
-   "able"
-  ],
-  "preOpts": [
-   "un",
-   "in",
-   "dis"
-  ],
-  "sufOpts": [
-   "able",
-   "ive",
-   "en"
-  ],
-  "note": "Drop the e: mistake → mistakable."
- },
- {
-  "s": "Cody prides himself on his ___ when things go wrong.",
-  "base": "RESOURCE",
-  "answer": "resourcefulness",
-  "pre": "",
-  "suf": [
-   "ful",
-   "ness"
-  ],
-  "preOpts": [
-   "re",
-   "un"
-  ],
-  "sufOpts": [
-   "ful",
-   "ness",
-   "less",
-   "ly"
-  ],
-  "note": ""
- },
- {
-  "s": "The plan to build a hotel on the beach was met with loud ___.",
-  "base": "APPROVE",
-  "answer": "disapproval",
-  "pre": "dis",
-  "suf": [
-   "al"
-  ],
-  "preOpts": [
-   "dis",
-   "un",
-   "mis"
-  ],
-  "sufOpts": [
-   "al",
-   "ing",
-   "ment"
-  ],
-  "note": "Drop the e: approve → approval."
- },
- {
-  "s": "The volunteers worked ___ to clean up the bay.",
-  "base": "TIRE",
-  "answer": "tirelessly",
-  "pre": "",
-  "suf": [
-   "less",
-   "ly"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "less",
-   "ly",
-   "some",
-   "ness"
-  ],
-  "note": ""
- },
- {
-  "s": "Overfishing has led to the ___ of some species.",
-  "base": "APPEAR",
-  "answer": "disappearance",
-  "pre": "dis",
-  "suf": [
-   "ance"
-  ],
-  "preOpts": [
-   "dis",
-   "re",
-   "mis"
-  ],
-  "sufOpts": [
-   "ance",
-   "ence",
-   "ment"
-  ],
-  "note": ""
- },
- {
-  "s": "His ___ remarks about the locals offended half the room.",
-  "base": "CONSIDER",
-  "answer": "inconsiderate",
-  "pre": "in",
-  "suf": [
-   "ate"
-  ],
-  "preOpts": [
-   "in",
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ate",
-   "able",
-   "ation"
-  ],
-  "note": "Inconsiderate = not thinking about other people's feelings."
- },
- {
-  "s": "Cody's talent for disguise is quite simply ___.",
-  "base": "PARALLEL",
-  "answer": "unparalleled",
-  "pre": "un",
-  "suf": [
-   "ed"
-  ],
-  "preOpts": [
-   "un",
-   "in",
-   "non"
-  ],
-  "sufOpts": [
-   "ed",
-   "ing",
-   "ism"
-  ],
-  "note": "Unparalleled = nothing else is as good."
- },
- {
-  "s": "Many locals feel ___ by decisions made far away.",
-  "base": "ENFRANCHISE",
-  "answer": "disenfranchised",
-  "pre": "dis",
-  "suf": [
-   "ed"
-  ],
-  "preOpts": [
-   "dis",
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ed",
-   "ment",
-   "ing"
-  ],
-  "note": "Disenfranchised = without power or a voice. enfranchise already ends in e, so only -d is added."
- },
- {
-  "s": "The noise from the bars can be ___ for people living nearby.",
-  "base": "BEAR",
-  "answer": "unbearable",
-  "pre": "un",
-  "suf": [
-   "able"
-  ],
-  "preOpts": [
-   "un",
-   "in",
-   "over"
-  ],
-  "sufOpts": [
-   "able",
-   "ing",
-   "er"
-  ],
-  "note": ""
- },
- {
-  "s": "Rapid ___ has changed the island's skyline.",
-  "base": "URBAN",
-  "answer": "urbanisation",
-  "pre": "",
-  "suf": [
-   "ise",
-   "ation"
-  ],
-  "preOpts": [
-   "sub",
-   "re"
-  ],
-  "sufOpts": [
-   "ise",
-   "ation",
-   "ity",
-   "ite"
-  ],
-  "note": "urban → urbanise → urbanisation (British spelling)."
- },
- {
-  "s": "Some say the islands are being ___ by their own popularity.",
-  "base": "WHELM",
-  "answer": "overwhelmed",
-  "pre": "over",
-  "suf": [
-   "ed"
-  ],
-  "preOpts": [
-   "over",
-   "under",
-   "out"
-  ],
-  "sufOpts": [
-   "ed",
-   "ing",
-   "er"
-  ],
-  "note": "Fun fact: 'whelm' alone is almost never used!"
- },
- {
-  "s": "It is ___ to swim near the busy port.",
-  "base": "ADVISE",
-  "answer": "inadvisable",
-  "pre": "in",
-  "suf": [
-   "able"
-  ],
-  "preOpts": [
-   "in",
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "able",
-   "ory",
-   "ment"
-  ],
-  "note": "Drop the e: advise → advisable."
- },
- {
-  "s": "Malta's ___ position made it a prize for every empire.",
-  "base": "STRATEGY",
-  "answer": "strategic",
-  "pre": "",
-  "suf": [
-   "ic"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ic",
-   "al",
-   "ise"
-  ],
-  "note": "Drop the y: strategy → strategic."
- }
+  {"s": "His explanation of the timetable was utterly ___.", "base": "COMPREHEND", "answer": "incomprehensible", "pre": "in", "suf": ["ible"], "preOpts": ["in", "un", "mis"], "sufOpts": ["ible", "able", "ive"], "note": "comprehend → comprehensible (the d becomes s)."},
+  {"s": "Byron's sarcasm in 'Farewell to Malta' is ___.", "base": "MISTAKE", "answer": "unmistakable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "dis"], "sufOpts": ["able", "ive", "en"], "note": "Drop the e: mistake → mistakable."},
+  {"s": "Cody prides himself on his ___ when things go wrong.", "base": "RESOURCE", "answer": "resourcefulness", "pre": "", "suf": ["ful", "ness"], "preOpts": ["re", "un"], "sufOpts": ["ful", "ness", "less", "ly"], "note": ""},
+  {"s": "The plan to build a hotel on the beach was met with loud ___.", "base": "APPROVE", "answer": "disapproval", "pre": "dis", "suf": ["al"], "preOpts": ["dis", "un", "mis"], "sufOpts": ["al", "ing", "ment"], "note": "Drop the e: approve → approval."},
+  {"s": "The volunteers worked ___ to clean up the bay.", "base": "TIRE", "answer": "tirelessly", "pre": "", "suf": ["less", "ly"], "preOpts": ["un", "re"], "sufOpts": ["less", "ly", "some", "ness"], "note": ""},
+  {"s": "Overfishing has led to the ___ of some species.", "base": "APPEAR", "answer": "disappearance", "pre": "dis", "suf": ["ance"], "preOpts": ["dis", "re", "mis"], "sufOpts": ["ance", "ence", "ment"], "note": ""},
+  {"s": "His ___ remarks about the locals offended half the room.", "base": "CONSIDER", "answer": "inconsiderate", "pre": "in", "suf": ["ate"], "preOpts": ["in", "un", "re"], "sufOpts": ["ate", "able", "ation"], "note": "Inconsiderate = not thinking about other people's feelings."},
+  {"s": "Cody's talent for disguise is quite simply ___.", "base": "PARALLEL", "answer": "unparalleled", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "non"], "sufOpts": ["ed", "ing", "ism"], "note": "Unparalleled = nothing else is as good."},
+  {"s": "Many locals feel ___ by decisions made far away.", "base": "ENFRANCHISE", "answer": "disenfranchised", "pre": "dis", "suf": ["ed"], "preOpts": ["dis", "un", "re"], "sufOpts": ["ed", "ment", "ing"], "note": "Disenfranchised = without power or a voice. enfranchise already ends in e, so only -d is added."},
+  {"s": "The noise from the bars can be ___ for people living nearby.", "base": "BEAR", "answer": "unbearable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "over"], "sufOpts": ["able", "ing", "er"], "note": ""},
+  {"s": "Rapid ___ has changed the island's skyline.", "base": "URBAN", "answer": "urbanisation", "pre": "", "suf": ["ise", "ation"], "preOpts": ["sub", "re"], "sufOpts": ["ise", "ation", "ity", "ite"], "note": "urban → urbanise → urbanisation (British spelling)."},
+  {"s": "Some say the islands are being ___ by their own popularity.", "base": "WHELM", "answer": "overwhelmed", "pre": "over", "suf": ["ed"], "preOpts": ["over", "under", "out"], "sufOpts": ["ed", "ing", "er"], "note": "Fun fact: 'whelm' alone is almost never used!"},
+  {"s": "It is ___ to swim near the busy port.", "base": "ADVISE", "answer": "inadvisable", "pre": "in", "suf": ["able"], "preOpts": ["in", "un", "dis"], "sufOpts": ["able", "ory", "ment"], "note": "Drop the e: advise → advisable."},
+  {"s": "Malta's ___ position made it a prize for every empire.", "base": "STRATEGY", "answer": "strategic", "pre": "", "suf": ["ic"], "preOpts": ["un", "re"], "sufOpts": ["ic", "al", "ise"], "note": "Drop the y: strategy → strategic."},
+  {"s": "It's ___ that the cat was here: look at the butter.", "base": "DISPUTE", "answer": "indisputable", "pre": "in", "suf": ["able"], "preOpts": ["in", "un", "non"], "sufOpts": ["able", "ing", "ant"], "note": "Drop the e: dispute → disputable."},
+  {"s": "My nan's phone is ___. It has survived the washing machine twice.", "base": "DESTROY", "answer": "indestructible", "pre": "in", "suf": ["ible"], "preOpts": ["in", "un", "non"], "sufOpts": ["ible", "able", "ion"], "note": "Spelling: destroy → destructible."},
+  {"s": "Trust is an ___ asset: you can't put it in a box.", "base": "TANGIBLE", "answer": "intangible", "pre": "in", "suf": [], "preOpts": ["in", "un", "non"], "sufOpts": ["ly", "ness", "ity"], "note": "Something that you can't touch."},
+  {"s": "For some ___ reason, he'd put his shoes in the fridge.", "base": "FATHOM", "answer": "unfathomable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "non"], "sufOpts": ["able", "ly", "ing"], "note": ""},
+  {"s": "The car was a wreck, but the driver climbed out ___.", "base": "SCATHE", "answer": "unscathed", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ed", "ing", "less"], "note": "Drop the e. We hardly ever say \"scathed\"!"},
+  {"s": "The number of visitors this year is ___.", "base": "PRECEDENT", "answer": "unprecedented", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "non"], "sufOpts": ["ed", "ial", "ing"], "note": "It has never happened before."},
+  {"s": "He's completely ___: he says that he'd do it again.", "base": "REPENT", "answer": "unrepentant", "pre": "un", "suf": ["ant"], "preOpts": ["un", "in", "non"], "sufOpts": ["ant", "ing", "able"], "note": ""},
+  {"s": "The rain continued ___ for three weeks.", "base": "ABATE", "answer": "unabated", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "non"], "sufOpts": ["ed", "ing", "ment"], "note": "Without getting any weaker."},
+  {"s": "The ___ heat made even the lizards look for shade.", "base": "RELENT", "answer": "relentless", "pre": "", "suf": ["less"], "preOpts": ["un", "in"], "sufOpts": ["less", "ful", "ed"], "note": ""},
+  {"s": "A judge has to take a ___ view of the facts.", "base": "PASSION", "answer": "dispassionate", "pre": "dis", "suf": ["ate"], "preOpts": ["dis", "un", "im"], "sufOpts": ["ate", "ed", "ing"], "note": "Calm and fair, without strong feelings."},
+  {"s": "She gave an ___ speech that moved everyone to tears.", "base": "PASSION", "answer": "impassioned", "pre": "im", "suf": ["ed"], "preOpts": ["im", "un", "dis"], "sufOpts": ["ed", "ate", "ing"], "note": "Full of feeling: im- doesn't mean \"not\" here!"},
+  {"s": "It's ___ to see so much good food thrown away.", "base": "HEART", "answer": "disheartening", "pre": "dis", "suf": ["en", "ing"], "preOpts": ["dis", "un", "in"], "sufOpts": ["en", "ing", "ed"], "note": "dis + heart + en + ing."},
+  {"s": "After a year in politics, he was thoroughly ___.", "base": "ILLUSION", "answer": "disillusioned", "pre": "dis", "suf": ["ed"], "preOpts": ["dis", "un", "non"], "sufOpts": ["ed", "ing", "ist"], "note": ""},
+  {"s": "It's rather ___ when your dentist says \"Oops\".", "base": "CONCERT", "answer": "disconcerting", "pre": "dis", "suf": ["ing"], "preOpts": ["dis", "un", "in"], "sufOpts": ["ing", "ed", "ment"], "note": "Nothing to do with music: it makes you uneasy."},
+  {"s": "A crowd of ___ customers wanted to return their umbrellas.", "base": "GRUNTLE", "answer": "disgruntled", "pre": "dis", "suf": ["ed"], "preOpts": ["dis", "un", "in"], "sufOpts": ["ed", "ing", "ous"], "note": "Annoyed. \"Gruntled\" exists, but only as a joke!"},
+  {"s": "Prison for stealing a bun? The punishment was wildly ___.", "base": "PROPORTION", "answer": "disproportionate", "pre": "dis", "suf": ["ate"], "preOpts": ["dis", "un", "in"], "sufOpts": ["ate", "ing", "ed"], "note": ""},
+  {"s": "Anybody can join, ___ of age.", "base": "RESPECT", "answer": "irrespective", "pre": "ir", "suf": ["ive"], "preOpts": ["ir", "dis", "un"], "sufOpts": ["ive", "ful", "able"], "note": "irrespective of = it doesn't matter."},
+  {"s": "Her manners are ___. Nobody could find a single fault.", "base": "REPROACH", "answer": "irreproachable", "pre": "ir", "suf": ["able"], "preOpts": ["ir", "un", "dis"], "sufOpts": ["able", "ful", "ing"], "note": ""},
+  {"s": "The flood did ___ damage to the old library.", "base": "REPAIR", "answer": "irreparable", "pre": "ir", "suf": ["able"], "preOpts": ["ir", "un", "dis"], "sufOpts": ["able", "ible", "ed"], "note": "Spelling: repair → irreparable (the i disappears)."},
+  {"s": "His handwriting is so ___ that even he can't read it.", "base": "LEGIBLE", "answer": "illegible", "pre": "il", "suf": [], "preOpts": ["il", "un", "in"], "sufOpts": ["ly", "ity", "ness"], "note": "il- before l."},
+  {"s": "A referee's ___ must never be in doubt.", "base": "PARTIAL", "answer": "impartiality", "pre": "im", "suf": ["ity"], "preOpts": ["im", "un", "in"], "sufOpts": ["ity", "ness", "ly"], "note": "im- before p."},
+  {"s": "The change was so gradual that it was almost ___.", "base": "PERCEIVE", "answer": "imperceptible", "pre": "im", "suf": ["ible"], "preOpts": ["im", "un", "in"], "sufOpts": ["ible", "able", "ive"], "note": "Spelling: perceive → perceptible."},
+  {"s": "The poet ___ the village, and it hasn't had a quiet summer since.", "base": "MORTAL", "answer": "immortalised", "pre": "im", "suf": ["ise", "ed"], "preOpts": ["im", "un", "non"], "sufOpts": ["ise", "ed", "ity"], "note": "im + mortal + ise + d."},
+  {"s": "Good teachers don't overpower their students. They ___ them.", "base": "POWER", "answer": "empower", "pre": "em", "suf": [], "preOpts": ["em", "en", "out"], "sufOpts": ["ful", "ed", "less"], "note": "em- before p and b."},
+  {"s": "She's the ___ of patience: she teaches the drums.", "base": "BODY", "answer": "embodiment", "pre": "em", "suf": ["ment"], "preOpts": ["em", "en", "in"], "sufOpts": ["ment", "ness", "ly"], "note": "y → i: body → embodiment."},
+  {"s": "Their sense of ___ is breathtaking: they simply took our chairs!", "base": "TITLE", "answer": "entitlement", "pre": "en", "suf": ["ment"], "preOpts": ["en", "em", "un"], "sufOpts": ["ment", "ing", "ship"], "note": ""},
+  {"s": "These habits are deeply ___ and hard to change.", "base": "TRENCH", "answer": "entrenched", "pre": "en", "suf": ["ed"], "preOpts": ["en", "in", "re"], "sufOpts": ["ed", "ing", "er"], "note": ""},
+  {"s": "The audience sat ___ until the very last note.", "base": "RAPTURE", "answer": "enraptured", "pre": "en", "suf": ["ed"], "preOpts": ["en", "in", "un"], "sufOpts": ["ed", "ous", "ing"], "note": "Drop the e."},
+  {"s": "He challenged the champion, ___ by his early success.", "base": "BOLD", "answer": "emboldened", "pre": "em", "suf": ["en", "ed"], "preOpts": ["em", "in", "un"], "sufOpts": ["en", "ed", "ness"], "note": "em + bold + en + ed."},
+  {"s": "The 18th century is often called the Age of ___.", "base": "LIGHT", "answer": "Enlightenment", "pre": "en", "suf": ["en", "ment"], "preOpts": ["en", "de", "un"], "sufOpts": ["en", "ment", "ing"], "note": "en + light + en + ment."},
+  {"s": "A sofa is an ___ thing to carry up a spiral staircase.", "base": "WIELD", "answer": "unwieldy", "pre": "un", "suf": ["y"], "preOpts": ["un", "in", "dis"], "sufOpts": ["y", "ing", "er"], "note": "Large, heavy and hard to handle."},
+  {"s": "There's an ___ resemblance between you and that statue.", "base": "CANNY", "answer": "uncanny", "pre": "un", "suf": [], "preOpts": ["un", "in", "dis"], "sufOpts": ["ly", "ness", "er"], "note": "Strange and a little frightening."},
+  {"s": "Nothing sells songs like ___ love.", "base": "REQUITE", "answer": "unrequited", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "non"], "sufOpts": ["ed", "al", "ing"], "note": "Love that isn't returned."},
+  {"s": "The silence at the other end of the line was deeply ___.", "base": "NERVE", "answer": "unnerving", "pre": "un", "suf": ["ing"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ing", "ous", "y"], "note": "Drop the e. It makes you lose your nerve."},
+  {"s": "The rumours turned out to be completely ___.", "base": "FOUND", "answer": "unfounded", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ed", "ing", "er"], "note": "Without any foundation in fact."},
+  {"s": "She greeted the news with ___ joy.", "base": "BRIDLE", "answer": "unbridled", "pre": "un", "suf": ["ed"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ed", "ing", "less"], "note": "A bridle controls a horse, so: uncontrolled."},
+  {"s": "Beware of ___ sellers who put new labels on old jars.", "base": "SCRUPLE", "answer": "unscrupulous", "pre": "un", "suf": ["ous"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ous", "ful", "less"], "note": "Spelling: scruple → scrupulous."},
+  {"s": "Her ___ grin told us that she'd hidden the whistle.", "base": "MISCHIEF", "answer": "mischievous", "pre": "", "suf": ["ous"], "preOpts": ["un", "dis"], "sufOpts": ["ous", "ful", "ish"], "note": "f → v, and only three syllables: MIS-chie-vous."},
+  {"s": "He preaches about saving water and has three pools. How ___!", "base": "HYPOCRITE", "answer": "hypocritical", "pre": "", "suf": ["ical"], "preOpts": ["un", "non"], "sufOpts": ["ical", "ic", "ish"], "note": "Drop the e."},
+  {"s": "The process is so ___ that you need a form to get a form.", "base": "BUREAUCRAT", "answer": "bureaucratic", "pre": "", "suf": ["ic"], "preOpts": ["un", "non"], "sufOpts": ["ic", "al", "ish"], "note": ""},
+  {"s": "Every word of his speech was grammatical, and all of it was ___.", "base": "NONSENSE", "answer": "nonsensical", "pre": "", "suf": ["ical"], "preOpts": ["un", "dis"], "sufOpts": ["ical", "ic", "ful"], "note": "Drop the e."},
+  {"s": "Afternoon tea is the ___ British tradition.", "base": "QUINTESSENCE", "answer": "quintessential", "pre": "", "suf": ["ial"], "preOpts": ["un", "non"], "sufOpts": ["ial", "al", "ic"], "note": "Spelling: -ence → -ential."},
+  {"s": "The meeting was brief and ___: we discussed biscuits.", "base": "CONSEQUENCE", "answer": "inconsequential", "pre": "in", "suf": ["ial"], "preOpts": ["in", "un", "non"], "sufOpts": ["ial", "al", "ly"], "note": "Spelling: -ence → -ential."},
+  {"s": "My uncle is so ___ that he won't sit in row thirteen.", "base": "SUPERSTITION", "answer": "superstitious", "pre": "", "suf": ["ous"], "preOpts": ["un", "non"], "sufOpts": ["ous", "al", "ist"], "note": "Spelling: superstition → superstitious."},
+  {"s": "She's so ___ that she checks the spelling in her shopping lists.", "base": "CONSCIENCE", "answer": "conscientious", "pre": "", "suf": ["ious"], "preOpts": ["un", "non"], "sufOpts": ["ious", "al", "ful"], "note": "Spelling: conscience → conscientious."},
+  {"s": "The restaurant is rather ___: the menu calls chips \"potato batons\".", "base": "PRETENCE", "answer": "pretentious", "pre": "", "suf": ["ious"], "preOpts": ["un", "non"], "sufOpts": ["ious", "ful", "al"], "note": "Spelling: pretence → pretentious."},
+  {"s": "It turned out that the \"expert\" was entirely ___.", "base": "FICTION", "answer": "fictitious", "pre": "", "suf": ["itious"], "preOpts": ["un", "non"], "sufOpts": ["itious", "ary", "ish"], "note": "Invented in order to deceive."},
+  {"s": "The price of peace and quiet has gone up ___.", "base": "OUTRAGE", "answer": "outrageously", "pre": "", "suf": ["ous", "ly"], "preOpts": ["un", "non"], "sufOpts": ["ous", "ly", "ing"], "note": "Keep the e: outrageous."}
 ]

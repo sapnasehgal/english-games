@@ -1,0 +1,84 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "The Best Ice Cream near Me",
+ "task": "You get an email from Kadian in Kingston: \"I'm visiting your town next summer! **Where can I eat something sweet there? What do you usually have? Is there anything that I shouldn't try?**\" Write an **email** to Kadian and answer her **three questions**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Never Order the Blue One!",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Kadian,\nThank you for your email! Everybody in my town loves sweet things, so you're coming to the right place.",
+    "note": "**Say hello** and say something nice."
+   },
+   {
+    "label": "My favourite place",
+    "text": "There's a small bakery next to the station. I always have chocolate cake with cream. It's bigger than my hand, and nobody can finish it alone!",
+    "note": "**Where** is it? **What** do you have there?"
+   },
+   {
+    "label": "Don't try it!",
+    "text": "But don't order anything blue! My brother had a blue ice cream there last summer, and he had a blue tongue for two days. Do you like cake?\nSee you soon,\nMarc",
+    "note": "Say what she **shouldn't** try, and why. Ask a **question**."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Kadian,",
+  "Thank you for your email!",
+  "Everybody here loves…",
+  "There's a small…",
+  "I always have…",
+  "Nobody can…",
+  "Don't order anything…!",
+  "Do you like…?",
+  "See you soon,"
+ ],
+ "think": [
+  "Where can people eat something sweet near you?",
+  "What do you usually have there? What is it like?",
+  "Is there anything that isn't very good?",
+  "What funny thing happened there?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + one nice sentence",
+   "starters": [
+    "Hi Kadian,",
+    "Thank you for…"
+   ]
+  },
+  {
+   "label": "My favourite place",
+   "hint": "Where? What?",
+   "starters": [
+    "There's a…",
+    "I always have…"
+   ]
+  },
+  {
+   "label": "Don't try it!",
+   "hint": "One thing + why",
+   "starters": [
+    "Don't order anything…!",
+    "My… had…, and…",
+    "See you soon,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said hello and goodbye.",
+  "I answered Kadian's three questions.",
+  "I used **everybody, nobody, anything** or **something**.",
+  "I didn't use two negatives in one sentence.",
+  "I asked Kadian a question."
+ ],
+ "improve": "Look at your sentences with *not*. Is there a **nobody** or **nothing** in the same sentence? Change it to **anybody** or **anything**!"
+}

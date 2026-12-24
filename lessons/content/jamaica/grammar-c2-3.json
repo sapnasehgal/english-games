@@ -1,0 +1,135 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 3,
+ "title": "No Pain, No Gain",
+ "topic": "The grammar of proverbs: ellipsis, nothing, nobody, everybody",
+ "explain": [
+  "**Proverbs leave out** articles, subjects and verbs, and balance two halves: *No pain, no gain.* (= If there's no pain, there's no gain.)",
+  "**A past participle** can stand for a whole clause: *Once **bitten**, twice shy. Nothing **ventured**, nothing **gained**. Least **said**, soonest **mended**.*",
+  "**Don't repeat the verb** in the second half: *Every dog has his day, and every cat his four o'clock.* (= and every cat **has** his four o'clock)",
+  "**In conversation**, keep the little word that carries the meaning, *to, so* or *not*: *I'd love **to**. I think **so**. I hope **not**.* (never *I'd love* or *I think it*)",
+  "**nobody, everybody, nothing** take a singular verb, but look at what comes afterwards: *Everybody has **their** price. Nobody's perfect, **are they**? Nothing's easy, **is it**?*"
+ ],
+ "examples": [
+  {
+   "en": "**Better late than never.**",
+   "note": "= It's better to be late than never to come"
+  },
+  {
+   "en": "Some like it hot, **others cold**.",
+   "note": "= others like it cold"
+  },
+  {
+   "en": "\"Coming?\" \"I'd love **to**, but I can't.\"",
+   "note": "to stands for the whole verb: to come"
+  },
+  {
+   "en": "**Everyone** thinks **their own** grandmother is the wisest.",
+   "note": "everyone + singular verb + their"
+  }
+ ],
+ "es": "Los refranes comen palabras en todas las lenguas: *Gato escaldado del agua fría huye* = *Once bitten, twice shy*; *Quien no arriesga, no gana* = *Nothing ventured, nothing gained*. En la conversación, no olvides **to** y **so**: *Me encantaría* = *I'd love **to***; *Creo que sí* = *I think **so***; *Espero que no* = *I hope **not***.",
+ "ca": "Els refranys es mengen paraules en totes les llengües: *Gat escaldat, amb aigua tèbia en té prou* = *Once bitten, twice shy*; *Qui no arrisca, no pisca* = *Nothing ventured, nothing gained*. En la conversa, no t'oblidis de **to** i **so**: *M'encantaria* = *I'd love **to***; *Crec que sí* = *I think **so***; *Espero que no* = *I hope **not***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Nothing ___, nothing gained.",
+   "options": [
+    "ventured",
+    "venturing",
+    "to venture"
+   ],
+   "explain": "A past participle stands for a whole clause: *If nothing is ventured…*"
+  },
+  {
+   "type": "mcq",
+   "q": "Nobody's perfect, ___?",
+   "options": [
+    "are they",
+    "isn't he",
+    "aren't they"
+   ],
+   "explain": "*Nobody* is already negative, so the tag is positive, with **they**."
+  },
+  {
+   "type": "mcq",
+   "q": "They asked me to sing, and I'd love ___, but I've lost my voice.",
+   "options": [
+    "to",
+    "it",
+    "so"
+   ],
+   "explain": "**to** stands for *to sing*."
+  },
+  {
+   "type": "gap",
+   "q": "Once ___, twice shy. (bite)",
+   "answer": "bitten",
+   "explain": "A past participle: *bite, bit, **bitten***."
+  },
+  {
+   "type": "gap",
+   "q": "Is it going to rain? I hope ___! We're having a picnic. (one word)",
+   "answer": "not",
+   "explain": "*I hope **not*** = I hope that it isn't going to rain."
+  },
+  {
+   "type": "gap",
+   "q": "First ___, first served. (come)",
+   "answer": "come",
+   "explain": "The past participle of *come* is **come**."
+  },
+  {
+   "type": "fix",
+   "q": "She asked me to dance, but I didn't want.",
+   "answer": "She asked me to dance, but I didn't want to.",
+   "explain": "**to** stands for *to dance*, and you can't leave it out."
+  },
+  {
+   "type": "fix",
+   "q": "Everything was ready, weren't they?",
+   "answer": "Everything was ready, wasn't it?",
+   "explain": "*Everything* + singular verb, and the tag has **it**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Every",
+    "dog",
+    "has",
+    "his",
+    "day",
+    "and",
+    "every",
+    "cat",
+    "his",
+    "four",
+    "o'clock"
+   ],
+   "answer": "Every dog has his day and every cat his four o'clock",
+   "accept": [
+    "Every dog has his day and every cat his four o'clock."
+   ],
+   "explain": "The verb *has* isn't repeated in the second half."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "tells",
+    "me",
+    "anything",
+    "until",
+    "it's",
+    "too",
+    "late"
+   ],
+   "answer": "Nobody tells me anything until it's too late",
+   "accept": [
+    "Nobody tells me anything until it's too late."
+   ],
+   "explain": "**Nobody** + positive verb + **anything**."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 3,
+ "title": "The Rival She Didn't Know She Had",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Nora, who makes a history podcast",
+  "script": "Everybody remembers Nellie Bly, who went around the world in seventy-two days with one small bag. Hardly anyone remembers the woman who came second, and I have a feeling that she'd be thrilled. Her name was Elizabeth Bisland. She was twenty-eight, she reviewed books for a magazine, and on the morning of November 14, 1889, it had not occurred to her that she might be asked to go to Japan before dinner. Then her publisher read in the paper that Bly was leaving that very day. He sent for Elizabeth and told her, more or less, that she'd be going the other way around and that she'd better hurry. She refused, and I love her reasons. She had guests coming the next day, and she had nothing to wear. The real reason, she admitted later, was that she couldn't bear the idea of being famous. Six hours later, she was on a train to San Francisco. And here's what gets me. She was wonderful at it. She sat on deck for hours, watching the sea change color. She finished in seventy-six days, faster than any traveler in history except one. Then, at the very moment when all America wanted to meet her, she packed again, quietly, and moved to England for a year. I think it dawned on her that there are two ways to win a race. One of them is not to care.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Nora think that Bisland would be \"thrilled\"?",
+    "options": [
+     "She never wanted to be famous.",
+     "She thought that she had really won.",
+     "She was a great admirer of Bly."
+    ],
+    "explain": "\"She couldn't bear the idea of being famous\", so she would enjoy being forgotten."
+   },
+   {
+    "type": "mcq",
+    "q": "What do Bisland's first two excuses suggest?",
+    "options": [
+     "She was looking for a polite way to say no.",
+     "She had been expecting the invitation.",
+     "She was afraid of long sea journeys."
+    ],
+    "explain": "She said she had guests and nothing to wear, but \"the real reason\" was different."
+   },
+   {
+    "type": "tfng",
+    "q": "Bisland's magazine paid her less than Bly's newspaper paid Bly.",
+    "answer": "ng",
+    "explain": "Nora doesn't mention money."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Nora mean by \"one of them is not to care\"?",
+    "options": [
+     "Bisland was free because winning didn't matter to her.",
+     "Bisland lost because she was too careless.",
+     "Bisland didn't care about other travelers."
+    ],
+    "explain": "Bisland enjoyed the journey, avoided the attention and \"moved to England for a year\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "\"You Are Going to Be Beaten\"",
+  "paragraphs": [
+   "In November 1889, a New York newspaper sent its star reporter to beat a fictional character. Jules Verne's Phileas Fogg had gone around the world in eighty days; Nellie Bly, of the *World*, proposed to do it in seventy-five. She took one dress and one small bag, whose contents she lists in her book with understandable pride. There was room for caps, veils, slippers, ink, pens, needles, a drinking cup and a tennis blazer. There was also, unfortunately, a jar.",
+   "> That jar of cold cream was the bane of my existence. It seemed to take up more room than everything else in the bag and was always getting into just the place that would keep me from closing the satchel.[1]",
+   "Bly was twenty-five, quick, stubborn and sharp-tongued, and by the time she reached Hong Kong she was two days ahead of her own schedule. Feeling, she says, \"very much elated\", she walked into the steamship office to ask about the next sailing for Japan. An official asked for her name, looked nervous, and invited her to sit down.",
+   "> \"You are going to be beaten.\"",
+   "> \"What? I think not. I have made up my delay,\" I said, still surprised, wondering if the Pacific had sunk since my departure from New York, or if all the ships on that line had been destroyed. […]",
+   "> \"Aren't you having a race around the world?\" he asked, as if he thought I was not Nellie Bly.",
+   "> \"Yes; quite right. I am running a race with Time,\" I replied.",
+   "> \"Time? I don't think that's her name.\"",
+   "> \"Her! Her!!\" I repeated, thinking, \"Poor fellow, he is quite unbalanced,\" […].",
+   "> \"Yes, the other woman; she is going to win. She left here three days ago.\"",
+   "It is a perfect piece of comic timing, and it is worth asking how it is done. Bly keeps us exactly as ignorant as she was. She could have opened the chapter by telling us that a rival existed; she had, after all, known it for months by the time she wrote the book. Instead, we stand beside her at the counter, sharing her certainty that the official is out of his mind. It never occurs to her that the race might have two runners, and so it doesn't occur to us. The truth arrives in a pronoun.",
+   "The other woman was Elizabeth Bisland, sent in the opposite direction by a rival publication on the very day that Bly left. By the time the news reached Hong Kong, the two had passed each other at sea without knowing it. Bly's response, once she had recovered, is magnificent in its dignity: \"I am not racing with anyone,\" she told the officials. \"I would not race. If someone else wants to do the trip in less time, that is their concern.\" One rather suspects that she counted every hour from then on.",
+   "She need not have worried. Bly stepped off her train in Jersey City on January 25, 1890, after seventy-two days, six hours and eleven minutes. Bisland, delayed by dreadful weather on the Atlantic, arrived four days later. Both women had beaten Phileas Fogg, who had the advantage of a servant, a fortune and not being real. As for the cold cream, Bly's conclusion will comfort anyone who has ever sat on a suitcase to close it. Experience, she wrote, showed her \"that I had taken too much rather than too little baggage\"."
+  ],
+  "footnotes": [
+   "*The bane of my existence*: something that constantly annoys you. A *satchel* is the small bag she carried. *Cold cream* is a thick cream for the skin."
+  ],
+  "glossary": [
+   {
+    "word": "satchel",
+    "meaning": "a small bag, often carried over the shoulder",
+    "es": "bolsa, cartera",
+    "ca": "bossa, cartera"
+   },
+   {
+    "word": "stubborn",
+    "meaning": "refusing to change your mind",
+    "es": "terca, testaruda",
+    "ca": "tossuda"
+   },
+   {
+    "word": "elated",
+    "meaning": "extremely happy and excited",
+    "es": "eufórica",
+    "ca": "eufòrica"
+   },
+   {
+    "word": "rival",
+    "meaning": "a person who competes against you",
+    "es": "rival",
+    "ca": "rival"
+   },
+   {
+    "word": "dignity",
+    "meaning": "calm, serious behavior that makes people respect you",
+    "es": "dignidad",
+    "ca": "dignitat"
+   },
+   {
+    "word": "servant",
+    "meaning": "a person who works in somebody else's house (old-fashioned)",
+    "es": "criado",
+    "ca": "criat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the jar of cold cream add to the story?",
+    "options": [
+     "It makes a great adventure human and funny.",
+     "It explains why Bly arrived late.",
+     "It proves that she had packed very well."
+    ],
+    "explain": "It was \"the bane of my existence\" and stopped her \"from closing the satchel\"."
+   },
+   {
+    "type": "mcq",
+    "q": "How does Bly first explain the official's strange behavior?",
+    "options": [
+     "She thinks that he isn't in his right mind.",
+     "She thinks that he wants to sell a ticket.",
+     "She thinks that he works for her rival."
+    ],
+    "explain": "\"Poor fellow, he is quite unbalanced.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer admire about the way Bly tells the scene?",
+    "options": [
+     "We learn the truth only when she does.",
+     "She gives us all the facts at the start.",
+     "She describes the office in great detail."
+    ],
+    "explain": "\"Bly keeps us exactly as ignorant as she was.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Bly and Bisland talked to each other in Hong Kong.",
+    "answer": "false",
+    "explain": "They \"had passed each other at sea without knowing it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The writer believes that Bly really stopped thinking about her rival.",
+    "answer": "false",
+    "explain": "\"One rather suspects that she counted every hour from then on.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Jules Verne wrote to Bly to congratulate her.",
+    "answer": "ng",
+    "explain": "He is mentioned only as the author of the novel about Phileas Fogg."
+   }
+  ]
+ }
+}

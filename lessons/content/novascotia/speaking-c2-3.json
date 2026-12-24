@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "The Best Apology I Ever Heard",
+ "task": "Tell us about **the best apology that you have ever heard, received or made**. It can be true, or from a book or a film. Say **what had gone wrong**, **how the apology was made** (the exact words, if you can), and **why it worked**. Finish with **your own rule** for saying sorry. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Angus",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Seven in the Morning",
+  "parts": [
+   {
+    "label": "What had gone wrong",
+    "text": "When I was fifteen, I had a bicycle that I loved more than most of my relatives. My best friend borrowed it for an afternoon, and it came home in two pieces. He said nothing. Well, that's not quite fair. He said, \"Something's happened to your bike,\" as if he'd read about it in the paper. And then, for nine days, we didn't speak. I know that it was nine, because I counted them, and so, it turned out, did he.",
+    "note": "Set the scene quickly, and show us the **bad apology** first."
+   },
+   {
+    "label": "The apology",
+    "text": "On the tenth day, the doorbell rang at seven in the morning. He was standing there with the bike, and I could tell that he'd mended it himself, because it looked like a wedding cake that somebody had dropped. And he said, and I can still give you every word, \"I was showing off. I rode it down the harbour steps. I broke it, I lied to you, and I've missed you.\" And then he held out the lock, as though that were the important part.",
+    "note": "Give us the **exact words**. This is the heart of the talk."
+   },
+   {
+    "label": "Why it worked",
+    "text": "I've often wondered why that was so good. There wasn't an \"if\" in it. There wasn't a \"but\". He didn't even ask me to forgive him. He put the truth down on the doorstep and stood next to it, looking cold. The bike never went straight again, by the way. It pulled to the left until the day I sold it, and I grew rather fond of that. So here's my rule: say what you did, mend what you can, and then stop talking. I'm still working on the last part. Thank you.",
+    "note": "**Analyze** it, and finish with **your own rule**."
+   }
+  ]
+ },
+ "useful": [
+  "…as if he'd read about it in the paper",
+  "I can still give you every word.",
+  "There wasn't an \"if\" in it.",
+  "He didn't even ask me to…",
+  "I've often wondered why…",
+  "It turned out that…",
+  "So here's my rule:",
+  "I'm still working on…"
+ ],
+ "think": [
+  "Which apology will you talk about? What had gone wrong?",
+  "What were the exact words? What did the person do?",
+  "Why did it work? What was *not* in it?",
+  "What's your own rule for saying sorry?"
+ ],
+ "cards": [
+  {
+   "label": "What had gone wrong",
+   "hint": "The problem + the silence"
+  },
+  {
+   "label": "The apology",
+   "hint": "Exact words, exact actions"
+  },
+  {
+   "label": "Why it worked",
+   "hint": "No if, no but + my rule"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I gave the words of the apology.",
+  "I explained why it worked.",
+  "I finished with a rule of my own.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should companies and governments apologize for things that happened long ago?",
+  "Is an apology worth anything if somebody told you to make it?",
+  "Why is it so hard to leave out the word \"but\"?",
+  "Is there anything that can't be apologized for?"
+ ]
+}

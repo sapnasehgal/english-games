@@ -1,0 +1,133 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Slowly, Badly, Well",
+ "topic": "Adverbs that say how: slowly, badly, well",
+ "explain": [
+  "Use an **adverb** to say **how** somebody does something: *She paddles **slowly**. He sang **badly**.*",
+  "Most adverbs are adjective + **-ly**: *slow → **slowly**, loud → **loudly**, careful → **carefully***. With *-y*, write **-ily**: *easy → **easily**, happy → **happily***.",
+  "Some adverbs are different: *good → **well**, fast → **fast**, hard → **hard**, early → **early***. *She sings **well**. He runs **fast**.*",
+  "Put the adverb **after the verb and the object**: *She speaks **English well**.* (not *She speaks well English*)",
+  "After **be, look** and **feel**, use an **adjective**: *The boat **is slow**. You **look happy**.* But: *The boat **moves slowly**.*"
+ ],
+ "examples": [
+  {
+   "en": "The old boat moves very **slowly**.",
+   "note": "slow + -ly = how it moves"
+  },
+  {
+   "en": "My sister sings **well**, but I sing **badly**.",
+   "note": "good → well, bad → badly"
+  },
+  {
+   "en": "He speaks French **really well**.",
+   "note": "verb + object + adverb"
+  },
+  {
+   "en": "This soup **is good**!",
+   "note": "after be: an adjective, not an adverb"
+  }
+ ],
+ "es": "*Bien* = **well**, *mal* = **badly**: *Canta bien* = *She sings **well*** (no *sings good*). El adverbio va **después del objeto**: *Habla bien inglés* = *She speaks **English well***.",
+ "ca": "*Bé* = **well**, *malament* = **badly**: *Canta bé* = *She sings **well*** (no *sings good*). L'adverbi va **després de l'objecte**: *Parla bé l'anglès* = *She speaks **English well***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Please drive ___. There are children in the street.",
+   "options": [
+    "carefully",
+    "careful",
+    "care"
+   ],
+   "explain": "How? Adjective + **-ly**: *careful → **carefully***."
+  },
+  {
+   "type": "mcq",
+   "q": "My grandfather cooks really ___.",
+   "options": [
+    "well",
+    "good",
+    "goodly"
+   ],
+   "explain": "*good → **well***"
+  },
+  {
+   "type": "mcq",
+   "q": "The test was ___. I finished in ten minutes!",
+   "options": [
+    "easy",
+    "easily",
+    "easy-ly"
+   ],
+   "explain": "After **be**, use an adjective."
+  },
+  {
+   "type": "gap",
+   "q": "She won the race ___. (easy)",
+   "answer": "easily",
+   "explain": "*easy → **easily***: *-y* changes to *-ily*."
+  },
+  {
+   "type": "gap",
+   "q": "He plays the guitar very ___. Everybody leaves the room! (bad)",
+   "answer": "badly",
+   "explain": "*bad → **badly***"
+  },
+  {
+   "type": "gap",
+   "q": "You speak too ___! I can't understand you. (fast)",
+   "answer": "fast",
+   "explain": "*fast → **fast***: it doesn't change."
+  },
+  {
+   "type": "fix",
+   "q": "She speaks very well English.",
+   "answer": "She speaks English very well.",
+   "explain": "Verb + object + adverb."
+  },
+  {
+   "type": "fix",
+   "q": "He runs very fastly.",
+   "answer": "He runs very fast.",
+   "accept": [
+    "He runs very quickly."
+   ],
+   "explain": "The adverb of *fast* is **fast**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "old",
+    "boat",
+    "crossed",
+    "the",
+    "lake",
+    "very",
+    "slowly"
+   ],
+   "answer": "The old boat crossed the lake very slowly",
+   "accept": [
+    "The old boat crossed the lake very slowly."
+   ],
+   "explain": "The adverb goes **at the end**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Does",
+    "your",
+    "best",
+    "friend",
+    "dance",
+    "well"
+   ],
+   "answer": "Does your best friend dance well",
+   "accept": [
+    "Does your best friend dance well?"
+   ],
+   "explain": "**well** goes at the end."
+  }
+ ]
+}

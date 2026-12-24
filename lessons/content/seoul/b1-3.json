@@ -1,0 +1,153 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 3,
+ "title": "White Belt, Black Belt",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Ray, an American who started taekwondo at fifty-three",
+  "script": "Hi, I'm Ray. I'm fifty-three, and I'm wearing a white belt. Everybody else in my class is about eight years old. Let me explain. I moved to Seoul for work, and my daughter wanted to learn taekwondo. I used to sit on a very small chair and watch. After a month, the teacher said, \"You can keep sitting there, or you can try.\" So I decided to try. On the first day, I couldn't touch my knees. Now I can nearly touch my feet! I've also learned to count to ten in Korean, because we count every kick. I enjoy kicking, but I hate stretching. My daughter already has a yellow belt, so in class, she stands in front of me and tells me what to do. She really enjoys doing that! You know, I don't mind losing to eight-year-olds. I was afraid of looking silly, and I did look silly, and nothing happened. So I'm going to keep going, and next month, I hope to get my yellow belt.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Ray start taekwondo?",
+    "options": [
+     "The teacher invited him to try.",
+     "His doctor told him to get fit.",
+     "His daughter was afraid to go alone."
+    ],
+    "explain": "\"You can keep sitting there, or you can try.\" So he decided to try."
+   },
+   {
+    "type": "tf",
+    "q": "Most people in Ray's class are children.",
+    "answer": "true",
+    "explain": "\"Everybody else in my class is about eight years old.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Ray not like?",
+    "options": [
+     "stretching",
+     "kicking",
+     "counting in Korean"
+    ],
+    "explain": "\"I enjoy kicking, but I hate stretching.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What has Ray learned about looking silly?",
+    "options": [
+     "It isn't a big problem.",
+     "It makes people angry.",
+     "It only happens to children."
+    ],
+    "explain": "\"I did look silly, and nothing happened.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Way of the Foot and the Fist",
+  "paragraphs": [
+   "If you walk through the Gangnam area of Seoul, you may hear a loud shout. Don't worry. Nobody is angry. You're probably near Kukkiwon, the world center of taekwondo, and somebody is practicing a kick.",
+   "The word \"taekwondo\" has three parts. *Tae* is about the foot, *kwon* is about the fist, and *do* means \"the way\". So it isn't just kicking. Students also learn to bow, to listen, and to stay calm. Everybody starts in the same way, with a white belt. It tells the others that you're a beginner. If you keep training, your belt changes color, and one day, perhaps, you'll wear a black one.",
+   "People have practiced martial arts in Korea for a very long time, but the sport that we know today is quite young. In 1971, workers started building Kukkiwon on a hill in Seoul, and people from all over the world now dream of training there. When the Olympic Games came to Seoul in 1988, taekwondo was shown to the whole world. Twelve years later, in Sydney, athletes won the first full Olympic medals.",
+   "But most people who do taekwondo aren't thinking about medals. Some want to get fit. Some hope to make friends. Others are learning to be a little braver. One thing is the same for all of them: sooner or later, they fall down.",
+   "There's a popular saying that a black belt is just a white belt who never stopped trying. So if you avoid doing new things because you're afraid of looking silly, remember Ray and his very small chair. Nobody expects a beginner to be good. That's the best thing about being one."
+  ],
+  "glossary": [
+   {
+    "word": "belt",
+    "meaning": "a long piece of material that you wear around your middle",
+    "es": "cinturón",
+    "ca": "cinturó"
+   },
+   {
+    "word": "fist",
+    "meaning": "a closed hand",
+    "es": "puño",
+    "ca": "puny"
+   },
+   {
+    "word": "bow",
+    "meaning": "bend your body forward to show respect",
+    "es": "hacer una reverencia",
+    "ca": "fer una reverència"
+   },
+   {
+    "word": "beginner",
+    "meaning": "a person who is starting to learn something",
+    "es": "principiante",
+    "ca": "principiant"
+   },
+   {
+    "word": "fit",
+    "meaning": "healthy and strong because you exercise",
+    "es": "en forma",
+    "ca": "en forma"
+   },
+   {
+    "word": "saying",
+    "meaning": "a sentence that people often repeat because it is wise or true",
+    "es": "dicho, refrán",
+    "ca": "dita, refrany"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why might you hear a shout near Kukkiwon?",
+    "options": [
+     "Somebody is practicing.",
+     "Somebody is having an argument.",
+     "Somebody is selling tickets."
+    ],
+    "explain": "\"You're probably near Kukkiwon, the world center of taekwondo, and somebody is practicing a kick.\""
+   },
+   {
+    "type": "tf",
+    "q": "In taekwondo, you only learn to kick.",
+    "answer": "false",
+    "explain": "\"So it isn't just kicking. Students also learn to bow, to listen, and to stay calm.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does a white belt tell the other students?",
+    "options": [
+     "You're new.",
+     "You're the teacher.",
+     "You've won a medal."
+    ],
+    "explain": "\"It tells the others that you're a beginner.\""
+   },
+   {
+    "type": "tf",
+    "q": "Everybody begins with the same color belt.",
+    "answer": "true",
+    "explain": "\"Everybody starts in the same way, with a white belt.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened at the Olympic Games in Sydney?",
+    "options": [
+     "Taekwondo was a full medal sport for the first time.",
+     "Kukkiwon opened its doors to visitors.",
+     "Taekwondo was shown there, but nobody won a medal."
+    ],
+    "explain": "\"Twelve years later, in Sydney, athletes won the first full Olympic medals.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say to people who are afraid of looking silly?",
+    "options": [
+     "Beginners don't have to be good.",
+     "Children learn faster than adults.",
+     "It's better to watch than to try."
+    ],
+    "explain": "\"Nobody expects a beginner to be good.\""
+   }
+  ]
+ }
+}

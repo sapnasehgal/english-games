@@ -1,0 +1,135 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Keep Kicking!",
+ "topic": "enjoy doing, decide to do, keep doing",
+ "explain": [
+  "**Verb + -ing** after *enjoy, keep, finish, avoid, practice, (don't) mind, give up*: *I **enjoy kicking**. **Keep trying**!*",
+  "**Verb + to + verb** after *want, decide, hope, learn, plan, need, promise, agree*: *She **decided to join** the class. He's **learning to swim**.*",
+  "After *start, begin, like, love* and *hate*, you can use **both**, with the same meaning: *It started **raining**.* = *It started **to rain**.*",
+  "After *stop*, the meaning changes: *He stopped **talking*** (= he was quiet). *He stopped **to talk*** (= he stopped walking and talked to somebody).",
+  "After a **preposition**, always use **-ing**: *She's good **at jumping**. Thank you **for helping**.* For the negative, put **not** before the second verb: *I decided **not to go**.*"
+ ],
+ "examples": [
+  {
+   "en": "My dad **enjoys telling** the same joke.",
+   "note": "enjoy + -ing"
+  },
+  {
+   "en": "We **decided to walk** home.",
+   "note": "decide + to + verb"
+  },
+  {
+   "en": "**Keep going**! You're nearly there.",
+   "note": "keep + -ing = don't stop"
+  },
+  {
+   "en": "I'm **afraid of falling**.",
+   "note": "preposition (of) + -ing"
+  }
+ ],
+ "es": "En español casi siempre usamos el infinitivo: *disfruto **nadando***, *evito **salir***, *no me importa **esperar***. En inglés, tras *enjoy, avoid, mind, keep* va **-ing**: *I don't mind **waiting***. Y siempre tras preposición: *gracias por **venir*** = *thank you **for coming***.",
+ "ca": "En català gairebé sempre fem servir l'infinitiu: *evito **sortir***, *no m'importa **esperar***. En anglès, després de *enjoy, avoid, mind, keep* hi va **-ing**: *I don't mind **waiting***. I sempre després de preposició: *gràcies per **venir*** = *thank you **for coming***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I really enjoy ___ to new people.",
+   "options": [
+    "talking",
+    "to talk",
+    "talk"
+   ],
+   "explain": "**enjoy** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "We decided ___ a taxi.",
+   "options": [
+    "to take",
+    "taking",
+    "take"
+   ],
+   "explain": "**decide** + **to** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "She's very good at ___ secrets.",
+   "options": [
+    "keeping",
+    "to keep",
+    "keep"
+   ],
+   "explain": "Preposition (*at*) + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "Keep ___! You're nearly there. (run)",
+   "answer": "running",
+   "explain": "**keep** + **-ing**: *run → **running***."
+  },
+  {
+   "type": "gap",
+   "q": "My grandmother is learning ___ use a computer.",
+   "answer": "to",
+   "explain": "**learn** + **to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "I don't mind ___. We have lots of time. (wait)",
+   "answer": "waiting",
+   "explain": "**don't mind** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "He promised calling me on Sunday.",
+   "answer": "He promised to call me on Sunday.",
+   "accept": [
+    "He promised he would call me on Sunday.",
+    "He promised that he would call me on Sunday."
+   ],
+   "explain": "**promise** + **to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "Would you mind to open the window?",
+   "answer": "Would you mind opening the window?",
+   "explain": "**mind** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "decided",
+    "not",
+    "to",
+    "tell",
+    "anyone",
+    "about",
+    "it"
+   ],
+   "answer": "They decided not to tell anyone about it",
+   "accept": [
+    "They decided not to tell anyone about it."
+   ],
+   "explain": "**decide** + **not to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "enjoy",
+    "watching",
+    "sports",
+    "on",
+    "TV"
+   ],
+   "answer": "Do you enjoy watching sports on TV",
+   "accept": [
+    "Do you enjoy watching sports on TV?"
+   ],
+   "explain": "**enjoy** + **-ing**."
+  }
+ ]
+}

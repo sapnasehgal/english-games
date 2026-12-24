@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Wall I'd Like to Paint",
+ "task": "Imagine that a city gives you **one wall** and **no rules**. **Where** is it, **what would you paint** and **what do you hope people would feel** when they walk past? Mention one thing that somebody **might object to**, and answer them. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Dev",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Queue Outside the Post Office",
+  "parts": [
+   {
+    "label": "The wall",
+    "text": "The wall I'd like to paint is behind the post office in my town. It's long, it's beige, and it has been beige for as long as anybody can remember. Every morning there's a queue in front of it: people with parcels, people with forms, a man who always argues with his umbrella. Nobody looks at anybody. It's the dullest place I know, and that's precisely why I want it.",
+    "note": "Make us **see the place** before you tell us your idea."
+   },
+   {
+    "label": "What I'd paint",
+    "text": "I'd paint a second queue. Life-size, facing the real one. But in my queue, everyone would be somebody unexpected: an astronaut with a parcel, a grandmother with a tiger, a very patient penguin. And I'd leave one gap, person-shaped, with nothing in it. My hope is that people would step into it, take a photo and, sooner or later, say something to the stranger behind them.",
+    "note": "Describe your picture, then explain the **effect** you want."
+   },
+   {
+    "label": "An objection",
+    "text": "Now, somebody at the council will certainly insist that public money be spent on something more serious. I understand that. But I'd ask them to stand in that queue for twenty minutes on a wet Tuesday in February. If they still want beige after that, I'll clean the wall myself. Thank you.",
+    "note": "Answer a **possible objection** politely, with humour. Then stop."
+   }
+  ]
+ },
+ "useful": [
+  "The wall I'd choose is…",
+  "It has been … for as long as anybody can remember.",
+  "That's precisely why…",
+  "What I'd paint is…",
+  "My hope is that…",
+  "Somebody will certainly insist that…",
+  "I'd recommend that…",
+  "I understand that, but…"
+ ],
+ "think": [
+  "Which wall would you choose, and who walks past it every day?",
+  "What would you paint? Why does it belong exactly there?",
+  "What would you like people to feel, think or do?",
+  "Who might object? What would you answer?"
+ ],
+ "cards": [
+  {
+   "label": "The wall",
+   "hint": "Where? Who passes?"
+  },
+  {
+   "label": "What I'd paint",
+   "hint": "Picture + effect"
+  },
+  {
+   "label": "An objection",
+   "hint": "Who? My answer"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "My listeners could picture the place.",
+  "I explained the effect I want, not only the picture.",
+  "I answered an objection (for example with *insist that… be…*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "If somebody painted a masterpiece on your house, would you keep it?",
+  "Who should decide what a city looks like?",
+  "Is art still art if nobody knows who made it?",
+  "Why do people pay so much more for a famous name?"
+ ]
+}

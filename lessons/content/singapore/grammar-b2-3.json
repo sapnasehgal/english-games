@@ -1,0 +1,132 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 3,
+ "title": "Stop Me from Laughing!",
+ "topic": "stop, prevent, ban somebody from doing something",
+ "explain": [
+  "**stop / prevent / ban / keep + person or thing + from + -ing**: *The rain **stopped us from playing**. The law **bans shops from selling** gum.*",
+  "After *stop* and *prevent*, British speakers often leave out *from*: *Nothing can **stop me trying**.* After **ban** and **keep**, you always need it. Compare: *The noise **kept me from sleeping*** (I couldn't sleep), but *He **kept me waiting*** (I had to wait).",
+  "**stop + -ing** = end an activity; **stop + to** = pause in order to do something else: *I **stopped eating** sweets. I **stopped to buy** a sandwich.*",
+  "The **passive** is very common: *Dogs **are banned from** the beach. We **were prevented from** speaking.*",
+  "**discourage** and **protect** also take *from*. But **allow** and **forbid** take **to**: *They don't **allow us to run**. The sign **forbids us to swim**.*"
+ ],
+ "examples": [
+  {
+   "en": "The fence **stops** the otters **from getting** in.",
+   "note": "stop + object + from + -ing"
+  },
+  {
+   "en": "Pupils **are banned from using** phones at lunch.",
+   "note": "passive: be banned from + -ing"
+  },
+  {
+   "en": "I **stopped to read** the sign, and my brother **stopped laughing**.",
+   "note": "stop to = pause in order to; stop + -ing = end"
+  },
+  {
+   "en": "They don't **allow** visitors **to feed** the animals.",
+   "note": "allow + object + to"
+  }
+ ],
+ "es": "*Impedir que alguien haga algo* = **stop / prevent somebody from doing** something: *La lluvia impidió que jugáramos* = *The rain **stopped us from playing*** (no *prevented that we played*). ¡Cuidado! *Prevenir a alguien* = ***warn** somebody*, no *prevent*.",
+ "ca": "*Impedir que algú faci una cosa* = **stop / prevent somebody from doing** something: *La pluja va impedir que juguéssim* = *The rain **stopped us from playing*** (no *prevented that we played*). Compte! *Prevenir algú* = ***warn** somebody*, no *prevent*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Visitors are banned ___ the monkeys.",
+   "options": [
+    "from feeding",
+    "to feed",
+    "of feeding"
+   ],
+   "explain": "**be banned from** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "We stopped ___ a photo, and we missed the bus.",
+   "options": [
+    "to take",
+    "taking",
+    "from taking"
+   ],
+   "explain": "**stop to** = pause in order to do something."
+  },
+  {
+   "type": "mcq",
+   "q": "They don't allow us ___ shorts at school.",
+   "options": [
+    "to wear",
+    "from wearing",
+    "wearing"
+   ],
+   "explain": "**allow** + object + **to**."
+  },
+  {
+   "type": "gap",
+   "q": "The net prevents the ball ___ flying into the road.",
+   "answer": "from",
+   "explain": "**prevent** something **from** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "My neighbour's drums kept me from ___ all night. (sleep)",
+   "answer": "sleeping",
+   "explain": "**keep** somebody **from** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "Cars are ___ from driving in the old town on Sundays. (ban)",
+   "answer": "banned",
+   "explain": "Passive: **be banned from** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "The teacher prevented us to leave early.",
+   "answer": "The teacher prevented us from leaving early.",
+   "accept": [
+    "The teacher prevented us leaving early."
+   ],
+   "explain": "**prevent** + object + **from** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "Please stop to shout. The baby is asleep.",
+   "answer": "Please stop shouting. The baby is asleep.",
+   "explain": "**stop** + **-ing** = end an activity."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "can",
+    "ban",
+    "us",
+    "from",
+    "dreaming"
+   ],
+   "answer": "Nobody can ban us from dreaming",
+   "accept": [
+    "Nobody can ban us from dreaming."
+   ],
+   "explain": "**ban** somebody **from** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "stopped",
+    "you",
+    "from",
+    "telling",
+    "the",
+    "truth"
+   ],
+   "answer": "What stopped you from telling the truth",
+   "accept": [
+    "What stopped you from telling the truth?"
+   ],
+   "explain": "**stop** somebody **from** + **-ing**."
+  }
+ ]
+}

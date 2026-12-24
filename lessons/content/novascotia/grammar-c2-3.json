@@ -1,0 +1,146 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Mistakes Were Made",
+ "topic": "The language of apologies, real and not so real",
+ "explain": [
+  "**A real apology names the person and the action:** *I'm sorry **that I broke** it. I'm sorry **for breaking** it. I apologize **for being** late.* Use **that + clause** or **for + -ing**, never *for* + clause.",
+  "**The patterns:** *apologize **to** somebody **for** something; owe somebody **an apology**; accept my **apologies**.* *I regret **saying** that* = I wish I hadn't. *We regret **to inform** you…* = formal bad news.",
+  "**Hiding the person:** a passive without *by* (*Mistakes **were made***), or a noun instead of a verb (*the **loss** of your suitcase, any inconvenience **caused***).",
+  "**Moving the problem:** *I'm sorry **if** anyone was offended. I'm sorry **you feel** that way. **Should you have been** upset by this,…*",
+  "**Weakening it:** *but, just, unfortunately, slightly, to some extent*. Compare *I was rude* with *I **may have been slightly** rude, **but**…* In a sincere apology, leave them out. In comedy, use them all."
+ ],
+ "examples": [
+  {
+   "en": "I'm sorry **for not calling** you back.",
+   "note": "for + not + -ing: I admit it"
+  },
+  {
+   "en": "I'm sorry **if you were worried**.",
+   "note": "if = maybe you weren't; the speaker admits nothing"
+  },
+  {
+   "en": "Mistakes **were made**.",
+   "note": "passive, no by: made by whom?"
+  },
+  {
+   "en": "We **regret to inform** you that your parcel has been eaten.",
+   "note": "regret + to + inform = formal bad news"
+  }
+ ],
+ "es": "*Perdón por llegar tarde* = *Sorry **for being** late*. *Siento haberlo roto* = *I'm sorry **I broke** it* / ***for breaking** it* (no *sorry for I broke it*). *Pedir disculpas **a** alguien* = **apologize to** *somebody*. *Lamentamos informarle de que…* = **We regret to inform you that…**",
+ "ca": "*Perdó per arribar tard* = *Sorry **for being** late*. *Em sap greu haver-ho trencat* = *I'm sorry **I broke** it* / ***for breaking** it* (no *sorry for I broke it*). *Demanar disculpes **a** algú* = **apologize to** *somebody*. *Lamentem informar-lo que…* = **We regret to inform you that…**",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I apologized ___ my neighbour for the noise.",
+   "options": [
+    "to",
+    "with",
+    "at"
+   ],
+   "explain": "**apologize to** somebody **for** something."
+  },
+  {
+   "type": "mcq",
+   "q": "I really regret ___ that. It was unkind, and it wasn't even true.",
+   "options": [
+    "saying",
+    "to say",
+    "say"
+   ],
+   "explain": "**regret + -ing** = I wish I hadn't done it."
+  },
+  {
+   "type": "mcq",
+   "q": "\"Mistakes ___ made\" is a classic way of admitting nothing.",
+   "options": [
+    "were",
+    "have",
+    "did"
+   ],
+   "explain": "A passive without *by* hides the person."
+  },
+  {
+   "type": "gap",
+   "q": "I owe you an ___. I shouldn't have read your messages.",
+   "answer": "apology",
+   "explain": "**owe somebody an apology**."
+  },
+  {
+   "type": "gap",
+   "q": "I'm sorry for ___ late. My bus broke down. (be)",
+   "answer": "being",
+   "explain": "**sorry for** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "We regret to ___ you that the elevator is out of order again. (information)",
+   "answer": "inform",
+   "explain": "**regret to inform** = formal bad news."
+  },
+  {
+   "type": "fix",
+   "q": "I'm sorry for I lost your book.",
+   "answer": "I'm sorry for losing your book.",
+   "accept": [
+    "I'm sorry I lost your book.",
+    "I'm sorry that I lost your book.",
+    "I am sorry for losing your book.",
+    "I am sorry that I lost your book.",
+    "I am sorry I lost your book.",
+    "I'm sorry for having lost your book."
+   ],
+   "explain": "**for + -ing** or **that + clause**."
+  },
+  {
+   "type": "fix",
+   "q": "I apologize you for my behaviour.",
+   "answer": "I apologize to you for my behaviour.",
+   "accept": [
+    "I apologize for my behaviour.",
+    "I apologise to you for my behaviour.",
+    "I apologise for my behaviour."
+   ],
+   "explain": "**apologize to** somebody."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "should",
+    "have",
+    "told",
+    "you",
+    "the",
+    "truth",
+    "straight",
+    "away"
+   ],
+   "answer": "I should have told you the truth straight away",
+   "accept": [
+    "I should have told you the truth straight away."
+   ],
+   "explain": "**I** + **should have** + past participle: the person is there."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Please",
+    "accept",
+    "our",
+    "sincere",
+    "apologies",
+    "for",
+    "the",
+    "confusion"
+   ],
+   "answer": "Please accept our sincere apologies for the confusion",
+   "accept": [
+    "Please accept our sincere apologies for the confusion."
+   ],
+   "explain": "**accept** + **apologies** + **for** + noun."
+  }
+ ]
+}

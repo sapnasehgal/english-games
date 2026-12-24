@@ -1,0 +1,146 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Ice Cream at the Big House",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Kadian, who sells ice cream in Kingston",
+  "script": "Next, please! Would you like something cold? Everybody does today. It's thirty-three degrees! We've got fourteen flavours, and my favourite is mango. Yesterday, a man came in, and he said, \"I'd like something without milk, without sugar and without fruit.\" I looked at all the flavours. \"I'm sorry,\" I said. \"There's nothing like that here. Would you like some water?\" \"Oh, yes, please!\" he said. \"With ice!\" So I gave him a cup of water and ice. He tasted it, and he smiled. \"This is the best ice cream in Kingston!\" he said, and he told everybody in the queue. And do you know what? Somebody asked for the same! So, for you? Mango? Good choice! Anything else?",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How many flavours are there?",
+    "options": [
+     "fourteen",
+     "forty",
+     "four"
+    ],
+    "explain": "\"We've got fourteen flavours.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the man want?",
+    "options": [
+     "something without milk, sugar or fruit",
+     "a very big mango ice cream",
+     "something hot"
+    ],
+    "explain": "\"I'd like something without milk, without sugar and without fruit.\""
+   },
+   {
+    "type": "tf",
+    "q": "The man was happy with his cup of water and ice.",
+    "answer": "true",
+    "explain": "\"This is the best ice cream in Kingston!\" he said."
+   },
+   {
+    "type": "mcq",
+    "q": "What did somebody in the queue do?",
+    "options": [
+     "asked for the same",
+     "laughed at the man",
+     "went home"
+    ],
+    "explain": "\"Somebody asked for the same!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The House That Is Never Empty",
+  "paragraphs": [
+   "In Kingston, the capital of Jamaica, there's a big white house with a beautiful garden. It's called Devon House, and it's more than a hundred and forty years old.",
+   "George Stiebel built it in 1881. He was a very rich man, but he wasn't always rich. When he was young, he was a carpenter, and he worked on ships. Then he went to South America, and people say that he found gold there! When he came home, he was the first Black millionaire in Jamaica. Two other rich men built houses on the same corner, so people called it \"Millionaire's Corner\".",
+   "Today, nobody lives in the house, but it's never empty. You can visit the rooms with a guide. People walk, read and play in the garden. And on a hot day, everybody goes to the same place: the ice cream shop! There are lots of flavours, and every year, they make something new.",
+   "So, one day, somebody in Kingston will say to you, \"Let's go to Devon House!\" Don't ask, \"Why? Is there anything interesting there?\" Your friend is already thinking about ice cream."
+  ],
+  "glossary": [
+   {
+    "word": "carpenter",
+    "meaning": "a person who makes things from wood",
+    "es": "carpintero",
+    "ca": "fuster"
+   },
+   {
+    "word": "gold",
+    "meaning": "a yellow metal that costs a lot of money",
+    "es": "oro",
+    "ca": "or"
+   },
+   {
+    "word": "millionaire",
+    "meaning": "a person with a million dollars or more",
+    "es": "millonario",
+    "ca": "milionari"
+   },
+   {
+    "word": "empty",
+    "meaning": "with nobody or nothing in it",
+    "es": "vacía",
+    "ca": "buida"
+   },
+   {
+    "word": "flavours",
+    "meaning": "different tastes, for example chocolate or mango",
+    "es": "sabores",
+    "ca": "gustos, sabors"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do we know about George Stiebel?",
+    "options": [
+     "He wasn't always rich.",
+     "He was a famous cook.",
+     "He was born in South America."
+    ],
+    "explain": "\"He was a very rich man, but he wasn't always rich.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was his job when he was young?",
+    "options": [
+     "a carpenter",
+     "a guide",
+     "a gardener"
+    ],
+    "explain": "\"When he was young, he was a carpenter.\""
+   },
+   {
+    "type": "tf",
+    "q": "George Stiebel never came back to Jamaica.",
+    "answer": "false",
+    "explain": "\"When he came home, he was the first Black millionaire in Jamaica.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can visitors do at Devon House today?",
+    "options": [
+     "see the rooms with a guide",
+     "sleep in an old bed",
+     "look for gold"
+    ],
+    "explain": "\"You can visit the rooms with a guide.\""
+   },
+   {
+    "type": "tf",
+    "q": "The ice cream shop has new flavours every year.",
+    "answer": "true",
+    "explain": "\"Every year, they make something new.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does your friend want to go to Devon House?",
+    "options": [
+     "to eat ice cream",
+     "to buy a house",
+     "to work in the garden"
+    ],
+    "explain": "\"Your friend is already thinking about ice cream.\""
+   }
+  ]
+ }
+}

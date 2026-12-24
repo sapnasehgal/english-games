@@ -1,0 +1,79 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "How My Town Has Changed",
+ "task": "Give a talk about **how one place in your town has changed**. Say **what it was like then**, **what it's like now** (with at least two numbers), and **what you would keep**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Nell",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Six Shops and a Bear",
+  "parts": [
+   {
+    "label": "Then",
+    "text": "There's a door on my street that I've known for exactly sixteen years, because I'm sixteen. When I was born, it was a toy shop. My dad bought my first bear there. When I was five, it became a bakery, and for roughly three years, our whole street smelled of cinnamon. Then came a phone shop, a gym and, very briefly, a museum of spoons.",
+    "note": "Take your listeners **back in time**. Use details that they can see and smell."
+   },
+   {
+    "label": "Now",
+    "text": "Today, it sells bubble tea. That makes six businesses in sixteen years, or one every two and a half years, give or take. Prices have gone up, too. A bun from the bakery used to cost fifty cents. A bubble tea costs almost ten times as much, and you can't put butter on it. But here's the thing. The number of people outside that door has more than doubled. They talk, they laugh, they take photos of their cups. When it was a phone shop, nobody ever laughed.",
+    "note": "Compare **then and now**, with at least **two numbers**."
+   },
+   {
+    "label": "What I'd keep",
+    "text": "If I could keep one thing from each of those shops, I'd take the bear, the smell of cinnamon and just one of the spoons. Everything else can change. A street isn't a photograph. It's more like a conversation, and a good conversation moves on. Although I would like that bakery back. By Friday, if possible. Thank you.",
+    "note": "Say **what matters to you**, and finish with a strong image."
+   }
+  ]
+ },
+ "useful": [
+  "When I was born, it was…",
+  "For roughly three years,…",
+  "Today, it's…",
+  "That makes…",
+  "…, give or take",
+  "It costs almost ten times as much.",
+  "The number of people has more than doubled.",
+  "If I could keep one thing,…",
+  "It's more like a…"
+ ],
+ "think": [
+  "Which place in your town has changed most?",
+  "What did it look, sound and smell like before?",
+  "Which two numbers tell the story best?",
+  "What was lost? What is better now?"
+ ],
+ "cards": [
+  {
+   "label": "Then",
+   "hint": "Sights, sounds, smells"
+  },
+  {
+   "label": "Now",
+   "hint": "2 numbers + 1 surprise"
+  },
+  {
+   "label": "What I'd keep",
+   "hint": "My opinion"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described the place so that people could imagine it.",
+  "I used at least two numbers and one approximation.",
+  "I said what is better and what is worse now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What has changed most in your town in the last ten years?",
+  "Is it a good idea to take land from the sea? Who or what loses?",
+  "Which number about your own life would surprise your friends?",
+  "If your town had one extra square kilometre, what should be built on it?"
+ ]
+}

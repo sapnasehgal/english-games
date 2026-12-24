@@ -1,0 +1,147 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Dinosaurs That Were Wrong",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Grace, a volunteer guide in Crystal Palace Park",
+  "script": "Hello, everyone! I'm Grace, and I'm a volunteer here in Crystal Palace Park. Don't worry, the dinosaurs on that island aren't real, but they've been here since 1854. They were the first full-size model dinosaurs in the world. Now, look at the two big ones, the Iguanodons. Can you see what's wrong with them? Look at the nose. It's got a horn, hasn't it? Well, that isn't a horn at all. It's the dinosaur's thumb! In those days, scientists had only found a few bones, so they had to guess. It was like doing a jigsaw puzzle with most of the pieces missing and no picture on the box. Some visitors laugh, but I always ask them: could you do better with ten bones and a cup of tea? My favourite story is about a dinner party. On New Year's Eve in 1853, the artist invited a group of scientists to have dinner inside an Iguanodon. Yes, inside the model! Usually, of course, it's the dinosaur that has the dinner. Right, shall we go and say hello to the Megalosaurus? He's much friendlier than he looks.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Grace say about the horn?",
+    "options": [
+     "It's really a thumb.",
+     "It's really a tooth.",
+     "It fell off."
+    ],
+    "explain": "\"That isn't a horn at all. It's the dinosaur's thumb!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Grace talk about a jigsaw puzzle?",
+    "options": [
+     "because the scientists had very little information",
+     "because there is a shop with puzzles in the park",
+     "because the models are broken"
+    ],
+    "explain": "It was like a puzzle \"with most of the pieces missing and no picture on the box\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What happened on New Year's Eve in 1853?",
+    "options": [
+     "There was a dinner inside a model.",
+     "A dinosaur was stolen.",
+     "The park opened to visitors."
+    ],
+    "explain": "\"The artist invited a group of scientists to have dinner inside an Iguanodon.\""
+   },
+   {
+    "type": "tf",
+    "q": "Grace understands why the scientists made mistakes.",
+    "answer": "true",
+    "explain": "They \"had only found a few bones, so they had to guess\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Wrong, but Wonderful",
+  "paragraphs": [
+   "In a park in south-east London, a group of dinosaurs lives next to a lake. They look rather heavy and rather cross, and almost everything about them is wrong. That is exactly why people love them.",
+   "The artist Benjamin Waterhouse Hawkins made them for Crystal Palace Park, and visitors saw them for the first time in 1854. The word \"dinosaur\" was only twelve years old. Hawkins worked with a famous scientist, Richard Owen, but nobody had ever found a whole dinosaur in Britain. They had some bones and teeth, and they had to imagine the rest.",
+   "So what did they get wrong? First, their Megalosaurus walks on four legs, like a bear. The real animal walked on two, because its arms were much shorter than its legs. Second, their Iguanodon has a horn on its nose, like a rhino. After 1878, when much better skeletons were found in Belgium, scientists realised that the \"horn\" belonged on the animal's hand. And the third dinosaur, the Hylaeosaurus, has its back to the visitors. Perhaps it is shy. Or perhaps nobody knew what its face looked like!",
+   "But Hawkins and Owen weren't as wrong as people think. They knew that these animals were reptiles, and they gave them skin with scales, which was probably right for the Iguanodon and the Hylaeosaurus. Their work was as good as it could be at the time.",
+   "The Crystal Palace itself burned down in 1936, but the dinosaurs are still there. In a hundred years, will people laugh at our dinosaurs too? Probably. Science is never perfect. It's just a bit less wrong than it was yesterday."
+  ],
+  "glossary": [
+   {
+    "word": "horn",
+    "meaning": "a hard, pointed thing on the head of some animals",
+    "es": "cuerno",
+    "ca": "banya"
+   },
+   {
+    "word": "rhino",
+    "meaning": "a big, heavy animal with one or two horns on its nose",
+    "es": "rinoceronte",
+    "ca": "rinoceront"
+   },
+   {
+    "word": "skeletons",
+    "meaning": "all the bones of a person or an animal",
+    "es": "esqueletos",
+    "ca": "esquelets"
+   },
+   {
+    "word": "reptiles",
+    "meaning": "animals like snakes and lizards",
+    "es": "reptiles",
+    "ca": "rèptils"
+   },
+   {
+    "word": "scales",
+    "meaning": "the small, hard pieces that cover the skin of fish and snakes",
+    "es": "escamas",
+    "ca": "escates"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why do people love these dinosaurs?",
+    "options": [
+     "because they are wrong",
+     "because they are the biggest",
+     "because they are very old bones"
+    ],
+    "explain": "\"Almost everything about them is wrong. That is exactly why people love them.\""
+   },
+   {
+    "type": "tf",
+    "q": "In 1854, \"dinosaur\" was quite a new word.",
+    "answer": "true",
+    "explain": "It was \"only twelve years old\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was the real Megalosaurus like?",
+    "options": [
+     "It walked on two legs.",
+     "It had very long arms.",
+     "It walked like a bear."
+    ],
+    "explain": "\"The real animal walked on two, because its arms were much shorter than its legs.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What helped scientists to understand the Iguanodon better?",
+    "options": [
+     "skeletons from Belgium",
+     "a new book by Owen",
+     "a photo of a rhino"
+    ],
+    "explain": "\"Much better skeletons were found in Belgium.\""
+   },
+   {
+    "type": "tf",
+    "q": "The dinosaurs' scales were a complete mistake.",
+    "answer": "false",
+    "explain": "The skin with scales \"was probably right for the Iguanodon and the Hylaeosaurus\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's main idea at the end?",
+    "options": [
+     "Science slowly gets better.",
+     "Old science was useless.",
+     "Dinosaurs will come back."
+    ],
+    "explain": "\"It's just a bit less wrong than it was yesterday.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Two Meanings for the Price of One",
+ "topic": "Puns, double meanings and the grammar of headlines",
+ "explain": [
+  "**One word, two meanings:** *The bakery was robbed. The thieves took all the **dough*** (= the mixture for bread / money). A pun works when **both** meanings fit.",
+  "**Same sound, different spelling:** *flour / flower, tale / tail, sail / sale, bear / bare, weight / wait*. *\"I'm on a seafood diet. I **see food**, and I eat it.\"*",
+  "**An idiom taken literally:** *in hot water* (= in trouble), *thick-skinned* (= not easily hurt), *out of your depth* (= in a situation that's too difficult for you). Put the idiom next to real water, skin or depth.",
+  "**Headline grammar:** no articles and no *be*; **present simple** for something that has just happened; **to** + verb for the future: *Hippo **Escapes** from Zoo. Zoo **to Build** Higher Fence. Keeper **Praised** for Bravery* (= has been praised).",
+  "**Unwanted double meanings** come from word order, missing words or missing hyphens. Move the phrase, add a word, or add the hyphen: *I saw a man **eating** fish / a **man-eating** fish.*"
+ ],
+ "examples": [
+  {
+   "en": "\"I used to be a banker, but I lost **interest**.\"",
+   "note": "interest = the money a bank pays / the wish to know more"
+  },
+  {
+   "en": "Council **to Ban** Noisy Dogs",
+   "note": "headline: to + verb = is going to ban"
+  },
+  {
+   "en": "Swimming Champion **in Deep Water**",
+   "note": "the real meaning, and the idiom (= in trouble)"
+  },
+  {
+   "en": "She hit the man **with the umbrella**.",
+   "note": "unwanted: who had the umbrella?"
+  }
+ ],
+ "es": "Algunos juegos de palabras viajan: *dough* (= masa y dinero) se parece a nuestra *pasta*. La mayoría, no. Si no entiendes un titular inglés, busca la palabra con **dos significados** y recuerda que faltan los artículos y el verbo *be*: *Hippo **Found*** = *The hippo **has been** found*.",
+ "ca": "Alguns jocs de paraules viatgen: *dough* (= massa i diners) s'assembla a la nostra *pasta*. La majoria, no. Si no entens un titular anglès, busca la paraula amb **dos significats** i recorda que hi falten els articles i el verb *be*: *Hippo **Found*** = *The hippo **has been** found*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "\"The baker closed his shop. He couldn't make enough ___.\"",
+   "options": [
+    "dough",
+    "cakes",
+    "flour"
+   ],
+   "explain": "**dough** = the mixture for bread / (informal) money."
+  },
+  {
+   "type": "mcq",
+   "q": "\"Our tailor loves his job. It really ___ him.\"",
+   "options": [
+    "suits",
+    "pleases",
+    "matches"
+   ],
+   "explain": "**suit** = be right for somebody / a jacket and trousers."
+  },
+  {
+   "type": "mcq",
+   "q": "Which form belongs in a headline? \"Mayor ___ New Bridge Tomorrow\"",
+   "options": [
+    "to Open",
+    "Opened",
+    "Will Be Opening"
+   ],
+   "explain": "Headlines use **to** + verb for the future."
+  },
+  {
+   "type": "gap",
+   "q": "\"Missing Hippo ___ in Reservoir\" (= has been found) (find)",
+   "answer": "Found",
+   "explain": "Headlines leave out *has been*: only the past participle stays."
+  },
+  {
+   "type": "gap",
+   "q": "Why don't crabs give to charity? Because they're ___. (It sounds like \"selfish\".)",
+   "answer": "shellfish",
+   "explain": "**shellfish** (= sea animals with a shell) sounds almost like *selfish*."
+  },
+  {
+   "type": "gap",
+   "q": "The past, the present and the future walked into a café. It was ___. (a grammar word)",
+   "answer": "tense",
+   "explain": "**tense** = nervous and uncomfortable / a form of the verb."
+  },
+  {
+   "type": "fix",
+   "q": "We were attacked by a man eating shark.",
+   "answer": "We were attacked by a man-eating shark.",
+   "explain": "With the hyphen, the shark eats people. Without it, a man is having shark for dinner."
+  },
+  {
+   "type": "fix",
+   "q": "I found my keys running for the bus.",
+   "answer": "Running for the bus, I found my keys.",
+   "accept": [
+    "While running for the bus, I found my keys.",
+    "While I was running for the bus, I found my keys.",
+    "I found my keys while I was running for the bus.",
+    "I found my keys while running for the bus."
+   ],
+   "explain": "Who was running: you or the keys? Move the phrase next to the person."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Time",
+    "flies",
+    "like",
+    "an",
+    "arrow",
+    "but",
+    "fruit",
+    "flies",
+    "like",
+    "a",
+    "banana"
+   ],
+   "answer": "Time flies like an arrow but fruit flies like a banana",
+   "accept": [
+    "Time flies like an arrow but fruit flies like a banana."
+   ],
+   "explain": "In the first half, *flies* is the verb. In the second, *fruit flies* are insects, and *like* is the verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "duck",
+    "told",
+    "the",
+    "waiter",
+    "to",
+    "put",
+    "it",
+    "on",
+    "his",
+    "bill"
+   ],
+   "answer": "The duck told the waiter to put it on his bill",
+   "accept": [
+    "The duck told the waiter to put it on his bill."
+   ],
+   "explain": "**bill** = what you pay in a restaurant / a duck's beak."
+  }
+ ]
+}

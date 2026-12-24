@@ -1,0 +1,96 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "The Strangest Place I Know",
+ "task": "You see this in an international travel magazine for young people: **Articles wanted: The strangest place I know! Where is it, and what is it like? Why is it strange? Who should visit it?** It can be a shop, a street, a room or a park. Write your **article**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Forty Clocks and No Time",
+  "parts": [
+   {
+    "label": "Catch the reader",
+    "text": "Are you tired of famous places with long queues? Then come to my street. There's a shop here that never sells anything.",
+    "note": "Start with a **question**, and then a **surprise**."
+   },
+   {
+    "label": "What it's like",
+    "text": "It's called Bell's Clocks. The window is full of dusty old clocks, and they all show a different time. When you open the door, forty of them start ringing. The first time I went in, I was terrified!",
+    "note": "Describe the place. What do you **see, hear and feel**?"
+   },
+   {
+    "label": "Why it's strange",
+    "text": "Mr Bell, the owner, is eighty-one. He repairs clocks all day, but he hates saying goodbye to them. My mum once tried to buy one. He looked so worried that she bought him a cake instead. Then he told us the story of every clock, and it was fascinating.",
+    "note": "Tell a **short story** that shows why the place is strange."
+   },
+   {
+    "label": "Who should visit?",
+    "text": "Is it comfortable? No. Is it boring? Never. So if you're interested in old things, or just bored on a rainy afternoon, open that door. But don't ask what time it is. Nobody there knows.",
+    "note": "Tell your readers **who would enjoy it**."
+   }
+  ]
+ },
+ "useful": [
+  "Are you tired of…?",
+  "It's called…",
+  "The first time I went there, I was…",
+  "What's surprising is…",
+  "The owner looked…",
+  "It was absolutely…",
+  "If you're interested in…",
+  "You'll never be bored!"
+ ],
+ "think": [
+  "Which strange place do you know? Where is it?",
+  "What can you see, hear and smell there?",
+  "How did you feel the first time? What happened?",
+  "Who would enjoy it? Who wouldn't?"
+ ],
+ "plan": [
+  {
+   "label": "Catch the reader",
+   "hint": "A question and a surprise",
+   "starters": [
+    "Are you tired of…?",
+    "Then come to…"
+   ]
+  },
+  {
+   "label": "What it's like",
+   "hint": "See, hear, feel",
+   "starters": [
+    "It's called…",
+    "The first time…, I was…"
+   ]
+  },
+  {
+   "label": "Why it's strange",
+   "hint": "A short story",
+   "starters": [
+    "The owner…",
+    "Once,…",
+    "It was…"
+   ]
+  },
+  {
+   "label": "Who should visit?",
+   "hint": "Advice for readers",
+   "starters": [
+    "If you're interested in…",
+    "Don't…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first line makes people curious.",
+  "I described what you can see and hear.",
+  "I told a short story about the place.",
+  "I used at least two **-ed** and two **-ing** adjectives.",
+  "I said who would enjoy a visit."
+ ],
+ "improve": "Check your adjectives. Who **feels** it (**-ed**)? What **causes** it (**-ing**)? (for example: *I was **surprised**. The place was **surprising**.*)"
+}

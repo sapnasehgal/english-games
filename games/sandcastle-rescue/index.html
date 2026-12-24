@@ -299,10 +299,10 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -342,7 +342,7 @@ async function newGame() {
     $('clue').textContent = 'The words could not load. Please open the game from the website (not as a file on your computer).';
     return;
   }
-  round = shuf(bank).slice(0, WORDS_PER_ROUND);
+  round = (rng ? shuf(bank) : Cove.freshOrder('sandcastle-rescue-' + level, bank)).slice(0, WORDS_PER_ROUND);   // new words first
   index = 0; saved = 0; active = 0;
   const players = mode === 'solo' ? 1 : 2;
   scores = Array.from({ length: players }, () => new Cove.Score({ game: 'sandcastle-rescue', level, speedWindowMs: 30000, counts: mode !== 'pass' }));
@@ -377,6 +377,7 @@ function startWord() {
 
 function guess(letter) {
   if (wordOver || guessed.has(letter)) return;
+  if (!guessed.size) Cove.markSeen('sandcastle-rescue-' + level, current);   // seen = first letter tried (a round also waits behind the welcome box)
   Cove.sound.unlock();
   guessed.add(letter);
   const key = document.querySelector(`.key[data-key="${letter}"]`);

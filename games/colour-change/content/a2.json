@@ -1,263 +1,63 @@
 [
- {
-  "s": "Cody is a very ___ cuttlefish. He always helps his friends.",
-  "base": "HELP",
-  "answer": "helpful",
-  "pre": "",
-  "suf": [
-   "ful"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ful",
-   "less",
-   "er"
-  ],
-  "note": ""
- },
- {
-  "s": "The sea is so ___ today! Let's go swimming.",
-  "base": "SUN",
-  "answer": "sunny",
-  "pre": "",
-  "suf": [
-   "y"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "y",
-   "ful",
-   "er"
-  ],
-  "note": "Double the n: sun → sunny."
- },
- {
-  "s": "Ms Borg is my English ___.",
-  "base": "TEACH",
-  "answer": "teacher",
-  "pre": "",
-  "suf": [
-   "er"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "er",
-   "ful",
-   "ing"
-  ],
-  "note": ""
- },
- {
-  "s": "Please walk ___. The floor is wet!",
-  "base": "SLOW",
-  "answer": "slowly",
-  "pre": "",
-  "suf": [
-   "ly"
-  ],
-  "preOpts": [
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "ly",
-   "er",
-   "y"
-  ],
-  "note": ""
- },
- {
-  "s": "I'm ___ because I lost my sunglasses.",
-  "base": "HAPPY",
-  "answer": "unhappy",
-  "pre": "un",
-  "suf": [],
-  "preOpts": [
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "ness",
-   "ly"
-  ],
-  "note": ""
- },
- {
-  "s": "Valletta is a ___ city with old golden buildings.",
-  "base": "BEAUTY",
-  "answer": "beautiful",
-  "pre": "",
-  "suf": [
-   "ful"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ful",
-   "less",
-   "ly"
-  ],
-  "note": "y → i: beauty → beautiful."
- },
- {
-  "s": "The ___ played the guitar in the square.",
-  "base": "MUSIC",
-  "answer": "musician",
-  "pre": "",
-  "suf": [
-   "ian"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ian",
-   "er",
-   "ful"
-  ],
-  "note": ""
- },
- {
-  "s": "Our boat trip to Gozo was really ___!",
-  "base": "EXCITE",
-  "answer": "exciting",
-  "pre": "",
-  "suf": [
-   "ing"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ing",
-   "ed",
-   "ment"
-  ],
-  "note": "Drop the e: excite → exciting. Use -ing for the thing, -ed for the person: an exciting trip, an excited girl."
- },
- {
-  "s": "I was so ___ after the long walk.",
-  "base": "TIRE",
-  "answer": "tired",
-  "pre": "",
-  "suf": [
-   "ed"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ed",
-   "ing",
-   "ful"
-  ],
-  "note": "-ed describes how a person feels: I was tired."
- },
- {
-  "s": "Be ___! The steps are very steep.",
-  "base": "CARE",
-  "answer": "careful",
-  "pre": "",
-  "suf": [
-   "ful"
-  ],
-  "preOpts": [
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "ful",
-   "less",
-   "ly"
-  ],
-  "note": ""
- },
- {
-  "s": "The ___ at the café was very friendly.",
-  "base": "WAIT",
-  "answer": "waiter",
-  "pre": "",
-  "suf": [
-   "er"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "er",
-   "ing",
-   "ful"
-  ],
-  "note": ""
- },
- {
-  "s": "It's ___ to swim when there are jellyfish!",
-  "base": "SAFE",
-  "answer": "unsafe",
-  "pre": "un",
-  "suf": [],
-  "preOpts": [
-   "un",
-   "im",
-   "dis"
-  ],
-  "sufOpts": [
-   "ly",
-   "ty"
-  ],
-  "note": ""
- },
- {
-  "s": "We had a ___ dinner by the sea.",
-  "base": "LOVE",
-  "answer": "lovely",
-  "pre": "",
-  "suf": [
-   "ly"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ly",
-   "er",
-   "ing"
-  ],
-  "note": ""
- },
- {
-  "s": "My little brother is so ___. He never stops shouting!",
-  "base": "NOISE",
-  "answer": "noisy",
-  "pre": "",
-  "suf": [
-   "y"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "y",
-   "ful",
-   "less"
-  ],
-  "note": "Drop the e: noise → noisy."
- }
+  {"s": "Cody is a very ___ cuttlefish. He always helps his friends.", "base": "HELP", "answer": "helpful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "less", "er"], "note": ""},
+  {"s": "The sea is so ___ today! Let's go swimming.", "base": "SUN", "answer": "sunny", "pre": "", "suf": ["y"], "preOpts": ["un", "re"], "sufOpts": ["y", "ful", "er"], "note": "Double the n: sun → sunny."},
+  {"s": "Ms Borg is my English ___.", "base": "TEACH", "answer": "teacher", "pre": "", "suf": ["er"], "preOpts": ["un", "re"], "sufOpts": ["er", "ful", "ing"], "note": ""},
+  {"s": "Please walk ___. The floor is wet!", "base": "SLOW", "answer": "slowly", "pre": "", "suf": ["ly"], "preOpts": ["un", "dis"], "sufOpts": ["ly", "er", "y"], "note": ""},
+  {"s": "I'm ___ because I lost my sunglasses.", "base": "HAPPY", "answer": "unhappy", "pre": "un", "suf": [], "preOpts": ["un", "dis"], "sufOpts": ["ness", "ly"], "note": ""},
+  {"s": "Valletta is a ___ city with old golden buildings.", "base": "BEAUTY", "answer": "beautiful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "less", "ly"], "note": "y → i: beauty → beautiful."},
+  {"s": "The ___ played the guitar in the square.", "base": "MUSIC", "answer": "musician", "pre": "", "suf": ["ian"], "preOpts": ["un", "re"], "sufOpts": ["ian", "er", "ful"], "note": ""},
+  {"s": "Our boat trip to Gozo was really ___!", "base": "EXCITE", "answer": "exciting", "pre": "", "suf": ["ing"], "preOpts": ["un", "re"], "sufOpts": ["ing", "ed", "ment"], "note": "Drop the e: excite → exciting. Use -ing for the thing, -ed for the person: an exciting trip, an excited girl."},
+  {"s": "I was so ___ after the long walk.", "base": "TIRE", "answer": "tired", "pre": "", "suf": ["ed"], "preOpts": ["un", "re"], "sufOpts": ["ed", "ing", "ful"], "note": "-ed describes how a person feels: I was tired."},
+  {"s": "Be ___! The steps are very steep.", "base": "CARE", "answer": "careful", "pre": "", "suf": ["ful"], "preOpts": ["un", "dis"], "sufOpts": ["ful", "less", "ly"], "note": ""},
+  {"s": "The ___ at the café was very friendly.", "base": "WAIT", "answer": "waiter", "pre": "", "suf": ["er"], "preOpts": ["un", "re"], "sufOpts": ["er", "ing", "ful"], "note": ""},
+  {"s": "It's ___ to swim when there are jellyfish!", "base": "SAFE", "answer": "unsafe", "pre": "un", "suf": [], "preOpts": ["un", "im", "dis"], "sufOpts": ["ly", "ty"], "note": ""},
+  {"s": "We had a ___ dinner by the sea.", "base": "LOVE", "answer": "lovely", "pre": "", "suf": ["ly"], "preOpts": ["un", "re"], "sufOpts": ["ly", "er", "ing"], "note": ""},
+  {"s": "My little brother is so ___. He never stops shouting!", "base": "NOISE", "answer": "noisy", "pre": "", "suf": ["y"], "preOpts": ["un", "re"], "sufOpts": ["y", "ful", "less"], "note": "Drop the e: noise → noisy."},
+  {"s": "Tess is very ___. She says hello to everybody.", "base": "FRIEND", "answer": "friendly", "pre": "", "suf": ["ly"], "preOpts": ["dis", "re"], "sufOpts": ["ly", "ful", "er"], "note": "Careful: friendly is an adjective!"},
+  {"s": "Finn finished his homework very ___.", "base": "QUICK", "answer": "quickly", "pre": "", "suf": ["ly"], "preOpts": ["un", "re"], "sufOpts": ["ly", "er", "ful"], "note": ""},
+  {"s": "It's a ___ day. Take your umbrella!", "base": "RAIN", "answer": "rainy", "pre": "", "suf": ["y"], "preOpts": ["un", "re"], "sufOpts": ["y", "ful", "er"], "note": ""},
+  {"s": "It's very ___ today. Hold on to your hat!", "base": "WIND", "answer": "windy", "pre": "", "suf": ["y"], "preOpts": ["un", "dis"], "sufOpts": ["y", "ful", "ing"], "note": ""},
+  {"s": "The sky is ___, so we can't see the stars.", "base": "CLOUD", "answer": "cloudy", "pre": "", "suf": ["y"], "preOpts": ["un", "re"], "sufOpts": ["y", "ful", "er"], "note": ""},
+  {"s": "Every ___ in the team gets a red shirt.", "base": "PLAY", "answer": "player", "pre": "", "suf": ["er"], "preOpts": ["re", "un"], "sufOpts": ["er", "ful", "ing"], "note": "-er = a person who does it."},
+  {"s": "Samantha is a famous ___.", "base": "SING", "answer": "singer", "pre": "", "suf": ["er"], "preOpts": ["re", "un"], "sufOpts": ["er", "ing", "ful"], "note": ""},
+  {"s": "The bus ___ says good morning to everybody.", "base": "DRIVE", "answer": "driver", "pre": "", "suf": ["er"], "preOpts": ["re", "un"], "sufOpts": ["er", "ing", "ly"], "note": "Drop the e: drive → driver."},
+  {"s": "My sister wants to be a ___ in a musical.", "base": "DANCE", "answer": "dancer", "pre": "", "suf": ["er"], "preOpts": ["re", "un"], "sufOpts": ["er", "ing", "ful"], "note": "Drop the e: dance → dancer."},
+  {"s": "There's a ___ of a ship on the wall.", "base": "PAINT", "answer": "painting", "pre": "", "suf": ["ing"], "preOpts": ["re", "un"], "sufOpts": ["ing", "er", "ful"], "note": "A painting is a picture. A painter is a person."},
+  {"s": "The library is the oldest ___ in our street.", "base": "BUILD", "answer": "building", "pre": "", "suf": ["ing"], "preOpts": ["re", "un"], "sufOpts": ["ing", "er", "ed"], "note": ""},
+  {"s": "This book about whales is really ___.", "base": "INTEREST", "answer": "interesting", "pre": "", "suf": ["ing"], "preOpts": ["dis", "re"], "sufOpts": ["ing", "ed", "ful"], "note": "-ing = how the book is."},
+  {"s": "Are you ___ in music?", "base": "INTEREST", "answer": "interested", "pre": "", "suf": ["ed"], "preOpts": ["pre", "re"], "sufOpts": ["ed", "ing", "ly"], "note": "-ed = how you feel. We say: interested in."},
+  {"s": "The film was ___, so we went home.", "base": "BORE", "answer": "boring", "pre": "", "suf": ["ing"], "preOpts": ["un", "re"], "sufOpts": ["ing", "ed", "er"], "note": "-ing = how the film is. Drop the e."},
+  {"s": "I'm ___! Let's go out and play.", "base": "BORE", "answer": "bored", "pre": "", "suf": ["ed"], "preOpts": ["un", "re"], "sufOpts": ["ed", "ing", "er"], "note": "-ed = how you feel."},
+  {"s": "Everybody was ___ when the crab said hello.", "base": "SURPRISE", "answer": "surprised", "pre": "", "suf": ["ed"], "preOpts": ["re", "dis"], "sufOpts": ["ed", "ing", "ful"], "note": "-ed = how they feel."},
+  {"s": "The children are playing ___ on the beach.", "base": "HAPPY", "answer": "happily", "pre": "", "suf": ["ly"], "preOpts": ["re", "dis"], "sufOpts": ["ly", "er", "ness"], "note": "y → i: happy → happily."},
+  {"s": "You can find our house ___: it's pink!", "base": "EASY", "answer": "easily", "pre": "", "suf": ["ly"], "preOpts": ["re", "dis"], "sufOpts": ["ly", "ful", "ness"], "note": "y → i: easy → easily."},
+  {"s": "Please talk ___. The baby is asleep.", "base": "QUIET", "answer": "quietly", "pre": "", "suf": ["ly"], "preOpts": ["re", "dis"], "sufOpts": ["ly", "ful", "ness"], "note": ""},
+  {"s": "Don't sing so ___! It's six in the morning.", "base": "LOUD", "answer": "loudly", "pre": "", "suf": ["ly"], "preOpts": ["un", "re"], "sufOpts": ["ly", "er", "ness"], "note": ""},
+  {"s": "I play tennis very ___. I always lose.", "base": "BAD", "answer": "badly", "pre": "", "suf": ["ly"], "preOpts": ["un", "re"], "sufOpts": ["ly", "er", "ness"], "note": "I play badly (not bad)."},
+  {"s": "Carry the eggs ___, please!", "base": "CARE", "answer": "carefully", "pre": "", "suf": ["ful", "ly"], "preOpts": ["un", "re"], "sufOpts": ["ful", "ly", "less"], "note": "Two end parts: care + ful + ly."},
+  {"s": "I ___ like this song. Play it again!", "base": "REAL", "answer": "really", "pre": "", "suf": ["ly"], "preOpts": ["un", "re"], "sufOpts": ["ly", "ness", "er"], "note": "Two l's: real → really."},
+  {"s": "We ___ have lunch at two o'clock.", "base": "USUAL", "answer": "usually", "pre": "", "suf": ["ly"], "preOpts": ["re", "dis"], "sufOpts": ["ly", "ness", "ful"], "note": "Two l's: usual → usually."},
+  {"s": "What a ___ view!", "base": "WONDER", "answer": "wonderful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "y", "less"], "note": "One l at the end: -ful."},
+  {"s": "Cody loves ___ clothes: pink, green and orange!", "base": "COLOUR", "answer": "colourful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "less", "y"], "note": ""},
+  {"s": "This map is very ___. We never get lost.", "base": "USE", "answer": "useful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "less", "er"], "note": ""},
+  {"s": "It's quiet and ___ here in the evening.", "base": "PEACE", "answer": "peaceful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "y", "less"], "note": ""},
+  {"s": "My new shoes are very ___. Ouch!", "base": "PAIN", "answer": "painful", "pre": "", "suf": ["ful"], "preOpts": ["un", "re"], "sufOpts": ["ful", "less", "er"], "note": ""},
+  {"s": "Seven is my ___ number.", "base": "LUCK", "answer": "lucky", "pre": "", "suf": ["y"], "preOpts": ["re", "dis"], "sufOpts": ["y", "ful", "less"], "note": ""},
+  {"s": "I lost my keys, my hat and my ticket. What an ___ day!", "base": "LUCK", "answer": "unlucky", "pre": "un", "suf": ["y"], "preOpts": ["un", "re"], "sufOpts": ["y", "ful", "less"], "note": "Two parts: un + luck + y."},
+  {"s": "That dog is ___, so don't touch it!", "base": "FRIEND", "answer": "unfriendly", "pre": "un", "suf": ["ly"], "preOpts": ["un", "dis"], "sufOpts": ["ly", "ful", "er"], "note": "un- = not."},
+  {"s": "Don't be ___ to your little brother!", "base": "KIND", "answer": "unkind", "pre": "un", "suf": [], "preOpts": ["un", "re"], "sufOpts": ["ly", "ness", "er"], "note": "un- = not."},
+  {"s": "My desk is very ___. I can't find anything!", "base": "TIDY", "answer": "untidy", "pre": "un", "suf": [], "preOpts": ["un", "re"], "sufOpts": ["ly", "er", "ness"], "note": ""},
+  {"s": "Can you ___ the door, please? I can't get in!", "base": "LOCK", "answer": "unlock", "pre": "un", "suf": [], "preOpts": ["un", "re"], "sufOpts": ["ed", "er", "ing"], "note": "un- + verb = the opposite action."},
+  {"s": "It's ___! She's got two ice creams, and I've got one.", "base": "FAIR", "answer": "unfair", "pre": "un", "suf": [], "preOpts": ["un", "re"], "sufOpts": ["ly", "y", "ness"], "note": ""},
+  {"s": "I ___ getting up early. I'm always tired!", "base": "LIKE", "answer": "dislike", "pre": "dis", "suf": [], "preOpts": ["dis", "re"], "sufOpts": ["ly", "ed", "ing"], "note": "dislike = not like."},
+  {"s": "Where's Cody? He can ___ in one second!", "base": "APPEAR", "answer": "disappear", "pre": "dis", "suf": [], "preOpts": ["dis", "un"], "sufOpts": ["ed", "ance", "ing"], "note": "One s, two p's: disappear."},
+  {"s": "My writing is terrible. I have to ___ this page.", "base": "WRITE", "answer": "rewrite", "pre": "re", "suf": [], "preOpts": ["re", "un"], "sufOpts": ["er", "ing", "ed"], "note": "re- = again."},
+  {"s": "The ___ painted the lighthouse in ten minutes.", "base": "ART", "answer": "artist", "pre": "", "suf": ["ist"], "preOpts": ["un", "re"], "sufOpts": ["ist", "er", "ful"], "note": "-ist = a person."},
+  {"s": "A ___ is taking photos of the red bus.", "base": "TOUR", "answer": "tourist", "pre": "", "suf": ["ist"], "preOpts": ["un", "re"], "sufOpts": ["ist", "er", "ing"], "note": ""},
+  {"s": "The ___ is looking at a shell through a microscope.", "base": "SCIENCE", "answer": "scientist", "pre": "", "suf": ["ist"], "preOpts": ["un", "re"], "sufOpts": ["ist", "er", "ful"], "note": "Spelling: science → scientist."},
+  {"s": "He's a famous ___. He's in all my favourite films.", "base": "ACT", "answer": "actor", "pre": "", "suf": ["or"], "preOpts": ["un", "re"], "sufOpts": ["or", "er", "ing"], "note": "Careful: -or, not -er."},
+  {"s": "Every ___ gets a free map of the museum.", "base": "VISIT", "answer": "visitor", "pre": "", "suf": ["or"], "preOpts": ["un", "re"], "sufOpts": ["or", "er", "ing"], "note": "Careful: -or, not -er."},
+  {"s": "The ___ gets up at five to milk the cows.", "base": "FARM", "answer": "farmer", "pre": "", "suf": ["er"], "preOpts": ["un", "re"], "sufOpts": ["er", "or", "ing"], "note": ""},
+  {"s": "My grandpa is a good ___. His roses are beautiful.", "base": "GARDEN", "answer": "gardener", "pre": "", "suf": ["er"], "preOpts": ["un", "re"], "sufOpts": ["er", "or", "ing"], "note": ""},
+  {"s": "There's a pan on the ___. It's hot!", "base": "COOK", "answer": "cooker", "pre": "", "suf": ["er"], "preOpts": ["un", "re"], "sufOpts": ["er", "ing", "ed"], "note": "A cooker is a machine. A person who cooks is a cook!"}
 ]

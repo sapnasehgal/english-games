@@ -1,0 +1,140 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 3,
+ "title": "I'd Rather, You'd Better, It's Time",
+ "topic": "would rather, had better, it's time",
+ "explain": [
+  "**would rather + verb** = prefer: *I'd rather **stay** here than **go** out. I'd rather **not say**.*",
+  "**would rather + another person + past** = what you want *somebody else* to do: *I'd rather **you didn't** hum.* (a past form, but it's about now)",
+  "**had better + verb** = strong advice: if you don't, there'll be a problem! *You'd better **take** a jacket. We'd better **not be** late.*",
+  "**it's time to + verb**, or **it's time + person + past** = it should happen now, or it's already late: *It's time **to go**. It's (high) time **we left**.*",
+  "**'d** is short for **would** in *I'd rather* and for **had** in *You'd better*. There's never a *to* after *rather* or *better*."
+ ],
+ "examples": [
+  {
+   "en": "**I'd rather** walk **than** wait for the bus.",
+   "note": "a preference: would rather + verb + than"
+  },
+  {
+   "en": "**I'd rather you didn't** tell anybody.",
+   "note": "about another person: past form"
+  },
+  {
+   "en": "**You'd better** charge your phone.",
+   "note": "advice, with a warning in it"
+  },
+  {
+   "en": "**It's time somebody found** that room.",
+   "note": "it's time + person + past"
+  }
+ ],
+ "es": "*Prefiero quedarme* = *I'd rather **stay***. *Prefiero que no lo hagas* = *I'd rather **you didn't** do it* (con pasado; el español usa subjuntivo). *Más vale que te des prisa* = *You'd better **hurry up***. *Ya es hora de que nos vayamos* = *It's time **we left***. Después de *rather* y *better* nunca va *to*.",
+ "ca": "*Prefereixo quedar-me* = *I'd rather **stay***. *Prefereixo que no ho facis* = *I'd rather **you didn't** do it* (amb passat; el català fa servir el subjuntiu). *Més val que t'afanyis* = *You'd better **hurry up***. *Ja és hora que marxem* = *It's time **we left***. Després de *rather* i *better* mai no hi va *to*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'd rather ___ at home tonight, if you don't mind.",
+   "options": [
+    "stay",
+    "to stay",
+    "staying"
+   ],
+   "explain": "**would rather** + verb, without *to*."
+  },
+  {
+   "type": "mcq",
+   "q": "That ice looks thin. You'd better ___ on it.",
+   "options": [
+    "not walk",
+    "don't walk",
+    "not to walk"
+   ],
+   "explain": "**had better not** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Look at that kitchen! It's time somebody ___ it.",
+   "options": [
+    "cleaned",
+    "cleans",
+    "to clean"
+   ],
+   "explain": "**it's time** + person + **past**."
+  },
+  {
+   "type": "gap",
+   "q": "I'd rather you ___ sing in the library, please. (do, negative)",
+   "answer": "didn't",
+   "accept": [
+    "did not"
+   ],
+   "explain": "Another person: **I'd rather you didn't**…"
+  },
+  {
+   "type": "gap",
+   "q": "I'd rather be cold ___ wear that hat!",
+   "answer": "than",
+   "explain": "**would rather** A **than** B."
+  },
+  {
+   "type": "gap",
+   "q": "We'd ___ leave now, or we'll miss the last bus. (good)",
+   "answer": "better",
+   "explain": "Advice with a warning: **had better**."
+  },
+  {
+   "type": "fix",
+   "q": "You'd better to ask your parents first.",
+   "answer": "You'd better ask your parents first.",
+   "explain": "**had better** + verb, without *to*."
+  },
+  {
+   "type": "fix",
+   "q": "I'd rather you don't tell anybody.",
+   "answer": "I'd rather you didn't tell anybody.",
+   "accept": [
+    "I'd rather you didn't tell anyone.",
+    "I'd rather you did not tell anybody."
+   ],
+   "explain": "Another person: a **past** form."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I'd",
+    "rather",
+    "not",
+    "talk",
+    "about",
+    "it",
+    "now"
+   ],
+   "answer": "I'd rather not talk about it now",
+   "accept": [
+    "I'd rather not talk about it now."
+   ],
+   "explain": "**would rather not** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It's",
+    "time",
+    "we",
+    "had",
+    "a",
+    "serious",
+    "talk",
+    "about",
+    "the",
+    "washing-up"
+   ],
+   "answer": "It's time we had a serious talk about the washing-up",
+   "accept": [
+    "It's time we had a serious talk about the washing-up."
+   ],
+   "explain": "**it's time** + *we* + **past**."
+  }
+ ]
+}

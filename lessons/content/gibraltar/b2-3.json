@@ -1,0 +1,150 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 3,
+ "title": "Six Men, One Secret Room",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Leah, who once spent nine days in a room without windows",
+  "script": "When they asked for six volunteers to spend nine days in a room without windows, I thought, \"I'd rather do that than revise for my exams.\" That was my first mistake. The room was the size of a bus. There were no clocks and no phones, but there were a great many tins of beans. On the first evening, everybody was extremely polite. \"Would you rather have the top bed or the bottom one?\" \"Oh, I'd rather you chose.\" By day four, that was over. We had a man called Stuart, who hummed. He didn't know that he was doing it. He hummed when he ate, and he hummed in his sleep. In the end, I said, \"Stuart, I'd rather you didn't do that.\" He went completely white, and then he apologised for a whole day, which was worse. What saved us was a rule. Somebody said, \"It's time we had some privacy,\" so every day, each of us got one hour when nobody was allowed to talk to them. It was like a holiday! When the door finally opened, I just stood there and looked at the sky. I still can't eat beans. But Stuart and I share a flat now, and I've got very good headphones.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Leah volunteer?",
+    "options": [
+     "It sounded better than studying.",
+     "She wanted to meet new people.",
+     "She was interested in caves."
+    ],
+    "explain": "\"I'd rather do that than revise for my exams.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Leah say was worse than Stuart's humming?",
+    "options": [
+     "the way he kept saying sorry",
+     "the food that he cooked",
+     "the silence when he stopped"
+    ],
+    "explain": "\"He apologised for a whole day, which was worse.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The volunteers were paid for the experiment.",
+    "answer": "ng",
+    "explain": "Leah doesn't say anything about money."
+   },
+   {
+    "type": "mcq",
+    "q": "What made life in the room easier?",
+    "options": [
+     "a daily hour of peace for each person",
+     "a clock that somebody had hidden",
+     "a change of beds in the middle"
+    ],
+    "explain": "\"Each of us got one hour when nobody was allowed to talk to them.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Room for Six",
+  "paragraphs": [
+   "Imagine that somebody makes you an offer. You'll live in a small secret room inside a mountain, with five other people. You'll have food, water and a bicycle that goes nowhere. The entrance will be sealed behind you, and nobody can say when you'll come out again. Would you take it, or would you rather think about it first?",
+   "In 1942, six men in Gibraltar took it. It was the middle of the Second World War, and Britain was afraid that the enemy would capture the Rock. Whoever held Gibraltar could watch every ship that passed between the Atlantic and the Mediterranean. So the navy prepared a plan called Operation Tracer. If the worst happened, the six men would stay behind, hidden inside the Rock, and send secret radio messages about the ships below.",
+   "The planners thought of almost everything. The team had a leader, three radio operators and two doctors, presumably in case one of the doctors got ill. There was a tank with 45,000 litres of water, and enough food for up to seven years. The floor was covered with cork to hide the sound of footsteps. The bicycle charged the batteries for the radio, but its metal chain was too noisy, so it was replaced with a leather belt. As for the view, there were two openings in the cliff. One of them was only a centimetre and a half high.",
+   "What nobody could plan for was the other five people. Who would do the washing-up? What do you do about somebody who snores when you can't open a window, let alone leave? For seven years?",
+   "In the end, they never had to find out. The enemy didn't come, and in August 1943, the men were ordered to empty the room and close it up. It was all top secret, but rumours about a hidden room went on for decades, and in the 1990s, a group of cave explorers decided that it was time somebody found it. They searched for two and a half years. Then, one day, in an old tunnel, they noticed a breath of wind that had no business being there. Behind some metal sheets, there was a wall, and behind the wall, there was the room.",
+   "In 2008, an old man walked in and looked around. Dr Bruce Cooper was one of the two doctors, and the last of the six who was still alive. He had kept the secret so well that he hadn't even told his wife and children. Now he could finally see the place where he might have spent seven years of his life. One imagines that he was quite happy to leave again the same afternoon."
+  ],
+  "glossary": [
+   {
+    "word": "sealed",
+    "meaning": "closed so that nobody can get in or out",
+    "es": "sellada",
+    "ca": "segellada"
+   },
+   {
+    "word": "capture",
+    "meaning": "take control of a place in a war",
+    "es": "tomar, conquistar",
+    "ca": "prendre, conquerir"
+   },
+   {
+    "word": "cork",
+    "meaning": "a light brown material; bottles are often closed with it",
+    "es": "corcho",
+    "ca": "suro"
+   },
+   {
+    "word": "cliff",
+    "meaning": "a high wall of rock, often next to the sea",
+    "es": "acantilado",
+    "ca": "penya-segat"
+   },
+   {
+    "word": "snores",
+    "meaning": "makes a loud noise while sleeping",
+    "es": "ronca",
+    "ca": "ronca"
+   },
+   {
+    "word": "rumours",
+    "meaning": "stories that people repeat but that may not be true",
+    "es": "rumores",
+    "ca": "rumors"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the purpose of Operation Tracer?",
+    "options": [
+     "to go on watching ships if the enemy took the Rock",
+     "to hide important people until the end of the war",
+     "to find out how long people can live underground"
+    ],
+    "explain": "The men would \"stay behind, hidden inside the Rock, and send secret radio messages about the ships below\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the bicycle have a leather belt?",
+    "options": [
+     "It made less noise.",
+     "It was cheaper than metal.",
+     "It made the bicycle faster."
+    ],
+    "explain": "\"Its metal chain was too noisy, so it was replaced with a leather belt.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The six men spent a year in the room.",
+    "answer": "false",
+    "explain": "\"In the end, they never had to find out. The enemy didn't come.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The six men had been friends before the war.",
+    "answer": "ng",
+    "explain": "The text doesn't say whether they knew each other."
+   },
+   {
+    "type": "mcq",
+    "q": "What helped the explorers to find the room?",
+    "options": [
+     "some moving air",
+     "an old map",
+     "a strange noise"
+    ],
+    "explain": "\"They noticed a breath of wind that had no business being there.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Dr Cooper had never talked to his family about the plan.",
+    "answer": "true",
+    "explain": "\"He hadn't even told his wife and children.\""
+   }
+  ]
+ }
+}

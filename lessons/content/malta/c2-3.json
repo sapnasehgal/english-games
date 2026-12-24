@@ -1,0 +1,150 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 3,
+ "title": "The Painter on the Run",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Giulia, who works as a guard in a museum",
+  "script": "I've spent eleven years in the same room as Caravaggio, which is longer than most of his friends managed. I'm a guard. People assume that I look at the painting all day. I don't. I look at the people looking at it. You can tell a lot from the back of a neck. They read the label first. Always the label. Then they find out that he was forever in trouble, that he once threw a plate of artichokes at a waiter, and you can see their shoulders relax. They like him better for it. And I've never quite understood that. If my plumber threw artichokes at people, I'd get another plumber. The children are different. No one's told them that he's a genius, so they simply say what they see. One little girl stood there for ages, hands in pockets, head on one side, and then she said, \"It's very dark. Did he forget to pay for the electricity?\" Well. But she'd noticed what half my visitors never do: he only lights the things that matter, and he leaves the rest to you. I told her so. She thought about it. Then she asked me whether he was nice. I said that the paint was.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Giulia watch all day?",
+    "options": [
+     "how visitors react",
+     "the label on the wall",
+     "the light in the painting"
+    ],
+    "explain": "\"I look at the people looking at it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What puzzles her about the adults?",
+    "options": [
+     "They find his bad behaviour attractive.",
+     "They spend too long on the label.",
+     "They know nothing about painting."
+    ],
+    "explain": "\"They like him better for it. And I've never quite understood that.\""
+   },
+   {
+    "type": "tfng",
+    "q": "According to Giulia, children react in the same way as adults.",
+    "answer": "false",
+    "explain": "\"The children are different.\" They \"simply say what they see\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does her last answer suggest?",
+    "options": [
+     "His work was better than his behaviour.",
+     "She would have liked to meet him.",
+     "The painting needs to be cleaned."
+    ],
+    "explain": "The girl asks whether he was nice. \"I said that the paint was.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Painter on the Run",
+  "paragraphs": [
+   "In July 1607, a stranger arrived in Malta by sea. Thirty-five years old, short of temper and light of luggage, he was the most talked-about painter in Italy and, rather inconveniently, a wanted man. A quarrel in Rome the year before had ended in a swordfight, and he hadn't stayed to discuss it with the authorities. His name was Michelangelo Merisi. Everybody called him after his home town: Caravaggio.",
+   "Malta must have seemed a good idea. It was ruled by the Knights of St John, a religious order of noblemen with excellent connections, and anyone who became a knight could hope for a pardon. Caravaggio painted his way in. For the knights' great church in Valletta, he produced the largest picture of his life, a scene from the story of St John the Baptist, so dark and so still that visitors lower their voices in front of it. In July 1608, he was made a knight. Proud as a schoolboy, he put his new title into his signature, the only one that we know on any of his paintings. A year after his arrival, the man on the run had become a man of honour.",
+   "It lasted about a month. One night in August, several knights fell out at the house of an organist. The front door was smashed, one of them was badly hurt, and Caravaggio, never one to miss a quarrel, had been there. He was locked up in Fort St Angelo, a castle surrounded on three sides by the sea, from which nobody was supposed to escape. On 6 October, he escaped. How, no one can say for certain. A rope is usually mentioned, and a boat, and a friend. The knights held a solemn ceremony and threw him out of the order, in the very room where his great picture hangs. Their guest of honour was absent. His painting, there on the wall, was not.",
+   "So far, so predictable. But the story has a second chapter, in which it's the painting that goes on the run. Caravaggio had left the island another masterpiece, *Saint Jerome Writing*: an old man at a table, pen in hand, so deep in thought that he hasn't noticed us. At the end of December 1984, three people dressed as workmen strolled into the church in Valletta, put up a sign saying \"Work in progress\", took down the picture, cut it out of its frame and left. The only person to object was an American tourist, who wanted to know why the church was closed.",
+   "For two years, nothing. Then a young man pressed an envelope into the hand of Father Marius Zerafa, a pipe-smoking priest who happened to be the director of Malta's museums. In it were a cassette, on which a voice demanded half a million Maltese pounds, and a photograph of the missing saint, laid out flat and held in place by a coffee pot. When the money failed to appear, thin strips of canvas began to arrive instead. Father Zerafa, horrified but patient, did what no one had expected of him. He chatted. Month after month, he kept the thieves on the telephone, while a colleague traced their calls to a small shoe factory. In August 1987, the police moved in, and Saint Jerome, a little narrower than before, went home.",
+   "It's tempting to look for a moral. Neither the man nor the masterpiece, it seems, could be trusted to stay where it had been put. But stand in front of the old saint today, and the obvious question remains: how could somebody so careless of other people look at a tired forehead with such tenderness? The picture doesn't excuse the painter. Nor, for most of us, does the painter spoil the picture. Pen moving, eyes on the page, Jerome simply goes on writing. He has survived his maker, a gang of thieves and a coffee pot, and he still hasn't looked up."
+  ],
+  "glossary": [
+   {
+    "word": "wanted man",
+    "meaning": "a man whom the police are looking for",
+    "es": "hombre buscado por la justicia",
+    "ca": "home buscat per la justícia"
+   },
+   {
+    "word": "pardon",
+    "meaning": "official forgiveness for a crime",
+    "es": "indulto, perdón",
+    "ca": "indult, perdó"
+   },
+   {
+    "word": "solemn",
+    "meaning": "very serious and formal",
+    "es": "solemne",
+    "ca": "solemne"
+   },
+   {
+    "word": "strolled",
+    "meaning": "walked in a slow, relaxed way",
+    "es": "entraron paseando",
+    "ca": "van entrar passejant"
+   },
+   {
+    "word": "traced",
+    "meaning": "found out where something came from",
+    "es": "localizó, rastreó",
+    "ca": "va localitzar, va rastrejar"
+   },
+   {
+    "word": "tenderness",
+    "meaning": "a gentle, loving quality",
+    "es": "ternura",
+    "ca": "tendresa"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Caravaggio want to become a knight?",
+    "options": [
+     "It could help him to be forgiven.",
+     "It would make his paintings more expensive.",
+     "It would allow him to carry a sword."
+    ],
+    "explain": "\"Anyone who became a knight could hope for a pardon.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Caravaggio signed all of his most important paintings.",
+    "answer": "false",
+    "explain": "It is \"the only one that we know on any of his paintings\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is ironic about the ceremony?",
+    "options": [
+     "It took place in front of his own painting.",
+     "It was organised by his best friend.",
+     "It was held on the day of his escape."
+    ],
+    "explain": "It was held \"in the very room where his great picture hangs\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Father Zerafa informed the newspapers about the envelope at once.",
+    "answer": "ng",
+    "explain": "The text doesn't mention any newspapers."
+   },
+   {
+    "type": "tfng",
+    "q": "The painting came back smaller than it had been.",
+    "answer": "true",
+    "explain": "The thieves had posted \"thin strips of canvas\", so it was \"a little narrower than before\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer conclude?",
+    "options": [
+     "The painter and the picture have to be judged separately.",
+     "The thieves understood the painting better than anyone.",
+     "A bad man can't produce a tender work of art."
+    ],
+    "explain": "\"The picture doesn't excuse the painter. Nor, for most of us, does the painter spoil the picture.\""
+   }
+  ]
+ }
+}

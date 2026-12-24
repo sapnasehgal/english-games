@@ -1,0 +1,149 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 3,
+ "title": "What Is a Passport Worth?",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Miriam, a lawyer who works with stateless people",
+  "script": "Everyone has the right to a nationality. It says so in the Universal Declaration of Human Rights, in black and white. And yet there are millions of people who don't have one, and I've spent most of my working life with a few of them. One of my clients, let's call him Karim, was born in a country that no longer exists. When it split in two, each half assumed that he belonged to the other. So, on paper, he belonged to no one. He couldn't open a bank account. He couldn't get married. He couldn't even prove that he was the person who was sitting in front of me, eating my mints. It took us nine years. On the day when his passport finally came, I expected him to cry, or to dance on the desk. He read it. Every single page, including the empty ones. Then he asked me whether anyone had ever told me how beautiful a name looks when it's printed. I went home and got out my own passport. It was in a kitchen drawer, under some batteries. I'd had one all my life, and I'd never really looked at it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Miriam point out at the beginning?",
+    "options": [
+     "The right exists on paper, but not for everyone.",
+     "The declaration is out of date.",
+     "The number of cases is falling."
+    ],
+    "explain": "\"Everyone has the right to a nationality\", and yet \"there are millions of people who don't have one\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Karim have no nationality?",
+    "options": [
+     "Two new countries each thought he belonged to the other.",
+     "He had lost his papers on a long journey.",
+     "He had refused to choose between two countries."
+    ],
+    "explain": "\"Each half assumed that he belonged to the other.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Karim danced on the desk when his passport arrived.",
+    "answer": "false",
+    "explain": "\"I expected him to cry, or to dance on the desk. He read it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the kitchen drawer tell us about Miriam?",
+    "options": [
+     "She had always taken her passport for granted.",
+     "She was afraid that it might be stolen.",
+     "She was planning a trip abroad."
+    ],
+    "explain": "\"I'd had one all my life, and I'd never really looked at it.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "What Is a Passport Worth?",
+  "paragraphs": [
+   "Nobody chooses their first passport. Everyone is born somewhere, to someone, and almost everyone is given a nationality before they can hold up their own head. Hardly anyone thinks about it again until they reach a border.",
+   "For some years, however, there was another way in. In exchange for a large contribution to the state, Malta granted citizenship to wealthy foreigners. Under the rules of 2020, anyone who wished to apply had to pay at least €600,000 and buy or rent a home on the islands, among other conditions. Since Malta belongs to the European Union, its passport opens a good many other doors as well. The Maltese government argued that the scheme was legitimate and well run, that applicants were carefully checked, and that no EU law obliged a country to demand a genuine link with the islands beforehand.",
+   "The European Commission took the opposite view, and the case ended up in the Court of Justice of the European Union. On 29 April 2025, the judges ruled against Malta. No one disputed that each country decides who its citizens are. But nationality, the Court said, rests on a \"special relationship of solidarity and good faith\", with rights and duties on both sides. A scheme based on fixed payments turned it into something commercial. That summer, the Maltese parliament changed the law.",
+   "The ruling settled the legal question, but not the human one. Those who defend such schemes point out that birth is a lottery, too. None of us did anything to deserve our first passport, so is a hospital bed really a better reason than a cheque? Others reply that this misses the point. A child who is born somewhere will grow up among its neighbours, go to school with them, argue with them and, one day, pay taxes with them. What troubles them about a passport that is bought isn't the money. It's that nothing else is asked for.",
+   "Meanwhile, at the other end of the queue, there are people for whom no price would be low enough. According to the UN's refugee agency, at least 4.5 million people are stateless: no country in the world recognises them as its own. \"Everyone has the right to a nationality,\" says Article 15 of the Universal Declaration of Human Rights, which adds that no one shall be \"arbitrarily deprived\" of it. Those are grand words for a small book that fits in a back pocket. Perhaps that is how we should find out what a passport is worth. There's no point in asking anyone who has bought one. Ask somebody who has none."
+  ],
+  "glossary": [
+   {
+    "word": "granted",
+    "meaning": "gave officially",
+    "es": "concedía, otorgaba",
+    "ca": "concedia, atorgava"
+   },
+   {
+    "word": "legitimate",
+    "meaning": "allowed by law",
+    "es": "legítimo",
+    "ca": "legítim"
+   },
+   {
+    "word": "disputed",
+    "meaning": "said that something wasn't true",
+    "es": "discutió, puso en duda",
+    "ca": "va discutir, va posar en dubte"
+   },
+   {
+    "word": "ruling",
+    "meaning": "a decision by a judge",
+    "es": "sentencia, fallo",
+    "ca": "sentència, decisió"
+   },
+   {
+    "word": "stateless",
+    "meaning": "without the nationality of any country",
+    "es": "apátridas",
+    "ca": "apàtrides"
+   },
+   {
+    "word": "deprived",
+    "meaning": "having had something important taken away",
+    "es": "privado",
+    "ca": "privat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the first paragraph suggest about nationality?",
+    "options": [
+     "Most people never have to think about it.",
+     "Most people would like to change it.",
+     "Most people have more than one."
+    ],
+    "explain": "\"Hardly anyone thinks about it again until they reach a border.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Money was the only condition of the scheme.",
+    "answer": "false",
+    "explain": "Applicants also had to \"buy or rent a home on the islands, among other conditions\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the Court rule against Malta?",
+    "options": [
+     "The scheme treated citizenship as something to be sold.",
+     "The scheme had accepted too many people.",
+     "The scheme had been kept secret."
+    ],
+    "explain": "\"A scheme based on fixed payments turned it into something commercial.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The Court accepted that countries decide who their citizens are.",
+    "answer": "true",
+    "explain": "\"No one disputed that each country decides who its citizens are.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most Maltese people were against the scheme.",
+    "answer": "ng",
+    "explain": "The text doesn't mention public opinion in Malta."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer want to show at the end?",
+    "options": [
+     "People without a passport know best what it is worth.",
+     "Passports are becoming too expensive for most people.",
+     "The declaration of 1948 should be rewritten."
+    ],
+    "explain": "\"There's no point in asking anyone who has bought one. Ask somebody who has none.\""
+   }
+  ]
+ }
+}

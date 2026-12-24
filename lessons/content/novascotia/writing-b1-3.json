@@ -1,0 +1,98 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "My Strangest Way to Practise",
+ "task": "You see this on your school website: **Articles wanted! What is the strangest way that you practise something?** It can be a sport, an instrument, a language or a dance. **What do you do, and where? What does your family think? Does it work?** Write your **article**. The best ones will go on our website!",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "My Teacher Is a Toothbrush",
+  "parts": [
+   {
+    "label": "Catch the reader",
+    "text": "Do you talk to anybody in the bathroom? I do. I do it every morning, and I do it in English.",
+    "note": "Start with a **question** or a **surprise**."
+   },
+   {
+    "label": "What I do",
+    "text": "It started last year. I was so shy that I never spoke in class. So I decided to practise with somebody who never laughs at my mistakes: my toothbrush. I ask it a question, and then I answer in a very deep voice. Its name is Mr. Brush, and it comes from London.",
+    "note": "Explain **what you do, where and why**. Exact details are funny."
+   },
+   {
+    "label": "My family",
+    "text": "At first, my family thought that there was a stranger in the house. One morning, I spoke so loudly that my dad ran in with a tennis racket! Now they just say, \"Good morning, both of you.\"",
+    "note": "What do **other people** think? Tell one short scene."
+   },
+   {
+    "label": "Does it work?",
+    "text": "It does! Last month, a tourist asked me the way to the station, and I answered without thinking. She had such a kind smile that I nearly told her about Mr. Brush. So find your own strange teacher, and start tomorrow.",
+    "note": "Say **if it works** and speak to your **reader** at the end."
+   }
+  ]
+ },
+ "useful": [
+  "Do you ever…?",
+  "It started when…",
+  "I was so … that…",
+  "It was such a … that…",
+  "At first, my family thought…",
+  "One day,…",
+  "Does it work? It does!",
+  "Why don't you try…?"
+ ],
+ "think": [
+  "What do you practise? What's strange about it?",
+  "Where and when do you do it?",
+  "What does your family (or your neighbour) say?",
+  "Does it work? What can other people learn from you?"
+ ],
+ "plan": [
+  {
+   "label": "Catch the reader",
+   "hint": "A question or a surprise",
+   "starters": [
+    "Do you ever…?",
+    "Most people practise…, but I…"
+   ]
+  },
+  {
+   "label": "What I do",
+   "hint": "What, where, why",
+   "starters": [
+    "It started when…",
+    "I was so … that…",
+    "Every…, I…"
+   ]
+  },
+  {
+   "label": "My family",
+   "hint": "What other people think",
+   "starters": [
+    "At first, they thought…",
+    "One day,…",
+    "Now they…"
+   ]
+  },
+  {
+   "label": "Does it work?",
+   "hint": "The result + a tip for the reader",
+   "starters": [
+    "It does! / Not really!",
+    "Last…, I…",
+    "Why don't you…?"
+   ]
+  }
+ ],
+ "checklist": [
+  "The first line makes people want to read more.",
+  "I explained what I do, where and why.",
+  "I used **so … that** and **such … that**.",
+  "I told a short, funny scene with another person.",
+  "I spoke to the reader at the end."
+ ],
+ "improve": "Join two sentences with **so … that** (for example: *I was nervous. I forgot my name.* → *I was **so nervous that** I forgot my name*)."
+}

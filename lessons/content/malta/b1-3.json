@@ -1,0 +1,153 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The House the Giants Built",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Doris, a guide on the island of Gozo",
+  "script": "Good morning, everyone, and mind your heads. The people who built this place weren't giants, but it's easy to see why everybody thought so. Some of the stones that you see here weigh more than fifty tons. That's about eight elephants! When I was little, my grandmother told me the story of Sansuna, a giantess who lived on beans and water. She carried these stones on her head, and she had a baby on her shoulder at the same time. My grandmother had nine children, so she didn't find that strange at all. On the day when I first came here with my school, I looked everywhere for Sansuna's footprints. And I found one! It was a hole that somebody had dug for a rubbish bin. Now, please follow me. This is the door where people came in more than five thousand years ago. And if anybody gets hungry later, there's a café in the village that sells a very good bean soup. It won't make you as strong as Sansuna, but you'll need it for the hill.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why didn't Doris's grandmother find the story strange?",
+    "options": [
+     "She was a very busy mother herself.",
+     "She was the tallest woman on the island.",
+     "She had once met a giantess."
+    ],
+    "explain": "\"My grandmother had nine children, so she didn't find that strange at all.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the giantess in the story live on?",
+    "options": [
+     "beans and water",
+     "bread and soup",
+     "elephants"
+    ],
+    "explain": "Sansuna \"lived on beans and water\"."
+   },
+   {
+    "type": "tf",
+    "q": "Doris found a real footprint of Sansuna.",
+    "answer": "false",
+    "explain": "\"It was a hole that somebody had dug for a rubbish bin.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Doris recommend at the end?",
+    "options": [
+     "eating something in the village",
+     "visiting another island",
+     "coming back with a school"
+    ],
+    "explain": "\"There's a café in the village that sells a very good bean soup.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The House the Giants Built",
+  "paragraphs": [
+   "On the small island of Gozo, there's a place that has surprised people for thousands of years. Its walls are made of enormous stones. Some of them are longer than a car, and they weigh more than fifty tons. Who could build something like that?",
+   "For a long time, everybody knew the answer: giants. The place is called Ġgantija, a name which comes from the Maltese word for \"giant\". People told the story of Sansuna, a giantess who ate beans, drank water and carried the stones on her head. In some versions, she has her baby with her, too. After all, somebody had to look after it.",
+   "The real story is just as surprising. Ġgantija is a pair of temples that farmers built between about 3600 and 3200 BC. That means that they are older than the pyramids of Egypt. The people who built them had no metal tools and no wheels, but they had an excellent idea. Visitors can still see round stones, which the builders probably used to roll the big ones along. Imagine that you want to move a piano, and you put hundreds of oranges under it. It's a bit like that, but with better oranges.",
+   "Nobody knows exactly what happened inside. There is a place where a fire burned, and there are stone tables where people perhaps left food for their gods. Then, after about a thousand years, the temple builders disappeared from the islands. Nobody knows why, either.",
+   "Today, Ġgantija is a World Heritage Site. Everyone who works there will tell you that the builders were farmers of a perfectly normal size. But when you stand next to those walls in the evening, it's hard to believe. You look over your shoulder, just in case somebody very tall is coming home."
+  ],
+  "glossary": [
+   {
+    "word": "enormous",
+    "meaning": "very, very big",
+    "es": "enormes",
+    "ca": "enormes"
+   },
+   {
+    "word": "weigh",
+    "meaning": "have a weight of",
+    "es": "pesan",
+    "ca": "pesen"
+   },
+   {
+    "word": "giants",
+    "meaning": "very big and strong people in stories",
+    "es": "gigantes",
+    "ca": "gegants"
+   },
+   {
+    "word": "temples",
+    "meaning": "buildings where people go to pray to their gods",
+    "es": "templos",
+    "ca": "temples"
+   },
+   {
+    "word": "tools",
+    "meaning": "things that you use to make or repair something",
+    "es": "herramientas",
+    "ca": "eines"
+   },
+   {
+    "word": "gods",
+    "meaning": "powerful beings that people believe in and pray to",
+    "es": "dioses",
+    "ca": "déus"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did people believe for a long time?",
+    "options": [
+     "Giants had built the place.",
+     "The stones had fallen from the sky.",
+     "The place was built by Egyptians."
+    ],
+    "explain": "\"For a long time, everybody knew the answer: giants.\""
+   },
+   {
+    "type": "tf",
+    "q": "The temples are older than the pyramids.",
+    "answer": "true",
+    "explain": "\"They are older than the pyramids of Egypt.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did the builders probably move the stones?",
+    "options": [
+     "They rolled them on round stones.",
+     "They used carts with metal wheels.",
+     "They carried them on their heads."
+    ],
+    "explain": "\"Visitors can still see round stones, which the builders probably used to roll the big ones along.\""
+   },
+   {
+    "type": "tf",
+    "q": "We know why the temple builders disappeared.",
+    "answer": "false",
+    "explain": "They disappeared, and \"nobody knows why, either\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer talk about oranges?",
+    "options": [
+     "to explain how the stones were moved",
+     "to describe the farmers' food",
+     "to tell a story about a giantess"
+    ],
+    "explain": "\"Imagine that you want to move a piano, and you put hundreds of oranges under it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does the writer finish the text?",
+    "options": [
+     "with a joke about the old legend",
+     "with advice about buying tickets",
+     "with new facts about the builders"
+    ],
+    "explain": "\"You look over your shoulder, just in case somebody very tall is coming home.\""
+   }
+  ]
+ }
+}

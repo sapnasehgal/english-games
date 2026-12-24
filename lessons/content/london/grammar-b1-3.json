@@ -1,0 +1,149 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Not as Wrong as People Think",
+ "topic": "as … as, much bigger, a bit smaller",
+ "explain": [
+  "**as + adjective + as** = the same: *This model is **as big as** a bus.*",
+  "**not as + adjective + as** = less: *They are **not as wrong as** people think.*",
+  "Make it more exact: **just as** (exactly the same), **nearly as / almost as** (a little less), **not nearly as** (a lot less): *My bike is **nearly as** old **as** me.*",
+  "Before a comparative, use **much / a lot / far** for a big difference and **a bit / a little / slightly** for a small one: ***much** bigger, **a bit** smaller*. Never *very bigger*.",
+  "After **as** and **than**, everyday English uses *me, him, her, us, them*: *She's as tall as **me**.* You can also say *as tall as **I am**.*"
+ ],
+ "examples": [
+  {
+   "en": "The second film is **just as funny as** the first one.",
+   "note": "just as … as = exactly the same"
+  },
+  {
+   "en": "This puzzle is **not nearly as difficult as** it looks.",
+   "note": "not nearly as … as = much easier"
+  },
+  {
+   "en": "The real animal was **much faster than** people thought.",
+   "note": "much + comparative = a big difference"
+  },
+  {
+   "en": "Your room is **a bit tidier than** mine.",
+   "note": "a bit + comparative = a small difference"
+  }
+ ],
+ "es": "*Tan … como* = **as … as** (no *so … like*): *She's as tall as me*. *Mucho más grande* = **much bigger** (no *very bigger* ni *much more big*).",
+ "ca": "*Tan … com* = **as … as** (no *so … like*): *She's as tall as me*. *Molt més gran* = **much bigger** (no *very bigger* ni *much more big*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My little sister is nearly ___ tall as me.",
+   "options": [
+    "as",
+    "so",
+    "more"
+   ],
+   "explain": "**as** + adjective + **as**."
+  },
+  {
+   "type": "mcq",
+   "q": "The new museum is ___ bigger than the old one.",
+   "options": [
+    "much",
+    "very",
+    "many"
+   ],
+   "explain": "Before a comparative: **much**, *a lot* or *far*. Never *very*."
+  },
+  {
+   "type": "mcq",
+   "q": "The second book isn't as good ___ the first one.",
+   "options": [
+    "as",
+    "than",
+    "like"
+   ],
+   "explain": "**not as** + adjective + **as**."
+  },
+  {
+   "type": "gap",
+   "q": "This sofa is a ___ smaller than the old one, but only two centimetres!",
+   "answer": "bit",
+   "accept": [
+    "little"
+   ],
+   "explain": "A small difference: **a bit** or **a little** + comparative."
+  },
+  {
+   "type": "gap",
+   "q": "Your joke was just as bad ___ mine!",
+   "answer": "as",
+   "explain": "**just as** + adjective + **as** = exactly the same."
+  },
+  {
+   "type": "gap",
+   "q": "The test was ___ easier than I expected. I finished in five minutes! (= a big difference)",
+   "answer": "much",
+   "accept": [
+    "far",
+    "a lot",
+    "lots"
+   ],
+   "explain": "A big difference: **much**, **a lot** or **far** + comparative."
+  },
+  {
+   "type": "fix",
+   "q": "Her car is more faster than mine.",
+   "answer": "Her car is faster than mine.",
+   "accept": [
+    "Her car is much faster than mine.",
+    "Her car is a lot faster than mine."
+   ],
+   "explain": "*Fast* → **faster**. Don't use *more* and *-er* together."
+  },
+  {
+   "type": "fix",
+   "q": "He isn't so tall like his brother.",
+   "answer": "He isn't as tall as his brother.",
+   "accept": [
+    "He is not as tall as his brother.",
+    "He's not as tall as his brother.",
+    "He isn't so tall as his brother."
+   ],
+   "explain": "**not as** + adjective + **as**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "book",
+    "was",
+    "much",
+    "better",
+    "than",
+    "I",
+    "expected"
+   ],
+   "answer": "The book was much better than I expected",
+   "accept": [
+    "The book was much better than I expected."
+   ],
+   "explain": "**much** + comparative + **than**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "isn't",
+    "as",
+    "tall",
+    "as",
+    "her",
+    "younger",
+    "brother"
+   ],
+   "answer": "She isn't as tall as her younger brother",
+   "accept": [
+    "She isn't as tall as her younger brother."
+   ],
+   "explain": "**not as** + adjective + **as**."
+  }
+ ]
+}

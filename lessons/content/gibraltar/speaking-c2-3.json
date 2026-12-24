@@ -1,0 +1,79 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "A Story Too Good to Check",
+ "task": "Talk about **a story that people love to repeat, although nobody has checked it**: in your family, in your town or online. Tell **the story**, say **what might really have happened**, and discuss **when it matters whether a story is true**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Cressida",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "How My Grandparents Met",
+  "parts": [
+   {
+    "label": "The story",
+    "text": "In my family, there's a story that's told at every wedding and at most of the funerals. My grandparents met on a pier, on a windy day. His hat blew off, she jumped into the sea to save it, fully dressed, and when she climbed out, she said, \"I believe this is yours. So am I.\" It's perfect. My aunt has had it printed on a tea towel.",
+    "note": "Tell the story **as well as you can**, with its best line."
+   },
+   {
+    "label": "What really happened",
+    "text": "Two years ago, I was helping my grandmother to sort out some letters, and I came across the first one that she'd ever written to him. It begins, \"Dear Mr Hale, we met last Thursday, in the queue at the dentist's.\" There was no pier. There was no hat. There was, as far as I can tell, a toothache. I looked at her, and she looked at me, and then she said, with great dignity, \"Your grandfather told it better.\"",
+    "note": "What do you **know**, and what do you only **suspect**?"
+   },
+   {
+    "label": "Does it matter?",
+    "text": "So should I have told the rest of the family? I've gone back and forth on that. Some stories do harm, and those we have to check, however good they are: rumours about a neighbour, say, or a miracle cure that somebody's cousin has sent round. But this one doesn't pretend to be news. And what it tells you is true, in its way: that she was the brave one, and that he never quite got over it. By and large, I think there are two questions, not one. The first is \"Did it happen?\" The second is \"Who gets hurt if it didn't?\" In this case, nobody does, except possibly the hat. So the letter is back in its box, and I've told no one. Apart from you.",
+    "note": "When is a false story **harmless**, and when isn't it? Take a **position**."
+   }
+  ]
+ },
+ "useful": [
+  "In my family, there's a story that's told…",
+  "It's perfect, and that should have made me suspicious.",
+  "I came across…",
+  "As far as I can tell,…",
+  "I've gone back and forth on that.",
+  "…however good they are",
+  "It's true, in its way:…",
+  "By and large, I think…",
+  "Who gets hurt if it isn't true?"
+ ],
+ "think": [
+  "Which story does everybody repeat? What's its best line?",
+  "What makes you suspicious? What might really have happened?",
+  "Who enjoys the story, and could it hurt anybody?",
+  "When would you correct a story like this, and when would you keep quiet?"
+ ],
+ "cards": [
+  {
+   "label": "The story",
+   "hint": "The best version, the best line"
+  },
+  {
+   "label": "What really happened",
+   "hint": "What I know, what I suspect"
+  },
+  {
+   "label": "Does it matter?",
+   "hint": "When? Why? My position"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I told the story well before I questioned it.",
+  "I made clear what I know and what I only suspect.",
+  "I took a position and gave a reason.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why do we remember the straw and not the surgeon?",
+  "Is a guide allowed to tell a legend without saying that it's false?",
+  "Which online stories should always be checked before you share them?",
+  "Has your family got a story that changes every time it's told?"
+ ]
+}

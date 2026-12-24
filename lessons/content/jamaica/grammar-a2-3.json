@@ -1,0 +1,138 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Somebody, Anybody, Nobody, Everybody",
+ "topic": "some-, any-, no-, every- + body / thing",
+ "explain": [
+  "**some-** in positive sentences and when you offer something: ***Somebody** is at the door. Would you like **something** to drink?*",
+  "**any-** in questions and in negative sentences: *Is **anybody** there? I **can't** see **anything**.*",
+  "**no-** = zero. The verb is **positive**: ***Nobody likes** it. There **is nothing** here.*",
+  "**every-** = all of them. The verb is **singular**: ***Everybody likes** ice cream.* (never *everybody like*)",
+  "**-one** is the same as **-body**: *someone = somebody*. But **no one** is two words! In a shop, they ask: ***Anything else?***"
+ ],
+ "examples": [
+  {
+   "en": "**Somebody** ate my ice cream!",
+   "note": "one person, but I don't know who"
+  },
+  {
+   "en": "Is there **anything** in the fridge?",
+   "note": "a question: any-"
+  },
+  {
+   "en": "**Nobody** knows the answer.",
+   "note": "nobody + positive verb"
+  },
+  {
+   "en": "**Everybody is** here.",
+   "note": "everybody + singular verb"
+  }
+ ],
+ "es": "En inglés, solo **una** negación: *No hay nadie* = *There **isn't anybody*** o *There **is nobody*** (nunca *There isn't nobody*). *No quiero nada* = *I **don't** want **anything***. Y *todo el mundo* o *todos* va en singular: *Everybody **is** here* (no *Everybody are*). *¿Algo más?* = ***Anything else?***",
+ "ca": "En anglès, només **una** negació: *No hi ha ningú* = *There **isn't anybody*** o *There **is nobody*** (mai *There isn't nobody*). *No vull res* = *I **don't** want **anything***. I *tothom* va en singular: *Everybody **is** here* (no *Everybody are*). *Alguna cosa més?* = ***Anything else?***",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Listen! There's ___ in the kitchen!",
+   "options": [
+    "somebody",
+    "anybody",
+    "everybody"
+   ],
+   "explain": "One person, and we don't know who: **somebody**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm so hungry, but there isn't ___ in the fridge.",
+   "options": [
+    "anything",
+    "nothing",
+    "something"
+   ],
+   "explain": "After a negative verb (*isn't*): **any-**."
+  },
+  {
+   "type": "mcq",
+   "q": "Everybody ___ ready. Let's go!",
+   "options": [
+    "is",
+    "are",
+    "be"
+   ],
+   "explain": "**everybody** + singular verb."
+  },
+  {
+   "type": "gap",
+   "q": "One mango ice cream. Here you are! ___ else? (Anything / Nothing)",
+   "answer": "Anything",
+   "explain": "In a shop: **Anything else?**"
+  },
+  {
+   "type": "gap",
+   "q": "It's an old, empty house. ___ lives there. (Nobody / Anybody)",
+   "answer": "Nobody",
+   "accept": [
+    "No one"
+   ],
+   "explain": "Zero people, positive verb: **nobody**."
+  },
+  {
+   "type": "gap",
+   "q": "Hello! Would you like ___ to drink? (something / nothing)",
+   "answer": "something",
+   "explain": "An offer: **some-**."
+  },
+  {
+   "type": "fix",
+   "q": "I don't know nobody here.",
+   "answer": "I don't know anybody here.",
+   "accept": [
+    "I don't know anyone here.",
+    "I know nobody here.",
+    "I know no one here."
+   ],
+   "explain": "Only one negative: *don't* + **anybody**."
+  },
+  {
+   "type": "fix",
+   "q": "Everybody like ice cream.",
+   "answer": "Everybody likes ice cream.",
+   "accept": [
+    "Everyone likes ice cream."
+   ],
+   "explain": "**everybody** + singular verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Is",
+    "there",
+    "anybody",
+    "in",
+    "the",
+    "garden"
+   ],
+   "answer": "Is there anybody in the garden",
+   "accept": [
+    "Is there anybody in the garden?"
+   ],
+   "explain": "A question: **any-**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "wanted",
+    "to",
+    "go",
+    "home"
+   ],
+   "answer": "Nobody wanted to go home",
+   "accept": [
+    "Nobody wanted to go home."
+   ],
+   "explain": "**Nobody** + positive verb."
+  }
+ ]
+}

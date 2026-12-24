@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "My Perfect Dessert",
+ "task": "Invent **the perfect dessert**! Say **what's in it**, **what it looks like**, and **who can have some**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Omari",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Volcano",
+  "parts": [
+   {
+    "label": "What's in it",
+    "text": "Hello, everybody! My perfect dessert is called the Volcano. It's got chocolate cake, mango ice cream and hot orange sauce.",
+    "note": "Say its **name** and **what's in it**."
+   },
+   {
+    "label": "What it looks like",
+    "text": "It looks like a mountain. When you touch it with your spoon, something orange comes out of the top, and it goes everywhere! Nobody stays clean.",
+    "note": "Describe it. **What happens** when you eat it?"
+   },
+   {
+    "label": "Who can have some",
+    "text": "It's very big, so everybody in this class can have some. Well, almost everybody. My sister put salt in my tea yesterday, so there's nothing for her! Has anybody got a spoon?",
+    "note": "**Who** can have some? Finish with a **joke**."
+   }
+  ]
+ },
+ "useful": [
+  "My perfect dessert is called…",
+  "It's got…",
+  "It looks like…",
+  "When you touch it,…",
+  "Something… comes out.",
+  "Everybody can have some.",
+  "There's nothing for…!",
+  "Has anybody got a spoon?"
+ ],
+ "think": [
+  "What are your favourite sweet things?",
+  "What name can you give your dessert?",
+  "What does it look like? What happens when you eat it?",
+  "Who can have some, and who can't?"
+ ],
+ "cards": [
+  {
+   "label": "What's in it",
+   "hint": "Name + 3 things"
+  },
+  {
+   "label": "What it looks like",
+   "hint": "Colour, size, a surprise"
+  },
+  {
+   "label": "Who can have some",
+   "hint": "Everybody? Nobody?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I gave my dessert a name.",
+  "I used **everybody, nobody, something** or **nothing**.",
+  "I said what it looks like.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What does everybody in your family like to eat?",
+  "Is there anything that you never eat?",
+  "Would you like to live in a very big house?",
+  "What would you like to find: gold, or the best ice cream in the world?"
+ ]
+}

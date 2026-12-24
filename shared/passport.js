@@ -55,10 +55,23 @@
      sources.json keys "read-2", "grammar-2"…; progress = activity "read-2" etc. Lesson 2+ gives
      points, ✓ ticks and a writing card, but NO stamp. Add a place here once ALL its levels are built. */
   Cove.LESSON_COUNT = { london: 2, newyork: 2, novascotia: 2, seoul: 2, singapore: 2, malta: 2, gibraltar: 2, jamaica: 2 };
-  Cove.lessonsFor = (id) => Cove.LESSON_COUNT[id] || 1;
+  /* HIDDEN LESSONS (Dec 24, Dr. Sapna): Lesson 3 is built, but opens for students one city at a time.
+     Logged-in teachers already see it, with a 👀. To open a city: change its number in LESSON_COUNT to 3. */
+  Cove.LESSON_READY = { london: 3, newyork: 3, novascotia: 3, seoul: 3, singapore: 3, malta: 3, gibraltar: 3, jamaica: 3 };
+  const teacherHere = () => { try { return !!(JSON.parse(localStorage.getItem("cove-profile-cache")) || {}).teacher; } catch (e) { return false; } };
+  Cove.lessonHidden = (id, n) => n > (Cove.LESSON_COUNT[id] || 1);
+  // In the free cities, visitors see a 🔒 on the lessons for members (FREE.lessons in cove-auth.js)
+  Cove.lessonLocked = (id, n) => {
+    const link = "lessons/index.html?place=" + id;
+    return !!(n > 1 && Cove.isFreePage && Cove.isFreePage(link) && !Cove.isFreePage(link + "&lesson=" + n) && !Cove.Auth.state.user && !Cove.Auth.cachedProfile());
+  };
+  Cove.lessonMark = (id, n) => (Cove.lessonHidden(id, n) ? " 👀" : Cove.lessonLocked(id, n) ? " 🔒" : "");
+  Cove.lessonNote = (id, n) => (Cove.lessonHidden(id, n) ? `Only teachers can see Lesson ${n}. Students can't open it yet.` : Cove.lessonLocked(id, n) ? `Lesson ${n} is for members: log in to open it.` : "");
+  Cove.lessonsFor = (id) => Math.max(Cove.LESSON_COUNT[id] || 1, teacherHere() ? Cove.LESSON_READY[id] || 1 : 1);
   Cove.lessonNo = function () {
-    const n = parseInt(new URLSearchParams(global.location ? global.location.search : "").get("lesson"), 10) || 1;
-    return n >= 1 && n <= 9 ? n : 1;
+    const q = new URLSearchParams(global.location ? global.location.search : ""), id = q.get("place");
+    const n = parseInt(q.get("lesson"), 10) || 1;
+    return n >= 1 && n <= (id ? Cove.lessonsFor(id) : 9) ? n : 1;   // a hidden lesson opens Lesson 1 for students
   };
   Cove.lessonSuffix = (n) => (n > 1 ? "-" + n : "");
   Cove.lessonQuery = (n) => (n > 1 ? "&lesson=" + n : "");
@@ -68,9 +81,11 @@
     n = n || 1;
     const list = ["read", "grammar", "writing"].concat((EXTRA_ACTIVITIES[id] || []).includes("speaking") ? ["speaking"] : []);
     const count = Cove.lessonsFor(id);
+    const mark = (k) => Cove.lessonMark(id, k), note = (k) => (Cove.lessonNote(id, k) ? ` title="${Cove.lessonNote(id, k)}"` : "");
     const tabs = count > 1 ? Array.from({ length: count }, (_, i) => i + 1).map((k) => k === n
-      ? `<a class="here lesson-tab" href="#" style="background:${"#0E8FB3"}">📘 Lesson ${k}</a>`
-      : `<a class="lesson-tab" href="${Cove.ACTIVITY_PAGES[here] || "index.html"}?place=${id}&level=${level}${Cove.lessonQuery(k)}" style="border:2px solid #0E8FB3">📘 Lesson ${k}</a>`).join("") + `<span style="flex-basis:100%;height:0"></span>` : "";
+      ? `<a class="here lesson-tab" href="#" style="background:${"#0E8FB3"}"${note(k)}>📘 Lesson ${k}${mark(k)}</a>`
+      : `<a class="lesson-tab" href="${Cove.ACTIVITY_PAGES[here] || "index.html"}?place=${id}&level=${level}${Cove.lessonQuery(k)}" style="border:2px solid #0E8FB3"${note(k)}>📘 Lesson ${k}${mark(k)}</a>`).join("")
+      + (Cove.lessonHidden(id, n) ? `<span class="only-teachers" style="flex-basis:100%;font-size:14px;font-weight:700">👀 ${Cove.lessonNote(id, n)}</span>` : `<span style="flex-basis:100%;height:0"></span>`) : "";
     return tabs + list.map((k) => k === here
       ? `<a class="here" href="#">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`
       : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}${Cove.lessonQuery(n)}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("");
@@ -251,6 +266,15 @@
     "singapore-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (review)", C2: "Writing Part 2 (review)" },
     "malta-2": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 2 (letter)", C2: "Writing Part 2 (letter)" },
     "gibraltar-2": { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (email)", C1: "Writing Part 1 (essay)" },
+    // Lesson 3 (Dec 24). No label where the exam has no such task (comic scene, spoof letter, B2 story, C1 article or profile)
+    "london-3": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
+    "newyork-3": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", B2: "Writing Part 1 (essay)", C2: "Writing Part 2 (report)" },
+    "novascotia-3": { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (letter)", C1: "Writing Part 2 (review)" },
+    "seoul-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (review)", C2: "Writing Part 2 (review)" },
+    "singapore-3": { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (letter)", C1: "Writing Part 2 (report)" },
+    "malta-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", C1: "Writing Part 1 (essay)", C2: "Writing Part 1 (essay)" },
+    "gibraltar-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (article)" },
+    "jamaica-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 1 (email)", C2: "Writing Part 2 (article)" },
     "jamaica-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (article)" },
     seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     singapore: { B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },

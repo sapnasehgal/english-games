@@ -1,0 +1,100 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Essay",
+ "title": "Art or Damage?",
+ "task": "Your class has had a discussion about **pictures that appear on public or private walls without permission**. Write an **essay** discussing **two** of these points: **the rights of the owner**, **the enjoyment of the public**, **the freedom of the artist**. Explain **which point is more important** and give reasons and examples, including at least one from **a place you know**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Whose Wall Is It, Anyway?",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Few things divide a street as quickly as a picture that nobody asked for. To some people, it is a gift; to others, it is a cleaning bill. This essay will look at the rights of the owner and the enjoyment of the public, and will argue that the first must come before the second, although not always.",
+    "note": "Introduce the topic, name your **two points** and hint at your opinion."
+   },
+   {
+    "label": "First point",
+    "text": "The strongest argument against unauthorised street art is a simple one: the wall belongs to somebody. In my town, a family-run bakery was painted three times in one year. The owners were told by friends that they should be flattered. They were not. They had to pay for each clean wall themselves, and it is hard to celebrate free expression when you are the only one who is paying for it.",
+    "note": "Develop **one idea** with a specific example from real life."
+   },
+   {
+    "label": "Second point",
+    "text": "On the other hand, it would be dishonest to pretend that the public never benefits. Behind the same bakery there is a grey car park wall on which somebody painted a huge, sleepy cat. Residents grew so fond of it that they petitioned the council, requesting that it be left alone. It costs nothing, it offends nobody, and children wave at it on their way to school.",
+    "note": "Present the other point **fairly**, and link it to the first."
+   },
+   {
+    "label": "Conclusion",
+    "text": "In my view, then, the owner's rights matter more, because a pleasure that one person is forced to pay for is not really a gift. However, I would recommend that every town set aside walls where anyone may paint. The cat, after all, did not need a famous signature. It only needed somebody to say yes.",
+    "note": "Say clearly **which point is more important** and why. End with a thought, not a repetition."
+   }
+  ]
+ },
+ "useful": [
+  "Few things divide a street as quickly as…",
+  "The strongest argument against… is…",
+  "It would be dishonest to pretend that…",
+  "It is hard to… when…",
+  "They requested that it be…",
+  "I would recommend that every town…",
+  "however charming the result",
+  "In my view, then,…",
+  "matters more because…"
+ ],
+ "think": [
+  "Is there street art in a place you know? What do people say about it?",
+  "What are the owner's strongest arguments?",
+  "Who enjoys street art, and why? Can you give an example?",
+  "Which of your two points matters more? What would a fair rule look like?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The topic, your two points, a hint of your opinion",
+   "starters": [
+    "Few things…",
+    "To some people, …; to others, …",
+    "This essay will look at…"
+   ]
+  },
+  {
+   "label": "First point",
+   "hint": "One idea, developed with an example",
+   "starters": [
+    "The strongest argument…",
+    "In my town,…",
+    "It is hard to… when…"
+   ]
+  },
+  {
+   "label": "Second point",
+   "hint": "The other side, presented fairly",
+   "starters": [
+    "On the other hand, it would be dishonest to…",
+    "Residents…",
+    "They requested that…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "Which matters more, and why",
+   "starters": [
+    "In my view, then,…",
+    "However, I would recommend that…",
+    "After all,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I discussed exactly two of the three points.",
+  "I gave at least one example from a place I know.",
+  "I used the subjunctive correctly at least once (*request / recommend that it be…*).",
+  "I presented the side I disagree with fairly.",
+  "My conclusion says clearly which point is more important, and why."
+ ],
+ "improve": "Make one sentence more formal with a subjunctive (for example: *The residents wanted the council to leave it.* → *The residents requested that it be left alone.*)."
+}

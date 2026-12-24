@@ -1,328 +1,718 @@
 {
- "songs": [
-  {
-   "title": "Left on Read",
-   "topic": "Texting",
-   "grammar": "Past modals and the unreal past",
-   "lines": [
-    "You must have ___ my message hours ago,",
-    "Two little ticks are all I've got to ___.",
-    "You can't have been ___ all this time,",
-    "You've posted twenty stories. What a ___!",
-    "I'd rather you ___ me to my face",
-    "Than leave me floating out in empty ___.",
-    "It's time I ___ my phone away:",
-    "Tomorrow is a brand-new ___."
-   ],
-   "gaps": [
+  "songs": [
     {
-     "options": [
-      "seen",
-      "saw",
-      "see"
-     ],
-     "why": "must have + past participle: you must have seen it (I'm sure you did)."
+      "title": "Left on Read",
+      "topic": "Texting",
+      "grammar": "Past modals and the unreal past",
+      "lines": [
+        "You must have ___ my message hours ago,",
+        "Two little ticks are all I've got to ___.",
+        "You can't have been ___ all this time,",
+        "You've posted twenty stories. What a ___!",
+        "I'd rather you ___ me to my face",
+        "Than leave me floating out in empty ___.",
+        "It's time I ___ my phone away:",
+        "Tomorrow is a brand-new ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "seen",
+            "saw",
+            "see"
+          ],
+          "why": "must have + past participle: you must have seen it (I'm sure you did)."
+        },
+        {
+          "options": [
+            "show",
+            "showing",
+            "shown"
+          ],
+          "why": "have got to + base form: all I've got to show. It rhymes with \"ago\"."
+        },
+        {
+          "options": [
+            "sleeping",
+            "slept",
+            "sleep"
+          ],
+          "why": "can't have been + -ing: I'm sure you weren't sleeping the whole time."
+        },
+        {
+          "options": [
+            "crime",
+            "shame",
+            "joke"
+          ],
+          "why": "\"Crime\" rhymes with \"time\". (It's a joke: ignoring a text isn't really a crime!)"
+        },
+        {
+          "options": [
+            "told",
+            "tell",
+            "telling"
+          ],
+          "why": "I'd rather + someone + past simple: I'd rather you told me."
+        },
+        {
+          "options": [
+            "space",
+            "room",
+            "chat"
+          ],
+          "why": "\"Space\" rhymes with \"face\"."
+        },
+        {
+          "options": [
+            "put",
+            "puts",
+            "putting"
+          ],
+          "why": "It's time + past simple: It's time I put (past of put = put)."
+        },
+        {
+          "options": [
+            "day",
+            "night",
+            "week"
+          ],
+          "why": "\"Day\" rhymes with \"away\"."
+        }
+      ]
     },
     {
-     "options": [
-      "show",
-      "showing",
-      "shown"
-     ],
-     "why": "have got to + base form: all I've got to show. It rhymes with \"ago\"."
+      "title": "Main Character",
+      "topic": "Confidence",
+      "grammar": "Cleft sentences",
+      "lines": [
+        "What I need ___ a little more light,",
+        "All I want is to get this ___.",
+        "It's not the crowd ___ makes me shake,",
+        "It's every step I'm scared to ___.",
+        "The thing ___ I've learned is this:",
+        "Each chance you skip is a chance you ___.",
+        "So this is where I make my ___:",
+        "The main character, playing my ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "why": "What-cleft: What I need is… (singular verb)."
+        },
+        {
+          "options": [
+            "right",
+            "good",
+            "done"
+          ],
+          "why": "\"Get this right\" = do it correctly. It rhymes with \"light\"."
+        },
+        {
+          "options": [
+            "that",
+            "what",
+            "where"
+          ],
+          "why": "It-cleft: It's not X that…"
+        },
+        {
+          "options": [
+            "take",
+            "make",
+            "do"
+          ],
+          "why": "We TAKE a step (not make). \"Take\" rhymes with \"shake\"."
+        },
+        {
+          "options": [
+            "that",
+            "what",
+            "who"
+          ],
+          "why": "The thing that… (never \"the thing what\")."
+        },
+        {
+          "options": [
+            "miss",
+            "lose",
+            "skip"
+          ],
+          "why": "\"Miss\" rhymes with \"this\", and we miss a chance."
+        },
+        {
+          "options": [
+            "start",
+            "starts",
+            "starting"
+          ],
+          "why": "Here start is a noun: make my start. It rhymes with \"part\"."
+        },
+        {
+          "options": [
+            "part",
+            "role",
+            "game"
+          ],
+          "why": "Play a part = play a role in a story. \"Part\" rhymes with \"start\"."
+        }
+      ]
     },
     {
-     "options": [
-      "sleeping",
-      "slept",
-      "sleep"
-     ],
-     "why": "can't have been + -ing: I'm sure you weren't sleeping the whole time."
+      "title": "Plot Twist",
+      "topic": "Surprise",
+      "grammar": "Inversion after so, such, only, no sooner, not until",
+      "lines": [
+        "So strange ___ the ending, no one saw it come,",
+        "Such was the silence, everyone went ___.",
+        "Only then ___ I see what I had missed:",
+        "The hero was the villain! What a ___!",
+        "No sooner had the credits ___ to roll",
+        "Than everybody ___ to lose control.",
+        "Not until the lights came on ___ we breathe;",
+        "Some stories never let you ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "was",
+            "it was",
+            "were"
+          ],
+          "why": "So + adjective + be + subject: So strange was the ending."
+        },
+        {
+          "options": [
+            "numb",
+            "quiet",
+            "still"
+          ],
+          "why": "\"Numb\" rhymes with \"come\"."
+        },
+        {
+          "options": [
+            "did",
+            "had",
+            "do"
+          ],
+          "why": "Only then + did + subject: Only then did I see."
+        },
+        {
+          "options": [
+            "twist",
+            "turn",
+            "shock"
+          ],
+          "why": "A plot twist! \"Twist\" almost rhymes with \"missed\"."
+        },
+        {
+          "options": [
+            "begun",
+            "began",
+            "begin"
+          ],
+          "why": "No sooner had + past participle: had begun."
+        },
+        {
+          "options": [
+            "seemed",
+            "seems",
+            "seeming"
+          ],
+          "why": "Past simple in the 'than' part: everybody seemed."
+        },
+        {
+          "options": [
+            "did",
+            "had",
+            "do"
+          ],
+          "why": "Not until… + did + subject: did we breathe."
+        },
+        {
+          "options": [
+            "leave",
+            "go",
+            "stop"
+          ],
+          "why": "\"Leave\" almost rhymes with \"breathe\". Some stories stay with you."
+        }
+      ]
     },
     {
-     "options": [
-      "crime",
-      "shame",
-      "joke"
-     ],
-     "why": "\"Crime\" rhymes with \"time\". (It's a joke: ignoring a text isn't really a crime!)"
+      "title": "If It Weren't for You",
+      "topic": "Friendship",
+      "grammar": "Were it not for / Had it not been for / But for / as if",
+      "lines": [
+        "Were it not ___ you, I'd be on my own,",
+        "Just me and the glow of my ___.",
+        "Had it not ___ for that rainy day,",
+        "We'd never have met in that tiny ___.",
+        "You talk to me as if you'd ___ me for years,",
+        "You laugh at my jokes and you dry all my ___.",
+        "But for your help, I'd have ___ my way,",
+        "So thank you, my friend, for every ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "for",
+            "by",
+            "of"
+          ],
+          "why": "Were it not for… = If it weren't for…"
+        },
+        {
+          "options": [
+            "phone",
+            "screen",
+            "room"
+          ],
+          "why": "\"Phone\" rhymes with \"own\"."
+        },
+        {
+          "options": [
+            "been",
+            "be",
+            "being"
+          ],
+          "why": "Had it not been for… = If it hadn't been for…"
+        },
+        {
+          "options": [
+            "café",
+            "bus stop",
+            "station"
+          ],
+          "why": "\"Café\" rhymes with \"day\"."
+        },
+        {
+          "options": [
+            "known",
+            "knew",
+            "know"
+          ],
+          "why": "as if + past perfect: as if you'd known me (but you haven't)."
+        },
+        {
+          "options": [
+            "tears",
+            "eyes",
+            "face"
+          ],
+          "why": "\"Tears\" rhymes with \"years\"."
+        },
+        {
+          "options": [
+            "lost",
+            "lose",
+            "losing"
+          ],
+          "why": "But for = if it hadn't been for → I'd have lost."
+        },
+        {
+          "options": [
+            "day",
+            "night",
+            "time"
+          ],
+          "why": "\"Day\" rhymes with \"way\"."
+        }
+      ]
     },
     {
-     "options": [
-      "told",
-      "tell",
-      "telling"
-     ],
-     "why": "I'd rather + someone + past simple: I'd rather you told me."
+      "title": "Said the Moon",
+      "topic": "A conversation with the moon",
+      "grammar": "Ellipsis",
+      "lines": [
+        "\"Are you lonely up there?\" said I. \"I ___, now and then,",
+        "As all of us are, and as we'll be ___.\"",
+        "\"Do you wish you could leave?\" \"If I could, then I ___,",
+        "But who'd light the path through the dark of the ___?\"",
+        "\"Will you be here tomorrow?\" \"I always have ___,",
+        "By some of you noticed, by most of you ___.\"",
+        "So if you feel lonely, as most of us do,",
+        "Look up: there is somebody looking at you."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "am",
+            "do",
+            "was"
+          ],
+          "why": "I am (lonely): the adjective is left out."
+        },
+        {
+          "options": [
+            "again",
+            "later",
+            "soon"
+          ],
+          "why": "\"Again\" rhymes with \"then\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "why": "If I could (leave), I would (leave)."
+        },
+        {
+          "options": [
+            "wood",
+            "night",
+            "fields"
+          ],
+          "why": "\"Wood\" rhymes with \"would\"."
+        },
+        {
+          "options": [
+            "been",
+            "be",
+            "was"
+          ],
+          "why": "I always have been (here). \"Always\" goes before \"have\" here!"
+        },
+        {
+          "options": [
+            "unseen",
+            "ignored",
+            "forgotten"
+          ],
+          "why": "\"Unseen\" rhymes with \"been\"."
+        }
+      ]
     },
     {
-     "options": [
-      "space",
-      "room",
-      "chat"
-     ],
-     "why": "\"Space\" rhymes with \"face\"."
+      "title": "Nobody's Fool",
+      "topic": "Going your own way",
+      "grammar": "Set phrases with nobody, none and nothing",
+      "lines": [
+        "I'm nobody's ___, and I'm nobody's queen,",
+        "I'm the best second violin you've ever ___.",
+        "I'm none the ___ for all I've been told,",
+        "And none the worse for a night in the ___.",
+        "It's nothing if ___ crowded, the road to the top,",
+        "And nobody tells you it's fine if you ___.",
+        "So I'll play my own tune, and I'll play it off-key,",
+        "There's no one I'd sooner be, all told, than me."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "fool",
+            "idiot",
+            "clown"
+          ],
+          "why": "Nobody's fool = too clever to be tricked."
+        },
+        {
+          "options": [
+            "seen",
+            "met",
+            "known"
+          ],
+          "why": "\"Seen\" rhymes with \"queen\"."
+        },
+        {
+          "options": [
+            "wiser",
+            "wise",
+            "wisest"
+          ],
+          "why": "None the wiser = I know no more than before."
+        },
+        {
+          "options": [
+            "cold",
+            "rain",
+            "snow"
+          ],
+          "why": "\"Cold\" rhymes with \"told\"."
+        },
+        {
+          "options": [
+            "not",
+            "no",
+            "but"
+          ],
+          "why": "Nothing if not crowded = very crowded."
+        },
+        {
+          "options": [
+            "stop",
+            "rest",
+            "fall"
+          ],
+          "why": "\"Stop\" rhymes with \"top\"."
+        }
+      ]
     },
     {
-     "options": [
-      "put",
-      "puts",
-      "putting"
-     ],
-     "why": "It's time + past simple: It's time I put (past of put = put)."
+      "title": "Not That It Matters",
+      "topic": "Pretending not to care",
+      "grammar": "Not that, if anything, as it happens",
+      "lines": [
+        "Not that it ___, but when did you leave?",
+        "Not that I've counted the days on my ___.",
+        "I'm fine, as it ___, I'm better than fine,",
+        "I've hardly reread every word, every ___.",
+        "If ___, darling, I'm sleeping too well,",
+        "From midnight till one, as the neighbours can tell.",
+        "Not that I'd mind, not that anyone would,",
+        "But were you to come back, I'd say that you ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "matters",
+            "mattering",
+            "is matter"
+          ],
+          "why": "Not that it matters = it isn't important (or so I say!)."
+        },
+        {
+          "options": [
+            "sleeve",
+            "arm",
+            "wall"
+          ],
+          "why": "\"Sleeve\" rhymes with \"leave\"."
+        },
+        {
+          "options": [
+            "happens",
+            "happened to",
+            "is happening"
+          ],
+          "why": "As it happens = actually, in fact."
+        },
+        {
+          "options": [
+            "line",
+            "page",
+            "letter"
+          ],
+          "why": "\"Line\" rhymes with \"fine\"."
+        },
+        {
+          "options": [
+            "anything",
+            "something",
+            "nothing"
+          ],
+          "why": "If anything = perhaps even the opposite is true."
+        },
+        {
+          "options": [
+            "could",
+            "can",
+            "may"
+          ],
+          "why": "Were you to…, I'd say that you could. It rhymes with \"would\"."
+        }
+      ]
     },
     {
-     "options": [
-      "day",
-      "night",
-      "week"
-     ],
-     "why": "\"Day\" rhymes with \"away\"."
+      "title": "Long May It Rain",
+      "topic": "In praise of bad weather",
+      "grammar": "Set phrases with the subjunctive",
+      "lines": [
+        "Long ___ it rain on the roof of my car,",
+        "Long may the traffic not move very ___.",
+        "If we're late for the party, then so ___ it, my dear,",
+        "Suffice it to say that I'm happy right ___.",
+        "Come ___ may, come the thunder, the wind and the hail,",
+        "I'd sooner be stuck here than under full ___.",
+        "The heavens have opened, and I'll count every drop,",
+        "Far be it from me to ask it to stop."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "may",
+            "will",
+            "must"
+          ],
+          "why": "Long may it rain! = I hope that it rains for a long time."
+        },
+        {
+          "options": [
+            "far",
+            "fast",
+            "well"
+          ],
+          "why": "\"Far\" rhymes with \"car\"."
+        },
+        {
+          "options": [
+            "be",
+            "is",
+            "was"
+          ],
+          "why": "So be it = I accept that."
+        },
+        {
+          "options": [
+            "here",
+            "now",
+            "then"
+          ],
+          "why": "\"Here\" rhymes with \"dear\"."
+        },
+        {
+          "options": [
+            "what",
+            "that",
+            "how"
+          ],
+          "why": "Come what may = whatever happens."
+        },
+        {
+          "options": [
+            "sail",
+            "speed",
+            "steam"
+          ],
+          "why": "\"Sail\" rhymes with \"hail\"."
+        }
+      ]
+    },
+    {
+      "title": "The More I Know",
+      "topic": "Growing older",
+      "grammar": "The more…, the less…",
+      "lines": [
+        "The more that I learn, the ___ I appear to have known,",
+        "The ___ the crowd is, the more I'm ___.",
+        "The faster I run from the girl that I am,",
+        "The sooner I meet her, with bread and with ___.",
+        "The ___ I get, the more I suspect",
+        "That my finest mistakes were the ones I'd ___.",
+        "So the less said the better, the simpler the tune,",
+        "The sooner we dance, and it can't be too soon."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "less",
+            "least",
+            "lesser"
+          ],
+          "why": "The more…, the less…: two comparatives."
+        },
+        {
+          "options": [
+            "bigger",
+            "biggest",
+            "big"
+          ],
+          "why": "The bigger the crowd is, the more I'm alone."
+        },
+        {
+          "options": [
+            "alone",
+            "lonely",
+            "quiet"
+          ],
+          "why": "\"Alone\" rhymes with \"known\"."
+        },
+        {
+          "options": [
+            "jam",
+            "cheese",
+            "honey"
+          ],
+          "why": "\"Jam\" rhymes with \"am\"."
+        },
+        {
+          "options": [
+            "older",
+            "oldest",
+            "old"
+          ],
+          "why": "The older I get, the more I suspect…"
+        },
+        {
+          "options": [
+            "correct",
+            "repair",
+            "remove"
+          ],
+          "why": "\"Correct\" rhymes with \"suspect\"."
+        }
+      ]
+    },
+    {
+      "title": "Would That I Could",
+      "topic": "An old house",
+      "grammar": "Would that, if only, but for",
+      "lines": [
+        "Would ___ I could keep every sound of this place,",
+        "The creak of the stairs and the clock's tired ___.",
+        "If only the walls ___ repeat what they've heard,",
+        "They'd sing like my mother, who skipped every third.",
+        "But ___ one little window left open in June,",
+        "The house would be silent. It's still got a ___.",
+        "It's not as ___ I'm leaving for good, or for long,",
+        "But nobody mentioned that part to my song."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "that",
+            "if",
+            "when"
+          ],
+          "why": "Would that = if only (literary)."
+        },
+        {
+          "options": [
+            "face",
+            "hands",
+            "voice"
+          ],
+          "why": "\"Face\" rhymes with \"place\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "do"
+          ],
+          "why": "If only + would: I want it to happen."
+        },
+        {
+          "options": [
+            "for",
+            "with",
+            "to"
+          ],
+          "why": "But for = if it weren't for."
+        },
+        {
+          "options": [
+            "tune",
+            "song",
+            "voice"
+          ],
+          "why": "\"Tune\" rhymes with \"June\"."
+        },
+        {
+          "options": [
+            "if",
+            "like",
+            "when"
+          ],
+          "why": "It's not as if = it isn't true that."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Main Character",
-   "topic": "Confidence",
-   "grammar": "Cleft sentences",
-   "lines": [
-    "What I need ___ a little more light,",
-    "All I want is to get this ___.",
-    "It's not the crowd ___ makes me shake,",
-    "It's every step I'm scared to ___.",
-    "The thing ___ I've learned is this:",
-    "Each chance you skip is a chance you ___.",
-    "So this is where I make my ___:",
-    "The main character, playing my ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "is",
-      "are",
-      "be"
-     ],
-     "why": "What-cleft: What I need is… (singular verb)."
-    },
-    {
-     "options": [
-      "right",
-      "good",
-      "done"
-     ],
-     "why": "\"Get this right\" = do it correctly. It rhymes with \"light\"."
-    },
-    {
-     "options": [
-      "that",
-      "what",
-      "where"
-     ],
-     "why": "It-cleft: It's not X that…"
-    },
-    {
-     "options": [
-      "take",
-      "make",
-      "do"
-     ],
-     "why": "We TAKE a step (not make). \"Take\" rhymes with \"shake\"."
-    },
-    {
-     "options": [
-      "that",
-      "what",
-      "who"
-     ],
-     "why": "The thing that… (never \"the thing what\")."
-    },
-    {
-     "options": [
-      "miss",
-      "lose",
-      "skip"
-     ],
-     "why": "\"Miss\" rhymes with \"this\", and we miss a chance."
-    },
-    {
-     "options": [
-      "start",
-      "starts",
-      "starting"
-     ],
-     "why": "Here start is a noun: make my start. It rhymes with \"part\"."
-    },
-    {
-     "options": [
-      "part",
-      "role",
-      "game"
-     ],
-     "why": "Play a part = play a role in a story. \"Part\" rhymes with \"start\"."
-    }
-   ]
-  },
-  {
-   "title": "Plot Twist",
-   "topic": "Surprise",
-   "grammar": "Inversion after so, such, only, no sooner, not until",
-   "lines": [
-    "So strange ___ the ending, no one saw it come,",
-    "Such was the silence, everyone went ___.",
-    "Only then ___ I see what I had missed:",
-    "The hero was the villain! What a ___!",
-    "No sooner had the credits ___ to roll",
-    "Than everybody ___ to lose control.",
-    "Not until the lights came on ___ we breathe;",
-    "Some stories never let you ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "was",
-      "it was",
-      "were"
-     ],
-     "why": "So + adjective + be + subject: So strange was the ending."
-    },
-    {
-     "options": [
-      "numb",
-      "quiet",
-      "still"
-     ],
-     "why": "\"Numb\" rhymes with \"come\"."
-    },
-    {
-     "options": [
-      "did",
-      "had",
-      "do"
-     ],
-     "why": "Only then + did + subject: Only then did I see."
-    },
-    {
-     "options": [
-      "twist",
-      "turn",
-      "shock"
-     ],
-     "why": "A plot twist! \"Twist\" almost rhymes with \"missed\"."
-    },
-    {
-     "options": [
-      "begun",
-      "began",
-      "begin"
-     ],
-     "why": "No sooner had + past participle: had begun."
-    },
-    {
-     "options": [
-      "seemed",
-      "seems",
-      "seeming"
-     ],
-     "why": "Past simple in the 'than' part: everybody seemed."
-    },
-    {
-     "options": [
-      "did",
-      "had",
-      "do"
-     ],
-     "why": "Not until… + did + subject: did we breathe."
-    },
-    {
-     "options": [
-      "leave",
-      "go",
-      "stop"
-     ],
-     "why": "\"Leave\" almost rhymes with \"breathe\". Some stories stay with you."
-    }
-   ]
-  },
-  {
-   "title": "If It Weren't for You",
-   "topic": "Friendship",
-   "grammar": "Were it not for / Had it not been for / But for / as if",
-   "lines": [
-    "Were it not ___ you, I'd be on my own,",
-    "Just me and the glow of my ___.",
-    "Had it not ___ for that rainy day,",
-    "We'd never have met in that tiny ___.",
-    "You talk to me as if you'd ___ me for years,",
-    "You laugh at my jokes and you dry all my ___.",
-    "But for your help, I'd have ___ my way,",
-    "So thank you, my friend, for every ___."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "for",
-      "by",
-      "of"
-     ],
-     "why": "Were it not for… = If it weren't for…"
-    },
-    {
-     "options": [
-      "phone",
-      "screen",
-      "room"
-     ],
-     "why": "\"Phone\" rhymes with \"own\"."
-    },
-    {
-     "options": [
-      "been",
-      "be",
-      "being"
-     ],
-     "why": "Had it not been for… = If it hadn't been for…"
-    },
-    {
-     "options": [
-      "café",
-      "bus stop",
-      "station"
-     ],
-     "why": "\"Café\" rhymes with \"day\"."
-    },
-    {
-     "options": [
-      "known",
-      "knew",
-      "know"
-     ],
-     "why": "as if + past perfect: as if you'd known me (but you haven't)."
-    },
-    {
-     "options": [
-      "tears",
-      "eyes",
-      "face"
-     ],
-     "why": "\"Tears\" rhymes with \"years\"."
-    },
-    {
-     "options": [
-      "lost",
-      "lose",
-      "losing"
-     ],
-     "why": "But for = if it hadn't been for → I'd have lost."
-    },
-    {
-     "options": [
-      "day",
-      "night",
-      "time"
-     ],
-     "why": "\"Day\" rhymes with \"way\"."
-    }
-   ]
-  }
- ]
+  ]
 }

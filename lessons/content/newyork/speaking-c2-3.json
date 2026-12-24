@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "One Small Bag",
+ "task": "You are leaving tomorrow for **seventy-two days**, with **one small bag**. **What do you take, and what does your choice say about you?** Choose **three things** at most, defend at least one that looks **useless**, and finish with something that **can't be packed**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Miles",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Three Things and a Harmonica",
+  "parts": [
+   {
+    "label": "My bag",
+    "text": "Nellie Bly took a jar of cold cream and regretted it for twenty-one thousand miles. I'd like to learn from her mistake, so I've been strict. My first object is a notebook, a paper one, because a notebook has never once asked me to accept its terms and conditions. My second is a spare pair of socks. I'm told that civilization rests on philosophy and law. I've been on a school camping trip, and I can assure you that it rests on dry socks.",
+    "note": "Present your first choices **briefly**, with reasons that reveal your character."
+   },
+   {
+    "label": "The useless one",
+    "text": "My third object is a harmonica, and before you ask, no, I can't play it. That's precisely the point. It struck me, while I was packing in my head, that everything else in the bag was there to protect me from something: from rain, from boredom, from forgetting. The harmonica is the only thing that invites something in. You sit on a bench somewhere, you play four terrible notes, and either people move away or somebody sits down and shows you how it's done. In both cases, you've learned something about the place.",
+    "note": "Defend the choice that looks **useless**. This is the heart of your talk."
+   },
+   {
+    "label": "What can't be packed",
+    "text": "And then there's what you can't pack. For me, it's my grandfather's Sunday phone call. He rings at eleven, he tells me what he had for breakfast, and he hangs up without saying goodbye. It's never occurred to either of us to say anything important. I suspect that, somewhere around day forty, I'd give the socks, the notebook and quite possibly the harmonica to know what he had for breakfast. So perhaps the real purpose of a very small bag is to show you how much you were carrying already. Thank you.",
+    "note": "End with something that **has no weight**, and connect it to your first idea."
+   }
+  ]
+ },
+ "useful": [
+  "I've been strict.",
+  "That's precisely the point.",
+  "It struck me that…",
+  "It's the only thing that…",
+  "I'm told that…, but…",
+  "It has never occurred to me to…",
+  "I suspect that…",
+  "Perhaps the real purpose of … is…"
+ ],
+ "think": [
+  "Which three objects would you take? What does each one say about you?",
+  "Which of them looks useless? How will you defend it?",
+  "What would you miss that has no weight?",
+  "How can your last sentence connect everything?"
+ ],
+ "cards": [
+  {
+   "label": "My bag",
+   "hint": "2 objects + reasons"
+  },
+  {
+   "label": "The useless one",
+   "hint": "Why I'd defend it"
+  },
+  {
+   "label": "What can't be packed",
+   "hint": "The thing with no weight"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "Each choice said something about me.",
+  "I defended something that looks useless.",
+  "I used patterns like *it struck me that, it never occurred to me*.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do we travel to see places or to see ourselves?",
+  "Is it still possible to have an adventure with a phone in your pocket?",
+  "Would you rather come first and be forgotten, or second and be remembered?",
+  "What do people pack because they're afraid?"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "A Legend for a Place near Me",
+ "task": "Choose a **real place near you**: a hill, a big rock, a bridge, an old tree or even your school. **Why does it look like that? Who made it?** Invent a **legend** that explains it. Your story must begin with this sentence: **Long ago, nobody could explain…** (and then the name of your place).",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Why Our Bridge Is Bent",
+  "parts": [
+   {
+    "label": "Long ago",
+    "text": "Long ago, nobody could explain the bridge in my town. It isn't straight. It bends in the middle, like a banana. Engineers came and measured it, but my grandfather only smiled. He knew the story.",
+    "note": "Use the **first sentence** from the task. What is strange about the place?"
+   },
+   {
+    "label": "The hero",
+    "text": "Once, there was a giantess called Olga, who lived in the hills. She was lonely, because everybody ran away from her. One winter, the river was so wild that nobody could reach the bakery, which was on the other side.",
+    "note": "**Who** is in the legend? What is the **problem**?"
+   },
+   {
+    "label": "What happened",
+    "text": "So Olga lay down across the water and let people walk over her back. She stayed there for three days. On the last day, a boy who had cold feet tickled her, and she laughed so much that she bent in the middle.",
+    "note": "What did the hero **do**? Add something **funny or magic**."
+   },
+   {
+    "label": "Today",
+    "text": "Then she went home, but she left her shape behind in stone. That's why you have to walk softly on our bridge. Somebody is still ticklish.",
+    "note": "Finish **today**: *That's why…*"
+   }
+  ]
+ },
+ "useful": [
+  "Long ago, nobody could explain…",
+  "Once, there was a…, who…",
+  "The problem was that…",
+  "One day / night / winter,…",
+  "So he/she…",
+  "…, which was on the other side",
+  "That's why…",
+  "And if you go there today,…"
+ ],
+ "think": [
+  "Which place near you has a strange shape or a strange name?",
+  "Who or what could have made it: a giant, a dragon, a clever child?",
+  "What was the problem, and how was it solved?",
+  "What can people still see there today?"
+ ],
+ "plan": [
+  {
+   "label": "Long ago",
+   "hint": "The place + what's strange",
+   "starters": [
+    "Long ago, nobody could explain…",
+    "It isn't…, it's…"
+   ]
+  },
+  {
+   "label": "The hero",
+   "hint": "Who? What's the problem?",
+   "starters": [
+    "Once, there was a…, who…",
+    "One…,…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "Something funny or magic",
+   "starters": [
+    "So…",
+    "On the last day,…",
+    "…so much that…"
+   ]
+  },
+  {
+   "label": "Today",
+   "hint": "The place now",
+   "starters": [
+    "That's why…",
+    "And today,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My story begins with the sentence from the task.",
+  "My legend explains something about a real place.",
+  "I used **who, which, that** or **where** at least three times.",
+  "My verbs are in the past.",
+  "My ending brings the reader back to today."
+ ],
+ "improve": "Join two short sentences with **who, which** or **where** (for example: *There was a giantess. She lived in the hills.* → *There was a giantess **who** lived in the hills.*)."
+}

@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Story from My Town",
+ "task": "Tell a **story that people tell in your town, your village or your family**. It can be a legend, a funny story or something that really happened. Say **where it happened**, **what happened**, and **why people still tell it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Ivo",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Goat That Rang the Bell",
+  "parts": [
+   {
+    "label": "Where",
+    "text": "Every town has a story that everybody knows. In my town, it's the story of the goat that rang the church bell.",
+    "note": "Say **what** the story is about and **where** it happened."
+   },
+   {
+    "label": "What happened",
+    "text": "Many years ago, there was a farmer who had a very hungry goat. One night, it climbed up the church tower and found a rope that looked like dinner. When it started to eat, the bell rang. It was two o'clock in the morning! Everybody ran outside, and then they saw the smoke. The bakery was on fire, but nobody was hurt, and they put it out in time.",
+    "note": "Tell the story **step by step**. Use *who, that, where*."
+   },
+   {
+    "label": "Why we tell it",
+    "text": "So the goat saved the town. Now there's a little metal goat on the tower, and every summer, someone climbs up and gives it a carrot. I love living in a place where people do that. Thank you!",
+    "note": "Why is the story **still important**?"
+   }
+  ]
+ },
+ "useful": [
+  "Every town has a story that…",
+  "It happened in…",
+  "Many years ago, there was a…, who…",
+  "One night,…",
+  "Everybody ran outside, and…",
+  "In the end,…",
+  "Now there's a…, where…",
+  "I love this story because…"
+ ],
+ "think": [
+  "Which story do people in your town or family always tell?",
+  "Who is in it? Where does it happen?",
+  "What is the funniest or most surprising moment?",
+  "Why do people still tell it?"
+ ],
+ "cards": [
+  {
+   "label": "Where",
+   "hint": "The place + the hero"
+  },
+  {
+   "label": "What happened",
+   "hint": "Step by step"
+  },
+  {
+   "label": "Why we tell it",
+   "hint": "What's left today?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "My listeners could follow the story.",
+  "I used **who, which, that** or **where**.",
+  "I said why people still tell the story.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you like legends? Which is your favourite?",
+  "Why do people invent stories about old places?",
+  "Which building from today will surprise people in five thousand years?",
+  "What would you do if you were a giant for one day?"
+ ]
+}

@@ -1,174 +1,62 @@
 [
- {
-  "type": "order",
-  "says": "Given the morning I've had, I'll need two coffees. Don't judge me.",
-  "want": {
-   "coffee": 2
-  },
-  "tip": "Given = considering. 'Don't judge me' is a joke.",
-  "who": "🧑‍💼"
- },
- {
-  "type": "order",
-  "says": "Whatever you do, don't give me a pickle. I'd sooner eat my own hat. Just a pastrami sandwich.",
-  "want": {
-   "sandwich": 1
-  },
-  "tip": "I'd sooner eat my own hat = I really, really don't want it!",
-  "show": [
-   "pickle"
-  ],
-  "who": "👵"
- },
- {
-  "type": "order",
-  "says": "Bagels: one for every day of the working week, please.",
-  "want": {
-   "bagel": 5
-  },
-  "tip": "The working week = Monday to Friday: 5 days.",
-  "who": "🧒"
- },
- {
-  "type": "order",
-  "says": "Far be it from me to refuse a cookie, but my doctor would be appalled. One pretzel, then.",
-  "want": {
-   "pretzel": 1
-  },
-  "tip": "'Far be it from me to…' = I would never normally… (formal and playful).",
-  "show": [
-   "cookie"
-  ],
-  "who": "👮‍♀️"
- },
- {
-  "type": "order",
-  "says": "I'll take a score of muffins… no, that's absurd. Twenty is far too many. Make it a pair.",
-  "want": {
-   "muffin": 2
-  },
-  "tip": "A score = 20 (old-fashioned). A pair = 2.",
-  "who": "🧑‍🎨"
- },
- {
-  "type": "order",
-  "says": "Not a soda, not a juice, not a tea… I'm being difficult, aren't I? A bottle of water will do.",
-  "want": {
-   "water": 1
-  },
-  "tip": "'Will do' = will be enough.",
-  "show": [
-   "soda",
-   "juice",
-   "tea"
-  ],
-  "who": "👨‍🍳"
- },
- {
-  "type": "order",
-  "says": "A brace of hot dogs, if you please. That's two, for the uninitiated.",
-  "want": {
-   "hotdog": 2
-  },
-  "tip": "A brace = two (an old hunting word). The uninitiated = people who don't know.",
-  "who": "🕺"
- },
- {
-  "type": "order",
-  "says": "Cheesecake for the table, so that each of the three of us gets a slice, and an apple for the one who's 'being healthy'.",
-  "want": {
-   "cheesecake": 3,
-   "apple": 1
-  },
-  "tip": "Each of three = 3 slices. The quote marks show sarcasm.",
-  "who": "👩‍🎤"
- },
- {
-  "type": "reply",
-  "says": "Oh great, another ten-minute wait. Just what I needed.",
-  "options": [
-   "Sorry! I can tell you're in a rush. I'll be as quick as I can.",
-   "Great! I'm glad it's what you needed.",
-   "You're welcome!"
-  ],
-  "tip": "Sarcasm: 'Oh great… just what I needed' means the opposite.",
-  "who": "🧑‍🚒"
- },
- {
-  "type": "reply",
-  "says": "I don't suppose you'd know of any good shows on Broadway?",
-  "options": [
-   "Funny you should ask! I'm auditioning for one on Friday.",
-   "I don't suppose so. You'd recommend.",
-   "No, I don't suppose to."
-  ],
-  "tip": "'I don't suppose you'd…?' is a very polite question. 'Funny you should ask' = what a coincidence.",
-  "who": "👩‍💻"
- },
- {
-  "type": "reply",
-  "says": "Be honest: is the cheesecake worth the hype?",
-  "options": [
-   "Hand on heart, it's the best in the neighborhood.",
-   "Hand in heart, it's the most best.",
-   "Honestly, it's worth to try."
-  ],
-  "tip": "Hand on heart = honestly. 'Worth' + -ing, not 'worth to'.",
-  "who": "🧔"
- },
- {
-  "type": "reply",
-  "says": "Were I to come back tomorrow, would the special still be on?",
-  "options": [
-   "It should be, as long as we don't sell out tonight.",
-   "It would have been, if you came.",
-   "Were you come back, it is."
-  ],
-  "tip": "Were I to = If I came (formal). Sell out = sell everything.",
-  "who": "👩‍🦰"
- },
- {
-  "type": "reply",
-  "says": "You've outdone yourself with this sandwich.",
-  "options": [
-   "Thank you! That means a lot, coming from a regular.",
-   "Thanks, I outdid me.",
-   "Yes, it's out of done."
-  ],
-  "tip": "Outdo yourself = do even better than usual. A regular = a customer who comes often.",
-  "who": "🧑‍🎓"
- },
- {
-  "type": "reply",
-  "says": "I'm not one to complain, but there's a fly in my soup.",
-  "options": [
-   "Oh no! I'm so sorry. Let me bring you a fresh bowl right away.",
-   "Don't worry, he won't eat much.",
-   "Not to complain is better."
-  ],
-  "tip": "The second answer is an old joke… but not great customer service!",
-  "who": "👨‍🦳"
- },
- {
-  "type": "reply",
-  "says": "Mind if I leave my business card on your bulletin board?",
-  "options": [
-   "Not at all, go ahead! There's a pin in the corner.",
-   "Yes, go ahead!",
-   "I don't mind if you won't."
-  ],
-  "tip": "'Mind if…?' → 'Not at all' = yes, you can. 'Yes' would mean 'I DO mind'!",
-  "who": "👩‍⚕️"
- },
- {
-  "type": "reply",
-  "says": "Break a leg on Friday!",
-  "options": [
-   "Thank you! I'll need all the luck I can get.",
-   "Oh no, I hope not!",
-   "Which leg?"
-  ],
-  "tip": "Break a leg = good luck (people in theater say it before a show).",
-  "who": "🧑‍🔧"
- }
+  {"type": "order", "says": "Given the morning I've had, I'll need two coffees. Don't judge me.", "want": {"coffee": 2}, "tip": "Given = considering. 'Don't judge me' is a joke.", "who": "🧑‍💼"},
+  {"type": "order", "says": "Whatever you do, don't give me a pickle. I'd sooner eat my own hat. Just a pastrami sandwich.", "want": {"sandwich": 1}, "tip": "I'd sooner eat my own hat = I really, really don't want it!", "show": ["pickle"], "who": "👵"},
+  {"type": "order", "says": "Bagels: one for every day of the working week, please.", "want": {"bagel": 5}, "tip": "The working week = Monday to Friday: 5 days.", "who": "🧒"},
+  {"type": "order", "says": "Far be it from me to refuse a cookie, but my doctor would be appalled. One pretzel, then.", "want": {"pretzel": 1}, "tip": "'Far be it from me to…' = I would never normally… (formal and playful).", "show": ["cookie"], "who": "👮‍♀️"},
+  {"type": "order", "says": "I'll take a score of muffins… no, that's absurd. Twenty is far too many. Make it a pair.", "want": {"muffin": 2}, "tip": "A score = 20 (old-fashioned). A pair = 2.", "who": "🧑‍🎨"},
+  {"type": "order", "says": "Not a soda, not a juice, not a tea… I'm being difficult, aren't I? A bottle of water will do.", "want": {"water": 1}, "tip": "'Will do' = will be enough.", "show": ["tea", "juice", "soda"], "who": "👨‍🍳"},
+  {"type": "order", "says": "A brace of hot dogs, if you please. That's two, for the uninitiated.", "want": {"hotdog": 2}, "tip": "A brace = two (an old hunting word). The uninitiated = people who don't know.", "who": "🕺"},
+  {"type": "order", "says": "Cheesecake for the table, so that each of the three of us gets a slice, and an apple for the one who's 'being healthy'.", "want": {"cheesecake": 3, "apple": 1}, "tip": "Each of three = 3 slices. The quote marks show sarcasm.", "who": "👩‍🎤"},
+  {"type": "reply", "says": "Oh great, another ten-minute wait. Just what I needed.", "options": ["Sorry! I can tell you're in a rush. I'll be as quick as I can.", "Great! I'm glad it's what you needed.", "You're welcome!"], "tip": "Sarcasm: 'Oh great… just what I needed' means the opposite.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "I don't suppose you'd know of any good shows on Broadway?", "options": ["Funny you should ask! I'm auditioning for one on Friday.", "I don't suppose so. You'd recommend.", "No, I don't suppose to."], "tip": "'I don't suppose you'd…?' is a very polite question. 'Funny you should ask' = what a coincidence.", "who": "👩‍💻"},
+  {"type": "reply", "says": "Be honest: is the cheesecake worth the hype?", "options": ["Hand on heart, it's the best in the neighborhood.", "Hand in heart, it's the most best.", "Honestly, it's worth to try."], "tip": "Hand on heart = honestly. 'Worth' + -ing, not 'worth to'.", "who": "🧔"},
+  {"type": "reply", "says": "Were I to come back tomorrow, would the special still be on?", "options": ["It should be, as long as we don't sell out tonight.", "It would have been, if you came.", "Were you come back, it is."], "tip": "Were I to = If I came (formal). Sell out = sell everything.", "who": "👩‍🦰"},
+  {"type": "reply", "says": "You've outdone yourself with this sandwich.", "options": ["Thank you! That means a lot, coming from a regular.", "Thanks, I outdid me.", "Yes, it's out of done."], "tip": "Outdo yourself = do even better than usual. A regular = a customer who comes often.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "I'm not one to complain, but there's a fly in my soup.", "options": ["Oh no! I'm so sorry. Let me bring you a fresh bowl right away.", "Don't worry, he won't eat much.", "Not to complain is better."], "tip": "The second answer is an old joke… but not great customer service!", "who": "👨‍🦳"},
+  {"type": "reply", "says": "Mind if I leave my business card on your bulletin board?", "options": ["Not at all, go ahead! There's a pin in the corner.", "Yes, go ahead!", "I don't mind if you won't."], "tip": "'Mind if…?' → 'Not at all' = yes, you can. 'Yes' would mean 'I DO mind'!", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "Break a leg on Friday!", "options": ["Thank you! I'll need all the luck I can get.", "Oh no, I hope not!", "Which leg?"], "tip": "Break a leg = good luck (people in theater say it before a show).", "who": "🧑‍🔧"},
+  {"type": "order", "says": "Against my better judgment, a hot dog. Against everybody else's, a second one.", "want": {"hotdog": 2}, "tip": "Against my better judgment = although I know that it isn't wise.", "who": "🧑‍💼"},
+  {"type": "order", "says": "They say that the early bird catches the worm. I'd settle for a bagel and a coffee.", "want": {"bagel": 1, "coffee": 1}, "tip": "Settle for = accept something less exciting.", "who": "👵"},
+  {"type": "order", "says": "Two's company, three's a crowd, they say. Well, we're a crowd. One juice apiece, please.", "want": {"juice": 3}, "tip": "Three's a crowd, so they're three. Apiece = each.", "who": "🧒"},
+  {"type": "order", "says": "Let's say, hypothetically, that a grown man wanted five cookies for breakfast. Hypothetically, he's in a hurry.", "want": {"cookie": 5}, "tip": "Hypothetically = he's too embarrassed to say that they're for him.", "who": "👮‍♀️"},
+  {"type": "order", "says": "If memory serves, I owe each of my four colleagues a coffee. I'm paying my debts, and not a cent more.", "want": {"coffee": 4}, "tip": "If memory serves = if I remember correctly. None for himself!", "who": "🧑‍🎨"},
+  {"type": "order", "says": "A pickle is a cucumber that has made something of itself. Two, please.", "want": {"pickle": 2}, "tip": "Make something of yourself = become successful.", "who": "👨‍🍳"},
+  {"type": "order", "says": "I'd say 'surprise me', but last time, you did. A muffin, and nothing but a muffin.", "want": {"muffin": 1}, "tip": "You did = you surprised me. Nothing but = only.", "who": "🕺"},
+  {"type": "order", "says": "One soup, six spoons. Don't look at me like that: we're students.", "want": {"soup": 1}, "tip": "Six spoons, but only one soup!", "who": "👩‍🎤"},
+  {"type": "order", "says": "A sandwich, please, minus the small talk. And a water. That was small talk, wasn't it?", "want": {"sandwich": 1, "water": 1}, "tip": "Small talk = polite conversation about nothing important.", "who": "🧑‍🚒"},
+  {"type": "order", "says": "My compliments to the chef, and my condolences to my diet. All the cheesecake that you have… fine, two slices.", "want": {"cheesecake": 2}, "tip": "You offer condolences when somebody dies. Goodbye, diet!", "who": "👩‍💻"},
+  {"type": "order", "says": "Let the record show that I asked for an apple. What I want is a pretzel. Give me both, and we'll never speak of this again.", "want": {"apple": 1, "pretzel": 1}, "tip": "'Let the record show…' is what lawyers say in court.", "who": "🧔"},
+  {"type": "order", "says": "A tea, as weak as my excuses. Make that two, as my excuses usually come in pairs.", "want": {"tea": 2}, "tip": "Come in pairs = there are always two of them, like socks.", "who": "👩‍🦰"},
+  {"type": "order", "says": "Would that I could eat bread! Alas, just the salad, and a soda to drown my sorrows.", "want": {"salad": 1, "soda": 1}, "tip": "Would that I could = if only I could.", "who": "🧑‍🎓"},
+  {"type": "order", "says": "It's bananas that I'm after. Not all of them, obviously. Well, if you're offering: three.", "want": {"banana": 3}, "tip": "Be after something = want it.", "who": "👨‍🦳"},
+  {"type": "order", "says": "My kingdom for a slice of pizza! Or, the economy being what it is, five dollars.", "want": {"pizza": 1}, "tip": "A joke about Shakespeare's Richard III: 'My kingdom for a horse!'", "who": "👩‍⚕️"},
+  {"type": "order", "says": "A dozen bagels, less the two that I'd only end up feeding to the pigeons.", "want": {"bagel": 10}, "tip": "Less = minus: 12 - 2 = 10.", "who": "🧑‍🔧"},
+  {"type": "order", "says": "Nobody needs four muffins. Then again, nobody has had the day that I've had. Four muffins.", "want": {"muffin": 4}, "tip": "Then again = but on the other hand.", "who": "👴"},
+  {"type": "order", "says": "For the defendant, a coffee. For the judge, likewise. The jury can buy their own.", "want": {"coffee": 2}, "tip": "Likewise = the same.", "who": "👩‍🏫"},
+  {"type": "order", "says": "I'll spare you the joke about rolling in dough. One pretzel, lightly salted, thoroughly deserved.", "want": {"pretzel": 1}, "tip": "Dough = the soft mix that becomes bread, and also slang for money.", "who": "🧑‍🚀"},
+  {"type": "order", "says": "The jury's still out on the soup, but it smells promising. Go on: one, and a pickle for moral support.", "want": {"soup": 1, "pickle": 1}, "tip": "The jury's still out = nobody has decided yet.", "who": "👩‍🌾"},
+  {"type": "order", "says": "Something light. No, lighter. Lighter still. Do you sell air? Fine: a water.", "want": {"water": 1}, "tip": "Lighter still = even lighter.", "who": "🧑‍✈️"},
+  {"type": "order", "says": "Sandwiches for the committee, three in all, one of whom, mark my words, will swear that he never ordered.", "want": {"sandwich": 3}, "tip": "Three in all = three people in total. Mark my words = you'll see that I'm right.", "who": "👨‍🎨"},
+  {"type": "reply", "says": "I could use something stronger than tea.", "options": ["Our coffee's been known to wake the dead.", "You could use it, but don't break it.", "You could used coffee, then."], "tip": "I could use… = I need…", "who": "👩‍🦰"},
+  {"type": "reply", "says": "Word on the street is that you're leaving us for Broadway.", "options": ["Don't believe a word of it. Not yet, anyway!", "Which word is it? I can't read it from here.", "The street isn't leaving, as far as I know."], "tip": "Word on the street = people are saying.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "You're a lifesaver!", "options": ["All in a day's work.", "Sorry, I can't swim.", "All day I work, yes."], "tip": "All in a day's work = it's a normal part of my job.", "who": "👨‍🦳"},
+  {"type": "reply", "says": "So, what's good here?", "options": ["What isn't? But if you twist my arm, the brisket.", "What isn't it? But if you twist my arm, the brisket.", "Nothing isn't. Please don't touch my arm."], "tip": "What isn't (good)? = everything is. If you twist my arm = if you insist.", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "My last waitress was better.", "options": ["And yet here you are! What can I get you?", "And yet here are you! What can I get you?", "She was more better, wasn't she?"], "tip": "'And yet here you are' is a friendly way to answer a rude remark.", "who": "🧑‍🔧"},
+  {"type": "reply", "says": "Long time no see!", "options": ["Where have you been hiding?", "I can see perfectly well, thanks.", "No, it isn't a long time to see."], "tip": "Long time no see = we haven't met for ages.", "who": "👴"},
+  {"type": "reply", "says": "No offense, but is this what you call a large?", "options": ["None taken! The extra-large comes with a lifeguard.", "No offense, too! The extra-large is larger.", "You didn't offense me! It's a large."], "tip": "No offense. → None taken.", "who": "👩‍🏫"},
+  {"type": "reply", "says": "Long story short, I'm moving to Ohio.", "options": ["We'll miss you! Who'll finish the pickles now?", "Then could you please make the story longer?", "Ohio isn't very short, is it? It's quite big."], "tip": "Long story short = to tell you only the important part.", "who": "🧑‍🚀"},
+  {"type": "reply", "says": "I'd be lying if I said that I liked the coffee.", "options": ["Fair enough. Most people come for the company.", "Then why don't you lie down for a while?", "Why did you lie about it? I know you liked it!"], "tip": "Fair enough = I accept that, it's reasonable.", "who": "👩‍🌾"},
+  {"type": "reply", "says": "Talk about a small world! You know my cousin?", "options": ["Know her? We shared a dressing room!", "Know her! We was sharing a dressing room!", "No, the world is really quite large."], "tip": "Know her? = Do I know her? (Yes, very well!)", "who": "🧑‍✈️"},
+  {"type": "reply", "says": "Were it up to me, you'd be running this place.", "options": ["If only! The first thing to go would be this hat.", "Only if! The first thing to go would be this hat.", "I run every morning before work, thanks."], "tip": "If only! = I wish that were true. 'Only if' is a condition.", "who": "👨‍🎨"},
+  {"type": "reply", "says": "You wouldn't happen to have a charger lying around?", "options": ["Somebody always leaves one behind. Let me look.", "It isn't lying. It's telling the truth.", "I wouldn't, would you? Let me look."], "tip": "You wouldn't happen to have…? = a very polite 'Do you have…?'", "who": "🧑‍💼"},
+  {"type": "reply", "says": "Nobody makes a bagel like you do.", "options": ["Flattery will get you everywhere. Extra cream cheese?", "Nobody doesn't make it like me. Cream cheese?", "Everybody make them exactly like I do, I'm afraid."], "tip": "'Flattery will get you everywhere' = I love compliments, go on!", "who": "👵"},
+  {"type": "reply", "says": "I hate to be that guy, but my order's wrong.", "options": ["Somebody has to be! Let me fix it.", "Which guy do you hate? I'll talk to him.", "You're right: that guy is wrong."], "tip": "'That guy' = the annoying person who complains.", "who": "🧒"},
+  {"type": "reply", "says": "I'll have you know that I've been coming here since 1979.", "options": ["Then you've earned your own chair by now! The usual?", "I'll have you, too, thank you very much. The usual?", "Then you're coming here for 1979 years! The usual?"], "tip": "I'll have you know = a proud or annoyed 'let me tell you'.", "who": "👮‍♀️"},
+  {"type": "reply", "says": "As if I'd tip for this!", "options": ["No pressure, but the tip jar has feelings.", "Thanks! That's very generous of you.", "As if you'd tip for that, too!"], "tip": "As if! = I certainly won't.", "who": "🧑‍🎨"},
+  {"type": "reply", "says": "I wasn't born yesterday, you know.", "options": ["I never doubted it. But the offer's real, I promise.", "Then happy birthday for the day before yesterday!", "When was you born, then, if you don't mind me asking?"], "tip": "I wasn't born yesterday = you can't trick me easily.", "who": "👨‍🍳"},
+  {"type": "reply", "says": "Don't let me keep you.", "options": ["Not at all! It's a quiet night.", "I won't let you to keep me.", "Keep me where, exactly?"], "tip": "Don't let me keep you = I don't want to take up your time.", "who": "🕺"},
+  {"type": "reply", "says": "What's not to like about this place?", "options": ["The washing-up, if you're the one who does it!", "I don't like it, too, but it's where I work.", "It's not to like. It's a place to eat."], "tip": "What's not to like? = everything is great.", "who": "👩‍🎤"},
+  {"type": "reply", "says": "If that's decaf, I'm the Queen of Sheba.", "options": ["Then I owe you an apology, Your Majesty. And a decaf.", "It's decaf, so you're the Queen. Congratulations!", "How was the journey from Sheba?"], "tip": "If that's X, I'm the Queen of Sheba = that certainly isn't X.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "You, telling me not to eat too much? That's rich!", "options": ["Fair point. I'll take that one on the chin.", "Thank you. I come from a rich family.", "It's the butter that makes it so rich."], "tip": "That's rich = you do it yourself! Take it on the chin = accept criticism bravely.", "who": "👩‍💻"},
+  {"type": "reply", "says": "Bottom line: can you feed fifty people by noon?", "options": ["By noon? Not a chance. By one, we're in business.", "Until noon? Not a chance. By one, we're a business.", "The bottom line is under the table."], "tip": "By noon = not later than noon. Bottom line = the most important question.", "who": "🧔"}
 ]

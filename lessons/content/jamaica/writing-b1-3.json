@@ -1,0 +1,98 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "What Should I Wear?",
+ "task": "You get an email from your friend Renée: \"Guess what! Our street is having a **costume parade** next month! **Would you like to come? What will you be? And what about me: I have no idea what to wear!** We also need help with the music or the food. **Could you do anything?**\" Write an **email** to Renée. **Say yes**, **describe your costume**, **suggest a costume for her**, and **offer some help**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "I'm Going to Be a Fridge",
+  "parts": [
+   {
+    "label": "Say yes",
+    "text": "Hi Renée,\nThank you for your email! A parade in your street? Of course I'd love to come. You don't need to ask me twice!",
+    "note": "Say hello and **answer her first question**."
+   },
+   {
+    "label": "My costume",
+    "text": "I already know what I want to be: a fridge. I've got a big white box from my aunt's new washing machine. When I open the door, there'll be a light and a real sandwich inside. My brother says that I'll look ridiculous, but I think I'll look like art.",
+    "note": "Describe **what it looks like** and how you'll make it."
+   },
+   {
+    "label": "Your costume",
+    "text": "For you, I've got two ideas. With your long green coat, you could be a palm tree. You'd only need some paper leaves. Or you could be a lamp, because you always look as if you've just had a bright idea!",
+    "note": "Make **one or two suggestions** for Renée."
+   },
+   {
+    "label": "My help",
+    "text": "I can't play an instrument, so it's better for everybody if I help with the food. Shall I bring my banana bread? It doesn't look very good, but it tastes amazing.\nWrite back soon!\nLove,\nMalik",
+    "note": "**Offer** to do something. Say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Renée,",
+  "Of course I'd love to come!",
+  "I'm going to be a…",
+  "I'll look like…",
+  "When I…, there'll be…",
+  "For you, I've got two ideas.",
+  "You could be a…",
+  "It looks as if…",
+  "Shall I bring…?",
+  "Write back soon!"
+ ],
+ "think": [
+  "What would you like to be? What have you got at home for the costume?",
+  "What will it look like? What is the funniest detail?",
+  "What could Renée be? Why would it be good for her?",
+  "Can you help with the music or the food?"
+ ],
+ "plan": [
+  {
+   "label": "Say yes",
+   "hint": "Hello + your answer",
+   "starters": [
+    "Hi Renée,",
+    "Of course…"
+   ]
+  },
+  {
+   "label": "My costume",
+   "hint": "What? How?",
+   "starters": [
+    "I'm going to be…",
+    "I'll look like…"
+   ]
+  },
+  {
+   "label": "Your costume",
+   "hint": "One or two ideas",
+   "starters": [
+    "You could be…",
+    "You'd only need…"
+   ]
+  },
+  {
+   "label": "My help",
+   "hint": "An offer + goodbye",
+   "starters": [
+    "Shall I…?",
+    "It tastes…",
+    "Write back soon!"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said yes to the invitation.",
+  "I described my costume so well that Renée can see it.",
+  "I suggested something for her.",
+  "I used **look, look like** and **look as if**.",
+  "I offered to help, and I said goodbye."
+ ],
+ "improve": "Check every *look like*. Is there a **noun** after it? If there's an **adjective**, take out *like*."
+}

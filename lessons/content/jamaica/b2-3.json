@@ -1,0 +1,150 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 3,
+ "title": "Two Women on a Pirate Ship",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Sergeant Lane, a police officer who talks to witnesses",
+  "script": "If ten people see the same thing, you'll get eleven stories. Last month, somebody stole a cake from a wedding. Not a slice: the whole cake, three floors of it. I had five witnesses. The first one had seen a tall man carry it out of the kitchen. The second one had seen a short woman pushing it down the street in a pram. The third hadn't seen anything, but she'd heard somebody laughing. My favourite was an old gentleman who said, \"I noticed a dog looking extremely pleased with itself.\" I wrote everything down. People don't lie, you know, or not very often. They see half a second of something, and their head makes up the rest. In the end, we watched the film from the camera at the door. We saw the tall man carry the cake out, all right. Then we saw him fall over the dog. We saw the short woman stop, pick up the top floor of the cake, and put it in the pram, next to her baby. And we heard somebody laughing, very loudly. It was the bride. So every one of them was right. They'd just each seen a different slice.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the officer think about witnesses?",
+    "options": [
+     "Most of them are honest, but they fill in the gaps.",
+     "Most of them invent stories to be important.",
+     "Most of them remember more than they say."
+    ],
+    "explain": "\"They see half a second of something, and their head makes up the rest.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened to the cake?",
+    "options": [
+     "It fell when the man tripped over a dog.",
+     "It was too big for the woman's pram.",
+     "It was eaten by the guests outside."
+    ],
+    "explain": "\"Then we saw him fall over the dog.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The bride paid for a second cake.",
+    "answer": "ng",
+    "explain": "The officer only says that the bride was laughing."
+   },
+   {
+    "type": "mcq",
+    "q": "What does he mean by \"a different slice\"?",
+    "options": [
+     "Each witness had seen only one part of the story.",
+     "Each witness had eaten a piece of the cake.",
+     "Each witness had changed the story a little."
+    ],
+    "explain": "All of them were right, but each of them knew only a part."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "What the Witnesses Saw",
+  "paragraphs": [
+   "On 28 November 1720, two prisoners stood in front of a court in Spanish Town, Jamaica. They were accused of being pirates. There was nothing unusual about that: their captain and eight of his men had been sentenced to death there only twelve days earlier. But this time, everybody was talking about the trial, because the prisoners were women. Their names were Anne Bonny and Mary Read.",
+   "The first witness was called Dorothy Thomas. She had been out at sea in a canoe when the pirates attacked her. She told the judges that the two women had been wearing men's jackets and long trousers, with handkerchiefs tied around their heads. Each of them had been holding a machete and a pistol. She'd heard them shouting at the men, too, and what they were shouting was that the men should kill her. Fortunately, nobody had listened.",
+   "Two Frenchmen, who had been on board the pirates' ship, had watched the women working. They'd seen them hand gunpowder to the men. When the crew attacked another ship, the witnesses said, the two wore men's clothes, and at other times, they wore women's clothes. In other words, nobody on that ship was in any doubt about who they were.",
+   "That isn't the story that most people know. In the famous version, the two women lived in disguise, and on the day when they were caught, they stayed on deck and fought almost alone while the men hid below. \"Come up and fight like men!\" Mary Read is supposed to have shouted. It's a wonderful scene. Unfortunately, it comes from a book that was published in London four years later, and even its author admitted that some readers might think the story \"no better than a novel or romance\".",
+   "The court didn't need a novel. Both women were found guilty, and the punishment for piracy was death. Only then did they tell the judges that they were pregnant, and the sentence was put off. The following spring, Mary Read died of a fever in prison.",
+   "And Anne Bonny? Here, the documents fall silent. Nobody wrote down when she was set free, or why, or where she went. People have been filling the gap ever since: she went home to her rich father, she changed her name, she lived to be eighty. Perhaps one of these stories is true. But if anybody saw her leave the island, they kept it to themselves."
+  ],
+  "glossary": [
+   {
+    "word": "court",
+    "meaning": "a place where judges decide if somebody has broken the law",
+    "es": "tribunal",
+    "ca": "tribunal"
+   },
+   {
+    "word": "crew",
+    "meaning": "the people who work on a ship",
+    "es": "tripulación",
+    "ca": "tripulació"
+   },
+   {
+    "word": "handkerchiefs",
+    "meaning": "square pieces of cloth",
+    "es": "pañuelos",
+    "ca": "mocadors"
+   },
+   {
+    "word": "gunpowder",
+    "meaning": "a powder that explodes, used in old guns",
+    "es": "pólvora",
+    "ca": "pólvora"
+   },
+   {
+    "word": "in disguise",
+    "meaning": "dressed so that nobody can recognise you",
+    "es": "disfrazadas",
+    "ca": "disfressades"
+   },
+   {
+    "word": "sentence",
+    "meaning": "a punishment that a court gives",
+    "es": "condena, sentencia",
+    "ca": "condemna, sentència"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was everybody talking about this trial?",
+    "options": [
+     "because of who the prisoners were",
+     "because it was the first trial of pirates",
+     "because it had lasted for twelve days"
+    ],
+    "explain": "\"Everybody was talking about the trial, because the prisoners were women.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Dorothy Thomas had seen the two women with weapons.",
+    "answer": "true",
+    "explain": "\"Each of them had been holding a machete and a pistol.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the two Frenchmen's words show?",
+    "options": [
+     "The women weren't hiding who they were.",
+     "The women did less work than the men.",
+     "The women had wanted to leave the ship."
+    ],
+    "explain": "\"Nobody on that ship was in any doubt about who they were.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The famous fight on deck was described by a witness at the trial.",
+    "answer": "false",
+    "explain": "\"It comes from a book that was published in London four years later.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Anne Bonny's father had been a pirate, too.",
+    "answer": "ng",
+    "explain": "The text says only that he was rich."
+   },
+   {
+    "type": "mcq",
+    "q": "What do we know for certain about Anne Bonny after the trial?",
+    "options": [
+     "almost nothing",
+     "that she died of a fever",
+     "that she went back to her family"
+    ],
+    "explain": "\"Nobody wrote down when she was set free, or why, or where she went.\""
+   }
+  ]
+ }
+}

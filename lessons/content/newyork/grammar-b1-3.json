@@ -1,0 +1,146 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Nobody Wanted to Go Home",
+ "topic": "everyone, someone, anyone, no one (and -thing, -where)",
+ "explain": [
+  "Put **every- / some- / any- / no-** together with **-one** or **-body** (people), **-thing** (things) or **-where** (places). *Someone* and *somebody* mean the same.",
+  "**some-** in positive sentences, **any-** in negatives and most questions: *I saw **someone**. I didn't see **anyone**. Is **anybody** home?*",
+  "**no- = not + any-**. In standard English, use only **one** negative: *I know **no one** here.* = *I **don't** know **anyone** here.* (not *I don't know no one*)",
+  "The verb is **singular**: *Everyone **is** here. Nobody **likes** it.* But afterwards we usually say **they / their**: *Everyone brought **their** friends.*",
+  "**any-** in a positive sentence = it doesn't matter who, what or where: *Anyone can dance!* Add **else** for another person, thing or place: *Ask someone **else**.*"
+ ],
+ "examples": [
+  {
+   "en": "**Everybody was** dancing.",
+   "note": "everybody + singular verb"
+  },
+  {
+   "en": "I **didn't** tell **anyone**. = I told **no one**.",
+   "note": "only one negative in each sentence"
+  },
+  {
+   "en": "Did you go **anywhere** nice?",
+   "note": "a question about places"
+  },
+  {
+   "en": "There's **nothing else** in the box.",
+   "note": "else = more, other"
+  }
+ ],
+ "es": "En inglés solo hay **una** negación: *No vi a nadie* = *I **didn't** see **anyone*** o *I saw **no one***. *Todo el mundo es…* = *Everybody **is**…* (singular). *Cualquiera puede* = *Anyone can*.",
+ "ca": "En anglès només hi ha **una** negació: *No vaig veure ningú* = *I **didn't** see **anyone*** o *I saw **no one***. *Tothom és…* = *Everybody **is**…* (singular). *Qualsevol pot* = *Anyone can*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I don't know ___ at this party.",
+   "options": [
+    "anyone",
+    "no one",
+    "someone"
+   ],
+   "explain": "After a negative verb (*don't*), use **any-**."
+  },
+  {
+   "type": "mcq",
+   "q": "Everybody ___ dancing when we arrived.",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ],
+   "explain": "**Everybody** takes a singular verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Shh! There's ___ at the door.",
+   "options": [
+    "someone",
+    "anyone",
+    "everyone"
+   ],
+   "explain": "A positive sentence about one person that we don't know: **someone**."
+  },
+  {
+   "type": "gap",
+   "q": "It was so dark that ___ could see the stairs, and we all fell. (= not one person)",
+   "answer": "no one",
+   "accept": [
+    "nobody",
+    "no-one"
+   ],
+   "explain": "**No one** / **nobody** + positive verb."
+  },
+  {
+   "type": "gap",
+   "q": "This seat is taken. Please sit somewhere ___.",
+   "answer": "else",
+   "explain": "**somewhere else** = in another place."
+  },
+  {
+   "type": "gap",
+   "q": "Did you do ___ fun last weekend?",
+   "answer": "anything",
+   "accept": [
+    "something"
+   ],
+   "explain": "In a question about things: **anything**."
+  },
+  {
+   "type": "fix",
+   "q": "I didn't tell nobody.",
+   "answer": "I didn't tell anybody.",
+   "accept": [
+    "I didn't tell anyone.",
+    "I told nobody.",
+    "I told no one.",
+    "I did not tell anybody."
+   ],
+   "explain": "Only one negative: *didn't* + **anybody**, or *told* + **nobody**."
+  },
+  {
+   "type": "fix",
+   "q": "Everybody like this song.",
+   "answer": "Everybody likes this song.",
+   "accept": [
+    "Everyone likes this song."
+   ],
+   "explain": "**Everybody** + singular verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "wanted",
+    "to",
+    "go",
+    "home",
+    "after",
+    "the",
+    "party"
+   ],
+   "answer": "Nobody wanted to go home after the party",
+   "accept": [
+    "Nobody wanted to go home after the party."
+   ],
+   "explain": "**Nobody** already makes the sentence negative."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Does",
+    "anyone",
+    "else",
+    "want",
+    "to",
+    "dance"
+   ],
+   "answer": "Does anyone else want to dance",
+   "accept": [
+    "Does anyone else want to dance?"
+   ],
+   "explain": "**anyone else** = another person, in a question."
+  }
+ ]
+}

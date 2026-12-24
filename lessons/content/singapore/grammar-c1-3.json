@@ -1,0 +1,139 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 3,
+ "title": "By a Quarter, Give or Take",
+ "topic": "Describing numbers, changes and approximations",
+ "explain": [
+  "**Not exact:** *about, around, **roughly**, some* + number. **A little more exact:** ***just under** a third, **just over** half, **well over** a thousand, **nearly** 300.*",
+  "**Change:** *grow / rise / fall **by** 20%* (the difference), but *rise **from** 100 **to** 120* (start and end). With a noun: *a rise **of** 20% **in** prices*.",
+  "**Multiplying:** *double, triple, a **threefold** increase, **three times as many** visitors **as** in 2010, **half as much** sand **as** before, **twice the size of** London*.",
+  "**How fast?** *rise **sharply / steadily / slightly***, but *a **sharp / steady / slight** rise*: adverb with the verb, adjective with the noun.",
+  "**the number of** + plural noun takes a **singular** verb: *The number of cafés **has** risen.* But **a number of** (= several) takes a **plural** verb: *A number of cafés **have** closed.* Use **amount** for uncountable nouns: *the amount of sand*."
+ ],
+ "examples": [
+  {
+   "en": "Visitor numbers **rose by a third**, **from** 300 **to** 400.",
+   "note": "by = the difference; from… to = start and end"
+  },
+  {
+   "en": "**Just under half** of my class walks to school.",
+   "note": "a little less than 50%"
+  },
+  {
+   "en": "We used **half as much** water **as** last time.",
+   "note": "half / twice / three times + as much… as"
+  },
+  {
+   "en": "There has been **a steady increase in** the number of cyclists.",
+   "note": "noun: an increase in something"
+  }
+ ],
+ "es": "Ojo con las preposiciones: *subió un 20 %* = *it rose **by** 20%*; *subió al 20 %* = *it rose **to** 20%*; *un aumento de los precios* = *a rise **in** prices*. *Tres veces más grande que* = *three times **as big as***. Y en inglés, el punto marca los decimales (*744.3*) y la coma, los miles (*1,525*).",
+ "ca": "Compte amb les preposicions: *va pujar un 20 %* = *it rose **by** 20%*; *va pujar al 20 %* = *it rose **to** 20%*; *un augment dels preus* = *a rise **in** prices*. *Tres vegades més gran que* = *three times **as big as***. I en anglès, el punt marca els decimals (*744.3*) i la coma, els milers (*1,525*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The ticket used to cost 2 euros, and now it's 3. The price has risen ___ half.",
+   "options": [
+    "by",
+    "to",
+    "of"
+   ],
+   "explain": "**by** = the difference."
+  },
+  {
+   "type": "mcq",
+   "q": "There has been a sharp increase ___ the number of tourists.",
+   "options": [
+    "in",
+    "of",
+    "on"
+   ],
+   "explain": "an **increase in** something."
+  },
+  {
+   "type": "mcq",
+   "q": "The new park is three times ___ the old one.",
+   "options": [
+    "as big as",
+    "so big as",
+    "as big than"
+   ],
+   "explain": "**three times as** + adjective + **as**."
+  },
+  {
+   "type": "gap",
+   "q": "Only 49 of the 100 people said yes, so just ___ half of them agreed. (under / over)",
+   "answer": "under",
+   "explain": "49 is a little less than half: **just under**."
+  },
+  {
+   "type": "gap",
+   "q": "From 50 members to 150: that's a ___ increase! (three + -fold)",
+   "answer": "threefold",
+   "accept": [
+    "three-fold"
+   ],
+   "explain": "**threefold** = three times as many."
+  },
+  {
+   "type": "gap",
+   "q": "The water level fell ___ three metres to one.",
+   "answer": "from",
+   "explain": "**from** (start) **to** (end)."
+  },
+  {
+   "type": "fix",
+   "q": "Prices have risen of 10% since January.",
+   "answer": "Prices have risen by 10% since January.",
+   "accept": [
+    "Prices have risen 10% since January."
+   ],
+   "explain": "verb + **by**; noun + **of** (*a rise of 10%*)."
+  },
+  {
+   "type": "fix",
+   "q": "The number of accidents have fallen.",
+   "answer": "The number of accidents has fallen.",
+   "explain": "**the number of** + singular verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "queue",
+    "was",
+    "twice",
+    "as",
+    "long",
+    "as",
+    "yesterday"
+   ],
+   "answer": "The queue was twice as long as yesterday",
+   "accept": [
+    "The queue was twice as long as yesterday."
+   ],
+   "explain": "**twice as** + adjective + **as**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "There",
+    "were",
+    "just",
+    "under",
+    "forty",
+    "people",
+    "on",
+    "the",
+    "bus"
+   ],
+   "answer": "There were just under forty people on the bus",
+   "accept": [
+    "There were just under forty people on the bus."
+   ],
+   "explain": "**just under** forty = 38 or 39."
+  }
+ ]
+}

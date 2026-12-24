@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "What Would I Miss Most?",
+ "task": "Imagine that you're moving to **another country for good**. Say **what you'd pack**, **what you'd miss that doesn't fit in a suitcase**, and **what makes a place home**. (If you've really moved, talk about that, if you'd like to.) Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Noor",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Eleven Jumpers and a Candle",
+  "parts": [
+   {
+    "label": "What I'd pack",
+    "text": "If I had to leave tomorrow, with one suitcase, I know exactly what would happen. I'd pack eleven jumpers, three dictionaries and a candle, and it wouldn't be until I got there that I'd realise I'd brought nothing that mattered. When my aunt moved to Canada, the only thing that she never regretted packing was a wooden spoon.",
+    "note": "What would you **really** put in the suitcase?"
+   },
+   {
+    "label": "What I'd miss",
+    "text": "What I'd miss most wouldn't fit in a suitcase anyway. I'd miss the man at the corner shop, who's been giving me the wrong change, and the same smile, since I was six. I'd miss being able to make a joke without preparing it. And I'd miss the noise. In our building, somebody's always practising the violin, and somebody's always complaining about it. It was only when I spent a week in the mountains that I understood that I can't sleep without them.",
+    "note": "Choose **small, exact things**, not *my family and my friends* (everybody says that)."
+   },
+   {
+    "label": "What makes a home",
+    "text": "So what makes a place home? I used to think that it was the people who know you. Now I think it's the people who'd notice if you weren't there. That takes years, and you can't order it in advance. But it also means that all of us can do something, because we can be the person who notices. So if anybody new moves into our building, I'm going to knock on their door with a cake. And I'll warn them about the violin. Thank you.",
+    "note": "Give **your own definition**, and say what follows from it."
+   }
+  ]
+ },
+ "useful": [
+  "If I had to leave tomorrow,…",
+  "It wouldn't be until… that I'd realise…",
+  "What I'd miss most is…",
+  "…who's been …ing since…",
+  "It was only when… that I understood…",
+  "I used to think that…",
+  "Now I think it's…",
+  "you can't order it in advance"
+ ],
+ "think": [
+  "What would you pack? What would you regret packing?",
+  "Which sounds, smells, jokes or people would you miss?",
+  "When did you last feel far from home? What helped?",
+  "What could you do for somebody who has just arrived?"
+ ],
+ "cards": [
+  {
+   "label": "What I'd pack",
+   "hint": "One suitcase"
+  },
+  {
+   "label": "What I'd miss",
+   "hint": "Small, exact things"
+  },
+  {
+   "label": "What makes a home",
+   "hint": "My definition + what I can do"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I named small, exact things that I'd miss.",
+  "I used **it was only when** or **it wasn't until… that**.",
+  "I gave my own definition of home.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why did one ship become a symbol, and not the two before it?",
+  "What would make a newcomer feel welcome in your class or town?",
+  "Is a monument a good way to remember people? What else would you do?",
+  "Has anybody in your family ever started again somewhere?"
+ ]
+}

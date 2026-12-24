@@ -1,0 +1,145 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 3,
+ "title": "What Will the Baby Choose?",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Yuna, whose baby brother is one today",
+  "script": "Hi, everyone! I'm Yuna. I'm in Seoul, and today is a very special day. My baby brother, Minjun, is one! There are twenty people in our living room, and everybody is looking at him. Do you see the little table? There's a book, some thread, some money, a microphone, and a soccer ball. In a minute, Minjun is going to choose one thing. Then we'll know his future! Well, maybe. My grandpa says, \"He would like to be a teacher.\" My dad says, \"No, he wants to be a singer. He sings all night!\" Quiet, please! He's moving. He's looking at the microphone. Go, Minjun! Oh no. He doesn't want the microphone. He wants the cake!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is today special?",
+    "options": [
+     "It's her brother's first birthday.",
+     "It's her grandpa's birthday.",
+     "It's her first day at school."
+    ],
+    "explain": "\"My baby brother, Minjun, is one!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is on the little table?",
+    "options": [
+     "a book",
+     "a guitar",
+     "a hat"
+    ],
+    "explain": "\"There's a book, some thread, some money, a microphone, and a soccer ball.\""
+   },
+   {
+    "type": "tf",
+    "q": "Yuna's dad thinks that Minjun wants to be a singer.",
+    "answer": "true",
+    "explain": "\"No, he wants to be a singer. He sings all night!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Minjun want in the end?",
+    "options": [
+     "the cake",
+     "the microphone",
+     "the money"
+    ],
+    "explain": "\"He wants the cake!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Baby Chooses",
+  "paragraphs": [
+   "In Korea, the first birthday is a very important party. The baby wears beautiful traditional clothes, and family and friends come to eat together. A long time ago, life was hard, and many babies were very sick in their first year. So when a baby was one year old, everybody was really happy.",
+   "The best part of the party has a special name: *doljabi*. The family puts different things on a table, and the baby chooses one. Each thing has a meaning. A book means that the baby will be a good student. Thread means a long life. Rice or money means that the baby will be rich. Today, many families add modern things, like a microphone for a singer or a soccer ball for a soccer player.",
+   "Does it work? Not always! When you're one, you don't know what you would like to be. And later, children change their plans all the time. On Monday they want to be doctors, and on Tuesday they want to be dinosaurs. But everybody takes photos, and everybody laughs. And the baby? Usually, the baby just wants to eat the microphone."
+  ],
+  "glossary": [
+   {
+    "word": "traditional",
+    "meaning": "following the old customs of a country",
+    "es": "tradicional",
+    "ca": "tradicional"
+   },
+   {
+    "word": "sick",
+    "meaning": "ill, not well",
+    "es": "enfermos",
+    "ca": "malalts"
+   },
+   {
+    "word": "meaning",
+    "meaning": "what something tells us",
+    "es": "significado",
+    "ca": "significat"
+   },
+   {
+    "word": "thread",
+    "meaning": "the thin string that you use to sew clothes",
+    "es": "hilo",
+    "ca": "fil"
+   },
+   {
+    "word": "rich",
+    "meaning": "having a lot of money",
+    "es": "rico",
+    "ca": "ric"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the baby wear at the party?",
+    "options": [
+     "traditional clothes",
+     "a soccer shirt",
+     "a doctor's coat"
+    ],
+    "explain": "\"The baby wears beautiful traditional clothes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the baby do?",
+    "options": [
+     "choose one thing from a table",
+     "sing a song for the family",
+     "open all the presents"
+    ],
+    "explain": "\"The family puts different things on a table, and the baby chooses one.\""
+   },
+   {
+    "type": "tf",
+    "q": "Thread means that the baby will be rich.",
+    "answer": "false",
+    "explain": "\"Thread means a long life.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does a book mean?",
+    "options": [
+     "The baby will be a good student.",
+     "The baby will write books.",
+     "The baby will have a long life."
+    ],
+    "explain": "\"A book means that the baby will be a good student.\""
+   },
+   {
+    "type": "tf",
+    "q": "Some families put a microphone on the table.",
+    "answer": "true",
+    "explain": "\"Today, many families add modern things, like a microphone for a singer.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about children?",
+    "options": [
+     "Their plans often change.",
+     "They all want to be doctors.",
+     "They know their future."
+    ],
+    "explain": "\"Children change their plans all the time.\""
+   }
+  ]
+ }
+}

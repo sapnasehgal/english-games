@@ -1,122 +1,612 @@
 {
- "title": "The Vanishing Drone",
- "intro": "Maya, a young filmmaker, flew her drone around the lighthouse to film the perfect sunrise for a film festival. Overnight, the drone and its memory card vanished from the lighthouse store room, two days before the deadline. Inspector Otto has three suspects and one very upset director.",
- "suspects": [
-  {
-   "id": "jade",
-   "name": "Jade",
-   "role": "a rival vlogger",
-   "icon": "📱"
-  },
-  {
-   "id": "ollie",
-   "name": "Ollie",
-   "role": "the café owner",
-   "icon": "☕"
-  },
-  {
-   "id": "priya",
-   "name": "Priya",
-   "role": "Maya's assistant, a film student",
-   "icon": "🎬"
-  }
- ],
- "clues": [
-  {
-   "spot": "shelf",
-   "label": "The empty drone case",
-   "sentence": "It wasn't until 10 p.m. ___ anyone noticed the case was empty.",
-   "options": [
-    "that",
-    "when",
-    "which"
-   ],
-   "found": "It wasn't until 10 p.m. that anyone noticed the case was empty."
-  },
-  {
-   "spot": "desk",
-   "label": "Maya's laptop",
-   "sentence": "Someone ___ have been copying the footage; the file was opened at 11:42 p.m.",
-   "options": [
-    "must",
-    "can't",
-    "needn't"
-   ],
-   "found": "Someone must have been copying the footage; the file was opened at 11:42 p.m. from a film school account."
-  },
-  {
-   "spot": "window",
-   "label": "Footprints by the back window",
-   "sentence": "So deep ___ the footprints that whoever made them must have been carrying something heavy.",
-   "options": [
-    "were",
-    "they were",
-    "did"
-   ],
-   "found": "So deep were the footprints that whoever made them must have been carrying something heavy."
-  },
-  {
-   "spot": "stairs",
-   "label": "A lanyard on the stairs",
-   "sentence": "Were it not for this lanyard, we ___ no idea who had been up here.",
-   "options": [
-    "would have",
-    "will have",
-    "had"
-   ],
-   "found": "Were it not for this lanyard, we would have no idea who had been up here: it's a film school pass."
-  },
-  {
-   "spot": "door",
-   "label": "The sign-in sheet",
-   "sentence": "The rules require that every visitor ___ in and out.",
-   "options": [
-    "sign",
-    "signs",
-    "will sign"
-   ],
-   "found": "The rules require that every visitor sign in and out, but 'P.S.' signed in at 9 p.m. and never signed out."
-  }
- ],
- "interviews": [
-  {
-   "suspect": "jade",
-   "statements": [
-    "Had I wanted to ruin her film, I'd have done it in public, believe me.",
-    "What I did was film the sunset and go straight home.",
-    "I'd rather she doesn't accuse me without any evidence."
-   ],
-   "wrong": 2,
-   "fix": "I'd rather she didn't accuse me without any evidence."
-  },
-  {
-   "suspect": "ollie",
-   "statements": [
-    "Not once did I go up to the lighthouse last night.",
-    "If I would have seen anyone, I'd have told you.",
-    "It's high time somebody put cameras up here."
-   ],
-   "wrong": 1,
-   "fix": "If I had seen anyone, I'd have told you."
-  },
-  {
-   "suspect": "priya",
-   "statements": [
-    "Little did I know the drone would go missing.",
-    "I was supposed to be packing the equipment at nine.",
-    "Hardly I had left when the battery alarm went off."
-   ],
-   "wrong": 2,
-   "fix": "Hardly had I left when the battery alarm went off."
-  }
- ],
- "timeline": [
-  "Priya signed in at the lighthouse at 9 p.m. to pack up the equipment.",
-  "Her film school lanyard fell off as she hurried down the stairs.",
-  "She carried the heavy drone case out of the back window, leaving deep footprints.",
-  "At 11:42 p.m. she opened the footage to edit it under her own name."
- ],
- "culprit": "priya",
- "solution": "Priya said she had already left, but 'P.S.' (Priya Sharma) signed in at 9 p.m. and never signed out. Her film school lanyard was on the stairs, the deep footprints came from the heavy drone case, and the footage was opened from a film school account at 11:42 p.m. She wanted to enter the film under her own name. Had she asked Maya, she might have got a credit as co-director!",
- "hint": "Whose name has no time out on the sign-in sheet, and who studies at a film school?"
+  "title": "The Vanishing Drone",
+  "intro": "Maya, a young filmmaker, flew her drone around the lighthouse to film the perfect sunrise for a film festival. Overnight, the drone and its memory card vanished from the lighthouse store room, two days before the deadline. Inspector Otto has three suspects and one very upset director.",
+  "suspects": [
+    {
+      "id": "jade",
+      "name": "Jade",
+      "role": "a rival vlogger",
+      "icon": "📱"
+    },
+    {
+      "id": "ollie",
+      "name": "Ollie",
+      "role": "the café owner",
+      "icon": "☕"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "role": "Maya's assistant, a film student",
+      "icon": "🎬"
+    }
+  ],
+  "clues": [
+    {
+      "spot": "shelf",
+      "label": "The empty drone case",
+      "sentence": "It wasn't until 10 p.m. ___ anyone noticed the case was empty.",
+      "options": [
+        "that",
+        "when",
+        "which"
+      ],
+      "found": "It wasn't until 10 p.m. that anyone noticed the case was empty."
+    },
+    {
+      "spot": "desk",
+      "label": "Maya's laptop",
+      "sentence": "Someone ___ have been copying the footage; the file was opened at 11:42 p.m.",
+      "options": [
+        "must",
+        "can't",
+        "needn't"
+      ],
+      "found": "Someone must have been copying the footage; the file was opened at 11:42 p.m. from a film school account."
+    },
+    {
+      "spot": "window",
+      "label": "Footprints by the back window",
+      "sentence": "So deep ___ the footprints that whoever made them must have been carrying something heavy.",
+      "options": [
+        "were",
+        "they were",
+        "did"
+      ],
+      "found": "So deep were the footprints that whoever made them must have been carrying something heavy."
+    },
+    {
+      "spot": "stairs",
+      "label": "A lanyard on the stairs",
+      "sentence": "Were it not for this lanyard, we ___ no idea who had been up here.",
+      "options": [
+        "would have",
+        "will have",
+        "had"
+      ],
+      "found": "Were it not for this lanyard, we would have no idea who had been up here: it's a film school pass."
+    },
+    {
+      "spot": "door",
+      "label": "The sign-in sheet",
+      "sentence": "The rules require that every visitor ___ in and out.",
+      "options": [
+        "sign",
+        "signs",
+        "will sign"
+      ],
+      "found": "The rules require that every visitor sign in and out, but 'P.S.' signed in at 9 p.m. and never signed out."
+    }
+  ],
+  "interviews": [
+    {
+      "suspect": "jade",
+      "statements": [
+        "Had I wanted to ruin her film, I'd have done it in public, believe me.",
+        "What I did was film the sunset and go straight home.",
+        "I'd rather she doesn't accuse me without any evidence."
+      ],
+      "wrong": 2,
+      "fix": "I'd rather she didn't accuse me without any evidence."
+    },
+    {
+      "suspect": "ollie",
+      "statements": [
+        "Not once did I go up to the lighthouse last night.",
+        "If I would have seen anyone, I'd have told you.",
+        "It's high time somebody put cameras up here."
+      ],
+      "wrong": 1,
+      "fix": "If I had seen anyone, I'd have told you."
+    },
+    {
+      "suspect": "priya",
+      "statements": [
+        "Little did I know the drone would go missing.",
+        "I was supposed to be packing the equipment at nine.",
+        "Hardly I had left when the battery alarm went off."
+      ],
+      "wrong": 2,
+      "fix": "Hardly had I left when the battery alarm went off."
+    }
+  ],
+  "timeline": [
+    "Priya signed in at the lighthouse at 9 p.m. to pack up the equipment.",
+    "Her film school lanyard fell off as she hurried down the stairs.",
+    "She carried the heavy drone case out of the back window, leaving deep footprints.",
+    "At 11:42 p.m. she opened the footage to edit it under her own name."
+  ],
+  "culprit": "priya",
+  "solution": "Priya said she had already left, but 'P.S.' (Priya Sharma) signed in at 9 p.m. and never signed out. Her film school lanyard was on the stairs, the deep footprints came from the heavy drone case, and the footage was opened from a film school account at 11:42 p.m. She wanted to enter the film under her own name. Had she asked Maya, she might have got a credit as co-director!",
+  "hint": "Whose name has no time out on the sign-in sheet, and who studies at a film school?",
+  "more": [
+    {
+      "title": "The Parrot Who Knew Too Much",
+      "intro": "Admiral, a parrot of great age and few manners, had lived in the lighthouse for longer than anybody could remember. On Sunday, he vanished, a week after he'd begun to repeat, at the top of his voice, something that somebody would evidently rather he hadn't heard.",
+      "suspects": [
+        {
+          "id": "beatrix",
+          "name": "Beatrix",
+          "role": "chair of the village council",
+          "icon": "📋"
+        },
+        {
+          "id": "dougal",
+          "name": "Dougal",
+          "role": "the landlord who runs the pub quiz",
+          "icon": "🍺"
+        },
+        {
+          "id": "quill",
+          "name": "Professor Quill",
+          "role": "an expert on animal speech",
+          "icon": "🦜"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "Maggie had written down the parrot's latest phrase, lest it ___ forgotten.",
+          "options": [
+            "be",
+            "is",
+            "was"
+          ],
+          "found": "Maggie had written down the parrot's latest phrase, lest it be forgotten: \"Question seven is Bolivia!\""
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "Little ___ that the professor had been recording the bird all week. (know)",
+          "options": [
+            "did the culprit know",
+            "the culprit knew",
+            "the culprit did know"
+          ],
+          "found": "Little did the culprit know that the professor had been recording the bird all week. On the tape, somebody whispers: \"Quiet, you!\""
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "The cage had been opened so gently that one might ___ taken it for an act of kindness.",
+          "options": [
+            "have",
+            "had",
+            "be"
+          ],
+          "found": "The cage had been opened so gently that one might have taken it for an act of kindness. It still hangs by the window, spotlessly clean."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "Strewn across the stairs ___ peanuts of the salty sort that people eat with beer.",
+          "options": [
+            "were",
+            "there was",
+            "it was"
+          ],
+          "found": "Strewn across the stairs were peanuts of the salty sort that people eat with beer."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Beatrix's alibi is, ___ it mildly, watertight. (put)",
+          "options": [
+            "to put",
+            "to putting",
+            "put"
+          ],
+          "found": "Beatrix's alibi is, to put it mildly, watertight: she was opening a new door on live television at the time."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "beatrix",
+          "statements": [
+            "I was on television, as the entire nation can confirm.",
+            "The bird once called me a battleaxe, and I rather took to him.",
+            "Was he to be found, I'd be the first to celebrate."
+          ],
+          "wrong": 2,
+          "fix": "Were he to be found, I'd be the first to celebrate."
+        },
+        {
+          "suspect": "dougal",
+          "statements": [
+            "My own team wins rather often, I'll grant you.",
+            "Never in my life I have been so insulted.",
+            "As for the peanuts, everybody eats peanuts."
+          ],
+          "wrong": 1,
+          "fix": "Never in my life have I been so insulted."
+        },
+        {
+          "suspect": "quill",
+          "statements": [
+            "He was worth a whole chapter, if not two.",
+            "I'd sooner lose my notes than that bird.",
+            "On no account I would have let him out in this weather."
+          ],
+          "wrong": 2,
+          "fix": "On no account would I have let him out in this weather."
+        }
+      ],
+      "timeline": [
+        "Dougal practised the quiz answers with his own team in the lighthouse.",
+        "The parrot learned them by heart.",
+        "He began to shout them at everybody who walked past.",
+        "Dougal lured him out of the cage with peanuts."
+      ],
+      "culprit": "dougal",
+      "solution": "Dougal had been feeding the answers to his own team, and the parrot had been feeding them to everybody else. Admiral was found behind the bar, unharmed, considerably fatter, and reciting next month's questions. The quiz has a new host, and the parrot, if asked nicely, keeps the score.",
+      "hint": "What was the parrot giving away? And who stood to lose by it?"
+    },
+    {
+      "title": "The Missing Last Page",
+      "intro": "Cordelia Vane, the crime writer, spent all winter in the lighthouse, finishing her fortieth novel. On the eve of publication, the last page was found to be missing, and with it, the name of the thief. Her publisher is beside himself. So are two million readers.",
+      "suspects": [
+        {
+          "id": "cordelia",
+          "name": "Cordelia Vane",
+          "role": "the writer herself",
+          "icon": "🖋️"
+        },
+        {
+          "id": "rupert",
+          "name": "Rupert",
+          "role": "her publisher",
+          "icon": "💼"
+        },
+        {
+          "id": "agnes",
+          "name": "Agnes",
+          "role": "the woman who typed the novel",
+          "icon": "⌨️"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The typewriter, on closer inspection, ___ no trace of a last page. (bear)",
+          "options": [
+            "bears",
+            "is bearing",
+            "bear"
+          ],
+          "found": "The typewriter, on closer inspection, bears no trace of a last page. Its ribbon stops in the middle of chapter thirty."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "Of the notebooks on the shelf, not one ___ the thief. (name)",
+          "options": [
+            "names",
+            "name",
+            "is named"
+          ],
+          "found": "Of the notebooks on the shelf, not one names the thief. The last one contains nothing but question marks."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "So thick ___ that week that nobody could have come or gone.",
+          "options": [
+            "was the fog",
+            "the fog was",
+            "it was the fog"
+          ],
+          "found": "So thick was the fog that week that nobody could have come or gone. The window is still white."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "The wastepaper basket on the stairs is full of last pages, each more desperate ___ the one before.",
+          "options": [
+            "than",
+            "as",
+            "from"
+          ],
+          "found": "The wastepaper basket on the stairs is full of last pages, each more desperate than the one before. \"It was the butler!\" \"It was the cat!\""
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The sign on the door says \"Genius at work\". The word \"Genius\" ___ been crossed out.",
+          "options": [
+            "has since",
+            "since has being",
+            "is since"
+          ],
+          "found": "The sign on the door says \"Genius at work\". The word \"Genius\" has since been crossed out."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "cordelia",
+          "statements": [
+            "The page was there, and now it isn't. What more is there to say?",
+            "Be that as it might be, the show must go on.",
+            "I'd sooner not discuss the ending, if it's all the same to you."
+          ],
+          "wrong": 1,
+          "fix": "Be that as it may, the show must go on."
+        },
+        {
+          "suspect": "rupert",
+          "statements": [
+            "Two million copies are waiting, and so I am.",
+            "Had I known, I'd have asked for the last page first.",
+            "She assured me that it was as good as finished."
+          ],
+          "wrong": 0,
+          "fix": "Two million copies are waiting, and so am I."
+        },
+        {
+          "suspect": "agnes",
+          "statements": [
+            "I typed every page that I was given, and not a page more.",
+            "Between you and I, she'd stopped sleeping.",
+            "What I was never given, I could hardly have lost."
+          ],
+          "wrong": 1,
+          "fix": "Between you and me, she'd stopped sleeping."
+        }
+      ],
+      "timeline": [
+        "Cordelia wrote herself into a corner in chapter thirty.",
+        "She told her publisher that the book was as good as finished.",
+        "She tried, and failed, to write the last page.",
+        "She announced that it had been stolen."
+      ],
+      "culprit": "cordelia",
+      "solution": "There had never been a last page. Cordelia had planted so many clues that she no longer knew who the thief was. Agnes did: she'd typed every word, and she'd worked it out by chapter six. The book came out in the spring, with two names on the cover.",
+      "hint": "Can something be stolen if it has never existed?"
+    },
+    {
+      "title": "The Cheese That Won",
+      "intro": "At the county cheese show, the judges were unanimous: first prize went to a humble cheddar of exquisite subtlety. It then emerged that the cheese had come from a supermarket and cost $2.99. The question isn't merely who had entered it under a false name, but why.",
+      "suspects": [
+        {
+          "id": "mortimer",
+          "name": "Mortimer",
+          "role": "a cheesemaker, like his father before him",
+          "icon": "🧀"
+        },
+        {
+          "id": "fleur",
+          "name": "Fleur",
+          "role": "the chief judge",
+          "icon": "🏅"
+        },
+        {
+          "id": "nigel",
+          "name": "Nigel",
+          "role": "a food critic whom nobody had invited",
+          "icon": "🧐"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "The receipt, the name on ___ has been carefully torn off, is for one cheddar.",
+          "options": [
+            "which",
+            "whom",
+            "that"
+          ],
+          "found": "The receipt, the name on which has been carefully torn off, is for one cheddar, $2.99."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "On the shelf is an article written, remarkably, the day ___ the winner was announced.",
+          "options": [
+            "before",
+            "until",
+            "by"
+          ],
+          "found": "On the shelf is an article written, remarkably, the day before the winner was announced: \"Experts Fooled by Supermarket Cheese\"."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "An eyeglass lies on the stairs, its owner ___ left in something of a hurry. (have)",
+          "options": [
+            "having",
+            "had",
+            "has"
+          ],
+          "found": "An eyeglass lies on the stairs, its owner having left in something of a hurry."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The rules on the door demand that every judge ___ blindfolded. (be)",
+          "options": [
+            "be",
+            "is",
+            "will be"
+          ],
+          "found": "The rules on the door demand that every judge be blindfolded, so Fleur can't have known what she was tasting."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Mortimer was in full view of the window all morning, brushing his cows and ___ to them. (sing)",
+          "options": [
+            "singing",
+            "sang",
+            "sing"
+          ],
+          "found": "Mortimer was in full view of the window all morning, brushing his cows and singing to them."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "mortimer",
+          "statements": [
+            "My grandfather would be appalled, and so would his cows.",
+            "That I should lose to a sandwich cheese beggars belief.",
+            "If I would have known, I'd have stayed at home."
+          ],
+          "wrong": 2,
+          "fix": "If I'd known, I'd have stayed at home."
+        },
+        {
+          "suspect": "fleur",
+          "statements": [
+            "It was a very good cheese, whatever it cost.",
+            "I stand by my decision, however embarrassing is it.",
+            "None of us suspected a thing."
+          ],
+          "wrong": 1,
+          "fix": "I stand by my decision, however embarrassing it is."
+        },
+        {
+          "suspect": "nigel",
+          "statements": [
+            "I wasn't invited, not that I'd have gone.",
+            "I only started to write once the winner had been announced.",
+            "The public has a right to know, isn't it?"
+          ],
+          "wrong": 2,
+          "fix": "The public has a right to know, doesn't it?"
+        }
+      ],
+      "timeline": [
+        "Nigel found out that he hadn't been invited to the show.",
+        "He bought a cheese at the supermarket and wrote his article.",
+        "He put the cheese on the table under a false name.",
+        "The judges gave it first prize."
+      ],
+      "culprit": "nigel",
+      "solution": "An article about something that hadn't happened yet: that was Nigel's one mistake. He'd set out to prove that experts can't tell good cheese from bad. All he proved, according to Fleur, is that good cheese can cost $2.99. He has been invited next year, as a waiter.",
+      "hint": "When was the article written, and when was the winner announced?"
+    },
+    {
+      "title": "The Considerate Burglar",
+      "intro": "Nothing has ever been taken. On the contrary: for a month, somebody has been breaking into the lighthouse at night and leaving it tidier than before. The dishes are washed, the socks are paired, and the spices are in alphabetical order. Maggie finds it unbearable.",
+      "suspects": [
+        {
+          "id": "hector",
+          "name": "Hector",
+          "role": "the neighbour with the telescope",
+          "icon": "🔭"
+        },
+        {
+          "id": "prudence",
+          "name": "Prudence",
+          "role": "Maggie's mother",
+          "icon": "👜"
+        },
+        {
+          "id": "casper",
+          "name": "Casper",
+          "role": "a retired burglar",
+          "icon": "🔦"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "On the shelf, the socks have been folded into little boats, ___ only one person on earth folds them.",
+          "options": [
+            "as",
+            "so",
+            "such"
+          ],
+          "found": "On the shelf, the socks have been folded into little boats, as only one person on earth folds them."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "On Maggie's shopping list, \"crisps\" has been crossed out. In ___ place stands \"broccoli\", underlined twice.",
+          "options": [
+            "its",
+            "it's",
+            "their"
+          ],
+          "found": "On Maggie's shopping list, \"crisps\" has been crossed out. In its place stands \"broccoli\", underlined twice."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Hector's telescope, it turns out, has been ___ on Saturn all along. (train)",
+          "options": [
+            "trained",
+            "training",
+            "train"
+          ],
+          "found": "Hector's telescope, it turns out, has been trained on Saturn all along, and not on Maggie's window."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There isn't a speck of dust on the stairs, nor ___ any sign of a crowbar.",
+          "options": [
+            "is there",
+            "there is",
+            "it is"
+          ],
+          "found": "There isn't a speck of dust on the stairs, nor is there any sign of a crowbar."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The lock hasn't been picked. Whoever opens this door at night does ___ with a key.",
+          "options": [
+            "so",
+            "it so",
+            "such"
+          ],
+          "found": "The lock hasn't been picked. Whoever opens this door at night does so with a key, and wipes their feet."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "hector",
+          "statements": [
+            "I look at Saturn, not at saucepans.",
+            "Far be it from me to judge, but the place did need a clean.",
+            "I did see a light one night, but I thought nothing about."
+          ],
+          "wrong": 2,
+          "fix": "I did see a light one night, but I thought nothing of it."
+        },
+        {
+          "suspect": "prudence",
+          "statements": [
+            "I haven't set foot in that kitchen since Easter.",
+            "Not that anybody asked, but she's never learned how to fold a sock.",
+            "If only she would to call more often!"
+          ],
+          "wrong": 2,
+          "fix": "If only she would call more often!"
+        },
+        {
+          "suspect": "casper",
+          "statements": [
+            "In my day, one took things. One didn't dust them.",
+            "I gave it up years ago, as most of my colleagues.",
+            "I've half a mind to offer them a job."
+          ],
+          "wrong": 1,
+          "fix": "I gave it up years ago, as did most of my colleagues."
+        }
+      ],
+      "timeline": [
+        "Maggie stopped calling her mother on Sundays.",
+        "Prudence remembered that she still had a key.",
+        "She began to tidy the lighthouse at night.",
+        "Maggie reported the tidiest break-in in history."
+      ],
+      "culprit": "prudence",
+      "solution": "Casper took things, Hector looks at stars, and only one person on earth folds socks into little boats. Prudence hadn't wanted to interfere. She'd merely wanted to be asked to tea. She now comes every Sunday, by daylight, and the crisps are back on the shopping list.",
+      "hint": "Who has a key, strong views on broccoli, and a reason to visit?"
+    }
+  ]
 }

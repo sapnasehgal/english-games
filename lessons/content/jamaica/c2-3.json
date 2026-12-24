@@ -1,0 +1,151 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 3,
+ "title": "One One Coco Full Basket",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Philomena, who collects proverbs",
+  "script": "It was my brother's idea. \"You've collected four thousand proverbs,\" he said. \"Why don't you try living by them for a month?\" Nothing ventured, nothing gained, I thought. And that was the first one. It went wrong on day two. I'd got up at five, because the early bird catches the worm, and I'd caught nothing but a cold. Then a friend rang and asked whether she should break up with her boyfriend, who'd moved to Norway. I looked it up. Absence makes the heart grow fonder, so no. Out of sight, out of mind, so yes. \"You're not helping,\" she said. By the second week, I'd noticed something. There's a proverb for absolutely everything, and right next to it, there's another one that says the opposite. Many hands make light work, but too many cooks spoil the broth. You'd think that would make them useless. I don't think so any more. A proverb isn't a law. It's a key, and what you've got is a whole bunch of them, and the trick is knowing which one fits the door in front of you. Also, nobody can argue with a proverb. That's the real secret. If I tell my brother that he's wrong, he'll argue all night. If I say, \"Well, the proof of the pudding is in the eating,\" he just nods. He has no idea what it means. Nor have I, come to think of it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What problem did Philomena run into?",
+    "options": [
+     "Proverbs often contradict one another.",
+     "Proverbs are easily forgotten.",
+     "Proverbs are offensive to modern ears."
+    ],
+    "explain": "Next to every proverb, \"there's another one that says the opposite\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does she mean by comparing proverbs to keys?",
+    "options": [
+     "You have to judge which one suits the situation.",
+     "Only experts can really make use of them.",
+     "Without them, some doors remain closed for ever."
+    ],
+    "explain": "\"The trick is knowing which one fits the door in front of you.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Philomena's friend ended the relationship.",
+    "answer": "ng",
+    "explain": "All we hear is \"You're not helping\". We don't find out what the friend decided."
+   },
+   {
+    "type": "mcq",
+    "q": "Why are proverbs so effective in an argument, according to her?",
+    "options": [
+     "People accept them without question.",
+     "People find them amusing.",
+     "People have usually forgotten what they mean."
+    ],
+    "explain": "\"If I tell my brother that he's wrong, he'll argue all night.\" A proverb, on the other hand, makes him nod."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "One One Coco Full Basket",
+  "paragraphs": [
+   "There are two ways of telling somebody to be patient. You can explain that large results are usually the sum of small efforts, made regularly over a long period of time. Or you can do what people do in Jamaica, and say: \"One one coco full basket.\" The coco in question isn't a coconut but a root vegetable, and nobody has ever filled a basket with them in one go. You put in one, and then another. That's all there is to it: five words, and not a spare one among them.",
+   "Proverbs travel light. Whatever the listener can supply, they leave at home: articles, subjects, verbs, sometimes even logic. *No pain, no gain. Once bitten, twice shy. First come, first served.* Strictly speaking, none of these is a sentence. Who was bitten? By what? Nobody asks, because the gap is the whole point. The listener has to fill it, and people rarely argue with a thought that they've just finished for themselves.",
+   "Jamaica is an excellent place to study the art, because its proverbs are still in daily use. Most of them live in Patois, the language that grew up on the island when people from West Africa were forced to work for English speakers, and they are full of animals, about which nobody is sentimental. *Chicken merry, hawk deh near*: the chicken is having a lovely time, and the hawk is close by. Enjoy yourself, by all means, but look up now and then. Or take *Ebry dawg hab him day, an ebry puss him 4 o'clock*. English promises every dog his day, too. Only Jamaica thought of the cat, and gave it an appointment.",
+   "Others sound like somebody muttering at a market stall. *Wanti wanti cyaan getti, an' getti getti noh wanti.* Those who want it can't get it, and those who've got it don't want it: the translation needs twice as many words, and it loses the tune. And then there's my own favourite, which begins like something you've heard before. *New broom sweep clean, but owl broom noe dem cahna.* English speakers have been quoting the first half for centuries, usually when a new manager arrives. The second half sounds like an answer, delivered from the back of the room by somebody who has worked there for thirty years: but the old broom knows the corners.",
+   "Is any of this true? Not necessarily. Put two proverbs in a room, and they'll contradict each other before the tea is cold. *No pain, no gain* has ruined a great many knees. But truth may be the wrong thing to ask of them. A proverb isn't an argument. It's a nudge, with somebody's grandmother standing behind it. *Rocka 'tone a ribba bottom no feel sun hot*, she says: a stone at the bottom of the river doesn't feel the heat of the sun. She doesn't add, \"So before you judge your cousin, who has three jobs, consider how comfortable your own life is.\" She doesn't have to. She has already gone back to her cooking, and you're left lying there on the riverbed, beautifully cool and thoroughly ashamed of yourself.",
+   "No lecture could do that, and no lecture would be repeated for two hundred years. Everything unnecessary has been worn away, like the edges of a coin. What's left fits in anybody's pocket.",
+   "And how, you may wonder, does anybody learn a language well enough to follow all this: the missing verbs, the jokes, the cats with appointments? Nobody does it in one go. But you know the answer already. One one coco…"
+  ],
+  "glossary": [
+   {
+    "word": "spare",
+    "meaning": "extra, not needed",
+    "es": "que sobre",
+    "ca": "que sobri"
+   },
+   {
+    "word": "supply",
+    "meaning": "provide, add",
+    "es": "aportar",
+    "ca": "aportar"
+   },
+   {
+    "word": "sentimental",
+    "meaning": "too full of soft feelings",
+    "es": "sentimental",
+    "ca": "sentimental"
+   },
+   {
+    "word": "muttering",
+    "meaning": "speaking quietly, often because you're annoyed",
+    "es": "refunfuñando, murmurando",
+    "ca": "remugant, murmurant"
+   },
+   {
+    "word": "nudge",
+    "meaning": "a gentle push",
+    "es": "empujoncito",
+    "ca": "empenteta"
+   },
+   {
+    "word": "worn away",
+    "meaning": "slowly removed by use",
+    "es": "desgastado",
+    "ca": "desgastat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"Proverbs travel light\"?",
+    "options": [
+     "They leave out whatever the listener can work out.",
+     "They are easy to translate into other languages.",
+     "They deal with subjects that aren't serious."
+    ],
+    "explain": "\"Whatever the listener can supply, they leave at home.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why, according to the writer, do people seldom argue with a proverb?",
+    "options": [
+     "because they have completed the idea themselves",
+     "because they respect whoever is quoting it",
+     "because it is over before they can answer"
+    ],
+    "explain": "\"People rarely argue with a thought that they've just finished for themselves.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The first half of the proverb about the broom is well known in English.",
+    "answer": "true",
+    "explain": "\"English speakers have been quoting the first half for centuries.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The writer believes that proverbs are a reliable source of advice.",
+    "answer": "false",
+    "explain": "\"Is any of this true? Not necessarily.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Jamaican children learn these proverbs at school.",
+    "answer": "ng",
+    "explain": "The text says only that the proverbs are still in daily use."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the text stop in the middle of a proverb?",
+    "options": [
+     "to make the reader fill the gap",
+     "to show that the proverb is very old",
+     "to admit that nobody knows the ending"
+    ],
+    "explain": "The listener \"has to fill it\": the text ends the way that proverbs work."
+   }
+  ]
+ }
+}

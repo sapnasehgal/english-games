@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Day Somebody Stood Up",
+ "task": "Tell the class about **a moment when somebody did the right thing, even though it was difficult**. It can be a friend, a stranger, or a person from history or a film. (No names if it's about people you know.) Say **what the situation was**, **what the person did**, and **why you still remember it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Jonah",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Smallest Person on the Bus",
+  "parts": [
+   {
+    "label": "The situation",
+    "text": "Everybody knows this scene. You're on a crowded bus, somebody is being horrible to somebody else, and suddenly everyone finds their phone very, very interesting. That was me, two winters ago. Some boys were laughing at an old man because he was talking to himself.",
+    "note": "Describe the **situation** so that everyone can see it."
+   },
+   {
+    "label": "What she did",
+    "text": "Then a girl of about twelve got up. She was the smallest person on that bus. She didn't shout at anyone. She just sat down next to the old man and said, \"I talk to myself too. What are we talking about today?\" And he told her. He was practising a speech for his granddaughter's wedding. By the next stop, half the bus was listening, and nobody was laughing at him anymore.",
+    "note": "Tell us **exactly what the person did and said**."
+   },
+   {
+    "label": "Why I remember it",
+    "text": "I think about it a lot. None of us was cruel, but no one did anything. We were all waiting for someone else. So now I have a rule. When I hear myself thinking that somebody should do something, I remember that I'm somebody. Thank you.",
+    "note": "Explain **what you learned**. A short last line is strong."
+   }
+  ]
+ },
+ "useful": [
+  "Everybody knows this scene.",
+  "Somebody was…, and nobody…",
+  "No one did anything.",
+  "Then someone…",
+  "She didn't … anyone. She just…",
+  "We were all waiting for someone else.",
+  "I think about it a lot, because…",
+  "So now I have a rule."
+ ],
+ "think": [
+  "Which moment can you talk about? Was it real, or from a film or history?",
+  "What was everyone else doing?",
+  "What exactly did the person say or do? Why was it difficult?",
+  "What did you learn from it?"
+ ],
+ "cards": [
+  {
+   "label": "The situation",
+   "hint": "Where? What was wrong?"
+  },
+  {
+   "label": "What she did",
+   "hint": "Exact words and actions"
+  },
+  {
+   "label": "Why I remember it",
+   "hint": "What I learned"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described the situation clearly.",
+  "I said exactly what the person did.",
+  "I used *everyone, no one, someone, anyone* with the correct verb.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why is it hard to be the first person who does something?",
+  "Do you know an unwritten rule in your school or town? Who decided it?",
+  "Whose face should be on your country's money?",
+  "Is it ever right to break a rule?"
+ ]
+}

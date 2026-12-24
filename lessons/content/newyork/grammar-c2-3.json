@@ -1,0 +1,140 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 3,
+ "title": "It Never Occurred to Me",
+ "topic": "It + verb + me + that…: how thoughts arrive",
+ "explain": [
+  "English often describes a thought as something that **arrives**: *It **occurred to me** that… It **struck me** that… It **dawned on me** that… It **crossed my mind** that…*",
+  "They aren't the same. **occur to / cross my mind** = the idea came. **strike** = suddenly and strongly. **dawn on** = slowly, often too late.",
+  "The negatives are very useful: *It **never occurred to me** that she might be racing. It **hadn't crossed my mind** to ask.* After **occur to me** and **cross my mind**, you can use **that + clause** or **to + verb**.",
+  "**strike** takes *as*: *It **strikes me as** odd that nobody told her. The plan **struck me as** reckless.*",
+  "Related patterns for wrong beliefs: *I **took it for granted that**… I **was under the impression that**… **Little did I know that**… I **had no inkling that**…* (= I had no idea)"
+ ],
+ "examples": [
+  {
+   "en": "It **never occurred to her that** there might be a rival.",
+   "note": "= she simply didn't think of it"
+  },
+  {
+   "en": "It slowly **dawned on me that** I was on the wrong train.",
+   "note": "dawn on = understand little by little"
+  },
+  {
+   "en": "It **struck me as strange that** he knew my name.",
+   "note": "strike + person + as + adjective"
+  },
+  {
+   "en": "**Little did I know that** the cat had followed me.",
+   "note": "negative meaning + inversion: did I know"
+  }
+ ],
+ "es": "*Se me ocurrió que…* = **it occurred to me that…**; *caí en la cuenta de que…* = **it dawned on me that…**; *me pareció raro que…* = **it struck me as odd that…**. No digas *it occurred me*: falta **to**.",
+ "ca": "*Se'm va acudir que…* = **it occurred to me that…**; *vaig caure que…* = **it dawned on me that…**; *em va semblar estrany que…* = **it struck me as odd that…**. No diguis *it occurred me*: hi falta **to**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It suddenly ___ to me that I had left the oven on.",
+   "options": [
+    "occurred",
+    "struck",
+    "dawned"
+   ],
+   "explain": "**occur to** somebody. *Strike* has no preposition, and *dawn* takes *on*."
+  },
+  {
+   "type": "mcq",
+   "q": "It slowly dawned ___ us that nobody else was coming.",
+   "options": [
+    "on",
+    "to",
+    "at"
+   ],
+   "explain": "**dawn on** somebody."
+  },
+  {
+   "type": "mcq",
+   "q": "His answer struck me ___ slightly suspicious.",
+   "options": [
+    "as",
+    "like",
+    "for"
+   ],
+   "explain": "**strike somebody as** + adjective."
+  },
+  {
+   "type": "gap",
+   "q": "It had never crossed my ___ that she was only pretending.",
+   "answer": "mind",
+   "explain": "**cross somebody's mind**."
+  },
+  {
+   "type": "gap",
+   "q": "I took it for ___ that you had bought the tickets. We're going to need a new plan.",
+   "answer": "granted",
+   "explain": "**take it for granted that** = believe something without checking."
+  },
+  {
+   "type": "gap",
+   "q": "Little ___ I know that my suitcase was already on its way to Alaska.",
+   "answer": "did",
+   "explain": "**Little did I know**: inversion after a negative word."
+  },
+  {
+   "type": "fix",
+   "q": "It didn't occur me to ask her name.",
+   "answer": "It didn't occur to me to ask her name.",
+   "accept": [
+    "It did not occur to me to ask her name.",
+    "It never occurred to me to ask her name."
+   ],
+   "explain": "**occur to** somebody + *to* + verb."
+  },
+  {
+   "type": "fix",
+   "q": "It striked me that something was missing.",
+   "answer": "It struck me that something was missing.",
+   "accept": [
+    "Something was missing, it struck me."
+   ],
+   "explain": "*strike* is irregular: **struck**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "never",
+    "occurred",
+    "to",
+    "us",
+    "to",
+    "bring",
+    "an",
+    "umbrella"
+   ],
+   "answer": "It never occurred to us to bring an umbrella",
+   "accept": [
+    "It never occurred to us to bring an umbrella."
+   ],
+   "explain": "**It never occurred to** somebody **to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "strikes",
+    "me",
+    "as",
+    "odd",
+    "that",
+    "nobody",
+    "complained"
+   ],
+   "answer": "It strikes me as odd that nobody complained",
+   "accept": [
+    "It strikes me as odd that nobody complained."
+   ],
+   "explain": "**It strikes me as** + adjective + **that** + clause."
+  }
+ ]
+}

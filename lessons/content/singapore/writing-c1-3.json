@@ -1,0 +1,99 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Report",
+ "title": "How One Thing Has Changed",
+ "task": "Your town is making a **time capsule**, and it has asked students for **reports** about how one thing in the area has changed. It can be **a street, a shop, a park, your class or your family's habits**. Collect **at least three figures**: count something, ask people, or look it up. **Describe the change, explain the reasons, and say what may happen next.**",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Last Bench in Mill Street",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The aim of this report is to show how Mill Street has changed since my grandparents opened their shoe shop there in 1985. The figures come from old family photographs, a survey of twenty-four neighbours, and one Saturday morning that I spent counting benches in the rain.",
+    "note": "Say **what** the report is about and **where your figures come from**."
+   },
+   {
+    "label": "What has changed",
+    "text": "In 1985, there were thirty-one small shops in the street. Today, there are fourteen, so the number has fallen by just over a half. Over the same period, the number of cafés has risen from two to nine, which is more than a fourfold increase. The most surprising change, however, concerns the benches. There used to be twelve. Now there is one, and it is usually occupied by a pigeon.",
+    "note": "Give your **figures**, and help the reader to understand them (*by, from… to, roughly*)."
+   },
+   {
+    "label": "Reasons",
+    "text": "According to the survey, roughly two thirds of the residents now do most of their shopping online. As the shops closed, the cafés moved in, and their tables took up the space where people used to sit for free. Several of the older neighbours said that they go out less than before. \"I don't want a coffee,\" one of them told me. \"I want to sit down.\"",
+    "note": "Explain **why** it has changed. Quote **somebody**."
+   },
+   {
+    "label": "What may happen next",
+    "text": "If the trend continues, there may be fewer than ten shops left within a decade. This is not entirely bad news, since the street is busier now than it was five years ago. Nevertheless, a street where sitting down costs three euros is not for everybody. I would therefore recommend that the council put back at least six benches. My grandmother, who sold shoes here for thirty years, has already offered to test them.",
+    "note": "Look at the **future** and make a **recommendation**."
+   }
+  ]
+ },
+ "useful": [
+  "The aim of this report is to…",
+  "The figures come from…",
+  "The number of … has fallen by…",
+  "… has risen from … to …",
+  "more than a threefold increase",
+  "Over the same period,…",
+  "According to the survey, roughly…",
+  "If the trend continues,…",
+  "I would therefore recommend that…"
+ ],
+ "think": [
+  "What has changed where you live, or in your family?",
+  "What could you count? Whom could you ask?",
+  "Why has it changed? Who is happy about it, and who isn't?",
+  "What will probably happen in the next ten years? What should happen?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Topic + sources of your figures",
+   "starters": [
+    "The aim of this report is to…",
+    "The figures come from…"
+   ]
+  },
+  {
+   "label": "What has changed",
+   "hint": "At least three figures",
+   "starters": [
+    "In…, there were…",
+    "The number has fallen/risen by…",
+    "The most surprising change…"
+   ]
+  },
+  {
+   "label": "Reasons",
+   "hint": "Why? + a quotation",
+   "starters": [
+    "According to…, roughly…",
+    "As…,…",
+    "\"…,\" one of them told me."
+   ]
+  },
+  {
+   "label": "What may happen next",
+   "hint": "The future + a recommendation",
+   "starters": [
+    "If the trend continues,…",
+    "Nevertheless,…",
+    "I would therefore recommend that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I used at least three figures, and I said where they come from.",
+  "I used the right prepositions with numbers (**by, from… to, in**).",
+  "I explained the reasons, not only the numbers.",
+  "My tone is neutral, as in a real report.",
+  "I finished with a clear recommendation."
+ ],
+ "improve": "Choose one exact number and add an **approximation** that helps the reader (for example: *16 of the 24 neighbours* → *16 of the 24 neighbours, or **roughly two thirds***)."
+}

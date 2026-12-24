@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Best Bad Idea",
+ "task": "Talk about **a bad idea that led to something good**: yours, your family's or a famous one. Say **where the idea came from**, **what went wrong**, and **what good came out of it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Barnaby",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Boat in the Living Room",
+  "parts": [
+   {
+    "label": "Where it came from",
+    "text": "My father has never been on a boat in his life, and that, in a way, is where the whole thing stems from. Six years ago, it rained for the entire summer, and he announced that he was going to build one. He hadn't got a garage, so he built it in the living room. My mother said, \"You'd better measure the door.\" He said that there'd be plenty of time for that later.",
+    "note": "What was the **origin** of the idea? Who had doubts?"
+   },
+   {
+    "label": "What went wrong",
+    "text": "It took him fourteen months. We learned to climb over it with a plate of soup in one hand. And then came the great day, with neighbours and lemonade and a small flag. The boat was thirty-one centimetres wider than the door. Nobody said a word. My father measured it four times, as if that might bring about a change, and then he sat down in it and laughed until he had to hold on to the side.",
+    "note": "Describe **the moment** when it went wrong. Give one exact detail."
+   },
+   {
+    "label": "What good came of it",
+    "text": "We could have sawn it in half. Instead, we put cushions in it. That boat has given rise to more good evenings than any piece of furniture we've ever owned. I've done my homework in it, and my sister got engaged in it. So if you ask me whether it was a bad idea, I'd say that it was a terrible one, and that it resulted in the best room in the street. My father, by the way, is now talking about a plane.",
+    "note": "What did it **lead to**? Finish with a look **ahead**."
+   }
+  ]
+ },
+ "useful": [
+  "The whole thing stems from…",
+  "He announced that he was going to…",
+  "\"You'd better…,\" my mother said.",
+  "And then came the great day.",
+  "…as if that might bring about a change",
+  "We could have…, but instead we…",
+  "It has given rise to…",
+  "It resulted in…"
+ ],
+ "think": [
+  "Which bad idea do you remember with a smile? Whose was it?",
+  "What was the good question behind it?",
+  "What exactly went wrong? Which detail makes it funny?",
+  "What would be missing today if nobody had had that idea?"
+ ],
+ "cards": [
+  {
+   "label": "Where it came from",
+   "hint": "Who? Why? What question?"
+  },
+  {
+   "label": "What went wrong",
+   "hint": "The moment, one exact detail"
+  },
+  {
+   "label": "What good came of it",
+   "hint": "It led to…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I gave one exact detail that people will remember.",
+  "I used **stem from, result in, lead to** or **give rise to**.",
+  "I explained what good came out of the idea.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Can you think of a famous invention that began as a mistake?",
+  "Why did sensible people take Sörgel's plan seriously?",
+  "Who should be asked before something enormous is built?",
+  "Is it better to have many bad ideas or a single good one?"
+ ]
+}

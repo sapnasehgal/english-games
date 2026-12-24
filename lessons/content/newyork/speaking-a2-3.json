@@ -1,0 +1,77 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Best Day of My Year",
+ "task": "What is **the best day of your year**? A birthday, a festival, the first day of vacation? Give a short talk: **when it is**, **what you do** (and **why**), and **how you feel**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Owen",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Chili Contest",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi! The best day of my year isn't my birthday. It's the chili contest in my town, on the first Saturday in October.",
+    "note": "Say **which day** it is and **when** it is."
+   },
+   {
+    "label": "What we do",
+    "text": "My dad gets up at five o'clock to start cooking. He wears swimming goggles to cut the onions! Then we go to the park to try all the different chilis. Last year, one was so hot that my sister ate three snow cones!",
+    "note": "Say **what you do** and **why**: *to cook, to cut, to try*."
+   },
+   {
+    "label": "End",
+    "text": "We never win, but I don't care. I love this day because everybody is outside and everybody is laughing. Thank you!",
+    "note": "Say **how you feel** and **why** you love it."
+   }
+  ]
+ },
+ "useful": [
+  "The best day of my year is…",
+  "It's in… / It's on…",
+  "We get up early to…",
+  "We go to … to…",
+  "Last year,…",
+  "I love it because…",
+  "Thank you!"
+ ],
+ "think": [
+  "Which day is it? When is it?",
+  "What do you do on that day? Why do you do it?",
+  "Is there a funny story from last year?",
+  "How do you feel?"
+ ],
+ "cards": [
+  {
+   "label": "Start",
+   "hint": "Which day? When?"
+  },
+  {
+   "label": "What we do",
+   "hint": "2 or 3 things + why"
+  },
+  {
+   "label": "End",
+   "hint": "How I feel"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said when the day is.",
+  "I used **to + verb** to say why (for example: *We go to the park to eat*).",
+  "I looked up from my cue cards (I didn't read).",
+  "I said how I feel on that day."
+ ],
+ "discuss": [
+  "Is there a parade in your town? What is it like?",
+  "Do you like big parties or small parties? Why?",
+  "What do you need for a perfect day?",
+  "Which new holiday would you like to invent?"
+ ]
+}

@@ -223,7 +223,7 @@
     <p id="resultText"></p>
     <div id="resultPoints"></div>
     <div class="actions">
-      <button class="btn primary" id="again" type="button">Play again</button>
+      <button class="btn primary" id="again" type="button">Next case</button>
       <button class="btn ghost" id="changeLevel" type="button">Change level</button>
     </div>
   </div>
@@ -279,10 +279,10 @@
 </template>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -348,12 +348,15 @@ function note(text) {
 }
 
 /* ---------- Case flow ---------- */
-async function newCase() {
+async function newCase(same) {   // same = start this case again; otherwise a case this student hasn't solved yet comes first
   syncButtons();
   try {
-    const r = await fetch(`content/${level.toLowerCase()}.json`);
-    if (!r.ok) throw new Error();
-    cs = await r.json();
+    if (!(same === true && cs)) {
+      const r = await fetch(`content/${level.toLowerCase()}.json`);
+      if (!r.ok) throw new Error();
+      const data = await r.json(), all = [data].concat(data.more || []);   // the first case + "more"
+      cs = (rng ? shuf(all) : Cove.freshOrder('lighthouse-mystery-' + level, all))[0];
+    }
   } catch (e) {
     $('stage').innerHTML = '<div class="card"><p class="lead">The case could not load. Please open the game from the website (not as a file on your computer).</p></div>';
     return;
@@ -528,6 +531,7 @@ function showAccuse() {
 
 function endCase() {
   step = 4; render();
+  Cove.markSeen('lighthouse-mystery-' + level, cs);
   const misses = players.reduce((n, p) => n + p.misses, 0);
   $('stage').innerHTML = `<div class="card"><h2>Case closed: ${esc(cs.title)}</h2><div class="solution">${esc(cs.solution)}</div></div>`;
   if (mode === 'online') {   // wait for the other detectives: the online box shows the scores
@@ -568,7 +572,7 @@ document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('cli
 document.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.mode; Cove.sound.play('tap'); newCase(); }));
 $('soloStart').addEventListener('click', () => start('solo'));
 $('passStart').addEventListener('click', () => start('pass'));
-$('restart').addEventListener('click', () => newCase());
+$('restart').addEventListener('click', () => newCase(true));
 $('again').addEventListener('click', () => { $('result').classList.remove('open'); newCase(); });
 $('changeLevel').addEventListener('click', () => { $('result').classList.remove('open'); $('welcome').classList.add('open'); syncButtons(); });
 

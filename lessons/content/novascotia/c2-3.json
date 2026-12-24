@@ -1,0 +1,155 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Sorry, Not Sorry",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Marjorie, a retired lawyer from Halifax, on a podcast",
+  "script": "People assume that we passed a law about saying sorry because we're Canadian. I wish it were that charming. The truth is that lawyers had made it necessary, and I say that as one. For years, whenever something went wrong, in a hospital, say, we gave everyone the same advice. Express concern, admit nothing, and for heaven's sake, don't say you're sorry. Because that little \"I'm sorry\" could turn up in court a year later, wearing a suit and calling itself a confession. So you had perfectly decent doctors standing in front of a family and saying, \"We regret the outcome.\" The outcome! As if the outcome had walked in off the street. And what those families wanted, very often, was for one person to look at them and use the word. So in 2008, Nova Scotia passed the Apology Act, and what it says, in effect, is this: you may now behave like a human being, and nobody will hold it against you. Does it work? Up to a point. A law can make an apology safe. It can't make it good. I had a client once, I won't say who, who had driven through his neighbour's garden. I told him that he was finally free to apologize, and he was delighted. He wrote her a card that same evening. It said, \"I am sorry that your fence was in the way of my truck.\" Legally, it was flawless.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Marjorie suggest about the origin of the law?",
+    "options": [
+     "It is less romantic than people imagine.",
+     "It was borrowed from another country.",
+     "It was intended to improve people's manners."
+    ],
+    "explain": "\"I wish it were that charming.\" It was lawyers who \"had made it necessary\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she repeat \"The outcome!\"?",
+    "options": [
+     "to mock a phrase that hides who acted",
+     "to praise the doctors' careful wording",
+     "to correct something that she has just said"
+    ],
+    "explain": "\"As if the outcome had walked in off the street.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Marjorie believes that the law has made people's apologies better.",
+    "answer": "false",
+    "explain": "\"A law can make an apology safe. It can't make it good.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is wrong with her client's card?",
+    "options": [
+     "It blames the fence instead of the driver.",
+     "It could be used against him in court.",
+     "It was sent to the wrong neighbour."
+    ],
+    "explain": "\"I am sorry that your fence was in the way of my truck.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "How to Say Sorry without Saying Anything",
+  "paragraphs": [
+   "On October 1, 2009, it became possible, in the province of Nova Scotia, to apologize without fear. The *Apology Act* had been passed the year before, and its first task was to explain what an apology is. Lawmakers rarely attempt poetry, but this comes close:",
+   "> \"apology\" means an expression of sympathy or regret, a statement that one is sorry or any other words or actions indicating contrition or commiseration, whether or not the words or actions admit or imply an admission of fault […][1]",
+   "An apology, the *Act* goes on, \"does not constitute an express or implied admission of fault or liability\", and nobody may use it in court as evidence. Until then, anyone who said the word at the scene of an accident risked hearing it again from the mouth of a lawyer. The aim was admirable: to let doctors, neighbours and officials behave like decent people. Nova Scotia was the seventh province to do this, and foreigners who believe that Canadians apologize to the furniture have enjoyed the news ever since.",
+   "Read that definition again, however, and you may notice something odd. An apology, it turns out, need not admit that anything was anybody's fault. As law, this is sensible. As a description of human behaviour, it is devastatingly accurate. Most of the apologies that reach us every day, from airlines, celebrities and younger brothers, have been carefully emptied of exactly that.",
+   "The techniques are grammatical, and they are worth collecting. The first is the vanishing subject: *mistakes were made*. By whom? The passive does not say. The second is the little word *if*. *I'm sorry if anyone was offended* sounds generous, but it moves the problem from the speaker to the listener, who may, the sentence hints, be rather sensitive. The third is the wrong target: *I'm sorry that you feel that way* regrets nothing but your feelings. And then there is the noun. Where a person would say *we lost your suitcase*, a company prefers *any inconvenience that may have been caused*, as though inconvenience were a kind of weather.",
+   "What would a good apology look like? In 2016, researchers in Ohio published the results of testing the question on 755 people. They identified six ingredients: regret, an explanation, an admission of responsibility, a promise to change, an offer to repair the damage, and a request for forgiveness. The more of them an apology contained, the better it worked, but they were not equal. The most important was the admission of responsibility. \"Say it is your fault, that you made a mistake,\" one of the authors advised. Next came the offer of repair, since, as he pointed out, \"talk is cheap\". The least effective was the request for forgiveness, which is precisely where most of us begin.",
+   "Put the two texts side by side, and you will see the joke. The one thing that the law allows us to leave out is the one thing that people are waiting for. The *Act* protects you if you say that it was all your fault; it protects you equally well if you merely look sad in the general direction of the problem. It cannot tell the difference, and, to its credit, it does not claim to.",
+   "So the next time you have broken something, whether a window, a promise or somebody's favourite mug, you might try an experiment. Begin with *I*. Continue with an active verb in the past tense. Name the object. Then resist, with all your strength, the word *but*. *I broke your mug.* It feels like stepping off a cliff, which is how you know that you are doing it properly. It is four words long, and no law has ever managed to improve on it."
+  ],
+  "footnotes": [
+   "*Contrition* is the feeling of being sorry for something wrong that you have done. *Commiseration* is sympathy for a person who has a problem. An *admission of fault* is saying that you did it."
+  ],
+  "glossary": [
+   {
+    "word": "evidence",
+    "meaning": "facts or objects that are used in court to prove something",
+    "es": "prueba(s)",
+    "ca": "prova, proves"
+   },
+   {
+    "word": "devastatingly",
+    "meaning": "in an extremely effective, almost cruel way",
+    "es": "demoledoramente",
+    "ca": "demolidorament"
+   },
+   {
+    "word": "vanishing",
+    "meaning": "disappearing",
+    "es": "que desaparece",
+    "ca": "que desapareix"
+   },
+   {
+    "word": "hints",
+    "meaning": "suggests something without saying it directly",
+    "es": "insinúa",
+    "ca": "insinua"
+   },
+   {
+    "word": "merely",
+    "meaning": "only",
+    "es": "simplemente",
+    "ca": "simplement"
+   },
+   {
+    "word": "mug",
+    "meaning": "a large cup with straight sides",
+    "es": "taza",
+    "ca": "tassa"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the writer's attitude to the legal definition?",
+    "options": [
+     "amused but respectful",
+     "openly angry",
+     "completely indifferent"
+    ],
+    "explain": "\"Lawmakers rarely attempt poetry, but this comes close\", and yet \"as law, this is sensible\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Other Canadian provinces had passed laws of this kind before Nova Scotia did.",
+    "answer": "true",
+    "explain": "\"Nova Scotia was the seventh province to do this.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the grammatical techniques have in common?",
+    "options": [
+     "They hide who did what.",
+     "They make sentences shorter.",
+     "They are forbidden by the law."
+    ],
+    "explain": "\"The vanishing subject\", \"the wrong target\" and the other tricks all avoid saying who was responsible."
+   },
+   {
+    "type": "tfng",
+    "q": "In the Ohio study, asking to be forgiven was the most effective part of an apology.",
+    "answer": "false",
+    "explain": "\"The least effective was the request for forgiveness.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The Ohio researchers were inspired by the law in Nova Scotia.",
+    "answer": "ng",
+    "explain": "The writer compares the two texts, but doesn't say that they are connected."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the \"joke\" that the writer sees?",
+    "options": [
+     "The law excuses us from the very part that matters.",
+     "Nobody in court has ever apologized properly.",
+     "The study needed 755 people to prove nothing."
+    ],
+    "explain": "\"The one thing that the law allows us to leave out is the one thing that people are waiting for.\""
+   }
+  ]
+ }
+}

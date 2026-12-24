@@ -1,0 +1,137 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 3,
+ "title": "I Saw Them Fight, I Heard Them Shouting",
+ "topic": "see / hear / watch / notice + person + verb or -ing",
+ "explain": [
+  "**see, hear, watch, feel, notice + person + verb** = the whole action, from beginning to end: *I **saw him carry** the cake out.*",
+  "**+ person + -ing** = one moment of an action that was already going on: *I **saw her pushing** a pram down the street.*",
+  "**Compare:** *I heard him **play** a song* (the whole song) and *I heard him **playing** the drums* (in the middle of it).",
+  "**No *to*, no *that*, no *how*:** *I saw him **leave**.* (never *I saw him to leave* or *I saw how he left*)",
+  "**In the passive, *to* comes back:** *He **was seen to enter** the kitchen. She **was heard shouting**.*"
+ ],
+ "examples": [
+  {
+   "en": "We **saw him fall** over the dog.",
+   "note": "the whole action: verb without to"
+  },
+  {
+   "en": "She **heard somebody laughing**.",
+   "note": "in the middle of the action: -ing"
+  },
+  {
+   "en": "Can you **smell something burning**?",
+   "note": "with smell, always -ing"
+  },
+  {
+   "en": "The man **was seen to leave** at ten.",
+   "note": "passive: with to"
+  }
+ ],
+ "es": "*Lo vi salir* = *I saw him **leave*** (sin *to*). *La oí cantando* = *I heard her **singing***. No traduzcas *cómo*: *Vi cómo se caía* = *I saw him **fall*** (no *I saw how he fell*). ¿La acción entera o solo un momento? Entera = verbo; un momento = *-ing*.",
+ "ca": "*El vaig veure sortir* = *I saw him **leave*** (sense *to*). *La vaig sentir cantant* = *I heard her **singing***. No tradueixis *com*: *Vaig veure com queia* = *I saw him **fall*** (no *I saw how he fell*). L'acció sencera o només un moment? Sencera = verb; un moment = *-ing*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I saw him ___ the door, turn off the light and leave.",
+   "options": [
+    "lock",
+    "to lock",
+    "locked"
+   ],
+   "explain": "The whole action: verb without *to*."
+  },
+  {
+   "type": "mcq",
+   "q": "Quick, the kitchen! I can smell something ___!",
+   "options": [
+    "burning",
+    "burn",
+    "to burn"
+   ],
+   "explain": "**smell something** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "She was seen ___ the building at midnight.",
+   "options": [
+    "to leave",
+    "leave",
+    "left"
+   ],
+   "explain": "Passive: **was seen to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "When I walked past the school, I heard somebody ___ the trumpet very badly. (practise)",
+   "answer": "practising",
+   "explain": "In the middle of the action: **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "We watched the sun ___ down, from the first minute to the last. (go)",
+   "answer": "go",
+   "explain": "The whole action, from beginning to end."
+  },
+  {
+   "type": "gap",
+   "q": "I noticed a woman ___ at my shoes, so I looked at hers. (stare)",
+   "answer": "staring",
+   "explain": "One moment of the action: **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "I saw a man to take your bike.",
+   "answer": "I saw a man take your bike.",
+   "accept": [
+    "I saw a man taking your bike."
+   ],
+   "explain": "**see + person + verb**, without *to*."
+  },
+  {
+   "type": "fix",
+   "q": "Did you hear them to shout?",
+   "answer": "Did you hear them shout?",
+   "accept": [
+    "Did you hear them shouting?"
+   ],
+   "explain": "**hear + person + verb**, without *to*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I've",
+    "never",
+    "heard",
+    "anybody",
+    "laugh",
+    "like",
+    "that"
+   ],
+   "answer": "I've never heard anybody laugh like that",
+   "accept": [
+    "I've never heard anybody laugh like that."
+   ],
+   "explain": "The whole action: verb without *to*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "could",
+    "hear",
+    "the",
+    "neighbours",
+    "arguing",
+    "all",
+    "night"
+   ],
+   "answer": "We could hear the neighbours arguing all night",
+   "accept": [
+    "We could hear the neighbours arguing all night."
+   ],
+   "explain": "It was going on and on: **-ing**."
+  }
+ ]
+}

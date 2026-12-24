@@ -9,9 +9,9 @@
 <link rel="stylesheet" href="../../shared/cove-game.css">
 <style>
   .deli { max-width: 780px; margin: 0 auto; border-radius: 26px; overflow: hidden; background: #fffdf8; box-shadow: var(--shadow-lg); }
-  .deli-top { position: relative; display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; padding: 22px 22px 18px;
+  .deli-top { position: relative; display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; padding: 42px 22px 18px;
     background: repeating-linear-gradient(90deg, #E4574C 0 34px, #fff 34px 68px) top / 100% 14px no-repeat, linear-gradient(180deg, #FFF3E2, #FDE9D1); }
-  .deli-top::after { content: "STELLA'S DELI · NEW YORK"; position: absolute; top: 20px; right: 22px; font: 900 11px var(--font); letter-spacing: .12em; color: #B4553A; opacity: .7; }
+  .deli-top::after { content: "STELLA'S DELI · NEW YORK"; position: absolute; top: 22px; right: 26px; font: 900 11px var(--font); letter-spacing: .12em; color: #B4553A; opacity: .7; }
   .customer { font-size: 74px; line-height: 1; text-align: center; filter: drop-shadow(0 4px 4px rgba(7,83,132,.18)); }
   .customer.enter { animation: walkin .45s ease-out; }
   @keyframes walkin { from { transform: translateX(-60px); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -177,11 +177,11 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="../../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -223,8 +223,8 @@ async function load() {
     return;
   }
   // Mix orders and replies: up to 5 of each
-  const orders = shuf(bank.filter((x) => x.type === 'order')).slice(0, PER_SHIFT / 2);
-  const replies = shuf(bank.filter((x) => x.type === 'reply')).slice(0, PER_SHIFT / 2);
+  const pick = (type) => { const list = bank.filter((x) => x.type === type); return (rng ? shuf(list) : Cove.freshOrder('deli-dash-' + level, list)).slice(0, PER_SHIFT / 2); };   // new customers first
+  const orders = pick('order'), replies = pick('reply');
   shift = shuf(orders.concat(replies));
   index = 0; active = 0; happy = 0; mistakes = 0;
   scores = Array.from({ length: mode === 'solo' ? 1 : 2 }, () => new Cove.Score({ game: 'deli-dash', level, speedWindowMs: TIP_MS[level], counts: mode !== 'pass' }));
@@ -239,6 +239,7 @@ function say(text) {
 function next() {
   if (index >= shift.length) return finish();
   const c = shift[index];
+  Cove.markSeen('deli-dash-' + level, c);
   answered = false; tray = {};
   active = mode === 'pass' ? index % 2 : 0;
   $('turn').textContent = (mode === 'pass' ? `Player ${active + 1} · ` : '') + `Customer ${index + 1} of ${shift.length}`;

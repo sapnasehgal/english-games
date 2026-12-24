@@ -1,0 +1,140 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 3,
+ "title": "On Your Own, by Yourself, Each Other",
+ "topic": "reflexive pronouns, by myself / on my own, each other",
+ "explain": [
+  "**-self / -selves** = the subject and the object are the same: *She **hurt herself**. The door opened **by itself**.*",
+  "**by myself = on my own** = alone, or without help: *I built it **by myself / on my own**.* (never *by my own*)",
+  "**each other / one another** = A to B, and B to A. Compare: *They looked at **themselves*** (in a mirror) and *They looked at **each other**.*",
+  "**To make it stronger:** *The captain **himself** made the tea.* (= he, and nobody else)",
+  "**No reflexive** in English: *I **got up, washed, got dressed**, **relaxed**, **concentrated** and **felt** better. We **met** at six.*"
+ ],
+ "examples": [
+  {
+   "en": "The two ships protected **each other**.",
+   "note": "A protected B, and B protected A"
+  },
+  {
+   "en": "Can you lift that **on your own**?",
+   "note": "= by yourself, without help"
+  },
+  {
+   "en": "Please **help yourselves** to cake!",
+   "note": "a polite offer, to more than one person"
+  },
+  {
+   "en": "I can't **concentrate** in here.",
+   "note": "no reflexive pronoun in English"
+  }
+ ],
+ "es": "*Nos ayudamos* = *We help **each other*** (el uno al otro) o *We help **ourselves*** (a nosotros mismos). *Yo solo, sin ayuda* = ***by myself / on my own*** (no *by my own*). Y muchos verbos con *se* no llevan nada en inglés: *Me siento bien* = *I **feel** good*; *¡Relájate!* = ***Relax!***",
+ "ca": "*Ens ajudem* = *We help **each other*** (l'un a l'altre) o *We help **ourselves*** (a nosaltres mateixos). *Jo sol, sense ajuda* = ***by myself / on my own*** (no *by my own*). I molts verbs amb *es* no porten res en anglès: *Em trobo bé* = *I **feel** good*; *Relaxa't!* = ***Relax!***",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My little sister can tie her shoes by ___ now.",
+   "options": [
+    "herself",
+    "her own",
+    "her"
+   ],
+   "explain": "**by herself** = without help."
+  },
+  {
+   "type": "mcq",
+   "q": "The two captains had never met ___ before.",
+   "options": [
+    "each other",
+    "themselves",
+    "ourselves"
+   ],
+   "explain": "A met B, and B met A: **each other**."
+  },
+  {
+   "type": "mcq",
+   "q": "I can't ___ with that music on.",
+   "options": [
+    "concentrate",
+    "concentrate myself",
+    "concentrate me"
+   ],
+   "explain": "*concentrate* has no reflexive pronoun in English."
+  },
+  {
+   "type": "gap",
+   "q": "Did you really build that robot on your ___?",
+   "answer": "own",
+   "explain": "**on your own** = by yourself."
+  },
+  {
+   "type": "gap",
+   "q": "They've known each ___ since primary school.",
+   "answer": "other",
+   "explain": "**each other**: A knows B, and B knows A."
+  },
+  {
+   "type": "gap",
+   "q": "Be careful! The cat can open the door by ___. (it)",
+   "answer": "itself",
+   "explain": "**by itself** = without help."
+  },
+  {
+   "type": "fix",
+   "q": "I live by my own.",
+   "answer": "I live on my own.",
+   "accept": [
+    "I live by myself.",
+    "I live alone."
+   ],
+   "explain": "**on my own** or **by myself**."
+  },
+  {
+   "type": "fix",
+   "q": "We smiled at ourselves and shook hands.",
+   "answer": "We smiled at each other and shook hands.",
+   "accept": [
+    "We smiled at one another and shook hands."
+   ],
+   "explain": "I smiled at you, and you smiled at me: **each other**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "ship",
+    "could",
+    "no",
+    "longer",
+    "float",
+    "by",
+    "herself"
+   ],
+   "answer": "The ship could no longer float by herself",
+   "accept": [
+    "The ship could no longer float by herself."
+   ],
+   "explain": "Ships are sometimes *she*: **by herself**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "looked",
+    "at",
+    "each",
+    "other",
+    "and",
+    "started",
+    "to",
+    "laugh"
+   ],
+   "answer": "They looked at each other and started to laugh",
+   "accept": [
+    "They looked at each other and started to laugh."
+   ],
+   "explain": "A looked at B, and B looked at A."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Team I Love",
+ "task": "Talk about **a team or a group of people that you love**: a sports team, a band, a club, the people in a series… Say **who is in it**, **why it's special**, and **one moment that you'll never forget**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Anwen",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Thunder Grannies",
+  "parts": [
+   {
+    "label": "Who is in it",
+    "text": "The team that I love is called the Thunder Grannies, and they go bowling. There are six of them. Most of them are over seventy, and one of them is my grandmother.",
+    "note": "Say the **name** of the team and **who** is in it."
+   },
+   {
+    "label": "Why it's special",
+    "text": "They play every Thursday, and none of them care about the score. Well, that's what they say! Both of the best players wear pink gloves, because they think that the gloves bring them luck.",
+    "note": "What is **different** or **funny** about this team?"
+   },
+   {
+    "label": "One moment",
+    "text": "Last spring, they reached a final for the first time. My grandmother had one last ball. She closed her eyes, threw it, and hit everything, including the lamp next to us. All of us screamed! They got a silver cup, and a bill for the lamp, and she's proud of both of them. Thank you!",
+    "note": "Tell **one moment** like a little story."
+   }
+  ]
+ },
+ "useful": [
+  "The team that I love is…",
+  "There are… of them.",
+  "Most of them…",
+  "One of them is…",
+  "None of them care about…",
+  "Both of the…",
+  "Last…, they reached…",
+  "I'll never forget…"
+ ],
+ "think": [
+  "Which team or group do you love? Who is in it?",
+  "What do they do together? How often?",
+  "What is special or funny about them?",
+  "Which moment will you never forget?"
+ ],
+ "cards": [
+  {
+   "label": "Who is in it",
+   "hint": "Name + people"
+  },
+  {
+   "label": "Why it's special",
+   "hint": "One funny detail"
+  },
+  {
+   "label": "One moment",
+   "hint": "What happened?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I said who is in the team.",
+  "I used **most of them, none of them** or **both of them**.",
+  "I told one moment like a little story.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it better to win with a bad team or to lose with a good one?",
+  "Do you prefer working in a team or on your own?",
+  "What other job would you like to do after school or work?",
+  "What can small teams do better than big ones?"
+ ]
+}

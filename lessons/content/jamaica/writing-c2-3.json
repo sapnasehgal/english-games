@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "The Saying My Family Lives By",
+ "task": "An international magazine is asking young writers for **articles** in the series **Words We Live By**. Choose **a saying, a proverb or a sentence that people in your family (or in your town) repeat all the time**. Explain **where it comes from**, **what it really does for people** and **when it doesn't work at all**. If your family has no such sentence, ask around: every family has one.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "We'll See at the Next Station",
+  "parts": [
+   {
+    "label": "The saying",
+    "text": "Some families have a coat of arms. Mine has a sentence. It belonged to my grandfather, who drove a train for thirty-eight years, and it goes like this: \"We'll see at the next station.\" Ask him whether the rain would stop, whether the soup needed salt, whether my uncle would ever get married, and that was what you got. Nothing more, nothing less.",
+    "note": "Introduce the saying **in action**. Who says it, and when?"
+   },
+   {
+    "label": "Where it comes from",
+    "text": "It wasn't until his ninetieth birthday that I learned where it came from. An old colleague stood up and told us about a winter night when the heating had failed on a train full of children. Everybody wanted to know whether they were going to freeze. My grandfather had no idea. But he walked through all nine carriages, looked each child in the eye and said, quite calmly, \"We'll see at the next station.\" At the next station, there were blankets. He hadn't known that. Nobody had.",
+    "note": "Tell **the story behind it**. (Interview somebody!)"
+   },
+   {
+    "label": "What it does",
+    "text": "I've thought about that sentence a good deal since. Strictly speaking, it's worth nothing: it promises nothing and proves nothing. And yet it has got this family through two floods, four driving tests and my sister's year as a drummer. What it really says is that not everything has to be decided now. Worry, if you must, but only as far as the next stop. And there's something in it that nobody ever mentions: whoever says it is sitting on the same train.",
+    "note": "What does it **give** people? Look at every word."
+   },
+   {
+    "label": "Its limits",
+    "text": "Does it always work? Of course not. Try it on a maths teacher who has asked for your homework. There are moments when somebody has to pull the emergency brake, and no saying will do that for you. But last week, my little cousin asked me whether she'd pass her swimming test. I opened my mouth to explain the statistics. Then I heard somebody answer her, in a voice that wasn't quite my own. You can guess what it said.",
+    "note": "When **doesn't** it work? Leave a **gap** at the end for the reader to fill."
+   }
+  ]
+ },
+ "useful": [
+  "Some families have… Mine has…",
+  "…and that was what you got",
+  "It wasn't until… that I learned where it came from.",
+  "Strictly speaking,…",
+  "What it really says is that…",
+  "Nothing more, nothing less.",
+  "Does it always work? Of course not.",
+  "Try it on…",
+  "You can guess what…"
+ ],
+ "think": [
+  "Which sentence do people in your family repeat? Who said it first?",
+  "Whom can you ask about its story?",
+  "What does it do for people: comfort them, warn them, stop an argument?",
+  "In which situation would it be useless, or even harmful?"
+ ],
+ "plan": [
+  {
+   "label": "The saying",
+   "hint": "In action",
+   "starters": [
+    "Some families have…",
+    "It goes like this:…"
+   ]
+  },
+  {
+   "label": "Where it comes from",
+   "hint": "The story",
+   "starters": [
+    "It wasn't until…",
+    "…stood up and told us…"
+   ]
+  },
+  {
+   "label": "What it does",
+   "hint": "Look at every word",
+   "starters": [
+    "Strictly speaking,…",
+    "What it really says is…"
+   ]
+  },
+  {
+   "label": "Its limits",
+   "hint": "When it fails + a gap",
+   "starters": [
+    "Does it always work?…",
+    "But last week,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader meets the saying in action before I explain it.",
+  "I found out, or asked somebody, where it comes from.",
+  "I said honestly when it doesn't work.",
+  "I left out words that the reader can supply (at least once, on purpose).",
+  "My last sentence leaves a gap for the reader."
+ ],
+ "improve": "Cut your last paragraph by one sentence: the one that explains the ending. Can the reader still understand it? Then leave it out."
+}

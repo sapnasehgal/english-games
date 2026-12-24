@@ -1,122 +1,612 @@
 {
- "title": "The Stolen Ship in a Bottle",
- "intro": "On Saturday morning, a valuable ship in a bottle, which had been in the lighthouse museum for over a hundred years, was stolen. The museum guard is furious. Inspector Otto has three suspects.",
- "suspects": [
-  {
-   "id": "liam",
-   "name": "Liam",
-   "role": "a fisherman",
-   "icon": "🎣"
-  },
-  {
-   "id": "owen",
-   "name": "Owen",
-   "role": "the café owner",
-   "icon": "☕"
-  },
-  {
-   "id": "grant",
-   "name": "Professor Grant",
-   "role": "a visiting historian",
-   "icon": "🎓"
-  }
- ],
- "clues": [
-  {
-   "spot": "shelf",
-   "label": "The display case",
-   "sentence": "The glass case ___ with a small tool. (open)",
-   "options": [
-    "had been opened",
-    "has opened",
-    "was opening"
-   ],
-   "found": "The glass case had been opened with a small tool. The thief came prepared."
-  },
-  {
-   "spot": "desk",
-   "label": "The visitors' book",
-   "sentence": "The last name in the visitors' book ___ at 10:15. (sign)",
-   "options": [
-    "was signed",
-    "signed",
-    "has signing"
-   ],
-   "found": "The last name in the visitors' book was signed at 10:15: \"Prof. A. Grant\"."
-  },
-  {
-   "spot": "door",
-   "label": "The door",
-   "sentence": "By the time the guard arrived, the thief ___. (escape)",
-   "options": [
-    "had escaped",
-    "has escaped",
-    "was escaping"
-   ],
-   "found": "By the time the guard arrived, the thief had escaped."
-  },
-  {
-   "spot": "stairs",
-   "label": "The bin by the stairs",
-   "sentence": "A receipt showed that someone ___ bubble wrap that morning. (buy)",
-   "options": [
-    "had bought",
-    "has bought",
-    "buys"
-   ],
-   "found": "A receipt in the bin showed that someone had bought bubble wrap that morning, perfect for packing something fragile."
-  },
-  {
-   "spot": "window",
-   "label": "The car park",
-   "sentence": "Otto noticed that a car ___ outside since Friday. (park)",
-   "options": [
-    "had been parked",
-    "has parked",
-    "was park"
-   ],
-   "found": "Otto noticed that a car with a \"Collectors' Club\" sticker had been parked outside since Friday."
-  }
- ],
- "interviews": [
-  {
-   "suspect": "liam",
-   "statements": [
-    "I had already left for the sea by 6 a.m.",
-    "My boat was seen by the harbour master.",
-    "I didn't knew the ship was valuable."
-   ],
-   "wrong": 2,
-   "fix": "I didn't know the ship was valuable."
-  },
-  {
-   "suspect": "owen",
-   "statements": [
-    "I was told about the theft at lunchtime.",
-    "My café was busy all morning.",
-    "I have been knowing Maggie for years."
-   ],
-   "wrong": 2,
-   "fix": "I have known Maggie for years."
-  },
-  {
-   "suspect": "grant",
-   "statements": [
-    "I had never seen the ship before Saturday.",
-    "I was visiting the museum for my research.",
-    "I told the guard that I have left at ten."
-   ],
-   "wrong": 2,
-   "fix": "I told the guard that I had left at ten."
-  }
- ],
- "timeline": [
-  "Professor Grant bought bubble wrap.",
-  "He signed the visitors' book at 10:15.",
-  "He opened the glass case with a small tool.",
-  "By the time the guard arrived, he had escaped."
- ],
- "culprit": "grant",
- "solution": "Professor Grant told the guard he had left at ten, but his name was signed in the visitors' book at 10:15. His car, with its Collectors' Club sticker, had been parked outside since Friday, and someone had bought bubble wrap that morning. He had planned the theft carefully, but not carefully enough!",
- "hint": "Compare what each suspect said with the times in the clues. Who said he had left before 10:15?"
+  "title": "The Stolen Ship in a Bottle",
+  "intro": "On Saturday morning, a valuable ship in a bottle, which had been in the lighthouse museum for over a hundred years, was stolen. The museum guard is furious. Inspector Otto has three suspects.",
+  "suspects": [
+    {
+      "id": "liam",
+      "name": "Liam",
+      "role": "a fisherman",
+      "icon": "🎣"
+    },
+    {
+      "id": "owen",
+      "name": "Owen",
+      "role": "the café owner",
+      "icon": "☕"
+    },
+    {
+      "id": "grant",
+      "name": "Professor Grant",
+      "role": "a visiting historian",
+      "icon": "🎓"
+    }
+  ],
+  "clues": [
+    {
+      "spot": "shelf",
+      "label": "The display case",
+      "sentence": "The glass case ___ with a small tool. (open)",
+      "options": [
+        "had been opened",
+        "has opened",
+        "was opening"
+      ],
+      "found": "The glass case had been opened with a small tool. The thief came prepared."
+    },
+    {
+      "spot": "desk",
+      "label": "The visitors' book",
+      "sentence": "The last name in the visitors' book ___ at 10:15. (sign)",
+      "options": [
+        "was signed",
+        "signed",
+        "has signing"
+      ],
+      "found": "The last name in the visitors' book was signed at 10:15: \"Prof. A. Grant\"."
+    },
+    {
+      "spot": "door",
+      "label": "The door",
+      "sentence": "By the time the guard arrived, the thief ___. (escape)",
+      "options": [
+        "had escaped",
+        "has escaped",
+        "was escaping"
+      ],
+      "found": "By the time the guard arrived, the thief had escaped."
+    },
+    {
+      "spot": "stairs",
+      "label": "The bin by the stairs",
+      "sentence": "A receipt showed that someone ___ bubble wrap that morning. (buy)",
+      "options": [
+        "had bought",
+        "has bought",
+        "buys"
+      ],
+      "found": "A receipt in the bin showed that someone had bought bubble wrap that morning, perfect for packing something fragile."
+    },
+    {
+      "spot": "window",
+      "label": "The car park",
+      "sentence": "Otto noticed that a car ___ outside since Friday. (park)",
+      "options": [
+        "had been parked",
+        "has parked",
+        "was park"
+      ],
+      "found": "Otto noticed that a car with a \"Collectors' Club\" sticker had been parked outside since Friday."
+    }
+  ],
+  "interviews": [
+    {
+      "suspect": "liam",
+      "statements": [
+        "I had already left for the sea by 6 a.m.",
+        "My boat was seen by the harbour master.",
+        "I didn't knew the ship was valuable."
+      ],
+      "wrong": 2,
+      "fix": "I didn't know the ship was valuable."
+    },
+    {
+      "suspect": "owen",
+      "statements": [
+        "I was told about the theft at lunchtime.",
+        "My café was busy all morning.",
+        "I have been knowing Maggie for years."
+      ],
+      "wrong": 2,
+      "fix": "I have known Maggie for years."
+    },
+    {
+      "suspect": "grant",
+      "statements": [
+        "I had never seen the ship before Saturday.",
+        "I was visiting the museum for my research.",
+        "I told the guard that I have left at ten."
+      ],
+      "wrong": 2,
+      "fix": "I told the guard that I had left at ten."
+    }
+  ],
+  "timeline": [
+    "Professor Grant bought bubble wrap.",
+    "He signed the visitors' book at 10:15.",
+    "He opened the glass case with a small tool.",
+    "By the time the guard arrived, he had escaped."
+  ],
+  "culprit": "grant",
+  "solution": "Professor Grant told the guard he had left at ten, but his name was signed in the visitors' book at 10:15. His car, with its Collectors' Club sticker, had been parked outside since Friday, and someone had bought bubble wrap that morning. He had planned the theft carefully, but not carefully enough!",
+  "hint": "Compare what each suspect said with the times in the clues. Who said he had left before 10:15?",
+  "more": [
+    {
+      "title": "The Captain's Moustache",
+      "intro": "For a hundred years, a portrait of the brave Captain Barnes has hung in the lighthouse. This morning, visitors discovered that he had grown a moustache overnight! It had been drawn on the painting with a black marker. Who would do such a thing?",
+      "suspects": [
+        {
+          "id": "edith",
+          "name": "Edith",
+          "role": "the captain's great-granddaughter",
+          "icon": "👵"
+        },
+        {
+          "id": "colin",
+          "name": "Colin",
+          "role": "an art student",
+          "icon": "🖍️"
+        },
+        {
+          "id": "frost",
+          "name": "Mr Frost",
+          "role": "the museum director",
+          "icon": "🏛️"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "An old photo had ___ hidden behind the books on the shelf.",
+          "options": [
+            "been",
+            "being",
+            "be"
+          ],
+          "found": "An old photo had been hidden behind the books on the shelf. In it, the captain has a magnificent moustache!"
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "In a letter from 1921, the painter admits that he ___ paint moustaches.",
+          "options": [
+            "couldn't",
+            "can't",
+            "hadn't could"
+          ],
+          "found": "In a letter from 1921, the painter admits that he couldn't paint moustaches, so he had simply left it out."
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "The marker was found on the stairs, ___ somebody had dropped it.",
+          "options": [
+            "where",
+            "which",
+            "that"
+          ],
+          "found": "The marker was found on the stairs, where somebody had dropped it in a hurry."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "The windows were locked from the inside, so the culprit ___ have come in through the door.",
+          "options": [
+            "must",
+            "can't",
+            "should"
+          ],
+          "found": "The windows were locked from the inside, so the culprit must have come in through the door."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Three people have a key to the door, all of ___ were at the museum party last night.",
+          "options": [
+            "whom",
+            "which",
+            "them"
+          ],
+          "found": "Three people have a key to the door, all of whom were at the museum party last night."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "edith",
+          "statements": [
+            "My great-grandfather was a very proud man.",
+            "I wish I knew him, but he died before I was born.",
+            "I've always said that the painting doesn't look like him."
+          ],
+          "wrong": 1,
+          "fix": "I wish I had known him, but he died before I was born."
+        },
+        {
+          "suspect": "colin",
+          "statements": [
+            "I study art, so everyone suspects me.",
+            "I left the party at ten, and so did my friends.",
+            "If I had done it, it would have look much better."
+          ],
+          "wrong": 2,
+          "fix": "If I had done it, it would have looked much better."
+        },
+        {
+          "suspect": "frost",
+          "statements": [
+            "The portrait is worth a lot of money.",
+            "I asked everybody where were they at nine o'clock.",
+            "Nobody had touched it for a hundred years."
+          ],
+          "wrong": 1,
+          "fix": "I asked everybody where they were at nine o'clock."
+        }
+      ],
+      "timeline": [
+        "The painter left out the captain's moustache.",
+        "Edith found an old family photo and the painter's letter.",
+        "During the party, she went upstairs with a black marker.",
+        "The visitors saw the moustache the next morning."
+      ],
+      "culprit": "edith",
+      "solution": "Edith had discovered that the captain really did have a moustache. The painter had left it out because he couldn't paint one! She should have told Mr Frost instead of using a marker. The painting has been cleaned, and the photo now hangs next to it.",
+      "hint": "Who would care whether the captain really had a moustache?"
+    },
+    {
+      "title": "The Clock That Stopped",
+      "intro": "On quiz night, the lighthouse team had one minute to answer the last question. Then the big clock stopped, and they were given ten! They won by a single point. But the clock hadn't broken: somebody had stopped it.",
+      "suspects": [
+        {
+          "id": "victor",
+          "name": "Victor",
+          "role": "the captain of the winning team",
+          "icon": "🏆"
+        },
+        {
+          "id": "holly",
+          "name": "Holly",
+          "role": "the woman who repairs the clock",
+          "icon": "🔧"
+        },
+        {
+          "id": "lowe",
+          "name": "Miss Lowe",
+          "role": "the woman who wrote the questions",
+          "icon": "📝"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "The cable of the clock had been ___ out at the bottom of the stairs. (pull)",
+          "options": [
+            "pulled",
+            "pulling",
+            "pull"
+          ],
+          "found": "The cable of the clock had been pulled out at the bottom of the stairs."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "An encyclopedia was lying open on the desk, as if somebody ___ something in a hurry. (check)",
+          "options": [
+            "had been checking",
+            "has checked",
+            "was been checking"
+          ],
+          "found": "An encyclopedia was lying open on the desk, as if somebody had been checking something in a hurry."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The card with the last question was on the shelf. The answer on it ___ crossed out twice.",
+          "options": [
+            "had been",
+            "has",
+            "had being"
+          ],
+          "found": "The card with the last question was on the shelf. The answer on it had been crossed out twice!"
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "Victor can't ___ stopped the clock: fifty people were watching him.",
+          "options": [
+            "have",
+            "had",
+            "has"
+          ],
+          "found": "Victor can't have stopped the clock: fifty people were watching him. You can see his chair from the window."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "The door had been locked at eight, so ___ could have come in from outside.",
+          "options": [
+            "nobody",
+            "anybody",
+            "somebody"
+          ],
+          "found": "The door had been locked at eight, so nobody could have come in from outside. Even Holly had to wait in the rain!"
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "victor",
+          "statements": [
+            "We'd have won with one minute, too.",
+            "I wish the clock didn't stop. Now everyone thinks that we cheated.",
+            "I didn't leave my chair all evening."
+          ],
+          "wrong": 1,
+          "fix": "I wish the clock hadn't stopped. Now everyone thinks that we cheated."
+        },
+        {
+          "suspect": "holly",
+          "statements": [
+            "I repaired that clock a month ago.",
+            "I was standing outside, trying to get in.",
+            "If they had asked me, I would fixed it in a minute."
+          ],
+          "wrong": 2,
+          "fix": "If they had asked me, I would have fixed it in a minute."
+        },
+        {
+          "suspect": "lowe",
+          "statements": [
+            "I spent three weeks writing the questions.",
+            "I'd gone downstairs for a glass of water when the clock stopped.",
+            "Everybody make mistakes, but my answers are always right."
+          ],
+          "wrong": 2,
+          "fix": "Everybody makes mistakes, but my answers are always right."
+        }
+      ],
+      "timeline": [
+        "Miss Lowe read out the last question.",
+        "She realised that the answer on her card was wrong.",
+        "She went downstairs and pulled out the cable.",
+        "She found the right answer in the encyclopedia."
+      ],
+      "culprit": "lowe",
+      "solution": "Miss Lowe had realised that the answer on her card was wrong, and she was too embarrassed to say so. If she had told the truth, everybody would have understood. Instead, she stopped the clock and looked up the answer. The quiz will be repeated, and so will the applause.",
+      "hint": "Who needed more time: the players, or the person with the answers?"
+    },
+    {
+      "title": "The Wrong Suitcase",
+      "intro": "Two identical suitcases had been left in the lighthouse. One belonged to Marvin the Magician. When he opened it on stage, there was no rabbit, no hat and no cards: only forty-two jars of honey! Was it an accident, or had somebody swapped the suitcases on purpose?",
+      "suspects": [
+        {
+          "id": "bea",
+          "name": "Bea",
+          "role": "a beekeeper",
+          "icon": "🐝"
+        },
+        {
+          "id": "gloria",
+          "name": "Gloria",
+          "role": "Marvin's assistant",
+          "icon": "✨"
+        },
+        {
+          "id": "zoltan",
+          "name": "Zoltan",
+          "role": "another magician",
+          "icon": "🎩"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "The name labels ___ have been swapped on purpose: the glue is still wet.",
+          "options": [
+            "must",
+            "can't",
+            "should"
+          ],
+          "found": "The name labels must have been swapped on purpose: the glue is still wet. The bottle of glue is on the shelf."
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "There's half a letter on the desk: \"___ he listened to me! The rabbit needs a holiday, and so do I.\"",
+          "options": [
+            "If only",
+            "Only if",
+            "I hope"
+          ],
+          "found": "There's half a letter on the desk: \"If only he listened to me! The rabbit needs a holiday, and so do I.\""
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There's half a carrot on the stairs, ___ means that somebody has carried the rabbit up here.",
+          "options": [
+            "which",
+            "that",
+            "what"
+          ],
+          "found": "There's half a carrot on the stairs, which means that somebody has carried the rabbit up here."
+        },
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "At that time, Bea was seen ___ honey on the beach. (sell)",
+          "options": [
+            "selling",
+            "sell",
+            "to selling"
+          ],
+          "found": "At that time, Bea was seen selling honey on the beach. Maggie had been watching her from the window."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "A note on the door says that Zoltan ___ arrived yet at eight o'clock.",
+          "options": [
+            "hadn't",
+            "hasn't",
+            "didn't"
+          ],
+          "found": "A note on the door says that Zoltan hadn't arrived yet at eight o'clock. His train was late."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "bea",
+          "statements": [
+            "I'd packed forty-two jars of honey for the market.",
+            "I was amazed when I opened my suitcase and a hat fell out.",
+            "I wish I have a rabbit, too!"
+          ],
+          "wrong": 2,
+          "fix": "I wish I had a rabbit, too!"
+        },
+        {
+          "suspect": "gloria",
+          "statements": [
+            "I've worked with Marvin for six years.",
+            "He never asks me how do I feel.",
+            "The rabbit is fine. I mean, I hope so."
+          ],
+          "wrong": 1,
+          "fix": "He never asks me how I feel."
+        },
+        {
+          "suspect": "zoltan",
+          "statements": [
+            "My train was delayed, so I arrived after the show.",
+            "Would I like to see him fail? I'd love, but it wasn't me.",
+            "His tricks are old, and so are his jokes."
+          ],
+          "wrong": 1,
+          "fix": "Would I like to see him fail? I'd love to, but it wasn't me."
+        }
+      ],
+      "timeline": [
+        "Gloria asked Marvin for a holiday, but he said no.",
+        "She hid the rabbit in the lighthouse.",
+        "She swapped the labels on the two suitcases.",
+        "Marvin opened the suitcase on stage and found honey."
+      ],
+      "culprit": "gloria",
+      "solution": "Bea was on the beach, and Zoltan hadn't arrived yet. And how did Gloria know that the rabbit was fine? She had hidden it in the lighthouse, because both of them needed a rest. Marvin has finally listened: Gloria is getting two weeks off, and so is the rabbit.",
+      "hint": "Somebody knows that the rabbit is fine. How can they be so sure?"
+    },
+    {
+      "title": "The White Whale",
+      "intro": "Hundreds of tourists have come to see the famous white whale of the bay. It has always been seen at exactly four o'clock, and nobody has ever seen it dive. Otto has looked at the photos, and he believes that the whale is made of plastic. Who's behind it?",
+      "suspects": [
+        {
+          "id": "joy",
+          "name": "Captain Joy",
+          "role": "the woman who runs the whale tours",
+          "icon": "⛵"
+        },
+        {
+          "id": "webb",
+          "name": "Dr Webb",
+          "role": "a marine biologist",
+          "icon": "🔬"
+        },
+        {
+          "id": "arthur",
+          "name": "Arthur",
+          "role": "the owner of the hotel",
+          "icon": "🛎️"
+        }
+      ],
+      "clues": [
+        {
+          "spot": "window",
+          "label": "The window",
+          "sentence": "From the window, the whale seems to ___ moving, but it's only the waves.",
+          "options": [
+            "be",
+            "being",
+            "been"
+          ],
+          "found": "From the window, the whale seems to be moving, but it's only the waves."
+        },
+        {
+          "spot": "shelf",
+          "label": "The shelf",
+          "sentence": "There's a huge pump on the shelf. Somebody ___ have used it to blow something up.",
+          "options": [
+            "must",
+            "can't",
+            "would"
+          ],
+          "found": "There's a huge pump on the shelf. Somebody must have used it to blow something up. Something very big!"
+        },
+        {
+          "spot": "desk",
+          "label": "The desk",
+          "sentence": "On the desk is a bill for white plastic, which had ___ to \"Room 12\". (deliver)",
+          "options": [
+            "been delivered",
+            "delivered",
+            "being delivered"
+          ],
+          "found": "On the desk is a bill for white plastic, which had been delivered to \"Room 12\". But the lighthouse hasn't got twelve rooms!"
+        },
+        {
+          "spot": "stairs",
+          "label": "The stairs",
+          "sentence": "There are scratches on the stairs, as if something heavy ___ down them. (drag)",
+          "options": [
+            "had been dragged",
+            "had dragged",
+            "has been dragging"
+          ],
+          "found": "There are scratches on the stairs, as if something heavy had been dragged down them."
+        },
+        {
+          "spot": "door",
+          "label": "The door",
+          "sentence": "Everyone ___ has touched the whale says the same thing: it smells of new shoes.",
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "found": "Everyone who has touched the whale says the same thing: it smells of new shoes. There's a list of their names on the door."
+        }
+      ],
+      "interviews": [
+        {
+          "suspect": "joy",
+          "statements": [
+            "I've seen real whales, and they don't float on one side.",
+            "My tours are full, but I'd rather tell people the truth.",
+            "I suggested to call a scientist."
+          ],
+          "wrong": 2,
+          "fix": "I suggested calling a scientist."
+        },
+        {
+          "suspect": "webb",
+          "statements": [
+            "If it were a real whale, it would come up to breathe.",
+            "Nobody have let me go near it.",
+            "I told everyone that something was wrong."
+          ],
+          "wrong": 1,
+          "fix": "Nobody has let me go near it."
+        },
+        {
+          "suspect": "arthur",
+          "statements": [
+            "All my rooms have been booked since the whale arrived.",
+            "I wish I know where it came from.",
+            "It can't be plastic! A plastic whale costs at least two thousand dollars."
+          ],
+          "wrong": 1,
+          "fix": "I wish I knew where it came from."
+        }
+      ],
+      "timeline": [
+        "The hotel had been empty all spring.",
+        "Arthur ordered a whale made of white plastic.",
+        "He pulled it out to sea behind a small boat.",
+        "Tourists came from everywhere, and his rooms filled up."
+      ],
+      "culprit": "arthur",
+      "solution": "How did Arthur know what a plastic whale costs? The plastic had been delivered to Room 12 of his hotel! He has had to give the tourists their money back, but the whale is still there. The children have never had such a good bouncy castle.",
+      "hint": "One of them knows exactly how much a plastic whale costs."
+    }
+  ]
 }

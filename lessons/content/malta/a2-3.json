@@ -1,0 +1,146 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 3,
+ "title": "The Boats with Eyes",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Pawlu, a fisherman in Malta",
+  "script": "Good morning! Do you like my boat? She's a luzzu, and she's older than me. My grandfather built her. I paint her twice a year: blue, yellow, red and green. Now look at the front. Can you see the two eyes? They help the boat to see in the dark, and they keep us safe. That's the story, anyway. Once, I painted only one eye, and then the phone rang. I forgot about the other one! The next day, we went the wrong way for an hour. My wife said, \"Pawlu, the boat is winking!\" So now, I always paint the eyes first. And after that, I have a coffee.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Who built the boat?",
+    "options": [
+     "Pawlu's grandfather",
+     "Pawlu's wife",
+     "Pawlu"
+    ],
+    "explain": "\"My grandfather built her.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How often does Pawlu paint the boat?",
+    "options": [
+     "twice a year",
+     "every month",
+     "once a year"
+    ],
+    "explain": "\"I paint her twice a year.\""
+   },
+   {
+    "type": "tf",
+    "q": "One day, the boat had only one eye.",
+    "answer": "true",
+    "explain": "\"Once, I painted only one eye.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Pawlu do first now?",
+    "options": [
+     "He paints the eyes.",
+     "He has a coffee.",
+     "He phones his wife."
+    ],
+    "explain": "\"So now, I always paint the eyes first.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Boats That Look at You",
+  "paragraphs": [
+   "Go to Marsaxlokk, a fishing village in the south of Malta, and look at the harbour. The harbour is looking at you, too! The boats there have eyes.",
+   "These boats are called luzzus. They are made of wood, and fishermen paint them in bright colours: blue, yellow, red and green. On the front of many boats, there are two big eyes. The idea is very old. Some people think that it came to Malta with sailors from the east, almost three thousand years ago. Fishermen say that the eyes protect them at sea.",
+   "The colours tell a story, too. In the past, each village had its own colour for one part of the boat. A man on the beach saw a boat far away and said, \"Look, red! That boat is from St Paul's Bay.\" This part of the boat has a funny name. It's called the moustache!",
+   "Today, many fishermen have modern boats without eyes. But the old luzzus are still in the harbour, and tourists love taking photos of them. The boats don't mind. They never blink."
+  ],
+  "glossary": [
+   {
+    "word": "harbour",
+    "meaning": "a safe place for boats next to the land",
+    "es": "puerto",
+    "ca": "port"
+   },
+   {
+    "word": "bright",
+    "meaning": "strong and easy to see",
+    "es": "vivos, intensos",
+    "ca": "vius, intensos"
+   },
+   {
+    "word": "sailors",
+    "meaning": "people who work on ships",
+    "es": "marineros",
+    "ca": "mariners"
+   },
+   {
+    "word": "protect",
+    "meaning": "keep somebody safe",
+    "es": "protegen",
+    "ca": "protegeixen"
+   },
+   {
+    "word": "blink",
+    "meaning": "close and open your eyes quickly",
+    "es": "parpadean",
+    "ca": "parpellegen"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is special about the boats?",
+    "options": [
+     "They have eyes.",
+     "They can talk.",
+     "They are very fast."
+    ],
+    "explain": "\"The boats there have eyes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What are the boats made of?",
+    "options": [
+     "wood",
+     "metal",
+     "plastic"
+    ],
+    "explain": "\"They are made of wood.\""
+   },
+   {
+    "type": "tf",
+    "q": "The eyes are a new idea.",
+    "answer": "false",
+    "explain": "\"The idea is very old.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why could people say where a boat was from?",
+    "options": [
+     "Each village had its own colour.",
+     "Each boat had a flag.",
+     "The village's name was on the boat."
+    ],
+    "explain": "\"In the past, each village had its own colour for one part of the boat.\""
+   },
+   {
+    "type": "tf",
+    "q": "One part of the boat has a funny name.",
+    "answer": "true",
+    "explain": "\"It's called the moustache!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do tourists love doing?",
+    "options": [
+     "taking photos of the boats",
+     "painting the boats",
+     "sleeping on the boats"
+    ],
+    "explain": "\"Tourists love taking photos of them.\""
+   }
+  ]
+ }
+}

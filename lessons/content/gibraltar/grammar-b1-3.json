@@ -1,0 +1,134 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Most of Us, None of Them",
+ "topic": "most of, some of, none of, both of, neither of",
+ "explain": [
+  "**most / some / all** + noun = in general: ***Most people** like music.* (never *the most people*)",
+  "**most of / some of / none of** + **the, my, these, us, them**: *most of **the** players, some of **my** friends, none of **us***.",
+  "**none of** goes with a **positive** verb: *None of us **knew** the song.* (never *none of us didn't know*)",
+  "**For two:** **both of** = the two, **neither of** = not one and not the other: ***Both of them** stop. **Neither of them** gets the ball.*",
+  "You can also say *half of, a few of, many of, lots of, one of* + **the, my, us, them**: ***One of my** brothers is a dentist.*"
+ ],
+ "examples": [
+  {
+   "en": "**Most of the** players have other jobs.",
+   "note": "the players in this team: most of the"
+  },
+  {
+   "en": "**Most people** love pizza.",
+   "note": "people in general: no of, no the"
+  },
+  {
+   "en": "**None of us** cared.",
+   "note": "none of + positive verb"
+  },
+  {
+   "en": "**Both of my** uncles are called Kevin.",
+   "note": "two people: both of"
+  }
+ ],
+ "es": "*La mayoría de la gente* = ***most people*** (no *the most of people*), pero *la mayoría de mis amigos* = *most **of my** friends*. *Ninguno de nosotros lo sabía* = *None of us **knew*** (verbo afirmativo). Para dos: *los dos* = ***both of them***; *ninguno de los dos* = ***neither of them***.",
+ "ca": "*La majoria de la gent* = ***most people*** (no *the most of people*), però *la majoria dels meus amics* = *most **of my** friends*. *Cap de nosaltres no ho sabia* = *None of us **knew*** (verb afirmatiu). Per a dos: *tots dos* = ***both of them***; *cap dels dos* = ***neither of them***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ people in my street have a dog.",
+   "options": [
+    "Most",
+    "Most of",
+    "The most"
+   ],
+   "explain": "Without *the, my, these…*: **most** + noun."
+  },
+  {
+   "type": "mcq",
+   "q": "I've got two sisters, and ___ them can swim very fast.",
+   "options": [
+    "both of",
+    "most of",
+    "both"
+   ],
+   "explain": "Two people: **both of them**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ of us had an umbrella, so we got very wet.",
+   "options": [
+    "None",
+    "Nobody",
+    "No"
+   ],
+   "explain": "**None of us** + positive verb."
+  },
+  {
+   "type": "gap",
+   "q": "Most ___ my friends live near the school.",
+   "answer": "of",
+   "explain": "Before *my*: **most of**."
+  },
+  {
+   "type": "gap",
+   "q": "We tried two doors, but ___ of them was open. (none / neither)",
+   "answer": "neither",
+   "explain": "Two doors, not one and not the other: **neither of**."
+  },
+  {
+   "type": "gap",
+   "q": "Look, the box is empty! ___ of the biscuits are left. (Some / None)",
+   "answer": "None",
+   "explain": "Zero biscuits: **none of**."
+  },
+  {
+   "type": "fix",
+   "q": "The most of the players have jobs.",
+   "answer": "Most of the players have jobs.",
+   "explain": "**Most of the…**, never *the most of the…*"
+  },
+  {
+   "type": "fix",
+   "q": "None of us didn't know the song.",
+   "answer": "None of us knew the song.",
+   "explain": "**None** is already negative, so the verb is positive."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Both",
+    "of",
+    "my",
+    "grandfathers",
+    "played",
+    "for",
+    "the",
+    "same",
+    "team"
+   ],
+   "answer": "Both of my grandfathers played for the same team",
+   "accept": [
+    "Both of my grandfathers played for the same team."
+   ],
+   "explain": "Two people: **both of my**…"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Some",
+    "of",
+    "the",
+    "best",
+    "ideas",
+    "come",
+    "in",
+    "the",
+    "shower"
+   ],
+   "answer": "Some of the best ideas come in the shower",
+   "accept": [
+    "Some of the best ideas come in the shower."
+   ],
+   "explain": "**some of** + *the*."
+  }
+ ]
+}

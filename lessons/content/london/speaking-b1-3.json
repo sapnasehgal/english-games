@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Something I Got Wrong",
+ "task": "Everybody gets things wrong, even scientists! Tell the class about **something you believed that wasn't true**, or **something you got wrong**. Say **what you believed**, **how you found out** and **what you learned**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Ben",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Day the World Got Its Colours",
+  "parts": [
+   {
+    "label": "What I believed",
+    "text": "When I was little, I got something completely wrong. I believed that people in old films really lived in a black and white world. I thought that one day, somebody switched the colours on!",
+    "note": "Start with the **mistake**. Make your listeners smile."
+   },
+   {
+    "label": "How I found out",
+    "text": "One evening, I asked my grandma if the grass was grey when she was a girl. She laughed so much that she had to sit down. Then she opened a box and showed me a bright green dress from 1962. The past was just as colourful as the present!",
+    "note": "Tell the **story** of how you learned the truth."
+   },
+   {
+    "label": "What I learned",
+    "text": "I felt a bit silly, but I learned something important. It's much better to ask a strange question than to be wrong for ever. And yes, my grandma still tells this story every Christmas. Thanks for listening.",
+    "note": "Finish with **what you learned**."
+   }
+  ]
+ },
+ "useful": [
+  "When I was little, I believed that…",
+  "I was sure that…",
+  "Then one day,…",
+  "I found out that…",
+  "It was much … than I thought.",
+  "I felt a bit…",
+  "What I learned is that…",
+  "Thanks for listening."
+ ],
+ "think": [
+  "What did you believe? How old were you?",
+  "Why did it seem true?",
+  "How did you find out? Who told you?",
+  "How did you feel, and what did you learn?"
+ ],
+ "cards": [
+  {
+   "label": "What I believed",
+   "hint": "The mistake"
+  },
+  {
+   "label": "How I found out",
+   "hint": "Who? When? How?"
+  },
+  {
+   "label": "What I learned",
+   "hint": "Feeling + lesson"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I explained what I believed and why.",
+  "I told the story in the past tense.",
+  "I used a comparison (for example: *much better than*, *not as … as*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it easy for you to say \"I was wrong\"? Why, or why not?",
+  "What will people in a hundred years laugh at, do you think?",
+  "What do people often get wrong about your country?",
+  "Is it better to be right or to be kind?"
+ ]
+}

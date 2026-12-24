@@ -1,0 +1,145 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Not Entirely Unlike a Disaster",
+ "topic": "Irony and understatement",
+ "explain": [
+  "**Understatement** says less than you mean: *It was **rather** a surprise* (= a huge shock). *There's been **a slight** problem* (= run!). Useful words: **rather, somewhat, a bit, slightly, a touch, not ideal**.",
+  "**Litotes** says something by denying its opposite: ***not bad**, **not unkind**, **not entirely unlike**, **no small** achievement, **not exactly** a genius*. The effect is dry, careful or mocking.",
+  "**Politely devastating:** *could have gone better, leaves something to be desired, was less than thrilled, is not known for his patience, I can't say I noticed.*",
+  "**The wrong size:** treat trivial things as if they were tragic, or tragic things as if they were trivial: *To lose one parent may be regarded as a misfortune; to lose both looks like carelessness.*",
+  "Keep a **straight face**. Formal grammar (*one, may be regarded as, I would strongly advise*) makes the joke stronger, and an exclamation mark usually kills it."
+ ],
+ "examples": [
+  {
+   "en": "The concert was **not an unqualified success**.",
+   "note": "= it was a disaster; two negatives, one dry smile"
+  },
+  {
+   "en": "He was **somewhat surprised** to find a goat in the kitchen.",
+   "note": "= anyone else would have screamed"
+  },
+  {
+   "en": "My singing **leaves something to be desired**.",
+   "note": "= I sing terribly"
+  },
+  {
+   "en": "She is **not exactly known for** her punctuality.",
+   "note": "= she is always late"
+  }
+ ],
+ "es": "La ironía inglesa suele decir menos de lo que piensa: *not bad* puede ser un gran elogio, y *quite interesting* o *with respect*, todo lo contrario. Ojo: *I can't say I enjoyed it* = *no me gustó nada*.",
+ "ca": "La ironia anglesa sol dir menys del que pensa: *not bad* pot ser un gran elogi, i *quite interesting* o *with respect*, tot el contrari. Compte: *I can't say I enjoyed it* = *no em va agradar gens*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The roof fell in during the wedding, which was ___ ideal.",
+   "options": [
+    "less than",
+    "more than",
+    "rather than"
+   ],
+   "explain": "**less than ideal** = terrible, said politely."
+  },
+  {
+   "type": "mcq",
+   "q": "He's failed his driving test nine times, so he's not ___ a natural driver.",
+   "options": [
+    "exactly",
+    "hardly",
+    "scarcely"
+   ],
+   "explain": "**not exactly** = not at all. *Hardly* and *scarcely* are already negative."
+  },
+  {
+   "type": "mcq",
+   "q": "Swimming the Channel at seventy is no ___ achievement.",
+   "options": [
+    "small",
+    "big",
+    "great"
+   ],
+   "explain": "**no small achievement** = a very big one."
+  },
+  {
+   "type": "gap",
+   "q": "My cooking leaves something to be ___. Last week, it left the kitchen on fire.",
+   "answer": "desired",
+   "explain": "**leave something to be desired** = not be good enough."
+  },
+  {
+   "type": "gap",
+   "q": "The meeting could have ___ better: two people cried and one threw a chair.",
+   "answer": "gone",
+   "explain": "**could have gone better** = went very badly."
+  },
+  {
+   "type": "gap",
+   "q": "It was not ___ unlike being interviewed by a crocodile. (= in some ways similar)",
+   "answer": "entirely",
+   "accept": [
+    "altogether",
+    "completely",
+    "totally"
+   ],
+   "explain": "**not entirely unlike** = rather like, in a dry, humorous way."
+  },
+  {
+   "type": "fix",
+   "q": "I can't say I didn't enjoyed it.",
+   "answer": "I can't say I enjoyed it.",
+   "accept": [
+    "I can't say that I enjoyed it.",
+    "I can't say I didn't enjoy it.",
+    "I cannot say I enjoyed it."
+   ],
+   "explain": "**I can't say I** + past simple = I really didn't."
+  },
+  {
+   "type": "fix",
+   "q": "Her reaction was no exactly enthusiastic.",
+   "answer": "Her reaction was not exactly enthusiastic.",
+   "accept": [
+    "Her reaction wasn't exactly enthusiastic."
+   ],
+   "explain": "**not exactly** + adjective."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "evening",
+    "was",
+    "not",
+    "an",
+    "entirely",
+    "unqualified",
+    "success"
+   ],
+   "answer": "The evening was not an entirely unqualified success",
+   "accept": [
+    "The evening was not an entirely unqualified success."
+   ],
+   "explain": "**not an unqualified success** = a failure, politely."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "not",
+    "generally",
+    "known",
+    "for",
+    "his",
+    "patience"
+   ],
+   "answer": "He is not generally known for his patience",
+   "accept": [
+    "He is not generally known for his patience."
+   ],
+   "explain": "**not known for** = he has none at all."
+  }
+ ]
+}

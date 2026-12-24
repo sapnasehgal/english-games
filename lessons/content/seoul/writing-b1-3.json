@@ -1,0 +1,99 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "A Sport for Everybody",
+ "task": "You see this in an English-language magazine for students: **Articles wanted: A sport for everybody! Which sport or activity can everybody enjoy, and why? How do you start? What mistake do beginners often make?** Write your **article**. We'll print the best one!",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "All You Need Is a Kitchen Table",
+  "parts": [
+   {
+    "label": "Catch the reader",
+    "text": "Do you think that you hate sports? Maybe you've never tried the right one.",
+    "note": "Start with a **question** for your reader."
+   },
+   {
+    "label": "Why it's for everybody",
+    "text": "My favorite is table tennis. My grandpa is seventy-six, and he enjoys beating me every Sunday. You don't need to be tall, strong, or fast. You don't even need a real table. We started playing in the kitchen, with cereal boxes for a net!",
+    "note": "Say **which sport** it is and **why anybody can do it**."
+   },
+   {
+    "label": "How to start",
+    "text": "First, buy two cheap paddles. Then ask somebody to play with you for ten minutes a day. Don't try to win. Just keep the ball on the table. When you can hit it twenty times without stopping, you're a real player.",
+    "note": "Give **two or three easy steps**. Use *first, then, when*."
+   },
+   {
+    "label": "A mistake to avoid",
+    "text": "Beginners often hit the ball too hard. I did, too. I decided to show my grandpa how strong I was, and the ball landed in his coffee. He kept playing, and he won. So stay calm, practice a little every day, and move the coffee.",
+    "note": "Describe a **typical mistake** with a short, funny story."
+   }
+  ]
+ },
+ "useful": [
+  "Do you think that you hate…?",
+  "You don't need to be…",
+  "I enjoy … because…",
+  "First,… Then…",
+  "Keep …-ing",
+  "Don't give up!",
+  "Beginners often…",
+  "Avoid …-ing",
+  "Why not try it this weekend?"
+ ],
+ "think": [
+  "Which sport or activity can everybody enjoy?",
+  "Who do you know who does it? What's special about that person?",
+  "What are the first steps?",
+  "What mistake did you make when you started?"
+ ],
+ "plan": [
+  {
+   "label": "Catch the reader",
+   "hint": "A question for the reader",
+   "starters": [
+    "Do you…?",
+    "Have you ever…?"
+   ]
+  },
+  {
+   "label": "Why it's for everybody",
+   "hint": "Which sport? Why?",
+   "starters": [
+    "My favorite is…",
+    "You don't need to…",
+    "I enjoy…"
+   ]
+  },
+  {
+   "label": "How to start",
+   "hint": "Two or three easy steps",
+   "starters": [
+    "First,…",
+    "Then…",
+    "Keep …-ing"
+   ]
+  },
+  {
+   "label": "A mistake to avoid",
+   "hint": "A typical mistake + last advice",
+   "starters": [
+    "Beginners often…",
+    "I decided to…, but…",
+    "So…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first line is a question or a surprise.",
+  "I explained why everybody can do it.",
+  "I gave clear first steps.",
+  "I used at least two verbs + **-ing** and two verbs + **to**.",
+  "I told a short story about a mistake."
+ ],
+ "improve": "Check three verbs. Do they need **-ing** or **to**? (for example: *I enjoy **playing**, I decided **to try**, keep **going***)."
+}

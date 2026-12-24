@@ -1,0 +1,132 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Why? To Fly a Giant Dog!",
+ "topic": "to + verb, to say why",
+ "explain": [
+  "Use **to + verb** to say **why** somebody does something: *I'm here **to help** with the balloon.*",
+  "It answers the question *Why…?*: *Why did you go to the store? **To buy** some socks.*",
+  "After **to**, always use the base verb, also in stories about the past: *She went to the park **to see** the parade.* (not *to saw*)",
+  "Don't use *for* + verb: *I came **to learn** English.* (not *for learn*, not *for to learn*)",
+  "With a **noun**, use **for**: *I went to the store **for milk**.* = *I went to the store **to buy** milk.*"
+ ],
+ "examples": [
+  {
+   "en": "We got up early **to see** the parade.",
+   "note": "to + base verb = why we got up early"
+  },
+  {
+   "en": "I use this app **to practice** my English.",
+   "note": "to + base verb = why I use it"
+  },
+  {
+   "en": "**Why** are you running? **To catch** the bus!",
+   "note": "a short answer with to + verb"
+  },
+  {
+   "en": "He went to the bakery **for some bread**.",
+   "note": "for + noun"
+  }
+ ],
+ "es": "*Para + infinitivo* = **to + verbo**, sin *for*: *He venido para ayudar* = *I came **to help*** (no *for help*, no *for to help*).",
+ "ca": "*Per + infinitiu* = **to + verb**, sense *for*: *He vingut per ajudar* = *I came **to help*** (no *for help*, no *for to help*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I went to the store ___ some milk.",
+   "options": [
+    "to buy",
+    "for buy",
+    "to bought"
+   ],
+   "explain": "To say why: **to** + base verb."
+  },
+  {
+   "type": "mcq",
+   "q": "She's wearing a big coat ___ warm.",
+   "options": [
+    "to keep",
+    "for keep",
+    "keeps"
+   ],
+   "explain": "To say why: **to** + base verb."
+  },
+  {
+   "type": "mcq",
+   "q": "We went to the bakery ___ bread.",
+   "options": [
+    "for",
+    "to",
+    "at"
+   ],
+   "explain": "*Bread* is a noun, so we use **for**."
+  },
+  {
+   "type": "gap",
+   "q": "Why did you call me? ___ say happy birthday!",
+   "answer": "To",
+   "explain": "A short answer to *Why?*: **To** + base verb."
+  },
+  {
+   "type": "gap",
+   "q": "He went to New York ___ see the parade.",
+   "answer": "to",
+   "explain": "**to** + base verb = why he went."
+  },
+  {
+   "type": "gap",
+   "q": "I use my phone to ___ photos. (take)",
+   "answer": "take",
+   "explain": "After **to**, use the base verb."
+  },
+  {
+   "type": "fix",
+   "q": "I came here for learn English.",
+   "answer": "I came here to learn English.",
+   "explain": "Use **to** + verb, not *for* + verb."
+  },
+  {
+   "type": "fix",
+   "q": "She went to the park to saw the balloons.",
+   "answer": "She went to the park to see the balloons.",
+   "explain": "After **to**, use the base verb, also in the past."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "got",
+    "up",
+    "early",
+    "to",
+    "see",
+    "the",
+    "parade"
+   ],
+   "answer": "We got up early to see the parade",
+   "accept": [
+    "We got up early to see the parade."
+   ],
+   "explain": "**to** + base verb = why we got up early."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "use",
+    "your",
+    "phone",
+    "to",
+    "learn",
+    "English"
+   ],
+   "answer": "Do you use your phone to learn English",
+   "accept": [
+    "Do you use your phone to learn English?"
+   ],
+   "explain": "**to** + base verb = why you use it."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 3,
+ "title": "The Secret at the Top",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Nina, an architect who gives skyscraper tours",
+  "script": "OK, heads up, everyone. Literally, please look up! That silver crown is the Chrysler Building, and I want to tell you how it won. In 1929, two architects were racing to build the tallest building in the city. They used to be business partners, and let's just say that they weren't sending each other birthday cards anymore. William Van Alen was here, on 42nd Street. Craig Severance was downtown, at 40 Wall Street. The newspapers loved it. Then Severance's building reached nine hundred and twenty-seven feet, and he must have been pretty pleased with himself. What he didn't know was that Van Alen was hiding something inside his roof: a steel spire, a hundred and eighty-five feet long, in pieces, waiting. On October 23, his workers lifted it out through the top and fixed it in place. You know how long that took? Ninety minutes. I've waited longer than that for a table for two in this neighborhood. And suddenly, the Chrysler Building was by far the tallest building in the world. Here's the part I love the most, though. It was easily the biggest secret in New York, and nobody had told the newspapers.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Nina suggest about the two architects?",
+    "options": [
+     "Their relationship had gone wrong.",
+     "They had never met in person.",
+     "They were planning one tower together."
+    ],
+    "explain": "They used to be partners, but \"they weren't sending each other birthday cards anymore\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was hidden inside the roof?",
+    "options": [
+     "part of a spire",
+     "the original drawings",
+     "a team of reporters"
+    ],
+    "explain": "\"A steel spire, a hundred and eighty-five feet long, in pieces, waiting.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Nina talk about waiting for a table?",
+    "options": [
+     "to show how quickly the work was done",
+     "to complain about the restaurants",
+     "to explain why she arrived late"
+    ],
+    "explain": "It only took \"ninety minutes\", and she has \"waited longer than that for a table for two\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Severance congratulated Van Alen when he heard the news.",
+    "answer": "ng",
+    "explain": "Nina doesn't tell us how Severance reacted."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "A Very Tall Argument",
+  "paragraphs": [
+   "For forty years, the tallest structure in the world was not in New York. It was in Paris. The Eiffel Tower, completed in 1889, was nearly a thousand feet high, and nothing in Manhattan was anywhere near as tall. The city's record holder, the Woolworth Building, stopped at 792 feet. Then came the late 1920s, with plenty of money, plenty of steel and a good deal of pride.",
+   "Two projects soon pulled ahead of the rest. On 42nd Street, the car maker Walter Chrysler wanted an office tower that nobody could ignore, and his architect was William Van Alen. Downtown, another tower was going up at 40 Wall Street, and one of its architects was Craig Severance, Van Alen's former partner. Both buildings grew on paper before they grew in the air. Chrysler's plan began at 808 feet; by the fall of 1929, the newspapers had been told 905. The Wall Street tower finished at 927 feet, only slightly higher, but high enough to win.",
+   "Except that it didn't win. The number in the newspapers was not the whole story. Inside the shining dome of the Chrysler Building, workers had been secretly putting together a steel spire that measured 185 feet from end to end. On October 23, they raised it through the roof in about an hour and a half. The building was now 1,046 feet high. It was by far the tallest in the world, and it had even beaten the Eiffel Tower.",
+   "The celebration was short. The very next day, the stock market began to crash, and the good times were over. The record didn't last long either. In 1931, the Empire State Building, which is about 200 feet higher, took the title, and it kept it for decades.",
+   "Today, neither tower comes anywhere near the top of the list. The Burj Khalifa in Dubai is more than two and a half times as tall as the Chrysler Building. And yet ask visitors which skyscraper in New York is the most beautiful, and see how many of them point at that silver crown. Being the tallest is nice while it lasts. Being loved lasts a lot longer."
+  ],
+  "glossary": [
+   {
+    "word": "spire",
+    "meaning": "a tall, thin, pointed part on top of a building",
+    "es": "aguja, chapitel",
+    "ca": "agulla"
+   },
+   {
+    "word": "pride",
+    "meaning": "the feeling that you are pleased with yourself and what you do",
+    "es": "orgullo",
+    "ca": "orgull"
+   },
+   {
+    "word": "dome",
+    "meaning": "a round roof",
+    "es": "cúpula",
+    "ca": "cúpula"
+   },
+   {
+    "word": "crash",
+    "meaning": "fall suddenly in value",
+    "es": "hundirse, desplomarse",
+    "ca": "enfonsar-se"
+   },
+   {
+    "word": "raised",
+    "meaning": "lifted to a higher position",
+    "es": "levantaron, izaron",
+    "ca": "van alçar, van hissar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do we learn about New York before the late 1920s?",
+    "options": [
+     "Its towers were much lower than the Eiffel Tower.",
+     "It had no buildings over 500 feet.",
+     "It didn't want any tall buildings."
+    ],
+    "explain": "\"Nothing in Manhattan was anywhere near as tall.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"grew on paper before they grew in the air\" mean?",
+    "options": [
+     "The planned heights kept changing.",
+     "The towers were made of light material.",
+     "The drawings were sold to newspapers."
+    ],
+    "explain": "The plan \"began at 808 feet\", and later \"the newspapers had been told 905\"."
+   },
+   {
+    "type": "tfng",
+    "q": "When 40 Wall Street was finished, it was a little higher than the height that Chrysler's team had announced.",
+    "answer": "true",
+    "explain": "It \"finished at 927 feet, only slightly higher\" than the 905 feet in the newspapers."
+   },
+   {
+    "type": "tfng",
+    "q": "The spire was the idea of Walter Chrysler's daughter.",
+    "answer": "ng",
+    "explain": "The text doesn't say who had the idea."
+   },
+   {
+    "type": "tfng",
+    "q": "The Chrysler Building was the tallest in the world for over ten years.",
+    "answer": "false",
+    "explain": "\"The record didn't last long either.\" The Empire State Building took the title in 1931."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's conclusion?",
+    "options": [
+     "Beauty matters more than height.",
+     "Height matters more than beauty.",
+     "New York should build higher."
+    ],
+    "explain": "\"Being the tallest is nice while it lasts. Being loved lasts a lot longer.\""
+   }
+  ]
+ }
+}

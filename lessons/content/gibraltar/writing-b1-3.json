@@ -1,0 +1,96 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "The Best Team I've Ever Been In",
+ "task": "You see this notice on an English website for students: **Articles wanted! THE BEST TEAM I'VE EVER BEEN IN. It can be a sports team, a band, a school project or your own family in the kitchen. Who was in it? What did you do together? What makes a good team?** Write your **article**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Four Cooks and Too Much Salt",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "What makes a great team? Talent? Not always! The best team I've ever been in was called Soup Force, and none of us could cook.",
+    "note": "Begin with a **question** or a **surprise**."
+   },
+   {
+    "label": "Who was in it",
+    "text": "There were four of us: my cousins Bea and Rico, my granddad and me. Our town has a soup competition every autumn, and most of the teams are from real restaurants. We had one big pot and two spoons.",
+    "note": "**Who** was in your team? **Where** were you?"
+   },
+   {
+    "label": "What we did",
+    "text": "Both of my cousins wanted to be the boss, so nobody listened to anybody. Then Granddad dropped the salt into the pot. All of it! Suddenly, we were a team. Rico ran for water, Bea cut more potatoes, and I told the judges a very long story.",
+    "note": "Tell **one moment** when you really worked together."
+   },
+   {
+    "label": "What makes a good team",
+    "text": "We didn't win. Some of the judges needed three glasses of water! But I learned something that day. Good teams make mistakes, too. They just laugh first, and then they find a bigger pot.",
+    "note": "Answer the **last question** and finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "What makes a great team?",
+  "There were four of us:…",
+  "Most of us…",
+  "Both of my…",
+  "None of us could…",
+  "Suddenly, we…",
+  "Some of the…",
+  "I learned that a good team…"
+ ],
+ "think": [
+  "Which team or group will you write about? Who was in it?",
+  "What did you do together?",
+  "What went wrong? What was funny?",
+  "In your opinion, what makes a good team?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "A question or a surprise",
+   "starters": [
+    "What makes…?",
+    "The best team I've ever been in…"
+   ]
+  },
+  {
+   "label": "Who was in it",
+   "hint": "People + place",
+   "starters": [
+    "There were… of us:…",
+    "Most of us…"
+   ]
+  },
+  {
+   "label": "What we did",
+   "hint": "One moment",
+   "starters": [
+    "Both of…",
+    "Then,…",
+    "Suddenly,…"
+   ]
+  },
+  {
+   "label": "What makes a good team",
+   "hint": "Your opinion",
+   "starters": [
+    "We didn't…, but…",
+    "I learned that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first sentence makes people want to read on.",
+  "I answered the three questions in the notice.",
+  "I used **most of, some of, none of** or **both of** at least three times.",
+  "**None of us** has a positive verb.",
+  "My last sentence is easy to remember."
+ ],
+ "improve": "Look at *most, some, none* and *both*. Is there *the, my, us* or *them* after them? Then you need **of**."
+}

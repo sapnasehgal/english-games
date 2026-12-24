@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Joke Nobody Could Translate",
+ "task": "Every family, class or language has **a joke or an expression that doesn't travel**. Tell us about **one of yours**. Explain **where it comes from**, **what happens when you try to translate it**, and **what that has taught you** about language or people. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Elif",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Cabbage",
+  "parts": [
+   {
+    "label": "The joke",
+    "text": "Every family has a joke that doesn't travel. Ours is one word: cabbage. My grandfather was almost deaf, and at his birthday party, somebody asked him how old he was. He thought about it for a while and said, \"Cabbage, please, but only a little.\" That was twenty years ago. Ever since, when somebody's answer has nothing to do with the question, one of us says, very quietly, \"Cabbage.\"",
+    "note": "Tell the **story behind the joke**, simply and in order."
+   },
+   {
+    "label": "Trying to translate it",
+    "text": "Last summer, I tried it on a friend from Scotland. We were at a station, I asked a man when the next train was, and he said, \"Lovely hat.\" I looked at her and said, \"Cabbage.\" Nothing. So I explained. Grandfather, birthday, deaf ear. She nodded politely, the way you would at a museum. She'd understood every word. The joke wasn't there. To get it, you had to have been at that table, and she hadn't.",
+    "note": "Show the moment when it **fails**. What was missing?"
+   },
+   {
+    "label": "What I've learned",
+    "text": "I used to think that some jokes can't be translated because of the words. Now I think it's the people who are missing. A word takes a second. A grandfather takes longer. But here's the good news. A week later, I called her to ask if she'd got home safely. There was a long pause. And then she said, \"Cabbage.\" Best thing I've ever heard in English. Thank you.",
+    "note": "Finish with **what it taught you**, and one last surprise."
+   }
+  ]
+ },
+ "useful": [
+  "Ours is one word:…",
+  "Ever since,…",
+  "I tried it on a friend from…",
+  "She'd understood every word, but…",
+  "You had to have been there.",
+  "I used to think that…, but now…",
+  "Here's the good news.",
+  "Best thing I've ever…"
+ ],
+ "think": [
+  "Which joke, word or expression can't you translate? Where does it come from?",
+  "Have you ever tried to explain it? What happened?",
+  "What was missing: the word, the situation or the people?",
+  "What does it say about your family, your friends or your language?"
+ ],
+ "cards": [
+  {
+   "label": "The joke",
+   "hint": "Where it comes from"
+  },
+  {
+   "label": "Trying to translate it",
+   "hint": "What went wrong"
+  },
+  {
+   "label": "What I've learned",
+   "hint": "Words or people?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I told the story behind the joke clearly.",
+  "I explained why it doesn't travel.",
+  "I left out words that weren't necessary, as in real conversation.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Subtitles or dubbing: which do people prefer in your country, and why?",
+  "Is it all right for a translator to change Seoul to Oxford?",
+  "Can you be funny in a foreign language? Are you the same person?",
+  "Which word from your language does English need?"
+ ]
+}

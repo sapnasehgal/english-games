@@ -1,0 +1,85 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "My Lucky Thing",
+ "task": "You get an email from Luca in Malta. He writes: \"My grandfather's boat has two eyes, and they bring him luck! **Have you got a lucky thing? What does it look like? When do you use it, and does it work?**\" Write an **email** to answer Luca's questions. (No lucky thing? Invent one!)",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Sock That Helps with Tests",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Luca,\nThank you for your email! I love the boat with eyes. Yes, I've got a lucky thing, too. It's a sock.",
+    "note": "**Say hello** and answer the first question."
+   },
+   {
+    "label": "My lucky thing",
+    "text": "It's green, and it has a small hole in it. The hole is from my dog. I only have one, because the other sock is somewhere in the garden.",
+    "note": "Describe it: **colour, size, a funny detail**."
+   },
+   {
+    "label": "Does it work?",
+    "text": "I wear the sock when I have a test. Last week, I got nine out of ten! But I also studied for three hours.\nWhat do you do for good luck?\nBye for now,\nRobin",
+    "note": "Say **when you use it** and if it works. **Ask Luca a question.**"
+   }
+  ]
+ },
+ "useful": [
+  "Hi Luca,",
+  "Thank you for your email!",
+  "I've got a lucky…",
+  "It's…, and it has…",
+  "I wear it / take it with me when…",
+  "Last week,…",
+  "What do you do for good luck?",
+  "Bye for now,"
+ ],
+ "think": [
+  "What is your lucky thing? (You can invent one.)",
+  "What does it look like? Where did you get it?",
+  "When do you use it?",
+  "Did it ever work? What happened?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + yes or no",
+   "starters": [
+    "Hi Luca,",
+    "Thank you for…",
+    "I've got…"
+   ]
+  },
+  {
+   "label": "My lucky thing",
+   "hint": "Colour, size, a funny detail",
+   "starters": [
+    "It's…",
+    "It has…",
+    "I got it from…"
+   ]
+  },
+  {
+   "label": "Does it work?",
+   "hint": "When? + a question",
+   "starters": [
+    "I use it when…",
+    "Last…,…",
+    "And you?…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said hello and goodbye.",
+  "I described my lucky thing.",
+  "I said when I use it.",
+  "I checked **a / an, the** and **nothing**.",
+  "I asked Luca a question."
+ ],
+ "improve": "Look at every noun. Is it the **first** time (**a / an**), do we **know** it (**the**), or is it **in general** (**nothing**)?"
+}

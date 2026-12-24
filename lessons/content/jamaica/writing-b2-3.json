@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "What the Witness Saw",
+ "task": "Write a **story** that is told by **a witness**. Somebody saw or heard something strange: in a market, on a train, at school, in the house opposite… Your story must include the sentence **I know what I saw.** Include **at least three things that the witness saw or heard**, and give your readers **a surprise**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "The Man with the Goldfish",
+  "parts": [
+   {
+    "label": "What I saw",
+    "text": "I know what I saw. I was having breakfast on the balcony, and I saw a man climb through the window of the flat opposite. He was carrying a bucket, a cloth and, this is the important part, a goldfish.",
+    "note": "Begin with the **strangest thing**. Where was the witness?"
+   },
+   {
+    "label": "What I heard",
+    "text": "I noticed the curtain moving. I heard something fall, and then I heard him singing. A burglar who sings! I called the police. \"Did you see him take anything?\" asked the officer. \"No,\" I said, \"but I saw him bring something.\" There was a long silence on the phone.",
+    "note": "Add **sounds**. How do other people react?"
+   },
+   {
+    "label": "The truth",
+    "text": "Ten minutes later, half the street was standing at the door. We heard footsteps coming down the stairs, and there he was, with wet hands. \"I'm the window cleaner,\" he said. \"Last week, I broke Mrs Abara's fish bowl by accident, and the fish… well. She's coming home tonight. Please don't tell her.\"",
+    "note": "Now the **surprise**: what was really going on?"
+   },
+   {
+    "label": "The end",
+    "text": "Everybody looked at me, and I looked at my shoes. That evening, I watched Mrs Abara come home, open the curtains and talk to her goldfish for a long time. Then she saw me and called across the street: \"He looks so much younger!\" I know what I saw. But I told her that I hadn't noticed anything.",
+    "note": "Let your witness make a **decision**."
+   }
+  ]
+ },
+ "useful": [
+  "I know what I saw.",
+  "I was …ing when I saw…",
+  "I noticed somebody …ing",
+  "I heard something fall.",
+  "I could hear somebody …ing",
+  "\"Did you see him take anything?\"",
+  "Everybody looked at me.",
+  "But I told her that…"
+ ],
+ "think": [
+  "Where is your witness, and what is he or she doing?",
+  "Which three things does the witness see or hear?",
+  "What does everybody think is going on?",
+  "What is really going on? What does the witness do at the end?"
+ ],
+ "plan": [
+  {
+   "label": "What I saw",
+   "hint": "The strangest thing",
+   "starters": [
+    "I know what I saw.",
+    "I was… when I saw…"
+   ]
+  },
+  {
+   "label": "What I heard",
+   "hint": "Sounds + reactions",
+   "starters": [
+    "I heard something…",
+    "I noticed…",
+    "\"Did you see…?\""
+   ]
+  },
+  {
+   "label": "The truth",
+   "hint": "The surprise",
+   "starters": [
+    "Ten minutes later,…",
+    "\"I'm…,\" he said."
+   ]
+  },
+  {
+   "label": "The end",
+   "hint": "A decision",
+   "starters": [
+    "That evening, I watched…",
+    "But I told…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My story includes the sentence **I know what I saw.**",
+  "The witness sees or hears at least three things.",
+  "I used **saw / heard + person + verb** and **+ -ing**.",
+  "There's a surprise, and it makes sense.",
+  "Somebody speaks in my story."
+ ],
+ "improve": "Find a sentence with *I saw* or *I heard*. Do you mean the **whole action** (*I saw him fall*) or **one moment** (*I saw him falling*)? Choose on purpose."
+}

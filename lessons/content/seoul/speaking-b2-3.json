@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "If I Could Change One Thing about Exams",
+ "task": "What would you change about **exams or tests in your school**? Choose **one thing** (serious or crazy). Say **what the problem is**, **what you would change**, and **why it would help**. Use *I wish* and *if only*. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Brooke",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Five Minutes of Talking",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "I wish exams had music. No, seriously, listen. The worst thing about an exam isn't the questions. It's the silence. You can hear everything: the clock, somebody's pen, your own stomach. Last June, mine sounded like a whale looking for its family.",
+    "note": "Describe **the problem** so that everybody recognizes it."
+   },
+   {
+    "label": "What I'd change",
+    "text": "But if I could change just one thing, it wouldn't be the music. It would be the first five minutes. I wish we could spend them reading the paper together and talking about it. Only the questions, not the answers. You'd say, \"What on earth does number three mean?\" And somebody would say, \"I was hoping that you knew!\" And you'd both feel better.",
+    "note": "Explain **your idea** with an example of how it would work."
+   },
+   {
+    "label": "Why it would help",
+    "text": "I'm serious about this. Last year, I misread one word, and I wrote two pages about the wrong king. I wish I'd asked somebody. In real life, we can. Doctors ask other doctors. Pilots ask the tower. So if only we had those five minutes, exams would be a little more like life. And nobody would hear my stomach. Thank you.",
+    "note": "Say **why it would help**, and finish with a strong or funny line."
+   }
+  ]
+ },
+ "useful": [
+  "The worst thing about exams is…",
+  "I wish we could…",
+  "If I could change one thing, it would be…",
+  "If only we had…",
+  "You'd say,… And somebody would say,…",
+  "Last year, I… I wish I had…",
+  "In real life, we…",
+  "So exams would be more like…"
+ ],
+ "think": [
+  "What annoys you most about exams in your school?",
+  "What would you change? How would it work?",
+  "Is there a moment that you regret? (I wish I had…)",
+  "Who would be happy about your change? Who wouldn't?"
+ ],
+ "cards": [
+  {
+   "label": "The problem",
+   "hint": "What's wrong?"
+  },
+  {
+   "label": "What I'd change",
+   "hint": "One idea + how it works"
+  },
+  {
+   "label": "Why it would help",
+   "hint": "A real example"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained one clear change.",
+  "I used **I wish** or **if only** at least twice.",
+  "I gave an example from my own life.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should a whole country stop for an exam? Why or why not?",
+  "Does a test show what you know, or how you feel that day?",
+  "What do you wish you had known at the start of this school year?",
+  "Which skill should schools test, but don't?"
+ ]
+}

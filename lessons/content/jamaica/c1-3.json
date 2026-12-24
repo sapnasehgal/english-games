@@ -1,0 +1,150 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 3,
+ "title": "The Ship That Changed Britain",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Mavis, who moved from Jamaica to London as a child",
+  "script": "I was nine when I came to England, and I came by myself, with a label on my coat, like a parcel. That was in 1958. My parents had gone ahead four years earlier, and they sent for me as soon as they could afford the ticket. Everybody asks me about the cold. But it wasn't the cold that surprised me. It was the chimneys. I looked out of the train, and I saw row after row of houses with smoke coming out of the roof, and I thought, \"My goodness, what a lot of bakeries!\" I didn't know that people had fires indoors. At the station, there was a crowd on the platform, and I realised that I'd forgotten my mother's face. It wasn't until she laughed that I knew which one she was. She laughed exactly like my grandmother. That evening, she cooked rice and peas for me, and she apologised, because it didn't taste right. It didn't. The following summer, she found a shop that sold the proper peppers, and she cried in front of the shopkeeper. I've lived here for nearly seventy years. I've got a British passport, a bus pass and very strong opinions about tea. But if you ask me where home is, I still have to think about it. It depends on what's for dinner.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Mavis misunderstand on the train?",
+    "options": [
+     "why there was smoke above the houses",
+     "where she had to get off",
+     "how cold the houses were inside"
+    ],
+    "explain": "\"I didn't know that people had fires indoors.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did she recognise her mother?",
+    "options": [
+     "by the sound of her laugh",
+     "by the label on her coat",
+     "by an old photograph"
+    ],
+    "explain": "\"It wasn't until she laughed that I knew which one she was.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The food on the first evening tasted just like at home.",
+    "answer": "false",
+    "explain": "\"She apologised, because it didn't taste right. It didn't.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Mavis suggest about home?",
+    "options": [
+     "It has more to do with small things than with documents.",
+     "It is always the place where you were born.",
+     "It stops mattering when you get older."
+    ],
+    "explain": "She has a British passport, but \"it depends on what's for dinner\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Ship That Changed Britain",
+  "paragraphs": [
+   "In June 1948, an old troopship arrived at Tilbury, on the Thames, and on the 22nd, its passengers walked down the steps in their best clothes. One of them, a singer from Trinidad who called himself Lord Kitchener, performed a new song for the cameras. It was called \"London Is the Place for Me\". He hadn't seen much of it yet.",
+   "The ship was the *Empire Windrush*. It had stopped in Jamaica, and since there was plenty of room on board, tickets were offered in a local newspaper: £28 for a bed on the troop deck. That was a great deal of money. \"The very poor can't leave Jamaica,\" one of the passengers explained to a reporter. When the ship reached England, there were 1,027 people on board, and more than eight hundred of them had last lived in the Caribbean. Many had served in the British forces during the war. Others were carpenters, tailors or musicians. Britain needed workers, and to many of the passengers, it was the \"mother country\".",
+   "The welcome was mixed. Those who had nowhere to go were given a bed in an air-raid shelter, deep under a London Underground station, and most of them soon found work, though often far below their skills. It was when they looked for a room of their own that many doors stayed shut. It wasn't until 1965 that Britain passed its first law against racial discrimination, and it wasn't until 1968 that the law covered housing and jobs. By then, people from the Caribbean had been driving the buses, nursing the sick and paying their rent for twenty years.",
+   "The *Windrush* wasn't the first ship to bring Caribbean workers to Britain after the war. Two others had arrived the year before, but they aren't the ones that people remember. It was the *Windrush*, with film cameras waiting for it at the dock, that gave its name to a whole generation: the men, women and children who made the journey between 1948 and 1971.",
+   "Their story has a shameful chapter, too, and a recent one. Many had come as children, on their parents' passports. They grew up, worked and paid taxes in Britain, and it never occurred to them that they might have to prove anything. Only when the scandal reached the front pages in 2018 did most people learn what had been going on. Men and women who had lived there for half a century had lost their jobs, been refused medical treatment, or even been sent out of the country, although they had every right to stay. The government apologised. For some of them, it was too late.",
+   "Today, there's a monument at Waterloo, a station that thousands of the new arrivals passed through. A man, a woman and a child, dressed in their Sunday best, are climbing a mountain of suitcases together. It was made by a Jamaican artist, Basil Watson. Millions of travellers hurry past it every year, on their way to somewhere else. The three on the suitcases look as if they've already arrived."
+  ],
+  "glossary": [
+   {
+    "word": "troopship",
+    "meaning": "a ship that carries soldiers",
+    "es": "buque de transporte de tropas",
+    "ca": "vaixell de transport de tropes"
+   },
+   {
+    "word": "shelter",
+    "meaning": "a place that protects people, for example from bombs",
+    "es": "refugio",
+    "ca": "refugi"
+   },
+   {
+    "word": "generation",
+    "meaning": "all the people of about the same age or time",
+    "es": "generación",
+    "ca": "generació"
+   },
+   {
+    "word": "shameful",
+    "meaning": "so bad that people should be ashamed of it",
+    "es": "vergonzoso",
+    "ca": "vergonyós"
+   },
+   {
+    "word": "occurred to",
+    "meaning": "came into somebody's mind",
+    "es": "se les ocurrió",
+    "ca": "se'ls va acudir"
+   },
+   {
+    "word": "half a century",
+    "meaning": "fifty years",
+    "es": "medio siglo",
+    "ca": "mig segle"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why were tickets sold in Jamaica?",
+    "options": [
+     "The ship still had a lot of space.",
+     "The British government had asked for workers.",
+     "The soldiers on board wanted company."
+    ],
+    "explain": "\"Since there was plenty of room on board, tickets were offered in a local newspaper.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The passengers were among the poorest people on the island.",
+    "answer": "false",
+    "explain": "\"The very poor can't leave Jamaica,\" one of them explained."
+   },
+   {
+    "type": "tfng",
+    "q": "Other ships had brought Caribbean workers to Britain before the Windrush.",
+    "answer": "true",
+    "explain": "\"Two others had arrived the year before, but they aren't the ones that people remember.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the first months in London?",
+    "options": [
+     "Work was easier to find than a place to live.",
+     "Most of the passengers lived with relatives.",
+     "The shelter was closed after a few days."
+    ],
+    "explain": "\"It was when they looked for a room of their own that many doors stayed shut.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most of the passengers had planned to stay for only a few years.",
+    "answer": "ng",
+    "explain": "The text doesn't say how long they wanted to stay."
+   },
+   {
+    "type": "mcq",
+    "q": "What came to light in 2018?",
+    "options": [
+     "People had been treated as if they had no right to be there.",
+     "Hundreds of false passports had been sold.",
+     "The names on the passenger list were wrong."
+    ],
+    "explain": "People lost their jobs or were even sent away, \"although they had every right to stay\"."
+   }
+  ]
+ }
+}

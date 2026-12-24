@@ -1,0 +1,149 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 3,
+ "title": "The Ship That Came Home",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Ted, whose grandfather helped to save a ship",
+  "script": "My grandfather never talked about himself, so I had to get this story out of him with biscuits. In August 1942, he was a young sailor on one of the ships that went to Malta. The island had nearly run out of fuel, and there was one tanker that could save it, the Ohio. By the time they were close to Malta, she'd been hit so often that she couldn't move by herself. They tried to pull her along with a rope, but she was as stubborn as a donkey. So in the end, they tied a ship to each side of her, and they walked her home. That's how he always put it. \"Like two friends taking the third one home from a party.\" The captains shouted at each other across the deck all night, very politely, and nobody slept. When they finally reached the harbour, there were thousands of people on the walls, and for a moment, there wasn't a sound. Then everybody cheered at once. I asked him if he'd felt like a hero. He helped himself to another biscuit, and he said, \"Nobody does a thing like that on his own, Teddy.\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Ted get his grandfather to talk?",
+    "options": [
+     "He offered him something to eat.",
+     "He showed him some old photographs.",
+     "He promised to keep it a secret."
+    ],
+    "explain": "\"I had to get this story out of him with biscuits.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the grandfather mention two friends and a party?",
+    "options": [
+     "to explain how the ship was moved",
+     "to describe his free time at sea",
+     "to show that the sailors were celebrating"
+    ],
+    "explain": "The ships were tied together, and \"they walked her home\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The people in the harbour cheered as soon as the ship appeared.",
+    "answer": "false",
+    "explain": "\"For a moment, there wasn't a sound. Then everybody cheered at once.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the grandfather want Ted to understand?",
+    "options": [
+     "The success belonged to all of them.",
+     "He had been braver than the others.",
+     "The story had changed over the years."
+    ],
+    "explain": "\"Nobody does a thing like that on his own, Teddy.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Ship That Couldn't Float by Herself",
+  "paragraphs": [
+   "On the morning of 15 August 1942, thousands of people stood on the walls of the Grand Harbour in Malta and stared at the sea. A ship was coming in. She was a tanker called *Ohio*, and she was in a terrible state. Her deck was almost under water, her engine room was wrecked, and she could no longer float safely by herself. So two other ships had tied themselves to her, one on each side, and they were holding her up between them.",
+   "Malta had been waiting for months. The island was surrounded by enemies, and ships that tried to bring supplies were attacked again and again. By that summer, the situation was desperate, and above all, there was hardly any fuel left. So Britain sent one more convoy: fourteen merchant ships, protected by the navy. Only one of them, the *Ohio*, was a tanker.",
+   "The attacks came from the air and from under the sea, and everybody knew which ship mattered most. The *Ohio* was hit by a torpedo, but her engines kept going, and Captain Dudley Mason and his men steered her by hand, without a compass. Then she was hit again, and this time the engines stopped. Twice, the crew had to leave her. Twice, they went back. Other ships tried to pull her along, but progress was painfully slow, and nobody was sure that she would stay afloat. Finally, the ships that were protecting her came up close, tied themselves to her, and set off together.",
+   "That is how she reached Malta. None of the ships could have done it on their own. The tanker was going to keep the island alive, but first, the others had to keep the tanker alive, and their exhausted crews had to keep each other awake.",
+   "Only five of the fourteen merchant ships arrived, and many sailors never came home. But the fuel was there, and the island could carry on. As it happened, 15 August is also the feast of Santa Marija, one of the most important days of the year in Malta. Many people saw the arrival of the *Ohio* as a miracle, and they still speak of the Santa Marija Convoy. Captain Mason was given a medal, the George Cross. A few months earlier, the whole island had received the same one. That seems right. Nobody on that ship, or on those walls, had come through it alone."
+  ],
+  "glossary": [
+   {
+    "word": "wrecked",
+    "meaning": "destroyed",
+    "es": "destrozada",
+    "ca": "destrossada"
+   },
+   {
+    "word": "supplies",
+    "meaning": "food, fuel and other things that people need",
+    "es": "suministros, provisiones",
+    "ca": "subministraments, provisions"
+   },
+   {
+    "word": "convoy",
+    "meaning": "a group of ships that travel together for safety",
+    "es": "convoy",
+    "ca": "comboi"
+   },
+   {
+    "word": "steered",
+    "meaning": "controlled the direction of",
+    "es": "gobernaron, dirigieron",
+    "ca": "van governar, van dirigir"
+   },
+   {
+    "word": "afloat",
+    "meaning": "on the surface of the water, not under it",
+    "es": "a flote",
+    "ca": "a flotació"
+   },
+   {
+    "word": "exhausted",
+    "meaning": "extremely tired",
+    "es": "agotadas, exhaustas",
+    "ca": "esgotades, exhaustes"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was unusual about the ship's arrival?",
+    "options": [
+     "Two other ships were holding her up.",
+     "She was travelling backwards.",
+     "There was nobody on board."
+    ],
+    "explain": "\"Two other ships had tied themselves to her, one on each side, and they were holding her up between them.\""
+   },
+   {
+    "type": "tfng",
+    "q": "There were several tankers in the convoy.",
+    "answer": "false",
+    "explain": "There were fourteen merchant ships, and only one of them was a tanker."
+   },
+   {
+    "type": "tfng",
+    "q": "The crew went back to the ship after leaving it.",
+    "answer": "true",
+    "explain": "\"Twice, the crew had to leave her. Twice, they went back.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Malta need most of all?",
+    "options": [
+     "fuel",
+     "medicine",
+     "sailors"
+    ],
+    "explain": "\"Above all, there was hardly any fuel left.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Captain Mason had visited Malta before the war.",
+    "answer": "ng",
+    "explain": "The text doesn't say anything about his earlier life."
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people in Malta connect the ship with Santa Marija?",
+    "options": [
+     "She arrived on the day of the feast.",
+     "She had been named after the saint.",
+     "The captain had prayed to the saint."
+    ],
+    "explain": "\"As it happened, 15 August is also the feast of Santa Marija.\""
+   }
+  ]
+ }
+}

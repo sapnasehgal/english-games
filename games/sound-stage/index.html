@@ -226,11 +226,11 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="../../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -318,7 +318,8 @@ async function newShow() {
   try {
     const r = await fetch(`content/${level.toLowerCase()}.json`);
     if (!r.ok) throw new Error();
-    songs = shuf((await r.json()).songs).slice(0, SONGS_PER_SHOW);
+    const all = (await r.json()).songs;
+    songs = (rng ? shuf(all) : Cove.freshOrder('sound-stage-' + level, all)).slice(0, SONGS_PER_SHOW);   // new songs first
   } catch (e) {
     $('songCard').innerHTML = '<p class="why">The songs could not load. Please open the game from the website (not as a file on your computer).</p>';
     return;
@@ -396,6 +397,7 @@ function answer(btn) {
   $('lyrics').innerHTML = lyricHTML();
   render();
   const done = gapIdx === song().gaps.length;
+  if (done) Cove.markSeen('sound-stage-' + level, song());
   $('pick').insertAdjacentHTML('beforeend', done ? '' : '<div class="next-row"><button class="btn primary" id="cont" type="button">Next word</button></div>');
   if (done) { const at = songIdx; setTimeout(() => { if (songIdx === at && filled.length === song().gaps.length) offerPerform(); }, 1200); return; }
   $('cont').addEventListener('click', askGap);
@@ -432,19 +434,17 @@ function offerPerform(message) {
     <div class="next-row">
       ${canHear ? `<button class="btn ${message ? 'ghost' : 'primary'}" id="hear" type="button">🎤 ${message ? 'Hear Samantha again' : 'Hear Samantha sing'}</button>` : ''}
       <button class="btn ghost" id="karaoke" type="button">Sing it yourself (music only)</button>
-      ${message || mode === 'online' ? `<button class="btn primary" id="cont" type="button">${last ? 'See your score' : 'Next song'}</button>` : ''}
-    </div>`;
+      <button class="btn ${message || mode === 'online' ? 'primary' : 'ghost'}" id="cont" type="button">${last ? 'See your score' : 'Next song'}</button>
+    </div>`;   // "Next song" is always there: with the sound off nobody can perform, and the show must go on
   if (canHear) $('hear').addEventListener('click', () => perform(true));
   $('karaoke').addEventListener('click', () => perform(false));
-  if (message || mode === 'online') {
-    $('cont').addEventListener('click', () => {
-      stopPerform();
-      if (last) return endShow();
-      songIdx++;
-      startSong();
-    });
-  }
-  ($('cont') || $('hear') || $('karaoke')).focus();
+  $('cont').addEventListener('click', () => {
+    stopPerform();
+    if (last) return endShow();
+    songIdx++;
+    startSong();
+  });
+  (message || mode === 'online' ? $('cont') : $('hear') || $('karaoke')).focus();
 }
 
 function perform(withVoice) {

@@ -1,0 +1,156 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 3,
+ "title": "The Admiral in the Barrel",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Morwenna, who shows visitors round an old warship",
+  "script": "On my very first day, the head guide gave me one piece of advice. \"They'll ask you about the barrel. Everybody asks about the barrel. And whatever you do, don't tell them the truth before lunch.\" She was joking, by and large. But she had a point. I've been showing people round this ship for nineteen years, and I've learned that there are two kinds of visitor. The first kind wants to know how tall the masts are. The second kind leans in, lowers their voice and says, \"Is it true that they drank him?\" And you can see how badly they want it to be. In my early days, I used to say no, quite firmly, with dates. It was like letting the air out of a balloon. One little boy actually asked for his money back. So these days, I do it differently. I tell them the legend first, properly, with the straw and the thirsty sailors. I wait until somebody goes \"Ugh!\" And then I tell them what the ship's surgeon wrote down, because the odd thing is that there really was less in that barrel than there should have been. And after that, nobody's disappointed at all, because now they've got two stories, and they can argue about them all the way to the car park. The truth isn't duller than the legend. It just needs a better guide.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the point of the head guide's advice?",
+    "options": [
+     "Visitors are so fond of the legend that it needs careful handling.",
+     "Guides should avoid the subject of the barrel altogether.",
+     "Most guides don't know enough about the ship's history."
+    ],
+    "explain": "Everybody asks about the barrel, and as Morwenna says, \"you can see how badly they want it to be\" true."
+   },
+   {
+    "type": "mcq",
+    "q": "What happened when Morwenna simply denied the story?",
+    "options": [
+     "People felt let down.",
+     "People demanded proof.",
+     "People refused to believe her."
+    ],
+    "explain": "\"It was like letting the air out of a balloon.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Morwenna still tells visitors the legend.",
+    "answer": "true",
+    "explain": "\"I tell them the legend first, properly, with the straw and the thirsty sailors.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is her conclusion?",
+    "options": [
+     "Facts can be just as gripping if they are told well.",
+     "Legends should be left out of guided tours.",
+     "Children are harder to please than adults."
+    ],
+    "explain": "\"The truth isn't duller than the legend. It just needs a better guide.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Admiral in the Barrel",
+  "paragraphs": [
+   "Here is a story that you may hear in pubs from Gibraltar to Portsmouth. In October 1805, Admiral Nelson died at the Battle of Trafalgar, and his body was sent home in a barrel of rum. When the ship reached England, the barrel was opened, and it was dry. The sailors had drilled a little hole in it and, night after night, helped themselves through a straw. To this day, \"tapping the Admiral\" means having a drink on the quiet, and naval rum is sometimes known as Nelson's Blood.",
+   "It's a magnificent story. It is also, by and large, nonsense. But it's a very particular kind of nonsense, the kind that has grown up around something true, like a pearl around a grain of sand. And in this case, the grain of sand was written down by a man who was there. William Beatty was the surgeon on Nelson's ship, the *Victory*, and he later published his own account. On the morning after the battle, he had a problem.",
+   "> There was no lead on board to make a coffin: a cask called a leaguer, which is of the largest size on shipboard, was therefore chosen for the reception of the Body; which, after the hair had been cut off, was stripped of the clothes except the shirt, and put into it, and the Cask was then filled with brandy.[1]",
+   "So: brandy, not rum. Beatty knew that this would annoy people, and he defended himself in a footnote that must be one of the most dignified sulks in medical history. There had been plenty of rum on board, he admits, but he had chosen brandy on purpose:",
+   "> […] a very general but erroneous opinion was found to prevail on the Victory's arrival in England, that rum preserves the dead body from decay much longer and more perfectly than any other spirit, and ought therefore to have been used: but the fact is quite the reverse […]",
+   "The barrel was placed upright on the middle deck, with a guard beside it. It wasn't a peaceful job. Within a couple of days, gas had built up inside, and the guard watched the lid begin to rise, all by itself. His feelings are not recorded, beyond the fact that he was \"alarmed\". The officers were sent for, and a small hole was made to let out the air. Remember that hole.",
+   "On 28 October, the battered *Victory* reached Gibraltar. Beatty took the opportunity to top up the barrel with stronger alcohol, and he noticed something odd. There was less liquid in it than there ought to have been. He had an explanation, naturally: the body had absorbed \"a considerable quantity of the brandy\". You can imagine how that went down with the crew. A small hole, a guard who was alone with the barrel all night, and some of the brandy missing: what more does a legend need?",
+   "So did they drink him? Nobody has ever produced a shred of evidence. Folklorists point out that very similar tales, starring monkeys, strangers and the occupants of ancient tombs, have been doing the rounds for centuries. The details that give the story away are the very ones that make it so good. The barrel is always found empty at the last possible moment. There is always a straw. And it's always rum, because rum is what sailors drink in stories.",
+   "What the legend preserves, oddly enough, is affection. It turns a national hero into something that his men shared, down to the last drop. Poor Beatty, meanwhile, was left high and dry, still explaining to anyone who would listen that he had used the right kind of alcohol. Nobody was listening. They were too busy telling the story."
+  ],
+  "footnotes": [
+   "From William Beatty, *Authentic Narrative of the Death of Lord Nelson* (1807). The spelling and the capital letters are Beatty's. \"Lead\" here is the metal (it rhymes with \"bed\"), and a \"cask\" is a barrel."
+  ],
+  "glossary": [
+   {
+    "word": "on the quiet",
+    "meaning": "secretly",
+    "es": "a escondidas",
+    "ca": "d'amagat"
+   },
+   {
+    "word": "prevail",
+    "meaning": "be common among a group of people",
+    "es": "imperar, estar extendida",
+    "ca": "imperar, estar estesa"
+   },
+   {
+    "word": "sulks",
+    "meaning": "periods of silent, offended bad temper",
+    "es": "enfurruñamientos",
+    "ca": "enrabiades silencioses"
+   },
+   {
+    "word": "battered",
+    "meaning": "badly damaged",
+    "es": "maltrecho",
+    "ca": "malmès"
+   },
+   {
+    "word": "absorbed",
+    "meaning": "taken in, as a sponge takes in water",
+    "es": "absorbido",
+    "ca": "absorbit"
+   },
+   {
+    "word": "shred",
+    "meaning": "a tiny piece",
+    "es": "pizca",
+    "ca": "bri, engruna"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the image of the pearl suggest?",
+    "options": [
+     "The legend grew from something that really happened.",
+     "The legend has become more valuable with age.",
+     "The legend was invented in order to make money."
+    ],
+    "explain": "It is nonsense that \"has grown up around something true\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Beatty add his footnote?",
+    "options": [
+     "to answer people who thought he had used the wrong alcohol",
+     "to thank the men who had helped him that morning",
+     "to explain why there had been no coffin on the ship"
+    ],
+    "explain": "Many people believed that rum \"ought therefore to have been used\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The guard made the hole in the barrel by himself.",
+    "answer": "false",
+    "explain": "\"The officers were sent for, and a small hole was made to let out the air.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Some of the brandy was missing by the time the ship reached Gibraltar.",
+    "answer": "true",
+    "explain": "\"There was less liquid in it than there ought to have been.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Beatty was asked about the legend for the rest of his life.",
+    "answer": "ng",
+    "explain": "The text says nothing about his later years."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer find touching about the legend?",
+    "options": [
+     "It shows how close the sailors felt to Nelson.",
+     "It shows how brave the ship's surgeon was.",
+     "It shows how poor the sailors were."
+    ],
+    "explain": "\"It turns a national hero into something that his men shared, down to the last drop.\""
+   }
+  ]
+ }
+}

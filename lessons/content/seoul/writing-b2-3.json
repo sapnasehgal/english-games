@@ -1,0 +1,98 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Essay",
+ "title": "Are Big Exams Fair?",
+ "task": "In your English class, you've been talking about exams. Write an **essay** answering this question: **\"Is one big final exam a fair way to choose students for university?\"** Write about **the same questions for everybody**, **one single day**, and **your own idea**. Use examples from **your own life or your school**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "One Day Is a Small Window",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Almost everyone has walked out of an exam thinking, \"I wish I could try that again.\" Some people believe that one big exam is the fairest way to choose students. Others wish that it would disappear.",
+    "note": "Introduce the question in your **own words**, with both sides."
+   },
+   {
+    "label": "The same for everybody",
+    "text": "The main argument for a big exam is simple. Everybody answers the same questions, and nobody knows whose paper it is. A famous family name won't help you with a math problem. For students who have no important friends, that is a real chance.",
+    "note": "Explain **one advantage** and say who it helps."
+   },
+   {
+    "label": "One single day",
+    "text": "On the other hand, one day is a very small window. My cousin had a fever during her final exam, and she fell asleep on question twelve. She was one of the best students in her school, but the computer only saw an empty page. Besides, not every talent fits on paper. No one has ever passed a written test in kindness.",
+    "note": "Give **one problem** and an example from **real life**."
+   },
+   {
+    "label": "My own idea",
+    "text": "In my opinion, the solution is to make the big exam smaller. It could count for half of the grade, and schoolwork from the last two years could count for the other half. If only one thing changed, I would give a second date to anybody who needs it. To sum up, exams can be fair, but only if they aren't the whole story.",
+    "note": "Add **your own idea**, and finish with a **clear answer** to the question."
+   }
+  ]
+ },
+ "useful": [
+  "Almost everyone has…",
+  "Some people believe that…, while others wish that…",
+  "The main argument for … is…",
+  "On the other hand,…",
+  "Besides,…",
+  "If only…",
+  "In my opinion, the solution is…",
+  "To sum up,…"
+ ],
+ "think": [
+  "What was the most important exam that you've taken? How did you feel afterward?",
+  "Who does a big exam help? Who does it hurt?",
+  "What can't be measured in an exam?",
+  "What would you change if you could change one thing?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The question + both sides",
+   "starters": [
+    "Almost everyone has…",
+    "Some people believe that…",
+    "Others wish that…"
+   ]
+  },
+  {
+   "label": "The same for everybody",
+   "hint": "One advantage",
+   "starters": [
+    "The main argument for…",
+    "Everybody…, and nobody…"
+   ]
+  },
+  {
+   "label": "One single day",
+   "hint": "One problem + a real example",
+   "starters": [
+    "On the other hand,…",
+    "My…",
+    "Besides,…"
+   ]
+  },
+  {
+   "label": "My own idea",
+   "hint": "Your solution + answer",
+   "starters": [
+    "In my opinion,…",
+    "If only…",
+    "To sum up,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about both points and added my own idea.",
+  "I used an example from real life.",
+  "I used **wish** or **if only** at least once, with the right tense.",
+  "Each paragraph has one main idea.",
+  "My last sentence answers the question."
+ ],
+ "improve": "Turn one complaint into a sentence with **wish** or **if only** (for example: *Exams last too long.* → *I wish exams didn't last so long.*)."
+}

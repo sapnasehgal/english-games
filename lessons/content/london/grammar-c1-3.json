@@ -1,0 +1,149 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 3,
+ "title": "They Demanded That It Be Removed",
+ "topic": "The subjunctive after demand, insist, recommend…",
+ "explain": [
+  "After verbs like **demand, insist, request, recommend, suggest, propose** and **order**, formal English uses **that + subject + base verb**: *They demanded that the picture **be** removed.*",
+  "The base verb never changes: no **-s** and no past form, even in a sentence about the past: *She insisted that he **pay** for the paint.*",
+  "The negative is **not + base verb**: *The museum requested that visitors **not touch** the glass.*",
+  "The same pattern follows adjectives like **essential, vital, important** and nouns like **demand, request, recommendation**: *It is vital that everyone **be** informed.*",
+  "In everyday British English, **should** is common: *They insisted that it **should be** removed.* But when **insist** or **suggest** means *say that something is true*, use a normal tense: *He insisted that he **was** innocent.*"
+ ],
+ "examples": [
+  {
+   "en": "The council recommended that the wall **be protected**.",
+   "note": "formal: be, not is or was"
+  },
+  {
+   "en": "I suggest that she **ask** the owner first.",
+   "note": "no -s: ask, not asks"
+  },
+  {
+   "en": "It is essential that nobody **touch** the paint.",
+   "note": "the same pattern after an adjective, with nobody"
+  },
+  {
+   "en": "He insisted that the wolf **was** his.",
+   "note": "a normal tense here: he says it is a fact"
+  }
+ ],
+ "es": "En español usamos el subjuntivo; en inglés formal, la forma base: *Exigieron que se retirara* = *They demanded that it **be** removed*. No digas *demanded them to…* ni *suggested me to…*.",
+ "ca": "En català fem servir el subjuntiu; en anglès formal, la forma base: *Van exigir que es retirés* = *They demanded that it **be** removed*. No diguis *demanded them to…* ni *suggested me to…*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The council demanded that the painting ___ within a week. (formal)",
+   "options": [
+    "be removed",
+    "to be removed",
+    "removes"
+   ],
+   "explain": "**demand that** + subject + **base verb** (here, passive: *be removed*)."
+  },
+  {
+   "type": "mcq",
+   "q": "She insisted that she ___ the artist, and in the end, everybody believed her.",
+   "options": [
+    "was",
+    "be",
+    "to be"
+   ],
+   "explain": "Here *insist* means *say that something is true*, so we use a normal tense."
+  },
+  {
+   "type": "mcq",
+   "q": "It is essential that every visitor ___ a ticket. (formal)",
+   "options": [
+    "have",
+    "having",
+    "to have"
+   ],
+   "explain": "**It is essential that** + subject + **base verb**."
+  },
+  {
+   "type": "gap",
+   "q": "The owner requested that visitors ___ touch the wall. (negative, formal)",
+   "answer": "not",
+   "explain": "The negative subjunctive is **not** + base verb, without *do*."
+  },
+  {
+   "type": "gap",
+   "q": "I suggest that he ___ a good lawyer. (find)",
+   "answer": "find",
+   "accept": [
+    "should find"
+   ],
+   "explain": "**suggest that** + subject + **base verb**: no *-s*."
+  },
+  {
+   "type": "gap",
+   "q": "Experts recommended that the shutter ___ moved to a museum.",
+   "answer": "be",
+   "accept": [
+    "should be"
+   ],
+   "explain": "Passive subjunctive: **be** + past participle."
+  },
+  {
+   "type": "fix",
+   "q": "The police demanded him to take off the mask.",
+   "answer": "The police demanded that he take off the mask.",
+   "accept": [
+    "The police demanded that he should take off the mask.",
+    "The police demanded he take off the mask.",
+    "The police demanded that he take the mask off."
+   ],
+   "explain": "**demand that** + subject + base verb, not *demand somebody to do*."
+  },
+  {
+   "type": "fix",
+   "q": "I suggest you to arrive early.",
+   "answer": "I suggest that you arrive early.",
+   "accept": [
+    "I suggest you arrive early.",
+    "I suggest arriving early.",
+    "I suggest that you should arrive early.",
+    "I suggest you should arrive early."
+   ],
+   "explain": "**suggest that** + subject + base verb, not *suggest somebody to do*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "artist",
+    "asked",
+    "that",
+    "nobody",
+    "clean",
+    "the",
+    "wall"
+   ],
+   "answer": "The artist asked that nobody clean the wall",
+   "accept": [
+    "The artist asked that nobody clean the wall."
+   ],
+   "explain": "**ask that** + subject + **base verb**: no *-s* after *nobody*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "vital",
+    "that",
+    "the",
+    "work",
+    "be",
+    "protected"
+   ],
+   "answer": "It is vital that the work be protected",
+   "accept": [
+    "It is vital that the work be protected."
+   ],
+   "explain": "**It is vital that** + subject + **be** + past participle."
+  }
+ ]
+}

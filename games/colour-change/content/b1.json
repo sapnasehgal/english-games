@@ -1,265 +1,62 @@
 [
- {
-  "s": "The ___ of the ferry was two hours late.",
-  "base": "ARRIVE",
-  "answer": "arrival",
-  "pre": "",
-  "suf": [
-   "al"
-  ],
-  "preOpts": [
-   "re",
-   "dis"
-  ],
-  "sufOpts": [
-   "al",
-   "ment",
-   "ing"
-  ],
-  "note": "Drop the e: arrive → arrival."
- },
- {
-  "s": "There was a lot of ___ when Cody disappeared into the rocks.",
-  "base": "EXCITE",
-  "answer": "excitement",
-  "pre": "",
-  "suf": [
-   "ment"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ment",
-   "ion",
-   "ness"
-  ],
-  "note": ""
- },
- {
-  "s": "The water is ___ deep here, so be careful.",
-  "base": "DANGER",
-  "answer": "dangerously",
-  "pre": "",
-  "suf": [
-   "ous",
-   "ly"
-  ],
-  "preOpts": [
-   "en",
-   "un"
-  ],
-  "sufOpts": [
-   "ous",
-   "ly",
-   "ful"
-  ],
-  "note": "Two endings: danger → dangerous → dangerously."
- },
- {
-  "s": "It's ___ to take sea urchins from the beach.",
-  "base": "LEGAL",
-  "answer": "illegal",
-  "pre": "il",
-  "suf": [],
-  "preOpts": [
-   "il",
-   "un",
-   "im"
-  ],
-  "sufOpts": [
-   "ly",
-   "ity"
-  ],
-  "note": "Words starting with l often take il-: illegal, illogical."
- },
- {
-  "s": "Thank you for your ___. You really helped me.",
-  "base": "KIND",
-  "answer": "kindness",
-  "pre": "",
-  "suf": [
-   "ness"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ness",
-   "ly",
-   "ful"
-  ],
-  "note": ""
- },
- {
-  "s": "This old map is completely ___. It's in pieces!",
-  "base": "USE",
-  "answer": "useless",
-  "pre": "",
-  "suf": [
-   "less"
-  ],
-  "preOpts": [
-   "re",
-   "mis"
-  ],
-  "sufOpts": [
-   "less",
-   "ful",
-   "able"
-  ],
-  "note": "-less = without: useless = no use at all."
- },
- {
-  "s": "Cody gave us some ___ about the best places to snorkel.",
-  "base": "INFORM",
-  "answer": "information",
-  "pre": "",
-  "suf": [
-   "ation"
-  ],
-  "preOpts": [
-   "mis",
-   "re"
-  ],
-  "sufOpts": [
-   "ation",
-   "ment",
-   "al"
-  ],
-  "note": ""
- },
- {
-  "s": "I ___ with you. I think Gozo is more beautiful than Malta!",
-  "base": "AGREE",
-  "answer": "disagree",
-  "pre": "dis",
-  "suf": [],
-  "preOpts": [
-   "dis",
-   "un",
-   "mis"
-  ],
-  "sufOpts": [
-   "ment",
-   "able"
-  ],
-  "note": ""
- },
- {
-  "s": "The festa fireworks were ___. I'd never seen anything like them!",
-  "base": "BELIEVE",
-  "answer": "unbelievable",
-  "pre": "un",
-  "suf": [
-   "able"
-  ],
-  "preOpts": [
-   "un",
-   "dis",
-   "mis"
-  ],
-  "sufOpts": [
-   "able",
-   "er",
-   "ing"
-  ],
-  "note": "Drop the e: believe → believable."
- },
- {
-  "s": "Valletta is ___ for its golden stone buildings.",
-  "base": "FAME",
-  "answer": "famous",
-  "pre": "",
-  "suf": [
-   "ous"
-  ],
-  "preOpts": [
-   "un",
-   "in"
-  ],
-  "sufOpts": [
-   "ous",
-   "ful",
-   "y"
-  ],
-  "note": "Drop the e: fame → famous."
- },
- {
-  "s": "Sorry, I think there's been a ___. I booked a sea view!",
-  "base": "UNDERSTAND",
-  "answer": "misunderstanding",
-  "pre": "mis",
-  "suf": [
-   "ing"
-  ],
-  "preOpts": [
-   "mis",
-   "dis",
-   "un"
-  ],
-  "sufOpts": [
-   "ing",
-   "ment",
-   "able"
-  ],
-  "note": ""
- },
- {
-  "s": "Can we ___ the photo? I had my eyes closed!",
-  "base": "TAKE",
-  "answer": "retake",
-  "pre": "re",
-  "suf": [],
-  "preOpts": [
-   "re",
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "er",
-   "ing"
-  ],
-  "note": "re- = again."
- },
- {
-  "s": "Our tour guide was very ___ about the Knights of Malta.",
-  "base": "KNOWLEDGE",
-  "answer": "knowledgeable",
-  "pre": "",
-  "suf": [
-   "able"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "able",
-   "ful",
-   "ous"
-  ],
-  "note": ""
- },
- {
-  "s": "Some small islands have a ___ of fresh water.",
-  "base": "SHORT",
-  "answer": "shortage",
-  "pre": "",
-  "suf": [
-   "age"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "age",
-   "ness",
-   "ly"
-  ],
-  "note": ""
- }
+  {"s": "The ___ of the ferry was two hours late.", "base": "ARRIVE", "answer": "arrival", "pre": "", "suf": ["al"], "preOpts": ["re", "dis"], "sufOpts": ["al", "ment", "ing"], "note": "Drop the e: arrive → arrival."},
+  {"s": "There was a lot of ___ when Cody disappeared into the rocks.", "base": "EXCITE", "answer": "excitement", "pre": "", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "ion", "ness"], "note": ""},
+  {"s": "The water is ___ deep here, so be careful.", "base": "DANGER", "answer": "dangerously", "pre": "", "suf": ["ous", "ly"], "preOpts": ["en", "un"], "sufOpts": ["ous", "ly", "ful"], "note": "Two endings: danger → dangerous → dangerously."},
+  {"s": "It's ___ to take sea urchins from the beach.", "base": "LEGAL", "answer": "illegal", "pre": "il", "suf": [], "preOpts": ["il", "un", "im"], "sufOpts": ["ly", "ity"], "note": "Words starting with l often take il-: illegal, illogical."},
+  {"s": "Thank you for your ___. You really helped me.", "base": "KIND", "answer": "kindness", "pre": "", "suf": ["ness"], "preOpts": ["un", "re"], "sufOpts": ["ness", "ly", "ful"], "note": ""},
+  {"s": "This old map is completely ___. It's in pieces!", "base": "USE", "answer": "useless", "pre": "", "suf": ["less"], "preOpts": ["re", "mis"], "sufOpts": ["less", "ful", "able"], "note": "-less = without: useless = no use at all."},
+  {"s": "Cody gave us some ___ about the best places to snorkel.", "base": "INFORM", "answer": "information", "pre": "", "suf": ["ation"], "preOpts": ["mis", "re"], "sufOpts": ["ation", "ment", "al"], "note": ""},
+  {"s": "I ___ with you. I think Gozo is more beautiful than Malta!", "base": "AGREE", "answer": "disagree", "pre": "dis", "suf": [], "preOpts": ["dis", "un", "mis"], "sufOpts": ["ment", "able"], "note": ""},
+  {"s": "The festa fireworks were ___. I'd never seen anything like them!", "base": "BELIEVE", "answer": "unbelievable", "pre": "un", "suf": ["able"], "preOpts": ["un", "dis", "mis"], "sufOpts": ["able", "er", "ing"], "note": "Drop the e: believe → believable."},
+  {"s": "Valletta is ___ for its golden stone buildings.", "base": "FAME", "answer": "famous", "pre": "", "suf": ["ous"], "preOpts": ["un", "in"], "sufOpts": ["ous", "ful", "y"], "note": "Drop the e: fame → famous."},
+  {"s": "Sorry, I think there's been a ___. I booked a sea view!", "base": "UNDERSTAND", "answer": "misunderstanding", "pre": "mis", "suf": ["ing"], "preOpts": ["mis", "dis", "un"], "sufOpts": ["ing", "ment", "able"], "note": ""},
+  {"s": "Can we ___ the photo? I had my eyes closed!", "base": "TAKE", "answer": "retake", "pre": "re", "suf": [], "preOpts": ["re", "un", "dis"], "sufOpts": ["er", "ing"], "note": "re- = again."},
+  {"s": "Our tour guide was very ___ about the Knights of Malta.", "base": "KNOWLEDGE", "answer": "knowledgeable", "pre": "", "suf": ["able"], "preOpts": ["un", "re"], "sufOpts": ["able", "ful", "ous"], "note": ""},
+  {"s": "Some small islands have a ___ of fresh water.", "base": "SHORT", "answer": "shortage", "pre": "", "suf": ["age"], "preOpts": ["un", "re"], "sufOpts": ["age", "ness", "ly"], "note": ""},
+  {"s": "It's ___ to breathe under water, but Cody can do it!", "base": "POSSIBLE", "answer": "impossible", "pre": "im", "suf": [], "preOpts": ["im", "un", "in"], "sufOpts": ["ly", "ness", "y"], "note": "im- before p."},
+  {"s": "Don't be so ___! The bus is coming in a minute.", "base": "PATIENT", "answer": "impatient", "pre": "im", "suf": [], "preOpts": ["im", "un", "dis"], "sufOpts": ["ly", "ence", "ness"], "note": "im- before p."},
+  {"s": "It's ___ to talk with your mouth full.", "base": "POLITE", "answer": "impolite", "pre": "im", "suf": [], "preOpts": ["im", "un", "dis"], "sufOpts": ["ly", "ness", "y"], "note": "im- before p."},
+  {"s": "\"Go, went, gone\" is an ___ verb.", "base": "REGULAR", "answer": "irregular", "pre": "ir", "suf": [], "preOpts": ["ir", "un", "im"], "sufOpts": ["ly", "ity", "ness"], "note": "ir- before r."},
+  {"s": "Two of my answers were ___, but the rest were right.", "base": "CORRECT", "answer": "incorrect", "pre": "in", "suf": [], "preOpts": ["in", "un", "dis"], "sufOpts": ["ly", "ion", "ness"], "note": ""},
+  {"s": "It would be ___ to keep the wallet. Let's find the owner.", "base": "HONEST", "answer": "dishonest", "pre": "dis", "suf": [], "preOpts": ["dis", "un", "in"], "sufOpts": ["ly", "y", "ness"], "note": ""},
+  {"s": "These shoes are so ___ that I'd rather walk barefoot.", "base": "COMFORT", "answer": "uncomfortable", "pre": "un", "suf": ["able"], "preOpts": ["un", "dis", "in"], "sufOpts": ["able", "ful", "ing"], "note": "un + comfort + able."},
+  {"s": "This sofa is really ___. I don't want to get up!", "base": "COMFORT", "answer": "comfortable", "pre": "", "suf": ["able"], "preOpts": ["un", "dis"], "sufOpts": ["able", "ful", "ing"], "note": ""},
+  {"s": "Eating chips every day is ___.", "base": "HEALTH", "answer": "unhealthy", "pre": "un", "suf": ["y"], "preOpts": ["un", "in", "dis"], "sufOpts": ["y", "ful", "ly"], "note": ""},
+  {"s": "Vegetables are ___, and some of them are even nice!", "base": "HEALTH", "answer": "healthy", "pre": "", "suf": ["y"], "preOpts": ["dis", "in"], "sufOpts": ["y", "ful", "ing"], "note": ""},
+  {"s": "The school play was very ___. Everybody clapped.", "base": "SUCCESS", "answer": "successful", "pre": "", "suf": ["ful"], "preOpts": ["un", "dis"], "sufOpts": ["ful", "less", "ive"], "note": "Two c's, two s's, one l."},
+  {"s": "We looked for the treasure for hours, but we were ___.", "base": "SUCCESS", "answer": "unsuccessful", "pre": "un", "suf": ["ful"], "preOpts": ["un", "dis"], "sufOpts": ["ful", "less", "ive"], "note": ""},
+  {"s": "The queue was ___! We waited for two hours.", "base": "END", "answer": "endless", "pre": "", "suf": ["less"], "preOpts": ["un", "re"], "sufOpts": ["less", "ful", "ing"], "note": "-less = without."},
+  {"s": "After the storm, hundreds of people were ___.", "base": "HOME", "answer": "homeless", "pre": "", "suf": ["less"], "preOpts": ["un", "re"], "sufOpts": ["less", "ful", "ly"], "note": "-less = without."},
+  {"s": "I'm ___ at maths. I can't even count my fingers!", "base": "HOPE", "answer": "hopeless", "pre": "", "suf": ["less"], "preOpts": ["un", "re"], "sufOpts": ["less", "ful", "ing"], "note": ""},
+  {"s": "Thanks to a mosquito, I had a ___ night.", "base": "SLEEP", "answer": "sleepless", "pre": "", "suf": ["less"], "preOpts": ["un", "over"], "sufOpts": ["less", "ing", "er"], "note": ""},
+  {"s": "Stella is very ___: she writes songs, and she paints.", "base": "CREATE", "answer": "creative", "pre": "", "suf": ["ive"], "preOpts": ["un", "re"], "sufOpts": ["ive", "ion", "ed"], "note": "Drop the e: create → creative."},
+  {"s": "My grandma is eighty, but she's still very ___.", "base": "ACT", "answer": "active", "pre": "", "suf": ["ive"], "preOpts": ["inter", "re"], "sufOpts": ["ive", "ion", "or"], "note": ""},
+  {"s": "Swimming is my favourite ___.", "base": "ACT", "answer": "activity", "pre": "", "suf": ["ive", "ity"], "preOpts": ["re", "un"], "sufOpts": ["ive", "ity", "ion"], "note": "Drop the e: act + ive + ity."},
+  {"s": "The lighthouse is a popular tourist ___.", "base": "ATTRACT", "answer": "attraction", "pre": "", "suf": ["ion"], "preOpts": ["un", "re"], "sufOpts": ["ion", "ive", "or"], "note": ""},
+  {"s": "The telephone was a great ___.", "base": "INVENT", "answer": "invention", "pre": "", "suf": ["ion"], "preOpts": ["re", "un"], "sufOpts": ["ion", "or", "ive"], "note": "invention = the thing, inventor = the person."},
+  {"s": "The ___ of this machine was only sixteen.", "base": "INVENT", "answer": "inventor", "pre": "", "suf": ["or"], "preOpts": ["re", "un"], "sufOpts": ["or", "ion", "er"], "note": "-or, not -er."},
+  {"s": "He's got a ___ of four hundred shells.", "base": "COLLECT", "answer": "collection", "pre": "", "suf": ["ion"], "preOpts": ["re", "un"], "sufOpts": ["ion", "or", "ive"], "note": ""},
+  {"s": "We had a big ___ when Finn won the race.", "base": "CELEBRATE", "answer": "celebration", "pre": "", "suf": ["ion"], "preOpts": ["re", "un"], "sufOpts": ["ion", "or", "ive"], "note": "Drop the e: celebrate → celebration."},
+  {"s": "Did you get my ___ to the party?", "base": "INVITE", "answer": "invitation", "pre": "", "suf": ["ation"], "preOpts": ["un", "re"], "sufOpts": ["ation", "ion", "ment"], "note": "Drop the e: invite → invitation."},
+  {"s": "Plastic is one of the worst kinds of ___ in the sea.", "base": "POLLUTE", "answer": "pollution", "pre": "", "suf": ["ion"], "preOpts": ["un", "re"], "sufOpts": ["ion", "ation", "ment"], "note": "Drop the e: pollute → pollution."},
+  {"s": "It was a hard ___, but I chose the chocolate cake.", "base": "DECIDE", "answer": "decision", "pre": "", "suf": ["ion"], "preOpts": ["un", "re"], "sufOpts": ["ion", "ation", "ment"], "note": "Spelling: decide → decision."},
+  {"s": "We had a long ___ about pineapple on pizza.", "base": "DISCUSS", "answer": "discussion", "pre": "", "suf": ["ion"], "preOpts": ["un", "re"], "sufOpts": ["ion", "ation", "ment"], "note": ""},
+  {"s": "The lights went off, and we sat in ___.", "base": "DARK", "answer": "darkness", "pre": "", "suf": ["ness"], "preOpts": ["un", "re"], "sufOpts": ["ness", "ment", "ity"], "note": ""},
+  {"s": "Money can't buy ___, but it can buy ice cream.", "base": "HAPPY", "answer": "happiness", "pre": "", "suf": ["ness"], "preOpts": ["re", "dis"], "sufOpts": ["ness", "ment", "ity"], "note": "y → i: happy → happiness."},
+  {"s": "He missed a week of school because of ___.", "base": "ILL", "answer": "illness", "pre": "", "suf": ["ness"], "preOpts": ["un", "re"], "sufOpts": ["ness", "ment", "ity"], "note": ""},
+  {"s": "There's been a big ___ in your spelling. Well done!", "base": "IMPROVE", "answer": "improvement", "pre": "", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "ation", "ion"], "note": "Keep the e: improvement."},
+  {"s": "One quick ___, and the fish was gone.", "base": "MOVE", "answer": "movement", "pre": "", "suf": ["ment"], "preOpts": ["re", "un"], "sufOpts": ["ment", "ation", "ion"], "note": "Keep the e: movement."},
+  {"s": "There's music and other ___ at the harbour tonight.", "base": "ENTERTAIN", "answer": "entertainment", "pre": "", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "er", "ation"], "note": ""},
+  {"s": "I saw an ___ for flying lessons in the newspaper.", "base": "ADVERTISE", "answer": "advertisement", "pre": "", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "er", "ation"], "note": "Keep the e: advertisement."},
+  {"s": "The ___ wants to build three new schools.", "base": "GOVERN", "answer": "government", "pre": "", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "or", "ation"], "note": "Don't forget the n: government."},
+  {"s": "We only accept ___ by card.", "base": "PAY", "answer": "payment", "pre": "", "suf": ["ment"], "preOpts": ["un", "dis"], "sufOpts": ["ment", "ation", "er"], "note": ""},
+  {"s": "It's an ___ flight, so bring your passport.", "base": "NATION", "answer": "international", "pre": "inter", "suf": ["al"], "preOpts": ["inter", "un", "multi"], "sufOpts": ["al", "ity", "ful"], "note": "inter- = between."},
+  {"s": "This soup is a ___ dish in Malta.", "base": "TRADITION", "answer": "traditional", "pre": "", "suf": ["al"], "preOpts": ["re", "inter"], "sufOpts": ["al", "ist", "ful"], "note": ""},
+  {"s": "Don't read that! It's my ___ diary.", "base": "PERSON", "answer": "personal", "pre": "", "suf": ["al"], "preOpts": ["inter", "re"], "sufOpts": ["al", "ity", "ful"], "note": ""},
+  {"s": "She's got a wonderful ___. Everybody loves her.", "base": "PERSON", "answer": "personality", "pre": "", "suf": ["al", "ity"], "preOpts": ["un", "inter"], "sufOpts": ["al", "ity", "ness"], "note": "person + al + ity."},
+  {"s": "___ is a problem here: there aren't enough jobs.", "base": "EMPLOY", "answer": "unemployment", "pre": "un", "suf": ["ment"], "preOpts": ["un", "re"], "sufOpts": ["ment", "er", "ee"], "note": "un + employ + ment."},
+  {"s": "The pasta was so ___ that it looked like soup.", "base": "COOK", "answer": "overcooked", "pre": "over", "suf": ["ed"], "preOpts": ["over", "un", "re"], "sufOpts": ["ed", "ing", "er"], "note": "over- = too much."},
+  {"s": "Set two alarms, or you'll ___!", "base": "SLEEP", "answer": "oversleep", "pre": "over", "suf": [], "preOpts": ["over", "un", "re"], "sufOpts": ["y", "ing", "er"], "note": "oversleep = sleep too long."},
+  {"s": "Don't throw that bottle away! We can ___ it.", "base": "CYCLE", "answer": "recycle", "pre": "re", "suf": [], "preOpts": ["re", "un", "bi"], "sufOpts": ["ing", "ist", "ed"], "note": "re- = again."},
+  {"s": "The ___ for the school play took three months.", "base": "PREPARE", "answer": "preparation", "pre": "", "suf": ["ation"], "preOpts": ["un", "re"], "sufOpts": ["ation", "ment", "ion"], "note": "Drop the e: prepare → preparation."}
 ]

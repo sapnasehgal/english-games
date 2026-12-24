@@ -1,0 +1,139 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 3,
+ "title": "What Led to What?",
+ "topic": "cause and effect: result in / from, stem from, give rise to, owing to",
+ "explain": [
+  "**Cause first:** *lead to, result **in**, bring about, give rise to*: *The storm **resulted in** a power cut.*",
+  "**Effect first:** *result **from**, stem from, arise from*: *The power cut **resulted from** the storm.*",
+  "**After all of these: a noun or -ing.** *It led to **people leaving** early.* (never *led to that people left*)",
+  "**owing to, due to, on account of, as a result of** + noun, but **because** + sentence: *owing to **the rain**, because **it rained**, owing to **the fact that** it rained*",
+  "**Register:** *give rise to, bring about, owing to* and *consequently* are formal. In a chat, we say *so, end up, because of*: *We missed the bus, **so** we **ended up walking**.*"
+ ],
+ "examples": [
+  {
+   "en": "The mistake **resulted in** a great invention.",
+   "note": "cause first, effect second: result in"
+  },
+  {
+   "en": "Most bad ideas **stem from** a good question.",
+   "note": "effect first, cause second"
+  },
+  {
+   "en": "The plan **gave rise to** a number of books.",
+   "note": "formal: it caused them to appear"
+  },
+  {
+   "en": "The match was cancelled **owing to** the wind.",
+   "note": "owing to + noun"
+  }
+ ],
+ "es": "*Result **in*** = tener como resultado (causa → efecto). *Result **from*** = ser el resultado de (efecto → causa). *Stem from* = *provenir de*; *give rise to* = *dar lugar a*. Después va un nombre o *-ing*: *hizo que la gente se marchara* = *It led to **people leaving***. *Eventually* no es *eventualmente*, sino *finalmente*.",
+ "ca": "*Result **in*** = tenir com a resultat (causa → efecte). *Result **from*** = ser el resultat de (efecte → causa). *Stem from* = *provenir de*; *give rise to* = *donar lloc a*. Després hi va un nom o *-ing*: *va fer que la gent marxés* = *It led to **people leaving***. *Eventually* no és *eventualment*, sinó *finalment*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The long drought resulted ___ higher food prices.",
+   "options": [
+    "in",
+    "from",
+    "to"
+   ],
+   "explain": "The drought is the **cause**: **resulted in**."
+  },
+  {
+   "type": "mcq",
+   "q": "Her interest in bees stems ___ a summer on her uncle's farm.",
+   "options": [
+    "from",
+    "in",
+    "to"
+   ],
+   "explain": "The summer is the cause: **stems from**."
+  },
+  {
+   "type": "mcq",
+   "q": "The concert was cancelled ___ the storm.",
+   "options": [
+    "owing to",
+    "because",
+    "resulting in"
+   ],
+   "explain": "Before a noun: **owing to** (or *because of*)."
+  },
+  {
+   "type": "gap",
+   "q": "The new rule gave ___ to a lively debate. (one word)",
+   "answer": "rise",
+   "explain": "**give rise to** = cause."
+  },
+  {
+   "type": "gap",
+   "q": "What ___ about this sudden change? (bring)",
+   "answer": "brought",
+   "explain": "**bring about** = cause; past: *brought*."
+  },
+  {
+   "type": "gap",
+   "q": "The road closure led to several shops ___ customers. (lose)",
+   "answer": "losing",
+   "explain": "**lead to** + somebody/something + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "This led to that many people left the town.",
+   "answer": "This led to many people leaving the town.",
+   "explain": "**lead to** + people + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "The match was cancelled because the wind.",
+   "answer": "The match was cancelled because of the wind.",
+   "accept": [
+    "The match was cancelled owing to the wind.",
+    "The match was cancelled due to the wind."
+   ],
+   "explain": "Before a noun: **because of**, *owing to* or *due to*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "A",
+    "small",
+    "misunderstanding",
+    "can",
+    "give",
+    "rise",
+    "to",
+    "a",
+    "long",
+    "argument"
+   ],
+   "answer": "A small misunderstanding can give rise to a long argument",
+   "accept": [
+    "A small misunderstanding can give rise to a long argument."
+   ],
+   "explain": "**give rise to** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Many",
+    "good",
+    "inventions",
+    "have",
+    "resulted",
+    "from",
+    "a",
+    "simple",
+    "mistake"
+   ],
+   "answer": "Many good inventions have resulted from a simple mistake",
+   "accept": [
+    "Many good inventions have resulted from a simple mistake."
+   ],
+   "explain": "Effect first: **result from**."
+  }
+ ]
+}

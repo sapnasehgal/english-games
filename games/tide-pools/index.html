@@ -22,6 +22,7 @@
     border: 0;
     background: transparent;
     perspective: 800px;
+    container-type: inline-size;   /* text and pictures are sized from the width of the card (cqw), so they fit on every screen */
   }
   .card .inner {
     position: absolute;
@@ -56,24 +57,28 @@
     align-items: center;
     justify-content: center;
     gap: 4px;
-    padding: 8px 6px;
+    padding: 8px 4px;
     background: var(--white);
     border: 3px solid var(--white);
     color: var(--deep-sea);
     text-align: center;
     transition: border-color .2s ease, background .2s ease;
   }
-  .front .art { font-size: clamp(20px, 3vw, 30px); line-height: 1; }
-  .front .word { font-weight: 900; font-size: clamp(12px, 1.5vw, 16px); line-height: 1.15; overflow-wrap: anywhere; }
+  .front .art { font-size: clamp(15px, 26cqw, 30px); line-height: 1; }
+  /* --n = letters in the longest word: a long word gets smaller letters instead of breaking in the middle */
+  .front .word { font-weight: 900; font-size: clamp(9px, min(16.5cqw, (100cqw - 15px) / (var(--n, 8) * .62)), 16px); line-height: 1.15; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 14 5 5; }
   .front .tag {
     margin-top: 2px;
     padding: 2px 8px;
     border-radius: 999px;
     background: var(--cove-mist);
     color: var(--muted);
-    font-size: clamp(9px, 1vw, 11px);
+    font-size: clamp(8.5px, 10.5cqw, 11px);
     font-weight: 800;
   }
+  .front.long { gap: 2px; padding: 6px 4px; }   /* long expressions: smaller picture and text, so the card is never too full */
+  .front.long .art { font-size: clamp(13px, 18cqw, 20px); }
+  .front.long .word { font-size: clamp(9px, min(13.8cqw, (100cqw - 15px) / (var(--n, 8) * .62)), 15px); line-height: 1.12; }
   .card.matched .front { border-color: var(--success); background: #F0FBF7; }
   .card.matched .front::after {
     content: "✓";
@@ -88,13 +93,21 @@
   .progress { height: 8px; margin: 0 0 14px; border-radius: 999px; background: rgba(255,255,255,.6); overflow: hidden; }
   .progress span { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--success); transition: width .35s ease; }
 
+  @media (min-width: 1021px) and (max-width: 1240px) {   /* small laptops, iPad on its side: more room for the shells */
+    .cove-layout { grid-template-columns: max(180px, 17vw) minmax(0, 1fr) max(180px, 17vw); gap: 14px; padding: 16px; }
+    .cove-layout .side .panel { padding: 14px; }
+    .cove-layout .side .segmented button { min-width: 0; padding-left: 2px; padding-right: 2px; font-size: 12px; }
+    .board { gap: 8px; }
+  }
   @media (max-width: 1020px) { .board { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 560px; } }
   @media (max-width: 640px) {
     .card { aspect-ratio: 1 / 1; }
     .front { padding: 4px; gap: 2px; }
-    .front .art { font-size: 18px; }
-    .front .word { font-size: 12px; }
-    .front .tag { font-size: 9px; padding: 1px 6px; }
+    .front .art { font-size: clamp(14px, 22cqw, 20px); }
+    .front .tag { padding: 1px 6px; }
+    .front.long { padding: 1px 3px; gap: 0; }
+    .front.long .tag { padding: 0 6px; line-height: 1.25; }
+    .front.long .art { font-size: clamp(12px, 16cqw, 16px); }
     .back img { width: 50%; }
     .card.matched .front::after { display: none; }
     .prompt-bar { min-height: 40px; padding: 8px 16px; margin-bottom: 10px; }
@@ -207,10 +220,10 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -235,6 +248,18 @@ function syncButtons() {
   document.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
 }
 
+// 12 pairs per game: 4 verbs, 4 meanings and 4 British / American pairs. New ones first (online: the same for everyone).
+const PAIRS_PER_TYPE = 4;
+function pickPairs(bank) {
+  return ['verb', 'word', 'variant'].flatMap((type) => {
+    const list = bank.filter((p) => p.type === type);
+    return (rng ? shuf(list) : Cove.freshOrder('tide-pools-' + level, list)).slice(0, PAIRS_PER_TYPE);
+  });
+}
+
+// The open side of a shell. --n = letters in its longest word (see .front .word)
+const faceHTML = (card) => `<span class="face front${card.text.length > (/\s/.test(card.text) ? 9 : 11) ? ' long' : ''}" style="--n:${Math.max(...card.text.split(/[\s-]+/).map((w) => w.length))}" lang="en">${card.art ? `<span class="art">${card.art}</span>` : ''}<span class="word">${card.text}</span><span class="tag">${card.tag}</span></span>`;
+
 async function load() {
   locked = true;
   syncButtons();
@@ -242,7 +267,7 @@ async function load() {
   try {
     const response = await fetch(`content/${level.toLowerCase()}.json`);
     if (!response.ok) throw new Error();
-    pairs = await response.json();
+    pairs = pickPairs(await response.json());
   } catch (error) {
     board.innerHTML = '<div class="panel" style="grid-column:1/-1;text-align:center"><p>The cards could not load. Please open the game from the website (not as a file on your computer).</p></div>';
     return;
@@ -251,7 +276,7 @@ async function load() {
   const cards = [];
   pairs.forEach((pair, index) => {
     // Only the first card of each pair has a picture, so students match the language, not the pictures.
-    cards.push({ id: index, text: pair.front, tag: pair.hint, art: iconFor(pair.front) });
+    cards.push({ id: index, text: pair.front, tag: pair.hint, art: pair.icon || iconFor(pair.front) });
     cards.push({ id: index, text: pair.back, tag: pair.hint, art: '' });
   });
 
@@ -263,7 +288,7 @@ async function load() {
     el.setAttribute('aria-label', 'Hidden shell');
     el.innerHTML = `<span class="inner">
       <span class="face back"><img src="../../shared/brand/shell-mark.png" alt=""></span>
-      <span class="face front">${card.art ? `<span class="art">${card.art}</span>` : ''}<span class="word">${card.text}</span><span class="tag">${card.tag}</span></span>
+      ${faceHTML(card)}
     </span>`;
     el.dataset.label = card.text;
     el.addEventListener('click', () => flip(el));
@@ -293,6 +318,7 @@ function flip(card) {
   if (openCards.length < 2) return;
 
   locked = true;
+  if (!moves) Cove.markSeen('tide-pools-' + level, pairs);
   moves += 1;
   const [a, b] = openCards;
   const score = scores[active];

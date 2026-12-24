@@ -1,0 +1,152 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 3,
+ "title": "A Concert in a Cave",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Layla, who sings in a choir in Gibraltar",
+  "script": "Hi! I'm Layla, and I sing in a choir. Last summer, we had a concert in a cave! It was beautiful, because there were hundreds of candles. But there was one small problem. Water falls from the ceiling, very slowly. In the middle of our best song, a cold drop fell on my nose, and I sang a very high note. It wasn't in the song! Everybody looked at me, and then they clapped. After the concert, our teacher said, \"That was wonderful! Shall we do it again next year?\" I said, \"Yes, but let's take a hat!\" So, why don't you come to our next concert? Bring a friend, and bring a jacket, too. It's cold in there!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the problem in the cave?",
+    "options": [
+     "Water fell from the ceiling.",
+     "There was no light.",
+     "It was very noisy."
+    ],
+    "explain": "\"Water falls from the ceiling, very slowly.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Layla do when the drop fell on her nose?",
+    "options": [
+     "She sang a very high note.",
+     "She stopped singing.",
+     "She put on a hat."
+    ],
+    "explain": "\"A cold drop fell on my nose, and I sang a very high note.\""
+   },
+   {
+    "type": "tf",
+    "q": "The people clapped after Layla's high note.",
+    "answer": "true",
+    "explain": "\"Everybody looked at me, and then they clapped.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Layla tell people to bring?",
+    "options": [
+     "a jacket",
+     "a candle",
+     "an umbrella"
+    ],
+    "explain": "\"Bring a friend, and bring a jacket, too.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Music inside a Mountain",
+  "paragraphs": [
+   "Would you like to go to a concert tonight? Let's go to Gibraltar! But this concert isn't in a normal theatre. It's inside a mountain.",
+   "St Michael's Cave is high up on the Rock of Gibraltar. When you walk in, you see tall columns of stone, like the trees of a very old forest. The columns grew very, very slowly. Water fell from the ceiling, one drop after another, for thousands of years.",
+   "There are seats for six hundred people in the cave. On some evenings, you can hear music there. In June 2026, for example, an orchestra with eighteen musicians played in the light of more than a thousand candles.",
+   "People tell a strange story about this place, too. In the past, nobody knew where the cave ended. Some people said that there was a secret tunnel from here to Africa, under the sea. \"That's how the monkeys came to Gibraltar,\" they said. It isn't true, but it's a great story. So why don't we look for the tunnel? You go first. I'll stay here with the music."
+  ],
+  "glossary": [
+   {
+    "word": "cave",
+    "meaning": "a big hole in a mountain or under the ground",
+    "es": "cueva",
+    "ca": "cova"
+   },
+   {
+    "word": "columns",
+    "meaning": "tall pieces of stone that stand up",
+    "es": "columnas",
+    "ca": "columnes"
+   },
+   {
+    "word": "ceiling",
+    "meaning": "the top of a room",
+    "es": "techo",
+    "ca": "sostre"
+   },
+   {
+    "word": "drop",
+    "meaning": "a very small amount of water",
+    "es": "gota",
+    "ca": "gota"
+   },
+   {
+    "word": "candles",
+    "meaning": "sticks of wax that you light with fire",
+    "es": "velas",
+    "ca": "espelmes"
+   },
+   {
+    "word": "tunnel",
+    "meaning": "a long hole under the ground",
+    "es": "túnel",
+    "ca": "túnel"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where is St Michael's Cave?",
+    "options": [
+     "high up on the Rock",
+     "under the sea",
+     "next to the beach"
+    ],
+    "explain": "\"St Michael's Cave is high up on the Rock of Gibraltar.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the columns?",
+    "options": [
+     "They look like old trees.",
+     "They are made of wood.",
+     "They fell down a long time ago."
+    ],
+    "explain": "They are \"like the trees of a very old forest\"."
+   },
+   {
+    "type": "tf",
+    "q": "The columns grew quickly.",
+    "answer": "false",
+    "explain": "\"The columns grew very, very slowly.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was special about the concert in June 2026?",
+    "options": [
+     "There were more than a thousand candles.",
+     "Eighteen people listened to it.",
+     "The musicians were monkeys."
+    ],
+    "explain": "They \"played in the light of more than a thousand candles\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What did some people say in the past?",
+    "options": [
+     "There was a tunnel to Africa.",
+     "The cave was dangerous for monkeys.",
+     "Somebody lived in the cave."
+    ],
+    "explain": "\"Some people said that there was a secret tunnel from here to Africa.\""
+   },
+   {
+    "type": "tf",
+    "q": "The writer thinks that the story of the tunnel is true.",
+    "answer": "false",
+    "explain": "\"It isn't true, but it's a great story.\""
+   }
+  ]
+ }
+}

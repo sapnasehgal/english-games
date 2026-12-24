@@ -1,0 +1,149 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 3,
+ "title": "Bat-People on the Moon",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Theo, a journalism teacher",
+  "script": "Good morning, folks. Phones away, except for the one person who's supposed to be recording this, and I do hope that's somebody. Now, every year I start this course the same way. I read you a news story, and you tell me whether you believe it. Ready? \"A famous astronomer, using an immensely powerful telescope in South Africa, has discovered life on the Moon. He has seen unicorns. He has seen beavers that walk on two legs and carry their babies in their arms. And he has seen people about four feet tall, with wings.\" Hands up if you believe it. Nobody? Not a single person? I'm deeply disappointed. In New York, in the summer of 1835, that was front-page news, and people were lining up to buy it. And before you feel hopelessly superior, let me tell you what I did last month. I shared a photo of a shark swimming down a flooded highway. With my family. All eleven of them. I've been teaching this stuff for nineteen years, and it took my niece, who's nine, about four seconds to say, \"Uncle Theo, that's fake.\" So. Welcome to the course. It isn't about how foolish other people are. It's about how foolish you are when you're in a hurry.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Theo say \"I'm deeply disappointed\"?",
+    "options": [
+     "He is joking because nobody believed the story.",
+     "He is annoyed because nobody was listening.",
+     "He is sad because the story isn't true."
+    ],
+    "explain": "No sensible person would believe it today: \"Not a single person? I'm deeply disappointed.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the story about the shark show?",
+    "options": [
+     "Even an expert can be fooled.",
+     "Children share too many photos.",
+     "Floods are dangerous for animals."
+    ],
+    "explain": "He has \"been teaching this stuff for nineteen years\", and he still shared a fake photo."
+   },
+   {
+    "type": "tfng",
+    "q": "Theo's niece is one of his students.",
+    "answer": "false",
+    "explain": "She is nine years old, and she belongs to the family group that got the photo."
+   },
+   {
+    "type": "mcq",
+    "q": "According to Theo, when are we most likely to be fooled?",
+    "options": [
+     "when we don't take our time",
+     "when we are with our family",
+     "when we read old newspapers"
+    ],
+    "explain": "\"It's about how foolish you are when you're in a hurry.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Extraordinary News from the Moon",
+  "paragraphs": [
+   "On August 25, 1835, readers of the *Sun*, a New York newspaper that was not yet two years old, were given some astonishing news. Sir John Herschel, one of the most widely respected astronomers of his day, had built a gigantic telescope in South Africa, and he had used it to examine the surface of the Moon. Over the next few days, the discoveries grew steadily more spectacular. There were forests and oceans. There were unicorns. There were beavers that walked upright and lived in huts. Finally, there were people, or something very like people, covered in short copper-colored hair, with wings like those of a bat.",
+   "It was, needless to say, utterly untrue. Yet it was not a stupid lie. Herschel was a real person, and he really was in South Africa with a large telescope, which made the story seem perfectly possible. It also meant that he was blissfully unaware of what was being printed in his name, and that a reply would take months to arrive. Better still, the paper claimed that it was only reprinting an article from a serious Scottish science journal. Few readers in New York were likely to know that the journal in question no longer existed under that name.",
+   "The author, almost certainly, was Richard Adams Locke, an editor at the *Sun*. His motives are still debated. He was keen to sell newspapers, of course, but he also seems to have been making fun of popular writers who confidently described life on other planets without a shred of evidence. If so, the joke was painfully successful. Many people simply missed it. The articles were republished as a pamphlet, translated into several languages, and illustrated with lovingly detailed pictures of bat-people enjoying the lunar countryside.",
+   "The *Sun* never properly apologized, and it was some years before Locke privately admitted what he had done. As for Herschel, he is said to have been amused at first, and then thoroughly fed up, since strangers went on asking him about his winged neighbors for years.",
+   "It is tempting to feel superior to the readers of 1835. They had, after all, been told about unicorns. But consider what the story had going for it: a famous name, a respectable-looking source, plenty of precise numbers, stunning pictures and a new episode every morning. It told people something they badly wanted to hear, namely that we are not alone. That recipe has not changed in almost two centuries. The only real difference is speed. In 1835, a lie had to wait for the printer. Today it is halfway around the world while you are still looking for your glasses."
+  ],
+  "glossary": [
+   {
+    "word": "huts",
+    "meaning": "small, simple houses",
+    "es": "cabañas",
+    "ca": "cabanes"
+   },
+   {
+    "word": "blissfully",
+    "meaning": "happily, especially because you don't know about a problem",
+    "es": "felizmente (ajeno a)",
+    "ca": "feliçment (aliè a)"
+   },
+   {
+    "word": "shred",
+    "meaning": "a very small amount",
+    "es": "pizca, ápice",
+    "ca": "engruna"
+   },
+   {
+    "word": "pamphlet",
+    "meaning": "a thin book with a paper cover",
+    "es": "folleto",
+    "ca": "fullet"
+   },
+   {
+    "word": "fed up",
+    "meaning": "annoyed and tired of something",
+    "es": "harto",
+    "ca": "tip, fart"
+   },
+   {
+    "word": "recipe",
+    "meaning": "here: a way of getting a particular result",
+    "es": "receta, fórmula",
+    "ca": "recepta, fórmula"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did the writer of the story choose Herschel?",
+    "options": [
+     "He was famous and too far away to answer quickly.",
+     "He had already written about bat-people.",
+     "He was a friend of the newspaper's owner."
+    ],
+    "explain": "He was \"widely respected\", he \"really was in South Africa\", and \"a reply would take months to arrive\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The Scottish journal complained about the use of its name.",
+    "answer": "ng",
+    "explain": "We are told that it no longer existed under that name, but nothing about a complaint."
+   },
+   {
+    "type": "tfng",
+    "q": "According to the text, Locke may have wanted to mock certain authors.",
+    "answer": "true",
+    "explain": "He \"seems to have been making fun of popular writers who confidently described life on other planets\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"the joke was painfully successful\" mean here?",
+    "options": [
+     "So many people believed it that they didn't see the joke.",
+     "The joke hurt Herschel's career.",
+     "The newspaper lost a lot of money."
+    ],
+    "explain": "\"Many people simply missed it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The newspaper quickly told its readers that it was sorry.",
+    "answer": "false",
+    "explain": "\"The Sun never properly apologized.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's main point in the last paragraph?",
+    "options": [
+     "The same tricks still work today.",
+     "People were less intelligent in 1835.",
+     "Printed news is always more reliable."
+    ],
+    "explain": "\"That recipe has not changed in almost two centuries.\""
+   }
+  ]
+ }
+}

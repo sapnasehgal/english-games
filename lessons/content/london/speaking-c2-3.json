@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "Is a Little Lie Ever Kind?",
+ "task": "In Wilde's play, almost everyone lies, and almost everyone is charming about it. **Is a little lie ever kind?** Take a **clear position**, illustrate it with a **real or realistic example**, deal with the **strongest argument against you**, and finish with **something to think about**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Beatrice",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Jumper",
+  "parts": [
+   {
+    "label": "My position",
+    "text": "Every winter, my great-aunt knits me a jumper. I use the word \"jumper\" loosely. Last year's had one sleeve noticeably longer than the other, as if she'd been thinking of somebody else halfway through. She rang me on Boxing Day and asked whether it fitted. I said it was extraordinary, which had the advantage of being true. So here is my position: I do think that a little lie can be kind, but far less often than we like to believe, and usually there's a kinder sentence available if we're prepared to look for it.",
+    "note": "Open with a **story**, then state your position precisely, with its limits."
+   },
+   {
+    "label": "The case against me",
+    "text": "Now, the strongest argument against me is that small lies are never small for long. If I'd said that I adored it, I'd be wearing long sleeves until I'm forty. More seriously, the person you lie to can't make a good decision, because you've quietly made it for them. A friend who tells you that your business plan is marvellous isn't being kind. They're being comfortable, and they're sending you the bill.",
+    "note": "Give the other side its **best** argument, not its weakest."
+   },
+   {
+    "label": "Where I draw the line",
+    "text": "So where do I draw the line? I ask myself two questions. Is there anything this person could still change? And who am I protecting, them or me? If the show is over, the cake is baked and the hair has been cut, then \"I'm so glad you did it\" is worth more than a review. If there's still time, they deserve the truth, preferably with a cup of tea. My great-aunt, incidentally, rang again last week. She wants my measurements. I've told her that my arms are perfectly symmetrical. I'll let you decide whether that was honesty.",
+    "note": "Offer a **principle** the audience can use, then return to your opening story."
+   }
+  ]
+ },
+ "useful": [
+  "I use the word … loosely.",
+  "which had the advantage of being true",
+  "So here is my position:",
+  "far less often than we like to believe",
+  "The strongest argument against me is…",
+  "Who am I protecting, them or me?",
+  "That's where I'd draw the line.",
+  "I'll let you decide whether…"
+ ],
+ "think": [
+  "When did you last tell (or hear) a \"kind\" lie? What happened next?",
+  "What is the strongest argument against your position?",
+  "Where exactly would you draw the line? What question could help somebody to decide?",
+  "How can you return to your opening example at the end?"
+ ],
+ "cards": [
+  {
+   "label": "My position",
+   "hint": "Story + where I stand"
+  },
+  {
+   "label": "The case against me",
+   "hint": "Its best argument"
+  },
+  {
+   "label": "Where I draw the line",
+   "hint": "My rule + back to the story"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "My position was precise, including its limits.",
+  "I dealt with the strongest objection, not the easiest one.",
+  "I used at least one example of understatement or irony.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it possible to be completely honest and still have friends?",
+  "Are some cultures more direct than others, or do they simply hide it differently?",
+  "Would you rather be lied to kindly or told the truth coldly?",
+  "Is an exaggeration a lie? What about a compliment, an advertisement or a filtered photo?"
+ ]
+}

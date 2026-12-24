@@ -1,0 +1,149 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 3,
+ "title": "The City That Said No to Chewing Gum",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Rosnah, who cleaned trains in Singapore in 1991",
+  "script": "I started cleaning trains in 1991, so I've probably touched more chewing gum than anyone you've ever met. Under the seats, on the windows, once inside somebody's lost shoe. That was just annoying. The doors were the real problem. Each door had a little sensor to stop it from closing on people, and some clever young men discovered that a piece of gum could stop the door from closing at all. So a train full of people sat there because of something the size of a fingernail. The next year, the government banned shops from selling it. I won't lie to you, I danced in my kitchen. Of course, the tourists thought that we were mad. A man once asked me whether he could go to prison for blowing a bubble. I told him to keep his mouth shut, and he did, all the way to the airport. My grandson says that it was too much. He thinks you should punish the people who make the mess, not prevent everybody else from enjoying themselves. He may be right. He's a lawyer. But he's never had to clean a train.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was gum on the train doors worse than gum under the seats?",
+    "options": [
+     "It stopped the trains from leaving.",
+     "It was much harder to see.",
+     "It hurt some of the passengers."
+    ],
+    "explain": "\"A piece of gum could stop the door from closing at all\", so \"a train full of people sat there\"."
+   },
+   {
+    "type": "mcq",
+    "q": "How did Rosnah feel about the new law?",
+    "options": [
+     "She was delighted.",
+     "She was worried about the shops.",
+     "She thought that it was mad."
+    ],
+    "explain": "\"I won't lie to you, I danced in my kitchen.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Rosnah's grandson thinks that the law was fair.",
+    "answer": "false",
+    "explain": "\"My grandson says that it was too much.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does she mean by \"he's never had to clean a train\"?",
+    "options": [
+     "He doesn't know the problem as well as she does.",
+     "He ought to look for another job.",
+     "He has always been too lazy to help her."
+    ],
+    "explain": "She has cleaned up the gum herself, and he hasn't."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The City That Said No to Chewing Gum",
+  "paragraphs": [
+   "Before they travel to Singapore, visitors often ask the same worried question: is chewing gum really against the law? The short answer is no. Nobody will stop you from chewing. The long answer is more interesting, because it starts with a train that couldn't leave the station.",
+   "Singapore opened its MRT, a fast and spotless underground railway, in 1987, and the city was very proud of it. Then, in 1991, trains began to run late for a strange reason. Vandals were sticking gum on the sensors of the doors, and this prevented the doors from closing. Gum was already a nuisance in the rest of the city, where it turned up on chairs, in lifts and even inside keyholes. In 1992, the government lost patience. It banned companies from making chewing gum, shops from selling it, and travellers from bringing it in.",
+   "The ban became famous all over the world, as the symbol of a very strict country. At home, plenty of people made fun of it, and others were quietly relieved. Then, in 2004, the story took another turn. After trade talks with the United States, Singapore allowed pharmacies to sell certain kinds, such as gum that protects your teeth or helps you to stop smoking. At first, customers even had to give their names and identity card numbers. Buying a packet of gum was suddenly like buying a strong medicine.",
+   "Has it worked? In 2010, a member of the government told parliament that gum had \"not been a significant problem\" since the ban. Even the critics agree that the trains are clean. They ask a different question: is it right to stop millions of careful people from doing something because a few careless ones can't behave?",
+   "That question is much bigger than a piece of gum. You'll meet it whenever somebody wants to ban pupils from using phones, dogs from running on the beach, or children from playing football in the square. Perhaps every town has its own chewing gum: something small and harmless that manages to annoy almost everyone. Hating it is easy. The difficult part is deciding what to do about it, and who will have to pay for the solution."
+  ],
+  "glossary": [
+   {
+    "word": "spotless",
+    "meaning": "perfectly clean",
+    "es": "impecable",
+    "ca": "impecable"
+   },
+   {
+    "word": "vandals",
+    "meaning": "people who damage public things on purpose",
+    "es": "vándalos, gamberros",
+    "ca": "vàndals"
+   },
+   {
+    "word": "nuisance",
+    "meaning": "something that annoys people or causes problems",
+    "es": "molestia, fastidio",
+    "ca": "molèstia, nosa"
+   },
+   {
+    "word": "keyholes",
+    "meaning": "the holes in locks where you put the key",
+    "es": "ojos de la cerradura",
+    "ca": "forats del pany"
+   },
+   {
+    "word": "strict",
+    "meaning": "with a lot of rules that must be obeyed",
+    "es": "estricto",
+    "ca": "estricte"
+   },
+   {
+    "word": "careless",
+    "meaning": "not paying attention to the damage you may cause",
+    "es": "descuidados",
+    "ca": "descurats"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer say about chewing gum in Singapore?",
+    "options": [
+     "You can chew it, but you can't buy most kinds there.",
+     "You can buy it, but you mustn't chew it outside.",
+     "You can bring your own, but you can't share it."
+    ],
+    "explain": "\"Nobody will stop you from chewing\", but the government banned \"shops from selling it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The trains were late because their doors couldn't close.",
+    "answer": "true",
+    "explain": "\"This prevented the doors from closing.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Chewing gum was banned in the same year as the MRT opened.",
+    "answer": "false",
+    "explain": "The MRT opened \"in 1987\", and the ban came \"in 1992\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Most people in Singapore wanted the ban to end.",
+    "answer": "ng",
+    "explain": "\"Plenty of people made fun of it\", but the text doesn't say what most people wanted."
+   },
+   {
+    "type": "mcq",
+    "q": "What was new in 2004?",
+    "options": [
+     "Some types of gum could be sold in pharmacies.",
+     "American companies opened shops in Singapore.",
+     "Customers no longer had to show a card."
+    ],
+    "explain": "\"Singapore allowed pharmacies to sell certain kinds.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the critics want to know?",
+    "options": [
+     "whether it's fair to limit everyone because of a few people",
+     "whether it would be cheaper to clean the trains more often",
+     "whether the trains are really as clean as people say"
+    ],
+    "explain": "\"Is it right to stop millions of careful people from doing something because a few careless ones can't behave?\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "The Best Costume I've Ever Seen",
+ "task": "Talk about **the best or the funniest costume that you've ever seen** (at a party, in a parade, at school or in a film). Say **who wore it and where**, **what it looked like**, and **why you remember it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Odette",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "My Teacher, the Traffic Light",
+  "parts": [
+   {
+    "label": "Who and where",
+    "text": "The best costume that I've ever seen wasn't at a carnival. It was at my school, on a Monday morning, and it was on our maths teacher.",
+    "note": "**Who** wore it? **Where** were you?"
+   },
+   {
+    "label": "What it looked like",
+    "text": "Mr Quill is a very serious man. He always looks as if he's counting something. But on that day, he looked like a traffic light! He had a long black box from his head to his knees, with three lamps on it, and they really worked.",
+    "note": "Describe it. Use **look like** and **look as if**."
+   },
+   {
+    "label": "Why I remember it",
+    "text": "When we were too loud, he turned on the red light, and he didn't say a word. When somebody gave the right answer, he turned on the green one. It was the quietest lesson of the year, and everybody was laughing. That day, I learned that nobody is serious all the time. Thank you!",
+    "note": "What was the **best moment**? What did you think?"
+   }
+  ]
+ },
+ "useful": [
+  "The best costume that I've ever seen was…",
+  "He always looks as if…",
+  "On that day, he looked like…",
+  "It was made of…",
+  "It really worked!",
+  "When somebody…, he…",
+  "Everybody was laughing.",
+  "I'll never forget…"
+ ],
+ "think": [
+  "Which costume do you remember best?",
+  "Who wore it, and where?",
+  "What did it look like? What was it made of?",
+  "Why was it so good or so funny?"
+ ],
+ "cards": [
+  {
+   "label": "Who and where",
+   "hint": "Person + place"
+  },
+  {
+   "label": "What it looked like",
+   "hint": "Colours, details"
+  },
+  {
+   "label": "Why I remember it",
+   "hint": "The best moment"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "My listeners could see the costume in their heads.",
+  "I used **look like** or **look as if**.",
+  "I said why I remember it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you like wearing costumes? Why or why not?",
+  "What are people in your family or town afraid of, but also love?",
+  "Which old tradition should people save?",
+  "What do you look like when you're very happy, very tired or very hungry?"
+ ]
+}

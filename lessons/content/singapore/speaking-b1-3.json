@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "That Was Surprising!",
+ "task": "Tell the class about **a time when something (or somebody) surprised you**. Say **what you expected**, **what really happened**, and **what you think about it now**. Use adjectives like *surprised, shocking, bored, exciting*. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Jasper",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Lady with the Green Bag",
+  "parts": [
+   {
+    "label": "What I expected",
+    "text": "We've got a neighbour called Mrs Lim. She's about seventy, she's very quiet, and she always carries a big green bag. To be honest, I thought that she was a bit boring.",
+    "note": "Say **what you thought before** the surprise."
+   },
+   {
+    "label": "What happened",
+    "text": "Then my cousin took me to a wrestling show. It was exciting, and the last fighter was a small woman in a silver mask. She threw a huge man out of the ring! Then she took off her mask. It was Mrs Lim. I was so shocked that I dropped my drink on my cousin.",
+    "note": "Build up to the **surprise**. How did you **feel**?"
+   },
+   {
+    "label": "What I think now",
+    "text": "The next day, I met her in the lift. She smiled and put a finger on her lips. So now I'm never bored in that lift, and I've learned something. Most people aren't boring. We just aren't interested enough to ask. Thank you!",
+    "note": "Say **what you've learned**."
+   }
+  ]
+ },
+ "useful": [
+  "To be honest, I thought that…",
+  "I wasn't expecting…",
+  "Then…",
+  "I was so shocked that…",
+  "It was really exciting.",
+  "The next day,…",
+  "So now I…",
+  "I've learned that…"
+ ],
+ "think": [
+  "What or who surprised you? When?",
+  "What did you think before?",
+  "What happened? How did you feel?",
+  "What do you think about it now?"
+ ],
+ "cards": [
+  {
+   "label": "What I expected",
+   "hint": "Before the surprise"
+  },
+  {
+   "label": "What happened",
+   "hint": "The surprise + my feelings"
+  },
+  {
+   "label": "What I think now",
+   "hint": "What I learned"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I said what I expected before.",
+  "I built up to the surprise.",
+  "I used **-ed** and **-ing** adjectives correctly.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you like surprises? Why or why not?",
+  "Is it a good idea to teach children with frightening stories?",
+  "What do you do when you're bored?",
+  "Which place in your town should tourists visit, but never do?"
+ ]
+}

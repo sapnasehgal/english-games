@@ -1,0 +1,153 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Team with Other Jobs",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Aidan, the captain of a very small football club",
+  "script": "Welcome to the Rock Lobsters! We aren't the best team in the world, but we're probably the most tired one, because all of us have other jobs. Most of the players work at the port. Our goalkeeper is a dentist, so none of us eat sweets when he's looking. Both of our strikers are called Kevin, which is a problem. When I shout \"Kevin!\", both of them stop, and neither of them gets the ball. Last season, we played twenty matches, and we lost nineteen of them. The other one was cancelled because of the wind. But last Sunday, something amazing happened: we scored! To be honest, most of the work was done by a player from the other team, who kicked the ball into his own goal. But all of us ran around the field with our arms in the air, and our dentist cried. We still lost, four–one. None of us cared. We went for a pizza, and half of the other team came with us.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why don't the players eat sweets near the goalkeeper?",
+    "options": [
+     "Because of his job.",
+     "Because he always wants some.",
+     "Because he doesn't like the smell."
+    ],
+    "explain": "\"Our goalkeeper is a dentist, so none of us eat sweets when he's looking.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happens when Aidan shouts \"Kevin\"?",
+    "options": [
+     "Two players stop at the same time.",
+     "Both of them run to the ball.",
+     "Nobody listens to him."
+    ],
+    "explain": "\"Both of them stop, and neither of them gets the ball.\""
+   },
+   {
+    "type": "tf",
+    "q": "The team won one match last season.",
+    "answer": "false",
+    "explain": "They lost nineteen matches, and \"the other one was cancelled because of the wind\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Who really scored the goal last Sunday?",
+    "options": [
+     "a player from the other team",
+     "the dentist",
+     "one of the Kevins"
+    ],
+    "explain": "It was \"a player from the other team, who kicked the ball into his own goal\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Team That Heard the Wrong Song",
+  "paragraphs": [
+   "Gibraltar is so small that you can walk from one end to the other in a morning. But it has its own national football team, and for years, most of the players had other jobs. The captain worked in customs. One of his teammates worked with ships, and he had to take his phone to training. If one of his ships was arriving, he answered it, even when he was running.",
+   "\"Football is more or less a second job for us,\" said his brother, who played in the same team. None of them became rich. And after Gibraltar joined the big European competitions, none of their important matches ended well, either. They lost twenty-two of them, one after another. In most of them, they didn't score a single goal.",
+   "Then came October 2018. Gibraltar were playing in Armenia, and most people expected an easy evening for the home team. Before the match, the players stood in a line and waited for their national anthem. The music started. It was a nice song, but it wasn't theirs. It was the anthem of Liechtenstein!",
+   "Perhaps some of the players wanted to laugh, and some of them wanted to shout. In the end, they did something better. Early in the second half, Gibraltar got a penalty and scored. After that, Armenia attacked again and again, but none of their shots went in. When the match finished, it was 1–0, and the players danced with joy.",
+   "Three days later, the next visitors arrived in Gibraltar. Can you guess who they were? Liechtenstein, of course. All of the tickets were sold, and somebody probably checked the music twice. The visitors scored first, but Gibraltar came back and won again, 2–1. Not bad for a second job!"
+  ],
+  "glossary": [
+   {
+    "word": "customs",
+    "meaning": "the office that checks what people bring into a country",
+    "es": "aduanas",
+    "ca": "duanes"
+   },
+   {
+    "word": "training",
+    "meaning": "practice for a sport",
+    "es": "entrenamiento",
+    "ca": "entrenament"
+   },
+   {
+    "word": "competitions",
+    "meaning": "events where teams try to win",
+    "es": "competiciones",
+    "ca": "competicions"
+   },
+   {
+    "word": "anthem",
+    "meaning": "the official song of a country",
+    "es": "himno",
+    "ca": "himne"
+   },
+   {
+    "word": "attacked",
+    "meaning": "tried to score",
+    "es": "atacó",
+    "ca": "va atacar"
+   },
+   {
+    "word": "shots",
+    "meaning": "kicks that try to score a goal",
+    "es": "tiros, disparos",
+    "ca": "xuts"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did one of the players take his phone to training?",
+    "options": [
+     "He needed it for his other job.",
+     "He wanted to listen to music.",
+     "He was waiting for his brother to call."
+    ],
+    "explain": "\"If one of his ships was arriving, he answered it, even when he was running.\""
+   },
+   {
+    "type": "tf",
+    "q": "Gibraltar lost more than twenty important matches before they won one.",
+    "answer": "true",
+    "explain": "\"They lost twenty-two of them, one after another.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What went wrong before the match in Armenia?",
+    "options": [
+     "The wrong song was played.",
+     "Some of the players arrived late.",
+     "The lights went out."
+    ],
+    "explain": "\"It was a nice song, but it wasn't theirs.\""
+   },
+   {
+    "type": "tf",
+    "q": "Armenia stopped attacking after Gibraltar's goal.",
+    "answer": "false",
+    "explain": "\"Armenia attacked again and again, but none of their shots went in.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did somebody \"probably\" check the music before the next match?",
+    "options": [
+     "Because of the mistake in Armenia.",
+     "Because the visitors had a new song.",
+     "Because the stadium was new."
+    ],
+    "explain": "The writer is joking about the wrong anthem a few days before."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's opinion of the team?",
+    "options": [
+     "They did very well for people with other jobs.",
+     "They should train more often.",
+     "They were lucky to meet bad teams."
+    ],
+    "explain": "The text ends: \"Not bad for a second job!\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Report",
+ "title": "Six People, One Room, Thirty Days",
+ "task": "Your school is planning an experiment: **six volunteers will live in one room for thirty days**, with no phones and no windows. The organisers have asked you for a **report**. Ask at least **three people** what they think. Then write about **what kind of people should go** (no names!), **what they should take**, and **which rules they'd better agree on**. Finish with a **recommendation**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Report: Thirty Days in One Room",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The aim of this report is to suggest who should spend thirty days in the room, what they should take, and which rules they'd better agree on before the door is closed. It is based on interviews with five classmates and one very long car journey with my cousins.",
+    "note": "Say **what** the report is about and **where your information comes from**."
+   },
+   {
+    "label": "The people",
+    "text": "We do not need heroes. Four of the five people I asked would rather share a room with somebody calm than with somebody clever. I therefore suggest one good cook, one person who can repair things, one who tells stories, and nobody who whistles.",
+    "note": "What **kind of people**? Use your interviews."
+   },
+   {
+    "label": "What to take",
+    "text": "Everybody should be allowed one useless thing. In my interviews, the favourite answers were a guitar, a pack of cards and a photograph of a dog. As for food, they had better take plenty of spices, because thirty days of plain rice can end a friendship.",
+    "note": "Give **examples** and **reasons**."
+   },
+   {
+    "label": "Rules and recommendation",
+    "text": "I suggest three rules: everybody cooks, everybody cleans, and everybody gets one hour a day when nobody may speak to them. In conclusion, the right people matter more than the right equipment. If the school has to choose between a better radio and a better sense of humour, I would recommend the second.",
+    "note": "Two or three **rules**, then your **recommendation**."
+   }
+  ]
+ },
+ "useful": [
+  "The aim of this report is to…",
+  "It is based on interviews with…",
+  "Four of the five people I asked would rather…",
+  "I therefore suggest…",
+  "They had better take…, because…",
+  "As for food,…",
+  "Everybody should be allowed…",
+  "In conclusion,…",
+  "I would recommend…"
+ ],
+ "think": [
+  "Whom will you ask? What three questions will you ask them?",
+  "What kind of person would be a good roommate for thirty days? And a terrible one?",
+  "What would people miss most? What is one useless thing that would help?",
+  "Which rules would stop the first argument?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Aim + information",
+   "starters": [
+    "The aim of this report is to…",
+    "It is based on…"
+   ]
+  },
+  {
+   "label": "The people",
+   "hint": "Who should go?",
+   "starters": [
+    "We need…",
+    "…would rather… than…",
+    "I therefore suggest…"
+   ]
+  },
+  {
+   "label": "What to take",
+   "hint": "Useful and useless things",
+   "starters": [
+    "Everybody should…",
+    "They had better…, because…",
+    "As for…,…"
+   ]
+  },
+  {
+   "label": "Rules and recommendation",
+   "hint": "Rules + your advice",
+   "starters": [
+    "I suggest… rules:…",
+    "In conclusion,…",
+    "I would recommend…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I used information from at least three people.",
+  "Each part has a clear topic.",
+  "I used **would rather** and **had better** correctly.",
+  "I gave a reason for each suggestion.",
+  "My report ends with a clear recommendation."
+ ],
+ "improve": "A report is more formal than a story. Check your short forms: *I'd* → *I would*, *they'd better* → *they had better*, *don't* → *do not*."
+}

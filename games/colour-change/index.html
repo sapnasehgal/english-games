@@ -167,10 +167,10 @@
 </div>
 
 <script src="../../shared/characters.js?v=20261224a"></script>
-<script src="../../shared/cove-kit.js"></script>
+<script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224b"></script>
+<script src="../../shared/cove-auth.js?v=20261224c"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -199,7 +199,7 @@ async function load() {
     $('body').innerHTML = '<p>The words could not load. Please open the game from the website (not as a file on your computer).</p>';
     return;
   }
-  round = shuf(bank).slice(0, PER_GAME);
+  round = (rng ? shuf(bank) : Cove.freshOrder('colour-change-' + level, bank)).slice(0, PER_GAME);   // new words first
   index = 0; active = 0; colours = 0; mistakes = 0;
   $('cuth').style.filter = '';
   scores = Array.from({ length: mode === 'solo' ? 1 : 2 }, () => new Cove.Score({ game: 'colour-change', level, speedWindowMs: 20000, counts: mode !== 'pass' }));
@@ -210,6 +210,7 @@ async function load() {
 function next() {
   if (index >= round.length) return finish();
   const w = round[index];
+  Cove.markSeen('colour-change-' + level, w);
   answered = false; pre = ''; suf = [];
   active = mode === 'pass' ? index % 2 : 0;
   $('turn').textContent = (mode === 'pass' ? `Player ${active + 1} · ` : '') + `Word ${index + 1} of ${round.length}`;

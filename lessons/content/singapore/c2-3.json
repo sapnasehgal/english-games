@@ -1,0 +1,151 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 3,
+ "title": "The Hippo That Ran Away",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Nigel, who wrote headlines for a newspaper for thirty years",
+  "script": "They gave me the smallest office in the building, because I had the smallest number of words. I wrote headlines. Thirty years of it. People imagine that the journalists do that. They don't. They hand you eight hundred words about a dispute at a cheese factory, and you've got five minutes, and room for five words. So, naturally, you write \"Cheese Firm in a Pickle\", and you go home happy. I know what they say about puns. The lowest form of wit. Well, the foundations are the lowest part of a house, and nobody complains about those. A pun does two jobs for the price of one. It tells you what's happened, and it tells you that whoever wrote it is rather pleased with himself. But there are rules. You never pun on a funeral. You never pun on a name, because its owner has heard it before, every day since nursery school. And you never, ever explain. If you've got to explain it, you haven't made a joke, you've made a mess. The best one I ever wrote was about a man who'd stolen four hundred clocks. \"Police Will Get Him in Time\". My editor said that it was beneath the dignity of the paper. Then he put it on the front page. I've still got that page in the downstairs loo, which my wife considers exactly the right place for it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do people often get wrong about headlines?",
+    "options": [
+     "who writes them",
+     "how long they are",
+     "why they exist"
+    ],
+    "explain": "\"People imagine that the journalists do that. They don't.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Nigel mention the foundations of a house?",
+    "options": [
+     "to defend puns against their critics",
+     "to describe how small his office was",
+     "to explain how a headline is built"
+    ],
+    "explain": "Puns are called \"the lowest form of wit\", but nobody complains about the lowest part of a house."
+   },
+   {
+    "type": "tfng",
+    "q": "Nigel enjoyed making puns on people's names.",
+    "answer": "false",
+    "explain": "\"You never pun on a name.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does his wife seem to think of his best headline?",
+    "options": [
+     "She isn't terribly impressed by it.",
+     "She regrets that it wasn't longer.",
+     "She finds it unkind to the thief."
+    ],
+    "explain": "She thinks that the loo is \"exactly the right place for it\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Hippo That Ran Away",
+  "paragraphs": [
+   "In the early hours of Monday, 14 January 1974, a resident of Singapore Zoo left the premises without informing the management. He was last seen heading for the Seletar Reservoir. He was described as grey, heavily built, and weighing around three tons. He answered, when he felt like it, to the name of Congo.",
+   "The zoo had been open for less than seven months, and it was already in deep water. A panther had slipped out the previous March, and worried parents had kept their children indoors. So when *The Straits Times* announced a \"Search On for Hippo Missing From Zoo\" on its front page, it did so with a perfectly straight face. \"Hunt for Hippopotamus Stepped Up\", added *New Nation* the same day. Nobody was in the mood for jokes. A hippo may look like a sofa, but it's bad-tempered, surprisingly fast, and in the wrong mood every bit as dangerous as a big cat.",
+   "Congo, for his part, seems to have been having a lovely time. Whenever he heard the search party, he slid into the reservoir and stayed under the water until it had gone away. The authorities tried to coax him out, failed, and tried again. They ordered a special net, big and strong enough to hold him. And then, three days after the escape, the headlines began to relax. \"Missing Hippo Seen Having a Dip\", reported *The Straits Times*, and you can almost hear somebody at the news desk trying not to smile. *Dip* is the sort of word you use of an aunt at the seaside.",
+   "This is how puns get in: through a gap in the seriousness. English is rich in short words that mean several things at once, and headlines, which leave out every word they can, are where those meanings collide. A hippo in a reservoir is an open invitation. He can *make waves*, *test the waters* or *lie low*; the zoo, meanwhile, can be *out of its depth*, *in hot water* or simply *swamped*. Each of these has a perfectly sensible meaning, and each of them has another, wetter one. A good pun doesn't choose between the two. It lets both of them in at once, and watches your face.",
+   "There is a second kind of double meaning, which nobody intends. Because headlines drop so many little words, the ones that remain can join up in the wrong way. Take two that we have made up: \"Hippo Found by Reservoir\" (was the reservoir looking?) and \"Keepers Follow Hippo in Bus\" (who bought the tickets?). The writer sees only the meaning that he had in mind. The reader, over breakfast, sees the other.",
+   "In the end, it wasn't the net that did it. Early in March, after about seven weeks at large, Congo was tempted home by a bunch of bananas. *The Straits Times* marked the occasion with the headline \"When Congo Decided He Wasn't Going to Be Pushed Around\", which is less a piece of news than a character reference. He spent a few weeks in what was called his \"detention den\", until he could be trusted again. In October, there was happier news: a companion had been found for him, at a zoo in Sydney.",
+   "It's tempting to say that the newspapers should have had more fun with all this, or less. But they got the order right. First, while people were frightened, came the facts. Then, once it was clear that nobody was going to be hurt, came the smile. A pun that arrives too early is cruel, and one that arrives too late is merely old. As for Congo, he never gave an interview. He remained a very private animal: thick-skinned, certainly, but never out of his depth."
+  ],
+  "glossary": [
+   {
+    "word": "premises",
+    "meaning": "the buildings and land that belong to an organisation",
+    "es": "instalaciones",
+    "ca": "instal·lacions"
+   },
+   {
+    "word": "straight face",
+    "meaning": "a serious expression, when you could laugh",
+    "es": "cara seria",
+    "ca": "cara seriosa"
+   },
+   {
+    "word": "coax",
+    "meaning": "persuade gently and patiently",
+    "es": "convencer con paciencia",
+    "ca": "convèncer amb paciència"
+   },
+   {
+    "word": "dip",
+    "meaning": "a quick swim",
+    "es": "chapuzón, baño",
+    "ca": "capbussada, bany"
+   },
+   {
+    "word": "collide",
+    "meaning": "crash into each other",
+    "es": "chocar",
+    "ca": "xocar"
+   },
+   {
+    "word": "character reference",
+    "meaning": "a statement that says what somebody is like",
+    "es": "carta de recomendación",
+    "ca": "carta de recomanació"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is unusual about the first paragraph?",
+    "options": [
+     "It describes an animal as if he were a missing person.",
+     "It hides the fact that the zoo had made a mistake.",
+     "It warns the reader about a danger that still exists."
+    ],
+    "explain": "He is \"a resident\" who left \"without informing the management\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The newspapers made fun of the escape from the first day.",
+    "answer": "false",
+    "explain": "The first report was written \"with a perfectly straight face\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Congo hid under the water when people came to look for him.",
+    "answer": "true",
+    "explain": "He \"stayed under the water until it had gone away\": \"it\" is the search party."
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, why do double meanings appear so easily in headlines?",
+    "options": [
+     "So many words have been left out.",
+     "The journalists are in a hurry.",
+     "Readers prefer jokes to facts."
+    ],
+    "explain": "\"Headlines, which leave out every word they can, are where those meanings collide.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Congo got on well with the companion from Sydney.",
+    "answer": "ng",
+    "explain": "\"A companion had been found for him\", but the text doesn't say how they got on."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer admire about the newspapers of 1974?",
+    "options": [
+     "They saved the jokes until the danger had passed.",
+     "They invented puns that are still used today.",
+     "They refused to print anything silly."
+    ],
+    "explain": "\"First, while people were frightened, came the facts. Then, once it was clear that nobody was going to be hurt, came the smile.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 3,
+ "title": "The Pumpkin Boats",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Gus, who is going to race in a giant pumpkin",
+  "script": "Hello from Windsor, Nova Scotia! My name is Gus, and this is my boat. Yes, it's a pumpkin! It's heavier than three men. Yesterday, I cut a big hole in the top and took out all the seeds. That took five hours! Then I painted it carefully. Now it looks like a shark. In a few minutes, I'm going to race across the lake. The problem is that a pumpkin is a terrible boat. It moves slowly, and it turns round and round. I don't paddle very well, but I can swim well, and that's important! My mother is watching from the grass. She's laughing very loudly. OK, everybody, wish me luck. Here I go. Oh no! My feet are wet already!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Gus's pumpkin look like now?",
+    "options": [
+     "a shark",
+     "a cow",
+     "a car"
+    ],
+    "explain": "\"Now it looks like a shark.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How long did it take to get the seeds out?",
+    "options": [
+     "five hours",
+     "one hour",
+     "a week"
+    ],
+    "explain": "\"That took five hours!\""
+   },
+   {
+    "type": "tf",
+    "q": "Gus is very good at paddling.",
+    "answer": "false",
+    "explain": "\"I don't paddle very well.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is Gus's mother doing?",
+    "options": [
+     "She's laughing at him.",
+     "She's swimming in the lake.",
+     "She's painting the boat."
+    ],
+    "explain": "\"She's laughing very loudly.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Race of the Giant Pumpkins",
+  "paragraphs": [
+   "Windsor is a small town in Nova Scotia. A farmer called Howard Dill lived there, and he loved very big pumpkins. He didn't study plants at university, but he worked hard, he watched his pumpkins carefully, and he learned quickly. His pumpkins grew bigger and bigger, and he won the world championship four times! Today, people in many countries use his seeds.",
+   "But what can you do with a giant pumpkin? You can't eat it all! In 1999, Howard's son, Danny, started something new: a boat race. First, you take out the inside of a giant pumpkin. Then you paint the outside, you sit in it, and you race across the lake.",
+   "It isn't easy. Pumpkins are heavy and round, so they move slowly, and they turn round and round. Some people paddle well, and some people paddle badly. One or two fall into the cold water! Nobody gets angry, because everybody is there for fun. Many people wear funny costumes, and the crowd shouts loudly from the grass. Pumpkins are good for soup. In Windsor, they're good for a trip across the lake, too."
+  ],
+  "glossary": [
+   {
+    "word": "pumpkin",
+    "meaning": "a big, round, orange vegetable",
+    "es": "calabaza",
+    "ca": "carbassa"
+   },
+   {
+    "word": "seeds",
+    "meaning": "small things that you put in the ground to grow new plants",
+    "es": "semillas",
+    "ca": "llavors"
+   },
+   {
+    "word": "heavy",
+    "meaning": "difficult to lift or carry",
+    "es": "pesadas",
+    "ca": "pesades"
+   },
+   {
+    "word": "paddle",
+    "meaning": "move a small boat through the water with your arms",
+    "es": "remar",
+    "ca": "remar"
+   },
+   {
+    "word": "costumes",
+    "meaning": "special clothes that make you look like somebody or something else",
+    "es": "disfraces",
+    "ca": "disfresses"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Howard Dill do?",
+    "options": [
+     "He grew giant pumpkins.",
+     "He built wooden boats.",
+     "He taught at a university."
+    ],
+    "explain": "\"His pumpkins grew bigger and bigger.\""
+   },
+   {
+    "type": "tf",
+    "q": "People in many countries use Howard's seeds.",
+    "answer": "true",
+    "explain": "\"Today, people in many countries use his seeds.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Danny start in 1999?",
+    "options": [
+     "a race in pumpkin boats",
+     "a restaurant for pumpkin soup",
+     "a school for young farmers"
+    ],
+    "explain": "\"In 1999, Howard's son, Danny, started something new: a boat race.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do the pumpkin boats move slowly?",
+    "options": [
+     "They are heavy and round.",
+     "The lake is too small.",
+     "The people are tired."
+    ],
+    "explain": "\"Pumpkins are heavy and round, so they move slowly.\""
+   },
+   {
+    "type": "tf",
+    "q": "Nobody falls into the water.",
+    "answer": "false",
+    "explain": "\"One or two fall into the cold water!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the crowd do?",
+    "options": [
+     "They shout loudly.",
+     "They leave early.",
+     "They sit quietly."
+    ],
+    "explain": "\"The crowd shouts loudly from the grass.\""
+   }
+  ]
+ }
+}

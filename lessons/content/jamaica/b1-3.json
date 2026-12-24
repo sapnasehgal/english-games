@@ -1,0 +1,153 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Parade with a Horse's Head",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Delroy, who is the horse in a Christmas parade",
+  "script": "Good evening! Yes, I'm in here. No, not the eyes. Look into the mouth! That's where my face is. I've been the horse in our Jonkonnu band for twelve years. From the outside, I look terrifying. From the inside, it looks like a very dark cupboard, and it smells like one, too. It's so hot that I look as if I've just come out of the sea. But when the drums start, and somebody screams, I feel wonderful. The small children run away first. Then the big ones, who look as if they aren't afraid of anything. And then their fathers! Last Christmas, a little girl stood in the middle of the street and didn't move. She looked at my teeth, and she said, \"You look tired. Would you like some of my juice?\" Nobody had ever said that to me before. So I sat down with my big head, and I drank her juice through a straw. Everybody took photos. Now, my whole street calls me the thirsty horse, and nobody's scared of me any more. It's a disaster!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where can people see Delroy's face?",
+    "options": [
+     "inside the horse's mouth",
+     "between the horse's ears",
+     "behind the horse's eyes"
+    ],
+    "explain": "\"Look into the mouth! That's where my face is.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the little girl do?",
+    "options": [
+     "She offered him a drink.",
+     "She ran away from him.",
+     "She took a photo of him."
+    ],
+    "explain": "\"Would you like some of my juice?\""
+   },
+   {
+    "type": "tf",
+    "q": "Fathers never run away from the horse.",
+    "answer": "false",
+    "explain": "The small children run first, then the big ones, \"and then their fathers\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Delroy say that it's \"a disaster\"?",
+    "options": [
+     "People aren't afraid of him now.",
+     "His costume is broken.",
+     "He doesn't like juice."
+    ],
+    "explain": "\"Nobody's scared of me any more.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Look Behind You!",
+  "paragraphs": [
+   "It's Christmas in Jamaica. You're standing in the street, and you can hear drums and a small flute. Everybody looks happy. Then somebody screams, and people start to run. Something is coming round the corner. It has the head of a horse and enormous teeth, and it's looking at you.",
+   "Don't worry! It's only Jonkonnu, one of the oldest traditions on the island. It's a parade with music, dancing and masks, and each dancer plays a character. The King and Queen look very elegant. Pitchy Patchy looks as if he has put on all the clothes in the house: his costume is made of hundreds of small, colourful pieces of cloth, and they fly around him when he dances. And then there are Horse Head and Cow Head. They run after people, who scream and laugh at the same time.",
+   "The parade is fun today, but it began in a terrible time. Under British rule, a great number of people were taken from Africa to Jamaica and enslaved. They had to work without pay, and they had only a few free days a year, mostly at Christmas. On those days, they danced, played music and put on masks. Some of the dances came from Africa. Some of the costumes looked like the clothes of European kings and queens. For a few hours, the streets belonged to the dancers.",
+   "Slavery in Jamaica ended in the 1830s, but Jonkonnu went on. It isn't as common today as it was in the past, and some people are afraid that it will disappear. So, in December 2026, there was a big Jonkonnu festival in the centre of Kingston. There were talks about how to save the tradition and, of course, there were drums.",
+   "If you ever hear them, look behind you. And if the horse looks thirsty, you know what to do."
+  ],
+  "glossary": [
+   {
+    "word": "flute",
+    "meaning": "a long, thin instrument that you blow",
+    "es": "flauta",
+    "ca": "flauta"
+   },
+   {
+    "word": "masks",
+    "meaning": "things that you wear over your face",
+    "es": "máscaras",
+    "ca": "màscares"
+   },
+   {
+    "word": "costume",
+    "meaning": "special clothes for a party or a play",
+    "es": "disfraz",
+    "ca": "disfressa"
+   },
+   {
+    "word": "cloth",
+    "meaning": "the material that clothes are made of",
+    "es": "tela",
+    "ca": "roba, tela"
+   },
+   {
+    "word": "enslaved",
+    "meaning": "forced to work for somebody without pay and without freedom",
+    "es": "esclavizada",
+    "ca": "esclavitzada"
+   },
+   {
+    "word": "disappear",
+    "meaning": "go away and not exist any more",
+    "es": "desaparecer",
+    "ca": "desaparèixer"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why do people start to run in the first paragraph?",
+    "options": [
+     "Somebody in a costume is coming.",
+     "It has started to rain.",
+     "The music has stopped."
+    ],
+    "explain": "\"It has the head of a horse and enormous teeth.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is special about Pitchy Patchy's costume?",
+    "options": [
+     "It's made of many small pieces.",
+     "It's older than the other costumes.",
+     "It has the head of an animal."
+    ],
+    "explain": "It is \"made of hundreds of small, colourful pieces of cloth\"."
+   },
+   {
+    "type": "tf",
+    "q": "The festival in December 2026 was in Kingston.",
+    "answer": "true",
+    "explain": "\"There was a big Jonkonnu festival in the centre of Kingston.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When did people dance in the early days of Jonkonnu?",
+    "options": [
+     "on their few free days",
+     "after work every evening",
+     "when a king visited the island"
+    ],
+    "explain": "\"They had only a few free days a year, mostly at Christmas. On those days, they danced.\""
+   },
+   {
+    "type": "tf",
+    "q": "Jonkonnu is more common now than in the past.",
+    "answer": "false",
+    "explain": "\"It isn't as common today as it was in the past.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"you know what to do\"?",
+    "options": [
+     "Give the horse something to drink.",
+     "Run away as fast as you can.",
+     "Take a photo of the horse."
+    ],
+    "explain": "The writer is thinking of the little girl and her juice in the listening."
+   }
+  ]
+ }
+}

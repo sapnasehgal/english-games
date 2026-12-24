@@ -1,0 +1,137 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Pray, Be Seated",
+ "topic": "Changing the style: old-fashioned, formal, modern",
+ "explain": [
+  "English has **layers**. The same idea can be **neutral** (*ask, so, sit down*), **formal** (*inquire, therefore, be seated*) or **old-fashioned** (*pray, thus, alas*). Old-fashioned words survive in stories, in fixed phrases and in jokes.",
+  "**Short words feel direct, longer ones official:** *get → obtain, help → assist, buy → purchase, start → commence, enough → sufficient, say no → decline*.",
+  "**Formal grammar** likes inversion, nouns and no contractions: ***Should you require** assistance,… **Not only did** they complain,… Guests are requested **to refrain from** smoking.*",
+  "**Old-fashioned grammar** that you'll meet in books: ***Would that I could!*** (= I wish I could), *I **know not** why* (= I don't know why), ***Pray** tell us* (= please tell us).",
+  "**Mixing is comic, if you do it on purpose:** a grand style for a tiny subject, or one homely word in a grand sentence. *The three devils **bundled out**.* Choose **one** word to be out of place, not ten."
+ ],
+ "examples": [
+  {
+   "en": "\"**Pray**, what do you want?\" = \"What do you want, **please**?\"",
+   "note": "pray: old-fashioned, polite or ironic"
+  },
+  {
+   "en": "**Should you see** a goblin, kindly inform the front desk.",
+   "note": "formal: should + subject + verb = if you see"
+  },
+  {
+   "en": "**Not only did** he refuse, **but** he **also** laughed.",
+   "note": "formal, emphatic: inversion after not only"
+  },
+  {
+   "en": "**Would that** all guests were so polite!",
+   "note": "= I wish all guests were so polite: very old-fashioned"
+  }
+ ],
+ "es": "Cuidado con las palabras parecidas al español: *commence, purchase, permit, assist* suenan **mucho más formales** en inglés que *start, buy, let, help*. *Se ruega no fumar* = *Guests are requested **to refrain from smoking***. *¡Ojalá pudiera!* = *I wish I could!* (*Would that I could!* es de libro antiguo).",
+ "ca": "Compte amb les paraules semblants al català: *commence, purchase, permit, assist* sonen **molt més formals** en anglès que *start, buy, let, help*. *Es prega no fumar* = *Guests are requested **to refrain from smoking***. *Tant de bo pogués!* = *I wish I could!* (*Would that I could!* és de llibre antic).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Which verb suits a formal notice? Guests are requested to ___ from feeding the ghosts.",
+   "options": [
+    "refrain",
+    "stop",
+    "quit"
+   ],
+   "explain": "**refrain from** + **-ing** = formal *don't*."
+  },
+  {
+   "type": "mcq",
+   "q": "\"We shall leave, since you treat us ___,\" said the goblins, with dignity.",
+   "options": [
+    "thus",
+    "such",
+    "like"
+   ],
+   "explain": "**thus** = in this way (formal or old-fashioned)."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you require further assistance, please ring the bell.",
+   "options": [
+    "Should",
+    "Would",
+    "Might"
+   ],
+   "explain": "**Should you require…** = if you need…"
+  },
+  {
+   "type": "gap",
+   "q": "Not only ___ the ghost complain, but it also left a terrible review.",
+   "answer": "did",
+   "explain": "**Not only** + inversion: *did the ghost complain*."
+  },
+  {
+   "type": "gap",
+   "q": "\"Would ___ I could stay!\" sighed the old count, and he reached for his hat.",
+   "answer": "that",
+   "explain": "**Would that** I could = I wish I could."
+  },
+  {
+   "type": "gap",
+   "q": "Rewrite the formal word: \"The devils departed at once.\" In everyday English, they ___ at once. (leave)",
+   "answer": "left",
+   "explain": "*depart* is formal; *leave → **left*** is neutral."
+  },
+  {
+   "type": "fix",
+   "q": "Not only the food was cold, but the ghost was rude.",
+   "answer": "Not only was the food cold, but the ghost was rude.",
+   "accept": [
+    "Not only was the food cold, but the ghost was also rude."
+   ],
+   "explain": "**Not only** at the beginning + inversion."
+  },
+  {
+   "type": "fix",
+   "q": "We request you to refrain from to feed the goblins.",
+   "answer": "We request you to refrain from feeding the goblins.",
+   "accept": [
+    "We request that you refrain from feeding the goblins."
+   ],
+   "explain": "**refrain from** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Should",
+    "you",
+    "require",
+    "assistance,",
+    "kindly",
+    "ring",
+    "the",
+    "bell"
+   ],
+   "answer": "Should you require assistance, kindly ring the bell",
+   "accept": [
+    "Should you require assistance, kindly ring the bell."
+   ],
+   "explain": "**Should you** + verb = *If you* + verb (formal)."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Pray",
+    "tell",
+    "us",
+    "what",
+    "the",
+    "devils",
+    "wanted"
+   ],
+   "answer": "Pray tell us what the devils wanted",
+   "accept": [
+    "Pray tell us what the devils wanted."
+   ],
+   "explain": "**Pray** = please (old-fashioned)."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "When I Was a Baby",
+ "task": "You get an email from Yuna in Seoul. She writes: \"In Korea, a baby chooses something on the first birthday. **What did you love when you were a baby? What would you choose today? What would you like to be?**\" Ask your family about it, and write an **email** to answer Yuna's questions.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Keys in the Soup",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Yuna,\nThank you for your email! I asked my mom about my first birthday, and she told me a funny story.",
+    "note": "**Say hello** and say thank you for the email."
+   },
+   {
+    "label": "When I was a baby",
+    "text": "When I was a baby, I loved my dad's keys. I took them everywhere, and one day I put them in the soup! My family thought, \"He wants to be a driver.\"",
+    "note": "Tell the story in the **past**: *loved, took, put*."
+   },
+   {
+    "label": "Now",
+    "text": "But I don't want to be a driver. I'd like to be a chef because I love food. Today, I would choose a big spoon! And you? What would you like to be?\nWrite soon,\nNico",
+    "note": "Say what you **would like to be**, and ask Yuna a **question**."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Yuna,",
+  "Thank you for your email!",
+  "When I was a baby, I loved…",
+  "My family thought…",
+  "Today, I would choose…",
+  "I'd like to be … because…",
+  "What would you like to be?",
+  "Write soon,"
+ ],
+ "think": [
+  "What did you love when you were a baby? Ask your family!",
+  "Is there a funny story about it?",
+  "What would you choose from the table today? Why?",
+  "What would you like to be?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello and thank you",
+   "starters": [
+    "Hi Yuna,",
+    "Thank you for…",
+    "I asked my…"
+   ]
+  },
+  {
+   "label": "When I was a baby",
+   "hint": "What did you love? A funny story",
+   "starters": [
+    "When I was a baby, I loved…",
+    "One day, I…",
+    "My family thought…"
+   ]
+  },
+  {
+   "label": "Now",
+   "hint": "What would you like to be? + a question",
+   "starters": [
+    "Now I'd like to be…",
+    "Today, I would choose…",
+    "And you?"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said hello and goodbye.",
+  "I wrote about something that I loved when I was a baby.",
+  "I said what I would choose today.",
+  "I used **want to be** or **would like to be** correctly.",
+  "I asked Yuna a question."
+ ],
+ "improve": "Look at your dream job. Did you write **a / an**? Now add **because** and a reason (for example: *I'd like to be **a** vet **because** I love animals*)."
+}

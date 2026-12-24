@@ -1,0 +1,153 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Dryer Full of Dents",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Rachel, a guide at the Nova Scotia Sport Hall of Fame",
+  "script": "Hello, and welcome to the Nova Scotia Sport Hall of Fame, in the centre of Halifax. Behind me, you can see medals, skates, hockey shirts and… a clothes dryer. Yes, a dryer. A man asked me yesterday if the cleaners had left it here! In fact, it's one of the most famous things in the building. It comes from the home of Sidney Crosby, one of the best hockey players in the world. When he was a boy, he practised in the basement, and the dryer stood behind the net. So every time he missed the net, the puck hit the dryer. Bang! Come closer. It has so many dents that nobody can count them. But the machine was so strong that it still worked. Children love it, and I think I know why. It shows them that even Sidney Crosby missed. He missed hundreds of times. He just didn't stop. Now, please don't touch it. And please don't go home and try this with your parents' washing machine. We get letters.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the man ask Rachel yesterday?",
+    "options": [
+     "if the dryer was there by mistake",
+     "if he could buy the dryer",
+     "if the dryer still worked"
+    ],
+    "explain": "\"A man asked me yesterday if the cleaners had left it here!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the dryer have so many dents?",
+    "options": [
+     "The puck hit it when Sidney missed the net.",
+     "Somebody dropped it on the stairs.",
+     "Sidney kicked it when he was angry."
+    ],
+    "explain": "\"Every time he missed the net, the puck hit the dryer.\""
+   },
+   {
+    "type": "tf",
+    "q": "The dryer still worked, even with all those dents.",
+    "answer": "true",
+    "explain": "\"The machine was so strong that it still worked.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the dryer teach children?",
+    "options": [
+     "It's normal to miss, but keep going.",
+     "You need good machines to play well.",
+     "Great players never miss."
+    ],
+    "explain": "\"He missed hundreds of times. He just didn't stop.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Most Famous Dryer in Canada",
+  "paragraphs": [
+   "In most museums, the objects have had an easy life. But at the Nova Scotia Sport Hall of Fame in Halifax, one of the stars is an old clothes dryer that looks terrible. When the museum opened again in November 2026, after six years of building work, visitors went straight to it.",
+   "The dryer comes from Cole Harbour, a community near Halifax. A boy called Sidney Crosby grew up there. He could skate when he was three, and he loved hockey so much that he didn't want to stop when he came home. So he practised in the basement. There was a net, and behind the net stood the family's dryer. When Sidney missed, the puck hit the machine. After a few years, it had so many dents and black marks that it looked like the surface of the moon.",
+   "The dryer became famous when Sidney did. In 2005, at seventeen, he was the first young player chosen by the big North American teams. Soon he was on television, and the presenter asked him to shoot pucks into a dryer in the studio. He needed five tries! Later, he won the Stanley Cup three times, and in 2010 he scored the goal that gave Canada the Olympic gold medal.",
+   "Many people think that he hit the dryer on purpose. He didn't. He was trying to hit the net, and that makes the story even better. Every dent is a mistake. He made such a lot of mistakes in that basement that he became one of the best players in the world.",
+   "When he turned thirty, a baker in Nova Scotia made him a cake in the shape of the dryer. It had little black marks, and it was such a good copy that photos of it went around the world. So the next time you miss, don't worry. One day, somebody might put your washing machine in a museum."
+  ],
+  "glossary": [
+   {
+    "word": "dryer",
+    "meaning": "a machine that dries wet clothes",
+    "es": "secadora",
+    "ca": "assecadora"
+   },
+   {
+    "word": "dents",
+    "meaning": "places where metal is pushed in because something hit it",
+    "es": "abolladuras",
+    "ca": "bonys"
+   },
+   {
+    "word": "puck",
+    "meaning": "the small, hard, flat object that players hit in ice hockey",
+    "es": "disco (de hockey)",
+    "ca": "disc (d'hoquei)"
+   },
+   {
+    "word": "basement",
+    "meaning": "the part of a house under the ground",
+    "es": "sótano",
+    "ca": "soterrani"
+   },
+   {
+    "word": "surface",
+    "meaning": "the outside or top part of something",
+    "es": "superficie",
+    "ca": "superfície"
+   },
+   {
+    "word": "on purpose",
+    "meaning": "because you want to do it, not by accident",
+    "es": "a propósito, adrede",
+    "ca": "expressament, a posta"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Sidney practise in the basement?",
+    "options": [
+     "He wanted to play hockey at home, too.",
+     "He was too young to go on the ice.",
+     "He didn't like cold weather."
+    ],
+    "explain": "\"He loved hockey so much that he didn't want to stop when he came home.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the dryer look like after a few years?",
+    "options": [
+     "the moon",
+     "a new machine",
+     "a hockey net"
+    ],
+    "explain": "\"It had so many dents and black marks that it looked like the surface of the moon.\""
+   },
+   {
+    "type": "tf",
+    "q": "On television, Sidney hit the dryer at the first try.",
+    "answer": "false",
+    "explain": "\"He needed five tries!\""
+   },
+   {
+    "type": "tf",
+    "q": "Sidney was trying to hit the net, not the dryer.",
+    "answer": "true",
+    "explain": "\"He was trying to hit the net, and that makes the story even better.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think about Sidney's mistakes?",
+    "options": [
+     "They helped him to become a great player.",
+     "They were bad for his career.",
+     "They were his parents' fault."
+    ],
+    "explain": "\"He made such a lot of mistakes in that basement that he became one of the best players in the world.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did people around the world see the cake?",
+    "options": [
+     "It looked just like the real dryer.",
+     "It was the biggest cake in Canada.",
+     "Sidney baked it himself."
+    ],
+    "explain": "\"It was such a good copy that photos of it went around the world.\""
+   }
+  ]
+ }
+}

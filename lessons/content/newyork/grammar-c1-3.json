@@ -1,0 +1,145 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 3,
+ "title": "Utterly Ridiculous, Highly Unlikely",
+ "topic": "Adverbs that go with adjectives",
+ "explain": [
+  "Some adverbs and adjectives are natural partners: *highly unlikely, deeply disappointed, bitterly cold, widely respected, perfectly possible, blissfully unaware*. Learn them **as pairs**.",
+  "**Gradable** adjectives (*tired, angry, likely*) can take **very, extremely, highly, deeply**. You can be more or less tired.",
+  "**Extreme or absolute** adjectives (*ridiculous, impossible, freezing, true*) take **absolutely, utterly, completely**: *utterly ridiculous* (not *very ridiculous* in careful writing, and never *very freezing*).",
+  "Typical partners: **highly** + *(un)likely, successful, controversial*; **deeply** + *disappointed, grateful, suspicious*; **bitterly** + *cold, disappointed*; **widely** + *known, respected, used*; **perfectly** + *clear, normal, possible*.",
+  "The adverb can carry your **opinion**: *surprisingly good, painfully slow, suspiciously cheap, hopelessly lost*. One well-chosen adverb is worth three verys."
+ ],
+ "examples": [
+  {
+   "en": "It's **highly unlikely** that the photo is real.",
+   "note": "highly + likely / unlikely: a fixed partnership"
+  },
+  {
+   "en": "The whole story was **utterly untrue**.",
+   "note": "absolute adjective: utterly, completely, not very"
+  },
+  {
+   "en": "She was **blissfully unaware** of the mistake.",
+   "note": "= happily, because she didn't know"
+  },
+  {
+   "en": "The ticket was **suspiciously cheap**.",
+   "note": "the adverb gives an opinion: something is wrong here"
+  }
+ ],
+ "es": "No traduzcas siempre *muy* por *very*: *muy improbable* = **highly unlikely**; *un frío que pela* = **bitterly cold**; *profundamente decepcionado* = **deeply / bitterly disappointed**; *totalmente ridículo* = **utterly ridiculous**.",
+ "ca": "No tradueixis sempre *molt* per *very*: *molt improbable* = **highly unlikely**; *un fred que pela* = **bitterly cold**; *profundament decebut* = **deeply / bitterly disappointed**; *totalment ridícul* = **utterly ridiculous**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It is ___ unlikely that anyone lives on the Moon.",
+   "options": [
+    "highly",
+    "deeply",
+    "bitterly"
+   ],
+   "explain": "**highly** (un)likely is a fixed pair."
+  },
+  {
+   "type": "mcq",
+   "q": "Take a coat. It's ___ cold out there.",
+   "options": [
+    "bitterly",
+    "highly",
+    "widely"
+   ],
+   "explain": "**bitterly cold** = extremely cold."
+  },
+  {
+   "type": "mcq",
+   "q": "The idea is ___ ridiculous.",
+   "options": [
+    "utterly",
+    "very much",
+    "highly"
+   ],
+   "explain": "*Ridiculous* is an extreme adjective: **utterly**, *absolutely*, *completely*."
+  },
+  {
+   "type": "gap",
+   "q": "She was ___ disappointed when the trip was canceled. (deep)",
+   "answer": "deeply",
+   "explain": "**deeply disappointed**."
+  },
+  {
+   "type": "gap",
+   "q": "Herschel was one of the most ___ respected scientists of his day. (wide)",
+   "answer": "widely",
+   "explain": "**widely respected** = respected by many people."
+  },
+  {
+   "type": "gap",
+   "q": "He was wearing two different shoes, and he was blissfully ___ of it.",
+   "answer": "unaware",
+   "accept": [
+    "ignorant"
+   ],
+   "explain": "**blissfully unaware** = happily not knowing."
+  },
+  {
+   "type": "fix",
+   "q": "The water was very freezing.",
+   "answer": "The water was absolutely freezing.",
+   "accept": [
+    "The water was freezing.",
+    "The water was utterly freezing.",
+    "The water was completely freezing."
+   ],
+   "explain": "*Freezing* is already extreme: **absolutely** freezing."
+  },
+  {
+   "type": "fix",
+   "q": "I'm highly grateful for your help.",
+   "answer": "I'm deeply grateful for your help.",
+   "accept": [
+    "I am deeply grateful for your help.",
+    "I'm extremely grateful for your help.",
+    "I'm very grateful for your help."
+   ],
+   "explain": "**deeply grateful** is the natural pair."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "new",
+    "phone",
+    "was",
+    "suspiciously",
+    "cheap",
+    "for",
+    "that",
+    "store"
+   ],
+   "answer": "The new phone was suspiciously cheap for that store",
+   "accept": [
+    "The new phone was suspiciously cheap for that store."
+   ],
+   "explain": "**suspiciously** + adjective gives your opinion."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "perfectly",
+    "normal",
+    "to",
+    "make",
+    "mistakes"
+   ],
+   "answer": "It is perfectly normal to make mistakes",
+   "accept": [
+    "It is perfectly normal to make mistakes."
+   ],
+   "explain": "**perfectly normal** is a natural pair."
+  }
+ ]
+}

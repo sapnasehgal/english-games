@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Sport I'd Like to Try",
+ "task": "Choose **a sport or activity that you have never done**. Tell the class **what it is**, **why you'd like to try it**, and **what you're going to do about it**. Use verbs like *enjoy, decide, hope, keep*. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Omar",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Chess with Cold Feet",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "The sport I'd like to try is curling. You've probably seen it on TV: a team, a heavy stone, some ice, and two brooms. It looks like somebody is cleaning the floor in a great hurry.",
+    "note": "**Describe** the sport so that everybody can picture it."
+   },
+   {
+    "label": "Why I'd like to try it",
+    "text": "I have three reasons. First, nobody jumps on you. I used to play soccer, and I got tired of having blue legs. Second, you have to think. It's like playing chess with cold feet. And third, I enjoy sweeping. Please don't tell my mother.",
+    "note": "Give **two or three reasons**. Use *enjoy, avoid, get tired of* + **-ing**."
+   },
+   {
+    "label": "My plan",
+    "text": "There's an ice rink near my school, and they give free lessons on Fridays. I've decided to go next month, and my cousin has agreed to come with me. I'll probably fall down, but I'm going to keep trying until I hit something. Thank you!",
+    "note": "Say **what you've decided to do** and when."
+   }
+  ]
+ },
+ "useful": [
+  "The sport I'd like to try is…",
+  "It looks like…",
+  "I got tired of…",
+  "I'd enjoy …-ing",
+  "I hope to…",
+  "I've decided to…",
+  "I'll probably…, but…",
+  "I'm going to keep …-ing"
+ ],
+ "think": [
+  "Which sport have you never tried? How does it work?",
+  "Why would you enjoy it? What are you afraid of?",
+  "Where could you try it? Who could go with you?",
+  "What have you decided to do first?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "How it looks"
+  },
+  {
+   "label": "Why I'd like to try it",
+   "hint": "2 or 3 reasons"
+  },
+  {
+   "label": "My plan",
+   "hint": "Where? When? Who with?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I described the sport clearly.",
+  "I gave at least two reasons.",
+  "I used verbs + **-ing** and verbs + **to**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you mind losing? Why or why not?",
+  "Is it easier to learn new things when you're young?",
+  "What have you given up, and why?",
+  "Would you like to learn something from your own child one day?"
+ ]
+}

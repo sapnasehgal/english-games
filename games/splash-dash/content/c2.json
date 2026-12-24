@@ -1,218 +1,64 @@
 [
- {
-  "prompt": "So loud ___ the music that the neighbours called the police.",
-  "options": [
-   "was",
-   "it was",
-   "were"
-  ],
-  "tip": "So + adjective at the start → inversion: So loud was the music…"
- },
- {
-  "prompt": "Such ___ the hype that the tickets sold out in four minutes.",
-  "options": [
-   "was",
-   "it was",
-   "had"
-  ],
-  "tip": "Such + be + noun → inversion: Such was the hype…"
- },
- {
-  "prompt": "Only after the concert ___ that I'd lost my phone.",
-  "options": [
-   "did I realise",
-   "I realised",
-   "had I realise"
-  ],
-  "tip": "Only after… at the start → inversion with did"
- },
- {
-  "prompt": "Under no circumstances ___ add my parents to this group chat.",
-  "options": [
-   "should you",
-   "you should",
-   "you must to"
-  ],
-  "tip": "Under no circumstances → inversion: should you"
- },
- {
-  "prompt": "Had it not been for my flatmate, I ___ a single vegetable all year. (eat)",
-  "options": [
-   "would never have eaten",
-   "would never eat",
-   "will never have eaten"
-  ],
-  "tip": "Had it not been for… = If it hadn't been for… → would have + past participle"
- },
- {
-  "prompt": "But for the satnav, we ___ hopelessly lost.",
-  "options": [
-   "would have got",
-   "would get",
-   "had got"
-  ],
-  "tip": "But for = if it hadn't been for → would have + past participle"
- },
- {
-  "prompt": "I'd rather you ___ my playlist while I'm driving.",
-  "options": [
-   "didn't change",
-   "don't change",
-   "won't change"
-  ],
-  "tip": "I'd rather + someone + past simple"
- },
- {
-  "prompt": "He talks about the film as though he ___ it, but he only watched the trailer. (direct)",
-  "options": [
-   "had directed",
-   "directs",
-   "has directed"
-  ],
-  "tip": "as though + past perfect = unreal past"
- },
- {
-  "prompt": "The organisers demanded that the stage ___ cleared by midnight.",
-  "options": [
-   "be",
-   "is",
-   "will be"
-  ],
-  "tip": "Formal subjunctive after demand that: base form be (British English also says should be)"
- },
- {
-  "prompt": "By the time the meme went viral, it ___ around for years. (circulate)",
-  "options": [
-   "had been circulating",
-   "was circulating",
-   "has circulated"
-  ],
-  "tip": "Before a past moment, for a long time → past perfect continuous"
- },
- {
-  "prompt": "By June, she ___ the same video game for a thousand hours. (play)",
-  "options": [
-   "will have been playing",
-   "will be playing",
-   "will play"
-  ],
-  "tip": "Duration up to a future moment → future perfect continuous"
- },
- {
-  "prompt": "Little ___ the influencer realise the camera was still on.",
-  "options": [
-   "did",
-   "had",
-   "does"
-  ],
-  "tip": "Little at the start → inversion with did"
- },
- {
-  "prompt": "Not until the lights came on ___ how messy the room was.",
-  "options": [
-   "did we see",
-   "we saw",
-   "we did see"
-  ],
-  "tip": "Not until… → inversion in the main clause: did we see"
- },
- {
-  "prompt": "You can't ___ serious about pineapple on pizza!",
-  "options": [
-   "have been",
-   "be been",
-   "had been"
-  ],
-  "tip": "Deduction about the past: can't have been"
- },
- {
-  "prompt": "___ the wrong address, the delivery driver gave up.",
-  "options": [
-   "Having been given",
-   "Having given",
-   "Been given"
-  ],
-  "tip": "Passive participle clause for an earlier action: Having been given"
- },
- {
-  "prompt": "That tiny band in the café ___ world-famous within a year.",
-  "options": [
-   "was to become",
-   "is to become",
-   "will become"
-  ],
-  "tip": "was to + infinitive = future in the past (what was going to happen)"
- },
- {
-  "prompt": "No matter how many times I ___ him, he never answers.",
-  "options": [
-   "text",
-   "will text",
-   "am texting"
-  ],
-  "tip": "No matter how… + present simple for a habit"
- },
- {
-  "prompt": "I'd sooner ___ a spider than sing karaoke in front of my boss.",
-  "options": [
-   "eat",
-   "eating",
-   "to eat"
-  ],
-  "tip": "would sooner + bare infinitive"
- },
- {
-  "prompt": "Should the stream ___ again, just refresh the page.",
-  "options": [
-   "crash",
-   "crashes",
-   "crashed"
-  ],
-  "tip": "Should + subject + base form (formal if)"
- },
- {
-  "prompt": "Rarely ___ a sequel been better than the original.",
-  "options": [
-   "has",
-   "did",
-   "is"
-  ],
-  "tip": "Rarely at the start → inversion: Rarely has a sequel been…"
- },
- {
-  "prompt": "Suppose your phone ___ for a week. What would you do?",
-  "options": [
-   "disappeared",
-   "disappears",
-   "had disappeared"
-  ],
-  "tip": "Suppose + past simple for an imaginary present or future"
- },
- {
-  "prompt": "Hardly had the vlog gone live ___ the comments started pouring in.",
-  "options": [
-   "when",
-   "than",
-   "then"
-  ],
-  "tip": "Hardly… when (No sooner… than)"
- },
- {
-  "prompt": "Of course it ___ rain on the day of the barbecue. Typical!",
-  "options": [
-   "would",
-   "should",
-   "could"
-  ],
-  "tip": "Stressed would = annoyed: this is typical of what happens"
- },
- {
-  "prompt": "It's not the exam ___ worries me; it's the speaking part.",
-  "options": [
-   "that",
-   "what",
-   "who"
-  ],
-  "tip": "Cleft sentence: It's not X that…"
- }
+  {"prompt": "So loud ___ the music that the neighbours called the police.", "options": ["was", "it was", "were"], "tip": "So + adjective at the start → inversion: So loud was the music…"},
+  {"prompt": "Such ___ the hype that the tickets sold out in four minutes.", "options": ["was", "it was", "had"], "tip": "Such + be + noun → inversion: Such was the hype…"},
+  {"prompt": "Only after the concert ___ that I'd lost my phone.", "options": ["did I realise", "I realised", "had I realise"], "tip": "Only after… at the start → inversion with did"},
+  {"prompt": "Under no circumstances ___ add my parents to this group chat.", "options": ["should you", "you should", "you must to"], "tip": "Under no circumstances → inversion: should you"},
+  {"prompt": "Had it not been for my flatmate, I ___ a single vegetable all year. (eat)", "options": ["would never have eaten", "would never eat", "will never have eaten"], "tip": "Had it not been for… = If it hadn't been for… → would have + past participle"},
+  {"prompt": "But for the satnav, we ___ hopelessly lost.", "options": ["would have got", "would get", "had got"], "tip": "But for = if it hadn't been for → would have + past participle"},
+  {"prompt": "I'd rather you ___ my playlist while I'm driving.", "options": ["didn't change", "don't change", "won't change"], "tip": "I'd rather + someone + past simple"},
+  {"prompt": "He talks about the film as though he ___ it, but he only watched the trailer. (direct)", "options": ["had directed", "directs", "has directed"], "tip": "as though + past perfect = unreal past"},
+  {"prompt": "The organisers demanded that the stage ___ cleared by midnight.", "options": ["be", "is", "will be"], "tip": "Formal subjunctive after demand that: base form be (British English also says should be)"},
+  {"prompt": "By the time the meme went viral, it ___ around for years. (circulate)", "options": ["had been circulating", "was circulating", "has circulated"], "tip": "Before a past moment, for a long time → past perfect continuous"},
+  {"prompt": "By June, she ___ the same video game for a thousand hours. (play)", "options": ["will have been playing", "will be playing", "will play"], "tip": "Duration up to a future moment → future perfect continuous"},
+  {"prompt": "Little ___ the influencer realise the camera was still on.", "options": ["did", "had", "does"], "tip": "Little at the start → inversion with did"},
+  {"prompt": "Not until the lights came on ___ how messy the room was.", "options": ["did we see", "we saw", "we did see"], "tip": "Not until… → inversion in the main clause: did we see"},
+  {"prompt": "You can't ___ serious about pineapple on pizza!", "options": ["have been", "be been", "had been"], "tip": "Deduction about the past: can't have been"},
+  {"prompt": "___ the wrong address, the delivery driver gave up.", "options": ["Having been given", "Having given", "Been given"], "tip": "Passive participle clause for an earlier action: Having been given"},
+  {"prompt": "That tiny band in the café ___ world-famous within a year.", "options": ["was to become", "is to become", "will become"], "tip": "was to + infinitive = future in the past (what was going to happen)"},
+  {"prompt": "No matter how many times I ___ him, he never answers.", "options": ["text", "will text", "am texting"], "tip": "No matter how… + present simple for a habit"},
+  {"prompt": "I'd sooner ___ a spider than sing karaoke in front of my boss.", "options": ["eat", "eating", "to eat"], "tip": "would sooner + bare infinitive"},
+  {"prompt": "Should the stream ___ again, just refresh the page.", "options": ["crash", "crashes", "crashed"], "tip": "Should + subject + base form (formal if)"},
+  {"prompt": "Rarely ___ a sequel been better than the original.", "options": ["has", "did", "is"], "tip": "Rarely at the start → inversion: Rarely has a sequel been…"},
+  {"prompt": "Suppose your phone ___ for a week. What would you do?", "options": ["disappeared", "disappears", "had disappeared"], "tip": "Suppose + past simple for an imaginary present or future"},
+  {"prompt": "Hardly had the vlog gone live ___ the comments started pouring in.", "options": ["when", "than", "then"], "tip": "Hardly… when (No sooner… than)"},
+  {"prompt": "Of course it ___ rain on the day of the barbecue. Typical!", "options": ["would", "should", "could"], "tip": "Stressed would = annoyed: this is typical of what happens"},
+  {"prompt": "It's not the exam ___ worries me; it's the speaking part.", "options": ["that", "what", "who"], "tip": "Cleft sentence: It's not X that…"},
+  {"prompt": "\"Are they all coming?\" \"If ___, we'll need more chairs.\"", "options": ["so", "not", "yes"], "tip": "if so = if they are all coming"},
+  {"prompt": "They wanted to leave early, but I persuaded them ___.", "options": ["not to", "to not", "don't"], "tip": "not to = not to leave"},
+  {"prompt": "\"Could she have forgotten?\" \"She ___ have.\"", "options": ["might", "did", "would"], "tip": "might have (forgotten)"},
+  {"prompt": "Fortune favours the brave, and the well prepared even ___.", "options": ["more so", "so more", "more than"], "tip": "more so = to a greater degree"},
+  {"prompt": "He's not the man he ___.", "options": ["was", "did", "has"], "tip": "= the man that he was before"},
+  {"prompt": "It's one thing to dream about it, and quite ___ to do it.", "options": ["another", "other", "the other"], "tip": "one thing… another (thing)"},
+  {"prompt": "___ but a fool would swim here in January.", "options": ["Nobody", "Somebody", "Not"], "tip": "nobody but = only"},
+  {"prompt": "He's anything ___ shy: he sang on the bus.", "options": ["but", "than", "other"], "tip": "anything but = not at all"},
+  {"prompt": "She's nothing if ___ honest.", "options": ["not", "no", "but"], "tip": "nothing if not = very"},
+  {"prompt": "Everyone's entitled to ___ own opinion.", "options": ["their", "there", "its"], "tip": "everyone… their"},
+  {"prompt": "Nothing you say ___ going to change my mind.", "options": ["is", "are", "will"], "tip": "nothing + singular verb"},
+  {"prompt": "If anybody ___, I'm asleep. (ask)", "options": ["asks", "ask", "asking"], "tip": "anybody + singular verb"},
+  {"prompt": "I wish I ___ you were coming. I'd have hidden the biscuits. (know)", "options": ["had known", "knew", "would know"], "tip": "Past, too late → past perfect"},
+  {"prompt": "Would that it ___ so simple!", "options": ["were", "is", "would be"], "tip": "Would that = If only (formal)"},
+  {"prompt": "Far from ___ angry, she burst out laughing. (be)", "options": ["being", "be", "to be"], "tip": "far from + -ing"},
+  {"prompt": "Come what ___, we're leaving at six.", "options": ["may", "can", "will"], "tip": "come what may = whatever happens"},
+  {"prompt": "Be that as it ___, rules are rules.", "options": ["may", "can", "is"], "tip": "be that as it may = even if that's true"},
+  {"prompt": "___ to say, nobody laughed.", "options": ["Needless", "Needing", "No need"], "tip": "needless to say = of course"},
+  {"prompt": "He left without so much ___ a goodbye.", "options": ["as", "like", "than"], "tip": "without so much as = without even"},
+  {"prompt": "The plan is not without ___ problems.", "options": ["its", "their", "his"], "tip": "not without its problems = there are some"},
+  {"prompt": "Such was his confidence ___ he didn't even prepare.", "options": ["that", "as", "so"], "tip": "such… that"},
+  {"prompt": "I'm not angry so much ___ disappointed.", "options": ["as", "than", "but"], "tip": "not X so much as Y"},
+  {"prompt": "There's no ___ what he'll do next. (tell)", "options": ["telling", "to tell", "tell"], "tip": "there's no telling = nobody can know"},
+  {"prompt": "She couldn't help but ___. (smile)", "options": ["smile", "smiling", "to smile"], "tip": "couldn't help but + base verb"},
+  {"prompt": "___ in mind that the last bus leaves at ten.", "options": ["Bear", "Get", "Take"], "tip": "bear in mind = remember"},
+  {"prompt": "The deal fell ___ at the last minute.", "options": ["through", "down", "off"], "tip": "fall through = not happen"},
+  {"prompt": "___ having no experience, she ran the place beautifully.", "options": ["Despite", "In spite", "However"], "tip": "despite + -ing (but: in spite OF + -ing)"},
+  {"prompt": "Were it ___ for the mosquitoes, this would be paradise.", "options": ["not", "no", "without"], "tip": "were it not for = without"},
+  {"prompt": "The letter, the contents of ___ remain secret, was sold for a fortune.", "options": ["which", "whom", "that"], "tip": "of which, for things"},
+  {"prompt": "I'd just as soon you ___ anyone about this. (not tell)", "options": ["didn't tell", "won't tell", "not tell"], "tip": "I'd just as soon + past = I'd prefer it"},
+  {"prompt": "Much ___ I admire him, I wouldn't share a tent with him.", "options": ["as", "like", "so"], "tip": "much as = although I… very much"},
+  {"prompt": "So much ___ our quiet weekend!", "options": ["for", "of", "with"], "tip": "so much for = that's the end of"},
+  {"prompt": "Not only was the hotel full, ___ our tent had a hole in it.", "options": ["but", "and", "also"], "tip": "not only… but"},
+  {"prompt": "I'll have it done by Friday, ___ I have to work all night.", "options": ["even if", "as if", "despite"], "tip": "even if = it doesn't matter"},
+  {"prompt": "It goes ___ saying that you're invited.", "options": ["without", "with", "by"], "tip": "it goes without saying = of course"},
+  {"prompt": "___ truth be told, I've never read it.", "options": ["If", "When", "Unless"], "tip": "if truth be told = to be honest"},
+  {"prompt": "\"When do you want it?\" \"The sooner, ___.\"", "options": ["the better", "better", "the best"], "tip": "the sooner (it is), the better (it is)"},
+  {"prompt": "Every cloud ___ a silver lining.", "options": ["has", "have", "having"], "tip": "every + singular verb"}
 ]

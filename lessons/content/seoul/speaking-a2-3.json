@@ -1,0 +1,77 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "My Dream Job",
+ "task": "What would you like to be? Give a short talk about **your dream job** (it can be a real job or a crazy one!). Say **what it is**, **why you want to do it**, and **what you need for it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Zoe",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "A Vet with Many Hats",
+  "parts": [
+   {
+    "label": "My dream",
+    "text": "Hi, I'm Zoe. When I was five, I wanted to be a mermaid. Now I'm twelve, and I'd like to be a vet.",
+    "note": "Say **what you want to be**. Was it different when you were little?"
+   },
+   {
+    "label": "Why I want it",
+    "text": "I want to work with big animals, like cows and horses. My aunt has a farm, and I help her every summer. It's hard work, but it's never boring. Last year, a cow ate my hat!",
+    "note": "Give **a reason** and a **small story**."
+   },
+   {
+    "label": "What I need",
+    "text": "I need to study a lot, and I need very big boots. I'd like to live on a farm, too. With a lot of hats! Thank you.",
+    "note": "Say **what you need** for this job, and finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "When I was little, I wanted to be…",
+  "Now I'd like to be…",
+  "I want to work with…",
+  "I'd like to help…",
+  "It's hard, but…",
+  "I need to…",
+  "Thank you!"
+ ],
+ "think": [
+  "What did you want to be when you were little?",
+  "What would you like to be now? Why?",
+  "Do you know somebody with this job?",
+  "What do you need for it?"
+ ],
+ "cards": [
+  {
+   "label": "My dream",
+   "hint": "What job?"
+  },
+  {
+   "label": "Why I want it",
+   "hint": "A reason + a story"
+  },
+  {
+   "label": "What I need",
+   "hint": "2 things"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what I would like to be.",
+  "I gave a reason.",
+  "I used **want to** or **would like to** correctly.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What did you want to be when you were five?",
+  "Would you like to be famous? Why or why not?",
+  "Which job would you never like to do?",
+  "What would you put on a doljabi table for a baby in your family?"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "Come and See It!",
+ "task": "An English-speaking friend is coming to visit you for a weekend. Write an **email** about **one strange, funny or interesting place or thing** near your home. Say **what it is like**, **compare it** with something famous, and explain **why your friend will like it**. Finish with **a question**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Forget the Eiffel Tower!",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Noah, I'm so happy that you're coming next weekend! You asked what we could do on Saturday, and I've got the perfect idea. How do you feel about a giant metal chicken?",
+    "note": "Say hello, say why you are writing and **make your friend curious**."
+   },
+   {
+    "label": "The place",
+    "text": "On the road into my town, there's a statue of a chicken that is nearly as tall as a house. A farmer built it about ten years ago, and nobody knows exactly why. It's made of old car parts, and at night its eyes are red. My little cousin cries every time we drive past it.",
+    "note": "Describe the place with **two or three clear details**."
+   },
+   {
+    "label": "Why it's special",
+    "text": "Of course, it isn't as famous as the Eiffel Tower, but it's much funnier, and you don't have to queue. The ice cream shop next to it is a lot better than the one in the centre, too.",
+    "note": "**Compare** it: *not as … as, much funnier, a lot better*."
+   },
+   {
+    "label": "End",
+    "text": "What do you think? We could cycle there in the morning. And please tell me: what's the strangest thing in your town? See you soon, Clara",
+    "note": "Make a **plan**, ask a **question** and say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "I'm so happy that you're coming!",
+  "I've got the perfect idea.",
+  "It's nearly as … as…",
+  "It isn't as famous as…, but…",
+  "It's much / a lot … than…",
+  "It's a bit … than…",
+  "You're going to love it because…",
+  "What do you think?",
+  "See you soon,"
+ ],
+ "think": [
+  "What is the strangest, funniest or most interesting place or thing near your home?",
+  "What does it look like? Who made it, and why?",
+  "What famous thing can you compare it with?",
+  "Why will your friend like it? What else can you do there?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Say hello and make your friend curious",
+   "starters": [
+    "Hi …! I'm so happy that…",
+    "You asked what we could do, and…",
+    "How do you feel about…?"
+   ]
+  },
+  {
+   "label": "The place",
+   "hint": "Where it is, what it's like, one good story",
+   "starters": [
+    "Not far from my house, there's…",
+    "It's nearly as … as…",
+    "Nobody knows why…"
+   ]
+  },
+  {
+   "label": "Why it's special",
+   "hint": "Compare it with something famous",
+   "starters": [
+    "Of course, it isn't as … as…, but…",
+    "It's much…",
+    "It's a bit…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "A plan, a question, goodbye",
+   "starters": [
+    "We could…",
+    "What's the strangest thing in your town?",
+    "See you soon,"
+   ]
+  }
+ ],
+ "checklist": [
+  "My email has a greeting and a friendly goodbye.",
+  "I described the place with at least two clear details.",
+  "I used **(not) as … as** at least once.",
+  "I used **much / a lot / a bit** + a comparative.",
+  "I finished with a question for my friend."
+ ],
+ "improve": "Make one comparison funnier or more exact (for example: *It's big.* → *It's nearly as big as my school, but a lot friendlier.*)."
+}

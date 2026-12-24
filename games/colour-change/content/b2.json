@@ -1,261 +1,63 @@
 [
- {
-  "s": "The ___ of the islands surprised me: so much in such a small place!",
-  "base": "DIVERSE",
-  "answer": "diversity",
-  "pre": "",
-  "suf": [
-   "ity"
-  ],
-  "preOpts": [
-   "un",
-   "in"
-  ],
-  "sufOpts": [
-   "ity",
-   "ion",
-   "ment"
-  ],
-  "note": "Drop the e: diverse → diversity."
- },
- {
-  "s": "Cody's ___ to change colour is truly remarkable.",
-  "base": "ABLE",
-  "answer": "ability",
-  "pre": "",
-  "suf": [
-   "ity"
-  ],
-  "preOpts": [
-   "un",
-   "dis"
-  ],
-  "sufOpts": [
-   "ity",
-   "ness",
-   "ment"
-  ],
-  "note": "able + -ity → ability (the spelling changes)."
- },
- {
-  "s": "There's a huge ___ between summer and winter prices.",
-  "base": "DIFFER",
-  "answer": "difference",
-  "pre": "",
-  "suf": [
-   "ence"
-  ],
-  "preOpts": [
-   "in",
-   "re"
-  ],
-  "sufOpts": [
-   "ence",
-   "ance",
-   "ment"
-  ],
-  "note": ""
- },
- {
-  "s": "Travelling can really ___ your life.",
-  "base": "RICH",
-  "answer": "enrich",
-  "pre": "en",
-  "suf": [],
-  "preOpts": [
-   "en",
-   "em",
-   "re"
-  ],
-  "sufOpts": [
-   "ness",
-   "ly"
-  ],
-  "note": "en- turns an adjective into a verb: rich → enrich."
- },
- {
-  "s": "Don't ___ the heat in August. Drink lots of water!",
-  "base": "ESTIMATE",
-  "answer": "underestimate",
-  "pre": "under",
-  "suf": [],
-  "preOpts": [
-   "under",
-   "over",
-   "mis"
-  ],
-  "sufOpts": [
-   "ion",
-   "ed"
-  ],
-  "note": "under- = too little. Underestimate = think something is smaller than it really is."
- },
- {
-  "s": "Cody and Finn have a close ___.",
-  "base": "FRIEND",
-  "answer": "friendship",
-  "pre": "",
-  "suf": [
-   "ship"
-  ],
-  "preOpts": [
-   "un",
-   "be"
-  ],
-  "sufOpts": [
-   "ship",
-   "hood",
-   "ness"
-  ],
-  "note": ""
- },
- {
-  "s": "Hiring a car was ___. The buses were great!",
-  "base": "NECESSARY",
-  "answer": "unnecessary",
-  "pre": "un",
-  "suf": [],
-  "preOpts": [
-   "un",
-   "in",
-   "dis"
-  ],
-  "sufOpts": [
-   "ly",
-   "ity"
-  ],
-  "note": ""
- },
- {
-  "s": "The divers' ___ paid off when they finally found the wreck.",
-  "base": "PERSIST",
-  "answer": "persistence",
-  "pre": "",
-  "suf": [
-   "ence"
-  ],
-  "preOpts": [
-   "re",
-   "in"
-  ],
-  "sufOpts": [
-   "ence",
-   "ance",
-   "ment"
-  ],
-  "note": ""
- },
- {
-  "s": "The guide's ___ stories made history fun.",
-  "base": "IMAGINE",
-  "answer": "imaginative",
-  "pre": "",
-  "suf": [
-   "ative"
-  ],
-  "preOpts": [
-   "un",
-   "re"
-  ],
-  "sufOpts": [
-   "ative",
-   "ary",
-   "able"
-  ],
-  "note": "Drop the e: imagine → imaginative."
- },
- {
-  "s": "Some beaches suffer from ___ in the summer.",
-  "base": "CROWD",
-  "answer": "overcrowding",
-  "pre": "over",
-  "suf": [
-   "ing"
-  ],
-  "preOpts": [
-   "over",
-   "under",
-   "out"
-  ],
-  "sufOpts": [
-   "ing",
-   "ed",
-   "ness"
-  ],
-  "note": "over- = too much."
- },
- {
-  "s": "Cody can make himself almost ___ against the rocks.",
-  "base": "VISIBLE",
-  "answer": "invisible",
-  "pre": "in",
-  "suf": [],
-  "preOpts": [
-   "in",
-   "un",
-   "im"
-  ],
-  "sufOpts": [
-   "ly",
-   "ity"
-  ],
-  "note": ""
- },
- {
-  "s": "Gozo is easily ___ by ferry.",
-  "base": "ACCESS",
-  "answer": "accessible",
-  "pre": "",
-  "suf": [
-   "ible"
-  ],
-  "preOpts": [
-   "in",
-   "un"
-  ],
-  "sufOpts": [
-   "ible",
-   "able",
-   "ive"
-  ],
-  "note": ""
- },
- {
-  "s": "Scientists are worried about the ___ of so many jellyfish in summer.",
-  "base": "APPEAR",
-  "answer": "appearance",
-  "pre": "",
-  "suf": [
-   "ance"
-  ],
-  "preOpts": [
-   "dis",
-   "re"
-  ],
-  "sufOpts": [
-   "ance",
-   "ence",
-   "ment"
-  ],
-  "note": ""
- },
- {
-  "s": "The old fort needed careful ___.",
-  "base": "RESTORE",
-  "answer": "restoration",
-  "pre": "",
-  "suf": [
-   "ation"
-  ],
-  "preOpts": [
-   "re",
-   "un"
-  ],
-  "sufOpts": [
-   "ation",
-   "ment",
-   "al"
-  ],
-  "note": "Drop the e: restore → restoration."
- }
+  {"s": "The ___ of the islands surprised me: so much in such a small place!", "base": "DIVERSE", "answer": "diversity", "pre": "", "suf": ["ity"], "preOpts": ["un", "in"], "sufOpts": ["ity", "ion", "ment"], "note": "Drop the e: diverse → diversity."},
+  {"s": "Cody's ___ to change colour is truly remarkable.", "base": "ABLE", "answer": "ability", "pre": "", "suf": ["ity"], "preOpts": ["un", "dis"], "sufOpts": ["ity", "ness", "ment"], "note": "able + -ity → ability (the spelling changes)."},
+  {"s": "There's a huge ___ between summer and winter prices.", "base": "DIFFER", "answer": "difference", "pre": "", "suf": ["ence"], "preOpts": ["in", "re"], "sufOpts": ["ence", "ance", "ment"], "note": ""},
+  {"s": "Travelling can really ___ your life.", "base": "RICH", "answer": "enrich", "pre": "en", "suf": [], "preOpts": ["en", "em", "re"], "sufOpts": ["ness", "ly"], "note": "en- turns an adjective into a verb: rich → enrich."},
+  {"s": "Don't ___ the heat in August. Drink lots of water!", "base": "ESTIMATE", "answer": "underestimate", "pre": "under", "suf": [], "preOpts": ["under", "over", "mis"], "sufOpts": ["ion", "ed"], "note": "under- = too little. Underestimate = think something is smaller than it really is."},
+  {"s": "Cody and Finn have a close ___.", "base": "FRIEND", "answer": "friendship", "pre": "", "suf": ["ship"], "preOpts": ["un", "be"], "sufOpts": ["ship", "hood", "ness"], "note": ""},
+  {"s": "Hiring a car was ___. The buses were great!", "base": "NECESSARY", "answer": "unnecessary", "pre": "un", "suf": [], "preOpts": ["un", "in", "dis"], "sufOpts": ["ly", "ity"], "note": ""},
+  {"s": "The divers' ___ paid off when they finally found the wreck.", "base": "PERSIST", "answer": "persistence", "pre": "", "suf": ["ence"], "preOpts": ["re", "in"], "sufOpts": ["ence", "ance", "ment"], "note": ""},
+  {"s": "The guide's ___ stories made history fun.", "base": "IMAGINE", "answer": "imaginative", "pre": "", "suf": ["ative"], "preOpts": ["un", "re"], "sufOpts": ["ative", "ary", "able"], "note": "Drop the e: imagine → imaginative."},
+  {"s": "Some beaches suffer from ___ in the summer.", "base": "CROWD", "answer": "overcrowding", "pre": "over", "suf": ["ing"], "preOpts": ["over", "under", "out"], "sufOpts": ["ing", "ed", "ness"], "note": "over- = too much."},
+  {"s": "Cody can make himself almost ___ against the rocks.", "base": "VISIBLE", "answer": "invisible", "pre": "in", "suf": [], "preOpts": ["in", "un", "im"], "sufOpts": ["ly", "ity"], "note": ""},
+  {"s": "Gozo is easily ___ by ferry.", "base": "ACCESS", "answer": "accessible", "pre": "", "suf": ["ible"], "preOpts": ["in", "un"], "sufOpts": ["ible", "able", "ive"], "note": ""},
+  {"s": "Scientists are worried about the ___ of so many jellyfish in summer.", "base": "APPEAR", "answer": "appearance", "pre": "", "suf": ["ance"], "preOpts": ["dis", "re"], "sufOpts": ["ance", "ence", "ment"], "note": ""},
+  {"s": "The old fort needed careful ___.", "base": "RESTORE", "answer": "restoration", "pre": "", "suf": ["ation"], "preOpts": ["re", "un"], "sufOpts": ["ation", "ment", "al"], "note": "Drop the e: restore → restoration."},
+  {"s": "He tried ___ to open the jar, and then his grandma did it.", "base": "SUCCESS", "answer": "unsuccessfully", "pre": "un", "suf": ["ful", "ly"], "preOpts": ["un", "dis", "in"], "sufOpts": ["ful", "ly", "less"], "note": "Two l's: -ful + -ly."},
+  {"s": "How ___ of you to remember my birthday!", "base": "THOUGHT", "answer": "thoughtful", "pre": "", "suf": ["ful"], "preOpts": ["un", "over"], "sufOpts": ["ful", "less", "ly"], "note": ""},
+  {"s": "Don't worry, that jellyfish is completely ___.", "base": "HARM", "answer": "harmless", "pre": "", "suf": ["less"], "preOpts": ["un", "dis"], "sufOpts": ["less", "ful", "ing"], "note": ""},
+  {"s": "It was ___ the best concert of the year.", "base": "DOUBT", "answer": "undoubtedly", "pre": "un", "suf": ["ed", "ly"], "preOpts": ["un", "in", "dis"], "sufOpts": ["ed", "ly", "ful"], "note": "un + doubt + ed + ly."},
+  {"s": "Fifty euros for a sandwich? That's completely ___!", "base": "REASON", "answer": "unreasonable", "pre": "un", "suf": ["able"], "preOpts": ["un", "ir", "dis"], "sufOpts": ["able", "ful", "ing"], "note": ""},
+  {"s": "The weather is so ___ that I carry sunglasses and an umbrella.", "base": "PREDICT", "answer": "unpredictable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "dis"], "sufOpts": ["able", "ion", "ive"], "note": ""},
+  {"s": "My old bike isn't fast, but it's ___.", "base": "RELY", "answer": "reliable", "pre": "", "suf": ["able"], "preOpts": ["un", "in"], "sufOpts": ["able", "ful", "ant"], "note": "y → i: rely → reliable."},
+  {"s": "With so much ice on the road, an accident was ___.", "base": "AVOID", "answer": "unavoidable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "dis"], "sufOpts": ["able", "ance", "ed"], "note": ""},
+  {"s": "Being an hour late is simply ___.", "base": "ACCEPT", "answer": "unacceptable", "pre": "un", "suf": ["able"], "preOpts": ["un", "in", "dis"], "sufOpts": ["able", "ance", "ing"], "note": ""},
+  {"s": "This film isn't ___ for young children.", "base": "SUIT", "answer": "suitable", "pre": "", "suf": ["able"], "preOpts": ["re", "dis"], "sufOpts": ["able", "ful", "ing"], "note": ""},
+  {"s": "These paintings are extremely ___, so please don't lean on them.", "base": "VALUE", "answer": "valuable", "pre": "", "suf": ["able"], "preOpts": ["un", "de"], "sufOpts": ["able", "less", "ation"], "note": "Drop the e: value → valuable."},
+  {"s": "There's no ___ between homemade pizza and this.", "base": "COMPARE", "answer": "comparison", "pre": "", "suf": ["ison"], "preOpts": ["un", "in"], "sufOpts": ["ison", "ation", "able"], "note": "Drop the e: compare → comparison."},
+  {"s": "It's your ___ to feed the fish this week.", "base": "RESPONSIBLE", "answer": "responsibility", "pre": "", "suf": ["ity"], "preOpts": ["ir", "un"], "sufOpts": ["ity", "ness", "ly"], "note": "Spelling: responsible → responsibility."},
+  {"s": "There's a strong ___ that it'll snow.", "base": "POSSIBLE", "answer": "possibility", "pre": "", "suf": ["ity"], "preOpts": ["im", "un"], "sufOpts": ["ity", "ness", "ly"], "note": "Spelling: possible → possibility."},
+  {"s": "Airport ___ took my toothpaste away.", "base": "SECURE", "answer": "security", "pre": "", "suf": ["ity"], "preOpts": ["in", "un"], "sufOpts": ["ity", "ness", "ment"], "note": "Drop the e: secure → security."},
+  {"s": "Throwing food is a bit ___ for a man of forty.", "base": "MATURE", "answer": "immature", "pre": "im", "suf": [], "preOpts": ["im", "un", "in"], "sufOpts": ["ity", "ly", "ness"], "note": "im- before m."},
+  {"s": "If it's raining, you water the plants? That's ___!", "base": "LOGIC", "answer": "illogical", "pre": "il", "suf": ["al"], "preOpts": ["il", "un", "in"], "sufOpts": ["al", "ic", "ful"], "note": "il- before l."},
+  {"s": "What you had for lunch is ___. Where were you at midnight?", "base": "RELEVANT", "answer": "irrelevant", "pre": "ir", "suf": [], "preOpts": ["ir", "un", "in"], "sufOpts": ["ly", "ance", "ness"], "note": "ir- before r."},
+  {"s": "My grandmother's ring is ___. Please be careful with it.", "base": "REPLACE", "answer": "irreplaceable", "pre": "ir", "suf": ["able"], "preOpts": ["ir", "un", "dis"], "sufOpts": ["able", "ment", "ing"], "note": "Keep the e: replaceable."},
+  {"s": "The smell of fresh bread is ___.", "base": "RESIST", "answer": "irresistible", "pre": "ir", "suf": ["ible"], "preOpts": ["ir", "un", "in"], "sufOpts": ["ible", "able", "ance"], "note": "Careful: -ible, not -able."},
+  {"s": "An ___ car doesn't need much petrol.", "base": "ECONOMY", "answer": "economical", "pre": "", "suf": ["ical"], "preOpts": ["un", "in"], "sufOpts": ["ical", "ic", "ist"], "note": "economic = about the economy, economical = saving money."},
+  {"s": "The ___ promised new trains, as they always do before an election.", "base": "POLITICS", "answer": "politician", "pre": "", "suf": ["ian"], "preOpts": ["un", "inter"], "sufOpts": ["ian", "al", "ist"], "note": "Spelling: politics → politician."},
+  {"s": "Don't touch that wire! Call an ___.", "base": "ELECTRIC", "answer": "electrician", "pre": "", "suf": ["ian"], "preOpts": ["un", "inter"], "sufOpts": ["ian", "ity", "al"], "note": ""},
+  {"s": "There's no ___ proof that fish get bored.", "base": "SCIENCE", "answer": "scientific", "pre": "", "suf": ["ific"], "preOpts": ["pre", "inter"], "sufOpts": ["ific", "ist", "al"], "note": "Spelling: science → scientific."},
+  {"s": "How can you be so ___ at six in the morning?", "base": "ENERGY", "answer": "energetic", "pre": "", "suf": ["etic"], "preOpts": ["un", "super"], "sufOpts": ["etic", "ic", "al"], "note": "Spelling: energy → energetic."},
+  {"s": "Jumping into the icy river to save the dog was ___.", "base": "HERO", "answer": "heroic", "pre": "", "suf": ["ic"], "preOpts": ["un", "super"], "sufOpts": ["ic", "al", "ish"], "note": ""},
+  {"s": "They're going to ___ the road to make space for bikes.", "base": "WIDE", "answer": "widen", "pre": "", "suf": ["en"], "preOpts": ["en", "re"], "sufOpts": ["en", "ify", "ise"], "note": "adjective + en = make it (more)…"},
+  {"s": "A yellow wall would ___ up this room.", "base": "BRIGHT", "answer": "brighten", "pre": "", "suf": ["en"], "preOpts": ["en", "re"], "sufOpts": ["en", "ify", "ise"], "note": "adjective + en = make it (more)…"},
+  {"s": "This dress is too long. Could you ___ it?", "base": "SHORT", "answer": "shorten", "pre": "", "suf": ["en"], "preOpts": ["en", "re"], "sufOpts": ["en", "ify", "ise"], "note": ""},
+  {"s": "My coach says something nice to ___ me when I'm losing.", "base": "COURAGE", "answer": "encourage", "pre": "en", "suf": [], "preOpts": ["en", "dis", "re"], "sufOpts": ["ous", "ment", "ly"], "note": "en + courage = give somebody courage."},
+  {"s": "Many kinds of shark are ___ species.", "base": "DANGER", "answer": "endangered", "pre": "en", "suf": ["ed"], "preOpts": ["en", "un", "in"], "sufOpts": ["ed", "ous", "ing"], "note": "en + danger + ed."},
+  {"s": "I'd like to ___ this photo and hang it on the wall.", "base": "LARGE", "answer": "enlarge", "pre": "en", "suf": [], "preOpts": ["en", "re", "un"], "sufOpts": ["ly", "ment", "ness"], "note": "en- = make: make it larger."},
+  {"s": "Let me ___: two plus two is four.", "base": "SIMPLE", "answer": "simplify", "pre": "", "suf": ["ify"], "preOpts": ["en", "re"], "sufOpts": ["ify", "ise", "ly"], "note": "Spelling: simple → simplify."},
+  {"s": "We need to ___ this kitchen. It's from 1962!", "base": "MODERN", "answer": "modernise", "pre": "", "suf": ["ise"], "preOpts": ["en", "re"], "sufOpts": ["ise", "ify", "ity"], "note": ""},
+  {"s": "Some doctors ___ in children's medicine.", "base": "SPECIAL", "answer": "specialise", "pre": "", "suf": ["ise"], "preOpts": ["en", "re"], "sufOpts": ["ise", "ify", "ist"], "note": ""},
+  {"s": "Under her ___, the team won everything.", "base": "LEAD", "answer": "leadership", "pre": "", "suf": ["er", "ship"], "preOpts": ["mis", "re"], "sufOpts": ["er", "ship", "ing"], "note": "lead + er + ship."},
+  {"s": "___ of the swimming club costs thirty euros a year.", "base": "MEMBER", "answer": "membership", "pre": "", "suf": ["ship"], "preOpts": ["non", "re"], "sufOpts": ["ship", "hood", "dom"], "note": ""},
+  {"s": "There's a new bakery in our ___.", "base": "NEIGHBOUR", "answer": "neighbourhood", "pre": "", "suf": ["hood"], "preOpts": ["inter", "re"], "sufOpts": ["hood", "ship", "dom"], "note": ""},
+  {"s": "I spent most of my ___ up a tree.", "base": "CHILD", "answer": "childhood", "pre": "", "suf": ["hood"], "preOpts": ["pre", "re"], "sufOpts": ["hood", "ship", "ish"], "note": ""},
+  {"s": "We opened the cage, and the bird flew to ___.", "base": "FREE", "answer": "freedom", "pre": "", "suf": ["dom"], "preOpts": ["un", "re"], "sufOpts": ["dom", "ship", "hood"], "note": ""},
+  {"s": "I nearly died of ___ in that meeting.", "base": "BORE", "answer": "boredom", "pre": "", "suf": ["dom"], "preOpts": ["un", "over"], "sufOpts": ["dom", "ing", "ed"], "note": "Keep the e: boredom."},
+  {"s": "Everyone says it's the best film ever, but I think it's ___.", "base": "RATE", "answer": "overrated", "pre": "over", "suf": ["ed"], "preOpts": ["over", "under", "un"], "sufOpts": ["ed", "ing", "ation"], "note": "over- = too much: people rate it too highly."},
+  {"s": "The chicken was ___: it was still pink inside.", "base": "COOK", "answer": "undercooked", "pre": "under", "suf": ["ed"], "preOpts": ["under", "over", "re"], "sufOpts": ["ed", "ing", "er"], "note": "under- = not enough."},
+  {"s": "That advert is ___: the burger is tiny in real life.", "base": "LEAD", "answer": "misleading", "pre": "mis", "suf": ["ing"], "preOpts": ["mis", "dis", "un"], "sufOpts": ["ing", "er", "ed"], "note": "mis- = wrongly: it leads you the wrong way."},
+  {"s": "There was a slight ___: we ordered five hundred pizzas, not fifty.", "base": "CALCULATE", "answer": "miscalculation", "pre": "mis", "suf": ["ion"], "preOpts": ["mis", "un", "re"], "sufOpts": ["ion", "or", "able"], "note": "mis- = wrongly."},
+  {"s": "If we all ___, we'll be finished by lunchtime.", "base": "OPERATE", "answer": "cooperate", "pre": "co", "suf": [], "preOpts": ["co", "inter", "re"], "sufOpts": ["ion", "or", "ive"], "note": "co- = together."},
+  {"s": "His ___ cost him his job: he'd never even been to university.", "base": "HONEST", "answer": "dishonesty", "pre": "dis", "suf": ["y"], "preOpts": ["dis", "un", "in"], "sufOpts": ["y", "ness", "ity"], "note": ""}
 ]

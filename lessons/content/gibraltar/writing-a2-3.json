@@ -1,0 +1,85 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Email",
+ "title": "You're Invited!",
+ "task": "You get an email from your English friend Layla: \"I'm free on Saturday! **Where shall we go? When shall we meet? What do I need to bring?**\" Write an **email** to Layla. Invite her to something fun near you (a concert, a match, a picnic, a show…) and answer her **three questions**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "A Concert in a Swimming Pool",
+  "parts": [
+   {
+    "label": "The idea",
+    "text": "Hi Layla,\nThank you for your email! Let's do something crazy on Saturday. There's a concert in our old swimming pool. Don't worry, there isn't any water in it!",
+    "note": "**Say hello**, and tell her your idea with **Let's**."
+   },
+   {
+    "label": "When and where",
+    "text": "It starts at seven o'clock. Shall we meet at half past six in front of the library? Then we can walk there together.",
+    "note": "**What time?** **Where?** Use **Shall we…?**"
+   },
+   {
+    "label": "What to bring",
+    "text": "Why don't you bring a cushion? The floor is very hard. I'll bring some popcorn and my little brother. Sorry, my mum says he has to come!\nWhat do you think?\nSee you on Saturday,\nHassan",
+    "note": "Tell her **what to bring**. Finish with a **question** and your name."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Layla,",
+  "Thank you for your email!",
+  "Let's go to…",
+  "It starts at…",
+  "Shall we meet at…?",
+  "Why don't you bring…?",
+  "How about…?",
+  "What do you think?",
+  "See you on Saturday,"
+ ],
+ "think": [
+  "Where do you want to go with Layla?",
+  "When does it start? Where is a good place to meet?",
+  "What does she need to bring?",
+  "What is special or funny about your plan?"
+ ],
+ "plan": [
+  {
+   "label": "The idea",
+   "hint": "Hello + Let's…",
+   "starters": [
+    "Hi Layla,",
+    "Thank you for…",
+    "Let's…"
+   ]
+  },
+  {
+   "label": "When and where",
+   "hint": "Time and place",
+   "starters": [
+    "It starts at…",
+    "Shall we meet…?"
+   ]
+  },
+  {
+   "label": "What to bring",
+   "hint": "One thing + goodbye",
+   "starters": [
+    "Why don't you bring…?",
+    "I'll bring…",
+    "See you…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said hello and goodbye.",
+  "I answered Layla's three questions.",
+  "I used **Let's** and **Shall we**.",
+  "There is no *to* after **Let's**.",
+  "My plan sounds like fun!"
+ ],
+ "improve": "Look at the verbs after **Let's, Shall we** and **Why don't we**. Is there a *to*? Take it out!"
+}

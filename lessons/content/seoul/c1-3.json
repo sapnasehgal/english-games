@@ -1,0 +1,150 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 3,
+ "title": "The One-Inch Wall",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Isabel, who writes subtitles for films",
+  "script": "Ever laughed at a line in a foreign film before the actor had finished saying it? My fault. Sorry. I write subtitles. People think it's translation, and it is, and it isn't. Translating is what you do when you've got room. I've got two lines at the bottom of a screen, and about as long as it takes you to find your popcorn. So an actor says, \"Do you honestly expect me to believe that you've never met this woman before in your life?\" And what I've got space for is, \"Never met her?\" Sounds brutal, doesn't it? But you haven't lost anything, because you can see his face. The picture says half the sentence, so I don't have to. The other thing is timing. If the joke's in the last word, and I give it away in the first, half the cinema laughs too early, and the director wants to know why. I did that once. Never again. As for food, names, football teams, do you explain them, swap them, leave them alone? Depends. Some nights, I'll change one word eleven times. My husband says that nobody will notice. He's right, they won't. If I've done my job properly, nobody ever does.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Isabel mean by \"it is, and it isn't\"?",
+    "options": [
+     "Subtitling is more than translating.",
+     "Subtitling is easier than translating.",
+     "She has given up translating."
+    ],
+    "explain": "She has to fit the meaning into \"two lines at the bottom of a screen\", which ordinary translators don't."
+   },
+   {
+    "type": "mcq",
+    "q": "Why can she cut the actor's sentence so much?",
+    "options": [
+     "The audience can see what he means.",
+     "The audience knows the story already.",
+     "The director has asked her to do it."
+    ],
+    "explain": "\"The picture says half the sentence, so I don't have to.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Isabel has never made an audience laugh at the wrong moment.",
+    "answer": "false",
+    "explain": "\"I did that once. Never again.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does she know that she has worked well?",
+    "options": [
+     "Nobody pays any attention to her work.",
+     "The audience laughs before the actor.",
+     "Her husband praises her choice of words."
+    ],
+    "explain": "\"If I've done my job properly, nobody ever does.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The One-Inch Wall",
+  "paragraphs": [
+   "On January 5, 2020, the South Korean director Bong Joon-ho accepted a Golden Globe for his film *Parasite*. He could have thanked his agent. Instead, through his interpreter, he gave the audience some advice: \"Once you overcome the one-inch-tall barrier of subtitles, you will be introduced to so many more amazing films.\" Five weeks later, *Parasite* became the first film not in English to win the Oscar for best picture. Not everyone has climbed over the wall since then, but plenty have.",
+   "Somebody, of course, had to cut a door in it. The English subtitles were the work of Darcy Paquet, an American who had gone to Seoul in 1997 to teach English, discovered Korean cinema, and stayed. He typed for about a week and a half. Then came two days of meetings with the director, the producer, and several others, going through every line that might cause trouble. There were many.",
+   "Take the noodles. In the film, a rich woman orders *jjapaguri*, a mixture of two brands of instant noodles that every Korean knows and hardly anybody else does. A long explanation was out of the question. So Paquet invented a word, *ramdon*, from *ramyeon* and *udon*. He had looked it up online first, in case it already existed. It didn't. \"I thought people would laugh at me for it,\" he admitted later. They laughed, all right, but in the right place.",
+   "Or take the joke about the university. When one character admires a perfectly forged document, he wonders whether Seoul National University has a department for that sort of thing. In the first version, Paquet kept the name. A Korean audience would laugh at once, but would a Brazilian one? Probably not. So Seoul became Oxford. Some viewers objected, and still do. Paquet's answer is that \"in order for humor to work, people need to understand it immediately\". Explain a joke, and you've killed it.",
+   "The third problem is timing, and here the audience taught the translator something. Watching Korean comedies with foreigners, Paquet noticed that they didn't laugh when they read the funny line. They laughed when they heard it, at the exact moment when the actor's voice delivered it, even if they didn't speak a word of Korean. The ear, it seems, knows a punch line when it meets one. So the last word of the joke has to arrive with the last word of the actor. Too early, and the scene is spoiled. Too late, and it's a footnote.",
+   "All of this is invisible, as it should be. A good subtitle says as little as it can, and then gets out of the way. We read it without noticing that we have, and we leave the theater convinced that we understood the actors. In a way, we did. The wall is still there, one inch high. We just don't remember climbing it."
+  ],
+  "glossary": [
+   {
+    "word": "barrier",
+    "meaning": "something that stops people from passing",
+    "es": "barrera",
+    "ca": "barrera"
+   },
+   {
+    "word": "interpreter",
+    "meaning": "a person who translates what somebody is saying",
+    "es": "intérprete",
+    "ca": "intèrpret"
+   },
+   {
+    "word": "forged",
+    "meaning": "copied illegally in order to look real",
+    "es": "falsificado",
+    "ca": "falsificat"
+   },
+   {
+    "word": "objected",
+    "meaning": "said that they didn't agree",
+    "es": "se opusieron",
+    "ca": "s'hi van oposar"
+   },
+   {
+    "word": "punch line",
+    "meaning": "the last words of a joke, which make it funny",
+    "es": "remate (de un chiste)",
+    "ca": "gràcia final (d'un acudit)"
+   },
+   {
+    "word": "spoiled",
+    "meaning": "ruined",
+    "es": "arruinada",
+    "ca": "espatllada"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"cut a door in it\"?",
+    "options": [
+     "make the film easy for foreigners to enter",
+     "remove the most difficult scenes",
+     "persuade the director to use English"
+    ],
+    "explain": "The wall is the subtitles that people avoid, and \"the English subtitles were the work of Darcy Paquet\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The director took part in discussions about the English subtitles.",
+    "answer": "true",
+    "explain": "There were \"two days of meetings with the director, the producer, and several others\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The word for the noodles already existed in another language.",
+    "answer": "false",
+    "explain": "\"He had looked it up online first, in case it already existed. It didn't.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Seoul National University become Oxford?",
+    "options": [
+     "so that foreign viewers would get the joke at once",
+     "because the university had complained",
+     "because the name was too long for the screen"
+    ],
+    "explain": "\"In order for humor to work, people need to understand it immediately.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Paquet thinks that films should never be dubbed.",
+    "answer": "ng",
+    "explain": "The text doesn't mention his opinion of dubbing."
+   },
+   {
+    "type": "mcq",
+    "q": "What did Paquet notice about foreign audiences?",
+    "options": [
+     "They reacted to the actor's voice, not to the text.",
+     "They laughed more loudly than Koreans.",
+     "They read faster than the actors spoke."
+    ],
+    "explain": "\"They laughed when they heard it, at the exact moment when the actor's voice delivered it.\""
+   }
+  ]
+ }
+}

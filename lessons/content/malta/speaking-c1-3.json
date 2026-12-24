@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Where Do I Belong?",
+ "task": "Where do you feel that you **belong**? It can be a place, a team, a language, a kitchen or a corner of the library. Say **what people usually ask you**, **where you really feel at home**, and **what belonging means to you**. Share only what you're happy to share. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Idris",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "White or Black?",
+  "parts": [
+   {
+    "label": "The question",
+    "text": "People ask me where I'm from, and I never know which answer they want. The short one is \"the number 12 bus\". The long one has three countries, two alphabets and a grandmother in it, and by the time I've finished, everyone has eaten their sandwich.",
+    "note": "Which **question** do people ask you? What do you answer?"
+   },
+   {
+    "label": "Where I feel at home",
+    "text": "So I've stopped answering with a country. If anyone really wants to know where I belong, I tell them about the chess club above the launderette. It smells of soap, the heating's broken, and no one has won an argument there since 1998. On my first evening, I was eleven, and I didn't know a soul. Nobody asked me where I was from. An old man just pushed a board towards me and said, \"White or black?\" I lost in nine moves. He said, \"Same time next week?\" And that was that.",
+    "note": "Take your listeners to **one real place**. What does it look, sound and smell like?"
+   },
+   {
+    "label": "What belonging means",
+    "text": "I think that's what belonging is. It isn't the place where everyone is like you. None of us up there has anything in common, apart from a horse that moves in a funny way. It's the place where someone notices if you don't turn up. I missed one Tuesday last winter, because I had a cold, and at ten past seven, my phone rang. \"Where are you?\" he said. And I thought: here. I'm from here. Thank you.",
+    "note": "Give your own **definition**, and finish with a moment."
+   }
+  ]
+ },
+ "useful": [
+  "People ask me…, and I never know…",
+  "If anyone really wants to know…, I tell them about…",
+  "It smells of…",
+  "I didn't know a soul.",
+  "Nobody asked me…",
+  "I think that's what belonging is.",
+  "It isn't…, it's…",
+  "someone notices if you don't turn up"
+ ],
+ "think": [
+  "Which places, groups or languages feel like home to you?",
+  "Was there a moment when you knew that you belonged there?",
+  "Can you belong to more than one place?",
+  "How would you explain \"belonging\" to a child?"
+ ],
+ "cards": [
+  {
+   "label": "The question",
+   "hint": "What people ask me"
+  },
+  {
+   "label": "Where I feel at home",
+   "hint": "One place, 3 details"
+  },
+  {
+   "label": "What belonging means",
+   "hint": "My definition + a moment"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described one real place, team or group.",
+  "I used **everyone, no one, anyone** or **none of us** correctly.",
+  "I gave my own definition of belonging.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is nationality more about papers or about feelings?",
+  "Should it be easier or harder to become a citizen of a country? Why?",
+  "What can a school do so that no one feels like a stranger?",
+  "What would you miss most if you had to live in another country?"
+ ]
+}

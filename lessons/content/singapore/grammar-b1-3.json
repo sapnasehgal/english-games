@@ -1,0 +1,137 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Bored or Boring?",
+ "topic": "adjectives with -ed and -ing",
+ "explain": [
+  "**-ing** adjectives describe the thing or person that **causes** a feeling: *The film was **boring**. That's **surprising** news.*",
+  "**-ed** adjectives describe how somebody **feels**: *I was **bored**. We were **surprised**.*",
+  "So a person can be both! *My uncle is **boring*** = other people fall asleep. *My uncle is **bored*** = he has nothing to do.",
+  "Learn the prepositions: *interested **in**, bored **with**, tired **of**, excited **about**, worried **about**, frightened **of**, surprised **by***.",
+  "Say *very tired, really interesting*, but with strong adjectives use **absolutely**: *absolutely **terrified**, absolutely **amazing*** (not *very terrified*)."
+ ],
+ "examples": [
+  {
+   "en": "The journey was **tiring**, so we were **tired**.",
+   "note": "-ing = the cause; -ed = the feeling"
+  },
+  {
+   "en": "I'm **interested in** old stories.",
+   "note": "feeling: -ed + in"
+  },
+  {
+   "en": "What an **exciting** idea!",
+   "note": "the idea causes the feeling"
+  },
+  {
+   "en": "She was **absolutely terrified**.",
+   "note": "terrified is a strong adjective: absolutely, not very"
+  }
+ ],
+ "es": "*Estoy aburrido* = *I'm **bored***; *Soy aburrido* = *I'm **boring*** (¡cuidado!). *Me interesa* = *I'm **interested in*** (no *I'm interesting in*). *Es emocionante* = *It's **exciting***; *Estoy emocionado* = *I'm **excited***.",
+ "ca": "*Estic avorrit* = *I'm **bored***; *Soc avorrit* = *I'm **boring*** (compte!). *M'interessa* = *I'm **interested in*** (no *I'm interesting in*). *És emocionant* = *It's **exciting***; *Estic emocionat* = *I'm **excited***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The journey took nine hours. It was really ___.",
+   "options": [
+    "tiring",
+    "tired",
+    "tire"
+   ],
+   "explain": "The journey **causes** the feeling: **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm so ___! There's nothing to do here.",
+   "options": [
+    "bored",
+    "boring",
+    "bore"
+   ],
+   "explain": "How I **feel**: **-ed**."
+  },
+  {
+   "type": "mcq",
+   "q": "My little brother is frightened ___ the dark.",
+   "options": [
+    "of",
+    "about",
+    "with"
+   ],
+   "explain": "**frightened of**."
+  },
+  {
+   "type": "gap",
+   "q": "What an ___ idea! Let's do it now. (excite)",
+   "answer": "exciting",
+   "explain": "The idea **causes** the feeling: **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "She looked ___ when she saw the price. (shock)",
+   "answer": "shocked",
+   "explain": "How she **felt**: **-ed**."
+  },
+  {
+   "type": "gap",
+   "q": "Are you interested ___ old stories?",
+   "answer": "in",
+   "explain": "**interested in**."
+  },
+  {
+   "type": "fix",
+   "q": "I'm very exciting about the trip.",
+   "answer": "I'm very excited about the trip.",
+   "accept": [
+    "I'm really excited about the trip.",
+    "I am very excited about the trip."
+   ],
+   "explain": "How I **feel**: **-ed**."
+  },
+  {
+   "type": "fix",
+   "q": "The instructions were confused, so we got lost.",
+   "answer": "The instructions were confusing, so we got lost.",
+   "explain": "The instructions **cause** the feeling: **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "surprised",
+    "by",
+    "the",
+    "size",
+    "of",
+    "the",
+    "crab"
+   ],
+   "answer": "We were surprised by the size of the crab",
+   "accept": [
+    "We were surprised by the size of the crab."
+   ],
+   "explain": "Feeling: **-ed** + **by**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Why",
+    "is",
+    "everybody",
+    "so",
+    "interested",
+    "in",
+    "this",
+    "statue"
+   ],
+   "answer": "Why is everybody so interested in this statue",
+   "accept": [
+    "Why is everybody so interested in this statue?"
+   ],
+   "explain": "Feeling: **-ed** + **in**."
+  }
+ ]
+}

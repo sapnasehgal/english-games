@@ -1,0 +1,147 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 3,
+ "title": "The Party That Started Hip-Hop",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Keisha, who teaches young DJs in the Bronx",
+  "script": "Good morning, everybody! Welcome to Saturday DJ class here in the Bronx. I'm Keisha. Now, before anyone touches anything, let's talk about a party. In August 1973, a teenager named Cindy Campbell needed money for new school clothes. So she decided to have a back-to-school party. She wrote the invitations by hand. Someone had to play the music, so she asked her big brother, Clive. Everyone knew him as Kool Herc. Now, Herc noticed something that nobody else had noticed. When the singer stopped and there was nothing but drums, the dancers went crazy. But that part, the break, was only a few seconds long! So he used two copies of the same record, and he played the break again, and again, and again. No one wanted to sit down. So here's today's lesson. You don't need anything expensive to start something new. You need two ears, some friends and a good reason. OK, has everyone got their headphones? Yes? Then let's make some noise!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Cindy have a party?",
+    "options": [
+     "She needed money for clothes.",
+     "It was her birthday.",
+     "Her brother had a new record."
+    ],
+    "explain": "\"Cindy Campbell needed money for new school clothes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Herc notice?",
+    "options": [
+     "People danced most when there were only drums.",
+     "People didn't like the singer's voice.",
+     "People wanted to go home early."
+    ],
+    "explain": "\"When the singer stopped and there was nothing but drums, the dancers went crazy.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Herc use two copies of the same record?",
+    "options": [
+     "to make the best part longer",
+     "to play the music louder",
+     "to give one to a friend"
+    ],
+    "explain": "\"He played the break again, and again, and again.\""
+   },
+   {
+    "type": "tf",
+    "q": "Keisha thinks you need expensive things to start something new.",
+    "answer": "false",
+    "explain": "\"You don't need anything expensive to start something new.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Twenty-Five Cents to Get In",
+  "paragraphs": [
+   "Most parties are forgotten by Monday morning. But one party, on August 11, 1973, helped to change the music of the whole world, and no one there had any idea.",
+   "Cindy Campbell was sixteen, and she lived with her family at 1520 Sedgwick Avenue, a tall apartment building in the Bronx. She wanted some new clothes for the first day of school, but new clothes cost money. So she planned a party in the recreation room of the building. She wrote the invitations by hand on small cards, and she decided on the prices: twenty-five cents for girls and fifty cents for boys.",
+   "Her brother Clive, or DJ Kool Herc, played the records. The Campbells were from Jamaica, where people loved dancing to huge speakers, and their father had bought some powerful equipment. If anybody in the building was trying to sleep that night, they were probably not very happy.",
+   "Herc watched the dancers carefully. He saw that everyone was waiting for one part of each song: the break, when the singing stops and the drums take over. With two copies of the same record, he could play the break again and again. He called it the \"Merry-Go-Round\". The dancers became known as b-boys and b-girls, and there was always someone at the microphone, calling out friends' names and making rhymes.",
+   "Nobody got rich that night. But more parties followed, first indoors and then in the parks, and soon other young DJs wanted to do the same. Today, you can hear hip-hop almost anywhere: on the radio, in movies, even in elevators. And it all began because somebody needed something to wear."
+  ],
+  "glossary": [
+   {
+    "word": "apartment",
+    "meaning": "a home that is part of a bigger building",
+    "es": "piso, apartamento",
+    "ca": "pis, apartament"
+   },
+   {
+    "word": "equipment",
+    "meaning": "the machines and other things that you need for an activity",
+    "es": "equipo",
+    "ca": "equip"
+   },
+   {
+    "word": "drums",
+    "meaning": "round musical instruments that you hit",
+    "es": "batería, tambores",
+    "ca": "bateria, tambors"
+   },
+   {
+    "word": "rhymes",
+    "meaning": "words or lines that end with the same sound",
+    "es": "rimas",
+    "ca": "rimes"
+   },
+   {
+    "word": "elevators",
+    "meaning": "machines that carry people up and down in a building",
+    "es": "ascensores",
+    "ca": "ascensors"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does \"no one there had any idea\" mean?",
+    "options": [
+     "Nobody knew that the party was important.",
+     "Nobody knew where the party was.",
+     "Nobody liked the music."
+    ],
+    "explain": "The party \"helped to change the music of the whole world\", but the people there didn't know that."
+   },
+   {
+    "type": "tf",
+    "q": "Boys paid more than girls.",
+    "answer": "true",
+    "explain": "\"Twenty-five cents for girls and fifty cents for boys.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where did the Campbell family come from?",
+    "options": [
+     "Jamaica",
+     "Brooklyn",
+     "London"
+    ],
+    "explain": "\"The Campbells were from Jamaica.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was the \"Merry-Go-Round\"?",
+    "options": [
+     "a way of repeating part of a song",
+     "a kind of dance for couples",
+     "the name of the building"
+    ],
+    "explain": "\"He could play the break again and again.\" That was his Merry-Go-Round."
+   },
+   {
+    "type": "tf",
+    "q": "Everyone at the party became rich.",
+    "answer": "false",
+    "explain": "\"Nobody got rich that night.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer say that \"somebody needed something to wear\"?",
+    "options": [
+     "The party began because Cindy wanted clothes.",
+     "The dancers wore special clothes.",
+     "Herc forgot his jacket."
+    ],
+    "explain": "\"She wanted some new clothes for the first day of school.\""
+   }
+  ]
+ }
+}

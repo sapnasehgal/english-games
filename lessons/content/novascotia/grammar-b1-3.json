@@ -1,0 +1,141 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 3,
+ "title": "So Many Dents That…",
+ "topic": "so … that, such … that",
+ "explain": [
+  "Use **so … that** and **such … that** to show a strong **result**: *He missed **so often that** the dryer was full of dents.*",
+  "**so** + adjective or adverb: *I was **so tired that** I slept in my shoes. She spoke **so quickly that** I understood nothing.*",
+  "**such (a/an)** + adjective + **noun**: *It was **such a loud noise that** the cat ran away. They were **such good seats that** we took photos.*",
+  "With quantities: **so many** + plural noun, **so much** + uncountable noun: *There were **so many people that** we couldn't move. He ate **so much cake that** he felt sick.*",
+  "In conversation, we often leave out **that**: *I was **so hungry** I ate the whole pizza!*"
+ ],
+ "examples": [
+  {
+   "en": "The film was **so sad that** the whole class cried.",
+   "note": "so + adjective + that"
+  },
+  {
+   "en": "It was **such a sad film that** the whole class cried.",
+   "note": "such a + adjective + noun + that: the same meaning"
+  },
+  {
+   "en": "She practised **so hard that** her hands hurt.",
+   "note": "so + adverb + that"
+  },
+  {
+   "en": "I had **so much homework that** I missed my favourite show.",
+   "note": "so much + uncountable noun + that"
+  }
+ ],
+ "es": "*Tan* tiene dos traducciones. Con adjetivo solo: *tan cansado que…* = **so tired that…** Con sustantivo: *una casa tan grande que…* = **such a big house that…** (no *a so big house*). *Tanto / tantos* = **so much / so many**.",
+ "ca": "*Tan* té dues traduccions. Amb adjectiu sol: *tan cansat que…* = **so tired that…** Amb substantiu: *una casa tan gran que…* = **such a big house that…** (no *a so big house*). *Tant / tants* = **so much / so many**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It was ___ a good game that nobody went home early.",
+   "options": [
+    "such",
+    "so",
+    "very"
+   ],
+   "explain": "**such a** + adjective + noun."
+  },
+  {
+   "type": "mcq",
+   "q": "The water was ___ cold that I couldn't feel my feet.",
+   "options": [
+    "so",
+    "such",
+    "such a"
+   ],
+   "explain": "**so** + adjective, with no noun."
+  },
+  {
+   "type": "mcq",
+   "q": "There were ___ people that we had to stand.",
+   "options": [
+    "so many",
+    "so much",
+    "such many"
+   ],
+   "explain": "*People* is plural: **so many**."
+  },
+  {
+   "type": "gap",
+   "q": "They are ___ nice neighbours that we eat together every Sunday.",
+   "answer": "such",
+   "explain": "**such** + adjective + plural noun (no *a*)."
+  },
+  {
+   "type": "gap",
+   "q": "I was so excited ___ I couldn't sleep.",
+   "answer": "that",
+   "explain": "**so** + adjective + **that** + result."
+  },
+  {
+   "type": "gap",
+   "q": "He had so ___ homework that he didn't watch the match.",
+   "answer": "much",
+   "explain": "*Homework* is uncountable: **so much**."
+  },
+  {
+   "type": "fix",
+   "q": "It was a so cold day that the lake froze.",
+   "answer": "It was such a cold day that the lake froze.",
+   "accept": [
+    "The day was so cold that the lake froze.",
+    "It was such a cold day the lake froze."
+   ],
+   "explain": "**such a** + adjective + noun."
+  },
+  {
+   "type": "fix",
+   "q": "He was such tired that he fell asleep on the bus.",
+   "answer": "He was so tired that he fell asleep on the bus.",
+   "accept": [
+    "He was so tired he fell asleep on the bus."
+   ],
+   "explain": "**so** + adjective, with no noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "joke",
+    "was",
+    "so",
+    "bad",
+    "that",
+    "everybody",
+    "laughed"
+   ],
+   "answer": "The joke was so bad that everybody laughed",
+   "accept": [
+    "The joke was so bad that everybody laughed."
+   ],
+   "explain": "**so** + adjective + **that** + result."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "such",
+    "a",
+    "loud",
+    "noise",
+    "that",
+    "the",
+    "baby",
+    "cried"
+   ],
+   "answer": "It was such a loud noise that the baby cried",
+   "accept": [
+    "It was such a loud noise that the baby cried."
+   ],
+   "explain": "**such a** + adjective + noun + **that**."
+  }
+ ]
+}

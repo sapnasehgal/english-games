@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Come with Me!",
+ "task": "Invite your class to **a place or an event** that you love. Say **what it is**, **when and where you can go**, and **what to bring**. Make everybody want to come! Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Rafi",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Cinema in the Garage",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "Hello, everybody! Let's go to the cinema! But it isn't a normal cinema. It's my neighbour's garage.",
+    "note": "Start with **Let's**. Surprise your listeners!"
+   },
+   {
+    "label": "When and where",
+    "text": "Every Friday, she puts eleven chairs in front of a white wall, and she shows an old film. It starts at eight. Shall we go this week? The film is about a giant carrot.",
+    "note": "**When** does it start? **What** can you see or do there?"
+   },
+   {
+    "label": "What to bring",
+    "text": "Why don't you bring a blanket? It's cold in there. And don't worry if the film stops. Her cat loves to sit on the machine! See you on Friday!",
+    "note": "What do they **need**? Add something **funny**."
+   }
+  ]
+ },
+ "useful": [
+  "Let's go to…!",
+  "It isn't a normal…",
+  "It starts at…",
+  "Shall we go this week?",
+  "Why don't you bring…?",
+  "How about…?",
+  "Don't worry if…",
+  "See you on…!"
+ ],
+ "think": [
+  "Which place or event do you love?",
+  "When can people go there?",
+  "What can they see, eat or do?",
+  "What do they need to bring?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "Let's go to…!"
+  },
+  {
+   "label": "When and where",
+   "hint": "Day, time, place"
+  },
+  {
+   "label": "What to bring",
+   "hint": "One thing + a joke"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I invited my listeners with **Let's**.",
+  "I asked a question with **Shall we** or **Why don't you**.",
+  "I said when, where and what to bring.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Where is a good place for a strange concert?",
+  "What do you like more: concerts, films or matches?",
+  "Are you afraid of the dark?",
+  "Shall we plan a trip for our class? Where to?"
+ ]
+}

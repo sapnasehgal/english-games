@@ -1,0 +1,150 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 3,
+ "title": "The Man Who Wanted to Drain the Mediterranean",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Ottoline, who runs a Museum of Bad Ideas",
+  "script": "People assume that my museum is a joke. It's called the Museum of Bad Ideas, and it takes up two rooms above a bakery. But I'm quite serious about it. Take our umbrella for couples who've just had an argument: two handles, and a curtain down the middle. As a product, it was a disaster. But somebody saw that curtain, and it gave rise to a very successful kind of office desk. That's what interests me. Hardly any bad idea is bad all the way through. Most of them stem from a good question. \"How can two angry people stay dry?\" is an excellent question. It's the answer that went wrong. Children understand this at once. Adults walk round with their hands behind their backs, feeling superior, until they get to the last room, which is empty, apart from a table, a pencil and a box. The sign says, \"Your turn.\" We get about forty ideas a week, and most of them are dreadful. I read every single one, because one of these days, there'll be something in that box that results in something wonderful. Last Tuesday's was a hat for cheese. I've thought about it more than I'd like to admit.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Ottoline say about the umbrella?",
+    "options": [
+     "It failed, but it led to something useful.",
+     "It was never actually produced.",
+     "It sold better than anyone had expected."
+    ],
+    "explain": "\"As a product, it was a disaster\", but the curtain \"gave rise to a very successful kind of office desk\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What do most bad ideas have in common, in her view?",
+    "options": [
+     "They start from a good question.",
+     "They come from people who are angry.",
+     "They are far too expensive."
+    ],
+    "explain": "\"Most of them stem from a good question.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Visitors have to buy a ticket.",
+    "answer": "ng",
+    "explain": "Ottoline doesn't mention a ticket or a price."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she read everything in the box?",
+    "options": [
+     "She hopes to find a brilliant idea one day.",
+     "She has to choose a winner every week.",
+     "She wants to exhibit the worst ones."
+    ],
+    "explain": "\"One of these days, there'll be something in that box that results in something wonderful.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Man Who Wanted to Drain the Mediterranean",
+  "paragraphs": [
+   "Some bad ideas are small: a chocolate teapot, for instance, or a white carpet. Herman Sörgel's was the size of a sea. From the late 1920s until his death in 1952, the German architect devoted himself to a single plan: to build a dam across the Strait of Gibraltar and let part of the Mediterranean dry out.",
+   "The reasoning was simple. The Mediterranean loses more water to the sun than its rivers bring in, and the difference flows in from the Atlantic. Close that door, Sörgel argued, and the level would fall, year after year, by as much as two hundred metres. The water that was still let through would drive gigantic turbines and supply half of Europe's electricity. New land would appear along the coasts, an area larger than France. Europe and Africa would be joined together, and he had a name ready for the result: Atlantropa.",
+   "It's easy to laugh, but the plan stemmed from a serious question. Sörgel had lived through one terrible war and was afraid of another. How could nations be stopped from fighting? By giving them something so enormous to build that none of them could manage it alone. Countries that shared a dam, he believed, could hardly afford to attack each other. The idea gave rise to books, exhibitions and eventually a film, and well-known architects offered their help.",
+   "The trouble lay in what he failed to see, or failed to mention. Cut off from the ocean, the sea would have grown saltier and saltier, which would have brought about the end of most of what lived in it. Every harbour from Barcelona to Beirut would have found itself on top of a hill. Worst of all, Sörgel planned as if Africa were empty. He intended to turn the Congo Basin into a gigantic lake, which would make the continent, in his words, a \"territory actually useful to Europe\". What the people who already lived there might think about it didn't come up.",
+   "In the end, the plan failed, though not owing to any of that. Politicians weren't interested, and after the war, nuclear power seemed to promise all the energy that anyone could want. Sörgel kept on drawing and lecturing until he died, on Christmas Day 1952, as a result of a road accident. Eight years later, his institute closed its doors.",
+   "And yet the Mediterranean really did dry out once, without the help of a single architect. About 5.6 million years ago, it was cut off from the Atlantic, and much of it evaporated, leaving a thick layer of salt behind. Then, about 5.3 million years ago, the ocean broke through at Gibraltar and came pouring back in. According to one study, most of the water may have arrived in less than two years. It must have been quite a sight. But there was nobody there to see it, and nobody had asked for permission."
+  ],
+  "glossary": [
+   {
+    "word": "devoted himself to",
+    "meaning": "gave all his time and energy to",
+    "es": "se dedicó por completo a",
+    "ca": "es va dedicar completament a"
+   },
+   {
+    "word": "dam",
+    "meaning": "a wall that holds back water",
+    "es": "presa",
+    "ca": "presa, resclosa"
+   },
+   {
+    "word": "gigantic",
+    "meaning": "extremely large",
+    "es": "gigantescas",
+    "ca": "gegantines"
+   },
+   {
+    "word": "eventually",
+    "meaning": "in the end, after a long time",
+    "es": "finalmente, con el tiempo",
+    "ca": "finalment, amb el temps"
+   },
+   {
+    "word": "lecturing",
+    "meaning": "giving talks to an audience",
+    "es": "dando conferencias",
+    "ca": "fent conferències"
+   },
+   {
+    "word": "evaporated",
+    "meaning": "turned from water into gas",
+    "es": "se evaporó",
+    "ca": "es va evaporar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Sörgel expect to happen once the dam was built?",
+    "options": [
+     "The level of the sea would gradually drop.",
+     "The climate of Europe would become cooler.",
+     "The rivers would bring in more water."
+    ],
+    "explain": "\"The level would fall, year after year, by as much as two hundred metres.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Sörgel hoped that the project would make war less likely.",
+    "answer": "true",
+    "explain": "\"Countries that shared a dam, he believed, could hardly afford to attack each other.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Sörgel travelled to Africa to prepare his plans.",
+    "answer": "ng",
+    "explain": "The text doesn't say whether he ever went there."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer criticise most strongly?",
+    "options": [
+     "He ignored the people who lived in Africa.",
+     "He had no idea what the dam would cost.",
+     "He refused to work with other architects."
+    ],
+    "explain": "\"Worst of all, Sörgel planned as if Africa were empty.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The plan was given up because it would have harmed the sea.",
+    "answer": "false",
+    "explain": "\"In the end, the plan failed, though not owing to any of that.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer go back millions of years at the end?",
+    "options": [
+     "to show that nature once did something similar",
+     "to prove that the plan could have worked",
+     "to warn that the sea will soon dry out again"
+    ],
+    "explain": "\"And yet the Mediterranean really did dry out once, without the help of a single architect.\""
+   }
+  ]
+ }
+}

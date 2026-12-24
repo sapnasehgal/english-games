@@ -104,7 +104,7 @@
     .trip .dots { display: flex; gap: 5px; }
     .trip .dots i { flex: 1; height: 24px; display: grid; place-items: center; border-radius: 8px; border: 1.5px dashed #D9C7AE; color: #B9A589; font-size: 11px; font-weight: 900; font-style: normal; }
     .trip .dots i.got { border: 0; background: var(--c); color: #fff; }
-    .trip .acts { display: grid; gap: 4px; margin-top: auto; }
+    .trip .acts { display: grid; gap: 4px; }
     .trip .acts a { color: var(--deep-sea); font-size: 13px; font-weight: 900; text-decoration: none; padding: 3px 0; }
     .trip .acts .tick { color: #00A37A; }
     .trip .acts.lesson-n { margin-top: 6px; padding-top: 6px; border-top: 1.5px dashed #E7D9C6; display: flex; flex-wrap: wrap; gap: 0 12px; }
@@ -603,9 +603,9 @@
   <script src="shared/world-map.js?v=20261217a"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
-  <script src="shared/cove-kit.js"></script>
-  <script src="shared/passport.js?v=20261224b"></script>
-  <script src="shared/cove-auth.js?v=20261224b"></script>
+  <script src="shared/cove-kit.js?v=20261224c"></script>
+  <script src="shared/passport.js?v=20261224c"></script>
+  <script src="shared/cove-auth.js?v=20261224c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -906,7 +906,7 @@
       let html = "";
       for (let n = 2; n <= count; n++) {
         const done = Cove.passport.done(p.id, tickLevel);
-        html += `<div class="acts lesson-n"><span class="ln">📘 Lesson ${n}</span>${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}&lesson=${n}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${done[k + "-" + n] ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>`;
+        html += `<div class="acts lesson-n"><span class="ln"${Cove.lessonNote(p.id, n) ? ` title="${Cove.lessonNote(p.id, n)}"` : ""}>📘 Lesson ${n}${Cove.lessonMark(p.id, n)}</span>${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}&lesson=${n}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${done[k + "-" + n] ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>`;
       }
       return html;
     }

@@ -1,0 +1,149 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 3,
+ "title": "The Day the Planes Stop",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Soo-jin, who took the big exam three years ago",
+  "script": "I took the Suneung three years ago, and I can still tell you what I had for breakfast. Rice, and nothing that could possibly upset my stomach. My mom drove me to the gate, and one of my neighbors was there with a bag of sticky candy. It's supposed to help you stick to the university you want. I put it in my pocket, and by lunchtime, it had stuck to my pencil case instead. You go in just after eight in the morning, and when you come out, it's getting dark. But the strangest part is the silence. During the English listening test, there isn't a single plane in the sky. The whole country holds its breath for you, and that's lovely, of course. But I remember thinking, I wish they wouldn't. I wish somebody would just drop a plate! People ask me if I regret anything. Well, I wish I'd slept more that year. I wish I hadn't compared my scores with my cousin's every single week. And if only someone had told me what happens afterward! Do you know how many people have asked me about my score in the last two years? None. They ask me if I can fix the coffee machine.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why do people give students sticky candy?",
+    "options": [
+     "It's a way of wishing them success.",
+     "It gives them energy for the afternoon.",
+     "It keeps them quiet during the exam."
+    ],
+    "explain": "\"It's supposed to help you stick to the university you want.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did Soo-jin feel about the silence during the listening test?",
+    "options": [
+     "She knew it was kind, but it made her nervous.",
+     "She was proud, and it helped her to focus.",
+     "She didn't notice it until the test was over."
+    ],
+    "explain": "\"That's lovely, of course. But I remember thinking, I wish they wouldn't.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Soo-jin's cousin got a higher score than she did.",
+    "answer": "ng",
+    "explain": "She says only that she \"compared\" their scores \"every single week\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she mention the coffee machine?",
+    "options": [
+     "to show that her score matters less than she expected",
+     "to explain what she studied at university",
+     "to complain about her first job"
+    ],
+    "explain": "Nobody has asked about her score. \"They ask me if I can fix the coffee machine.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Quiet, Please",
+  "paragraphs": [
+   "On one Thursday every November, South Korea goes quiet. Offices open late, so that the roads are clear. The stock market opens late, too. Extra subway trains run early in the morning. And for half an hour in the early afternoon, no plane is allowed to take off or land anywhere in the country. There isn't a storm coming, and there isn't a president in town. Half a million teenagers are doing an English listening test.",
+   "The exam is called the Suneung, and it lasts from 8:40 in the morning until almost six in the evening. Your score can decide which university you go to, and many people believe that your university decides a good deal more than that. So families prepare for years. On the day itself, some parents spend the whole exam praying, and they only take a break when their child has one. Every year, there are videos of police officers rushing late students to the exam room.",
+   "There is something touching about a whole country trying to help its students. All the same, plenty of Koreans wish that this one day didn't matter so much. Ask adults about their last year of high school, and you'll hear a lot of sentences that begin with \"I wish I had\": slept more, read more, worried less. Even Park Do-soon, the professor who designed the exam in the early 1990s, now says that it has failed. He had hoped for a test that would free schools from this kind of pressure. More than thirty years later, he believes that it would be better to abolish it.",
+   "Others disagree. If you want a fair system, they say, this is as close as you'll get. Everybody opens the same paper at the same moment, and the questions don't know who your parents are. If only it were that simple, the critics reply. Families with more money can pay for more private lessons, so the race starts long before the exam does.",
+   "Nobody has found the perfect answer yet. In the meantime, the planes will go on waiting. Next November, for half an hour, pilots will look at their watches, soldiers will turn off the engines of their tanks, and half a million young people will listen very carefully to a conversation about, perhaps, a lost umbrella. If only everyone listened to teenagers like that on the other days of the year."
+  ],
+  "glossary": [
+   {
+    "word": "touching",
+    "meaning": "making you feel warm and a little emotional",
+    "es": "conmovedor",
+    "ca": "commovedor"
+   },
+   {
+    "word": "rushing",
+    "meaning": "taking somebody somewhere very quickly",
+    "es": "llevando a toda prisa",
+    "ca": "portant a tota pressa"
+   },
+   {
+    "word": "designed",
+    "meaning": "planned and created",
+    "es": "diseñó",
+    "ca": "va dissenyar"
+   },
+   {
+    "word": "abolish",
+    "meaning": "officially end a law or system",
+    "es": "abolir, suprimir",
+    "ca": "abolir, suprimir"
+   },
+   {
+    "word": "critics",
+    "meaning": "people who say what is wrong with something",
+    "es": "críticos",
+    "ca": "crítics"
+   },
+   {
+    "word": "engines",
+    "meaning": "the machines that make vehicles move",
+    "es": "motores",
+    "ca": "motors"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the purpose of all the changes on exam day?",
+    "options": [
+     "to help students arrive on time and concentrate",
+     "to give workers a short holiday",
+     "to save energy across the country"
+    ],
+    "explain": "Roads are \"clear\", extra trains run, and no plane may \"take off or land\" during the listening test."
+   },
+   {
+    "type": "tfng",
+    "q": "Some parents follow the timetable of the exam while they pray.",
+    "answer": "true",
+    "explain": "\"They only take a break when their child has one.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The professor who designed the exam still thinks that it works well.",
+    "answer": "false",
+    "explain": "He \"now says that it has failed\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Students are allowed to take the exam only once.",
+    "answer": "ng",
+    "explain": "The text doesn't say how often they can take it."
+   },
+   {
+    "type": "mcq",
+    "q": "Why do some people think that the exam isn't completely fair?",
+    "options": [
+     "Rich families can buy more preparation.",
+     "The questions are different in each city.",
+     "The listening test is too difficult."
+    ],
+    "explain": "\"Families with more money can pay for more private lessons.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest in the last sentence?",
+    "options": [
+     "Adults should listen to young people more often.",
+     "Teenagers should listen to their teachers.",
+     "The listening test should last longer."
+    ],
+    "explain": "\"If only everyone listened to teenagers like that on the other days of the year.\""
+   }
+  ]
+ }
+}

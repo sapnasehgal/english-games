@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "A Secret Worth Keeping",
+ "task": "The builders of the Chrysler Building kept a huge secret. Tell the class about **a secret that was worth keeping**: a surprise party, a present, a plan, a funny family secret (nothing private or sad!). Say **what the secret was**, **how you kept it** and **what you think about secrets now**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Eli",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Dog in the Garage",
+  "parts": [
+   {
+    "label": "The secret",
+    "text": "Two years ago, my family kept the biggest secret of our lives, and it had four legs. My little sister had been asking for a dog since she could talk. For her tenth birthday, my parents finally said yes. The problem was that the dog arrived on a Tuesday, and the birthday was on Saturday.",
+    "note": "Explain the **situation** and why it had to be a secret."
+   },
+   {
+    "label": "How we kept it",
+    "text": "Four days doesn't sound like much. Trust me, it was by far the longest week of my life. We hid the puppy in our neighbor's garage. Every time he barked, my dad started coughing. By Thursday, my sister was so worried about Dad that she made him soup. On Friday night, the puppy escaped and ran past the kitchen window. I told her it was a very small horse.",
+    "note": "Tell the story with **two or three funny moments**, and build up to the best one."
+   },
+   {
+    "label": "What I think now",
+    "text": "On Saturday, she cried, my mom cried, and the dog ate the cake. She says it's easily the best present she's ever had. I still think a good secret is one that everybody will enjoy at the end. If someone will be hurt by it, it's not a secret anymore, it's a problem. Thank you.",
+    "note": "Finish with the **result** and your **opinion** about secrets."
+   }
+  ]
+ },
+ "useful": [
+  "Nobody was allowed to know that…",
+  "It was by far the…",
+  "We had to pretend that…",
+  "Every time…, I had to…",
+  "It was nowhere near as easy as…",
+  "In the end,…",
+  "A good secret is one that…",
+  "Looking back,…"
+ ],
+ "think": [
+  "Which secret can you talk about? (Nothing private or sad.)",
+  "Who knew about it, and who couldn't know?",
+  "What was the most difficult or the funniest moment?",
+  "How did it end? When is a secret a bad idea?"
+ ],
+ "cards": [
+  {
+   "label": "The secret",
+   "hint": "What? Who couldn't know?"
+  },
+  {
+   "label": "How we kept it",
+   "hint": "2 or 3 funny moments"
+  },
+  {
+   "label": "What I think now",
+   "hint": "The end + my opinion"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained why it had to be a secret.",
+  "My story builds up to the best moment.",
+  "I used at least one strong comparison (*by far, easily, nowhere near as*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Are you good at keeping secrets? How do you know?",
+  "Do you enjoy surprises, or would you rather know everything in advance?",
+  "Is it OK for a company to keep secrets from its customers?",
+  "Which record would you like to break?"
+ ]
+}

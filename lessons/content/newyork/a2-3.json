@@ -1,0 +1,145 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 3,
+ "title": "The Giant Balloons",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Jayden, who helps with a giant balloon in the parade",
+  "script": "Good morning from New York! It's Thanksgiving Day, it's seven o'clock, and it's really cold. My name is Jayden. Most days, I work in a shoe store. But today, I'm here to help with a giant balloon! It's a blue dog, and it's bigger than a bus. We need about ninety people to hold it. Everybody has a rope. We walk slowly, and we listen to our captain. Last night, I came here to watch the balloons. They looked asleep on the street! Then people filled them with helium, and slowly, they woke up. Oh, and I'm wearing three pairs of socks to keep my feet warm. OK, here we go. Hold on to your hats!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Jayden there today?",
+    "options": [
+     "to help with a balloon",
+     "to buy some shoes",
+     "to walk his dog"
+    ],
+    "explain": "\"I'm here to help with a giant balloon!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the balloon look like?",
+    "options": [
+     "a blue dog",
+     "a big shoe",
+     "a yellow bus"
+    ],
+    "explain": "\"It's a blue dog, and it's bigger than a bus.\""
+   },
+   {
+    "type": "tf",
+    "q": "About ninety people hold the balloon.",
+    "answer": "true",
+    "explain": "\"We need about ninety people to hold it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is he wearing three pairs of socks?",
+    "options": [
+     "to keep his feet warm",
+     "to look funny",
+     "to help the store"
+    ],
+    "explain": "\"I'm wearing three pairs of socks to keep my feet warm.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Balloons That Flew Away",
+  "paragraphs": [
+   "Every year, on Thanksgiving Day in November, millions of people watch a big parade in New York. The first parade was in 1924, and a department store called Macy's organized it. There were real animals in the parade, too. But there was a problem. The animals made a lot of noise, and they scared the children!",
+   "So in 1927, the animals stayed at home, and the first giant balloons arrived. People loved them! But what can you do with a giant balloon after a parade? In 1928, Macy's had a crazy idea: they let the balloons go! At first, the balloons burst. The next year, they flew for days. If you found a balloon, you could send it back to Macy's to get a present.",
+   "It was a fun idea, but it was dangerous. In 1932, a balloon and a plane hit each other in the sky. After that, the balloons stayed on the street. Today, about ninety people walk with each big balloon to keep it safe. They hold the ropes, they wave at the children, and they never, ever let go."
+  ],
+  "glossary": [
+   {
+    "word": "parade",
+    "meaning": "a lot of people who walk down the street with music and costumes to celebrate something",
+    "es": "desfile",
+    "ca": "desfilada"
+   },
+   {
+    "word": "scared",
+    "meaning": "made somebody feel afraid",
+    "es": "asustaban",
+    "ca": "espantaven"
+   },
+   {
+    "word": "burst",
+    "meaning": "broke suddenly because there was too much air inside",
+    "es": "explotaron",
+    "ca": "van esclatar"
+   },
+   {
+    "word": "ropes",
+    "meaning": "very strong, thick strings",
+    "es": "cuerdas",
+    "ca": "cordes"
+   },
+   {
+    "word": "wave",
+    "meaning": "move your hand to say hello or goodbye",
+    "es": "saludan con la mano",
+    "ca": "saluden amb la mà"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the problem with the animals?",
+    "options": [
+     "Children were afraid of them.",
+     "They were too expensive.",
+     "They ate the balloons."
+    ],
+    "explain": "\"The animals made a lot of noise, and they scared the children!\""
+   },
+   {
+    "type": "mcq",
+    "q": "When did the first giant balloons arrive?",
+    "options": [
+     "in 1927",
+     "in 1924",
+     "in 1932"
+    ],
+    "explain": "\"In 1927, the animals stayed at home, and the first giant balloons arrived.\""
+   },
+   {
+    "type": "tf",
+    "q": "Macy's let the balloons fly away.",
+    "answer": "true",
+    "explain": "\"They let the balloons go!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did people send the balloons back?",
+    "options": [
+     "to get a present",
+     "to see the parade",
+     "to help the pilots"
+    ],
+    "explain": "\"You could send it back to Macy's to get a present.\""
+   },
+   {
+    "type": "tf",
+    "q": "Today, the balloons still fly away after the parade.",
+    "answer": "false",
+    "explain": "In 1932, there was an accident. \"After that, the balloons stayed on the street.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the people with the ropes do today?",
+    "options": [
+     "They hold them the whole time.",
+     "They sell them to children.",
+     "They cut them at the end."
+    ],
+    "explain": "\"They hold the ropes, they wave at the children, and they never, ever let go.\""
+   }
+  ]
+ }
+}

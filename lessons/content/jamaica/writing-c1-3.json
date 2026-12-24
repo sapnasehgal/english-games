@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Profile",
+ "title": "Somebody Who Started Again",
+ "task": "A magazine is collecting **profiles** of **people who have started again**: in a new country, in a new job, at a new school or after a difficult time. **Interview somebody you know**, with their permission, and write their **profile**. Show us **who they are today**, **the moment when everything changed**, and **what they lost and found**. Quote **at least two things that they really said**. (You can change the name.)",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Judge in the School Kitchen",
+  "parts": [
+   {
+    "label": "Today",
+    "text": "At six in the morning, the only light in our school is the one in the kitchen. That's where you'll find Yusuf Karam, who cooks lunch for three hundred and forty pupils and sings while he does it. Most of us know three things about him: he never writes down a recipe, he never forgets a name, and he will not, under any circumstances, serve pasta with ketchup. It wasn't until I interviewed him last month that I learned the fourth. He used to be a judge.",
+    "note": "Show the person **in action** today. Keep one surprise for the end of the paragraph."
+   },
+   {
+    "label": "The change",
+    "text": "\"For nineteen years, I wore a black robe,\" he says, drying a spoon the size of an oar. \"Then there was a war, and I had one evening to pack.\" He arrived here with his wife, two daughters and a folder of documents that nobody could read. He was forty-eight. His law degree, he discovered, was worth about as much as a bus ticket.",
+    "note": "What happened? Use **the person's own words**."
+   },
+   {
+    "label": "Lost and found",
+    "text": "What did he lose? He thinks about it for a long time. \"In my own language, I was funny,\" he says finally. \"Here, I was only polite.\" It was only when he took a job washing up in this kitchen, and the old cook fell ill, that things began to change. He made his grandmother's lentil soup. The children came back for more, and one of them asked him to teach her the word for \"delicious\". He calls it his second first day.",
+    "note": "What did the person **lose**, and what did they **find**?"
+   },
+   {
+    "label": "Looking ahead",
+    "text": "Does he miss the court? Sometimes. But he still listens to both sides, he says, above all when there's a quarrel about the last piece of cake. Not until I was leaving did I notice the small frame above the fridge. In it, there's a page from an exercise book, in a child's handwriting. It says, \"Case closed. The soup was good.\"",
+    "note": "Finish with **a detail** that says more than an explanation."
+   }
+  ]
+ },
+ "useful": [
+  "That's where you'll find…, who…",
+  "It wasn't until… that I learned…",
+  "\"…,\" he/she says, …ing…",
+  "He/She was… (age).",
+  "It was only when… that things began to change.",
+  "What did he/she lose?",
+  "Not until I was leaving did I notice…",
+  "above all when…"
+ ],
+ "think": [
+  "Whom could you interview? How will you ask for permission?",
+  "Which questions will make the person talk (and not only answer yes or no)?",
+  "What did the person lose, and what did they find?",
+  "Which small object or detail could end your profile?"
+ ],
+ "plan": [
+  {
+   "label": "Today",
+   "hint": "The person in action + a surprise",
+   "starters": [
+    "At…, you'll find…",
+    "Most of us know…",
+    "It wasn't until…"
+   ]
+  },
+  {
+   "label": "The change",
+   "hint": "The moment, in their words",
+   "starters": [
+    "\"…,\" he/she says.",
+    "Then…"
+   ]
+  },
+  {
+   "label": "Lost and found",
+   "hint": "Both sides",
+   "starters": [
+    "What did…?",
+    "It was only when…"
+   ]
+  },
+  {
+   "label": "Looking ahead",
+   "hint": "A detail at the end",
+   "starters": [
+    "Does he/she miss…?",
+    "Not until… did I…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I asked for permission, and I quoted the person correctly.",
+  "The reader can see and hear the person.",
+  "I used **It wasn't until… that**, **only when** or **not until**.",
+  "I showed what was lost and what was found.",
+  "The last detail says more than an explanation."
+ ],
+ "improve": "Read your quotations aloud. Do they sound like a **real person** talking? If they all sound like you, go back to your notes."
+}

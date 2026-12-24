@@ -1,74 +1,74 @@
 [
- {
-  "type": "verb",
-  "front": "beseech",
-  "back": "besought",
-  "hint": "past simple"
- },
- {
-  "type": "verb",
-  "front": "tread",
-  "back": "trodden",
-  "hint": "past participle"
- },
- {
-  "type": "verb",
-  "front": "smite",
-  "back": "smitten",
-  "hint": "past participle"
- },
- {
-  "type": "verb",
-  "front": "slink",
-  "back": "slunk",
-  "hint": "past simple"
- },
- {
-  "type": "word",
-  "front": "petrichor",
-  "back": "the smell of rain on dry ground",
-  "hint": "definition"
- },
- {
-  "type": "word",
-  "front": "serendipity",
-  "back": "finding something good by chance",
-  "hint": "definition"
- },
- {
-  "type": "word",
-  "front": "defenestrate",
-  "back": "to throw out of a window",
-  "hint": "definition"
- },
- {
-  "type": "word",
-  "front": "kerfuffle",
-  "back": "a fuss about something unimportant",
-  "hint": "definition"
- },
- {
-  "type": "variant",
-  "front": "jumble sale",
-  "back": "rummage sale",
-  "hint": "British / American"
- },
- {
-  "type": "variant",
-  "front": "candyfloss",
-  "back": "cotton candy",
-  "hint": "British / American"
- },
- {
-  "type": "variant",
-  "front": "zebra crossing",
-  "back": "crosswalk",
-  "hint": "British / American"
- },
- {
-  "type": "variant",
-  "front": "skive off",
-  "back": "play hooky",
-  "hint": "British / American"
- }
+  {"type": "verb", "front": "beseech", "back": "besought", "hint": "past simple"},
+  {"type": "verb", "front": "tread", "back": "trodden", "hint": "past participle"},
+  {"type": "verb", "front": "smite", "back": "smitten", "hint": "past participle"},
+  {"type": "verb", "front": "slink", "back": "slunk", "hint": "past simple"},
+  {"type": "word", "front": "petrichor", "back": "the smell of rain on dry ground", "hint": "definition"},
+  {"type": "word", "front": "serendipity", "back": "finding something good by chance", "hint": "definition"},
+  {"type": "word", "front": "defenestrate", "back": "to throw out of a window", "hint": "definition"},
+  {"type": "word", "front": "kerfuffle", "back": "a fuss about something unimportant", "hint": "definition"},
+  {"type": "variant", "front": "jumble sale", "back": "rummage sale", "hint": "British / American"},
+  {"type": "variant", "front": "candyfloss", "back": "cotton candy", "hint": "British / American"},
+  {"type": "variant", "front": "zebra crossing", "back": "crosswalk", "hint": "British / American"},
+  {"type": "variant", "front": "skive off", "back": "play hooky", "hint": "British / American"},
+  {"type": "verb", "front": "awake", "back": "awoken", "hint": "past participle"},
+  {"type": "verb", "front": "befall", "back": "befallen", "hint": "past participle"},
+  {"type": "verb", "front": "beget", "back": "begotten", "hint": "past participle"},
+  {"type": "verb", "front": "bereave", "back": "bereft", "hint": "past participle"},
+  {"type": "verb", "front": "chide", "back": "chidden", "hint": "past participle"},
+  {"type": "verb", "front": "clothe", "back": "clad", "hint": "past participle"},
+  {"type": "verb", "front": "dwell", "back": "dwelt", "hint": "past participle"},
+  {"type": "verb", "front": "forbear", "back": "forborne", "hint": "past participle"},
+  {"type": "verb", "front": "forswear", "back": "forsworn", "hint": "past participle"},
+  {"type": "verb", "front": "hew", "back": "hewn", "hint": "past participle"},
+  {"type": "verb", "front": "rend", "back": "rent", "hint": "past participle"},
+  {"type": "verb", "front": "shoe", "back": "shod", "hint": "past participle"},
+  {"type": "verb", "front": "stink", "back": "stunk", "hint": "past participle"},
+  {"type": "verb", "front": "strike", "back": "stricken", "hint": "past participle"},
+  {"type": "verb", "front": "cleave", "back": "cloven", "hint": "past participle"},
+  {"type": "verb", "front": "bid", "back": "bade", "hint": "past simple"},
+  {"type": "verb", "front": "speed", "back": "sped", "hint": "past simple"},
+  {"type": "verb", "front": "spit", "back": "spat", "hint": "past simple"},
+  {"type": "verb", "front": "alight", "back": "alit", "hint": "past simple"},
+  {"type": "verb", "front": "abide", "back": "abode", "hint": "past simple"},
+  {"type": "word", "front": "jetsam", "back": "things thrown off a ship", "hint": "definition", "icon": "📦"},
+  {"type": "word", "front": "crepuscular", "back": "active at dawn and dusk", "hint": "definition", "icon": "🌆"},
+  {"type": "word", "front": "sesquipedalian", "back": "fond of very long words", "hint": "definition", "icon": "📚"},
+  {"type": "word", "front": "somnambulist", "back": "a sleepwalker", "hint": "definition", "icon": "🛌"},
+  {"type": "word", "front": "philtrum", "back": "the groove under your nose", "hint": "definition", "icon": "👃"},
+  {"type": "word", "front": "aglet", "back": "the tip of a shoelace", "hint": "definition", "icon": "👟"},
+  {"type": "word", "front": "octothorpe", "back": "the # sign", "hint": "definition", "icon": "#️⃣"},
+  {"type": "word", "front": "apricity", "back": "the warmth of the winter sun", "hint": "definition", "icon": "🌤️"},
+  {"type": "word", "front": "nibling", "back": "a niece or nephew", "hint": "definition", "icon": "🧒"},
+  {"type": "word", "front": "borborygmus", "back": "the rumbling of your stomach", "hint": "definition", "icon": "🍽️"},
+  {"type": "word", "front": "whodunnit", "back": "a detective story", "hint": "definition", "icon": "🔎"},
+  {"type": "word", "front": "also-ran", "back": "somebody who didn't win", "hint": "definition", "icon": "🏇"},
+  {"type": "word", "front": "has-been", "back": "somebody who used to be famous", "hint": "definition", "icon": "🌟"},
+  {"type": "word", "front": "nobody's fool", "back": "too clever to be tricked", "hint": "idiom", "icon": "🦉"},
+  {"type": "word", "front": "a nobody", "back": "an unimportant person", "hint": "phrase", "icon": "👤"},
+  {"type": "word", "front": "no-brainer", "back": "a very easy decision", "hint": "idiom", "icon": "🧠"},
+  {"type": "word", "front": "would that it were", "back": "if only it were true", "hint": "wishes", "icon": "🌠"},
+  {"type": "word", "front": "if anything", "back": "perhaps even the opposite", "hint": "ellipsis", "icon": "🔄"},
+  {"type": "word", "front": "nothing short of", "back": "equal to, no less than", "hint": "phrase", "icon": "📐"},
+  {"type": "word", "front": "come to think of it", "back": "now that I remember", "hint": "ellipsis", "icon": "💭"},
+  {"type": "variant", "front": "shattered", "back": "wiped out", "hint": "British / American", "icon": "😴"},
+  {"type": "variant", "front": "naff", "back": "tacky", "hint": "British / American", "icon": "🕺"},
+  {"type": "variant", "front": "posh", "back": "ritzy", "hint": "British / American", "icon": "🎩"},
+  {"type": "variant", "front": "wonky", "back": "cockeyed", "hint": "British / American", "icon": "📐"},
+  {"type": "variant", "front": "lollipop lady", "back": "crossing guard", "hint": "British / American", "icon": "🚸"},
+  {"type": "variant", "front": "dodgems", "back": "bumper cars", "hint": "British / American", "icon": "🎡"},
+  {"type": "variant", "front": "agony aunt", "back": "advice columnist", "hint": "British / American", "icon": "💌"},
+  {"type": "variant", "front": "skirting board", "back": "baseboard", "hint": "British / American", "icon": "🏠"},
+  {"type": "variant", "front": "hen party", "back": "bachelorette party", "hint": "British / American", "icon": "👰"},
+  {"type": "variant", "front": "at a loose end", "back": "at loose ends", "hint": "British / American", "icon": "🧵"},
+  {"type": "variant", "front": "the small hours", "back": "the wee hours", "hint": "British / American", "icon": "🌃"},
+  {"type": "variant", "front": "daylight robbery", "back": "highway robbery", "hint": "British / American", "icon": "💸"},
+  {"type": "variant", "front": "hit the roof", "back": "hit the ceiling", "hint": "British / American", "icon": "😡"},
+  {"type": "variant", "front": "throw a wobbly", "back": "throw a fit", "hint": "British / American", "icon": "😤"},
+  {"type": "variant", "front": "bits and bobs", "back": "odds and ends", "hint": "British / American", "icon": "🧷"},
+  {"type": "variant", "front": "the back of beyond", "back": "the boondocks", "hint": "British / American", "icon": "🏕️"},
+  {"type": "variant", "front": "all mouth and no trousers", "back": "all hat and no cattle", "hint": "British / American", "icon": "🤠"},
+  {"type": "variant", "front": "higgledy-piggledy", "back": "every which way", "hint": "British / American", "icon": "🌀"},
+  {"type": "variant", "front": "keen as mustard", "back": "gung-ho", "hint": "British / American", "icon": "🌭"},
+  {"type": "variant", "front": "cheap and cheerful", "back": "no-frills", "hint": "British / American", "icon": "🛍️"}
 ]

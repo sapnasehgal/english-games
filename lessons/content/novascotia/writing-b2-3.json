@@ -1,0 +1,99 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Letter",
+ "title": "Who Should Be on Our Money?",
+ "task": "Your country's bank is going to print a **new banknote**, and it has asked the public for ideas. Write a **letter** to the bank. Suggest **one person from the past** (famous, or known only in your town or family), explain **what they did**, say **why everyone should know their name**, and describe **what the note should look like**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "A Rope, a Harbour and a Great-Aunt",
+  "parts": [
+   {
+    "label": "Reason for writing",
+    "text": "Dear Sir or Madam,\nI read on your website that anyone can suggest a face for the new banknote. No one has ever asked me who should be on our money before, so I am delighted to answer.",
+    "note": "Say **why you are writing**. Keep it polite and lively."
+   },
+   {
+    "label": "The person",
+    "text": "I would like to suggest my great-aunt, Marina Vale, who taught our whole town to swim. In 1931, her uncle, a sailor, fell into the harbour and had to be rescued by a dog. Marina realized that hardly anyone in our town could swim, including the captains. She tied a rope between two boats and gave free lessons every Sunday for thirty years. Nobody paid her, and not everybody thanked her.",
+    "note": "Introduce the person with **facts and one good story**."
+   },
+   {
+    "label": "Why everyone should know",
+    "text": "There are plenty of kings and generals on our money, and everyone knows their names already. However, almost everybody has learned something important from someone who will never have a statue. If Marina were on a banknote, people would think of that person.",
+    "note": "Go from **one person** to a **bigger idea**."
+   },
+   {
+    "label": "The design",
+    "text": "As for the design, I imagine her standing in the sea with the rope in her hand. On the back, there could be a row of heads in the water, all of them terrified. I hope that you will consider my suggestion.\nYours truly,\nOliver Hart",
+    "note": "Describe the **banknote** and finish with a **polite ending**."
+   }
+  ]
+ },
+ "useful": [
+  "I read that anyone can…",
+  "I would like to suggest…",
+  "Hardly anyone knows that…",
+  "Not everyone…, but…",
+  "Almost everybody has…",
+  "As for the design,…",
+  "On the back, there could be…",
+  "I hope that you will consider…",
+  "Yours truly,"
+ ],
+ "think": [
+  "Which person from the past would you choose? Why this person?",
+  "What did they do? Which short story shows what they were like?",
+  "Who knows about them now? Why should everyone know?",
+  "What would people see on the front and on the back of the note?"
+ ],
+ "plan": [
+  {
+   "label": "Reason for writing",
+   "hint": "Why you are writing",
+   "starters": [
+    "Dear Sir or Madam,",
+    "I read that anyone can…"
+   ]
+  },
+  {
+   "label": "The person",
+   "hint": "Who they were and what they did",
+   "starters": [
+    "I would like to suggest…",
+    "In…, he / she…",
+    "Hardly anyone…"
+   ]
+  },
+  {
+   "label": "Why everyone should know",
+   "hint": "The bigger idea",
+   "starters": [
+    "Everyone knows…, but…",
+    "Not everyone…",
+    "If … were on a banknote,…"
+   ]
+  },
+  {
+   "label": "The design",
+   "hint": "The note + a polite ending",
+   "starters": [
+    "As for the design,…",
+    "On the back,…",
+    "Yours truly,"
+   ]
+  }
+ ],
+ "checklist": [
+  "My letter has a polite beginning and ending.",
+  "I explained what the person did, with a short story.",
+  "I said why everyone should know their name.",
+  "I used words like *everyone, hardly anyone, not everybody* with a singular verb.",
+  "I described what the banknote would look like."
+ ],
+ "improve": "Find a sentence with *people* and use **everyone, no one, anyone** or **hardly anyone** (for example: *Few people knew her.* → *Hardly anyone knew her.*)."
+}

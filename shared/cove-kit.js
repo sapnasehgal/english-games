@@ -255,6 +255,31 @@
     return copy;
   };
 
+  /* NEW QUESTIONS FIRST (Dec 24, Dr. Sapna): every game has about 60 questions per level = about six rounds.
+     Cove.freshOrder(key, items): the ones this device hasn't shown yet first (in a random order), then the
+     ones shown longest ago. Cove.markSeen(key, item): call it when a question is really on the screen.
+     Remembered on this device only ("cove-seen"). Online rooms use the room's own order: same for everybody. */
+  const SEEN_KEY = "cove-seen";
+  const readSeen = () => { try { return JSON.parse(localStorage.getItem(SEEN_KEY)) || {}; } catch (e) { return {}; } };
+  const sign = (x) => {
+    const s = typeof x === "string" ? x : x.question || x.prompt || x.says || x.word || x.s || x.title || x.front + "=" + x.back;
+    let h = 5381;
+    for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  };
+  Cove.freshOrder = function (key, items) {
+    const at = new Map((readSeen()[key] || []).map((k, i) => [k, i])), fresh = [], old = [];
+    Cove.shuffle(items).forEach((x) => (at.has(sign(x)) ? old : fresh).push(x));
+    old.sort((a, b) => at.get(sign(a)) - at.get(sign(b)));
+    const half = Math.ceil(old.length / 2);   // mixed again in two halves, so the rounds are never the same twice
+    return fresh.concat(Cove.shuffle(old.slice(0, half)), Cove.shuffle(old.slice(half)));
+  };
+  Cove.markSeen = function (key, items) {
+    const all = readSeen(), now = [].concat(items).map(sign);
+    all[key] = (all[key] || []).filter((k) => !now.includes(k)).concat(now).slice(-200);
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(all)); } catch (e) { /* no memory on this device: the game still works */ }
+  };
+
   // Logged-in students only play up to their profile level (Dr. Sapna's rule).
   // The profile level comes from the small copy cove-auth.js keeps on the device.
   const ALL_LEVELS = ["A2", "B1", "B2", "C1", "C2"];

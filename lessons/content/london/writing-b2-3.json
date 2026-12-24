@@ -1,0 +1,100 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "The Hardest Thing I Ever Learned",
+ "task": "An international magazine for young people is looking for **articles** with the title **\"The Hardest Thing I Ever Learned\"**. Write about something that was really difficult for **you**: a skill, a subject, a sport, a language, a recipe… Explain **why it was so hard**, **what changed**, and **what other people can learn** from your experience.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "How I Stopped Sinking",
+  "parts": [
+   {
+    "label": "Opening",
+    "text": "Everybody else in my class had learned to swim before they could tie their shoes. I learned at thirteen, in a pool full of four-year-olds, wearing a hat with a shark on it. If you think that sounds embarrassing, you should see the photos.",
+    "note": "Start in the **middle of the story**, with a detail that readers can see."
+   },
+   {
+    "label": "The struggle",
+    "text": "I wasn't used to being the worst at something, and I hated it. For a month, I couldn't even put my face in the water. The other beginners shouted friendly advice at me: \"Blow bubbles!\" My teacher, who had the patience of a rock, said the same thing every week: you don't fight the water, you get used to it.",
+    "note": "Say honestly **what was difficult** and how you felt."
+   },
+   {
+    "label": "What changed",
+    "text": "Then, one ordinary Tuesday, it happened. I was so busy worrying about my maths homework that I forgot to be afraid, and I floated. It lasted about four seconds. I have rarely been so proud of doing absolutely nothing.",
+    "note": "Describe the **turning point**. One moment is stronger than a long list."
+   },
+   {
+    "label": "What I learned",
+    "text": "So what did I learn, apart from how to blow bubbles? Being a beginner is a skill, and most of us lose it, because we only do things that we're already good at. Is there something you've always thought you were too old to start? Good. Go and be terrible at it.",
+    "note": "Speak **directly to the reader** at the end."
+   }
+  ]
+ },
+ "useful": [
+  "I wasn't used to…",
+  "It took me … to get used to…",
+  "I couldn't even…",
+  "What nobody tells you is that…",
+  "Then, one day,…",
+  "I was so … that…",
+  "apart from…",
+  "Looking back,…",
+  "Is there something you've always wanted to…?"
+ ],
+ "think": [
+  "What was the hardest thing you ever learned? How old were you?",
+  "Why was it so hard? What were you not used to?",
+  "What or who helped you? Was there one moment when things changed?",
+  "What would you tell somebody who is a beginner now?"
+ ],
+ "plan": [
+  {
+   "label": "Opening",
+   "hint": "Begin in the middle of the story",
+   "starters": [
+    "Everybody else could already…",
+    "Picture this:…",
+    "I was … years old when…"
+   ]
+  },
+  {
+   "label": "The struggle",
+   "hint": "What was hard, and how it felt",
+   "starters": [
+    "I wasn't used to…",
+    "For weeks, I couldn't even…",
+    "I was sure that…"
+   ]
+  },
+  {
+   "label": "What changed",
+   "hint": "The moment or person that helped",
+   "starters": [
+    "Then, one ordinary…",
+    "What finally helped was…",
+    "Little by little, I got used to…"
+   ]
+  },
+  {
+   "label": "What I learned",
+   "hint": "A message for the reader",
+   "starters": [
+    "So what did I learn?",
+    "If you're a beginner,…",
+    "Is there something you…?"
+   ]
+  }
+ ],
+ "checklist": [
+  "My opening makes the reader want to continue.",
+  "I explained clearly why it was hard for me.",
+  "I used **be used to** or **get used to** correctly at least once.",
+  "I described one moment when something changed.",
+  "My last lines speak to the reader."
+ ],
+ "improve": "Find one sentence that *tells* (for example: *I was nervous*) and change it so that it *shows* (*My hands were so wet that I dropped my goggles twice*)."
+}

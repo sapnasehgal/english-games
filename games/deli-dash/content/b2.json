@@ -1,175 +1,62 @@
 [
- {
-  "type": "order",
-  "says": "I'll take a pastrami sandwich. Hold the pickle!",
-  "want": {
-   "sandwich": 1
-  },
-  "tip": "'Hold the pickle' = without the pickle (American diner English).",
-  "show": [
-   "pickle"
-  ],
-  "who": "🧑‍💼"
- },
- {
-  "type": "order",
-  "says": "Could you throw in a cookie with the coffee? Actually, make it two cookies.",
-  "want": {
-   "coffee": 1,
-   "cookie": 2
-  },
-  "tip": "Throw in = add. Then he changed it to two cookies.",
-  "who": "👵"
- },
- {
-  "type": "order",
-  "says": "A dozen bagels for the office… no wait, the meeting's been cut down to six people, so half that.",
-  "want": {
-   "bagel": 6
-  },
-  "tip": "Half of a dozen (12) = 6.",
-  "who": "🧒"
- },
- {
-  "type": "order",
-  "says": "Everything on the counter! Just kidding. One pretzel and an orange juice.",
-  "want": {
-   "pretzel": 1,
-   "juice": 1
-  },
-  "tip": "Just kidding = only joking.",
-  "who": "👮‍♀️"
- },
- {
-  "type": "order",
-  "says": "I'm off sugar, so no cookies for me. Just a tea and an apple.",
-  "want": {
-   "tea": 1,
-   "apple": 1
-  },
-  "tip": "Off sugar = not eating sugar at the moment.",
-  "show": [
-   "cookie",
-   "cheesecake"
-  ],
-  "who": "🧑‍🎨"
- },
- {
-  "type": "order",
-  "says": "I can't decide between the pizza and the hot dog… oh, go on then, I'll have both.",
-  "want": {
-   "pizza": 1,
-   "hotdog": 1
-  },
-  "tip": "'Go on then' = OK, I'll do it. Both = the two of them.",
-  "who": "👨‍🍳"
- },
- {
-  "type": "order",
-  "says": "Three waters, please. Oh, and could you swap one of them for a soda?",
-  "want": {
-   "water": 2,
-   "soda": 1
-  },
-  "tip": "Swap one water for a soda: 2 waters + 1 soda.",
-  "who": "🕺"
- },
- {
-  "type": "order",
-  "says": "There are four of us. Could we each get a muffin, and one coffee to share?",
-  "want": {
-   "muffin": 4,
-   "coffee": 1
-  },
-  "tip": "Each = every one of the four, so four muffins.",
-  "who": "👩‍🎤"
- },
- {
-  "type": "reply",
-  "says": "This sandwich isn't what I ordered.",
-  "options": [
-   "I'm really sorry about that. Let me sort it out for you right away.",
-   "I'm sorry. Let me sort out it.",
-   "It's not possible you didn't order it."
-  ],
-  "tip": "Sort it out: with 'it', the pronoun goes in the middle of a phrasal verb.",
-  "who": "🧑‍🚒"
- },
- {
-  "type": "reply",
-  "says": "Do you happen to know where the nearest subway station is?",
-  "options": [
-   "I think it's two blocks down, on the corner.",
-   "Yes, I happen to know where is it.",
-   "Where is the nearest subway station?"
-  ],
-  "tip": "Indirect question: …where it is (not 'where is it').",
-  "who": "👩‍💻"
- },
- {
-  "type": "reply",
-  "says": "I'd rather not wait. Can I just get a coffee?",
-  "options": [
-   "Of course. That'll only take a minute.",
-   "Of course. You'd rather to wait.",
-   "Of course. I'd rather you wait."
-  ],
-  "tip": "I'd rather + base verb (no 'to').",
-  "who": "🧔"
- },
- {
-  "type": "reply",
-  "says": "You must be exhausted, working here all day!",
-  "options": [
-   "A bit! But I'm used to it by now.",
-   "A bit! But I used to it.",
-   "A bit! But I'm used to work."
-  ],
-  "tip": "Be used to + noun/-ing = it's normal for me.",
-  "who": "👩‍🦰"
- },
- {
-  "type": "reply",
-  "says": "Have you been working here long?",
-  "options": [
-   "About six months. I'm saving up for acting classes.",
-   "Since six months.",
-   "I work here for six months."
-  ],
-  "tip": "For + a period (for six months), never 'since six months'.",
-  "who": "🧑‍🎓"
- },
- {
-  "type": "reply",
-  "says": "Are you sure the eggs are fresh?",
-  "options": [
-   "They were delivered this morning, so they should be fine.",
-   "They delivered this morning.",
-   "They must be delivered this morning."
-  ],
-  "tip": "Passive: they were delivered.",
-  "who": "👨‍🦳"
- },
- {
-  "type": "reply",
-  "says": "Can you keep an eye on my bag for a sec?",
-  "options": [
-   "Sure, I'll keep an eye on it.",
-   "Sure, I'll keep my eye.",
-   "Sure, I'll see it."
-  ],
-  "tip": "Keep an eye on = watch.",
-  "who": "👩‍⚕️"
- },
- {
-  "type": "reply",
-  "says": "This place is always packed!",
-  "options": [
-   "I know! It's been busy since we opened.",
-   "I know! It's busy since we opened.",
-   "I know! It's been packing all day."
-  ],
-  "tip": "Since + a starting point → present perfect: it's been busy.",
-  "who": "🧑‍🔧"
- }
+  {"type": "order", "says": "I'll take a pastrami sandwich. Hold the pickle!", "want": {"sandwich": 1}, "tip": "'Hold the pickle' = without the pickle (American diner English).", "show": ["pickle"], "who": "🧑‍💼"},
+  {"type": "order", "says": "Could you throw in a cookie with the coffee? Actually, make it two cookies.", "want": {"coffee": 1, "cookie": 2}, "tip": "Throw in = add. Then he changed it to two cookies.", "who": "👵"},
+  {"type": "order", "says": "A dozen bagels for the office… no wait, the meeting's been cut down to six people, so half that.", "want": {"bagel": 6}, "tip": "Half of a dozen (12) = 6.", "who": "🧒"},
+  {"type": "order", "says": "Everything on the counter! Just kidding. One pretzel and an orange juice.", "want": {"pretzel": 1, "juice": 1}, "tip": "Just kidding = only joking.", "who": "👮‍♀️"},
+  {"type": "order", "says": "I'm off sugar, so no cookies for me. Just a tea and an apple.", "want": {"tea": 1, "apple": 1}, "tip": "Off sugar = not eating sugar at the moment.", "show": ["cheesecake", "cookie"], "who": "🧑‍🎨"},
+  {"type": "order", "says": "I can't decide between the pizza and the hot dog… oh, go on then, I'll have both.", "want": {"pizza": 1, "hotdog": 1}, "tip": "'Go on then' = OK, I'll do it. Both = the two of them.", "who": "👨‍🍳"},
+  {"type": "order", "says": "Three waters, please. Oh, and could you swap one of them for a soda?", "want": {"water": 2, "soda": 1}, "tip": "Swap one water for a soda: 2 waters + 1 soda.", "who": "🕺"},
+  {"type": "order", "says": "There are four of us. Could we each get a muffin, and one coffee to share?", "want": {"muffin": 4, "coffee": 1}, "tip": "Each = every one of the four, so four muffins.", "who": "👩‍🎤"},
+  {"type": "reply", "says": "This sandwich isn't what I ordered.", "options": ["I'm really sorry about that. Let me sort it out for you right away.", "I'm sorry. Let me sort out it.", "It's not possible you didn't order it."], "tip": "Sort it out: with 'it', the pronoun goes in the middle of a phrasal verb.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "Do you happen to know where the nearest subway station is?", "options": ["I think it's two blocks down, on the corner.", "Yes, I happen to know where is it.", "Where is the nearest subway station?"], "tip": "Indirect question: …where it is (not 'where is it').", "who": "👩‍💻"},
+  {"type": "reply", "says": "I'd rather not wait. Can I just get a coffee?", "options": ["Of course. That'll only take a minute.", "Of course. You'd rather to wait.", "Of course. I'd rather you wait."], "tip": "I'd rather + base verb (no 'to').", "who": "🧔"},
+  {"type": "reply", "says": "You must be exhausted, working here all day!", "options": ["A bit! But I'm used to it by now.", "A bit! But I used to it.", "A bit! But I'm used to work."], "tip": "Be used to + noun/-ing = it's normal for me.", "who": "👩‍🦰"},
+  {"type": "reply", "says": "Have you been working here long?", "options": ["About six months. I'm saving up for acting classes.", "Since six months.", "I work here for six months."], "tip": "For + a period (for six months), never 'since six months'.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "Are you sure the eggs are fresh?", "options": ["They were delivered this morning, so they should be fine.", "They delivered this morning.", "They must be delivered this morning."], "tip": "Passive: they were delivered.", "who": "👨‍🦳"},
+  {"type": "reply", "says": "Can you keep an eye on my bag for a sec?", "options": ["Sure, I'll keep an eye on it.", "Sure, I'll keep my eye.", "Sure, I'll see it."], "tip": "Keep an eye on = watch.", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "This place is always packed!", "options": ["I know! It's been busy since we opened.", "I know! It's busy since we opened.", "I know! It's been packing all day."], "tip": "Since + a starting point → present perfect: it's been busy.", "who": "🧑‍🔧"},
+  {"type": "order", "says": "There are four of us. Cheesecake for everybody except my dad, who'd rather have an apple.", "want": {"cheesecake": 3, "apple": 1}, "tip": "Four people, but Dad doesn't want cheesecake: 3 + an apple.", "who": "🧑‍💼"},
+  {"type": "order", "says": "I'd have ordered the soup if it weren't so hot today. A salad will do nicely.", "want": {"salad": 1}, "tip": "I'd have ordered = but I didn't. So no soup!", "who": "👵", "show": ["soup"]},
+  {"type": "order", "says": "My husband can't stand pickles, and neither can I. Two sandwiches, please.", "want": {"sandwich": 2}, "tip": "Neither can I = I can't stand them, either.", "who": "🧒", "show": ["pickle"]},
+  {"type": "order", "says": "Two coffees, please… hang on, she says that she's already had one. Just mine, then.", "want": {"coffee": 1}, "tip": "Hang on = wait a moment.", "who": "👮‍♀️"},
+  {"type": "order", "says": "I was told that your hot dogs are great. I'll try one, and my son will have whatever I'm having.", "want": {"hotdog": 2}, "tip": "Whatever I'm having = the same as me.", "who": "🧑‍🎨"},
+  {"type": "order", "says": "Could you put three bananas aside for my mother? Oh, and I'll take one for myself.", "want": {"banana": 4}, "tip": "Put aside = keep for somebody. Three + one = four.", "who": "👨‍🍳"},
+  {"type": "order", "says": "There were eight of us, but two have dropped out. A bagel each, please.", "want": {"bagel": 6}, "tip": "Drop out = decide not to come. 8 - 2 = 6.", "who": "🕺"},
+  {"type": "order", "says": "I usually have three cookies, but I'm trying to cut down. Just the one today.", "want": {"cookie": 1}, "tip": "Cut down = have less of something.", "who": "👩‍🎤"},
+  {"type": "order", "says": "Ten coffees for the crew, please. Actually, two of them only drink tea, so could you change those?", "want": {"coffee": 8, "tea": 2}, "tip": "10 - 2 = 8 coffees, plus 2 teas.", "who": "🧑‍🚒"},
+  {"type": "order", "says": "I don't feel like anything hot. A juice and… oh, why not, a slice of cheesecake.", "want": {"juice": 1, "cheesecake": 1}, "tip": "I don't feel like = I don't want.", "who": "👩‍💻"},
+  {"type": "order", "says": "If only you sold fish tacos! Never mind, I'll go for the pizza.", "want": {"pizza": 1}, "tip": "If only + past = I'd love it, but it isn't true.", "who": "🧔"},
+  {"type": "order", "says": "Twice as many pretzels as yesterday, please. Yesterday, I only had two.", "want": {"pretzel": 4}, "tip": "Twice as many = 2 × 2.", "who": "👩‍🦰"},
+  {"type": "order", "says": "I could eat a horse! Three hot dogs and a bowl of soup, please.", "want": {"hotdog": 3, "soup": 1}, "tip": "I could eat a horse = I'm very, very hungry.", "who": "🧑‍🎓"},
+  {"type": "order", "says": "Neither the soup nor the salad, thanks. I'm in the mood for a bagel and a pickle.", "want": {"bagel": 1, "pickle": 1}, "tip": "Neither… nor = not the first and not the second.", "who": "👨‍🦳", "show": ["salad", "soup"]},
+  {"type": "order", "says": "I'm picking up two salads. What do you mean, it says three? Fine, I'll take all of them.", "want": {"salad": 3}, "tip": "All of them = the three salads on the list.", "who": "👩‍⚕️"},
+  {"type": "order", "says": "We're a party of three: a slice of pizza each, and a soda for whoever's driving.", "want": {"pizza": 3, "soda": 1}, "tip": "Whoever's driving = the driver (just one person).", "who": "🧑‍🔧"},
+  {"type": "order", "says": "Two coffees, please. The one with extra cream is for my boss, to butter her up.", "want": {"coffee": 2}, "tip": "Butter somebody up = be very nice because you want something.", "who": "👴"},
+  {"type": "order", "says": "You can never have too many cookies, can you? Half a dozen. And a tea, so that I look healthy.", "want": {"cookie": 6, "tea": 1}, "tip": "Half a dozen = 6.", "who": "👩‍🏫"},
+  {"type": "order", "says": "My flight's been delayed, so there's no rush. A tea for now, and a sandwich for the plane.", "want": {"tea": 1, "sandwich": 1}, "tip": "For now = at this moment. The sandwich is for later, but it's still part of the order!", "who": "🧑‍🚀"},
+  {"type": "order", "says": "I'm afraid I've spilled my juice. Could I get another one? And a water, just in case.", "want": {"juice": 1, "water": 1}, "tip": "Just in case = because something might happen again.", "who": "👩‍🌾"},
+  {"type": "order", "says": "All three of my roommates want soup, but I'd rather have an apple.", "want": {"soup": 3, "apple": 1}, "tip": "I'd rather have = I'd prefer.", "who": "🧑‍✈️"},
+  {"type": "order", "says": "I was supposed to bring muffins for the whole class, all twelve of them, but half are off sick.", "want": {"muffin": 6}, "tip": "Off sick = at home because they're ill. Half of 12 = 6.", "who": "👨‍🎨"},
+  {"type": "reply", "says": "I love Broadway musicals!", "options": ["So do I! Which one's your favorite?", "So am I! Which one's your favorite?", "So I do! Which one's your favorite?"], "tip": "I love… → So DO I. (I'm… → So AM I.)", "who": "👩‍🦰"},
+  {"type": "reply", "says": "I've never been to Coney Island.", "options": ["Neither have I! We should go one day.", "Neither I have! We should go one day.", "So haven't I! We should go one day."], "tip": "Negative sentence: neither + auxiliary + I.", "who": "🧑‍🎓"},
+  {"type": "reply", "says": "Do you think it'll rain?", "options": ["I hope not! I left my umbrella at home.", "I don't hope so! I left my umbrella at home.", "I hope no! I left my umbrella at home."], "tip": "I hope so. / I hope not. (Never 'I don't hope so'.)", "who": "👨‍🦳"},
+  {"type": "reply", "says": "Would you like to come to our show on Saturday?", "options": ["I'd love to, but I'm working.", "I'd love, but I'm working.", "I'd love that I come, but I'm working."], "tip": "I'd love to (come): leave out the verb, but keep 'to'.", "who": "👩‍⚕️"},
+  {"type": "reply", "says": "If only I'd brought my umbrella!", "options": ["You can borrow one of ours.", "I'm glad you brought it.", "You can lend one of ours."], "tip": "If only I'd brought it = but I didn't bring it. Borrow = take, lend = give.", "who": "🧑‍🔧"},
+  {"type": "reply", "says": "I wish this line would move faster.", "options": ["I know, I'm sorry. It won't be long now.", "I'm glad that it's moving so fast.", "I wish it will move faster, too."], "tip": "I wish + would = I want this to change.", "who": "👴"},
+  {"type": "reply", "says": "Did anyone leave a message for me?", "options": ["No one did, I'm afraid.", "No one didn't, I'm afraid.", "Anyone did, I'm afraid."], "tip": "No one is already negative: no one did.", "who": "👩‍🏫"},
+  {"type": "reply", "says": "Everyone here seems to know each other.", "options": ["Most of them are regulars.", "The most of them are regulars.", "Most of they are regulars."], "tip": "Most of them (no 'the'). A regular = a customer who comes often.", "who": "🧑‍🚀"},
+  {"type": "reply", "says": "Is there any chance of a table by the window?", "options": ["Yes, if you don't mind waiting for a minute.", "Yes, if you don't mind to wait for a minute.", "Yes, if you don't mind that you wait."], "tip": "Mind + -ing: you don't mind waiting.", "who": "👩‍🌾"},
+  {"type": "reply", "says": "I ordered a decaf, didn't I?", "options": ["You did! Sorry, I'll make you a new one.", "You didn't! You ordered a decaf.", "Yes, you didn't. I'll make you a new one."], "tip": "Agree with the fact: You did (order a decaf).", "who": "🧑‍✈️"},
+  {"type": "reply", "says": "How come you're called Stella?", "options": ["It means 'star', and I'm a starfish!", "I came here by subway.", "Because everybody calls to me Stella."], "tip": "How come…? = Why…? (informal)", "who": "👨‍🎨"},
+  {"type": "reply", "says": "Are you still serving breakfast?", "options": ["We've just stopped serving it, but I'll ask the chef.", "We've just stopped to serve it, but I'll ask the chef.", "We've still stopped it, but I'll ask the chef."], "tip": "Stop + -ing = finish doing something.", "who": "🧑‍💼"},
+  {"type": "reply", "says": "I'm supposed to be on a diet.", "options": ["One little muffin won't hurt!", "I suppose so, thank you!", "You're supposed being on a diet!"], "tip": "Be supposed to = you should do it (but perhaps you don't!).", "who": "👵"},
+  {"type": "reply", "says": "Could you turn the music down a little?", "options": ["Of course. Is that any better?", "Of course, I'll turn down it.", "Of course. I turned it up."], "tip": "Turn it down: the pronoun goes in the middle.", "who": "🧒"},
+  {"type": "reply", "says": "I had my coat stolen in here last week!", "options": ["That's terrible! Did you tell the police?", "That's terrible! Why did you steal it?", "That's terrible! Who did you pay to steal it?"], "tip": "I had my coat stolen = somebody stole it from me.", "who": "👮‍♀️"},
+  {"type": "reply", "says": "You don't have any oat milk, do you?", "options": ["We do, actually. Just a second.", "Yes, we don't. Just a second.", "No, we do. Just a second."], "tip": "Answer the fact: Yes, we do. / No, we don't.", "who": "🧑‍🎨"},
+  {"type": "reply", "says": "Nobody told me that you close early on Mondays!", "options": ["Sorry! There's a sign, but it's easy to miss.", "Sorry! Nobody didn't tell you about it?", "Sorry! Nobody have told you about it?"], "tip": "Nobody + singular, positive verb. Easy to miss = easy not to see.", "who": "👨‍🍳"},
+  {"type": "reply", "says": "My friend says that your pizza is overrated.", "options": ["Tell him to try it again. The first slice is on me!", "Say him to try it again. The first slice is on me!", "Tell him that he try it again. The first slice is on me!"], "tip": "Tell somebody to do something. 'It's on me' = I'll pay.", "who": "🕺"},
+  {"type": "reply", "says": "What if I can't finish it all?", "options": ["I'll put the rest in a box for you.", "I'll put the rest of you in a box.", "If you won't finish, I put it in a box."], "tip": "The rest = what's left.", "who": "👩‍🎤"},
+  {"type": "reply", "says": "I'd have come earlier if the subway hadn't broken down.", "options": ["Don't worry, we're open until midnight.", "Don't worry, we're open since midnight.", "Why did you come so early?"], "tip": "I'd have come earlier = but I came late.", "who": "🧑‍🚒"},
+  {"type": "reply", "says": "Is this the sandwich that everybody's talking about?", "options": ["It is! Would you like to try it?", "It is! Everybody are talking about it.", "It does! Would you like trying it?"], "tip": "Everybody + is (singular verb).", "who": "👩‍💻"},
+  {"type": "reply", "says": "How do you remember everyone's order?", "options": ["Practice! I've been doing this for years.", "Practice! I'm doing this for years.", "Practice! I do this since years."], "tip": "For years, and still now → present perfect continuous.", "who": "🧔"}
 ]

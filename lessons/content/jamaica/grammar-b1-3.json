@@ -1,0 +1,133 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 3,
+ "title": "Look, Look Like, Look As If",
+ "topic": "look + adjective, look like + noun, look as if + sentence",
+ "explain": [
+  "**look + adjective:** *You **look tired**. The mask **looks scary**.* (never *looks scarily* or *looks like scary*)",
+  "**look like + noun:** *It **looks like a horse**. You **look like your dad**.*",
+  "**look as if + sentence:** *You **look as if you need** some juice. It **looks as if it's going to** rain.* (In conversation, many people say *it looks **like** it's going to rain*.)",
+  "It's the same with **sound, smell, taste** and **feel**: *That **sounds great**. This cupboard **smells like old shoes**.*",
+  "**Two different questions:** *What does he **look like**?* = *He's tall, with a beard.* But: *What **is** he **like**?* = *He's very kind.*"
+ ],
+ "examples": [
+  {
+   "en": "You **look tired**.",
+   "note": "look + adjective"
+  },
+  {
+   "en": "That cloud **looks like** a cow.",
+   "note": "look like + noun"
+  },
+  {
+   "en": "They **look as if** they aren't afraid of anything.",
+   "note": "look as if + a whole sentence"
+  },
+  {
+   "en": "What does your teacher **look like**?",
+   "note": "a question about somebody's appearance"
+  }
+ ],
+ "es": "*Parece cansado* = *He looks **tired***; *parece un caballo* = *It looks **like a horse***; *parece que va a llover* = *It looks **as if** it's going to rain*. Y *¿Cómo es?* tiene dos traducciones: *What does she **look like**?* (aspecto) y *What **is** she **like**?* (carácter).",
+ "ca": "*Sembla cansat* = *He looks **tired***; *sembla un cavall* = *It looks **like a horse***; *sembla que plourà* = *It looks **as if** it's going to rain*. I *Com és?* té dues traduccions: *What does she **look like**?* (aspecte) i *What **is** she **like**?* (caràcter).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "You look ___. Are you OK?",
+   "options": [
+    "sad",
+    "sadly",
+    "like sad"
+   ],
+   "explain": "**look** + adjective."
+  },
+  {
+   "type": "mcq",
+   "q": "My new haircut looks ___ a bird's nest!",
+   "options": [
+    "like",
+    "as if",
+    "as"
+   ],
+   "explain": "**look like** + noun."
+  },
+  {
+   "type": "mcq",
+   "q": "You look ___ you haven't slept for a week.",
+   "options": [
+    "as if",
+    "like a",
+    "as"
+   ],
+   "explain": "**look as if** + sentence."
+  },
+  {
+   "type": "gap",
+   "q": "What does your cousin look ___? Is she tall?",
+   "answer": "like",
+   "explain": "Appearance: *What does she **look like**?*"
+  },
+  {
+   "type": "gap",
+   "q": "Look at that sky! It looks as ___ it's going to snow.",
+   "answer": "if",
+   "accept": [
+    "though"
+   ],
+   "explain": "**look as if** + sentence."
+  },
+  {
+   "type": "gap",
+   "q": "This soup ___ delicious! What's in it? (smell)",
+   "answer": "smells",
+   "explain": "**smell** + adjective, like *look*."
+  },
+  {
+   "type": "fix",
+   "q": "She looks like angry today.",
+   "answer": "She looks angry today.",
+   "explain": "An adjective needs no *like*."
+  },
+  {
+   "type": "fix",
+   "q": "This old cheese smells terribly.",
+   "answer": "This old cheese smells terrible.",
+   "explain": "**smell** + adjective, not an adverb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "look",
+    "as",
+    "if",
+    "you've",
+    "seen",
+    "a",
+    "ghost"
+   ],
+   "answer": "You look as if you've seen a ghost",
+   "accept": [
+    "You look as if you've seen a ghost."
+   ],
+   "explain": "**look as if** + sentence."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "does",
+    "your",
+    "costume",
+    "look",
+    "like"
+   ],
+   "answer": "What does your costume look like",
+   "accept": [
+    "What does your costume look like?"
+   ],
+   "explain": "A question about appearance."
+  }
+ ]
+}

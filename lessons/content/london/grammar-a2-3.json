@@ -1,0 +1,136 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Can Ravens Talk?",
+ "topic": "can, can't and could",
+ "explain": [
+  "Use **can** to say that something is possible, or that somebody knows how to do it: *Ravens **can** copy sounds.*",
+  "The negative is **can't** (= *cannot*): *They **can't** fly very far. You **can't** touch the birds.*",
+  "For the past, use **could** and **couldn't**: *George **couldn't** stop eating aerials!*",
+  "After **can**, **can't**, **could** and **couldn't**, use the base verb. Don't add *to* or *-s*: *She can **swim**.*",
+  "In questions, **can** or **could** goes first. Don't use *do* or *did*: ***Can** you see the ravens? **Could** you read when you were four?*"
+ ],
+ "examples": [
+  {
+   "en": "My sister **can** play the guitar.",
+   "note": "he / she / it: always can, never cans"
+  },
+  {
+   "en": "You **can't** give the birds your food.",
+   "note": "can't = it isn't allowed"
+  },
+  {
+   "en": "When I was three, I **couldn't** tie my shoes.",
+   "note": "couldn't = the past of can't"
+  },
+  {
+   "en": "**Could** your grandma swim when she was a child? Yes, she **could**.",
+   "note": "a question about the past, and a short answer"
+  }
+ ],
+ "es": "Con **can** y **could** no se usa *to* ni *do*: *Can you swim?* (no *Do you can swim?*). *Saber hacer algo* también es **can**: *I can swim* = *Sé nadar*.",
+ "ca": "Amb **can** i **could** no es fa servir *to* ni *do*: *Can you swim?* (no *Do you can swim?*). *Saber fer alguna cosa* també és **can**: *I can swim* = *Sé nedar*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "A raven ___ copy sounds.",
+   "options": [
+    "can",
+    "cans",
+    "can to"
+   ],
+   "explain": "After *he / she / it*, it's still **can**, never *cans*."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ swim when I was three, but now I'm very good!",
+   "options": [
+    "couldn't",
+    "can't",
+    "don't can"
+   ],
+   "explain": "For the past, use **could** or **couldn't**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you see the big black bird on the roof?",
+   "options": [
+    "Can",
+    "Do",
+    "Are"
+   ],
+   "explain": "In questions, **can** goes first: **Can** + subject + base verb."
+  },
+  {
+   "type": "gap",
+   "q": "My little brother is only two. He ___ read yet!",
+   "answer": "can't",
+   "accept": [
+    "cannot",
+    "can not"
+   ],
+   "explain": "He doesn't know how to read yet: he **can't** read."
+  },
+  {
+   "type": "gap",
+   "q": "My grandpa ___ dance very well when he was young. Everybody loved it!",
+   "answer": "could",
+   "explain": "The past of *can* is **could**."
+  },
+  {
+   "type": "gap",
+   "q": "Could you ride a bike when you were four? No, I ___.",
+   "answer": "couldn't",
+   "accept": [
+    "could not"
+   ],
+   "explain": "Short answer in the past: No, I **couldn't**."
+  },
+  {
+   "type": "fix",
+   "q": "She can to speak three languages.",
+   "answer": "She can speak three languages.",
+   "explain": "After **can**, use the base verb without *to*."
+  },
+  {
+   "type": "fix",
+   "q": "Do you can help me?",
+   "answer": "Can you help me?",
+   "explain": "In questions, **can** goes first, without *do*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Could",
+    "you",
+    "swim",
+    "when",
+    "you",
+    "were",
+    "six"
+   ],
+   "answer": "Could you swim when you were six",
+   "accept": [
+    "Could you swim when you were six?"
+   ],
+   "explain": "**Could** + subject + base verb + the rest."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "ravens",
+    "can't",
+    "fly",
+    "very",
+    "far"
+   ],
+   "answer": "The ravens can't fly very far",
+   "accept": [
+    "The ravens can't fly very far."
+   ],
+   "explain": "Subject + **can't** + base verb."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Article",
+ "title": "The Truth about a Famous Myth",
+ "task": "An English-language magazine for young people runs a series called **Too Good to Be True**. Choose **a story that people around you still repeat, although it's probably false**: a legend about your town, a family tale, a \"fact\" about animals, food or history. Tell **the story**, find out **what's really behind it**, and explain **why people prefer the myth**. Write your **article**. (Check at least one fact, and say how you checked it.)",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "There Is No Tunnel",
+  "parts": [
+   {
+    "label": "The myth",
+    "text": "Ask anyone in my town, and they'll tell you about the tunnel. It runs from the castle to the church, right under the main square, and it was dug by monks, or smugglers, or a countess with a jealous husband, depending on who's paying for the coffee. Everybody knows somebody whose uncle has been in it. Nobody has ever met the uncle.",
+    "note": "Tell the myth as people **really tell it**, with its best details."
+   },
+   {
+    "label": "The truth",
+    "text": "Last winter, our history teacher ran out of patience and took us to the town archive. We went through two hundred years of papers. We found complaints about pigs, complaints about bells and one complaint about a poet, but not a word about a tunnel. Then the archivist, who had clearly been waiting for this moment all her life, laid a drawing on the table. It showed a brick passage, just high enough for a man with a bent back, and it led from the castle kitchens down to the river. It was a drain.",
+    "note": "**How** did you check? What did you find **behind** the myth?"
+   },
+   {
+    "label": "Why we prefer the myth",
+    "text": "So there was a grain of truth in it after all, and it smelled. When I told my neighbours, I expected them to be fascinated. They were, by and large, offended. \"That's what they want you to think,\" said the baker. And I began to see his point. Nearly every old town that I've heard of has a tunnel like ours, and hardly any of the tunnels exist. We don't believe in them because of the evidence. We believe in them because they turn an ordinary street into a lid, with something underneath.",
+    "note": "What does the myth **give** people that the truth doesn't?"
+   },
+   {
+    "label": "What I do now",
+    "text": "I haven't given up on the truth. I've merely stopped using it as a hammer. When visitors ask me about the tunnel, I tell them about the countess first. Then I tell them about the drain, the pigs and the poet. Oddly enough, it's the poet they want to hear more about. We're still trying to find out what he had done to upset everybody.",
+    "note": "Finish with **your own way** of dealing with the story."
+   }
+  ]
+ },
+ "useful": [
+  "Ask anyone in…, and they'll tell you…",
+  "Nobody has ever…",
+  "…depending on who's telling it",
+  "There was a grain of truth in it after all.",
+  "They were, by and large,…",
+  "I began to see his/her point.",
+  "It isn't the evidence that…, it's…",
+  "Oddly enough,…",
+  "I've merely stopped…"
+ ],
+ "think": [
+  "Which story does everybody around you repeat? Who told it to you?",
+  "How could you check it: an archive, an expert, an encyclopedia, your grandmother?",
+  "What is the true part, if there is one?",
+  "What would be lost if everybody stopped telling the story?"
+ ],
+ "plan": [
+  {
+   "label": "The myth",
+   "hint": "The best version",
+   "starters": [
+    "Ask anyone in…",
+    "Everybody knows somebody who…"
+   ]
+  },
+  {
+   "label": "The truth",
+   "hint": "How you checked + what you found",
+   "starters": [
+    "We went through…",
+    "Then…",
+    "It was…"
+   ]
+  },
+  {
+   "label": "Why we prefer the myth",
+   "hint": "What it gives us",
+   "starters": [
+    "There was a grain of truth…",
+    "I began to see…",
+    "We don't… because of… We… because…"
+   ]
+  },
+  {
+   "label": "What I do now",
+   "hint": "Your own solution",
+   "starters": [
+    "I haven't given up on…",
+    "When…, I tell them…",
+    "Oddly enough,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I told the myth so well that people would like to believe it.",
+  "I checked at least one fact, and I said how.",
+  "I explained why people prefer the myth.",
+  "I used one or two idioms, not six.",
+  "My last sentence leaves the reader with a question or a smile."
+ ],
+ "improve": "Find your best joke and look at the sentence before it. Is it short enough? A joke needs a run-up, not a marathon."
+}

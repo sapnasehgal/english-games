@@ -1,0 +1,134 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 3,
+ "title": "Love Swimming, Hate Waiting",
+ "topic": "love, like, enjoy, don't mind, hate + -ing",
+ "explain": [
+  "After **love, like, enjoy, don't mind** and **hate**, use the **-ing** form: *Otters **love swimming**. I **hate waiting**.*",
+  "Spelling: *take → **taking**, dance → **dancing*** (no *e*); *swim → **swimming**, run → **running*** (double letter).",
+  "**don't mind** = it's OK for me: *I **don't mind getting up** early.* After *enjoy* and *don't mind*, never use *to*.",
+  "Questions and negatives: ***Do** you **like cooking**? She **doesn't like singing**.*",
+  "The **-ing** form can also be the **subject**: ***Swimming** is fun. **Catching** fish is easy.*"
+ ],
+ "examples": [
+  {
+   "en": "My sister **loves taking** photos.",
+   "note": "love + -ing (take → taking)"
+  },
+  {
+   "en": "I **don't mind waiting**.",
+   "note": "= waiting is OK for me"
+  },
+  {
+   "en": "**Do** you **enjoy playing** chess?",
+   "note": "enjoy + -ing"
+  },
+  {
+   "en": "**Running** in the rain **is** fun.",
+   "note": "the -ing form is the subject"
+  }
+ ],
+ "es": "*Me encanta nadar* = *I love **swimming***. *No me importa esperar* = *I don't mind **waiting*** (no *to wait*). Y como sujeto: *Nadar es divertido* = ***Swimming** is fun* (no *To swim* ni *Swim*).",
+ "ca": "*M'encanta nedar* = *I love **swimming***. *No m'importa esperar* = *I don't mind **waiting*** (no *to wait*). I com a subjecte: *Nedar és divertit* = ***Swimming** is fun* (no *To swim* ni *Swim*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My cat hates ___ wet.",
+   "options": [
+    "getting",
+    "get",
+    "gets"
+   ],
+   "explain": "**hate** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "We really enjoy ___ in the park.",
+   "options": [
+    "walking",
+    "to walk",
+    "walk"
+   ],
+   "explain": "**enjoy** + **-ing**, never *to*."
+  },
+  {
+   "type": "mcq",
+   "q": "I don't mind ___ the dishes.",
+   "options": [
+    "washing",
+    "to wash",
+    "wash"
+   ],
+   "explain": "**don't mind** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "I love ___ to music on the bus. (listen)",
+   "answer": "listening",
+   "explain": "**love** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "My brother hates ___. He's always the last! (run)",
+   "answer": "running",
+   "explain": "*run → **running***: double *n*."
+  },
+  {
+   "type": "gap",
+   "q": "___ in the sea is my favourite thing. (swim)",
+   "answer": "Swimming",
+   "explain": "The **-ing** form is the subject. Double *m*!"
+  },
+  {
+   "type": "fix",
+   "q": "She enjoys to read in bed.",
+   "answer": "She enjoys reading in bed.",
+   "explain": "**enjoy** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "I don't like dance.",
+   "answer": "I don't like dancing.",
+   "accept": [
+    "I don't like to dance."
+   ],
+   "explain": "**like** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "parents",
+    "don't",
+    "mind",
+    "waiting",
+    "for",
+    "me"
+   ],
+   "answer": "My parents don't mind waiting for me",
+   "accept": [
+    "My parents don't mind waiting for me."
+   ],
+   "explain": "**don't mind** + **-ing**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Does",
+    "your",
+    "dog",
+    "like",
+    "swimming",
+    "in",
+    "the",
+    "sea"
+   ],
+   "answer": "Does your dog like swimming in the sea",
+   "accept": [
+    "Does your dog like swimming in the sea?"
+   ],
+   "explain": "**Does** + subject + **like** + **-ing**."
+  }
+ ]
+}

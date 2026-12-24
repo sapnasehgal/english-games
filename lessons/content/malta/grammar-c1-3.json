@@ -1,0 +1,146 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 3,
+ "title": "Everyone, No One, Anyone, None",
+ "topic": "Indefinite pronouns in formal English",
+ "explain": [
+  "**everyone, no one, anyone, someone** take a **singular verb**, but **they / their** afterwards: ***Everyone has** to show **their** ticket. If **anyone calls**, ask **them** to wait.*",
+  "**no one / nobody** is already negative, so the verb is positive: ***No one knew** anything about it.* In laws and formal texts: ***No one shall be** deprived of…*",
+  "**any-** in a positive sentence = it doesn't matter who: ***Anyone** can apply. **Anyone who wishes** to apply must fill in this form.*",
+  "**none of** + *us / them / the…*: ***None of us** chose our first passport.* (never *no one of us*) The opposite is **every one of us**, in two words.",
+  "**hardly anyone** = almost no one. **someone else's** = another person's: *This is **someone else's** coat.*"
+ ],
+ "examples": [
+  {
+   "en": "**Anyone who loses their** passport **should** contact the embassy.",
+   "note": "a rule for every person: any-, singular verb, their"
+  },
+  {
+   "en": "**Hardly anyone reads** the last page.",
+   "note": "= almost no one; hardly is already negative"
+  },
+  {
+   "en": "**None of** the answers **was** correct.",
+   "note": "formal: singular verb; in conversation, were is common"
+  },
+  {
+   "en": "I don't want **anyone else's** help.",
+   "note": "= another person's help"
+  }
+ ],
+ "es": "*Nadie sabía nada* = ***No one knew anything*** (una sola negación). *Cualquiera puede solicitarlo* = ***Anyone** can apply*. *Todo el mundo tiene…* = *Everyone **has**…* (singular). *Ninguno de nosotros* = ***none of us*** (no *no one of us*).",
+ "ca": "*Ningú no sabia res* = ***No one knew anything*** (una sola negació). *Qualsevol ho pot sol·licitar* = ***Anyone** can apply*. *Tothom té…* = *Everyone **has**…* (singular). *Cap de nosaltres* = ***none of us*** (no *no one of us*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ who wishes to apply must fill in this form.",
+   "options": [
+    "Anyone",
+    "Someone",
+    "No one"
+   ],
+   "explain": "A rule for every person: **Anyone who…**"
+  },
+  {
+   "type": "mcq",
+   "q": "___ of the witnesses could remember the colour of the car.",
+   "options": [
+    "None",
+    "No one",
+    "Nobody"
+   ],
+   "explain": "Before **of**: **none**."
+  },
+  {
+   "type": "mcq",
+   "q": "Has everyone got ___ passport?",
+   "options": [
+    "their",
+    "its",
+    "our own"
+   ],
+   "explain": "**everyone** + singular verb, but **their**."
+  },
+  {
+   "type": "gap",
+   "q": "I knocked on every door, but there wasn't ___ at home. (any + …)",
+   "answer": "anyone",
+   "accept": [
+    "anybody"
+   ],
+   "explain": "After a negative verb: **any-**."
+  },
+  {
+   "type": "gap",
+   "q": "This isn't my umbrella. It must be someone ___. (else)",
+   "answer": "else's",
+   "accept": [
+    "else's"
+   ],
+   "explain": "**someone else's** = another person's."
+  },
+  {
+   "type": "gap",
+   "q": "No one ___ allowed to enter without a ticket. (be, present)",
+   "answer": "is",
+   "explain": "**no one** + singular, positive verb."
+  },
+  {
+   "type": "fix",
+   "q": "Nobody didn't tell me about the meeting.",
+   "answer": "Nobody told me about the meeting.",
+   "accept": [
+    "No one told me about the meeting."
+   ],
+   "explain": "**Nobody** is already negative."
+  },
+  {
+   "type": "fix",
+   "q": "Everyone have the right to a nationality.",
+   "answer": "Everyone has the right to a nationality.",
+   "accept": [
+    "Everybody has the right to a nationality."
+   ],
+   "explain": "**everyone** + singular verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "No",
+    "one",
+    "shall",
+    "be",
+    "treated",
+    "as",
+    "a",
+    "second-class",
+    "citizen"
+   ],
+   "answer": "No one shall be treated as a second-class citizen",
+   "accept": [
+    "No one shall be treated as a second-class citizen."
+   ],
+   "explain": "Formal: **no one shall** + verb = this is forbidden."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Hardly",
+    "anyone",
+    "reads",
+    "the",
+    "last",
+    "page",
+    "of",
+    "a",
+    "contract"
+   ],
+   "answer": "Hardly anyone reads the last page of a contract",
+   "accept": [
+    "Hardly anyone reads the last page of a contract."
+   ],
+   "explain": "**hardly anyone** + positive, singular verb."
+  }
+ ]
+}

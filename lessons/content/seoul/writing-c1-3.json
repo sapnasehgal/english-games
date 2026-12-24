@@ -1,0 +1,98 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 3,
+ "genre": "Review",
+ "title": "One Film, Two Voices",
+ "task": "A streaming service wants advice from young viewers. Choose **a film or an episode in a language that you don't speak**. Watch ten minutes **with subtitles** and the same ten minutes **dubbed** into a language you know. Write a **review that compares the two versions**: the voices, what you gain and lose, and **which version you'd recommend, and to whom**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Sigh That Wasn't There",
+  "parts": [
+   {
+    "label": "First impression",
+    "text": "Ten minutes into *The Last Ferry*, a Norwegian thriller, an old fisherman looks at the sea and says nothing for almost a minute. In the original version, nothing appears at the bottom of the screen either. I have rarely been so frightened by an empty line.",
+    "note": "Open with **one precise moment** from the film."
+   },
+   {
+    "label": "With subtitles",
+    "text": "With subtitles, you get the real voices: the captain's low growl, his daughter's habit of swallowing the ends of her words. The translation is excellent. Short, dry, never cleverer than the actors. The price is attention. Look down at the wrong moment, and you miss a glance; look up, and you miss a line. My father lasted twenty minutes and then asked what was happening. I told him. He wished I hadn't.",
+    "note": "Say what you **gain and lose**, with examples."
+   },
+   {
+    "label": "Dubbed",
+    "text": "Dubbed, the same film becomes easier, and smaller. You can watch the faces, eat your soup, and follow every word. Unfortunately, the fisherman now sounds like a man selling insurance, and in that famous silent minute, somebody has added a sigh. A sigh! The children, who all seem to have been played by the same cheerful woman, are best forgotten.",
+    "note": "Be **fair and specific**. Humor is welcome."
+   },
+   {
+    "label": "My verdict",
+    "text": "So which should you choose? For a cartoon, or with small children or tired parents, dubbing is perfectly reasonable, and nobody should feel guilty about preferring it. For a film that lives on voices, as this one does, read. It takes about five minutes to forget that you're doing so. Subtitles: five stars. Dubbing: three, minus one for the sigh.",
+    "note": "Give a **clear recommendation** for different viewers."
+   }
+  ]
+ },
+ "useful": [
+  "Ten minutes into the film,…",
+  "With subtitles, you get…",
+  "The price is…",
+  "Dubbed, the same film…",
+  "Unfortunately,…",
+  "…, as this one does",
+  "For a cartoon,…; for a film that…,…",
+  "Nobody should feel guilty about…",
+  "I'd recommend…"
+ ],
+ "think": [
+  "Which film or episode will you compare? Which scene shows the difference best?",
+  "What do the original voices give you? What do you lose when you read?",
+  "How do the dubbed voices change the characters?",
+  "Who would prefer each version? Which do you prefer?"
+ ],
+ "plan": [
+  {
+   "label": "First impression",
+   "hint": "One precise moment",
+   "starters": [
+    "Ten minutes into…",
+    "In the original version,…"
+   ]
+  },
+  {
+   "label": "With subtitles",
+   "hint": "Gains and losses",
+   "starters": [
+    "With subtitles, you get…",
+    "The price is…"
+   ]
+  },
+  {
+   "label": "Dubbed",
+   "hint": "Gains and losses",
+   "starters": [
+    "Dubbed, the same film…",
+    "You can…",
+    "Unfortunately,…"
+   ]
+  },
+  {
+   "label": "My verdict",
+   "hint": "Who should choose what?",
+   "starters": [
+    "So which should you choose?",
+    "For…, …",
+    "I'd recommend…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I compared the same scene in both versions.",
+  "I described the voices with exact details.",
+  "I was fair to both versions.",
+  "I left out words that weren't necessary (**ellipsis**) at least twice.",
+  "My recommendation is for particular viewers."
+ ],
+ "improve": "Find a sentence that repeats something, and cut it (for example: *I liked the voices, but my father didn't like the voices.* → *I liked the voices, but my father didn't.*)."
+}

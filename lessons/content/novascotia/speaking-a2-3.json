@@ -1,0 +1,77 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Something I Do Well (and Something I Do Badly)",
+ "task": "Give a short talk about **one thing you do well** and **one thing you do badly**. Say **how you learned** the first one, and tell us **something funny** about the second one. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Sophie",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Swimming and Horses",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi! I'm going to tell you about two things. I do one of them really well, and I do the other one very badly.",
+    "note": "Say **what your talk is about**."
+   },
+   {
+    "label": "Well and badly",
+    "text": "I swim well. I started when I was four, and I practise three times a week. But I draw badly! Last week, I drew a horse for my little brother. He looked at it carefully and said, \"Nice table!\"",
+    "note": "**One thing you do well**, and **one thing you do badly**. Add a funny detail."
+   },
+   {
+    "label": "End",
+    "text": "So now I draw a horse every day. They still look like tables, but they're better tables. Thank you!",
+    "note": "Finish with a **plan** or a **smile**."
+   }
+  ]
+ },
+ "useful": [
+  "I'm going to tell you about…",
+  "I … really well.",
+  "I … very badly!",
+  "I started when I was…",
+  "I practise … times a week.",
+  "Last week, I…",
+  "Thank you!"
+ ],
+ "think": [
+  "What do you do well? When did you start?",
+  "What do you do badly? Is there a funny story?",
+  "Do you want to do it better? What can you do?",
+  "Which adverbs can you use?"
+ ],
+ "cards": [
+  {
+   "label": "Start",
+   "hint": "Two things"
+  },
+  {
+   "label": "Well and badly",
+   "hint": "1 good thing + 1 funny thing"
+  },
+  {
+   "label": "End",
+   "hint": "My plan"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I talked about one thing I do well and one thing I do badly.",
+  "I used **well** and **badly** correctly.",
+  "I told a funny detail.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Who do you know who sings, cooks or drives very well?",
+  "Is it OK to do something badly if you enjoy it?",
+  "What would you like to do better?",
+  "Would you like to race in a pumpkin? Why or why not?"
+ ]
+}

@@ -70,11 +70,11 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="../shared/cove-kit.js?v=20261218b"></script>
-<script src="../shared/passport.js?v=20261224b"></script>
+<script src="../shared/cove-kit.js?v=20261224c"></script>
+<script src="../shared/passport.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261224b"></script>
+<script src="../shared/cove-auth.js?v=20261224c"></script>
 <script>
 /* Writing activity. Content: content/<place>/writing-<level>.json
    Five steps: 1 Model (see how good writing works) · 2 Think (your own ideas) · 3 Plan
@@ -160,7 +160,7 @@ function renderModel() {
   const m = data.model;
   $('stepCard').innerHTML = `<p class="part-label">Step 1 · Look at a model</p><h2>${esc(m.title)}</h2>
     <p class="muted">Read this example. Look at the labels: each part of the text has a job. You will write your own, about <b>your</b> ideas.</p>
-    ${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text)}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}
+    ${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text).replace(/\n/g, '<br>')}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}
     ${data.useful ? `<p class="useful"><b>Useful words:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
     ${nav(false, "I've read it: let's think! →")}`;
   bindNav();

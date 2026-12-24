@@ -1,0 +1,85 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "The Balloon That Got Away",
+ "task": "There is a **parade or a party in your town**. Suddenly, a **giant balloon** flies away! **What does it look like?** Where does it go? What do people do **to catch it**? Write a short, funny **story**. Use **to + verb** to say why people did things.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Flying Pizza",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Last summer, there was a parade in my town. Ten people were holding a giant pizza balloon with green olives.",
+    "note": "Say **when** and **where**, and show us the **balloon**."
+   },
+   {
+    "label": "What happened",
+    "text": "Suddenly, it was very windy, and the pizza flew away! My uncle climbed onto a chair to catch it, but he fell into a fountain. The baker ran after it with a big spoon. All the dogs barked.",
+    "note": "Tell the funny part. Use **to + verb**: *climbed onto a chair **to catch** it*."
+   },
+   {
+    "label": "End",
+    "text": "In the end, the pizza stopped on top of our school. The firefighters came to get it down. On Monday, our teacher said, \"Is anybody hungry?\"",
+    "note": "Say **how it finished**. A funny line is a good ending."
+   }
+  ]
+ },
+ "useful": [
+  "Last summer, there was a…",
+  "The balloon looked like…",
+  "Suddenly,",
+  "…flew away!",
+  "…ran to the … to get…",
+  "…climbed onto … to catch…",
+  "In the end,",
+  "Everybody laughed."
+ ],
+ "think": [
+  "Where is the parade or party? Who is there?",
+  "What does the balloon look like?",
+  "Where does it fly? Who tries to catch it, and how?",
+  "How does the story finish?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "When, where, and the balloon",
+   "starters": [
+    "Last…, there was a…",
+    "Ten people were holding…",
+    "The balloon looked like…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "It flies away! What do people do?",
+   "starters": [
+    "Suddenly,…",
+    "…ran to… to get…",
+    "…climbed onto… to catch it."
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "How it finished",
+   "starters": [
+    "In the end,…",
+    "…came to…",
+    "Everybody…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said when and where the story happened.",
+  "My reader can see the balloon (color, size, shape).",
+  "I used **to + verb** at least twice to say why.",
+  "My verbs are in the past (for example: *flew, ran, caught*).",
+  "My story has an ending."
+ ],
+ "improve": "Add one more person to the story and say what they did **to help** (for example: *My grandma brought a ladder to help us*)."
+}

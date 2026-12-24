@@ -1,0 +1,100 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Essay",
+ "title": "Do Cities Need Skyscrapers?",
+ "task": "In your English class, you have been talking about how cities grow. Write an **essay** answering this question: **\"Do modern cities need more skyscrapers, or are there better ways to build?\"** Write about **space**, **how a city looks and feels**, and **your own idea**. Use examples from **your town** or a city that you know.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Look Up, but Not Too Often",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Whenever a city becomes popular, somebody suggests building upward. It sounds logical: more people, more floors. However, a taller city is not always a better one.",
+    "note": "Introduce the topic in your **own words** and give a hint of your opinion."
+   },
+   {
+    "label": "Space",
+    "text": "The strongest argument for skyscrapers is space. One tower can hold as many families as a whole street, and the land around it can become a park. On the other hand, towers are expensive to build, and the homes at the top are often bought by people who hardly ever live there. In that case, the city gets twice as much shade and nowhere near as many neighbors.",
+    "note": "Give **one advantage** and look at it critically."
+   },
+   {
+    "label": "Look and feel",
+    "text": "Then there is the question of how a city feels. In my hometown, the buildings are four or five floors high, and my grandmother can still shout down to the baker from her balcony. It is by far the fastest delivery service in the area. From the thirtieth floor, all she could do is wave.",
+    "note": "Use an example from **a place you know**. A small detail is worth more than a big claim."
+   },
+   {
+    "label": "My own idea",
+    "text": "Finally, we could simply use what we already have. There are empty offices and unused buildings in almost every city, and turning them into homes is quicker than starting from zero. In conclusion, I believe that a few tall towers can be exciting, but cities need more doors at street level, not more floors in the clouds.",
+    "note": "Add **your own idea**, then finish with a **clear conclusion**."
+   }
+  ]
+ },
+ "useful": [
+  "Whenever a city becomes popular,…",
+  "The strongest argument for… is…",
+  "On the other hand,…",
+  "twice as much / many … as",
+  "nowhere near as … as",
+  "by far the most…",
+  "In my hometown,…",
+  "Finally, we could…",
+  "In conclusion, I believe that…"
+ ],
+ "think": [
+  "What are the tallest buildings in your town or a city you know? Do people like them?",
+  "How do skyscrapers save space? What problems do they bring?",
+  "How does it feel to walk, live or work near very tall buildings?",
+  "What other ideas do you have for housing more people?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The question in your own words",
+   "starters": [
+    "Whenever…",
+    "It sounds logical to…",
+    "However,…"
+   ]
+  },
+  {
+   "label": "Space",
+   "hint": "One advantage + a critical look",
+   "starters": [
+    "The strongest argument for…",
+    "One tower can…",
+    "On the other hand,…"
+   ]
+  },
+  {
+   "label": "Look and feel",
+   "hint": "An example from a place you know",
+   "starters": [
+    "Then there is the question of…",
+    "In my hometown,…",
+    "It is by far…"
+   ]
+  },
+  {
+   "label": "My own idea",
+   "hint": "Another solution + conclusion",
+   "starters": [
+    "Finally, we could…",
+    "Instead of…",
+    "In conclusion, I believe that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about space, look and feel, and my own idea.",
+  "I used an example from a place I know.",
+  "I used at least two strong comparisons (*by far, twice as, nowhere near as*).",
+  "Each paragraph has one main idea.",
+  "My conclusion answers the question."
+ ],
+ "improve": "Find a weak comparison and make it stronger or more exact (for example: *Towers are more expensive.* → *Towers are often twice as expensive to build.*)."
+}

@@ -1,0 +1,101 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Comic scene",
+ "title": "A Very Strange Interview",
+ "task": "Write a **short comic scene** in which somebody is **interviewed** for something ordinary: a flat, a summer job, a place in a band, permission to go out, the right to adopt a cat. The interviewer takes something **trivial** far too seriously (or something serious far too lightly). Use **stage directions**, at least three examples of **understatement or litotes**, and **no exclamation marks** except one. Base it on a situation that **you know from real life**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Room Is Very Nearly Yours",
+  "parts": [
+   {
+    "label": "Setting",
+    "text": "*A small flat. MRS PELL sits behind a table with a clipboard, a teapot and a goldfish bowl. OSCAR, nineteen, holds a suitcase. He has come about the spare room.*\nMRS PELL: Do sit down. Not there. That one is Gerald's. (*She indicates the goldfish.*) He isn't using it at present, but one never knows.",
+    "note": "Set the scene in **one or two stage directions**, then let the first line show us the rules of this strange world."
+   },
+   {
+    "label": "The questions",
+    "text": "OSCAR: I saw your advertisement. It said \"quiet house, no parties\".\nMRS PELL: The last tenant was not entirely quiet. He owned a spoon.\nOSCAR: A spoon?\nMRS PELL: He stirred things with it. Daily. (*She makes a note.*) Do you stir?\nOSCAR: I suppose I do, occasionally.\nMRS PELL: I see. And how would you describe your footsteps?\nOSCAR: Regular?\nMRS PELL: Regular is less than ideal. Gerald prefers a waltz.",
+    "note": "Treat something **trivial** with total seriousness. Short lines keep the rhythm."
+   },
+   {
+    "label": "The crisis",
+    "text": "OSCAR: I should probably mention that the kitchen ceiling seems to be on the floor.\nMRS PELL: Ah, yes. There has been a slight development with the ceiling.\nOSCAR: I could see the sky.\nMRS PELL: Most tenants pay extra for that. (*A piece of plaster falls into the teapot. She pours.*) Milk?\nOSCAR: Is it safe?\nMRS PELL: It's semi-skimmed.\nOSCAR: I meant the building.\nMRS PELL: I can't say anyone has complained.\nOSCAR: And where is everyone?\nMRS PELL: (*after a pause*) Not here.",
+    "note": "Now treat something **serious** lightly. *A slight development* is doing a lot of work."
+   },
+   {
+    "label": "The ending",
+    "text": "OSCAR: Mrs Pell, I'm not altogether sure that I'm the right person for the room.\nMRS PELL: Nonsense. You have been polite, you have not stirred, and Gerald has only fainted once. (*She stamps the form.*) There remains one small formality. Have you ever owned a cat?\nOSCAR: Never.\nMRS PELL: Good. (*Leaning forward.*) Has a cat ever owned you?\n(*From inside OSCAR's suitcase, a faint miaow. Silence. GERALD turns slowly round.*)\nMRS PELL: Out!",
+    "note": "Prepare a **surprise** early and let it go off in the last line. This is the moment for your **one** exclamation mark."
+   }
+  ]
+ },
+ "useful": [
+  "(after a pause)",
+  "I can't say that…",
+  "not entirely…",
+  "less than ideal",
+  "There has been a slight…",
+  "One never knows.",
+  "How would you describe your…?",
+  "I see. (She makes a note.)",
+  "There remains one small formality.",
+  "I'm not altogether sure that…"
+ ],
+ "think": [
+  "Which ordinary situation from your own life felt like an interview? Who had the power?",
+  "What trivial thing does your interviewer care about far too much?",
+  "What serious thing do they hardly notice?",
+  "What could surprise us in the last line? How can you prepare it at the beginning?"
+ ],
+ "plan": [
+  {
+   "label": "Setting",
+   "hint": "Place, people, one odd object",
+   "starters": [
+    "A small…",
+    "She does not look up.",
+    "Do sit down. Not there."
+   ]
+  },
+  {
+   "label": "The questions",
+   "hint": "Something trivial, taken very seriously",
+   "starters": [
+    "And how would you describe your…?",
+    "I see. (He makes a note.)",
+    "That is less than ideal."
+   ]
+  },
+  {
+   "label": "The crisis",
+   "hint": "Something serious, treated lightly",
+   "starters": [
+    "I should probably mention that…",
+    "There has been a slight…",
+    "I can't say anyone has complained."
+   ]
+  },
+  {
+   "label": "The ending",
+   "hint": "One last surprise",
+   "starters": [
+    "There remains one small formality.",
+    "I'm not altogether sure that…",
+    "Silence."
+   ]
+  }
+ ],
+ "checklist": [
+  "My scene is based on a situation that I know.",
+  "The interviewer never realises that he or she is funny.",
+  "I used at least three examples of understatement or litotes.",
+  "The stage directions are short and useful.",
+  "The surprise at the end is prepared earlier in the scene."
+ ],
+ "improve": "Find your funniest line and make it **smaller** (for example: *The house is falling down!* → *There has been a slight development with the ceiling.*)."
+}

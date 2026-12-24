@@ -1,0 +1,145 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 3,
+ "title": "The Ravens of the Tower",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Martin, a guide at the Tower of London",
+  "script": "Good morning, and welcome to the Tower of London! My name's Martin. Can you see those big black birds on the grass? They're ravens, and they live here. You can take photos of them, but please don't touch them. They can bite! And you can't give them your food. The Ravenmaster feeds them every day. They eat raw meat, and sometimes they get a special biscuit with blood in it. Yes, really! Ravens are very clever birds. They can copy sounds, and they can remember people, so be nice to them today. Now, please close your bags. These birds can steal a sandwich in two seconds! Follow me.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where are the ravens?",
+    "options": [
+     "on the grass",
+     "on the roof",
+     "in a tree"
+    ],
+    "explain": "\"Can you see those big black birds on the grass?\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who gives the ravens their food?",
+    "options": [
+     "the Ravenmaster",
+     "the visitors",
+     "Martin"
+    ],
+    "explain": "\"The Ravenmaster feeds them every day.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Martin say \"Please close your bags\"?",
+    "options": [
+     "Ravens can steal food.",
+     "It's going to rain.",
+     "The bags are too big."
+    ],
+    "explain": "\"These birds can steal a sandwich in two seconds!\""
+   },
+   {
+    "type": "tf",
+    "q": "Visitors can touch the ravens.",
+    "answer": "false",
+    "explain": "\"Please don't touch them. They can bite!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Six Ravens and an Old Story",
+  "paragraphs": [
+   "The Tower of London is almost a thousand years old. Kings and queens lived there, and it was a famous prison too. Today, visitors can see the Crown Jewels. But many people come to see some very different stars: the ravens!",
+   "There is an old story about these big black birds. There must always be six ravens at the Tower. If they leave, the Tower and the kingdom will fall! So the Ravenmaster always keeps six ravens and one or two extra birds. The Ravenmaster also cuts some of their feathers a little. They can fly, but they can't fly very far.",
+   "Life at the Tower is good, but not every raven is good at the job. In the 1980s, there was a raven called George. He loved eating the TV aerials on the roofs, and he couldn't stop! He broke five aerials in one week. In the end, George lost his job, and he went to live in a zoo in Wales. An official letter said his work was \"unsatisfactory\". In other words: bad bird, George!"
+  ],
+  "glossary": [
+   {
+    "word": "ravens",
+    "meaning": "very big black birds",
+    "es": "cuervos",
+    "ca": "corbs"
+   },
+   {
+    "word": "prison",
+    "meaning": "a place where people live when they have done something wrong and can't leave",
+    "es": "cárcel",
+    "ca": "presó"
+   },
+   {
+    "word": "kingdom",
+    "meaning": "a country with a king or a queen",
+    "es": "reino",
+    "ca": "regne"
+   },
+   {
+    "word": "feathers",
+    "meaning": "the soft, light things on a bird's body",
+    "es": "plumas",
+    "ca": "plomes"
+   },
+   {
+    "word": "aerials",
+    "meaning": "metal things on a roof that help the TV to work",
+    "es": "antenas",
+    "ca": "antenes"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the Tower of London in the past?",
+    "options": [
+     "a prison",
+     "a school",
+     "a zoo"
+    ],
+    "explain": "\"It was a famous prison too.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How many ravens must there always be?",
+    "options": [
+     "six",
+     "five",
+     "ten"
+    ],
+    "explain": "\"There must always be six ravens at the Tower.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Tower ravens can't fly.",
+    "answer": "false",
+    "explain": "\"They can fly, but they can't fly very far.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did George love eating?",
+    "options": [
+     "TV aerials",
+     "biscuits",
+     "jewels"
+    ],
+    "explain": "\"He loved eating the TV aerials on the roofs.\""
+   },
+   {
+    "type": "tf",
+    "q": "George went to live in Wales.",
+    "answer": "true",
+    "explain": "\"He went to live in a zoo in Wales.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"lost his job\" mean here?",
+    "options": [
+     "George couldn't work at the Tower any more.",
+     "George couldn't find the Tower.",
+     "George had a new boss."
+    ],
+    "explain": "George had to leave: \"he went to live in a zoo in Wales\"."
+   }
+  ]
+ }
+}

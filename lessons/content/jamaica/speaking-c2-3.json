@@ -1,0 +1,79 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Long turn (discussion)",
+ "title": "Proverbs That Are Wrong",
+ "task": "Choose **one proverb that you think is wrong** (or dangerous, or simply out of date). Explain **what it's supposed to teach us**, **why you disagree**, and **what you'd say instead**: invent a better one! Discuss when your new version would be wrong, too. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Lucian",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Practice Makes What?",
+  "parts": [
+   {
+    "label": "The proverb",
+    "text": "Practice makes perfect. Three words, no excuses. My piano teacher had them on a poster above the piano, next to a kitten hanging from a branch. And I believed it for nine years.",
+    "note": "Quote it, and say **where you met it**."
+   },
+   {
+    "label": "Why it's wrong",
+    "text": "There are two things wrong with it. First of all, it isn't true. Practice makes permanent. If you play the same wrong note every day for a year, nobody can take it away from you. I know, because I've got one. It's in the second line of a waltz, and it has followed me through life like a faithful dog. Secondly, and this is worse, look at where the sentence is going. Perfect! As if that were the only reason for doing anything. Everybody I know who has given something up, whether it was singing, drawing or football, gave it up for the same reason: not because they were bad at it, but because they'd realised that they'd never be perfect.",
+    "note": "Give **two reasons**. Take the words seriously, one by one."
+   },
+   {
+    "label": "What I'd say instead",
+    "text": "So what would I put on the poster? I've tried a few. \"Practice makes better\" is true, but it sounds like an advert for toothpaste. My brother suggested \"Nobody's listening, carry on\", which I rather like. In the end, I've settled on this one: \"Do it badly, do it often.\" It has rhythm, it leaves out everything that isn't needed, and it has already got my father singing in the car, which nobody had asked for. Would I defend it in every situation? If you're a surgeon, please don't. No proverb fits everybody. But if you're sitting at a piano, with a wrong note in your fingers and a kitten looking down at you: badly, often, and with the window open. Thank you.",
+    "note": "Invent a **better version**, test it, and say when **it** would be wrong."
+   }
+  ]
+ },
+ "useful": [
+  "Three words, no excuses.",
+  "First of all, it isn't true.",
+  "Secondly, and this is worse,…",
+  "As if that were the only reason for…",
+  "So what would I say instead?",
+  "In the end, I've settled on…",
+  "Would I defend it in every situation?",
+  "No proverb fits everybody.",
+  "If you're a…, please don't."
+ ],
+ "think": [
+  "Which proverb has annoyed you for years? Who used to say it to you?",
+  "What is it supposed to teach us? For whom was it true once?",
+  "What exactly is wrong with it: the facts, the values or the tone?",
+  "What would a better version sound like? When would that one be wrong?"
+ ],
+ "cards": [
+  {
+   "label": "The proverb",
+   "hint": "Where I met it"
+  },
+  {
+   "label": "Why it's wrong",
+   "hint": "Two reasons"
+  },
+  {
+   "label": "What I'd say instead",
+   "hint": "My version + its limits"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I explained what the proverb is meant to teach.",
+  "I gave two different reasons why I disagree.",
+  "My own version is short and has rhythm.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which proverb from your language can't be translated? What would be lost?",
+  "Why do proverbs about animals work so well?",
+  "Is there a proverb that every politician should have on the wall?",
+  "Which sentences of today will be proverbs in two hundred years?"
+ ]
+}

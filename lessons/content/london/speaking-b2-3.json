@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 3,
+ "genre": "Mini talk",
+ "title": "Should We Still Learn Things by Heart?",
+ "task": "Phones remember everything for us: numbers, dates, streets, words. **Should we still learn things by heart?** Give **your opinion** with a real example from your life, look at **the other side**, and finish with a **clear conclusion**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Amara",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "My Grandad's Party Trick",
+  "parts": [
+   {
+    "label": "My opinion",
+    "text": "I think we should still learn some things by heart, and I'll tell you why. My grandad is eighty-one, and he can recite a whole poem that he learned at school. He does it at weddings, he does it on trains, and once he did it to calm down a crying baby. Nobody can take that poem away from him, and it never needs charging.",
+    "note": "Start with a **clear opinion** and one strong, personal example."
+   },
+   {
+    "label": "The other side",
+    "text": "Of course, it would be silly to memorise everything. I don't know my best friend's phone number, and I've never needed to. Schools sometimes ask us to learn long lists for a test, and a week later, they've gone. That isn't knowledge, it's just renting facts.",
+    "note": "Be fair: say what is **true on the other side**."
+   },
+   {
+    "label": "My conclusion",
+    "text": "So my conclusion is this. We should learn by heart the things we want to have with us for ever: a few poems, a few songs, the way home. My phone can keep the rest. But if I ever get lost with no battery, at least I'll be able to recite something while I wait. Thank you.",
+    "note": "End with your **conclusion** and a final image."
+   }
+  ]
+ },
+ "useful": [
+  "In my opinion,…",
+  "I'll give you an example.",
+  "Of course, it's true that…",
+  "On the other hand,…",
+  "People used to…, but now…",
+  "I'm so used to … that…",
+  "What really matters is…",
+  "So my conclusion is this:"
+ ],
+ "think": [
+  "What do you know by heart? (a song, a poem, phone numbers, a prayer, football teams…)",
+  "What do you always look up on your phone?",
+  "What are the good and bad sides of memorising things at school?",
+  "What is worth learning by heart? What isn't?"
+ ],
+ "cards": [
+  {
+   "label": "My opinion",
+   "hint": "Yes / no + my example"
+  },
+  {
+   "label": "The other side",
+   "hint": "What's true about it"
+  },
+  {
+   "label": "My conclusion",
+   "hint": "What's worth remembering"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I gave a clear opinion and a real example.",
+  "I explained the other side fairly.",
+  "I used linking phrases (*of course, on the other hand, so*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "How would your week change if you lost your phone?",
+  "Do you find your way with a map, an app or your memory?",
+  "Which job needs the best memory, in your opinion?",
+  "Will taxi drivers still exist in twenty years?"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 3,
+ "genre": "Review",
+ "title": "Two Stars. The Ghost Was Rude.",
+ "task": "Write an **online review** of a place that **claims to be special** (a hotel, a castle, a restaurant, a guided tour), where **one very old resident** doesn't behave: a ghost, a goblin, an ancient cat, an uncle. Keep the **fair, serious tone of a real review** while the events are absurd. **Mix styles on purpose**: modern for you, formal or old-fashioned for the resident. Base the place on **one that you really know**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Two Stars. The Ghost Was Rude.",
+  "parts": [
+   {
+    "label": "Overview",
+    "text": "The Old Mill Inn describes itself as \"authentically haunted\", and I have no complaints about the accuracy of the brochure. We stayed for two nights in the Blue Room, which is spacious, quiet until midnight, and only slightly blue.",
+    "note": "Sound like a **real reviewer** from the first line."
+   },
+   {
+    "label": "The room, and its resident",
+    "text": "Let me begin with the positives. The bed is excellent, the towels are thick, and the view of the river would earn a third star by itself. The difficulties began on the first evening, when a gentleman in riding boots walked in through the wardrobe and inquired, \"Pray, who has moved my chair?\" We apologized and put it back. He did not thank us. Instead, he inspected my suitcase and observed that, in his day, people had traveled with fewer shoes.",
+    "note": "Give **positives first**. Then let the resident speak in **his own style**."
+   },
+   {
+    "label": "Service",
+    "text": "I appreciate that good staff are hard to find, particularly staff who have been dead since 1742. Nevertheless, certain standards should be maintained. Our request for extra pillows was met with a long moan. At breakfast, he stood behind my husband and sighed every time he reached for the butter. When we raised the matter at the front desk, we were told that the gentleman was \"more of a feature than an employee\", which strikes me as the kind of distinction that only a hotel would make.",
+    "note": "Build up the complaints. The **calmer** you are, the funnier it is."
+   },
+   {
+    "label": "Verdict",
+    "text": "Would I go back? To my own surprise, yes. On the second night, the rain came through the roof, and it was the gentleman in boots who woke us, pointed at the ceiling, and remarked, with some satisfaction, \"I told them so in 1810.\" We moved the bed together. Well, we moved it; he supervised. He is rude, he is snobbish, and he is wrong about shoes, but he is the only person in the building who seems to care about it. Recommended for heavy sleepers with light luggage. Not recommended for anyone who wishes to sit in the chair by the window. It is taken.",
+    "note": "Surprise us with a **fair, almost warm** conclusion."
+   }
+  ]
+ },
+ "useful": [
+  "…describes itself as…",
+  "I have no complaints about…",
+  "Let me begin with the positives.",
+  "The difficulties began when…",
+  "Nevertheless, certain standards should be maintained.",
+  "When we raised the matter,…",
+  "…, which strikes me as…",
+  "To my own surprise,…",
+  "Not recommended for anyone who…"
+ ],
+ "think": [
+  "Which real place will you use? What does it promise its visitors?",
+  "Who is the old resident? How does this person (or cat) speak?",
+  "Which three complaints can you build up, from small to absurd?",
+  "What makes you forgive the resident in the end?"
+ ],
+ "plan": [
+  {
+   "label": "Overview",
+   "hint": "The place and its promise",
+   "starters": [
+    "…describes itself as…",
+    "We stayed / ate / waited…"
+   ]
+  },
+  {
+   "label": "The room, and its resident",
+   "hint": "Positives, then the first meeting",
+   "starters": [
+    "Let me begin with…",
+    "The difficulties began when…",
+    "\"Pray,…\""
+   ]
+  },
+  {
+   "label": "Service",
+   "hint": "Two or three calm complaints",
+   "starters": [
+    "I appreciate that…",
+    "Nevertheless,…",
+    "When we raised the matter,…"
+   ]
+  },
+  {
+   "label": "Verdict",
+   "hint": "Would you go back?",
+   "starters": [
+    "To my own surprise,…",
+    "Recommended for…",
+    "Not recommended for…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My review sounds like a real one.",
+  "The resident speaks in a different style from mine.",
+  "The complaints build up from small to absurd.",
+  "I used formal or old-fashioned language on purpose, not everywhere.",
+  "The verdict is fair, with one last surprise."
+ ],
+ "improve": "Choose one line that your resident says, and move it one layer up or down (for example: *Who moved my chair?* → *Pray, who has moved my chair?*). Which is funnier?"
+}

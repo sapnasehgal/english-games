@@ -1,0 +1,144 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 3,
+ "title": "25,000 Streets in One Head",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Femi, who is training to be a London taxi driver",
+  "script": "You'll have to excuse the wet jacket, I've just been out on the bike. I'm Femi, and I'm learning the Knowledge. That means I'm trying to put the whole of central London inside my head: about twenty-five thousand streets, plus thousands of places that a passenger might ask for. Theatres, hospitals, police stations, you name it. I've been doing it for just over two years. When I started, I was working in a shoe shop, and I wasn't used to getting up at five. Now I'm out on my motorbike before the buses, saying street names to myself like a madman. My neighbours have got used to it. They wave. The hardest part is the exams. They're called appearances. You put on your best suit, you sit opposite an examiner, and they give you two places. That's it, two places. And you have to describe the whole journey, street by street, without a map. The first time, I was so nervous that I drove my imaginary taxi straight into the river. People always ask me, \"Why don't you just use your phone?\" Well, my phone ran out of battery last Tuesday. My head never has.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Femi have to learn?",
+    "options": [
+     "thousands of streets and places",
+     "how to repair a taxi",
+     "the history of London's buses"
+    ],
+    "explain": "\"About twenty-five thousand streets, plus thousands of places that a passenger might ask for.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happens in an \"appearance\"?",
+    "options": [
+     "He describes a route from memory.",
+     "He drives an examiner across London.",
+     "He draws a map of the city."
+    ],
+    "explain": "\"You have to describe the whole journey, street by street, without a map.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Femi's neighbours complain about the noise of his motorbike.",
+    "answer": "ng",
+    "explain": "He says that they've got used to him talking to himself and that they wave. He says nothing about noise or complaints."
+   },
+   {
+    "type": "mcq",
+    "q": "What point does Femi make about his phone?",
+    "options": [
+     "A phone can let you down.",
+     "His phone is too old for maps.",
+     "He isn't allowed to own one."
+    ],
+    "explain": "\"My phone ran out of battery last Tuesday. My head never has.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Map Behind Their Eyes",
+  "paragraphs": [
+   "Stop a black taxi in central London, name a small hotel in a side street, and watch what the driver does. Usually, it's nothing. No map, no phone, just a nod, and off you go. It looks like magic. In fact, it is the result of three or four years of extremely hard work.",
+   "Anyone who wants to drive one of London's famous taxis has to pass a test known as \"the Knowledge\". Learners must memorise around 25,000 streets within six miles of Charing Cross station, together with thousands of places of interest. Many of them spend years exploring the city on a motorbike, in all weathers. Then come the oral exams, politely called \"appearances\". In one study of 79 learners, only about half made it to the end.",
+   "Scientists at University College London wondered what all this learning does to a person's brain. In the year 2000, they reported that the back part of the hippocampus, an area which helps us to remember and to find our way, was larger in taxi drivers than in other people. But there was a problem. Had the streets changed the drivers' brains? Or were people who already had that kind of brain more likely to become taxi drivers?",
+   "So the team tried again. This time, they scanned a group of learners before they started and again three to four years later. At the beginning, there was no difference between those who would pass and those who wouldn't. At the end, there was: that part of the brain had grown, but only in the people who had qualified. The adult brain, it seems, can get used to almost anything if you give it enough practice.",
+   "There may be a price to pay, however. The newly qualified drivers did worse than other people on one memory test, in which they had to draw a complicated figure half an hour after seeing it. Perhaps even a brain has to make room.",
+   "Today, any phone can find a route in seconds, and some people wonder whether the Knowledge is still worth the trouble. The drivers have an answer ready. A phone knows where you want to go. It doesn't know that there's a football match tonight, that the bridge is always slow after the theatres close, or that you look like someone who is late for their own wedding."
+  ],
+  "glossary": [
+   {
+    "word": "nod",
+    "meaning": "a movement of the head up and down that means \"yes\"",
+    "es": "gesto afirmativo con la cabeza",
+    "ca": "gest afirmatiu amb el cap"
+   },
+   {
+    "word": "memorise",
+    "meaning": "learn something so well that you remember it exactly",
+    "es": "memorizar",
+    "ca": "memoritzar"
+   },
+   {
+    "word": "scanned",
+    "meaning": "took detailed pictures of the inside of the body with a machine",
+    "es": "escanearon",
+    "ca": "van escanejar"
+   },
+   {
+    "word": "qualified",
+    "meaning": "passed the exams that you need for a job",
+    "es": "obtuvieron el título, aprobaron",
+    "ca": "van obtenir el títol, van aprovar"
+   },
+   {
+    "word": "complicated",
+    "meaning": "with many parts, difficult to understand or copy",
+    "es": "complicado",
+    "ca": "complicat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is surprising about London taxi drivers, according to the first paragraph?",
+    "options": [
+     "They don't need to look at a map.",
+     "They refuse to go to small hotels.",
+     "They never speak to passengers."
+    ],
+    "explain": "\"No map, no phone, just a nod, and off you go.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Fewer than one in five of the learners in the study qualified.",
+    "answer": "false",
+    "explain": "\"Only about half made it to the end.\" Half is much more than one in five."
+   },
+   {
+    "type": "mcq",
+    "q": "Why wasn't the first study enough?",
+    "options": [
+     "It couldn't show what caused the difference.",
+     "It only looked at new drivers.",
+     "It used photos instead of scans."
+    ],
+    "explain": "\"Had the streets changed the drivers' brains?\" Or did they already have that kind of brain? The first study couldn't say."
+   },
+   {
+    "type": "tfng",
+    "q": "Before their training, the learners who later passed already had different brains.",
+    "answer": "false",
+    "explain": "\"At the beginning, there was no difference between those who would pass and those who wouldn't.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Qualified drivers were less good at remembering one kind of picture.",
+    "answer": "true",
+    "explain": "They \"did worse than other people on one memory test, in which they had to draw a complicated figure\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What do the drivers say about phones?",
+    "options": [
+     "They miss information that a person would notice.",
+     "They are too slow in the city centre.",
+     "They are only useful for tourists."
+    ],
+    "explain": "A phone \"doesn't know that there's a football match tonight\" or that you are late."
+   }
+  ]
+ }
+}

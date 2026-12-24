@@ -1,288 +1,678 @@
 {
- "songs": [
-  {
-   "title": "The Letter",
-   "topic": "Missing someone",
-   "grammar": "Past perfect",
-   "lines": [
-    "By the time your letter came, I ___ already gone,",
-    "The house was empty, but the radio was ___.",
-    "You'd written every word with care,",
-    "But no one ___ been waiting there.",
-    "I'd ___ the town a year before,",
-    "And locked behind me every ___.",
-    "If only I had known you'd write,",
-    "I ___ have stayed another night."
-   ],
-   "gaps": [
+  "songs": [
     {
-     "options": [
-      "had",
-      "have",
-      "was"
-     ],
-     "why": "Past perfect: the leaving happened before the letter came. I had already gone."
+      "title": "The Letter",
+      "topic": "Missing someone",
+      "grammar": "Past perfect",
+      "lines": [
+        "By the time your letter came, I ___ already gone,",
+        "The house was empty, but the radio was ___.",
+        "You'd written every word with care,",
+        "But no one ___ been waiting there.",
+        "I'd ___ the town a year before,",
+        "And locked behind me every ___.",
+        "If only I had known you'd write,",
+        "I ___ have stayed another night."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "had",
+            "have",
+            "was"
+          ],
+          "why": "Past perfect: the leaving happened before the letter came. I had already gone."
+        },
+        {
+          "options": [
+            "on",
+            "off",
+            "gone"
+          ],
+          "why": "The radio was on (but no one was there). \"On\" rhymes with \"gone\"."
+        },
+        {
+          "options": [
+            "had",
+            "has",
+            "have"
+          ],
+          "why": "Past perfect: no one had been waiting."
+        },
+        {
+          "options": [
+            "left",
+            "leaved",
+            "leave"
+          ],
+          "why": "Past perfect needs the past participle: I'd left."
+        },
+        {
+          "options": [
+            "door",
+            "window",
+            "gate"
+          ],
+          "why": "\"Door\" rhymes with \"before\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "had"
+          ],
+          "why": "Third conditional: if I had known, I would have stayed."
+        }
+      ]
     },
     {
-     "options": [
-      "on",
-      "off",
-      "gone"
-     ],
-     "why": "The radio was on (but no one was there). \"On\" rhymes with \"gone\"."
+      "title": "This Town",
+      "topic": "Cities and change",
+      "grammar": "The passive",
+      "lines": [
+        "This town was ___ on hills of stone,",
+        "Its secrets kept in brick and ___.",
+        "The bridges ___ painted gold and blue,",
+        "And every song was ___ by someone like you.",
+        "Now the old walls are being ___ down,",
+        "And glass towers rise across the ___.",
+        "But memories can't be bought or sold,",
+        "They're ___ in hearts that never grow old."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "built",
+            "build",
+            "building"
+          ],
+          "why": "Passive: was + past participle: was built."
+        },
+        {
+          "options": [
+            "bone",
+            "wood",
+            "glass"
+          ],
+          "why": "\"Bone\" rhymes with \"stone\"."
+        },
+        {
+          "options": [
+            "were",
+            "was",
+            "have"
+          ],
+          "why": "\"The bridges\" is plural: were painted."
+        },
+        {
+          "options": [
+            "written",
+            "wrote",
+            "writing"
+          ],
+          "why": "Passive: was + past participle: was written."
+        },
+        {
+          "options": [
+            "knocked",
+            "knocking",
+            "knock"
+          ],
+          "why": "Present continuous passive: are being + past participle."
+        },
+        {
+          "options": [
+            "town",
+            "city",
+            "sky"
+          ],
+          "why": "\"Town\" rhymes with \"down\"."
+        },
+        {
+          "options": [
+            "kept",
+            "keeping",
+            "keep"
+          ],
+          "why": "Passive: they're (are) + past participle: kept."
+        }
+      ]
     },
     {
-     "options": [
-      "had",
-      "has",
-      "have"
-     ],
-     "why": "Past perfect: no one had been waiting."
+      "title": "I Wish",
+      "topic": "Regret and hope",
+      "grammar": "Wish and the second conditional",
+      "lines": [
+        "I wish I ___ the words to say,",
+        "I'd tell you everything ___.",
+        "If I ___ braver, I would call,",
+        "Instead I'm staring at the ___.",
+        "I wish you ___ here by my side,",
+        "Then I wouldn't need to ___.",
+        "If you could see me now, you'd know,",
+        "I ___ never let you go."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "knew",
+            "know",
+            "have known"
+          ],
+          "why": "Wish about now: wish + past simple: I wish I knew."
+        },
+        {
+          "options": [
+            "today",
+            "yesterday",
+            "last year"
+          ],
+          "why": "\"Today\" fits the present wish and rhymes with \"say\"."
+        },
+        {
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "why": "Second conditional: if I were braver."
+        },
+        {
+          "options": [
+            "wall",
+            "door",
+            "phone"
+          ],
+          "why": "\"Wall\" rhymes with \"call\"."
+        },
+        {
+          "options": [
+            "were",
+            "are",
+            "will be"
+          ],
+          "why": "Wish about now: I wish you were here."
+        },
+        {
+          "options": [
+            "hide",
+            "hiding",
+            "hid"
+          ],
+          "why": "Need to + infinitive: need to hide. It rhymes with \"side\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "had"
+          ],
+          "why": "Second conditional: you'd know, I'd (would) never let you go."
+        }
+      ]
     },
     {
-     "options": [
-      "left",
-      "leaved",
-      "leave"
-     ],
-     "why": "Past perfect needs the past participle: I'd left."
+      "title": "She Told Me",
+      "topic": "Promises",
+      "grammar": "Reported speech",
+      "lines": [
+        "She told me that she ___ come back,",
+        "She said the sky was turning ___.",
+        "She asked me if I ___ wait,",
+        "And said that it was getting ___.",
+        "She told me that she ___ me well,",
+        "But there were secrets she couldn't ___.",
+        "Now every night I hear her say,",
+        "\"I'll come back to you some ___.\""
+      ],
+      "gaps": [
+        {
+          "options": [
+            "would",
+            "will",
+            "is"
+          ],
+          "why": "Reported speech: will → would."
+        },
+        {
+          "options": [
+            "black",
+            "dark",
+            "grey"
+          ],
+          "why": "\"Black\" rhymes with \"back\"."
+        },
+        {
+          "options": [
+            "would",
+            "will",
+            "do"
+          ],
+          "why": "Reported question: will you wait? → if I would wait."
+        },
+        {
+          "options": [
+            "late",
+            "early",
+            "cold"
+          ],
+          "why": "\"Late\" rhymes with \"wait\"."
+        },
+        {
+          "options": [
+            "knew",
+            "knows",
+            "know"
+          ],
+          "why": "Reported speech moves back: I know → she knew."
+        },
+        {
+          "options": [
+            "tell",
+            "say",
+            "speak"
+          ],
+          "why": "You tell a secret, and \"tell\" rhymes with \"well\"."
+        },
+        {
+          "options": [
+            "day",
+            "week",
+            "year"
+          ],
+          "why": "\"Some day\" means in the future. Here she speaks directly, so it's \"I'll\", not \"she would\"."
+        }
+      ]
     },
     {
-     "options": [
-      "door",
-      "window",
-      "gate"
-     ],
-     "why": "\"Door\" rhymes with \"before\"."
+      "title": "If Only",
+      "topic": "Regrets",
+      "grammar": "If only and the third conditional",
+      "lines": [
+        "If only I ___ you that night in the rain,",
+        "You wouldn't have ___ on that very last ___.",
+        "If I ___ been frightened of what you would say,",
+        "You might ___ been here with me today.",
+        "But \"if only\"'s a station where nobody stays,",
+        "So I'm packing my bag for some happier ___.",
+        "The past is a painting that's already dry,",
+        "But tomorrow is empty, and so is the sky."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "had called",
+            "called",
+            "would call"
+          ],
+          "why": "If only + past perfect: a regret about the past."
+        },
+        {
+          "options": [
+            "got",
+            "get",
+            "getting"
+          ],
+          "why": "Would have + past participle."
+        },
+        {
+          "options": [
+            "train",
+            "bus",
+            "boat"
+          ],
+          "why": "\"Train\" rhymes with \"rain\"."
+        },
+        {
+          "options": [
+            "hadn't",
+            "didn't",
+            "wouldn't"
+          ],
+          "why": "Third conditional: if + past perfect."
+        },
+        {
+          "options": [
+            "have",
+            "had",
+            "be"
+          ],
+          "why": "Might have + past participle."
+        },
+        {
+          "options": [
+            "days",
+            "times",
+            "years"
+          ],
+          "why": "\"Days\" rhymes with \"stays\"."
+        }
+      ]
     },
     {
-     "options": [
-      "would",
-      "will",
-      "had"
-     ],
-     "why": "Third conditional: if I had known, I would have stayed."
+      "title": "It Must Have Been the Moon",
+      "topic": "A kitchen mystery",
+      "grammar": "Must have, might have, can't have",
+      "lines": [
+        "Somebody's eaten the last of the cake,",
+        "It ___ have been Grandma: she wasn't ___.",
+        "It ___ have been Dad, though he says he's not sure,",
+        "There's a trail of crumbs leading up to my ___.",
+        "There's cream on my pillow, there's jam on my knee,",
+        "Oh no! It ___ have been nobody else but me!",
+        "I must have been ___ and eating asleep,",
+        "So lock up the kitchen: there's no cake to keep!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "can't",
+            "mustn't",
+            "needn't"
+          ],
+          "why": "We're sure that it's impossible: can't have been."
+        },
+        {
+          "options": [
+            "awake",
+            "asleep",
+            "alone"
+          ],
+          "why": "\"Awake\" rhymes with \"cake\"."
+        },
+        {
+          "options": [
+            "might",
+            "can",
+            "need"
+          ],
+          "why": "It's possible, but not certain: might have been."
+        },
+        {
+          "options": [
+            "door",
+            "bed",
+            "room"
+          ],
+          "why": "\"Door\" rhymes with \"sure\" in British English."
+        },
+        {
+          "options": [
+            "must",
+            "can",
+            "would"
+          ],
+          "why": "We have proof: must have been."
+        },
+        {
+          "options": [
+            "walking",
+            "walked",
+            "walk"
+          ],
+          "why": "Must have been + -ing."
+        }
+      ]
+    },
+    {
+      "title": "Just Like Me",
+      "topic": "Two of a kind",
+      "grammar": "So do I, neither do I",
+      "lines": [
+        "I'm always late, and so ___ you,",
+        "I've lost my keys, and you've lost yours, ___.",
+        "I can't sit still, and ___ can you,",
+        "We're dancing in the supermarket queue.",
+        "I don't like Mondays. \"Neither ___ I!\"",
+        "And neither of us knows how to say ___.",
+        "They say that opposites attract, it's true,",
+        "But I'd rather ___ somebody just like you."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "are",
+            "do",
+            "have"
+          ],
+          "why": "I'm late → so ARE you."
+        },
+        {
+          "options": [
+            "too",
+            "either",
+            "neither"
+          ],
+          "why": "Positive sentence: too. Negative sentence: either."
+        },
+        {
+          "options": [
+            "neither",
+            "so",
+            "either"
+          ],
+          "why": "Negative sentence: neither can you."
+        },
+        {
+          "options": [
+            "do",
+            "am",
+            "have"
+          ],
+          "why": "I don't like → neither DO I."
+        },
+        {
+          "options": [
+            "goodbye",
+            "hello",
+            "sorry"
+          ],
+          "why": "\"Goodbye\" rhymes with \"I\"."
+        },
+        {
+          "options": [
+            "have",
+            "to have",
+            "having"
+          ],
+          "why": "I'd rather + base verb."
+        }
+      ]
+    },
+    {
+      "title": "The Man Who Sold the Weather",
+      "topic": "A strange shop",
+      "grammar": "Relative clauses",
+      "lines": [
+        "I met an old man ___ coat was made of snow,",
+        "He could tell by the birds which way the wind would ___.",
+        "He sold me a cloud, ___ I keep in a jar,",
+        "And a small bit of sunshine to put in my ___.",
+        "The village ___ he lives isn't on any map,",
+        "He carries the thunder asleep in his lap.",
+        "So if you need rain on a day that's too bright,",
+        "Just ask for the man ___ delivers at night."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "whose",
+            "who",
+            "which"
+          ],
+          "why": "His coat → a man whose coat."
+        },
+        {
+          "options": [
+            "blow",
+            "turn",
+            "run"
+          ],
+          "why": "\"Blow\" rhymes with \"snow\"."
+        },
+        {
+          "options": [
+            "which",
+            "that",
+            "what"
+          ],
+          "why": "Extra information after a comma: which, never that."
+        },
+        {
+          "options": [
+            "car",
+            "pocket",
+            "bag"
+          ],
+          "why": "\"Car\" rhymes with \"jar\"."
+        },
+        {
+          "options": [
+            "where",
+            "which",
+            "that"
+          ],
+          "why": "The place where he lives."
+        },
+        {
+          "options": [
+            "who",
+            "whose",
+            "which"
+          ],
+          "why": "A person who does something."
+        }
+      ]
+    },
+    {
+      "title": "By the Time You Read This",
+      "topic": "The future",
+      "grammar": "Future perfect and future continuous",
+      "lines": [
+        "By the time you read this, I'll ___ crossed the wide sea,",
+        "I'll be ___ my tea with a wise chimpanzee.",
+        "This time tomorrow, I'll ___ standing in snow,",
+        "And I'll have ___ the worries I know.",
+        "By the end of the summer, I'll have learned how to ___,",
+        "And I'll dream every night in the language of France.",
+        "So don't you be sad when you see I'm not here:",
+        "I'll have found my way home by the end of the ___."
+      ],
+      "gaps": [
+        {
+          "options": [
+            "have",
+            "be",
+            "had"
+          ],
+          "why": "Future perfect: will have + past participle."
+        },
+        {
+          "options": [
+            "drinking",
+            "drink",
+            "drunk"
+          ],
+          "why": "Future continuous: will be + -ing."
+        },
+        {
+          "options": [
+            "be",
+            "have",
+            "been"
+          ],
+          "why": "Future continuous: this time tomorrow, I'll be standing."
+        },
+        {
+          "options": [
+            "forgotten",
+            "forgot",
+            "forget"
+          ],
+          "why": "Will have + past participle: forgotten."
+        },
+        {
+          "options": [
+            "dance",
+            "sing",
+            "swim"
+          ],
+          "why": "\"Dance\" rhymes with \"France\"."
+        },
+        {
+          "options": [
+            "year",
+            "week",
+            "summer"
+          ],
+          "why": "\"Year\" rhymes with \"here\"."
+        }
+      ]
+    },
+    {
+      "title": "Turn It Up",
+      "topic": "Noisy neighbours",
+      "grammar": "Phrasal verbs",
+      "lines": [
+        "When the day lets you ___, turn the music up loud,",
+        "When you're fed ___ with being just one of the ___.",
+        "Don't put ___ till tomorrow the dance of today,",
+        "Take off your shoes, and throw worries ___!",
+        "The neighbours came round, and they knocked at the door,",
+        "They said, \"Turn it down!\" Then they asked us for ___.",
+        "Now the whole of the street has joined in with the song,",
+        "It turns out they'd wanted to dance all along!"
+      ],
+      "gaps": [
+        {
+          "options": [
+            "down",
+            "off",
+            "out"
+          ],
+          "why": "Let somebody down = disappoint them."
+        },
+        {
+          "options": [
+            "up",
+            "out",
+            "off"
+          ],
+          "why": "Fed up with = tired of something."
+        },
+        {
+          "options": [
+            "crowd",
+            "people",
+            "team"
+          ],
+          "why": "\"Crowd\" rhymes with \"loud\"."
+        },
+        {
+          "options": [
+            "off",
+            "on",
+            "out"
+          ],
+          "why": "Put something off = do it later."
+        },
+        {
+          "options": [
+            "away",
+            "out",
+            "down"
+          ],
+          "why": "Throw away = get rid of. \"Away\" rhymes with \"today\"."
+        },
+        {
+          "options": [
+            "more",
+            "another",
+            "louder"
+          ],
+          "why": "\"More\" rhymes with \"door\"."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "This Town",
-   "topic": "Cities and change",
-   "grammar": "The passive",
-   "lines": [
-    "This town was ___ on hills of stone,",
-    "Its secrets kept in brick and ___.",
-    "The bridges ___ painted gold and blue,",
-    "And every song was ___ by someone like you.",
-    "Now the old walls are being ___ down,",
-    "And glass towers rise across the ___.",
-    "But memories can't be bought or sold,",
-    "They're ___ in hearts that never grow old."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "built",
-      "build",
-      "building"
-     ],
-     "why": "Passive: was + past participle: was built."
-    },
-    {
-     "options": [
-      "bone",
-      "wood",
-      "glass"
-     ],
-     "why": "\"Bone\" rhymes with \"stone\"."
-    },
-    {
-     "options": [
-      "were",
-      "was",
-      "have"
-     ],
-     "why": "\"The bridges\" is plural: were painted."
-    },
-    {
-     "options": [
-      "written",
-      "wrote",
-      "writing"
-     ],
-     "why": "Passive: was + past participle: was written."
-    },
-    {
-     "options": [
-      "knocked",
-      "knocking",
-      "knock"
-     ],
-     "why": "Present continuous passive: are being + past participle."
-    },
-    {
-     "options": [
-      "town",
-      "city",
-      "sky"
-     ],
-     "why": "\"Town\" rhymes with \"down\"."
-    },
-    {
-     "options": [
-      "kept",
-      "keeping",
-      "keep"
-     ],
-     "why": "Passive: they're (are) + past participle: kept."
-    }
-   ]
-  },
-  {
-   "title": "I Wish",
-   "topic": "Regret and hope",
-   "grammar": "Wish and the second conditional",
-   "lines": [
-    "I wish I ___ the words to say,",
-    "I'd tell you everything ___.",
-    "If I ___ braver, I would call,",
-    "Instead I'm staring at the ___.",
-    "I wish you ___ here by my side,",
-    "Then I wouldn't need to ___.",
-    "If you could see me now, you'd know,",
-    "I ___ never let you go."
-   ],
-   "gaps": [
-    {
-     "options": [
-      "knew",
-      "know",
-      "have known"
-     ],
-     "why": "Wish about now: wish + past simple: I wish I knew."
-    },
-    {
-     "options": [
-      "today",
-      "yesterday",
-      "last year"
-     ],
-     "why": "\"Today\" fits the present wish and rhymes with \"say\"."
-    },
-    {
-     "options": [
-      "were",
-      "am",
-      "will be"
-     ],
-     "why": "Second conditional: if I were braver."
-    },
-    {
-     "options": [
-      "wall",
-      "door",
-      "phone"
-     ],
-     "why": "\"Wall\" rhymes with \"call\"."
-    },
-    {
-     "options": [
-      "were",
-      "are",
-      "will be"
-     ],
-     "why": "Wish about now: I wish you were here."
-    },
-    {
-     "options": [
-      "hide",
-      "hiding",
-      "hid"
-     ],
-     "why": "Need to + infinitive: need to hide. It rhymes with \"side\"."
-    },
-    {
-     "options": [
-      "would",
-      "will",
-      "had"
-     ],
-     "why": "Second conditional: you'd know, I'd (would) never let you go."
-    }
-   ]
-  },
-  {
-   "title": "She Told Me",
-   "topic": "Promises",
-   "grammar": "Reported speech",
-   "lines": [
-    "She told me that she ___ come back,",
-    "She said the sky was turning ___.",
-    "She asked me if I ___ wait,",
-    "And said that it was getting ___.",
-    "She told me that she ___ me well,",
-    "But there were secrets she couldn't ___.",
-    "Now every night I hear her say,",
-    "\"I'll come back to you some ___.\""
-   ],
-   "gaps": [
-    {
-     "options": [
-      "would",
-      "will",
-      "is"
-     ],
-     "why": "Reported speech: will → would."
-    },
-    {
-     "options": [
-      "black",
-      "dark",
-      "grey"
-     ],
-     "why": "\"Black\" rhymes with \"back\"."
-    },
-    {
-     "options": [
-      "would",
-      "will",
-      "do"
-     ],
-     "why": "Reported question: will you wait? → if I would wait."
-    },
-    {
-     "options": [
-      "late",
-      "early",
-      "cold"
-     ],
-     "why": "\"Late\" rhymes with \"wait\"."
-    },
-    {
-     "options": [
-      "knew",
-      "knows",
-      "know"
-     ],
-     "why": "Reported speech moves back: I know → she knew."
-    },
-    {
-     "options": [
-      "tell",
-      "say",
-      "speak"
-     ],
-     "why": "You tell a secret, and \"tell\" rhymes with \"well\"."
-    },
-    {
-     "options": [
-      "day",
-      "week",
-      "year"
-     ],
-     "why": "\"Some day\" means in the future. Here she speaks directly, so it's \"I'll\", not \"she would\"."
-    }
-   ]
-  }
- ]
+  ]
 }

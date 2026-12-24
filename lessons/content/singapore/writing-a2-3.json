@@ -1,0 +1,84 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 3,
+ "genre": "Story",
+ "title": "A Surprise in the Garden",
+ "task": "One morning, you look out of the window. There is **a surprise in the garden** (or on the balcony, or in the street)! **What is it? What does it love doing? What happens next?** Write a short, funny **story**. Use **love, hate** or **enjoy + -ing**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Daisy Loves Shoes",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Last Saturday, I heard a strange noise. I looked out of the window, and there was a goat in our garden!",
+    "note": "Say **when** it was and **what you saw**."
+   },
+   {
+    "label": "What happened",
+    "text": "She was eating my dad's best shoe. \"I think she loves eating leather,\" said my sister. My dad enjoys running, but he hates losing. The goat was very fast! They ran round and round the tree for ten minutes.",
+    "note": "Tell the **funny part**. Use *love, enjoy, hate* + **-ing**."
+   },
+   {
+    "label": "End",
+    "text": "Then our neighbour opened her window and shouted, \"Daisy! Breakfast!\" The goat went home. Now my dad keeps his shoes on top of the fridge.",
+    "note": "Say **how it finished**."
+   }
+  ]
+ },
+ "useful": [
+  "Last…, I heard…",
+  "I looked out of the window, and…",
+  "It was eating…",
+  "It loves …-ing",
+  "My dad hates …-ing",
+  "Suddenly,",
+  "Then…",
+  "Now…"
+ ],
+ "think": [
+  "What was the surprise? What did it look like?",
+  "What does it love doing?",
+  "Who was angry? Who was happy?",
+  "How does the story finish?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "When? What did you see?",
+   "starters": [
+    "Last…, I heard…",
+    "I looked out of the window, and…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "The funny part",
+   "starters": [
+    "It was …-ing…",
+    "It loves …-ing",
+    "My … hates …-ing"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "How it finished",
+   "starters": [
+    "Then…",
+    "In the end,…",
+    "Now…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said when the story happened.",
+  "My reader can see the surprise.",
+  "I used **love, hate** or **enjoy** + **-ing** at least twice.",
+  "My verbs are in the past (for example: *heard, was, ran*).",
+  "My story has an ending."
+ ],
+ "improve": "Add what somebody **says** in your story (for example: *\"I hate running!\" said my dad.*)."
+}

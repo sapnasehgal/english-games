@@ -1,0 +1,145 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 3,
+ "title": "The Otters Next Door",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Arjun, who lives near a river in Singapore",
+  "script": "Good morning! It's six o'clock, and I'm in the garden in my pyjamas. Why? Because there are eight otters in our fish pond! They live in the river near our house, and they love swimming. They love eating fish, too. Our fish! Yesterday, we had ten fish, and today we have two. My mother is shouting, but my little sister is laughing. She loves taking photos of them. The biggest otter is looking at me now. He isn't afraid. You know, I don't like getting up early, but this is better than TV. OK, they're leaving. One, two, three, four… and the last one has a fish in its mouth. Goodbye, Goldie!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where are the otters?",
+    "options": [
+     "in Arjun's garden",
+     "in Arjun's kitchen",
+     "at the zoo"
+    ],
+    "explain": "\"I'm in the garden\" and \"there are eight otters in our fish pond!\""
+   },
+   {
+    "type": "mcq",
+    "q": "How many fish does the family have today?",
+    "options": [
+     "two",
+     "eight",
+     "ten"
+    ],
+    "explain": "\"Yesterday, we had ten fish, and today we have two.\""
+   },
+   {
+    "type": "tf",
+    "q": "Arjun's mother is happy about the otters.",
+    "answer": "false",
+    "explain": "\"My mother is shouting.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What doesn't Arjun like doing?",
+    "options": [
+     "getting up early",
+     "watching TV",
+     "taking photos"
+    ],
+    "explain": "\"I don't like getting up early.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Singapore's Favourite Families",
+  "paragraphs": [
+   "Singapore is a busy city with millions of people. But some of its most famous families don't live in flats. They live next to the water, and they have brown fur, strong tails and very sharp teeth. They're otters!",
+   "For many years, there were no otters in Singapore. Then the city cleaned its dirty rivers, and in the 1990s, the otters came back. Today, there are at least ten families. They love swimming, they enjoy playing, and most of all, they like eating fish. Each family has its own place by the water. Otters hate sharing, so sometimes two families fight.",
+   "Many people love watching them. The otters don't mind walking through the city, and sometimes the traffic stops for them. But not everybody is happy. Some otters visit gardens with ponds, because catching fish there is easy. So the city has some simple rules. Don't touch the otters. Don't give them food. Keep your dog close to you. And if you have a fish pond, build a strong fence!"
+  ],
+  "glossary": [
+   {
+    "word": "fur",
+    "meaning": "the soft hair on an animal's body",
+    "es": "pelaje, pelo",
+    "ca": "pelatge, pèl"
+   },
+   {
+    "word": "tails",
+    "meaning": "the long parts at the back of animals",
+    "es": "colas",
+    "ca": "cues"
+   },
+   {
+    "word": "sharing",
+    "meaning": "using something together with other people",
+    "es": "compartir",
+    "ca": "compartir"
+   },
+   {
+    "word": "ponds",
+    "meaning": "small areas of water in gardens or parks",
+    "es": "estanques",
+    "ca": "basses, estanys"
+   },
+   {
+    "word": "fence",
+    "meaning": "a kind of wall made of wood or metal around a garden",
+    "es": "valla",
+    "ca": "tanca"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where do the otters live?",
+    "options": [
+     "next to the water",
+     "in people's flats",
+     "in a big zoo"
+    ],
+    "explain": "\"They live next to the water.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When did the otters come back to Singapore?",
+    "options": [
+     "when the rivers were clean",
+     "when the fish came back",
+     "when the city built a zoo"
+    ],
+    "explain": "\"Then the city cleaned its dirty rivers, and in the 1990s, the otters came back.\""
+   },
+   {
+    "type": "tf",
+    "q": "Each otter family has its own place by the water.",
+    "answer": "true",
+    "explain": "\"Each family has its own place by the water.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do otters hate?",
+    "options": [
+     "sharing",
+     "swimming",
+     "playing"
+    ],
+    "explain": "\"Otters hate sharing, so sometimes two families fight.\""
+   },
+   {
+    "type": "tf",
+    "q": "People in Singapore can give food to the otters.",
+    "answer": "false",
+    "explain": "\"Don't give them food.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do some otters visit gardens?",
+    "options": [
+     "It's easy to catch fish there.",
+     "They like sleeping there.",
+     "They want to play with dogs."
+    ],
+    "explain": "\"Some otters visit gardens with ponds, because catching fish there is easy.\""
+   }
+  ]
+ }
+}

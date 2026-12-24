@@ -1,0 +1,156 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 3,
+ "title": "Goblins, Ghosts and One Honest Official",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Rowan, who runs a ghost walk in Seoul",
+  "script": "Good evening, and welcome to the only ghost walk in Seoul that comes with a warning: the ghosts are extremely badly behaved. I don't mean terrifying. I mean rude. If you grew up on European ghosts, you'll be expecting white sheets, sad violins, somebody who died for love. Not here. In the old stories, goblins turn up uninvited, they won't leave, and they complain about the service. My favorite source is a governor of this very city, a gentleman called Im Bang. He'd come first in his exams, he'd served the king, and he was nearly eighty when they gave him Seoul to look after. And this same man wrote about devils with precisely the care that he might have given to a tax report. Place, date, number of witnesses, height of monster. When he isn't sure of something, he says so. I find that irresistible. He never tries to frighten you. He simply files the report. And that, if you want my professional opinion, is why the stories still work. Somebody who screams that he's seen a ghost is an entertainer. Somebody who tells you, quite calmly, that there were three of them, and that they were hungry? Well, I'd check the cupboard. Shall we? Do keep to the left. The previous group didn't.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "According to Rowan, how do Korean goblins differ from European ghosts?",
+    "options": [
+     "They have shocking manners.",
+     "They are much more frightening.",
+     "They only visit people in love."
+    ],
+    "explain": "\"I don't mean terrifying. I mean rude.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Rowan admire about Im Bang?",
+    "options": [
+     "He describes strange things in a sober way.",
+     "He proves that ghosts don't exist.",
+     "He knows how to frighten his readers."
+    ],
+    "explain": "\"He never tries to frighten you. He simply files the report.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Im Bang claimed that he had seen three goblins himself.",
+    "answer": "ng",
+    "explain": "Rowan tells us how he wrote, but not whether he had seen anything himself."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the effect of the guide's last sentence?",
+    "options": [
+     "It hints that something happened to them.",
+     "It politely asks people to walk faster.",
+     "It apologizes for an earlier mistake."
+    ],
+    "explain": "\"The previous group didn't.\" He leaves the rest to our imagination."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "\"Since You Treat Guests Thus\"",
+  "paragraphs": [
+   "In 1719, a respectable gentleman in his eightieth year became governor of Seoul. Im Bang had come first in his examinations, served his king, and given nobody the slightest reason to suspect him of anything. He also collected ghosts. His stories survived in handwritten copies, and some two hundred years later, an old manuscript reached a missionary called James Gale, who published them in English in 1913. The scene below concerns a soldier, Yee Man-ji, who has moved into an official residence that several of his predecessors left in coffins.",
+   "> One night his wife was in the inner room while he was alone in the public office with a light burning before him. In the second watch or thereabout, a strange-looking object came out of the inner quarters. It looked like the stump of a tree wrapped in black sackcloth.[1] There was no outline or definite shape to it, and it came jumping along and sat itself immediately before Yee Man-ji. Also two other objects came following in its wake, shaped just like the first one. The three then sat in a row before Yee, coming little by little closer and closer to him.",
+   "> Yee moved away till he had backed up against the wall and could go no farther. Then he said, \"Who are you, anyhow; what kind of devil, pray, that you dare to push towards me so in my office? If you have any complaint or matter to set right, say so, and I'll see to it.\"",
+   "> The middle devil said in reply, \"I'm hungry, I'm hungry, I'm hungry.\"",
+   "There is a great deal to admire here, beginning with the captain's manners. Confronted by three tree stumps in mourning, he does not scream. He inquires. \"If you have any complaint or matter to set right, say so, and I'll see to it\" is the sentence of a man who has spent years behind a desk, and for whom a devil is merely a member of the public without an appointment.",
+   "The goblins, meanwhile, ought to be the terror of the province, and they turn out to want their supper. The repetition is perfect. Said once, it would be a request; twice, a complaint; three times, it is a toddler. What follows does the captain less credit. He promises them food, mutters a magic formula, and then swings his fist at the nearest guest, who dodges, so that he hits the floor and cuts his hand. It is at this point that the visitors leave, not beaten but offended:",
+   "> Then they all shouted, \"We'll go, we'll go, since you treat guests thus.\" At once they bundled out of the room and disappeared.",
+   "Part of the charm, for a modern reader, lies in the translation. Gale had the English of 1913 at his disposal, with its *pray* and its *thus*, and he mixed the grand with the homely without blinking: goblins who speak like insulted dukes, and who then *bundle out of the room* like schoolchildren. Change one word, and the effect collapses. \"We're leaving, because that's how you treat guests\" is correct, clear, and completely dead. Style isn't a coat that a story puts on. It's the way it walks.",
+   "The captain, to his credit, learns. The next day, he serves the goblins a proper feast, and they never come back. A note after the story explains, in the tone of an official circular, that men are killed not so much because goblins are wicked as because men are afraid of them. It is oddly sensible advice. In another tale, having described a mysterious boy whom ten strong men with ropes could not move, the governor considers what the creature might have been, and then admits, \"we cannot definitely say. Strange, indeed!\" One can only wish that more officials would."
+  ],
+  "footnotes": [
+   "*Second watch*: a part of the night, about ten o'clock in the evening. *Sackcloth*: rough material that people wore when somebody had died. *Pray* here means *please tell me*, and *thus* means *in this way*."
+  ],
+  "glossary": [
+   {
+    "word": "predecessors",
+    "meaning": "the people who had a job before somebody else",
+    "es": "predecesores",
+    "ca": "predecessors"
+   },
+   {
+    "word": "coffins",
+    "meaning": "boxes in which dead people are buried",
+    "es": "ataúdes",
+    "ca": "taüts"
+   },
+   {
+    "word": "stump",
+    "meaning": "the part of a tree that is left after it has been cut down",
+    "es": "tocón",
+    "ca": "soca"
+   },
+   {
+    "word": "toddler",
+    "meaning": "a very young child who is just learning to walk",
+    "es": "niño pequeño",
+    "ca": "nen petit"
+   },
+   {
+    "word": "dodges",
+    "meaning": "moves quickly to avoid being hit",
+    "es": "esquiva",
+    "ca": "esquiva"
+   },
+   {
+    "word": "circular",
+    "meaning": "an official letter sent to many people",
+    "es": "circular",
+    "ca": "circular"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How is Im Bang presented in the first paragraph?",
+    "options": [
+     "as an unlikely person to write about ghosts",
+     "as a man with a secret criminal past",
+     "as a writer who was famous in his lifetime"
+    ],
+    "explain": "He was \"a respectable gentleman\" who had \"given nobody the slightest reason to suspect him of anything\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer find funny about the captain's words?",
+    "options": [
+     "He speaks to the devils as an office worker would.",
+     "He pretends that he can't see them.",
+     "He is too frightened to finish his sentence."
+    ],
+    "explain": "For him, \"a devil is merely a member of the public without an appointment\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The captain manages to hit one of the goblins.",
+    "answer": "false",
+    "explain": "The nearest one \"dodges, so that he hits the floor and cuts his hand\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer rewrite the goblins' last line in modern English?",
+    "options": [
+     "to show how much depends on style",
+     "to correct a mistake in the translation",
+     "to help readers who don't know old words"
+    ],
+    "explain": "\"Change one word, and the effect collapses.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The goblins return to the house after the feast.",
+    "answer": "false",
+    "explain": "\"They never come back.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The writer respects Im Bang for admitting that he isn't sure.",
+    "answer": "true",
+    "explain": "\"One can only wish that more officials would.\""
+   }
+  ]
+ }
+}
