@@ -111,7 +111,7 @@
 <script src="shared/cove-cards.js?v=20261218b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224a"></script>
+<script src="shared/cove-auth.js?v=20261224b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -228,11 +228,13 @@ function render() {
 }
 
 /* ---------- Students ---------- */
-// Age from the birthday (month + year, update 14). 14+ may give permissions themselves.
+// Age from the birthday (month + year, update 14), country (update 18), and who gives permission: the rule is in cove-auth.js (signAge)
+const COUNTRY = { ES: "Spain", US: "USA", other: "another country" };
+const usUnder13 = (p) => !!p && p.lives_in === "US" && Cove.Auth.isAtLeast(p, 13) === false;   // US law (COPPA): check that it was a parent who signed
 function ageHTML(p) {
   if (!p || !p.birth_year || !p.birth_month) return '<span class="tag none">not given</span>';
-  const t = new Date(); let a = t.getFullYear() - p.birth_year - (t.getMonth() + 1 < p.birth_month ? 1 : 0);
-  return `${a}${a >= 14 ? ' <span class="tag ok" title="Can give permissions themselves">14+</span>' : ""}`;
+  const t = new Date(), a = t.getFullYear() - p.birth_year - (t.getMonth() + 1 < p.birth_month ? 1 : 0);
+  return `${a}${COUNTRY[p.lives_in] ? " · " + COUNTRY[p.lives_in] : ""} ${Cove.Auth.canSignAlone(p) ? '<span class="tag ok" title="Old enough to give permission without a parent">can sign</span>' : '<span class="tag none" title="A parent or guardian gives permission">parent signs</span>'}`;
 }
 const SHARE_TXT = { none: "keep private", students: "🔒 logged-in students", public: "🌍 public + promotion" };
 function renderStudents() {
@@ -661,14 +663,20 @@ function renderStories() {
 function renderConsent() {
   const waiting = D.consent.filter((c) => !c.approved), ok = D.consent.filter((c) => c.approved);
   const noForm = D.students.filter((s) => s.profile && !D.consent.some((c) => c.user_id === s.id));
+  const formWarning = (c) => {
+    const p = (student(c.user_id) || {}).profile;
+    if (c.signed_by === "student14" && Cove.Auth.canSignAlone(p) === false) return '<p class="oops" style="margin:8px 0 0">👪 This student is too young to sign alone. Please ask a parent or guardian to fill in the form.</p>';
+    if (usUnder13(p) && !c.note) return '<p class="oops" style="margin:8px 0 0">📞 This student lives in the USA and is 12 or younger. US law asks you to check that it was a parent who signed: a short video call with them, or the form signed on paper and sent back as a scan.</p>';
+    return "";
+  };
   const formHTML = (c) => `<div class="card" style="padding:14px 16px">
       <div class="row" style="margin:0;justify-content:space-between">${whoHTML(c.user_id)}${c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">waiting for you</span>'}</div>
       <p style="margin:10px 0 0;line-height:1.6">🎤 Recordings: <b>${c.recordings === false ? "no" : "yes"}</b>${"story_share" in c ? ` · ✍️ Story Wall: <b>${SHARE_TXT[c.story_share] || "keep private"}</b>` : ""} · age ${ageHTML((student(c.user_id) || {}).profile)}</p>
-      <p style="margin:6px 0 0;line-height:1.6">${c.signed_at ? `Signed by <b>${esc(c.signer_name || "")}</b> (${c.signed_by === "student14" ? "the student, aged 14+" : esc(c.relationship || "parent/guardian")}) on ${when(c.signed_at)} · typed signature: “${esc(c.signature || "")}” · form ${esc(c.form_version || "")}` : `Added by hand on ${day(c.given_on)} (paper or email form)`}${c.note ? `<br><span class="muted">Note: ${esc(c.note)}</span>` : ""}</p>
+      <p style="margin:6px 0 0;line-height:1.6">${c.signed_at ? `Signed by <b>${esc(c.signer_name || "")}</b> (${c.signed_by === "student14" ? "the student" : esc(c.relationship || "parent/guardian")}) on ${when(c.signed_at)} · typed signature: “${esc(c.signature || "")}” · form ${esc(c.form_version || "")}` : `Added by hand on ${day(c.given_on)} (paper or email form)`}${c.note ? `<br><span class="muted">Note: ${esc(c.note)}</span>` : ""}</p>${formWarning(c)}
       <div class="row">${c.approved ? `<button class="btn ghost small" type="button" data-approve="${c.user_id}" data-v="0">Switch off</button>` : `<button class="btn small" type="button" data-approve="${c.user_id}" data-v="1">✓ Approve</button>`}
         <button class="btn ghost small" type="button" data-remove="${c.user_id}">Remove form</button></div></div>`;
   $("panel").innerHTML = `<h2>👪 Permission forms</h2>
-    <p class="muted">Families fill in the form on the site: Part 1 voice recordings, Part 2 Story Swap stories on the Story Wall. Check it (for example with a quick message to the family), then approve it. Only then does it count. If a family changes their answers, the form comes back here to check again. Students aged 14+ can sign it themselves, and can share their own stories without a form.</p>
+    <p class="muted">Families fill in the form on the site: Part 1 voice recordings, Part 2 Story Swap stories on the Story Wall. Check it (for example with a quick message to the family), then approve it. Only then does it count. If a family changes their answers, the form comes back here to check again. Who signs? A parent or guardian for students aged 13 or younger in Spain and the USA, and 15 or younger in other countries. Older students can sign it themselves, and can share their own stories without a form.</p>
     <h3>Waiting for you (${waiting.length})</h3>${waiting.length ? waiting.map(formHTML).join("") : '<div class="empty">No forms waiting.</div>'}
     <h3>Approved (${ok.length})</h3>${ok.length ? ok.map(formHTML).join("") : '<div class="empty">None yet.</div>'}
     <h3>Got a paper or emailed form?</h3>
@@ -677,10 +685,16 @@ function renderConsent() {
       <button class="btn small" id="paperAdd" type="button">Add and approve</button><span id="paperMsg"></span></div>`;
   $("panel").querySelectorAll("[data-approve]").forEach((b) => b.onclick = async () => {
     b.disabled = true;
-    const v = b.dataset.v === "1";
-    const { error } = await db().from("speaking_consent").update({ approved: v }).eq("user_id", b.dataset.approve);
+    const v = b.dataset.v === "1", form = D.consent.find((c) => c.user_id === b.dataset.approve), change = { approved: v };
+    // USA, 12 or younger: write down how you checked that a parent signed (kept in the note)
+    if (v && !form.note && usUnder13((student(form.user_id) || {}).profile)) {
+      const how = (prompt("How did you check that a parent or guardian signed? For example: video call with the mother, 14 January") || "").trim();
+      if (!how) { b.disabled = false; return; }
+      change.note = "Parent checked: " + how.slice(0, 180);
+    }
+    const { error } = await db().from("speaking_consent").update(change).eq("user_id", b.dataset.approve);
     if (error) { b.disabled = false; alert("Couldn't save: " + error.message); return; }
-    D.consent.find((c) => c.user_id === b.dataset.approve).approved = v;
+    Object.assign(form, change);
     render();
   });
   $("panel").querySelectorAll("[data-remove]").forEach((b) => b.onclick = async () => {
@@ -750,7 +764,7 @@ async function allRecordings() {
 function downloadCSV(kind) {
   const nm = (id) => nameOf(student(id)), nick = (id) => (student(id).profile || {}).nickname || "", mail = (id) => student(id).email || "";
   const sets = {
-    students: [["name", "nickname", "email", "level", "member_since", "last_active", "stamps", "writing", "talks"], D.students.map((s) => [nameOf(s), nick(s.id), s.email || "", (s.profile || {}).level || "", (s.profile || {}).member_since || "", (s.profile || {}).last_active_at || "", D.stamps.filter((x) => x.user_id === s.id).length, D.writing.filter((x) => x.user_id === s.id).length, D.speaking.filter((x) => x.user_id === s.id).length])],
+    students: [["name", "nickname", "email", "level", "birth_month", "birth_year", "lives_in", "member_since", "last_active", "stamps", "writing", "talks"], D.students.map((s) => [nameOf(s), nick(s.id), s.email || "", (s.profile || {}).level || "", (s.profile || {}).birth_month || "", (s.profile || {}).birth_year || "", COUNTRY[(s.profile || {}).lives_in] || "", (s.profile || {}).member_since || "", (s.profile || {}).last_active_at || "", D.stamps.filter((x) => x.user_id === s.id).length, D.writing.filter((x) => x.user_id === s.id).length, D.speaking.filter((x) => x.user_id === s.id).length])],
     writing: [["date", "name", "nickname", "email", "place", "level", "draft", "status", "piece_id", "words", "text", "corrected_text", "tips", "feedback_date", "notes"], D.writing.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.draft || 1, statusOf(r), r.first_id || r.id, r.word_count, r.text, r.corrected_text || "", r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     speaking: [["date", "name", "nickname", "email", "place", "level", "seconds", "file", "feedback", "feedback_date", "notes"], D.speaking.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.seconds, r.audio_path, r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     stamps: [["name", "nickname", "place", "level", "score", "earned_on"], D.stamps.map((r) => [nm(r.user_id), nick(r.user_id), placeName(r.place_id), r.level, r.pct, r.earned_on])],

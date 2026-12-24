@@ -45,7 +45,7 @@
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Permission form<small>For parents, guardians and students 14+</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Permission form<small>For parents, guardians and older students</small></span></a>
   <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage">
@@ -57,18 +57,18 @@
 <script src="shared/privacy-contact.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224a"></script>
+<script src="shared/cove-auth.js?v=20261224b"></script>
 <script>
 /* Permission form (two parts since update 14):
    🎤 recordings: the student may send voice recordings to Dr. Sapna (speaking_consent.recordings)
    ✍️ Story Swap: finished stories may go on the Story Wall: 'none' / 'students' / 'public' (speaking_consent.story_share)
    Signing adds a row (approved = false); Dr. Sapna checks it and approves it on the Teacher page.
    Changing the answers sends it back to her. Withdrawing deletes the form and the recordings. */
-const FORM_VERSION = "2026-12-23";
+const FORM_VERSION = "2026-12-24";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
-const back = /^(lessons\/speaking\.html\?[\w=&-]*|my-writing\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
+const back = /^(lessons\/speaking\.html\?[\w=&-]*|my-writing\.html|profile\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
 const backBtn = () => back ? `<a class="btn primary" href="${esc(back)}">← Back</a>` : `<a class="btn primary" href="index.html">Back to the map</a>`;
 const day = (d) => new Date(d).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" });
 const SHARE = {
@@ -113,13 +113,16 @@ async function render() {
     doc.innerHTML = `<h1>Permission form</h1><div class="status none">We couldn't load the form just now. Please check your internet and try again in a moment.</div>`;
     return;
   }
+  // The age rule is in cove-auth.js: 14 in Spain and the USA, 16 in other countries
+  const alone = A.canSignAlone(p), age = A.signAge(p);   // alone: true / false / null (birthday not known)
+  const usUnder13 = p.lives_in === "US" && A.isAtLeast(p, 13) === false;   // US law (COPPA): check that it was a parent who signed
   const twoParts = !c || "story_share" in c;   // before update 14 the form only had the recordings part
   if (c && !changing) {
     const rec = c.recordings !== false, share = c.story_share || "none";
     doc.innerHTML = `<h1>Permission form for ${student}</h1>
       ${c.approved
         ? `<div class="status ok">✅ <b>Thank you: Dr. Sapna has checked this form.</b>${c.signed_at ? `<br><small>Signed by ${esc(c.signer_name || "")} on ${day(c.signed_at)}</small>` : ""}</div>`
-        : `<div class="status wait">⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.<br><small>Signed by ${esc(c.signer_name || "")} on ${c.signed_at ? day(c.signed_at) : ""}</small></div>`}
+        : `<div class="status wait">⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.${usUnder13 ? " For children aged 12 or younger in the USA, the law asks her to check that a parent or guardian signed, so she'll contact you: a short video call is enough." : ""}<br><small>Signed by ${esc(c.signer_name || "")} on ${c.signed_at ? day(c.signed_at) : ""}</small></div>`}
       <ul class="answers"><li>🎤 <b>Voice recordings:</b> ${rec ? `Yes, ${student} may send recordings to Dr. Sapna` : "No recordings"}</li>
         ${twoParts ? `<li>✍️ <b>Stories and writing on the Story Wall:</b> ${esc(SHARE[share])}</li>` : ""}</ul>
       <div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div>
@@ -136,10 +139,9 @@ async function render() {
     };
     return;
   }
-  const age14 = A.is14Plus ? A.is14Plus(p) : null;   // true / false / null (birthday not known)
   const rec0 = c ? c.recordings !== false : true, share0 = c ? (c.story_share || "none") : "none";
   doc.innerHTML = `<h1>${c ? "Change the permission form" : "Permission form"}</h1>
-    <p class="hello">👪 <b>Student: please give this device to your parent or guardian.</b>${age14 === false ? "" : " If you are 14 or older, you can fill it in yourself."}</p>
+    <p class="hello">${alone ? `✅ <b>You're ${age} or older, so you can fill in this form yourself.</b> A parent or guardian can do it too.` : `👪 <b>Student: please give this device to your parent or guardian.</b>${alone === null ? ` If you are ${age} or older, you can fill it in yourself.` : ""}`}</p>
     <form id="form" autocomplete="off">
     <div class="part"><h2>Part 1 · 🎤 Voice recordings</h2>${REC_FACTS}
       <label class="choice"><input type="radio" name="rec" value="yes" ${rec0 ? "checked" : ""}><span>Yes, ${student} may send voice recordings to Dr. Sapna for feedback</span></label>
@@ -148,9 +150,10 @@ async function render() {
       ${["none", "students", "public"].map((k) => `<label class="choice"><input type="radio" name="share" value="${k}" ${k === share0 ? "checked" : ""}><span>${esc(SHARE[k])}${k === "public" ? "<small>For example on The Teaching Cove's website or social media. Always under the nickname only.</small>" : ""}</span></label>`).join("")}</div>` : ""}
     <h2>Who is filling in this form?</h2>
     <div class="who">
-      <label><input type="radio" name="who" value="parent" checked><span>I'm a parent or guardian<small>of ${student}</small></span></label>
-      ${age14 === false ? "" : `<label><input type="radio" name="who" value="student14"><span>I'm the student<small>and I'm 14 or older</small></span></label>`}
+      <label><input type="radio" name="who" value="parent" ${alone ? "" : "checked"}><span>I'm a parent or guardian<small>of ${student}</small></span></label>
+      ${alone === false ? "" : `<label><input type="radio" name="who" value="student14" ${alone ? "checked" : ""}><span>I'm the student<small>and I'm ${age} or older</small></span></label>`}
     </div>
+    <p class="muted">A parent or guardian needs to sign for students aged 13 or younger in Spain and the USA, and for students aged 15 or younger in other countries.</p>
       <div class="field"><label for="name">Your full name</label><input id="name" maxlength="120" required></div>
       <div class="field" id="relField"><label for="rel">Relationship to the student</label>
         <select id="rel"><option value="">Choose…</option><option>Mother</option><option>Father</option><option>Legal guardian</option><option>Other carer with parental responsibility</option></select></div>
@@ -165,11 +168,13 @@ async function render() {
     </form>${ENDNOTE}`;
   if ($("cancelChange")) $("cancelChange").onclick = () => { changing = false; render(); };
   const who = () => document.querySelector('input[name="who"]:checked').value;
-  document.querySelectorAll('input[name="who"]').forEach((r) => r.onchange = () => {
+  const showWho = () => {
     const parent = who() === "parent";
     $("relField").hidden = !parent;
-    $("agreeWho").textContent = parent ? `I am the parent or legal guardian of ${student.replace(/&amp;/g, "&")}.` : "I am the student named on this account, and I am 14 years old or older.";
-  });
+    $("agreeWho").textContent = parent ? `I am the parent or legal guardian of ${student.replace(/&amp;/g, "&")}.` : `I am the student named on this account, and I am ${age} years old or older.`;
+  };
+  document.querySelectorAll('input[name="who"]').forEach((r) => r.onchange = showWho);
+  showWho();
   $("form").onsubmit = async (e) => {
     e.preventDefault();
     const name = $("name").value.trim(), sig = $("sig").value.trim(), parent = who() === "parent";
@@ -184,7 +189,7 @@ async function render() {
     if (c && c.recordings !== false && !rec && !confirm("You chose no recordings. This deletes the recordings already sent. Carry on?")) return;
     $("send").disabled = true; $("msg").textContent = "";
     try {
-      const fields = { signed_by: who(), signer_name: name, relationship: parent ? $("rel").value : "self (14+)", signature: sig, form_version: FORM_VERSION };
+      const fields = { signed_by: who(), signer_name: name, relationship: parent ? $("rel").value : `self (${age}+)`, signature: sig, form_version: FORM_VERSION };
       if (twoParts) Object.assign(fields, { recordings: rec, story_share: share });
       await A.submitConsent(fields, !!c);
       changing = false;

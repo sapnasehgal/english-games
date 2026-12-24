@@ -297,9 +297,15 @@
     };
     // Birthday: month + year (update 14). Students only; before update 14 the columns don't exist (see below).
     if ("birth_year" in profile) Object.assign(row, { birth_year: profile.birth_year || null, birth_month: profile.birth_month || null });
+    // Where they live: 'ES' | 'US' | 'other' (update 18). Before update 18 the column doesn't exist (see below).
+    if ("lives_in" in profile) row.lives_in = profile.lives_in || null;
     // Players' directory (update 11). Before update 11 is run these columns don't exist: save without them.
     if ("blurb" in profile) Object.assign(row, { blurb: profile.blurb || null, in_directory: !!profile.in_directory, directory_fields: profile.directory_fields || [] });
     let { data, error } = await supabase.from("profiles").upsert(row).select().single();
+    if (error && "lives_in" in row && /lives_in/i.test(error.message || "")) {
+      delete row.lives_in;
+      ({ data, error } = await supabase.from("profiles").upsert(row).select().single());
+    }
     if (error && "birth_year" in row && /birth_/i.test(error.message || "")) {
       delete row.birth_year; delete row.birth_month;
       ({ data, error } = await supabase.from("profiles").upsert(row).select().single());
@@ -546,14 +552,21 @@
     const d1 = await withTimeout(supabase.from("speaking_submissions").delete().eq("user_id", state.user.id), 12000);
     if (d1.error) throw d1.error;
   }
-  // 14 or older? From the profile's birth month + year (counted from the last day of that month). null = not known.
-  function is14Plus(p) {
+  // From what age may a student give permission without a parent? (update 18; the same rule is in the database: can_sign_alone)
+  // Spain 14 · USA 14 (US law says 13, but The Teaching Cove is in Spain) · another country 16 (EU countries choose 13 to 16)
+  function signAge(p) {
     p = p || state.profile;
-    if (!p || !p.birth_year || !p.birth_month) return null;
-    const turns14 = new Date(p.birth_year + 14, p.birth_month, 0);   // last day of the birth month, 14 years on
-    const t = new Date(); t.setHours(0, 0, 0, 0);
-    return turns14 <= t;
+    if (p && !("lives_in" in p)) return 14;   // before update 18: 14 everywhere
+    return p && (p.lives_in === "ES" || p.lives_in === "US") ? 14 : 16;
   }
+  // Has the student reached this age? From the birth month + year (counted from the last day of that month). null = not known.
+  function isAtLeast(p, years) {
+    if (!p || !p.birth_year || !p.birth_month) return null;
+    const t = new Date(); t.setHours(0, 0, 0, 0);
+    return new Date(p.birth_year + years, p.birth_month, 0) <= t;
+  }
+  // true = old enough to give permission alone, false = needs a parent or guardian, null = birthday not known
+  function canSignAlone(p) { p = p || state.profile; return isAtLeast(p, signAge(p)); }
   // Withdraw permission: delete the student's recordings (files + rows), then the form
   async function withdrawConsent() {
     if (!supabase || !state.user) throw new Error("Please log in first.");
@@ -644,7 +657,9 @@
     hasSpeakingConsent,
     getSpeakingConsent,
     submitConsent,
-    is14Plus,
+    signAge,
+    isAtLeast,
+    canSignAlone,
     withdrawConsent,
     saveSpeaking,
     getMySpeaking,
@@ -687,9 +702,9 @@
         global.location.replace(ROOT + "profile.html");
         return;
       }
-      // Birthday (month + year) is required for students (update 14): ask for it once the column exists
+      // Birthday (update 14) and where they live (update 18) are required for students: ask once the columns exist
       const p = state.profile;
-      if (state.user && p && !state.isTeacher && "birth_year" in p && !p.birth_year && !/\/(profile|privacy|consent)\.html$/.test(global.location.pathname)) {
+      if (state.user && p && !state.isTeacher && (("birth_year" in p && !p.birth_year) || ("lives_in" in p && !p.lives_in)) && !/\/(profile|privacy|consent)\.html$/.test(global.location.pathname)) {
         global.location.replace(ROOT + "profile.html?birthday=1");
       }
     });

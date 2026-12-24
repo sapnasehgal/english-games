@@ -98,7 +98,7 @@
 <div class="overlay" id="permBox" data-no-reopen role="dialog" aria-modal="true" aria-labelledby="permTitle">
   <div class="dialog">
     <h2 id="permTitle">👪 Saving your talks needs permission</h2>
-    <p>You can practise and listen to yourself right away. To <b>send</b> a talk to Dr. Sapna for feedback, a parent or guardian needs to sign a short permission form first (or you, if you're 14 or older). It takes 2 minutes.</p>
+    <p>You can practise and listen to yourself right away. To <b>send</b> a talk to Dr. Sapna for feedback, <span id="permWho">a parent or guardian needs to sign a short permission form first</span>. It takes 2 minutes.</p>
     <div class="actions"><a class="btn primary big" id="permGo" href="#">👪 Get a parent</a><button class="btn ghost big" type="button" id="permLater">Do this later</button></div>
   </div>
 </div>
@@ -109,7 +109,7 @@
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261224a"></script>
+<script src="../shared/cove-auth.js?v=20261224b"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -413,7 +413,7 @@ async function renderSend() {
   if (!A?.state.user) { box.innerHTML = '🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.'; return; }
   let c = null;
   try { c = await A.getSpeakingConsent(); } catch (e) { c = null; }
-  if (!c) { box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form from a parent or guardian (or from you, if you're 14+). Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">👪 Get a parent</a></div>`; return; }
+  if (!c) { const alone = A.canSignAlone(); box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? '. You\'re old enough to sign it yourself' : ' from a parent or guardian'}. Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">${alone ? '📝 Open the form' : '👪 Get a parent'}</a></div>`; return; }
   if (c.recordings === false) { box.innerHTML = `📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. A parent or guardian can change this on the <a href="${consentURL()}">permission form</a>. Your practice still counts for your stamp!`; return; }
   if (!c.approved) { box.innerHTML = '⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. Your practice still counts for your stamp!'; return; }
   if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
@@ -440,6 +440,11 @@ async function askPermission() {
   try { c = await A.getSpeakingConsent(); } catch (e) { return; }   // e.g. update 5 not run yet: don't nag
   if (c) return;
   $('permGo').href = consentURL();
+  if (A.canSignAlone()) {   // old enough (the age is different in each country: see cove-auth.js)
+    $('permTitle').textContent = '📝 Sending your talks needs permission';
+    $('permWho').textContent = 'you need to fill in a short permission form first (you\'re old enough to sign it yourself)';
+    $('permGo').textContent = '📝 Open the form';
+  }
   $('permLater').onclick = () => {
     sessionStorage.setItem('cove-consent-later', '1');
     $('permBox').classList.remove('open');
