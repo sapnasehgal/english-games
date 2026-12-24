@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Notes for the Director",
+ "task": "A film company is going to shoot a film **in your town, your school or your family's kitchen**, and you are the local adviser. Tell the director **what films always get wrong**, **what must not be left out**, and **which small, real moment would make the perfect last scene**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Miles",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Welcome to My High School",
+  "parts": [
+   {
+    "label": "What films get wrong",
+    "text": "Dear Director, welcome to my high school. Let me save you some time. First, the hallways. In your movies, there's always room to walk down them in slow motion, four across, with the wind in your hair. We have eleven hundred students, one staircase and no wind. If you tried slow motion at our school, you'd be flattened by a tuba. Second, the cafeteria. Nobody ever climbs onto a table to make a heart-warming speech. The tables fold.",
+    "note": "Speak **directly to the director**. Compare the film version with real life."
+   },
+   {
+    "label": "What to keep in",
+    "text": "Now for what you mustn't leave out. Film the smell, if you can: floor polish, wet sneakers and somebody's three-day-old banana. Film Mr. Walsh, our unfailingly cheerful janitor, who knows every student by name and can open any locker with one well-aimed thump. And get the languages right. I counted nineteen in my year alone. The school in your script has one, plus an exchange student who never speaks and smiles a lot. We've never met her.",
+    "note": "Choose details that only an **insider** would know."
+   },
+   {
+    "label": "The last scene",
+    "text": "As for the ending, forget the prom. I'd like you to come on an ordinary Thursday in November, at ten past three. The bell's gone, it's pouring, and the last bus is late. There are forty of us squeezed under a shelter built for twelve: the tuba, half the football team, two kids who aren't speaking to each other and are sharing an umbrella. Somebody starts humming. Then somebody else does. Then the bus comes, and it's over. It lasts maybe ninety seconds, and nobody would ever buy a ticket to see it. But if you got that right, I'd believe everything else. Thank you.",
+    "note": "Describe one **small, real moment** slowly, so that people can see it. Then stop."
+   }
+  ]
+ },
+ "useful": [
+  "Dear Director, let me save you some time.",
+  "In your films, there's always…",
+  "If you tried that here, you'd…",
+  "Now for what you mustn't leave out.",
+  "Only somebody who lives here would know that…",
+  "As for the ending, forget…",
+  "I'd like you to come on an ordinary…",
+  "If you got that right, I'd believe everything else."
+ ],
+ "think": [
+  "Which place do you know well enough to be the adviser?",
+  "What do films always show? What's the truth?",
+  "Which smells, sounds and people must be in it?",
+  "Which ordinary moment would make you cry (or laugh) in the cinema?"
+ ],
+ "cards": [
+  {
+   "label": "What films get wrong",
+   "hint": "In your films, there's always…"
+  },
+  {
+   "label": "What to keep in",
+   "hint": "smells · sounds · people"
+  },
+  {
+   "label": "The last scene",
+   "hint": "An ordinary … at …"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I spoke directly to the director.",
+  "I gave details that only an insider would know.",
+  "I used compound adjectives (*three-day-old, well-aimed…*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which film or series gives people abroad the wrong idea about your country?",
+  "Should actors play only characters from their own country? Why, or why not?",
+  "Is it ever all right to use a stereotype in a comedy?",
+  "If somebody made a film of your life, what would they have to change to make it exciting?"
+ ]
+}

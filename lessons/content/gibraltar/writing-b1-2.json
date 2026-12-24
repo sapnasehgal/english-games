@@ -1,0 +1,96 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Story",
+ "title": "Nobody Spoke",
+ "task": "Write a **story** for a student magazine. Your story must **begin with this sentence**: **When the teacher asked for ideas, nobody spoke.** Say **what the problem was**, **who had an idea** and **what happened**. Use **said, told** and **asked** to report what people said.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Longest Table in the World",
+  "parts": [
+   {
+    "label": "The beginning",
+    "text": "When the teacher asked for ideas, nobody spoke. It was the day before our school party, the kitchen was closed, and we had 200 hungry guests. Mr Shah looked at the floor. We looked at our shoes.",
+    "note": "Start with the sentence you are given. Then explain the **problem**."
+   },
+   {
+    "label": "The idea",
+    "text": "Then Amina put up her hand. Amina never says anything in class. \"My uncle has a pizza van,\" she said quietly. Mr Shah asked her to call him. She told her uncle about the party, and he told her not to worry.",
+    "note": "**Who** had the idea? Use *said, told* and *asked*."
+   },
+   {
+    "label": "The big moment",
+    "text": "The next day, the van arrived at five o'clock. Amina's uncle told us to put all the tables together in the playground, in one long line. We counted sixty-four chairs on each side. It looked like the longest table in the world!",
+    "note": "Describe **one picture** that readers will remember."
+   },
+   {
+    "label": "The ending",
+    "text": "That night, everybody ate, danced and talked to people they didn't know. Before she went home, the head teacher asked Amina to plan the next party. Amina smiled. \"I've already got an idea,\" she said.",
+    "note": "**How did it end?** A last line of dialogue works well."
+   }
+  ]
+ },
+ "useful": [
+  "When the teacher asked for ideas, nobody spoke.",
+  "We had a big problem:",
+  "Then … put up her hand.",
+  "\"…,\" she said quietly.",
+  "He asked her to…",
+  "She told us not to…",
+  "It looked like…",
+  "In the end, …",
+  "\"I've already got an idea,\" she said."
+ ],
+ "think": [
+  "What was the problem? Why did they need ideas?",
+  "Who had the idea? Why was it a surprise?",
+  "What did people say? What did they tell each other to do?",
+  "How did it end?"
+ ],
+ "plan": [
+  {
+   "label": "The beginning",
+   "hint": "The given sentence + the problem",
+   "starters": [
+    "When the teacher asked for ideas, nobody spoke.",
+    "It was…"
+   ]
+  },
+  {
+   "label": "The idea",
+   "hint": "Who? What did they say?",
+   "starters": [
+    "Then … put up…",
+    "He told her to…"
+   ]
+  },
+  {
+   "label": "The big moment",
+   "hint": "One picture to remember",
+   "starters": [
+    "The next day, …",
+    "It looked like…"
+   ]
+  },
+  {
+   "label": "The ending",
+   "hint": "How did it end? A last line",
+   "starters": [
+    "In the end, …",
+    "\"…,\" she said."
+   ]
+  }
+ ],
+ "checklist": [
+  "My story starts with the sentence from the task.",
+  "Readers understand what the problem was.",
+  "I used **said, told** and **asked** correctly.",
+  "I used at least one order or request with **to** or **not to**.",
+  "I wrote between 120 and 160 words."
+ ],
+ "improve": "Find a line of dialogue with an order (*\"Sit down!\" he said*) and report it: *He **told us to sit** down*."
+}

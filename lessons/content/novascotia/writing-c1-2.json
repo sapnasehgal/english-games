@@ -1,0 +1,109 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Formal letter",
+ "title": "Don't Let It Disappear",
+ "task": "Your town council has announced that it will **stop paying for** a small local tradition, festival, language class or club, because \"hardly anyone is interested any more\". Choose a **real example** from your own town, region or culture. Write a **letter to the council** in which you **respond to their argument**, explain **what would be lost** and suggest **how it could be saved** without spending much money. Use a range of **passive patterns** (*be told, be taught, be made to, be denied, be encouraged to…*).",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Saturday Fiddle Classes",
+  "parts": [
+   {
+    "label": "Opening",
+    "text": "Dear Councillors, I am writing in response to the announcement that funding for the Saturday fiddle classes will end in June. As someone who was taught there from the age of nine, I would like to ask you to reconsider.",
+    "note": "Say **why** you are writing, **who** you are and **what** you want, in two or three sentences."
+   },
+   {
+    "label": "Answering their argument",
+    "text": "We have been told that hardly anyone is interested any more. This is not quite fair. It is true that there are only fourteen of us, but nobody has been encouraged to join: the classes have not been advertised for years, and most of my classmates were astonished to be told that they exist.",
+    "note": "Take the council's reason seriously, then show what is **missing** from it. *It is true that…, but…*"
+   },
+   {
+    "label": "What would be lost",
+    "text": "What would be lost is more than a hobby. Many of the tunes we play were never written down; they were passed on by ear, from neighbour to neighbour. If children are denied the chance to learn them now, there will soon be nobody left to ask. I was made to practise, I admit, and at ten I complained bitterly. Today I can walk into any party in the village and be given a chair, a cup of tea and a place in the circle.",
+    "note": "Make it **concrete and personal**. A small honest detail (*I was made to practise*) is more convincing than big words."
+   },
+   {
+    "label": "Practical ideas",
+    "text": "Saving the classes need not be expensive. Pupils could be asked to pay a small fee, with free places for families who cannot afford it, and retired players could be invited to teach for an hour a month. If we were also given ten minutes at the summer concert, the public would be reminded of what it still has.",
+    "note": "Offer **realistic, cheap solutions**. Modal passives (*could be asked, could be invited*) sound polite and constructive."
+   },
+   {
+    "label": "Closing",
+    "text": "I would be very grateful to be given the opportunity to speak at your next meeting. Yours faithfully, Callum Rankin",
+    "note": "Ask for a **next step**, then sign off formally: *Yours faithfully* after *Dear Councillors*."
+   }
+  ]
+ },
+ "useful": [
+  "I am writing in response to…",
+  "As someone who was taught…",
+  "We have been told that…",
+  "It is true that…, but…",
+  "What would be lost is more than…",
+  "If children are denied the chance to…",
+  "…could be asked / invited / encouraged to…",
+  "This need not be expensive.",
+  "I would be grateful to be given the opportunity to…"
+ ],
+ "think": [
+  "Which tradition, class, festival or club will you defend? Why does it matter to you?",
+  "What might the council say against it? What is missing from their argument?",
+  "What exactly would disappear? Who would miss it?",
+  "What two or three cheap, realistic ideas can you offer?"
+ ],
+ "plan": [
+  {
+   "label": "Opening",
+   "hint": "Why you're writing + who you are",
+   "starters": [
+    "I am writing in response to…",
+    "As someone who was…, I would like to…"
+   ]
+  },
+  {
+   "label": "Answering their argument",
+   "hint": "Accept what is true, then reply",
+   "starters": [
+    "We have been told that…",
+    "It is true that…, but…"
+   ]
+  },
+  {
+   "label": "What would be lost",
+   "hint": "Concrete, personal details",
+   "starters": [
+    "What would be lost is more than…",
+    "If … are denied the chance to…"
+   ]
+  },
+  {
+   "label": "Practical ideas",
+   "hint": "Two or three cheap solutions",
+   "starters": [
+    "Saving it need not be expensive.",
+    "… could be asked / invited to…"
+   ]
+  },
+  {
+   "label": "Closing",
+   "hint": "The next step + a formal ending",
+   "starters": [
+    "I would be grateful to be given the opportunity to…",
+    "Yours faithfully,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I explained why I am writing in the first paragraph.",
+  "I responded to the council's argument politely but firmly.",
+  "I gave concrete details, not just general statements.",
+  "I used at least four different **passive patterns** accurately.",
+  "The style is formal from beginning to end."
+ ],
+ "improve": "Find a sentence with *they* or *people* as the subject (*People should invite retired players*) and make it more formal with a passive (*Retired players **could be invited***)."
+}

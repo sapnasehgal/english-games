@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Do We Really Want to Know?",
+ "task": "Give a talk on the question: **Are some mysteries better left unsolved?** Consider **why people love mysteries**, **when we have a duty to find the truth** and **where you stand**. Refer to at least one real or fictional mystery. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Ewan",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "A Hole in the Table",
+  "parts": [
+   {
+    "label": "Why we love mysteries",
+    "text": "I'd like to begin with a complaint. When I was ten, somebody told me how my favourite magic trick was done, and I have never quite forgiven them. The explanation was perfectly clear and perfectly disappointing: there was a hole in the table. That, I think, is the charm of a good mystery. Not knowing is an invitation. The disappearance of the crew of the Mary Celeste has kept people guessing for a century and a half, and every generation has filled the silence with fears of its own: pirates, then sea monsters, then aliens.",
+    "note": "A **personal anecdote** leads straight into the idea. Then one well-chosen **example**."
+   },
+   {
+    "label": "When we need the truth",
+    "text": "But there's something slightly uncomfortable about that, isn't there? Ten people were lost, and one of them was two years old. The captain's young son had been left at home so that he could go to school. For him, the absence of an answer can't have been romantic in the least. When real people are involved, the search for the truth becomes a duty, and our enjoyment of the gaps ought to make us a little ashamed.",
+    "note": "**Turn** the argument with a question. A concrete person (the son) makes the point stronger than theory."
+   },
+   {
+    "label": "Where I stand",
+    "text": "So, do we really want to know? My answer would be that we should always look, and that we should be honest about what we find, even if it's only a hole in the table. What I would resist is the pretence of certainty. \"We don't know\" isn't a failure; it's one of the most honest sentences in the language. And if that leaves a few good mysteries standing, well, I for one won't be complaining. Thank you.",
+    "note": "Answer the question directly, add a **nuance**, and come back to your opening image."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to begin with…",
+  "That, I think, is the charm of…",
+  "… has kept people guessing for…",
+  "But there's something uncomfortable about…",
+  "When real people are involved,…",
+  "The search for the truth…",
+  "What I would resist is…",
+  "I, for one, …"
+ ],
+ "think": [
+  "Which mystery fascinates you? Why do people keep returning to it?",
+  "What is lost when a mystery is explained? What is gained?",
+  "When would it be wrong to stop looking for an answer?",
+  "What is your own answer to the question, in one sentence?"
+ ],
+ "cards": [
+  {
+   "label": "Why we love mysteries",
+   "hint": "Anecdote · one famous example"
+  },
+  {
+   "label": "When we need the truth",
+   "hint": "Real people · a duty"
+  },
+  {
+   "label": "Where I stand",
+   "hint": "My answer + a nuance"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I opened with a story or image, not with a definition.",
+  "I referred to at least one real or fictional mystery.",
+  "I considered more than one side before giving my answer.",
+  "My ending linked back to my beginning, and I didn't read from my cards."
+ ],
+ "discuss": [
+  "Would you want to know how every magic trick is done? Why (not)?",
+  "Are true-crime podcasts respectful to the families involved?",
+  "Why do conspiracy theories spread faster than boring explanations?",
+  "Which unsolved mystery would you pay to have solved?"
+ ]
+}

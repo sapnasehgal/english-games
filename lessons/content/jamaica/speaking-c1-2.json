@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "My Remix",
+ "task": "Talk about **something that was changed and became better (or at least more interesting)**: a recipe, a family tradition, a song, a game with new rules, a piece of clothing… **What was the original? What changed, and why? Which version do you prefer?** Use *with + object + participle* and *preposition + -ing*. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Marisol",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Dinner, Backward",
+  "parts": [
+   {
+    "label": "The original",
+    "text": "Every New Year's Eve, my family used to have a dinner that felt like an exam. There were six courses, in a fixed order, with my grandfather checking his watch between the soup and the fish. Nobody could remember who'd invented it. Nobody had ever asked.",
+    "note": "Describe the **original** first, so that people understand the change."
+   },
+   {
+    "label": "What changed",
+    "text": "Then, three years ago, the oven died. There we were, with eleven people sitting at the table, the turkey still raw, and my aunt standing in the kitchen doorway, holding the only thing that was ready: a chocolate cake. She looked at it. She looked at us. And without saying a word, she put it down in the middle of the table and handed my grandfather a spoon. There was a terrible silence. Then he ate it. After the cake, we had the cheese. After the cheese, the salad. And at midnight, with fireworks going off outside, we ate the soup standing up.",
+    "note": "Tell the **moment of change** like a scene in a film."
+   },
+   {
+    "label": "Which one I prefer",
+    "text": "The oven was fixed in January, but we've never gone back. By changing the order, we somehow changed everything else. People laugh. Children stay at the table. And here's what I find interesting: my grandfather, the man with the watch, defends the new rules more fiercely than anybody. Last year, somebody suggested starting with the salad. \"Certainly not,\" he said. \"We have traditions in this family.\" Thank you.",
+    "note": "**Compare** the two versions. What does the change show?"
+   }
+  ]
+ },
+ "useful": [
+  "Every…, my family used to…",
+  "Nobody could remember who'd…",
+  "Then, … years ago, …",
+  "There we were, with…",
+  "Without saying a word, …",
+  "By changing…, we somehow…",
+  "And here's what I find interesting:",
+  "We've never gone back."
+ ],
+ "think": [
+  "What was the original like? Who had made the rules?",
+  "What changed? Was it planned or an accident?",
+  "How did people react at first?",
+  "Which version do you prefer? What did you lose, and what did you gain?"
+ ],
+ "cards": [
+  {
+   "label": "The original",
+   "hint": "used to · nobody asked"
+  },
+  {
+   "label": "What changed",
+   "hint": "There we were, with…"
+  },
+  {
+   "label": "Which one I prefer",
+   "hint": "lost? gained?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described the original before the change.",
+  "I told the moment of change as a scene.",
+  "I used **with + object + participle** at least once.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Can a cover version or a remix be better than the original? Give an example.",
+  "Who is the real author of a remix: the singer, the musicians or the engineer?",
+  "Is it ever wrong to change a tradition?",
+  "Which old thing in your town would you \"remix\"?"
+ ]
+}

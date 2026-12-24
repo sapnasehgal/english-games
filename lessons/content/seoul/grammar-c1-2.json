@@ -1,0 +1,142 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 2,
+ "title": "You Are Kindly Requested to Read This",
+ "topic": "Formal alternatives to modal verbs: be required to, be entitled to, be liable to…",
+ "explain": [
+  "**Obligation** (*must, have to*): **be required to**, **be obliged to**: *Applicants **are required to** show proof of age. You **are not obliged to** answer.* (= you don't have to)",
+  "**Permission and rights** (*can, may*): **be permitted to** + verb (somebody allows it); **be entitled to** + verb or noun (it's your right); **be eligible for** + noun / **eligible to** + verb (you meet the conditions).",
+  "**Prohibition** (*mustn't, can't*): **be not permitted to** + verb; **be prohibited from** + *-ing*: *Visitors **are prohibited from touching** the exhibits.*",
+  "**Likelihood** (*may, might, will probably*): **be liable to** + verb = likely to do something, usually something bad: *Pipes **are liable to** freeze.* Careful: **be liable for** + noun = legally responsible: *You **are liable for** any damage.*",
+  "These forms sound **official and impersonal**. They are perfect for rules, contracts, reports and essays. In conversation, use them rarely, or as a joke: *My cat **is entitled to** the best chair.*"
+ ],
+ "examples": [
+  {
+   "en": "Children **are eligible to start** school in March.",
+   "note": "They meet the conditions: that's when they can start"
+  },
+  {
+   "en": "Nobody **is permitted to buy** alcohol before that date.",
+   "note": "= nobody can / is allowed to"
+  },
+  {
+   "en": "If your train is late, you may **be entitled to** a refund.",
+   "note": "entitled to + noun: you have the right to it"
+  },
+  {
+   "en": "Contracts **were liable to be read** in more than one way.",
+   "note": "be liable to = it was likely to happen, and it was a problem"
+  }
+ ],
+ "es": "¡Ojo con las preposiciones y los falsos amigos! ***entitled to** a refund* (con derecho a), ***eligible for** a grant* (que cumple los requisitos), ***prohibited from** smoking*. Y *liable* tiene dos sentidos: ***liable to** break* (propenso a romperse) y ***liable for** the damage* (responsable de los daños).",
+ "ca": "Compte amb les preposicions i els falsos amics! ***entitled to** a refund* (amb dret a), ***eligible for** a grant* (que compleix els requisits), ***prohibited from** smoking*. I *liable* té dos sentits: ***liable to** break* (propens a trencar-se) i ***liable for** the damage* (responsable dels danys).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "If your flight is canceled, you may be ___ to a full refund.",
+   "options": [
+    "entitled",
+    "eligible",
+    "obliged"
+   ],
+   "explain": "You have the right to it: **entitled to** + noun. (*Eligible* takes **for** + noun.)"
+  },
+  {
+   "type": "mcq",
+   "q": "All visitors are ___ to sign the book before they enter the archive.",
+   "options": [
+    "required",
+    "liable",
+    "prohibited"
+   ],
+   "explain": "It's an obligation: **required to** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Staff are prohibited ___ sharing their passwords.",
+   "options": [
+    "from",
+    "to",
+    "of"
+   ],
+   "explain": "**prohibited from** + *-ing*."
+  },
+  {
+   "type": "gap",
+   "q": "Only residents of the city are eligible ___ the discount.",
+   "answer": "for",
+   "explain": "**eligible for** + noun."
+  },
+  {
+   "type": "gap",
+   "q": "That path is ___ to flood after heavy rain, so take the upper road. (It begins with l.)",
+   "answer": "liable",
+   "accept": [
+    "likely"
+   ],
+   "explain": "Something bad is likely to happen: **liable to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "Under the new rules, stores are ___ (require) to show the full price.",
+   "answer": "required",
+   "explain": "Passive: be **required** to + verb."
+  },
+  {
+   "type": "fix",
+   "q": "Passengers are not permitted smoking on the platform.",
+   "answer": "Passengers are not permitted to smoke on the platform.",
+   "accept": [
+    "Passengers are not permitted to smoke on platforms."
+   ],
+   "explain": "**be permitted to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "You are entitled for a free replacement.",
+   "answer": "You are entitled to a free replacement.",
+   "accept": [
+    "You're entitled to a free replacement."
+   ],
+   "explain": "**entitled to** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "are",
+    "not",
+    "obliged",
+    "to",
+    "answer",
+    "this",
+    "question"
+   ],
+   "answer": "You are not obliged to answer this question",
+   "accept": [
+    "You are not obliged to answer this question."
+   ],
+   "explain": "**be not obliged to** + verb = you don't have to."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Members",
+    "under",
+    "sixteen",
+    "are",
+    "required",
+    "to",
+    "bring",
+    "an",
+    "adult"
+   ],
+   "answer": "Members under sixteen are required to bring an adult",
+   "accept": [
+    "Members under sixteen are required to bring an adult."
+   ],
+   "explain": "**be required to** + verb = they have to."
+  }
+ ]
+}

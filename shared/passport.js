@@ -54,7 +54,7 @@
      files <level>-2.json, grammar-<level>-2.json, writing-<level>-2.json, speaking-<level>-2.json;
      sources.json keys "read-2", "grammar-2"…; progress = activity "read-2" etc. Lesson 2+ gives
      points, ✓ ticks and a writing card, but NO stamp. Add a place here once ALL its levels are built. */
-  Cove.LESSON_COUNT = { london: 2, newyork: 2 };
+  Cove.LESSON_COUNT = { london: 2, newyork: 2, novascotia: 2, seoul: 2, singapore: 2, malta: 2, gibraltar: 2, jamaica: 2 };
   Cove.lessonsFor = (id) => Cove.LESSON_COUNT[id] || 1;
   Cove.lessonNo = function () {
     const n = parseInt(new URLSearchParams(global.location ? global.location.search : "").get("lesson"), 10) || 1;
@@ -246,6 +246,12 @@
     newyork: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)", C2: "Writing Part 2 (article)" },
     "newyork-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (review)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (letter)" },
     novascotia: { C2: "Writing Part 2 (article)" },
+    "novascotia-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (letter)", C2: "Writing Part 2 (report)" },
+    "seoul-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (letter)", C1: "Writing Part 1 (essay)", C2: "Writing Part 2 (article)" },
+    "singapore-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (review)", C2: "Writing Part 2 (review)" },
+    "malta-2": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 2 (letter)", C2: "Writing Part 2 (letter)" },
+    "gibraltar-2": { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (email)", C1: "Writing Part 1 (essay)" },
+    "jamaica-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (article)" },
     seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     singapore: { B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     malta: { B2: "Writing Part 1 (essay)", C1: "Writing Part 1 (essay)" },
@@ -353,22 +359,23 @@
     const after = lesson.querySelector(".intro") || lesson.firstElementChild;
     clips.slice().reverse().forEach((c) => {
       if (!/^[\w-]{11}$/.test(c.youtube || "")) return;
+      const isClip = c.kind === "clip", word = isClip ? "clip" : "trailer";   // "kind": "clip" = a scene, not a trailer (Dec 24)
       const box = document.createElement("section");
       box.className = "card clip-card";
-      box.innerHTML = `<p class="part-label" style="margin:0 0 4px">🎬 Watch the trailer</p>
+      box.innerHTML = `<p class="part-label" style="margin:0 0 4px">🎬 Watch ${isClip ? "a film clip" : "the trailer"}</p>
         <h2 style="margin:0 0 6px;font-size:20px">${esc(c.title)}</h2>
         ${c.task ? `<p style="margin:0 0 12px">${esc(c.task)}</p>` : ""}
         <div class="clip-frame" style="position:relative;aspect-ratio:16/9;max-width:720px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#075384,#1BBBE2)">
-          <button type="button" class="clip-play" aria-label="Play the trailer: ${esc(c.title)}" style="position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">
+          <button type="button" class="clip-play" aria-label="Play the ${word}: ${esc(c.title)}" style="position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">
             <span style="width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25)"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
-            <span style="font-weight:900;font-size:17px">Play the trailer</span>
+            <span style="font-weight:900;font-size:17px">Play the ${word}</span>
           </button>
         </div>
-        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Official trailer from ${esc(c.channel)} on YouTube${c.rating ? ` · ${esc(c.rating)}` : ""}. The video only loads when you press play. <a href="https://www.youtube.com/watch?v=${c.youtube}" target="_blank" rel="noopener" style="color:var(--deep-sea)">Open on YouTube</a></p>`;
+        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">${isClip ? "Licensed clip" : "Official trailer"} from ${esc(c.channel)} on YouTube${c.rating ? ` · ${esc(c.rating)}` : ""}. The video only loads when you press play. <a href="https://www.youtube.com/watch?v=${c.youtube}" target="_blank" rel="noopener" style="color:var(--deep-sea)">Open on YouTube</a></p>`;
       box.querySelector(".clip-play").addEventListener("click", () => {
         const f = document.createElement("iframe");
         f.src = `https://www.youtube-nocookie.com/embed/${c.youtube}?autoplay=1&rel=0&modestbranding=1`;
-        f.title = c.title || "Trailer";
+        f.title = c.title || (isClip ? "Film clip" : "Trailer");
         f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
         f.allowFullscreen = true;
         f.referrerPolicy = "strict-origin-when-cross-origin";

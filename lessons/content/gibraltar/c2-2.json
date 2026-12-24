@@ -1,0 +1,156 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 2,
+ "title": "The Night Has No Full Stops",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Marnie, an actor who is learning Molly Bloom's speech",
+  "script": "People assume the hard part is the memorizing. It isn't. Give me a month and a bathtub, and I can memorize anything. The hard part is that nobody tells you where to breathe. In a normal script, the periods do that for you: stop, breathe, carry on. Molly Bloom's speech doesn't have any. At my first rehearsal, I took one enormous breath at the top of the page, like somebody diving for pearls, and by line four I was seeing stars. The director, who's a very kind man, said, \"Marnie, are you acting, or should I call someone?\" So I did something that felt like cheating. I took a pencil and put in all the punctuation. And the speech died. It was perfectly clear and perfectly dead, like a butterfly in a glass case. It took me a week to erase it all. What saved me was my grandmother. I recorded her, with her permission, telling me about her day. She never finishes a sentence. She doesn't need to; she's already in the next one. And she never runs out of air, because she breathes in the middle of things: in the middle of a thought, in the middle of a word, once in the middle of my name. So that's how I do it now. We open on the sixteenth of June. I told Grandma she's sort of in it, and she said, \"In what, is it cold in there, should I bring the blue, no, your cousin has the blue…\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Marnie find most difficult about the speech?",
+    "options": [
+     "Knowing when to take a breath.",
+     "Remembering such a long text.",
+     "Understanding what Molly is saying."
+    ],
+    "explain": "\"The hard part is that nobody tells you where to breathe.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened when she added punctuation?",
+    "options": [
+     "The speech became easy to follow but lifeless.",
+     "The director asked her to keep it in.",
+     "She finally understood the character."
+    ],
+    "explain": "\"It was perfectly clear and perfectly dead, like a butterfly in a glass case.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Marnie recorded her grandmother in secret.",
+    "answer": "false",
+    "explain": "\"I recorded her, with her permission, telling me about her day.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Marnie's grandmother has read the novel.",
+    "answer": "ng",
+    "explain": "We only know that Marnie told her about the show."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Night Has No Full Stops",
+  "paragraphs": [
+   "It is two in the morning, and you are wide awake. You had intended to think about tomorrow. Instead, in the space of four seconds, your mind has travelled from an exam to a cousin's wedding, from the wedding to a dog you once met on a beach, and from the dog to the question of whether you ever replied to your aunt. Nobody asked for any of this. None of it arrived in paragraphs.",
+   "Most novelists tidy this up for us. James Joyce declined to. *Ulysses*, published in 1922, follows a handful of Dubliners through a single day, 16 June 1904, and ends in the small hours inside the head of Molly Bloom, a singer, who can't sleep. Her husband is lying the wrong way round, with his feet beside her face. A clock strikes; a train whistles. And for some 24,000 words, Molly thinks. The chapter comes in eight colossal paragraphs, which contain between them no commas, no question marks and precisely two full stops. (We counted.) Here she is, trying the traditional remedy:",
+   "> let me see if I can doze off 1 2 3 4 5 what kind of flowers are those they invented like the stars the wallpaper in Lombard street was much nicer the apron he gave me was like that something only I only wore it twice better lower this lamp and try again",
+   "She gets as far as five. Notice what carries her off: not logic, but resemblance. One wallpaper calls up another, which calls up an apron, which is promptly abandoned in favour of the lamp. It looks like chaos. Read it aloud, though, and your voice quietly puts back the pauses that Joyce took out.[1] No reader has ever needed lessons in following Molly, because every reader has been her.",
+   "And where does a mind go when it is allowed to wander? Home. Molly grew up in Gibraltar, a soldier's daughter, and the later it gets, the stronger that southern light becomes. On the novel's final page, it floods in:",
+   "> and O that awful deepdown torrent O and the sea the sea crimson sometimes like fire and the glorious sunsets and the figtrees in the Alameda gardens yes and all the queer[2] little streets and the pink and blue and yellow houses and the rosegardens and the jessamine and geraniums and cactuses and Gibraltar as a girl where I was a Flower of the mountain yes when I put the rose in my hair like the Andalusian girls used or shall I wear a red yes and how he kissed me under the Moorish wall and I thought well as well him as another and then I asked him with my eyes to ask again yes and then he asked me would I yes to say yes my mountain flower and first I put my arms around him yes and […] his heart was going like mad and yes I said yes I will Yes.",
+   "Two men are tangled together here: the sweetheart who kissed her in Gibraltar, and Leopold Bloom, who proposed to her years later on a hillside near Dublin. The grammar makes no attempt to separate them, because memory doesn't either. But listen to that *yes*. It begins as a comma, turns into a drumbeat and ends as an answer, with a capital letter of its own and, at long last, a full stop.",
+   "Now for the twist. Joyce never set foot in Gibraltar. He assembled Molly's childhood out of histories and guidebooks, one fig tree at a time. Gibraltar doesn't appear to mind. In the Alameda Gardens, which she remembered and he never saw, there is a statue of Molly Bloom: a monument to a childhood that never took place. It says nothing, naturally. But stand in front of it for long enough, and you may notice that your mind has begun to wander, and that it isn't using any commas either."
+  ],
+  "footnotes": [
+   "Quite literally: much of the punctuation was removed at the very last stage, when the printer's proofs were being corrected.",
+   "Here, queer simply means \"strange\" or \"unusual\", which was its ordinary meaning at the time."
+  ],
+  "glossary": [
+   {
+    "word": "the small hours",
+    "meaning": "the hours just after midnight",
+    "es": "la madrugada",
+    "ca": "la matinada"
+   },
+   {
+    "word": "doze off",
+    "meaning": "to fall asleep, usually without meaning to",
+    "es": "quedarse dormido/a, dar una cabezada",
+    "ca": "adormir-se, fer una becaina"
+   },
+   {
+    "word": "resemblance",
+    "meaning": "the fact of looking like something else",
+    "es": "parecido",
+    "ca": "semblança"
+   },
+   {
+    "word": "promptly",
+    "meaning": "immediately",
+    "es": "enseguida, al instante",
+    "ca": "de seguida, a l'instant"
+   },
+   {
+    "word": "jessamine",
+    "meaning": "an old word for jasmine, a plant with sweet-smelling flowers",
+    "es": "jazmín",
+    "ca": "gessamí"
+   },
+   {
+    "word": "tangled",
+    "meaning": "twisted together in an untidy way",
+    "es": "enredado/a",
+    "ca": "embolicat/ada"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the point of the opening paragraph?",
+    "options": [
+     "Our thoughts don't come to us in an orderly way.",
+     "Worrying about exams stops people from sleeping.",
+     "We think more clearly at night than in the daytime."
+    ],
+    "explain": "\"None of it arrived in paragraphs.\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, how is Joyce different from most novelists?",
+    "options": [
+     "He leaves the mess of thinking as it is.",
+     "He is more interested in cities than in people.",
+     "He explains to the reader why people think as they do."
+    ],
+    "explain": "\"Most novelists tidy this up for us. James Joyce declined to.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Molly manages to count herself to sleep.",
+    "answer": "false",
+    "explain": "\"She gets as far as five.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What leads Molly from one thought to the next?",
+    "options": [
+     "One thing makes her think of another that is similar.",
+     "She is trying to put the events of the day in order.",
+     "The noises in the street keep interrupting her."
+    ],
+    "explain": "\"Not logic, but resemblance. One wallpaper calls up another…\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the word yes in the last passage?",
+    "options": [
+     "Its job changes as the passage goes on.",
+     "It shows that Molly has fallen asleep.",
+     "It separates one man from the other."
+    ],
+    "explain": "\"It begins as a comma, turns into a drumbeat and ends as an answer…\""
+   },
+   {
+    "type": "tfng",
+    "q": "Joyce described Gibraltar without having been there.",
+    "answer": "true",
+    "explain": "\"Joyce never set foot in Gibraltar. He assembled Molly's childhood out of histories and guidebooks…\""
+   }
+  ]
+ }
+}

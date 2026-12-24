@@ -1,0 +1,146 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Dolphin Who…",
+ "topic": "Defining and non-defining relative clauses",
+ "explain": [
+  "**Defining** clauses tell us *which* person or thing we mean. No commas: *a dolphin **that lives with another species***.",
+  "**Non-defining** clauses add extra information. They need commas and never use *that*: *Billie, **who is a bottlenose dolphin**, lives with common dolphins.*",
+  "Use **who** for people (and animals with a name), **which** for things and animals, **whose** for possession and **where** for places: *a calf **whose** father was a common dolphin; the bay **where** they live*.",
+  "In a defining clause, you can leave out *who, which* or *that* when it is the **object**: *the dolphins **(that) she lives with***.",
+  "**, which** can also refer to a whole idea: *She was alone**, which** was strange.* Don't use *what* here."
+ ],
+ "examples": [
+  {
+   "en": "The boat **that takes** you there leaves at ten.",
+   "note": "defining: which boat?"
+  },
+  {
+   "en": "My uncle, **who hates** boats, stayed on the beach.",
+   "note": "extra information: commas, never that"
+  },
+  {
+   "en": "That's the scientist **whose photos** became famous.",
+   "note": "whose = her photos"
+  },
+  {
+   "en": "He sang to the dolphins, **which made** everybody laugh.",
+   "note": "which = the whole idea"
+  }
+ ],
+ "es": "En español usamos *que* para casi todo. En inglés, entre comas usamos **who / which**, nunca *that*: *La bahía, **que** es muy profunda, … = The bay, **which** is very deep, …* *Cuyo* = **whose**. *Lo que / lo cual* para toda la frase = **, which**: *Estaba sola, **lo cual** era raro = She was alone, **which** was strange* (no *what*).",
+ "ca": "En català fem servir *que* per a gairebé tot. En anglès, entre comes fem servir **who / which**, mai *that*: *La badia, **que** és molt fonda, … = The bay, **which** is very deep, …* *El… del qual* = **whose**. *Cosa que* per a tota la frase = **, which**: *Estava sola, **cosa que** era estranya = She was alone, **which** was strange* (no *what*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My aunt, ___ lives in Gibraltar, works on a boat.",
+   "options": [
+    "who",
+    "that",
+    "which"
+   ],
+   "explain": "A person, between commas: **who**, never *that*."
+  },
+  {
+   "type": "mcq",
+   "q": "That's the boy ___ dog ate my homework.",
+   "options": [
+    "whose",
+    "who's",
+    "which"
+   ],
+   "explain": "his dog → **whose** dog."
+  },
+  {
+   "type": "mcq",
+   "q": "He forgot my birthday, ___ made me sad.",
+   "options": [
+    "which",
+    "what",
+    "that"
+   ],
+   "explain": "It refers to the whole idea: **, which**."
+  },
+  {
+   "type": "gap",
+   "q": "The town ___ I grew up is very small.",
+   "answer": "where",
+   "accept": [
+    "in which"
+   ],
+   "explain": "A place: **where**."
+  },
+  {
+   "type": "gap",
+   "q": "The film, ___ lasts for three hours, is quite boring.",
+   "answer": "which",
+   "explain": "A thing, between commas: **which**."
+  },
+  {
+   "type": "gap",
+   "q": "She's the only teacher ___ never shouts.",
+   "answer": "who",
+   "accept": [
+    "that"
+   ],
+   "explain": "A person, defining clause: **who** (or *that*)."
+  },
+  {
+   "type": "fix",
+   "q": "My phone, that is new, doesn't work.",
+   "answer": "My phone, which is new, doesn't work.",
+   "accept": [
+    "My new phone doesn't work."
+   ],
+   "explain": "Between commas, never *that*: **which**."
+  },
+  {
+   "type": "fix",
+   "q": "The man who he lives next door is a pilot.",
+   "answer": "The man who lives next door is a pilot.",
+   "accept": [
+    "The man that lives next door is a pilot.",
+    "The man living next door is a pilot."
+   ],
+   "explain": "**who** is already the subject: no *he*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "people",
+    "we",
+    "met",
+    "on",
+    "the",
+    "boat",
+    "were",
+    "lovely"
+   ],
+   "answer": "The people we met on the boat were lovely",
+   "accept": [
+    "The people we met on the boat were lovely."
+   ],
+   "explain": "*(who) we met on the boat* tells us which people."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "book",
+    "that",
+    "you",
+    "lent",
+    "me",
+    "was",
+    "brilliant"
+   ],
+   "answer": "The book that you lent me was brilliant",
+   "accept": [
+    "The book that you lent me was brilliant."
+   ],
+   "explain": "*that you lent me* tells us which book."
+  }
+ ]
+}

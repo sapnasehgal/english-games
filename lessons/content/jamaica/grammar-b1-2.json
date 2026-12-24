@@ -1,0 +1,132 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Turn It Over!",
+ "topic": "Phrasal verbs with an object (in the kitchen)",
+ "explain": [
+  "A **phrasal verb** is a verb + a small word (*up, down, over, off, on, out, away*). Together, they have a new meaning: *turn over* = put the other side up.",
+  "A **noun** can go in two places: *Turn **the chicken** over.* = *Turn over **the chicken**.*",
+  "But a **pronoun** (*it, them, me…*) always goes **in the middle**: *Turn **it** over.* Not *Turn over it.*",
+  "Useful in the kitchen: **cut up, heat up, turn on / off, turn up / down** (the heat), **put in, take out, throw away, wash up, eat up**.",
+  "Some phrasal verbs have no object: *The fire **went out**. The milk **boiled over**. My eyebrow **grew back**.*"
+ ],
+ "examples": [
+  {
+   "en": "**Cut** the onions **up** and **put** them **in**.",
+   "note": "noun or pronoun in the middle"
+  },
+  {
+   "en": "This soup is cold. Can you **heat** it **up**?",
+   "note": "it goes in the middle"
+  },
+  {
+   "en": "Don't **throw away** those bones! The dog loves them.",
+   "note": "a noun can go at the end"
+  },
+  {
+   "en": "The phone rang, and the milk **boiled over**.",
+   "note": "no object"
+  }
+ ],
+ "es": "En inglés, el pronombre va **en medio**: *turn **it** over* (*dale la vuelta*), *throw **them** away* (*tíralos*), *heat **it** up* (*caliéntalo*). *Encender / apagar* = **turn on / turn off**; *subir / bajar el fuego* = **turn up / turn down the heat**.",
+ "ca": "En anglès, el pronom va **al mig**: *turn **it** over* (*gira-ho*), *throw **them** away* (*llença'ls*), *heat **it** up* (*escalfa-ho*). *Encendre / apagar* = **turn on / turn off**; *apujar / abaixar el foc* = **turn up / turn down the heat**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The soup is cold. Can you ___?",
+   "options": [
+    "heat it up",
+    "heat up it",
+    "up heat it"
+   ],
+   "explain": "The pronoun goes in the middle: **heat it up**."
+  },
+  {
+   "type": "mcq",
+   "q": "This fish smells terrible. Throw ___!",
+   "options": [
+    "it away",
+    "away it",
+    "it off"
+   ],
+   "explain": "**throw it away**: the pronoun goes in the middle."
+  },
+  {
+   "type": "mcq",
+   "q": "The pan is too hot. Turn the heat ___ a little.",
+   "options": [
+    "down",
+    "over",
+    "away"
+   ],
+   "explain": "**turn down** = make lower."
+  },
+  {
+   "type": "gap",
+   "q": "Don't forget to turn the oven ___ before you go out.",
+   "answer": "off",
+   "explain": "**turn off** = stop a machine."
+  },
+  {
+   "type": "gap",
+   "q": "Take the cake ___ of the oven after an hour.",
+   "answer": "out",
+   "explain": "**take** something **out of** the oven."
+  },
+  {
+   "type": "gap",
+   "q": "These potatoes are too big. Can you cut them ___, please?",
+   "answer": "up",
+   "explain": "**cut up** = cut into small pieces."
+  },
+  {
+   "type": "fix",
+   "q": "This milk is old. Throw away it.",
+   "answer": "This milk is old. Throw it away.",
+   "explain": "The pronoun goes in the middle: **throw it away**."
+  },
+  {
+   "type": "fix",
+   "q": "I picked up them at the station.",
+   "answer": "I picked them up at the station.",
+   "explain": "The pronoun goes in the middle: **picked them up**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "turn",
+    "the",
+    "music",
+    "down,",
+    "please"
+   ],
+   "answer": "Can you turn the music down, please",
+   "accept": [
+    "Can you turn the music down, please?",
+    "Can you turn down the music, please?"
+   ],
+   "explain": "**turn** the music **down**"
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "took",
+    "the",
+    "bread",
+    "out",
+    "of",
+    "the",
+    "oven"
+   ],
+   "answer": "She took the bread out of the oven",
+   "accept": [
+    "She took the bread out of the oven."
+   ],
+   "explain": "**take** something **out of** the oven"
+  }
+ ]
+}

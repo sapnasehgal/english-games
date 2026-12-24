@@ -1,0 +1,137 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 2,
+ "title": "Too Hot to Eat!",
+ "topic": "too / enough",
+ "explain": [
+  "**too + adjective** = more than we want. It's a **problem**: *It's **too** hot. I can't eat it.* **Very** is different: *It's **very** hot, but I can eat it.*",
+  "**not + adjective + enough** = less than we want: *He **isn't old enough**.* **Enough** goes **after** the adjective.",
+  "**enough + noun**: now **enough** goes **before** the noun: *We don't have **enough stalls**. Do you have **enough money**?*",
+  "**too much** + uncountable noun: ***too much** sugar*. **too many** + plural noun: ***too many** people*.",
+  "We often add **to + verb**: *It's **too** hot **to eat**. He isn't old **enough to cook**.*"
+ ],
+ "examples": [
+  {
+   "en": "This sauce is **too spicy** for me.",
+   "note": "too + adjective: it's a problem, I can't eat it"
+  },
+  {
+   "en": "Is the soup **cool enough** to eat now?",
+   "note": "adjective + enough"
+  },
+  {
+   "en": "We don't have **enough money** for three.",
+   "note": "enough + noun"
+  },
+  {
+   "en": "There are **too many people** in the line.",
+   "note": "too many + plural noun"
+  }
+ ],
+ "es": "En español, *demasiado* sirve para adjetivos y nombres (*demasiado caliente, demasiada gente*). En inglés: **too** + adjetivo (*too hot*) y **too much / too many** + nombre (*too many people*). ¡Ojo! **Enough** va **después** del adjetivo: *old **enough***, no *enough old*.",
+ "ca": "En català, *massa* serveix per a adjectius i noms (*massa calent, massa gent*). En anglès: **too** + adjectiu (*too hot*) i **too much / too many** + nom (*too many people*). Compte! **Enough** va **després** de l'adjectiu: *old **enough***, no *enough old*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I can't drink this coffee now. It's ___ hot.",
+   "options": [
+    "too",
+    "enough",
+    "too much"
+   ],
+   "explain": "It's a problem, and *hot* is an adjective: **too** hot."
+  },
+  {
+   "type": "mcq",
+   "q": "My sister is fourteen. She isn't ___ to drive a car.",
+   "options": [
+    "old enough",
+    "enough old",
+    "too old"
+   ],
+   "explain": "adjective + **enough**: *old enough*."
+  },
+  {
+   "type": "mcq",
+   "q": "There are ___ people in this line. Let's go to a different stall.",
+   "options": [
+    "too many",
+    "too much",
+    "too"
+   ],
+   "explain": "*people* is plural: **too many**."
+  },
+  {
+   "type": "gap",
+   "q": "These shoes are ___ small for me. I need a bigger size.",
+   "answer": "too",
+   "explain": "It's a problem: **too** + adjective."
+  },
+  {
+   "type": "gap",
+   "q": "We only have 1,000 won. We don't have ___ money for four pancakes.",
+   "answer": "enough",
+   "explain": "**enough** + noun: *enough money*."
+  },
+  {
+   "type": "gap",
+   "q": "There is too ___ sugar in this drink. I don't like it.",
+   "answer": "much",
+   "explain": "*sugar* is uncountable: **too much**."
+  },
+  {
+   "type": "fix",
+   "q": "This bag isn't enough big for my books.",
+   "answer": "This bag isn't big enough for my books.",
+   "accept": [
+    "This bag is not big enough for my books."
+   ],
+   "explain": "**Enough** goes **after** the adjective: *big enough*."
+  },
+  {
+   "type": "fix",
+   "q": "The soup is too much hot.",
+   "answer": "The soup is too hot.",
+   "accept": [
+    "This soup is too hot."
+   ],
+   "explain": "*hot* is an adjective: **too** hot (not *too much hot*)."
+  },
+  {
+   "type": "order",
+   "words": [
+    "This",
+    "box",
+    "is",
+    "too",
+    "heavy",
+    "to",
+    "carry"
+   ],
+   "answer": "This box is too heavy to carry",
+   "accept": [
+    "This box is too heavy to carry."
+   ],
+   "explain": "**too** + adjective + **to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Is",
+    "your",
+    "coat",
+    "warm",
+    "enough",
+    "for",
+    "the",
+    "snow"
+   ],
+   "answer": "Is your coat warm enough for the snow",
+   "accept": [
+    "Is your coat warm enough for the snow?"
+   ],
+   "explain": "Question with *is*: **Is** + subject + adjective + **enough**."
+  }
+ ]
+}

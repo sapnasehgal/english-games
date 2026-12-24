@@ -1,0 +1,145 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 2,
+ "title": "Street Food in Seoul",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Sora, who works at a street food stall in Seoul",
+  "script": "Hi! I'm Sora, and this is my aunt's street food stall. In winter, we sell hotteok. It's a hot, sweet pancake with brown sugar and nuts inside. Be careful! It's too hot to eat right now. Wait two minutes, and then it's cool enough. People often ask me, \"Is one enough?\" For me, one is never enough. I can eat three! My little brother loves this stall, too. He wants to cook, but he's only nine, so he isn't old enough to work with hot oil. He has a different job: he gives people their paper cups. Today it's snowing, and it's very cold, but there are a lot of people in the line. They're happy to wait, because the hotteok smells so good!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is inside Sora's hotteok?",
+    "options": [
+     "brown sugar and nuts",
+     "meat and rice",
+     "fruit and cream"
+    ],
+    "explain": "\"It's a hot, sweet pancake with brown sugar and nuts inside.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people wait two minutes?",
+    "options": [
+     "The hotteok is too hot.",
+     "The line is too long.",
+     "The sugar isn't ready."
+    ],
+    "explain": "\"It's too hot to eat right now. Wait two minutes, and then it's cool enough.\""
+   },
+   {
+    "type": "tf",
+    "q": "Sora's brother gives people paper cups.",
+    "answer": "true",
+    "explain": "\"He has a different job: he gives people their paper cups.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the weather like today?",
+    "options": [
+     "It's snowing.",
+     "It's raining.",
+     "It's sunny."
+    ],
+    "explain": "\"Today it's snowing, and it's very cold.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Fish Bread with No Fish",
+  "paragraphs": [
+   "In Seoul, you don't need a restaurant to eat well. You can buy hot food from stalls on the street! One famous street food is tteokbokki: soft, chewy rice cakes in a hot red sauce. A long time ago, it wasn't red and it wasn't spicy. People made it with soy sauce. Many people say that a woman called Ma Bok-rim made the first red tteokbokki in 1953. In the late 1960s, people started to sell it near schools. Students loved it, and they still do!",
+   "Is tteokbokki too spicy for you? Then look for bungeoppang in winter. The name means \"fish bread\", but there is no fish in it! It only looks like a fish. Inside, there is usually sweet red bean paste. Some stalls also use custard, sweet potato or even pizza.",
+   "One bungeoppang costs about 1,000 won, so it isn't too expensive. But there is a problem: there aren't enough stalls! Now there are maps on phones that show people where to find one. Koreans also have a funny word, \"bungsegwon\". It means that you live near a bungeoppang stall. Lucky you!"
+  ],
+  "glossary": [
+   {
+    "word": "stalls",
+    "meaning": "small open shops on the street or in a market",
+    "es": "puestos",
+    "ca": "parades"
+   },
+   {
+    "word": "chewy",
+    "meaning": "you have to bite it many times before you can eat it",
+    "es": "que hay que masticar mucho",
+    "ca": "que s'ha de mastegar molt"
+   },
+   {
+    "word": "spicy",
+    "meaning": "with a strong, hot taste that burns your mouth",
+    "es": "picante",
+    "ca": "picant"
+   },
+   {
+    "word": "paste",
+    "meaning": "a soft, thick food that you can put inside bread or cakes",
+    "es": "pasta (crema espesa)",
+    "ca": "pasta (crema espessa)"
+   },
+   {
+    "word": "custard",
+    "meaning": "a sweet yellow cream made with milk and eggs",
+    "es": "crema pastelera",
+    "ca": "crema pastissera"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was tteokbokki like a long time ago?",
+    "options": [
+     "It wasn't spicy.",
+     "It was very sweet.",
+     "It had fish in it."
+    ],
+    "explain": "\"A long time ago, it wasn't red and it wasn't spicy.\""
+   },
+   {
+    "type": "tf",
+    "q": "People sold tteokbokki near schools in the late 1960s.",
+    "answer": "true",
+    "explain": "\"In the late 1960s, people started to sell it near schools.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the word \"bungeoppang\" mean?",
+    "options": [
+     "fish bread",
+     "winter cake",
+     "red bean"
+    ],
+    "explain": "The text says that the name means \"fish bread\"."
+   },
+   {
+    "type": "tf",
+    "q": "There is fish inside bungeoppang.",
+    "answer": "false",
+    "explain": "The text says that \"there is no fish in it! It only looks like a fish.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people look at maps on their phones?",
+    "options": [
+     "to find a bungeoppang stall",
+     "to find a cheap restaurant",
+     "to find the best schools"
+    ],
+    "explain": "\"Now there are maps on phones that show people where to find one.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is good about a \"bungsegwon\" home?",
+    "options": [
+     "It's near a bungeoppang stall.",
+     "It's in the center of Seoul.",
+     "It's very cheap."
+    ],
+    "explain": "\"It means that you live near a bungeoppang stall.\""
+   }
+  ]
+ }
+}

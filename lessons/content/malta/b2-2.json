@@ -1,0 +1,149 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Day the Window Closed",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Daniela, a diving instructor on the island of Gozo",
+  "script": "People often ask me whether I cried when the Azure Window fell down. I did, although not for very long. I teach diving here on Gozo, and for years that arch was the first thing I saw every morning. My husband asked me to marry him right in front of it! So on that Wednesday in March 2017, when my phone started ringing, I refused to believe it until I'd driven to the cliffs and seen the gap with my own eyes. It was like looking at a smile with a tooth missing. But here's the strange thing. Despite everything people said, the visitors didn't disappear. They simply put on a mask. The pieces are lying at the bottom of the sea, some of them as big as houses, and fish swim in and out of them. Above the water there's almost nothing left to see, whereas below it there's a whole new landscape. I wouldn't say that it's better. However, my daughter, who's six, has never known the window, and she's decided that the rocks are a castle. \"Mum,\" she says, \"why would anyone want a window when they could have a castle?\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Daniela react when she first heard the news?",
+    "options": [
+     "She thought it couldn't be true.",
+     "She was worried about her job.",
+     "She had been expecting it for years."
+    ],
+    "explain": "\"I refused to believe it until I'd driven to the cliffs and seen the gap with my own eyes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Daniela find strange?",
+    "options": [
+     "People still come to visit the place.",
+     "The sea has become much calmer.",
+     "Nobody took a photo of the collapse."
+    ],
+    "explain": "\"Despite everything people said, the visitors didn't disappear. They simply put on a mask.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Daniela's daughter remembers the Azure Window.",
+    "answer": "false",
+    "explain": "\"My daughter, who's six, has never known the window.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Daniela earns more money now than she did before 2017.",
+    "answer": "ng",
+    "explain": "She says that visitors still come, but she doesn't mention what she earns."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Day the Window Closed",
+  "paragraphs": [
+   "On the morning of 8 March 2017, a local man called Roger Chessell went to the cliffs at Dwejra, on the Maltese island of Gozo, to take pictures of a storm. Enormous waves were crashing beneath the Azure Window, a natural stone arch that appeared in thousands of holiday albums. \"Suddenly, the arch collapsed into the sea with a loud whoomph, throwing up a huge spray,\" he told the *Times of Malta*. \"By the time the spray had faded, the stack had gone too.\" Something that the sea had taken a very long time to carve had disappeared in a few seconds.",
+   "For a small country, it was like losing a member of the family. The arch was on the cover of tourist brochures, and it had even appeared in *Game of Thrones*. The prime minister called the news heartbreaking. And yet nobody could claim that there had been no warning. Geologists had known for years that the rock was being eaten away, and visitors who walked across the top risked a fine of 1,500 euros, although the rule was not always enforced. A report published in 2013 had concluded that the arch would certainly fall one day. However, it was not believed to be in immediate danger.",
+   "In spite of the shock, some people were soon looking ahead. One architect proposed a new arch, the same size and shape as the old one, but made of mirrored steel, with five floors of exhibitions inside. It would certainly be eye-catching. But if your favourite oak tree blew down in a storm, would you put up a metal one? So far, the steel window exists only on paper.",
+   "Meanwhile, a team led by the University of Malta went down to look for the original. It took them nearly three years to study the remains, which cover about 8,000 square metres of the seabed. Using cameras fixed to an underwater scooter, the divers took thousands of photographs and turned them into a detailed 3D model. Thanks to their work, we now know what happened: the sea had weakened the foot of the pillar, the pillar gave way, and the bridge, with nothing to hold it up, dropped straight down.",
+   "So the window hasn't really vanished. It has moved. Whereas the old one could be admired by anybody with a camera, the new one belongs to divers, to fish and to people with a good internet connection. Whether or not you find that comforting, it's a useful reminder. Go and see the beautiful things near you, even though they look as if they will last for ever."
+  ],
+  "glossary": [
+   {
+    "word": "stone arch",
+    "meaning": "a curved shape made of stone, like a bridge, with an open space below it",
+    "es": "arco de piedra",
+    "ca": "arc de pedra"
+   },
+   {
+    "word": "spray",
+    "meaning": "many small drops of water in the air",
+    "es": "rociada, salpicadura",
+    "ca": "ruixada, esquitxada"
+   },
+   {
+    "word": "enforced",
+    "meaning": "(a rule) that people were made to obey",
+    "es": "aplicada, hecha cumplir",
+    "ca": "aplicada, feta complir"
+   },
+   {
+    "word": "eye-catching",
+    "meaning": "very noticeable or attractive",
+    "es": "llamativo/a",
+    "ca": "cridaner/a"
+   },
+   {
+    "word": "seabed",
+    "meaning": "the ground at the bottom of the sea",
+    "es": "fondo del mar",
+    "ca": "fons del mar"
+   },
+   {
+    "word": "gave way",
+    "meaning": "broke because it was too weak",
+    "es": "cedió",
+    "ca": "va cedir"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was Roger Chessell at Dwejra that morning?",
+    "options": [
+     "He wanted to photograph the storm.",
+     "He had read a warning in the paper.",
+     "He was guiding a group of visitors."
+    ],
+    "explain": "\"To take pictures of a storm.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the 2013 report say about the arch?",
+    "options": [
+     "It would fall, but probably not very soon.",
+     "It could be saved if people acted quickly.",
+     "It was much stronger than people believed."
+    ],
+    "explain": "\"The arch would certainly fall one day. However, it was not believed to be in immediate danger.\""
+   },
+   {
+    "type": "tfng",
+    "q": "People were officially forbidden to walk across the arch.",
+    "answer": "true",
+    "explain": "\"Visitors who walked across the top risked a fine of 1,500 euros.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's attitude to the steel arch?",
+    "options": [
+     "doubtful",
+     "enthusiastic",
+     "furious"
+    ],
+    "explain": "\"If your favourite oak tree blew down in a storm, would you put up a metal one?\""
+   },
+   {
+    "type": "tfng",
+    "q": "The divers found objects that tourists had dropped from the arch.",
+    "answer": "ng",
+    "explain": "The text describes the photographs and the 3D model, but it doesn't mention any objects."
+   },
+   {
+    "type": "mcq",
+    "q": "What made the arch collapse, according to the study?",
+    "options": [
+     "The base of the pillar had become weak.",
+     "Too many visitors had walked on it.",
+     "The bridge had broken before the pillar."
+    ],
+    "explain": "\"The sea had weakened the foot of the pillar, the pillar gave way…\""
+   }
+  ]
+ }
+}

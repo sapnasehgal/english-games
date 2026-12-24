@@ -1,0 +1,95 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Article",
+ "title": "What's in a Name?",
+ "task": "A magazine series called *What's in a Name?* invites readers to write about **a name**: their own, a nickname, a pet's, a street's, a team's… Write an **article** that tells **the story behind the name**, describes **what it has done to its owner**, and considers **whether names shape us**. Try to use some **nouns made from phrasal verbs** (*upbringing, setback, mix-up, giveaway…*).",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Only Keith in the Building",
+  "parts": [
+   {
+    "label": "The hook",
+    "text": "There are four Olivers in my year, three Hugos and a boy called Blaze. And then there is me. I am sixteen years old, and my name is Keith.",
+    "note": "Open with a **surprise**. Make the reader want the explanation."
+   },
+   {
+    "label": "The story behind it",
+    "text": "My parents had drawn up a list, and Keith was not on it. What they had not reckoned with was the car, which broke down in the rain, with my mother in it, two hundred metres from the hospital. A stranger pushed it the rest of the way, refused to take any money and walked off into the night, leaving nothing but his first name. Eleven hours later, faced with a form and a pen, my father forgot the list entirely. I was named after a man with wet shoes.",
+    "note": "Tell the story **briefly**, with exact details."
+   },
+   {
+    "label": "What it has done",
+    "text": "A name like that is an upbringing in itself. Supply teachers look for a man of sixty. Small children find it hilarious. On the telephone, I am offered discounts on hearing aids and stairlifts. For years, I regarded it as a setback, and at the age of ten I announced that I would be known as Kai; the takeover lasted until lunchtime. But somewhere along the way, I noticed something. Nobody ever forgets me. There are no mix-ups. Nobody has ever had to ask, \"Which Keith?\"",
+    "note": "Show the **effects**, funny and serious. Mark the moment when something changed."
+   },
+   {
+    "label": "Do names shape us?",
+    "text": "Do names shape us? Not by magic. What shapes us is the story that comes attached, and the number of times we are made to tell it. I must have told mine five hundred times, and you cannot explain, five hundred times, that you were named after somebody who stopped to help without beginning to listen for engines. Last winter, I pushed my first car. The driver wound down the window and asked me what I was called. I told him, and walked off into the rain. I like to think that somewhere there is now a very small Keith.",
+    "note": "Move from your story to a **bigger idea**, and end with an **image**, not a summary."
+   }
+  ]
+ },
+ "useful": [
+  "And then there is me.",
+  "What they had not reckoned with was…",
+  "I was named after…",
+  "A name like that is…",
+  "For years, I regarded it as…",
+  "But somewhere along the way, I noticed…",
+  "Not by magic. What shapes us is…",
+  "I like to think that somewhere…"
+ ],
+ "think": [
+  "Which name will you write about? Who chose it, and why?",
+  "What misunderstandings, jokes or advantages has it caused?",
+  "Did its owner ever try to change it?",
+  "Do you believe that names shape people? What is your evidence?"
+ ],
+ "plan": [
+  {
+   "label": "The hook",
+   "hint": "A surprising first line",
+   "starters": [
+    "There are four… And then there is…",
+    "Nobody has ever been able to spell…"
+   ]
+  },
+  {
+   "label": "The story behind it",
+   "hint": "Who, when, why",
+   "starters": [
+    "What they had not reckoned with was…",
+    "I was named after…"
+   ]
+  },
+  {
+   "label": "What it has done",
+   "hint": "Effects + turning point",
+   "starters": [
+    "For years, …",
+    "But somewhere along the way, …"
+   ]
+  },
+  {
+   "label": "Do names shape us?",
+   "hint": "Bigger idea + final image",
+   "starters": [
+    "What shapes us is…",
+    "I like to think that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first paragraph makes the reader want an explanation.",
+  "I used exact details instead of general statements.",
+  "I moved from one story to a bigger idea.",
+  "I used at least two nouns made from phrasal verbs.",
+  "I wrote between 300 and 380 words."
+ ],
+ "improve": "Cut your last sentence and read the article again. Is it stronger? Many endings are one sentence too long."
+}

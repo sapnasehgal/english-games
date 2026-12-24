@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Step by Step",
+ "task": "Explain **how to do or make something** that you're good at (or terrible at!): a dish, a paper plane, a hairstyle, a drawing, a card trick… **What do you need? What are the steps? What can go wrong?** Use **phrasal verbs** (*pick up, turn over, put down, take off…*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Elif",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "How to Wrap a Football",
+  "parts": [
+   {
+    "label": "What you need",
+    "text": "Today, I'm going to teach you how to wrap a football. You need a football, some paper, some tape and a lot of patience. My brother's birthday is in ten minutes.",
+    "note": "Say **what you're going to explain** and what people need."
+   },
+   {
+    "label": "The steps",
+    "text": "First, put the ball down on the paper. It rolls away, so pick it up and bring it back. Next, cut the paper. It's too small. Throw it away and cut another piece. Now turn the ball over and fold the paper up around it. Stick it down quickly, before it opens again.",
+    "note": "Give clear **steps**: *First, … Next, … Now, …*"
+   },
+   {
+    "label": "What can go wrong",
+    "text": "After five minutes, it looks like a very sad cabbage. Take everything off and start again. After ten minutes, give up and put it in a bag. My brother picked it up, turned it over once and said, \"Is it a book?\" Thank you.",
+    "note": "What are the **problems**? End with something funny or useful."
+   }
+  ]
+ },
+ "useful": [
+  "Today, I'm going to teach you how to…",
+  "You need…",
+  "First, … Next, … Now, …",
+  "Pick it up and…",
+  "Turn it over.",
+  "Be careful, because…",
+  "If it doesn't work, …",
+  "Give up and…"
+ ],
+ "think": [
+  "What can you make or do that other people can't?",
+  "What do you need for it?",
+  "What are the most important steps?",
+  "What can go wrong? What do you do then?"
+ ],
+ "cards": [
+  {
+   "label": "What you need",
+   "hint": "You need…"
+  },
+  {
+   "label": "The steps",
+   "hint": "First · Next · Now"
+  },
+  {
+   "label": "What can go wrong",
+   "hint": "If it doesn't work, …"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I said what people need.",
+  "I explained the steps in order.",
+  "I used at least three phrasal verbs.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which dish from your country or family should everybody try?",
+  "Do you like very spicy food? What is the hottest thing you've ever eaten?",
+  "Is it better to follow a recipe or to try your own ideas?",
+  "Why do people often remember food better than other things?"
+ ]
+}

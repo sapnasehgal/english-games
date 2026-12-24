@@ -1,0 +1,82 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Story",
+ "title": "The Thief on the Wall",
+ "task": "Look at the three pictures and write the **story**. **1.** 🎒🥪 **2.** 🐒💨 **3.** 😂🤝 Say **who** was there, **what the monkey did** and **how the story ended**. Use **'s**, **whose** and **mine, yours, his** or **hers**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Grandma's Glasses",
+  "parts": [
+   {
+    "label": "The beginning",
+    "text": "Last summer, my family went to a park with monkeys. My sister's bag was full of sandwiches, and my grandma had her favourite glasses on.",
+    "note": "**Picture 1.** Who was there? What did they have?"
+   },
+   {
+    "label": "The thief",
+    "text": "Suddenly, a small monkey jumped on Grandma's arm. It took her glasses and ran up a tree! \"Hey! Those are mine!\" shouted Grandma.",
+    "note": "**Picture 2.** What did the monkey take? What did somebody **say**?"
+   },
+   {
+    "label": "The ending",
+    "text": "The monkey put the glasses on and looked at us. Then my dad had an idea. He showed it his banana. The monkey dropped the glasses and took the banana. \"Now it's yours,\" said Dad, and we all laughed.",
+    "note": "**Picture 3.** How did the story end?"
+   }
+  ]
+ },
+ "useful": [
+  "Last summer, my family went to…",
+  "My sister's bag was…",
+  "Suddenly, a monkey…",
+  "\"Hey! That's mine!\"",
+  "\"Whose… is this?\"",
+  "Then my dad had an idea.",
+  "\"Now it's yours,\" said…",
+  "We all laughed."
+ ],
+ "think": [
+  "Who was there? Where were they?",
+  "What did the monkey take? Whose was it?",
+  "What did the people do or say?",
+  "Did they get it back? How?"
+ ],
+ "plan": [
+  {
+   "label": "The beginning",
+   "hint": "Picture 1: who? where?",
+   "starters": [
+    "Last…, my… went to…",
+    "…'s bag was…"
+   ]
+  },
+  {
+   "label": "The thief",
+   "hint": "Picture 2: what did the monkey do?",
+   "starters": [
+    "Suddenly, …",
+    "\"That's mine!\" shouted…"
+   ]
+  },
+  {
+   "label": "The ending",
+   "hint": "Picture 3: how did it end?",
+   "starters": [
+    "Then…",
+    "In the end, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about all three pictures.",
+  "I used the **past simple**.",
+  "I used **'s** or **s'** correctly.",
+  "I used **mine, yours, his** or **hers**.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Find *the … of …* in your story and change it: *the bag **of my sister** → **my sister's** bag*."
+}

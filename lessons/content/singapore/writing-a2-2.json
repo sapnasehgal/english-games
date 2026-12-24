@@ -1,0 +1,96 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "Dear Future Me",
+ "task": "Write an **email to yourself**. You will open it in **ten years**! Say **where you will live**, **what you will do** and **what won't change**. Use **will, won't, probably** and **maybe**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Hello, Future Me!",
+  "parts": [
+   {
+    "label": "Hello",
+    "text": "Dear Future Me, How are you? It's a rainy Tuesday here, and I'm twelve years old.",
+    "note": "Say hello to yourself! Say **how old** you are and what **today** is like."
+   },
+   {
+    "label": "Your new life",
+    "text": "When you read this, you'll be twenty-two. I think you'll live in a big city, maybe near the sea. You'll probably be a vet, because you love animals.",
+    "note": "Use **I think, maybe** and **will probably** for your ideas."
+   },
+   {
+    "label": "What won't change",
+    "text": "Some things won't change. I'm sure you'll still love pizza, and you'll still be late for everything!",
+    "note": "Use **won't** and **still**. Be funny!"
+   },
+   {
+    "label": "Goodbye",
+    "text": "Do you still have my blue bike? Please don't sell it! Lots of love, Past Me",
+    "note": "Ask your future self a **question** and say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "Dear Future Me,",
+  "When you read this, you'll be…",
+  "I think you'll live in…",
+  "You'll probably be a…",
+  "Maybe you'll have…",
+  "Some things won't change.",
+  "I'm sure you'll still…",
+  "Do you still…?",
+  "Lots of love,"
+ ],
+ "think": [
+  "How old will you be in ten years?",
+  "Where will you live? What will you do every day?",
+  "What won't change? What will you still love?",
+  "What question do you want to ask your future self?"
+ ],
+ "plan": [
+  {
+   "label": "Hello",
+   "hint": "Dear Future Me + today",
+   "starters": [
+    "Dear Future Me,",
+    "It's…, and I'm … years old."
+   ]
+  },
+  {
+   "label": "Your new life",
+   "hint": "think, probably, maybe",
+   "starters": [
+    "When you read this, you'll be…",
+    "You'll probably…"
+   ]
+  },
+  {
+   "label": "What won't change",
+   "hint": "won't + still",
+   "starters": [
+    "Some things won't change.",
+    "I'm sure you'll still…"
+   ]
+  },
+  {
+   "label": "Goodbye",
+   "hint": "A question + goodbye",
+   "starters": [
+    "Do you still…?",
+    "Lots of love,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said where I'll live and what I'll do.",
+  "I said what won't change.",
+  "I used **probably** after *will* or before *won't*.",
+  "I used **maybe** at the start of a sentence, or *I think… maybe*.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Add one more sentence with **I don't think you'll…** (for example: *I **don't think you'll** like football*)."
+}

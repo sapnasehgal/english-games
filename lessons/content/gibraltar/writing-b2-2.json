@@ -1,0 +1,96 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "The Odd Couple",
+ "task": "You have received this email from your English friend Alex: *\"My school is making a podcast about **unusual friendships**: between people who are very different, between animals, or between a person and an animal. Do you know one? How did it start? What do they do together? Why do you think it works?\"* Write an **email** to Alex and answer all the questions. Use **relative clauses**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "The Drummer and My Grandmother",
+  "parts": [
+   {
+    "label": "Who they are",
+    "text": "Hi Alex, What a great idea for a podcast! I've got the perfect pair for you: my grandmother, who is eighty-one, and Kai, the drummer who lives in the flat above hers.",
+    "note": "React to your friend's news, then **introduce** the two friends. Relative clauses are useful here."
+   },
+   {
+    "label": "How it started",
+    "text": "They met because of the noise. One night, Gran, whose bedroom is directly under his, went upstairs in her dressing gown and knocked on his door. We all thought that she was going to shout at him. Instead, she told him that he was too slow in the middle, which was true! It turned out that she had played the drums in a band in the sixties. None of us had ever known.",
+    "note": "Tell the story of the **first meeting**. What was surprising?"
+   },
+   {
+    "label": "What they do together",
+    "text": "Now he visits her every Thursday. He brings the biscuits that she likes, and she tells him about musicians I've never heard of. She also corrects his English homework, which he hates. Last month, they played together at the street party, and Gran, who normally goes to bed at nine, refused to stop until midnight.",
+    "note": "Give **examples**. Small details make the friendship real."
+   },
+   {
+    "label": "Why it works",
+    "text": "I think it works because neither of them talks to the other like an old person or a young person. They're just two people who like loud music. If you want to record them, come on a Thursday. And bring earplugs! Love, Robin",
+    "note": "Explain **why** the friendship works, then finish in a friendly way."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Alex, What a great idea for…!",
+  "I've got the perfect pair for you:",
+  "…, who is…, and…, who…",
+  "They met because of…",
+  "It turned out that…",
+  "…, which was a surprise.",
+  "Now they… every…",
+  "I think it works because…",
+  "If you want to…, …"
+ ],
+ "think": [
+  "Which unusual friendship do you know about (or can you invent)?",
+  "How are the two friends different?",
+  "How did they meet? What was surprising?",
+  "What do they do together? Why does it work?"
+ ],
+ "plan": [
+  {
+   "label": "Who they are",
+   "hint": "React + introduce them",
+   "starters": [
+    "What a great idea!",
+    "I've got the perfect pair for you:"
+   ]
+  },
+  {
+   "label": "How it started",
+   "hint": "The first meeting",
+   "starters": [
+    "They met because…",
+    "It turned out that…"
+   ]
+  },
+  {
+   "label": "What they do together",
+   "hint": "Two or three examples",
+   "starters": [
+    "Now they…",
+    "Last month, …"
+   ]
+  },
+  {
+   "label": "Why it works",
+   "hint": "Your opinion + goodbye",
+   "starters": [
+    "I think it works because…",
+    "Love, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered all of Alex's questions.",
+  "My email sounds friendly from the first line to the last.",
+  "I used at least one **non-defining** clause with commas (*…, who…, …*).",
+  "I used **, which** to comment on a whole idea.",
+  "I wrote between 180 and 230 words."
+ ],
+ "improve": "Join two short sentences with a relative clause: *My cousin is called Bea. She is a diver. → My cousin, **who is called Bea**, is a diver.*"
+}

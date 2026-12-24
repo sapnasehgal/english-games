@@ -1,0 +1,146 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Get It Done!",
+ "topic": "Have / get something done",
+ "explain": [
+  "**have + object + past participle** = someone else does a job for you, usually because you ask or pay them: *Bell **had** a summer home **built** on the hill.*",
+  "Compare: *He **built** the kite.* (He did it himself.) *He **had** the kite **built**.* (Other people did it for him.)",
+  "Change **have** to show the time: *We're **having** the roof **repaired**. I've just **had** my hair **cut**. You should **have** your eyes **tested**.*",
+  "**get + object + past participle** is less formal. It can also mean \"finish a job\" (often with some effort): *I must **get** this essay **finished**. Where did you **get** your bike **repaired**?*",
+  "We use the same pattern for **bad things** that happen to us: *She **had** her phone **stolen**. He **got** his fingers **caught** in the door.*"
+ ],
+ "examples": [
+  {
+   "en": "Bell **had** the frames **made** by local families.",
+   "note": "He didn't make them. Other people made them for him."
+  },
+  {
+   "en": "They **had** the plane **shipped** to Baddeck.",
+   "note": "have + object + past participle: the plane = object, shipped = past participle"
+  },
+  {
+   "en": "I need to **get** my laptop **fixed**. It keeps switching itself off.",
+   "note": "get = less formal, common in conversation"
+  },
+  {
+   "en": "Poor Neil! He **had** his hat **blown** into the lake.",
+   "note": "Something bad that happened to him: he didn't arrange it"
+  }
+ ],
+ "es": "En español decimos *me he cortado el pelo* aunque lo haga el peluquero. En inglés, *I've cut my hair* significa que lo has hecho **tú**. Si lo hace otra persona: *I've **had** my hair **cut***. ¡Ojo con el orden! *have + objeto + participio*.",
+ "ca": "En català diem *m'he tallat els cabells* encara que ho faci el perruquer. En anglès, *I've cut my hair* vol dir que ho has fet **tu**. Si ho fa una altra persona: *I've **had** my hair **cut***. Compte amb l'ordre! *have + objecte + participi*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I can't fix this myself. I'm going to ___ by a professional.",
+   "options": [
+    "have my bike repaired",
+    "have repaired my bike",
+    "repair my bike"
+   ],
+   "explain": "Someone else will do it: **have + object + past participle**."
+  },
+  {
+   "type": "mcq",
+   "q": "I love your new haircut! Where did you ___?",
+   "options": [
+    "get it done",
+    "get done it",
+    "have it do"
+   ],
+   "explain": "**get + object + past participle**: *get it done*."
+  },
+  {
+   "type": "mcq",
+   "q": "Mabel had the photos ___ and put them on the wall.",
+   "options": [
+    "framed",
+    "framing",
+    "to frame"
+   ],
+   "explain": "have + object + **past participle**: *had the photos **framed***."
+  },
+  {
+   "type": "gap",
+   "q": "We're ___ our kitchen painted this week, so please excuse the mess.",
+   "answer": "having",
+   "accept": [
+    "getting"
+   ],
+   "explain": "Present continuous of **have**: *We're **having** it painted.*"
+  },
+  {
+   "type": "gap",
+   "q": "You're sitting very close to the screen. You should have your eyes ___ (test).",
+   "answer": "tested",
+   "explain": "have + object + **past participle**: *tested*."
+  },
+  {
+   "type": "gap",
+   "q": "Poor Ben! He ___ his wallet stolen on the ferry yesterday.",
+   "answer": "had",
+   "accept": [
+    "got"
+   ],
+   "explain": "A bad thing that happened to him: **had** his wallet **stolen**."
+  },
+  {
+   "type": "fix",
+   "q": "I had repaired my laptop by a friend last week.",
+   "answer": "I had my laptop repaired by a friend last week.",
+   "accept": [
+    "I got my laptop repaired by a friend last week."
+   ],
+   "explain": "The object goes **before** the participle: *had **my laptop repaired***."
+  },
+  {
+   "type": "fix",
+   "q": "She is having her portrait paint by a local artist.",
+   "answer": "She is having her portrait painted by a local artist.",
+   "accept": [
+    "She's having her portrait painted by a local artist.",
+    "She is getting her portrait painted by a local artist."
+   ],
+   "explain": "have + object + **past participle**: *painted*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "often",
+    "do",
+    "you",
+    "have",
+    "your",
+    "teeth",
+    "checked"
+   ],
+   "answer": "How often do you have your teeth checked",
+   "accept": [
+    "How often do you have your teeth checked?"
+   ],
+   "explain": "do + subject + **have + object + past participle**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "had",
+    "the",
+    "plane",
+    "shipped",
+    "to",
+    "Baddeck",
+    "in",
+    "boxes"
+   ],
+   "answer": "They had the plane shipped to Baddeck in boxes",
+   "accept": [
+    "They had the plane shipped to Baddeck in boxes."
+   ],
+   "explain": "**had** + the plane (object) + **shipped** (past participle)."
+  }
+ ]
+}

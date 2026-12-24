@@ -1,0 +1,96 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "The Rules of the House",
+ "task": "Your friend Sam is going to look after **your pet, your plant or your little brother** for a weekend (you can invent it!). Sam has written to you: *\"No problem, I'd love to help! What does he (or she, or it) eat? Is there anything I mustn't do? And what should I do if there's a problem? Shall we meet before you go?\"* Write an **email** to Sam and **answer all four questions**. Use **unless, as long as** and **in case**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "How to Look After Turbo",
+  "parts": [
+   {
+    "label": "Thanks and food",
+    "text": "Hi Sam, Thanks so much for looking after Turbo! He's a very easy tortoise, as long as you know his rules. He eats lettuce and fresh leaves twice a day. Don't give him strawberries unless you want a friend for life. He'll follow you around the house!",
+    "note": "Say **thank you** and answer the first question."
+   },
+   {
+    "label": "The rules",
+    "text": "Please don't open the garden gate, not even for a minute. He looks slow, but he isn't! And always check your shoes before you put them on, in case he's asleep in one of them. It's his favourite bed.",
+    "note": "What **mustn't** Sam do? Give a reason with **in case**."
+   },
+   {
+    "label": "If there's a problem",
+    "text": "If he stops eating, don't panic. He's probably just tired. But I'll leave the vet's number on the fridge in case you need it, and you can call me at any time, unless it's the middle of the night.",
+    "note": "Tell Sam **what to do** and **who to call**."
+   },
+   {
+    "label": "Before I go",
+    "text": "Yes, let's meet! Can you come on Friday after school? I'll show you everything. You two will be great friends, as long as you bring your old shoes! Love, Nina",
+    "note": "Answer the last question: **when** and **where**? Then say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Sam, Thanks so much for…",
+  "He's (She's/It's) very easy, as long as you…",
+  "Don't give him… unless…",
+  "Please don't…, not even for a minute.",
+  "Always check…, in case…",
+  "If he…, don't panic.",
+  "I'll leave the number on… in case you need it.",
+  "Let's meet on…",
+  "You'll be great friends, as long as…"
+ ],
+ "think": [
+  "Who (or what) is Sam going to look after? What's special about them?",
+  "What do they eat? What do they love?",
+  "What mustn't Sam do? Why?",
+  "What could go wrong? What should Sam do?"
+ ],
+ "plan": [
+  {
+   "label": "Thanks and food",
+   "hint": "Question 1",
+   "starters": [
+    "Thanks so much for…",
+    "He eats…"
+   ]
+  },
+  {
+   "label": "The rules",
+   "hint": "Question 2: don't… + in case",
+   "starters": [
+    "Please don't…",
+    "Always check…, in case…"
+   ]
+  },
+  {
+   "label": "If there's a problem",
+   "hint": "Question 3",
+   "starters": [
+    "If he…, don't panic.",
+    "I'll leave… in case you need it."
+   ]
+  },
+  {
+   "label": "Before I go",
+   "hint": "Question 4 + goodbye",
+   "starters": [
+    "Yes, let's meet…",
+    "Love, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered all four of Sam's questions.",
+  "I used **unless, as long as** and **in case**.",
+  "I used the **present simple** after them (not *will*).",
+  "My email is friendly, with a greeting and a goodbye.",
+  "I wrote between 120 and 160 words."
+ ],
+ "improve": "Find a sentence with *if … not* and change it to **unless**: *He won't sleep **if you don't** sing → He won't sleep **unless you** sing*."
+}

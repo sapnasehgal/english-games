@@ -1,0 +1,156 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 2,
+ "title": "Where Does It End?",
+ "topic": "Sentence boundaries: comma splices, fragments and commas that change the meaning",
+ "explain": [
+  "A **comma splice** joins two complete sentences with nothing but a comma: *The train whistled, she couldn't sleep.* It is one of the most common mistakes in advanced writing.",
+  "Repair it with a full stop, a semicolon (*The train whistled**;** she couldn't sleep*), a conjunction (*The train whistled, **so** she couldn't sleep*) or a subordinate clause (***Because** the train whistled, she couldn't sleep*).",
+  "***However, therefore, nevertheless*** and ***then*** are not conjunctions. Put a full stop or a semicolon before them: *She was tired**; however,** she stayed awake.*",
+  "A **fragment** is not a complete sentence: *Because she was thinking of home.* In formal writing, join it to its neighbour. In stories and speeches, a deliberate fragment can be powerful: *Where does her mind go? **Home.***",
+  "One comma can change everything. *She didn't marry him because he was rich* = she married him, but for another reason. *She didn't marry him**,** because he was rich* = there was no wedding."
+ ],
+ "examples": [
+  {
+   "en": "The clock struck two; nobody stirred.",
+   "note": "two complete sentences: semicolon"
+  },
+  {
+   "en": "I was exhausted. However, my mind had other plans.",
+   "note": "full stop before however, comma after it"
+  },
+  {
+   "en": "She counted to five and gave up.",
+   "note": "one subject, two verbs: no comma needed"
+  },
+  {
+   "en": "Did I sleep? Hardly.",
+   "note": "a deliberate fragment: natural in speech and stories"
+  }
+ ],
+ "es": "En español, una coma puede unir dos frases completas (*Llovía, no salimos*). En inglés formal es un error: **It was raining, so we stayed in** / **It was raining; we stayed in**. *Sin embargo* entre dos frases = **; however,** o **. However,**, nunca *, however*.",
+ "ca": "En català, una coma pot unir dues frases completes (*Plovia, no vam sortir*). En anglès formal és un error: **It was raining, so we stayed in** / **It was raining; we stayed in**. *No obstant això* entre dues frases = **; however,** o **. However,**, mai *, however*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "The bus was late, so we walked home.",
+    "The bus was late, we walked home.",
+    "The bus was late so, we walked home."
+   ],
+   "explain": "Two complete sentences: comma + **so**."
+  },
+  {
+   "type": "mcq",
+   "q": "I was exhausted___ I couldn't sleep.",
+   "options": [
+    "; however,",
+    ", however",
+    " however;"
+   ],
+   "explain": "**however** is not a conjunction: semicolon before it, comma after it."
+  },
+  {
+   "type": "mcq",
+   "q": "\"She didn't leave, because she was tired.\" What does the comma tell us?",
+   "options": [
+    "She stayed, and tiredness was the reason.",
+    "She left, but tiredness wasn't the reason.",
+    "She left, and tiredness was the reason."
+   ],
+   "explain": "With the comma, *because* explains why she **didn't leave**."
+  },
+  {
+   "type": "gap",
+   "q": "The lift was broken, ___ we took the stairs.",
+   "answer": "so",
+   "accept": [
+    "and"
+   ],
+   "explain": "comma + conjunction: **so**."
+  },
+  {
+   "type": "gap",
+   "q": "He had no map; ___, he found the house at once. (one word that begins with n)",
+   "answer": "nevertheless",
+   "accept": [
+    "nonetheless"
+   ],
+   "explain": "semicolon + **nevertheless** + comma."
+  },
+  {
+   "type": "gap",
+   "q": "___ the baby was asleep, we spoke in whispers.",
+   "answer": "As",
+   "accept": [
+    "because",
+    "since",
+    "while",
+    "when"
+   ],
+   "explain": "A subordinate clause: **As / Because / Since** the baby was asleep, …"
+  },
+  {
+   "type": "fix",
+   "q": "I opened the window, it was too hot.",
+   "answer": "I opened the window because it was too hot.",
+   "accept": [
+    "I opened the window, because it was too hot.",
+    "I opened the window; it was too hot.",
+    "I opened the window. It was too hot.",
+    "I opened the window as it was too hot.",
+    "I opened the window since it was too hot.",
+    "It was too hot, so I opened the window.",
+    "Because it was too hot, I opened the window."
+   ],
+   "explain": "A comma can't join two complete sentences: add **because**, or use a full stop or a semicolon."
+  },
+  {
+   "type": "fix",
+   "q": "She was tired, however she went on reading.",
+   "answer": "She was tired; however, she went on reading.",
+   "accept": [
+    "She was tired. However, she went on reading.",
+    "She was tired, but she went on reading.",
+    "She was tired but she went on reading.",
+    "Although she was tired, she went on reading.",
+    "She was tired; nevertheless, she went on reading."
+   ],
+   "explain": "Semicolon (or full stop) before **however**, comma after it."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "music",
+    "stopped;",
+    "nobody",
+    "moved"
+   ],
+   "answer": "The music stopped; nobody moved",
+   "accept": [
+    "The music stopped; nobody moved."
+   ],
+   "explain": "Two complete sentences, closely linked: semicolon."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Although",
+    "it",
+    "was",
+    "late,",
+    "she",
+    "kept",
+    "reading"
+   ],
+   "answer": "Although it was late, she kept reading",
+   "accept": [
+    "Although it was late, she kept reading."
+   ],
+   "explain": "subordinate clause + comma + main clause"
+  }
+ ]
+}

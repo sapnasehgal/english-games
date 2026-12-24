@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Why Do We Pay to Cry?",
+ "task": "Give a talk answering the question **\"Why do we enjoy sad stories?\"** Begin with **a film, book, series or song that made you cry** (or nearly!), examine **why something sad can feel good**, and say **what makes a sad story a great one** rather than a cheap one. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Owen",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Bring Your Own Napkins",
+  "parts": [
+   {
+    "label": "A confession",
+    "text": "The last time I cried in a movie theater, it was over a cartoon robot. I'm forty-one. My daughter, who was seven, and completely dry-eyed, patted my arm and offered me a napkin with popcorn salt on it, which, I can tell you, didn't help. And on the way out, I heard myself say, \"That was wonderful. We should see it again.\"",
+    "note": "Begin with a **confession** or a small scene. It wins the audience over immediately."
+   },
+   {
+    "label": "The puzzle",
+    "text": "When you think about it, that's very odd. We cross the street to avoid real misery, and yet we'll stand in line, in the rain, for two hours of somebody else's. One explanation is that it's safe: we get to rehearse for the worst without the worst actually happening. Another, which I find more convincing, is company. When a whole theater sniffs at the same moment, you realize that everybody in there has lost something, or is afraid that they will.",
+    "note": "State the **paradox** clearly, then weigh **two explanations** and say which you prefer."
+   },
+   {
+    "label": "Great or cheap?",
+    "text": "But I'd draw a line between stories that move us and stories that just press the button. You know the kind: the violins swell, the dog looks back, and you're crying before you've even learned its name. The great ones don't tell you what to feel. Take \"A Lucky Day\". The man never once says that he's afraid. He doesn't have to. So, yes, I'd rather be ambushed by a good sad story than entertained by a mediocre happy one. But if you go with a seven-year-old, take your own napkins. She won't need any. You will.",
+    "note": "Make a **distinction** and support it with an example. End by returning to your opening scene."
+   }
+  ]
+ },
+ "useful": [
+  "The last time I cried at a…, it was over…",
+  "When you think about it, that's very odd.",
+  "One explanation is that…",
+  "Another, which I find more convincing, is…",
+  "I'd draw a line between… and…",
+  "You know the kind:",
+  "Take…, for example.",
+  "I'd rather be … than …"
+ ],
+ "think": [
+  "Which story made you cry, or nearly? What exactly did it?",
+  "Why might it feel good to be sad about something that isn't real?",
+  "Which sad stories have annoyed you? How did they try to manipulate you?",
+  "Are there people who never cry at stories? What do they tell you about it?"
+ ],
+ "cards": [
+  {
+   "label": "A confession",
+   "hint": "The story + the moment"
+  },
+  {
+   "label": "The puzzle",
+   "hint": "Two explanations: which wins?"
+  },
+  {
+   "label": "Great or cheap?",
+   "hint": "moves us · presses the button"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I opened with a concrete scene, not a definition.",
+  "I examined at least two explanations and chose one.",
+  "I drew a clear line between good and bad sad stories.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should a story for children ever have a sad ending?",
+  "\"It's only a movie.\" Is it? When do stories change the way we behave?",
+  "Does knowing the ending spoil a story, or improve it?",
+  "Do we make our own luck, or do lucky people just say so?"
+ ]
+}

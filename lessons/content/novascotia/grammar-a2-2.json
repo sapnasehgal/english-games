@@ -1,0 +1,132 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 2,
+ "title": "How Much Sauce?",
+ "topic": "How much / How many, a lot of, a little, a few",
+ "explain": [
+  "We can count some things: *one tomato, two **tomatoes***. These are **countable** nouns. We can't count other things: *sauce, bread, milk, money, time*. These are **uncountable** nouns. They have **no plural**.",
+  "**How many** + plural noun: ***How many** tomatoes do you want?* **How much** + uncountable noun: ***How much** sauce do you want?*",
+  "Big amounts: use **a lot of** with both: ***a lot of** onions, **a lot of** sauce*.",
+  "Small amounts: **a few** + plural noun (***a few** onions*), **a little** + uncountable noun (***a little** garlic*).",
+  "In negatives, we often use **not many** + plural and **not much** + uncountable: *There **aren't many** tables. There **isn't much** time.*"
+ ],
+ "examples": [
+  {
+   "en": "**How many** donairs do you make on a Friday?",
+   "note": "donairs is plural, so: How many"
+  },
+  {
+   "en": "**How much** sugar is in the sauce?",
+   "note": "sugar is uncountable, so: How much"
+  },
+  {
+   "en": "I'd like **a few** onions and **a little** sauce, please.",
+   "note": "a few + plural, a little + uncountable"
+  },
+  {
+   "en": "We **don't** have **many** tables, and there **isn't much** space.",
+   "note": "not many + plural, not much + uncountable"
+  }
+ ],
+ "es": "En español, *mucho* y *poco* cambian con el nombre (*mucha salsa, pocos tomates*). En inglés: **much / a little** con incontables y **many / a few** con plurales. ¡Ojo! *Bread, money* y *advice* no tienen plural en inglés.",
+ "ca": "En català, *molt* i *poc* canvien amb el nom (*molta salsa, pocs tomàquets*). En anglès: **much / a little** amb incomptables i **many / a few** amb plurals. Compte! *Bread, money* i *advice* no tenen plural en anglès.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "How ___ onions would you like?",
+   "options": [
+    "many",
+    "much",
+    "little"
+   ],
+   "explain": "*onions* is plural: **How many**."
+  },
+  {
+   "type": "mcq",
+   "q": "There isn't ___ milk in the fridge.",
+   "options": [
+    "much",
+    "many",
+    "a few"
+   ],
+   "explain": "*milk* is uncountable: **not much**."
+  },
+  {
+   "type": "mcq",
+   "q": "The shop is small. It only has ___ tables.",
+   "options": [
+    "a few",
+    "a little",
+    "much"
+   ],
+   "explain": "*tables* is plural: **a few**."
+  },
+  {
+   "type": "gap",
+   "q": "How ___ money do you have?",
+   "answer": "much",
+   "explain": "*money* is uncountable: **How much**."
+  },
+  {
+   "type": "gap",
+   "q": "I'd like a ___ garlic on my pizza, please. Not a lot!",
+   "answer": "little",
+   "explain": "*garlic* is uncountable: **a little**."
+  },
+  {
+   "type": "gap",
+   "q": "A donair has a lot ___ sauce.",
+   "answer": "of",
+   "explain": "We say **a lot of** + noun."
+  },
+  {
+   "type": "fix",
+   "q": "How much tomatoes do you need?",
+   "answer": "How many tomatoes do you need?",
+   "explain": "*tomatoes* is plural: **How many**."
+  },
+  {
+   "type": "fix",
+   "q": "Can I have a few water, please?",
+   "answer": "Can I have a little water, please?",
+   "accept": [
+    "Can I have some water, please?"
+   ],
+   "explain": "*water* is uncountable: **a little**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "many",
+    "donairs",
+    "did",
+    "you",
+    "eat"
+   ],
+   "answer": "How many donairs did you eat",
+   "accept": [
+    "How many donairs did you eat?"
+   ],
+   "explain": "**How many** + plural noun + did + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "There",
+    "aren't",
+    "many",
+    "tables",
+    "in",
+    "the",
+    "shop"
+   ],
+   "answer": "There aren't many tables in the shop",
+   "accept": [
+    "There aren't many tables in the shop."
+   ],
+   "explain": "There **aren't many** + plural noun."
+  }
+ ]
+}

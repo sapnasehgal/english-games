@@ -1,0 +1,96 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Essay",
+ "title": "Who Keeps a Language Alive?",
+ "task": "Your class has watched a discussion about **how to help young people keep the languages and traditions of their grandparents**. You made these notes: **schools · families · films, music and social media**. Some opinions from the discussion: *\"If it isn't taught at school, it will disappear.\" \"Traditions belong at home.\" \"Young people follow what they see on their phones.\"* Write an **essay** discussing **two** of the points in your notes. Explain **which is more important**, and give reasons and examples from your own life.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Eleven Words for Rain",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "My great-grandmother spoke a dialect that had eleven words for rain. My grandfather remembers four of them. I know one. The claim that languages disappear suddenly has always struck me as odd: in my family, it has happened one umbrella at a time. The question is who, if anyone, can stop it. This essay will consider two possibilities: schools and families.",
+    "note": "Begin with an **example of your own**, then say what the essay will do."
+   },
+   {
+    "label": "The first point",
+    "text": "Schools are the obvious answer. They reach every child, including those whose parents have nothing left to pass on, and they send the message that a language is worth an hour of everybody's week. Nevertheless, there is a danger that a language taught through verb tables will be treated like any other subject: learned for Friday and forgotten by Monday. Nobody has ever fallen in love with a worksheet.",
+    "note": "**Advantages and limits** of your first point."
+   },
+   {
+    "label": "The second point",
+    "text": "Families can do what schools cannot. At home, a language is attached to people, to jokes and to the smell of soup. The difficulty lies in the fact that parents are busy, and that many of them have the feeling that they do not speak it \"properly\". What they need is not so much a grammar book as permission: the assurance that a mixed, imperfect sentence at dinner is worth more than a perfect one that nobody says.",
+    "note": "The same for your second point. **Compare** it with the first."
+   },
+   {
+    "label": "Conclusion",
+    "text": "In my view, then, families matter more, although they should not be left to manage alone. A school can open the door, but only somebody you love can make you want to walk through it. This evening, I intend to ring my grandfather and ask him for the other three words. There is every chance that it will be raining.",
+    "note": "**Decide.** Then finish with something personal."
+   }
+  ]
+ },
+ "useful": [
+  "The claim that… has always struck me as…",
+  "The question is who, if anyone, can…",
+  "This essay will consider two possibilities:",
+  "… is the obvious answer.",
+  "Nevertheless, there is a danger that…",
+  "… can do what … cannot.",
+  "The difficulty lies in the fact that…",
+  "In my view, then, … matters more.",
+  "There is every chance that…"
+ ],
+ "think": [
+  "Which language, word, recipe, song or tradition is disappearing in your family or town?",
+  "Which two of the three points will you choose? Why?",
+  "What are the advantages and limits of each one?",
+  "Which is more important? What will you do about it yourself?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Your own example + the question",
+   "starters": [
+    "My … used to…",
+    "The question is…"
+   ]
+  },
+  {
+   "label": "The first point",
+   "hint": "Advantages + limits",
+   "starters": [
+    "… is the obvious answer.",
+    "Nevertheless, there is a danger that…"
+   ]
+  },
+  {
+   "label": "The second point",
+   "hint": "Advantages + limits + compare",
+   "starters": [
+    "… can do what … cannot.",
+    "The difficulty lies in…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "Your decision + a personal ending",
+   "starters": [
+    "In my view, then, …",
+    "There is every chance that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I discussed **two** of the three points.",
+  "I said clearly which one is more important, and why.",
+  "I used an example from my own life.",
+  "I used at least three noun + **that** structures (*the fact that, the belief that, a danger that…*).",
+  "I wrote between 250 and 320 words."
+ ],
+ "improve": "Find a sentence that starts with *I think that…* and make it more formal: ***There is no doubt that**…*, ***There is a danger that**…*, *The assumption that… **is mistaken***."
+}

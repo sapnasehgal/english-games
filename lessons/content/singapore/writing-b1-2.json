@@ -1,0 +1,96 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Story",
+ "title": "The Noise in the Dark",
+ "task": "Write a **story** for your school's website. Your story must **begin with this sentence**: **As soon as the lights went out, I heard a strange noise.** Say **where you were**, **what you did** and **what the noise was**. In your story, someone must say a sentence with **when, until, before** or **as soon as** about the future (for example: *\"Don't move until I come back!\"*).",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The King of the Garden",
+  "parts": [
+   {
+    "label": "The beginning",
+    "text": "As soon as the lights went out, I heard a strange noise. My cousin Tom and I were camping in my grandparents' garden, and we were already in our sleeping bags. Scratch, scratch. It was coming from the food box.",
+    "note": "Start with the sentence you are given. Then say **who**, **where** and **what**."
+   },
+   {
+    "label": "The problem",
+    "text": "\"Don't move until I come back,\" I whispered. I took my torch, but it didn't work! While I was walking through the wet grass, the noise got louder, and my heart was beating fast. \"When I count to three, turn on your phone!\" I told Tom.",
+    "note": "Use **past simple** and **past continuous**. In the dialogue, use a **time clause** about the future."
+   },
+   {
+    "label": "The surprise",
+    "text": "One, two, three! In the light, we saw two small eyes, a brown nose and a lot of yoghurt. It was a hedgehog, and its head was stuck in our yoghurt pot!",
+    "note": "This is the **big moment**. Short sentences make it exciting."
+   },
+   {
+    "label": "The ending",
+    "text": "I took the pot off very gently. The hedgehog looked at me for a second, and then it walked slowly away, like a king. Now, when we camp in the garden, we always keep the food in the kitchen!",
+    "note": "Say **how it ended** and what you **learned**, or finish with a joke."
+   }
+  ]
+ },
+ "useful": [
+  "As soon as the lights went out, I heard a strange noise.",
+  "We were already in…",
+  "It was coming from…",
+  "\"Don't move until I come back,\" I whispered.",
+  "While I was walking…, the noise got louder.",
+  "My heart was beating fast.",
+  "Suddenly, …",
+  "In the end, …",
+  "Now, when I hear a noise at night, I…"
+ ],
+ "think": [
+  "Where are you? Who is with you? Why do the lights go out?",
+  "What does the noise sound like? How do you feel?",
+  "What do you do? What do you say?",
+  "What is the noise? Is it funny, sweet or scary?"
+ ],
+ "plan": [
+  {
+   "label": "The beginning",
+   "hint": "The given sentence + who and where",
+   "starters": [
+    "As soon as the lights went out, I heard a strange noise.",
+    "We were…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "What you did + a line of dialogue",
+   "starters": [
+    "\"Don't move until…\"",
+    "While I was…, the noise…"
+   ]
+  },
+  {
+   "label": "The surprise",
+   "hint": "What was it?",
+   "starters": [
+    "Suddenly, we saw…",
+    "It was…!"
+   ]
+  },
+  {
+   "label": "The ending",
+   "hint": "What happened next + a last joke",
+   "starters": [
+    "In the end, …",
+    "Now, when we…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My story starts with the sentence from the task.",
+  "I used the past simple **and** the past continuous.",
+  "Somebody says a sentence with **when, until, before** or **as soon as**.",
+  "The reader finds out what the noise was.",
+  "I wrote between 120 and 160 words."
+ ],
+ "improve": "Find a sentence with *was scared* and **show** it instead: *My heart was beating fast. My hands were cold.*"
+}

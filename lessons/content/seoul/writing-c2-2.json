@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Article",
+ "title": "Suspiciously Lucky",
+ "task": "An online magazine is publishing a series called **\"Suspiciously Lucky\"**. Write an **article** about a day, in your own life or the life of someone you know, when **everything went strangely right**. Describe **what happened**, ask **whether it really was luck**, and reflect on **why good luck makes so many of us nervous**. Entertain your readers! Use **ellipsis** (*but it wasn't, I'd meant to, neither had I…*) at least four times.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Day I Couldn't Lose",
+  "parts": [
+   {
+    "label": "The first sign",
+    "text": "I should have known that something was wrong when I found a parking space. Not just any space: the one directly in front of the exam center, in the shade, with forty minutes left on the meter. In six years of driving, I had never parked there. Nobody had. I'd begun to think it was painted on.",
+    "note": "Start **in the middle of the day**, with one small, surprising detail. Short sentences set the comic rhythm: *Nobody had.*"
+   },
+   {
+    "label": "What happened next",
+    "text": "It went on like that all morning. The examiner had the same birthday as me. The question that I'd gone over in the shower, two hours earlier, was the first one on the paper. I won a sandwich in a café that I had only entered to get out of the rain, and a stranger ran half a block to give me back a glove that I hadn't noticed losing. By two o'clock, I was walking more slowly than usual, like someone carrying a very full cup.",
+    "note": "**Build up** the examples, one after another. An image (*a very full cup*) says more than *I felt nervous*."
+   },
+   {
+    "label": "Was it really luck?",
+    "text": "But was it luck? Some of it was. The parking meter certainly was. The exam question wasn't, if I'm honest: I'd gone over it in the shower because I'd gone over everything, everywhere, for six weeks. And the glove says more about the stranger than it does about the stars. We call things luck, I suspect, when we can't be bothered to look for the cause, or when we're too modest to.",
+    "note": "**Question your own story**. Notice how the auxiliaries avoid repetition: *Some of it was. … wasn't. … too modest to.*"
+   },
+   {
+    "label": "Why it makes us nervous",
+    "text": "What interests me more is why I couldn't simply enjoy it. All afternoon, I waited for the bill. My grandmother used to tap the table whenever anyone said that things were going well, and although I don't believe in any of that, my hand evidently does. Perhaps we think of luck as a bank account, with only so much in it. Perhaps it's simpler: the more we have, the more there is to lose. Nothing terrible happened, by the way. I kept expecting it to, but it didn't. I drove home, opened the front door and stepped, in my socks, on a small plastic brick. I have never been so relieved.",
+    "note": "Move from **your story** to **everybody's**. Finish with a joke that brings the article back to the beginning."
+   }
+  ]
+ },
+ "useful": [
+  "I should have known that something was wrong when…",
+  "It went on like that all day.",
+  "By lunchtime, I…",
+  "But was it luck? Some of it was.",
+  "…, if I'm honest.",
+  "We call things luck when…",
+  "What interests me more is why…",
+  "I kept expecting it to, but it didn't.",
+  "I have never been so relieved."
+ ],
+ "think": [
+  "Which day will you write about? What was the first sign that it was a lucky one?",
+  "What went right? Choose three details that readers will be able to see.",
+  "How much of it was really luck? What else was going on: hard work, kindness, timing?",
+  "Why do we distrust good luck? What do people in your family or country do or say about it?"
+ ],
+ "plan": [
+  {
+   "label": "The first sign",
+   "hint": "One surprising detail",
+   "starters": [
+    "I should have known that…",
+    "Nobody had. / Neither had I."
+   ]
+  },
+  {
+   "label": "What happened next",
+   "hint": "Three lucky details, building up",
+   "starters": [
+    "It went on like that…",
+    "By two o'clock, I was…"
+   ]
+  },
+  {
+   "label": "Was it really luck?",
+   "hint": "What was luck, and what wasn't",
+   "starters": [
+    "But was it luck? Some of it was.",
+    "… wasn't, if I'm honest."
+   ]
+  },
+  {
+   "label": "Why it makes us nervous",
+   "hint": "From your story to everybody's + a last joke",
+   "starters": [
+    "What interests me more is why…",
+    "I kept expecting it to, but…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first two sentences would make a stranger read on.",
+  "I described at least three lucky moments in concrete detail.",
+  "I questioned whether it really was luck.",
+  "I said something about people in general, not only about myself.",
+  "I used ellipsis at least four times, and it always sounds natural."
+ ],
+ "improve": "Find a sentence that repeats a verb phrase (*I wanted to go, but I didn't go*) and cut it: *I wanted to go, but I **didn't**.*"
+}

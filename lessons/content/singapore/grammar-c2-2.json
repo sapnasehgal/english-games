@@ -1,0 +1,131 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 2,
+ "title": "The Not-So-Simple Noun Phrase",
+ "topic": "Compound adjectives and packed noun phrases",
+ "explain": [
+  "Compound adjectives pack a whole sentence into the space **before a noun**: *a scene that makes your mouth water* → *a **mouth-watering** scene*; *a wedding that cost forty million dollars* → *a **forty-million-dollar** wedding*.",
+  "Useful patterns: noun + *-ing* (***time-consuming***), noun or adverb + past participle (***sun-drenched, well-paid***), adjective + noun + *-ed* (***kind-hearted, short-sighted***).",
+  "**Numbers:** the noun stays singular. *An eighteen-**hour** flight, a five-**year**-old child* (not *eighteen-hours*, not *five-years-old*).",
+  "**Hyphens:** before the noun, yes (*a **well-known** actor*); after the verb, usually no (*the actor is **well known***). Never after an adverb in *-ly*: *a **beautifully decorated** room*.",
+  "For fun, a whole phrase can become an adjective: *an **I-told-you-so** look, a **once-in-a-lifetime** trip, a **not-particularly-rich** visitor*. One is witty; three in a row are exhausting."
+ ],
+ "examples": [
+  {
+   "en": "An open, **pillar-lined** space under the flats",
+   "note": "= a space that is lined with pillars"
+  },
+  {
+   "en": "We took a **three-hour** bus ride to see a **ten-minute** show.",
+   "note": "number + singular noun"
+  },
+  {
+   "en": "It was an **ill-timed**, **badly written** joke.",
+   "note": "ill-timed: hyphen · badly written: no hyphen after -ly"
+  },
+  {
+   "en": "She has a **take-it-or-leave-it** attitude to homework.",
+   "note": "a whole phrase used as an adjective"
+  }
+ ],
+ "es": "En español, estas ideas van **detrás** del nombre (*un vuelo **de dieciocho horas***, *un espacio **rodeado de columnas***); en inglés van **delante**, unidas con guiones y en **singular**: *an **eighteen-hour** flight*, *a **pillar-lined** space*. ¡Nunca *eighteen-**hours***!",
+ "ca": "En català, aquestes idees van **darrere** del nom (*un vol **de divuit hores***, *un espai **envoltat de columnes***); en anglès van **davant**, unides amb guionets i en **singular**: *an **eighteen-hour** flight*, *a **pillar-lined** space*. Mai *eighteen-**hours***!",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It was a ___ flight, and I watched five films.",
+   "options": [
+    "fourteen-hour",
+    "fourteen-hours",
+    "hour-fourteen"
+   ],
+   "explain": "Number + **singular** noun + noun: *a **fourteen-hour** flight*."
+  },
+  {
+   "type": "mcq",
+   "q": "When I finally admitted that I was lost, she gave me one of her ___ looks.",
+   "options": [
+    "I-told-you-so",
+    "told-you-so-I",
+    "so-I-you-told"
+   ],
+   "explain": "A whole phrase used as an adjective, joined with hyphens."
+  },
+  {
+   "type": "mcq",
+   "q": "The waiters were kind, funny and extremely ___.",
+   "options": [
+    "well trained",
+    "good trained",
+    "well-training"
+   ],
+   "explain": "adverb + past participle; no hyphen needed **after** the verb."
+  },
+  {
+   "type": "gap",
+   "q": "A scene that breaks your heart is a heart-___ scene.",
+   "answer": "breaking",
+   "explain": "noun + *-ing*: **heart-breaking**."
+  },
+  {
+   "type": "gap",
+   "q": "Somebody with a kind heart is a kind-___ person.",
+   "answer": "hearted",
+   "explain": "adjective + noun + *-ed*: **kind-hearted**."
+  },
+  {
+   "type": "gap",
+   "q": "A job that consumes a lot of time is a time-___ job.",
+   "answer": "consuming",
+   "explain": "noun + *-ing*: **time-consuming**."
+  },
+  {
+   "type": "fix",
+   "q": "My five-years-old cousin speaks better English than I do.",
+   "answer": "My five-year-old cousin speaks better English than I do.",
+   "accept": [
+    "My five-year-old cousin speaks better English than me."
+   ],
+   "explain": "The noun stays **singular**: *five-**year**-old*."
+  },
+  {
+   "type": "fix",
+   "q": "They gave us a beautifully-decorated room.",
+   "answer": "They gave us a beautifully decorated room.",
+   "explain": "No hyphen after an adverb in **-ly**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "a",
+    "once-in-a-lifetime",
+    "opportunity"
+   ],
+   "answer": "It was a once-in-a-lifetime opportunity",
+   "accept": [
+    "It was a once-in-a-lifetime opportunity."
+   ],
+   "explain": "article + phrase adjective + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He's",
+    "a",
+    "well-known",
+    "but",
+    "rarely",
+    "photographed",
+    "writer"
+   ],
+   "answer": "He's a well-known but rarely photographed writer",
+   "accept": [
+    "He's a well-known but rarely photographed writer."
+   ],
+   "explain": "two compound adjectives joined by *but*."
+  }
+ ]
+}

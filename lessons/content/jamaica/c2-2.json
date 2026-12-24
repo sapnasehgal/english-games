@@ -1,0 +1,160 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 2,
+ "title": "The Dullest Name in the World",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "A dentist with an unusual problem",
+  "script": "Good evening. My name's Bond. Go on, get it over with. I'm fifty-three, I'm a dentist, and there isn't a joke about a licence to drill that I haven't heard. My parents aren't to blame. They named me after my grandfather, never went to the cinema, and thought they were doing me a favour. The trouble starts whenever I give my name to a stranger. Restaurants hang up on me. A policeman once asked me to step out of my car, which is small and beige, and walked all the way round it, looking for the rockets. And at airports, I've noticed, nobody laughs at all, which is worse. So for years, I introduced myself as Jim. Then, one afternoon, a small boy was brought in who refused to open his mouth. His mother had tried everything. He looked at the badge on my coat, he looked at me, and he whispered, \"Are you undercover?\" I glanced over my shoulder. \"Yes,\" I said. \"And I need to check your teeth for microphones.\" I've never seen a mouth open so wide. That was the end of Jim. It turned out that I'd spent thirty years apologising for the most useful thing I own. These days, I say it slowly, and I always say it the same way. Bond. James Bond. This won't hurt a bit.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did the speaker get his name?",
+    "options": [
+     "It came from a member of his family.",
+     "His parents were fans of the films.",
+     "He chose it himself when he became a dentist."
+    ],
+    "explain": "\"They named me after my grandfather, never went to the cinema…\""
+   },
+   {
+    "type": "tfng",
+    "q": "The speaker used a different first name for many years.",
+    "answer": "true",
+    "explain": "\"So for years, I introduced myself as Jim.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did he discover, thanks to the little boy?",
+    "options": [
+     "That his name could be an advantage.",
+     "That children are braver than adults.",
+     "That he had chosen the wrong profession."
+    ],
+    "explain": "\"I'd spent thirty years apologising for the most useful thing I own.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The boy's mother was annoyed by the joke about microphones.",
+    "answer": "ng",
+    "explain": "We aren't told how the mother reacted."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Dullest Name in the World",
+  "paragraphs": [
+   "The most dangerous man in the world began life on the cover of a book about birds. He had no gun, no dinner jacket and no interest in casinos. He was merely an author's name, lying on a desk in Jamaica, within reach of a man who needed one in a hurry.",
+   "That man was Ian Fleming, a British journalist who had fallen for the island during the war and sworn to come back. In 1946, he bought an old donkey racetrack above a beach on the north coast and built a plain house on it, with wooden blinds instead of windows, to let the breeze through. He called it Goldeneye. For two months every winter, he swam before breakfast and typed 2,000 words a day, and by the time he flew home there was generally another novel in his suitcase. \"Would these books have been born,\" he once wondered, \"if I had not been living in the gorgeous vacuum of a Jamaican holiday? I doubt it.\"",
+   "The first of them, written in 1952, needed a hero. Since extravagant things were going to happen to him, Fleming wanted him to have, as he later put it, the \"simplest, dullest, plainest-sounding name\" possible. One of his \"bibles\" at Goldeneye was a field guide called *Birds of the West Indies*. Its author was a distinguished ornithologist from Philadelphia, and his name was James Bond. Fleming helped himself to it. It doesn't seem to have occurred to him to tell the owner.",
+   "For the better part of a decade, the real Mr Bond knew nothing. Then came the anonymous telephone calls. In 1961, his wife, Mary, wrote to Fleming, accusing him of having \"brazenly taken the name of a real human being\". The reply was a masterpiece of charm. Fleming confessed at once and offered Mr Bond unlimited use of the name Ian Fleming in return. Perhaps, he added, he might one day discover \"some particularly horrible species of bird\" that he would like to christen with it.",
+   "They met only once. In 1964, the Bonds were in Jamaica, and on a whim they called at Goldeneye unannounced. They were given lunch, and a copy of the latest novel, with a confession inside: \"To the real James Bond, from the thief of his identity.\" Four months later, Fleming was dead.",
+   "Jamaica, meanwhile, had done rather more than supply the desk. Several of the stories are set there, and when the first film, *Dr. No*, was made in 1962, Kingston's airport became a gigantic set, and Miss Jamaica 1961 was hired to play a suspicious photographer. One of the young men who scouted for locations, Chris Blackwell, had recently started a small record company, the one that would later take Bob Marley round the world. He ended up owning Goldeneye as well.",
+   "So the most British of secret agents was born in the Caribbean, was named after an American and owes his existence to a fondness for birds. As cover stories go, it has held up remarkably well. There is just one giveaway, if you know where to look. In *Die Another Day* (2002), Bond, on a mission in Cuba, picks up a book and glances at it for a second or two. It is *Birds of the West Indies*. On the cover, somebody has scratched out the author's name."
+  ],
+  "glossary": [
+   {
+    "word": "blinds",
+    "meaning": "covers for windows that you can open and close to control the light",
+    "es": "persianas",
+    "ca": "persianes"
+   },
+   {
+    "word": "ornithologist",
+    "meaning": "a scientist who studies birds",
+    "es": "ornitólogo/a",
+    "ca": "ornitòleg/òloga"
+   },
+   {
+    "word": "brazenly",
+    "meaning": "openly and without any shame",
+    "es": "descaradamente",
+    "ca": "descaradament"
+   },
+   {
+    "word": "christen",
+    "meaning": "to give a name to",
+    "es": "bautizar",
+    "ca": "batejar"
+   },
+   {
+    "word": "whim",
+    "meaning": "a sudden wish or idea that has no particular reason",
+    "es": "capricho, impulso",
+    "ca": "caprici, impuls"
+   },
+   {
+    "word": "giveaway",
+    "meaning": "something that reveals a secret",
+    "es": "pista que delata",
+    "ca": "pista que ho delata"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Fleming want his hero's name to be?",
+    "options": [
+     "As ordinary as possible.",
+     "Impossible to forget.",
+     "Typical of the West Indies."
+    ],
+    "explain": "Fleming wanted the \"simplest, dullest, plainest-sounding name\" possible."
+   },
+   {
+    "type": "tfng",
+    "q": "The real James Bond gave Fleming permission before the first novel was published.",
+    "answer": "false",
+    "explain": "\"It doesn't seem to have occurred to him to tell the owner.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did Fleming respond to Mary Bond's letter?",
+    "options": [
+     "He admitted what he had done and made a joke of it.",
+     "He denied having taken the name from her husband's book.",
+     "He offered her husband a share of his profits."
+    ],
+    "explain": "\"Fleming confessed at once and offered Mr Bond unlimited use of the name Ian Fleming in return.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The real James Bond later named a bird after Ian Fleming.",
+    "answer": "ng",
+    "explain": "Fleming suggested it as a joke, but the text doesn't say whether it ever happened."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer say that Jamaica \"had done rather more than supply the desk\"?",
+    "options": [
+     "The island shaped the stories and the first film.",
+     "Fleming had bought his furniture on the island.",
+     "The island's government had paid for the books."
+    ],
+    "explain": "\"Several of the stories are set there, and when the first film, Dr. No, was made in 1962…\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the last detail in the text amusing?",
+    "options": [
+     "The film quietly hides the evidence of a real theft.",
+     "The actor is reading a book that Fleming wrote.",
+     "Nobody in the film has ever heard of the book."
+    ],
+    "explain": "\"There is just one giveaway… somebody has scratched out the author's name.\""
+   }
+  ]
+ },
+ "clips": [
+  {
+   "title": "No Time to Die (2021): trailer",
+   "youtube": "BIhNsAtPbPI",
+   "channel": "James Bond 007",
+   "rating": "the film is rated 12A by the BBFC",
+   "task": "In this film, Bond has retired to Jamaica. While you watch, collect three moments that you could describe with a noun made from a phrasal verb: a getaway, a break-in, a comeback, a showdown…"
+  }
+ ]
+}

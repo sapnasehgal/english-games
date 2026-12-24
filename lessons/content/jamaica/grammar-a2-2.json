@@ -1,0 +1,141 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 2,
+ "title": "By Bus or on Foot?",
+ "topic": "Transport: by, on, in, get on / get off, get into / get out of",
+ "explain": [
+  "Use **by** + transport to say *how* you travel: *by bus, by car, by train, by bike, by boat*. No *a* or *the*!",
+  "But we say **on foot**: *I go to school **on foot*** = I walk.",
+  "With *a, the, my…*, use **in** for cars and taxis: *in my dad's car*. Use **on** for buses, trains, planes, boats and bikes: *on the bus, on a plane*.",
+  "**Get on / get off** a bus, a train, a plane or a bike. **Get into / get out of** a car or a taxi.",
+  "Questions: ***How** do you get to school? – By bus. **How long** does it take? – Ten minutes.*"
+ ],
+ "examples": [
+  {
+   "en": "We go to the beach **by coach**.",
+   "note": "by + transport: no a, no the"
+  },
+  {
+   "en": "My teacher comes to school **on foot**.",
+   "note": "on foot = she walks"
+  },
+  {
+   "en": "There was a chicken **on the bus**!",
+   "note": "on + the bus"
+  },
+  {
+   "en": "She **got out of** the taxi and ran.",
+   "note": "get out of + a car or a taxi"
+  }
+ ],
+ "es": "*En autobús* = **by bus**; *a pie* = **on foot** (no *by foot*). *Subir al autobús* = **get on** the bus; *bajar* = **get off**. Con coches y taxis: **get into / get out of**. Para preguntar: *¿Cómo vas…?* = ***How** do you get to…?*",
+ "ca": "*Amb autobús* = **by bus**; *a peu* = **on foot** (no *by foot*). *Pujar a l'autobús* = **get on** the bus; *baixar* = **get off**. Amb cotxes i taxis: **get into / get out of**. Per preguntar: *Com hi vas…?* = ***How** do you get to…?*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I go to school ___ bus.",
+   "options": [
+    "by",
+    "on",
+    "with"
+   ],
+   "explain": "**by** + bus (no *a* or *the*)."
+  },
+  {
+   "type": "mcq",
+   "q": "My grandmother goes to the market ___ foot.",
+   "options": [
+    "on",
+    "by",
+    "with"
+   ],
+   "explain": "We say **on foot**."
+  },
+  {
+   "type": "mcq",
+   "q": "It was raining, so we got ___ a taxi.",
+   "options": [
+    "into",
+    "on",
+    "up"
+   ],
+   "explain": "**get into** a car or a taxi."
+  },
+  {
+   "type": "gap",
+   "q": "Wait! Don't get ___ the train before it stops!",
+   "answer": "off",
+   "explain": "**get off** a train."
+  },
+  {
+   "type": "gap",
+   "q": "How ___ does it take? – About an hour.",
+   "answer": "long",
+   "explain": "**How long** does it take?"
+  },
+  {
+   "type": "gap",
+   "q": "There were forty people ___ the bus.",
+   "answer": "on",
+   "accept": [
+    "in"
+   ],
+   "explain": "**on** the bus."
+  },
+  {
+   "type": "fix",
+   "q": "I go to school by foot.",
+   "answer": "I go to school on foot.",
+   "accept": [
+    "I walk to school."
+   ],
+   "explain": "**on** foot, not *by* foot."
+  },
+  {
+   "type": "fix",
+   "q": "She goes to work with the bus.",
+   "answer": "She goes to work by bus.",
+   "accept": [
+    "She goes to work on the bus.",
+    "She takes the bus to work."
+   ],
+   "explain": "**by** + bus."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "do",
+    "you",
+    "get",
+    "to",
+    "the",
+    "beach"
+   ],
+   "answer": "How do you get to the beach",
+   "accept": [
+    "How do you get to the beach?"
+   ],
+   "explain": "**How do you get to** + place?"
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "got",
+    "off",
+    "the",
+    "bus",
+    "at",
+    "the",
+    "park"
+   ],
+   "answer": "We got off the bus at the park",
+   "accept": [
+    "We got off the bus at the park."
+   ],
+   "explain": "**get off** the bus"
+  }
+ ]
+}

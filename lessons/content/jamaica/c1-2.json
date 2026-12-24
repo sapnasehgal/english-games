@@ -1,0 +1,149 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 2,
+ "title": "The Man Who Played the Mixing Desk",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Everton, a sound engineer whose father ran a sound system",
+  "script": "My father built loudspeakers the size of wardrobes. In fact, one of them had been a wardrobe. My mother came home one afternoon to find her dresses lying on the bed and a hole the size of a dustbin lid in each door. With that wardrobe on the back of a truck, he'd drive to a crossroads, plug everything in and wait. A sound system isn't a band, you see, and it isn't just a DJ either. It's a street party on wheels. And there was always another one down the road, so it wasn't enough to be good. You had to be louder, or you had to play something the others hadn't got. He taught me that bass isn't something you hear. It's something that happens to your shirt. I'm a sound engineer myself now, and I work with equipment that he could never have dreamed of. I can move a sound round a room as if it were a bird. But every time I finish a mix, I do what he used to do. I walk out of the building, cross the road and stand at the bus stop, listening. If the people waiting for the bus are moving their heads without realising it, the mix is finished. If they aren't, I go back in. I've missed a great many buses that way.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What had Everton's father done to the wardrobe?",
+    "options": [
+     "He had turned it into a loudspeaker.",
+     "He had sold it to pay for some records.",
+     "He had used it to transport his equipment."
+    ],
+    "explain": "\"One of them had been a wardrobe… a hole the size of a dustbin lid in each door.\""
+   },
+   {
+    "type": "tfng",
+    "q": "A sound system could beat its rivals by playing music that they didn't have.",
+    "answer": "true",
+    "explain": "\"You had to be louder, or you had to play something the others hadn't got.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Everton's father later bought his wife a new wardrobe.",
+    "answer": "ng",
+    "explain": "We only hear what she found when she came home."
+   },
+   {
+    "type": "mcq",
+    "q": "How does Everton decide whether a mix is finished?",
+    "options": [
+     "He watches how strangers react to it.",
+     "He compares it with his father's recordings.",
+     "He listens to it on several loudspeakers."
+    ],
+    "explain": "\"If the people waiting for the bus are moving their heads without realising it, the mix is finished.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Man Who Played the Mixing Desk",
+  "paragraphs": [
+   "Take a song that you know. Now take away the singer. Take away the guitar as well, then bring it back for a second or two, sounding as if it were coming from the bottom of a well. Leave nothing but the drums and the bass, with a scrap of the singer's voice drifting past like a ghost. What have you got? Today, most people would call it a remix. In the Kingston of the early 1970s, it was something entirely new, and it was called dub.",
+   "The story begins in the street. The best music in town was to be found at dances run by sound systems: travelling discos with towers of loudspeakers and fierce rivalries. Each of them needed records that the others didn't have. According to legend, the breakthrough came by accident. In 1968, a studio engineer who was cutting a disc for one of these sound systems left out the singer's voice. That night, with no voice to listen to, the crowd began to sing the words themselves, and the record had to be played again and again. Before long, Jamaican singles were being sold with a song on one side and a voiceless \"version\" of it on the other.",
+   "The man who turned this accident into an art was Osbourne Ruddock, better known as King Tubby. He was an electrical engineer, who made his living by building and repairing equipment. In 1971, he got hold of an old mixing desk that a big studio no longer needed and installed it in the front room of his home, with the bathroom serving as a recording booth. Mixing desks were designed to make music sound balanced. Tubby played his as if it were an instrument, pulling voices out, plunging them into echo and letting them fall back in. Without recording a single new note, he could make a completely different piece of music.",
+   "Meanwhile, the idea had crossed the sea. Clive Campbell had left Kingston for New York at the age of twelve, with the memory of those loudspeakers still ringing in his ears. On 11 August 1973, calling himself DJ Kool Herc, he played records at a party in the Bronx. The Jamaican hits fell flat, so he switched to funk, and, instead of playing whole songs, he jumped from one drum break to the next. The party is widely regarded as the birth of hip-hop.",
+   "There is hardly a song on your phone today that hasn't been stretched, echoed or stripped down by somebody, somewhere. It is harder to remember how strange the idea once was: that a song might never be finished; that the person with his hands on the controls might be an artist too; and that the most exciting thing you can do with a singer is, every now and then, to take her away."
+  ],
+  "glossary": [
+   {
+    "word": "mixing desk",
+    "meaning": "a machine for controlling and combining different sounds",
+    "es": "mesa de mezclas",
+    "ca": "taula de mescles"
+   },
+   {
+    "word": "scrap",
+    "meaning": "a very small piece",
+    "es": "trozo, retazo",
+    "ca": "trosset, retall"
+   },
+   {
+    "word": "rivalries",
+    "meaning": "situations in which people compete with each other over a long time",
+    "es": "rivalidades",
+    "ca": "rivalitats"
+   },
+   {
+    "word": "breakthrough",
+    "meaning": "an important discovery or development",
+    "es": "gran avance",
+    "ca": "gran avenç"
+   },
+   {
+    "word": "plunging",
+    "meaning": "pushing something suddenly and deeply into something",
+    "es": "sumergiendo, hundiendo",
+    "ca": "submergint, enfonsant"
+   },
+   {
+    "word": "stripped down",
+    "meaning": "reduced to its simplest parts",
+    "es": "reducido/a a lo esencial",
+    "ca": "reduït/ïda a l'essencial"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the purpose of the first paragraph?",
+    "options": [
+     "To help the reader imagine what dub sounds like.",
+     "To explain how modern songs are recorded.",
+     "To criticise songs that have no singer."
+    ],
+    "explain": "\"Take a song that you know. Now take away the singer…\""
+   },
+   {
+    "type": "tfng",
+    "q": "The writer presents the story of the missing voice as a proven fact.",
+    "answer": "false",
+    "explain": "\"According to legend, the breakthrough came by accident.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did the crowd react to the record without a singer?",
+    "options": [
+     "They supplied the missing words.",
+     "They demanded the original song.",
+     "They left to join another dance."
+    ],
+    "explain": "\"The crowd began to sing the words themselves.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was unusual about the way King Tubby used his mixing desk?",
+    "options": [
+     "He used it creatively rather than to balance the sound.",
+     "He used it to record musicians in his front room.",
+     "He used it to repair the equipment of other studios."
+    ],
+    "explain": "\"Mixing desks were designed to make music sound balanced. Tubby played his as if it were an instrument…\""
+   },
+   {
+    "type": "tfng",
+    "q": "DJ Kool Herc's Jamaican records were an instant success in the Bronx.",
+    "answer": "false",
+    "explain": "\"The Jamaican hits fell flat, so he switched to funk…\""
+   },
+   {
+    "type": "mcq",
+    "q": "Which idea does the writer find most surprising in the last paragraph?",
+    "options": [
+     "That leaving something out can make music better.",
+     "That modern songs are recorded on telephones.",
+     "That singers used to control their own recordings."
+    ],
+    "explain": "\"The most exciting thing you can do with a singer is, every now and then, to take her away.\""
+   }
+  ]
+ }
+}

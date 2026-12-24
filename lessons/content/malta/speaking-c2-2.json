@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "The Parts We Play",
+ "task": "We all play different parts: at home, at school, with friends, with grandparents, online. Talk about **the parts that you play**, describe **a moment when two of them met**, and say **which one, if any, is the real you**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Imogen",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Girl Who Adores Soup",
+  "parts": [
+   {
+    "label": "The parts I play",
+    "text": "At half past seven every morning, I'm a grumpy person who can't find her left shoe. By nine, I'm a polite, hard-working student. At lunchtime, I'm the funny one. And on Sundays, at my grandmother's, I'm a small, silent girl who adores soup. I'm seventeen. I'm taller than my grandmother's fridge. And, between you and me, I've never really liked soup.",
+    "note": "Give each part a **time**, a **place** and one funny detail."
+   },
+   {
+    "label": "When they met",
+    "text": "Normally, these people never meet. Then, last spring, my grandmother came to my school play. I was the villain. I shouted, I stamped, I threatened a king. Afterwards, she walked up to me in front of all my friends, and I had absolutely no idea who to be. Should I be loud? Should I be four years old? She looked at me for a long time. \"So that's where you keep all the noise,\" she said. \"I've often wondered.\"",
+    "note": "Tell **one story**, slowly. What did the other person say?"
+   },
+   {
+    "label": "Which one is real?",
+    "text": "People say, \"Just be yourself,\" as though there were only one of us in there. I don't believe it any more. Whoever I'm with, I'm not pretending; I'm just opening a different door in the same house. The grumpy one is real. So is the villain. And so, heaven help me, is the girl with the spoon. These days, though, I leave a few more of the doors open. My grandmother's learnt to laugh at my jokes. And last Sunday, for the first time in ten years, she made pasta. Thank you.",
+    "note": "Answer the big question, then come back to your **first image**."
+   }
+  ]
+ },
+ "useful": [
+  "At half past seven, I'm…; by nine, I'm…",
+  "Between you and me, …",
+  "Normally, these people never meet.",
+  "I had absolutely no idea who to be.",
+  "People say, \"…,\" as though there were…",
+  "Whoever I'm with, …",
+  "I'm not pretending; I'm just…",
+  "These days, though, …"
+ ],
+ "think": [
+  "Which parts do you play in a normal week? Where and when?",
+  "Has anybody ever seen you in the \"wrong\" part? What happened?",
+  "Which part is the most tiring? Which one is the most fun?",
+  "Is there one real you? Or are they all real?"
+ ],
+ "cards": [
+  {
+   "label": "The parts I play",
+   "hint": "At 7.30, I'm…"
+  },
+  {
+   "label": "When they met",
+   "hint": "Then, one day, …"
+  },
+  {
+   "label": "Which one is real?",
+   "hint": "Whoever I'm with, …"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I described at least three of the parts I play.",
+  "I told one story in detail, with something that somebody said.",
+  "I gave a clear (or honestly unclear!) answer to the big question.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Are people the same online and offline? Should they be?",
+  "If your town were an actor, which parts would it play best?",
+  "Is it a problem if a place becomes famous for something that never happened there?",
+  "Would you rather have a small part in a great film or the leading role in a terrible one?"
+ ]
+}

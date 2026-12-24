@@ -1,0 +1,97 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Review",
+ "title": "A Local Writes",
+ "task": "A film magazine has a series called **\"I'm from There\"**. Write a **review** of **a film, series, book or advert that is set in a place or world you know well**: your town, your country, a school, a sport, a hobby… Say **what it gets hilariously wrong**, **what it gets right**, and **whether that matters**. (You may invent the film!)",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Love at Low Tide",
+  "parts": [
+   {
+    "label": "The film and me",
+    "text": "I grew up in a fishing village of four hundred people, so I approached Love at Low Tide much as a dentist might approach a film about toffee. The plot is reassuringly familiar. A stressed-out, permanently phoning lawyer inherits a harbour-front bakery, meets a broad-shouldered fisherman with a sad past and a photogenic dog, and discovers, in just under two hours, that what she really needed was flour.",
+    "note": "Say **who you are** and **what the film is about** in three or four sentences. Compound adjectives save space."
+   },
+   {
+    "label": "What it gets wrong",
+    "text": "Let us begin with the jumpers. I counted eleven of them, all cream-coloured, not one with a stain, worn by men who have supposedly just landed a ton of mackerel. Nobody smells. There is a lantern-lit festival roughly every third evening, and the window table at the café is always free, in July, which was the moment when my grandmother left the room. Worst of all are the old men on the quay, who speak exclusively in proverbs. The old men on our quay speak exclusively about parking.",
+    "note": "**Precise details** are what make it funny. Compare the film with real life."
+   },
+   {
+    "label": "What it gets right",
+    "text": "And yet. Halfway through, a boat is late coming home, and the film-makers do something unexpected: nothing. There is no music and no speech. People simply come out of their houses, one after another, and stand looking at the water while pretending to talk about something else. I have stood in that hands-in-pockets crowd. Whoever wrote that scene had either lived in a place like mine or had the good sense to ask somebody who does.",
+    "note": "Be **fair**. A change of tone (*And yet.*) makes readers sit up."
+   },
+   {
+    "label": "Does it matter?",
+    "text": "Does the rest matter? Less than I expected. A make-believe village harms no one, as long as viewers remember that it is made of cardboard. What does annoy me is the never-questioned rule of such films: small places exist so that people from big ones can visit them and be healed. We have homework, broken boilers and a perfectly good bakery of our own, thank you. Watch it for the dog, stay for that one truthful scene, and if it leaves you longing for the seaside, come and see us in February. Bring a coat. Do not bring a cream-coloured jumper.",
+    "note": "Give your **verdict** and answer the big question. Leave readers with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "I approached … much as a … might approach …",
+  "The plot is reassuringly familiar.",
+  "Let us begin with…",
+  "… which was the moment when…",
+  "Worst of all is/are…",
+  "And yet.",
+  "Whoever wrote that scene…",
+  "had the good sense to…",
+  "What does annoy me is…",
+  "as long as viewers remember that…"
+ ],
+ "think": [
+  "Which place or world do you know better than any film-maker?",
+  "What do films always get wrong about it? List three tiny details.",
+  "Which one thing do they get right (or nearly right)?",
+  "Does it matter if a film gets a place wrong? When does it matter?"
+ ],
+ "plan": [
+  {
+   "label": "The film and me",
+   "hint": "Who you are + the plot",
+   "starters": [
+    "I grew up in…, so I approached…",
+    "The plot is…"
+   ]
+  },
+  {
+   "label": "What it gets wrong",
+   "hint": "Three funny details",
+   "starters": [
+    "Let us begin with…",
+    "Worst of all…"
+   ]
+  },
+  {
+   "label": "What it gets right",
+   "hint": "One true moment",
+   "starters": [
+    "And yet.",
+    "Whoever wrote that scene…"
+   ]
+  },
+  {
+   "label": "Does it matter?",
+   "hint": "Your verdict + a last line",
+   "starters": [
+    "Does the rest matter?",
+    "What does annoy me is…"
+   ]
+  }
+ ],
+ "checklist": [
+  "Readers know why I'm an expert on this place or world.",
+  "I gave at least three precise details that the film gets wrong.",
+  "I was fair: I described something that it gets right.",
+  "I used at least four compound adjectives, with the hyphens in the right places.",
+  "I wrote between 300 and 380 words."
+ ],
+ "improve": "Find a relative clause (*a man who has broad shoulders*, *a café that faces the harbour*) and pack it in front of the noun: *a **broad-shouldered** man*, *a **harbour-front** café*."
+}

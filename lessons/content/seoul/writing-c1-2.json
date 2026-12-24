@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Essay",
+ "title": "How Old Is Old Enough?",
+ "task": "Your class has discussed **how society should decide when someone is old enough** (to vote, drive, work, leave school, use social media…). These ideas were mentioned: **a fixed age · a test of ability · the family's decision**. Write an **essay** discussing **two** of these ideas. Explain **which one you think is fairer**, give reasons, and include at least **one example from your own life or country**. Use some **formal alternatives to modals**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Who Decides That You're Grown Up?",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Every society needs a way of deciding who counts as an adult. In my country, as in most others, the answer is usually a number: at eighteen, we become entitled to vote, sign contracts and make our own mistakes. This essay considers two ways of drawing that line, a fixed age and a test of ability, and asks which is fairer.",
+    "note": "Introduce the question, then say **exactly** what the essay will do."
+   },
+   {
+    "label": "The first idea",
+    "text": "The great advantage of a fixed age is that it is simple and equal. Nobody is obliged to prove how mature they are, and no official is permitted to refuse them because of their accent, their school or their family's income. The drawback will be obvious to anyone with a cousin of fifteen who is more sensible than a brother of twenty: a birthday tells us how long someone has lived, not what they have learned.",
+    "note": "**One idea per paragraph**: an advantage, then a drawback. Notice the formal structures."
+   },
+   {
+    "label": "The second idea",
+    "text": "A test seems, at first sight, more logical. After all, we do not hand out driver's licenses on birthdays; applicants are required to show that they can drive. Yet what works for parking a car does not necessarily work for democracy. Who would write the questions? A test for voters would be liable to favor people with a good education, and in some countries, such tests have been used to keep whole groups away from the polls.",
+    "note": "Discuss the **second idea** just as fairly. A question to the reader can introduce a problem."
+   },
+   {
+    "label": "My conclusion",
+    "text": "On balance, I believe that the right method depends on what is at stake. Where other people's safety is involved, everyone should be required to pass a test, whatever their age. Where a basic right is involved, a fixed age is the better choice: it is occasionally silly, but it is silly in the same way for everybody. On my own eighteenth birthday, I did not feel any wiser than I had the night before. Nevertheless, knowing that nobody was entitled to ask whether I deserved my vote made me take it far more seriously.",
+    "note": "Give a **clear opinion** that follows from your arguments, with a personal example."
+   }
+  ]
+ },
+ "useful": [
+  "Every society needs a way of…",
+  "This essay considers two…",
+  "The great advantage of … is that…",
+  "The drawback is that…",
+  "At first sight, … seems more logical.",
+  "Yet what works for … does not necessarily work for…",
+  "… would be liable to…",
+  "On balance, I believe that…",
+  "Where … is involved, everyone should be required to…"
+ ],
+ "think": [
+  "Which decision interests you most: voting, driving, working, leaving school, social media…?",
+  "Which two ideas will you discuss? What is the best argument for each one?",
+  "What could go wrong with each idea? Who might be treated unfairly?",
+  "What example from your own life or country could you use?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The question + what the essay will do",
+   "starters": [
+    "Every society needs…",
+    "This essay considers…"
+   ]
+  },
+  {
+   "label": "The first idea",
+   "hint": "Advantage + drawback",
+   "starters": [
+    "The great advantage of…",
+    "The drawback is that…"
+   ]
+  },
+  {
+   "label": "The second idea",
+   "hint": "Advantage + drawback",
+   "starters": [
+    "At first sight, …",
+    "Yet what works for…"
+   ]
+  },
+  {
+   "label": "My conclusion",
+   "hint": "A clear opinion + your example",
+   "starters": [
+    "On balance, I believe that…",
+    "Where … is involved, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I discussed two of the ideas, not three.",
+  "I gave an advantage and a drawback for each one.",
+  "I said clearly which idea is fairer, and why.",
+  "I included an example from my own life or country.",
+  "I used at least three formal alternatives to modals (**be required to, be entitled to**…)."
+ ],
+ "improve": "Find a sentence with *people can…* or *people must…* and make it more formal: *Everyone **is entitled to**…*, *Drivers **are required to**…*"
+}

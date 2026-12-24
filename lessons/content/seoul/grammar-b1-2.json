@@ -1,0 +1,146 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 2,
+ "title": "They Managed to Win!",
+ "topic": "can, could, be able to, managed to",
+ "explain": [
+  "**can** = ability now: *I **can** type fast.* **could** = general ability in the past: *I **could** swim when I was four.*",
+  "For **one situation** in the past, when something was difficult but you did it, use **managed to** or **was / were able to**, not *could*: *We **managed to** get tickets. We **were able to** get tickets.*",
+  "In the negative, **couldn't** is fine for one situation, too: *I tried three times, but I **couldn't** get a ticket.*",
+  "*Can* has no infinitive. After **will, might, want to** and **would like to**, use **be able to**: *I'll **be able to** help you tomorrow.*",
+  "In the present perfect, use **been able to**: *I've never **been able to** beat my sister at chess.*"
+ ],
+ "examples": [
+  {
+   "en": "I **could** play this song when I was seven.",
+   "note": "general ability in the past: could"
+  },
+  {
+   "en": "They were losing, but they **managed to** win.",
+   "note": "one difficult situation, and they did it: managed to"
+  },
+  {
+   "en": "I **couldn't** find my headphones this morning.",
+   "note": "couldn't is fine for one situation"
+  },
+  {
+   "en": "One day, I'd like to **be able to** play like Faker.",
+   "note": "after would like to: be able to, not can"
+  }
+ ],
+ "es": "En español, *pude* sirve para una situación concreta (*Pude conseguir entradas*). En inglés no decimos *I could get tickets*, sino *I **managed to** get tickets* o *I **was able to** get tickets*. Y para lo que hemos aprendido, *saber* + verbo = **can**: *Sé nadar = I **can** swim*.",
+ "ca": "En català, *vaig poder* serveix per a una situació concreta (*Vaig poder aconseguir entrades*). En anglès no diem *I could get tickets*, sinó *I **managed to** get tickets* o *I **was able to** get tickets*. I per al que hem après, *saber* + verb = **can**: *Sé nedar = I **can** swim*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It was a difficult match, but in the end we ___ win.",
+   "options": [
+    "managed to",
+    "could",
+    "can"
+   ],
+   "explain": "One difficult situation, and we did it: **managed to**."
+  },
+  {
+   "type": "mcq",
+   "q": "When my grandmother was young, she ___ run faster than all her brothers.",
+   "options": [
+    "could",
+    "managed",
+    "is able to"
+   ],
+   "explain": "General ability in the past: **could**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm sorry, but I won't ___ come to your party on Friday.",
+   "options": [
+    "be able to",
+    "can",
+    "could"
+   ],
+   "explain": "After *won't*, use **be able to**."
+  },
+  {
+   "type": "gap",
+   "q": "The box was locked, but Leo ___ to open it with a fork!",
+   "answer": "managed",
+   "accept": [
+    "was able"
+   ],
+   "explain": "One difficult situation, and he did it: **managed** to."
+  },
+  {
+   "type": "gap",
+   "q": "I've never been ___ to whistle. It's really annoying!",
+   "answer": "able",
+   "explain": "Present perfect: *have been **able** to*."
+  },
+  {
+   "type": "gap",
+   "q": "I looked everywhere, but I ___ find my keys.",
+   "answer": "couldn't",
+   "accept": [
+    "could not",
+    "wasn't able to",
+    "didn't manage to"
+   ],
+   "explain": "Negative, one situation: **couldn't**."
+  },
+  {
+   "type": "fix",
+   "q": "I will can help you after school.",
+   "answer": "I will be able to help you after school.",
+   "accept": [
+    "I'll be able to help you after school.",
+    "I can help you after school."
+   ],
+   "explain": "After *will*, use **be able to**, not *can*."
+  },
+  {
+   "type": "fix",
+   "q": "After three hours, the firefighters could save the cat.",
+   "answer": "After three hours, the firefighters managed to save the cat.",
+   "accept": [
+    "After three hours, the firefighters were able to save the cat."
+   ],
+   "explain": "One difficult situation, and they did it: **managed to** or **were able to**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Did",
+    "you",
+    "manage",
+    "to",
+    "finish",
+    "your",
+    "homework"
+   ],
+   "answer": "Did you manage to finish your homework",
+   "accept": [
+    "Did you manage to finish your homework?"
+   ],
+   "explain": "did + subject + **manage to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I'd",
+    "like",
+    "to",
+    "be",
+    "able",
+    "to",
+    "speak",
+    "Korean"
+   ],
+   "answer": "I'd like to be able to speak Korean",
+   "accept": [
+    "I'd like to be able to speak Korean."
+   ],
+   "explain": "**would like to** + **be able to** + verb."
+  }
+ ]
+}

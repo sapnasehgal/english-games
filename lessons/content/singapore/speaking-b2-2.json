@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Event My Town Needs",
+ "task": "Imagine that you could bring **one big (or strange!) event** to your town. **Describe** the event, **predict** what is likely to happen, including one thing that is bound to go wrong, and **explain** why it would be worth it. Use **likely to, unlikely to, bound to**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Freya",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Great Sofa Race",
+  "parts": [
+   {
+    "label": "The event",
+    "text": "My town has a very steep high street and absolutely nothing to do on a Sunday. So I'd like to introduce the Great Sofa Race. The rules are simple: each team puts wheels on an old sofa, three people sit on it, and the first sofa to reach the river wins. You must bring cushions, and you must not bring a motor.",
+    "note": "Describe it in a way that people can **see**. Give one or two **rules**."
+   },
+   {
+    "label": "What is likely to happen",
+    "text": "In the first year, we're likely to get about ten teams, most of them related to me. The bakery is bound to win, because they get up at four and they've got nothing to lose. And somebody is bound to end up in the fountain, so the fire brigade will be standing next to it with towels.",
+    "note": "Make **predictions**: *likely to, unlikely to, bound to*. Include something that goes wrong."
+   },
+   {
+    "label": "Why it's worth it",
+    "text": "Is it sensible? Not at all. It's unlikely to make us rich, either. But for one day, neighbours who've never spoken to each other would be building something ridiculous together, and I think that's exactly what a town is for. So, if you're about to throw away an old sofa, please call me first. Thank you!",
+    "note": "Say **why** it matters, then finish with a line that people will remember."
+   }
+  ]
+ },
+ "useful": [
+  "My town has…, but it hasn't got…",
+  "So I'd like to introduce…",
+  "The rules are simple:",
+  "We're likely to get…",
+  "… is bound to win, because…",
+  "Somebody is bound to…",
+  "It's unlikely to make us rich, but…",
+  "For one day, people would…"
+ ],
+ "think": [
+  "What does your town need: sport, music, food, something silly?",
+  "How would it work? Who could take part?",
+  "What is likely to happen? What is bound to go wrong?",
+  "Why would it be worth it?"
+ ],
+ "cards": [
+  {
+   "label": "The event",
+   "hint": "What? Where? The rules"
+  },
+  {
+   "label": "What is likely to happen",
+   "hint": "likely to · bound to"
+  },
+  {
+   "label": "Why it's worth it",
+   "hint": "For one day, people would…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described the event so that people could imagine it.",
+  "I used **likely to, unlikely to** or **bound to** at least three times.",
+  "I explained why it would be worth it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is motor racing a sport? What makes something a sport?",
+  "Would you like to have a job where you live at night?",
+  "Should cities stop events that use a lot of energy?",
+  "When is it all right to follow an order that you think is wrong? When isn't it?"
+ ]
+}

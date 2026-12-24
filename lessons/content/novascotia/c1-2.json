@@ -1,0 +1,156 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Still Here: A Language That Wouldn't Disappear",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Dan, a music journalist, on a radio show",
+  "script": "When Paul McCartney tells a concert crowd to go home and listen to somebody else's version of his song, you know it has to be good. The song was \"Blackbird\", and the voice belonged to Emma Stevens, a sixteen-year-old from Eskasoni, on Cape Breton Island. It was 2019, the International Year of Indigenous Languages, and Emma's class had recorded the song in Mi'kmaw with their music teacher. The words had been translated by one of his colleagues and her father. Asked by a radio host what she was hoping for, Emma said that she wanted Paul McCartney to hear it. A month later, he was filmed telling his fans about \"an incredible version done by a Canadian girl\". Emma was given the news in Nairobi, of all places, where she'd been invited to perform for the United Nations. That summer, she was taken backstage to meet him, and he admitted he was going to be nervous singing his own version that night. But what I love most isn't the celebrity part. It's that people all over the world were suddenly being taught a few words of a language that, not so long ago, children had been punished for speaking.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What had Emma told a radio host before McCartney mentioned her?",
+    "options": [
+     "She hoped he would hear the song.",
+     "She planned to meet him backstage.",
+     "She wanted to become a professional singer."
+    ],
+    "explain": "\"Emma said that she wanted Paul McCartney to hear it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Emma translated the words of \"Blackbird\" into Mi'kmaw herself.",
+    "answer": "false",
+    "explain": "\"The words had been translated by one of his colleagues and her father.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did McCartney tell Emma when they met?",
+    "options": [
+     "He would be nervous singing his own version.",
+     "He would like to record the song in Mi'kmaw.",
+     "He had never heard the song sung by a student."
+    ],
+    "explain": "\"He admitted he was going to be nervous singing his own version that night.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Dan like best about the story?",
+    "options": [
+     "The way it introduced the language to people everywhere.",
+     "The way it made a shy teenager famous overnight.",
+     "The way a superstar took the time to help a school."
+    ],
+    "explain": "\"People all over the world were suddenly being taught a few words of a language that, not so long ago, children had been punished for speaking.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Still Here",
+  "paragraphs": [
+   "Walk into one of the newest galleries at Halifax's Museum of Natural History and the first thing you are taught is a word: Pjila'si. It means \"welcome\" in Mi'kmaw[1], the language of the people who have lived on this coast for more than ten thousand years. The gallery, which opened in 2025, isn't simply about the Mi'kmaq; its planning and design were led by a Mi'kmaw advisory group. That may sound like a detail, but it isn't. For much of the last century, the Mi'kmaq were rarely asked how they wished to be represented. Far more often, they were told who they ought to be.",
+   "Nowhere was this clearer than at the Shubenacadie Residential School, which was open from 1930 to 1967. Many children were forced to attend. They were made to do hard labour and forbidden to speak their own language, and those who did were punished. The policy, in the words of Parks Canada, was \"meant to assimilate students by prohibiting their cultures and languages\". The poet Rita Joe, who was a pupil there, lost her language in this way and later learned it again; she went on to write about the experience in a poem called \"I Lost My Talk\", and in 1989 she was made a Member of the Order of Canada.",
+   "The damage did not end when the school closed. Languages stay alive by being spoken to small children, and in 1999, 44 per cent of Mi'kmaw children under four were still learning theirs. By 2013, the figure had fallen to 20 per cent. If nothing changed, the provincial government warned, there would soon be no small children left who could speak it.",
+   "And yet things are changing. Since 2015, pupils at the Eskasoni Immersion School have been taught entirely in Mi'kmaw. In 2022, the Mi'kmaw Language Act recognized it as Nova Scotia's first language and committed the province to supporting its revival. At the ceremony, Grand Chief Norman Sylliboy recalled the days when children were punished for speaking it. Then he added: \"Our language is still here and we are still here.\"",
+   "There is more at stake than vocabulary. Elder Albert Marshall, a fluent speaker, is known for the idea of Etuaptmumk, or \"Two-Eyed Seeing\": learning to see with one eye the strengths of Indigenous knowledge and with the other the strengths of Western knowledge, and then using both eyes together. University courses have been built on it, and scientists have been encouraged to work by it. It is an idea with a Mi'kmaw name, from a Mi'kmaw thinker. That may be the strongest argument for protecting any language: each one is a way of seeing, and nobody should be asked to go through life with one eye closed."
+  ],
+  "footnotes": [
+   "The Mi'kmaq = the people. Mi'kmaw is used for one person, as an adjective, and for the language (which you will also see written as Mi'kmaq)."
+  ],
+  "glossary": [
+   {
+    "word": "advisory group",
+    "meaning": "a group of people chosen to give expert advice",
+    "es": "grupo asesor",
+    "ca": "grup assessor"
+   },
+   {
+    "word": "represented",
+    "meaning": "shown or described to other people in a particular way",
+    "es": "representados",
+    "ca": "representats"
+   },
+   {
+    "word": "assimilate",
+    "meaning": "(here) make a group give up its own culture and become like the majority",
+    "es": "asimilar",
+    "ca": "assimilar"
+   },
+   {
+    "word": "revival",
+    "meaning": "the process of becoming active, popular or strong again",
+    "es": "recuperación, resurgimiento",
+    "ca": "recuperació, ressorgiment"
+   },
+   {
+    "word": "at stake",
+    "meaning": "that could be won or lost",
+    "es": "en juego",
+    "ca": "en joc"
+   },
+   {
+    "word": "Elder",
+    "meaning": "(here) a respected older person who shares a community's knowledge and traditions",
+    "es": "anciano sabio de la comunidad",
+    "ca": "ancià savi de la comunitat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer say the advisory group is more than \"a detail\"?",
+    "options": [
+     "The Mi'kmaq were seldom consulted about such things in the past.",
+     "Most museums cannot afford to work with advisers.",
+     "The museum wanted the gallery to open more quickly."
+    ],
+    "explain": "\"For much of the last century, the Mi'kmaq were rarely asked how they wished to be represented.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Rita Joe never managed to speak Mi'kmaw again after leaving the school.",
+    "answer": "false",
+    "explain": "She \"lost her language in this way and later learned it again\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What do the figures from 1999 and 2013 show?",
+    "options": [
+     "Far fewer young children were learning the language.",
+     "Many schools had stopped teaching the language.",
+     "The number of Mi'kmaw families was getting smaller."
+    ],
+    "explain": "\"44 per cent of Mi'kmaw children under four were still learning theirs. By 2013, the figure had fallen to 20 per cent.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The Eskasoni Immersion School was the first immersion school in Canada.",
+    "answer": "ng",
+    "explain": "The text says when its pupils began to be taught in Mi'kmaw, but it doesn't compare it with other schools."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"Two-Eyed Seeing\" mean?",
+    "options": [
+     "combining the strengths of two kinds of knowledge",
+     "choosing traditional knowledge over modern science",
+     "translating scientific ideas into Indigenous languages"
+    ],
+    "explain": "\"Learning to see with one eye the strengths of Indigenous knowledge and with the other the strengths of Western knowledge, and then using both eyes together.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the main point of the final paragraph?",
+    "options": [
+     "Losing a language means losing a way of understanding the world.",
+     "Universities should offer more courses in Indigenous languages.",
+     "Older people are the best teachers of a traditional language."
+    ],
+    "explain": "\"Each one is a way of seeing, and nobody should be asked to go through life with one eye closed.\""
+   }
+  ]
+ }
+}

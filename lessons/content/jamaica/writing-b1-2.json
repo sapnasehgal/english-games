@@ -1,0 +1,82 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Article",
+ "title": "The Best Cook I Know",
+ "task": "You see this notice in a school magazine: *\"**Articles wanted! THE BEST COOK I KNOW.** Who is the best cook you know? What do they cook? What happens in the kitchen? Is it important to learn how to cook? Write an article answering these questions, and we will put it in our magazine.\"* Write your **article**. Use some **phrasal verbs** (*turn down, cut up, take out…*).",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The General in the Apron",
+  "parts": [
+   {
+    "label": "Who it is",
+    "text": "My uncle Bruno is the quietest man in our family. He works in a library, and he speaks so softly that people often ask him to repeat things. But when he puts his apron on, he becomes a general.",
+    "note": "Start with a **surprising detail**, so that people want to read on."
+   },
+   {
+    "label": "What happens in the kitchen",
+    "text": "\"Turn that down!\" he shouts. \"Take those out! Who cut these onions up, an elephant?\" Everybody has a job, even the baby, who is responsible for the wooden spoon. For two hours, nobody is allowed to sit down. Then he puts the lasagne on the table, takes his apron off and whispers, \"I hope it's all right.\" It is always perfect.",
+    "note": "Describe a **scene**: sounds, orders, smells, people."
+   },
+   {
+    "label": "Is it important to learn?",
+    "text": "I think everybody should learn to cook, because one day your uncle won't be there. Last month, I tried to make his lasagne alone. I burned it, so I threw it away and started again. The second one was not bad. When my little sister touched it, I heard a loud voice shouting, \"Leave it alone!\" It was mine.",
+    "note": "Give your **opinion**, a reason and an example. Finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "The best cook I know is…",
+  "When … puts his/her apron on, …",
+  "\"Turn that down!\"",
+  "Everybody has a job, even…",
+  "It is always…",
+  "I think everybody should learn to…, because…",
+  "Last month, I tried to…",
+  "… and started again."
+ ],
+ "think": [
+  "Who is the best cook you know? What is surprising about them?",
+  "What is their best dish? How does the kitchen sound and smell?",
+  "What do you do to help (or not help!)?",
+  "Is it important to learn how to cook? Why?"
+ ],
+ "plan": [
+  {
+   "label": "Who it is",
+   "hint": "Person + surprising detail",
+   "starters": [
+    "My … is the best cook I know.",
+    "When he / she cooks, …"
+   ]
+  },
+  {
+   "label": "What happens in the kitchen",
+   "hint": "Sounds, orders, jobs",
+   "starters": [
+    "\"Turn that down!\"",
+    "Everybody has a job…"
+   ]
+  },
+  {
+   "label": "Is it important to learn?",
+   "hint": "Opinion + reason + example",
+   "starters": [
+    "I think everybody should…, because…",
+    "Last month, I tried to…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered all the questions in the notice.",
+  "My first sentence makes people want to read on.",
+  "I used at least three phrasal verbs, with **it / them** in the middle.",
+  "I gave a reason for my opinion.",
+  "I wrote between 120 and 160 words."
+ ],
+ "improve": "Let your cook **speak**: add one short sentence in quotation marks that only this person would say."
+}

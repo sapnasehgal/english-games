@@ -1,0 +1,98 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "The Wrong Size",
+ "task": "You bought something **online**, but there is a problem: it's **too big**, **too small**, **not warm enough**… Write an **email** to your friend Minji. Tell her **what you bought**, **what the problem is** and **what you want to do now**. Use **too** and **enough**. (It can be a true story, or you can invent it!)",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "A Coat for Two",
+  "parts": [
+   {
+    "label": "Hello",
+    "text": "Hi Minji, How are you? I have a funny problem!",
+    "note": "Start with **Hi** + name and a friendly first line."
+   },
+   {
+    "label": "What I bought",
+    "text": "Last week, I bought a winter coat online. It was cheap, and it looked great in the photo.",
+    "note": "Say **what** you bought and **when**. Use the **past simple**."
+   },
+   {
+    "label": "The problem",
+    "text": "It arrived today, and it's too big! My dad can wear it with me inside. The pockets are too small for my phone, and it isn't warm enough for the snow.",
+    "note": "Use **too** and **not … enough**. Add a funny detail!"
+   },
+   {
+    "label": "What now?",
+    "text": "I don't want to keep it. Do you have enough time to go shopping with me on Saturday? This time, I want to try the coat on first! Love, Nora",
+    "note": "Say **what you want to do**. Ask Minji a question. Finish with your name."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Minji,",
+  "I have a funny problem!",
+  "Last week, I bought… online.",
+  "It looked great in the photo.",
+  "It's too…",
+  "It isn't … enough.",
+  "There isn't enough…",
+  "I don't want to keep it.",
+  "Can you help me?"
+ ],
+ "think": [
+  "What did you buy (or what can you invent)? Where did you see it?",
+  "What was wrong? Was it too big, too small, too loud…?",
+  "What wasn't good enough?",
+  "What do you want to do now? Send it back? Give it to a friend?"
+ ],
+ "plan": [
+  {
+   "label": "Hello",
+   "hint": "Say hi + something friendly",
+   "starters": [
+    "Hi Minji,",
+    "I have a funny problem!"
+   ]
+  },
+  {
+   "label": "What I bought",
+   "hint": "What it was + when",
+   "starters": [
+    "Last week, I bought…",
+    "It looked … in the photo."
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "too + not enough",
+   "starters": [
+    "It's too…",
+    "It isn't … enough.",
+    "The … is too … for…"
+   ]
+  },
+  {
+   "label": "What now?",
+   "hint": "Your idea + a question + your name",
+   "starters": [
+    "I don't want to keep it.",
+    "Can you…?",
+    "Love,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said what I bought and what the problem is.",
+  "I used **too** + adjective.",
+  "I used **not** + adjective + **enough**, or **enough** + noun.",
+  "I said what I want to do now.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Add a funny sentence with **too … to…** (for example: *It's **too big to** fit in my closet!*)."
+}

@@ -1,0 +1,98 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Creative piece + author's note",
+ "title": "Two in the Morning",
+ "task": "A magazine is publishing a collection called *Two in the Morning*, and it welcomes writers of any age. Write **the thoughts of somebody who can't sleep**: you, or a character you invent. Let one thought lead to the next, as Molly's do, **without any full stops or commas**. Then add a short, perfectly punctuated **author's note** that explains **two choices you made**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Fridge Is Singing",
+  "parts": [
+   {
+    "label": "The first thought",
+    "text": "there goes the fridge again humming away it only does it at night in the daytime it's as quiet as a library anyway go to sleep you've got a presentation at nine volcanoes slide one what is a volcano slide two why do people build houses next to them good question why do they",
+    "note": "Begin in the **middle**, with something the person hears, sees or smells. No capitals, no commas."
+   },
+   {
+    "label": "The wandering",
+    "text": "Grandad built his next to a railway he always said you stop hearing it after a week and that first night we all lay there with the beds walking across the floor and there he was fast asleep with his mouth open like a letterbox I put a sock on his nose once I was five he didn't even wake up he just said thank you who says thank you in their sleep he did he said it to everybody the bus driver the cat the cash machine did I say thank you to Mrs Lam for the lift no I did not I got out and waved she'll think I was raised by wolves",
+    "note": "Let **one thing remind the person of another**: a word, a shape, a sound."
+   },
+   {
+    "label": "The thought underneath",
+    "text": "volcanoes slide three people stay because it's home that's all that's the whole slide and when they closed the line and the trains stopped he couldn't sleep a wink it was too quiet he kept waking up to listen for them and I laughed I was ten what did I know and now it's me isn't it lying here listening to a fridge in a flat where nobody snores and oh it's stopped it's stopped humming come on start again there's a good fridge please there it is thank you",
+    "note": "Get close to **what the person is really thinking about**, but don't name it."
+   },
+   {
+    "label": "Author's note",
+    "text": "I took the punctuation out last, not first. With full stops, the piece sounded like somebody telling a story; without them, it sounds like somebody failing to stop one. To help the reader, I gave each thought a clear beginning (\"good question\", \"did I say thank you\"), so that the eye knows where to breathe. My second choice was the fridge. I wanted the narrator to think about volcanoes, trains and Mrs Lam, and never once to say, \"I miss my grandfather.\" The fridge says it instead.",
+    "note": "Now change completely: a **calm, exact, well-punctuated** explanation of two choices."
+   }
+  ]
+ },
+ "useful": [
+  "there goes the … again",
+  "anyway",
+  "good question",
+  "what was I saying",
+  "that reminds me",
+  "did I … no I did not",
+  "not that it matters",
+  "I chose to… so that…",
+  "Without…, the piece sounds like…",
+  "I wanted the reader to…",
+  "… says it instead."
+ ],
+ "think": [
+  "Who is awake, and where? What can they hear, see or smell?",
+  "Which small, ordinary thing starts the journey?",
+  "What is the thought underneath all the others, the one they are avoiding?",
+  "How will it stop: with sleep, with a sound, with a single word?"
+ ],
+ "plan": [
+  {
+   "label": "The first thought",
+   "hint": "A sound, a smell, a light",
+   "starters": [
+    "there goes the…",
+    "anyway go to sleep…"
+   ]
+  },
+  {
+   "label": "The wandering",
+   "hint": "One thing calls up another",
+   "starters": [
+    "that reminds me…",
+    "did I… no I did not"
+   ]
+  },
+  {
+   "label": "The thought underneath",
+   "hint": "Close to it, but don't name it",
+   "starters": [
+    "and now it's me…",
+    "what did I know"
+   ]
+  },
+  {
+   "label": "Author's note",
+   "hint": "Two choices, perfect punctuation",
+   "starters": [
+    "I took… out because…",
+    "My second choice was…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My monologue has no full stops or commas, but a reader can still follow it.",
+  "Every thought leads to the next for a reason.",
+  "The most important thought is never stated openly.",
+  "My author's note has perfect punctuation and no comma splices.",
+  "I wrote between 300 and 380 words in total."
+ ],
+ "improve": "Read your monologue aloud to somebody. Wherever you stumble, change the **words**, not the punctuation."
+}

@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Old Enough!",
+ "task": "Talk about **something you are old enough to do now** and **something you are too young to do**. Then say **what you want to do in the future**. Are you an adult? Talk about something you are **too busy** or **too tired** to do! Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Ben",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "I'm Eleven!",
+  "parts": [
+   {
+    "label": "Old enough",
+    "text": "I'm Ben, and I'm eleven. This year, I'm old enough to walk to school with my friends. I love it, because we talk and laugh all the way.",
+    "note": "Say what you can do now with **old enough to** + verb. Say **why** you like it."
+   },
+   {
+    "label": "Too young",
+    "text": "But I'm too young to stay at home alone in the evening. My parents say, \"You aren't old enough.\" I think I am! I'm also too short for the big rides!",
+    "note": "Say what you can't do with **too** + adjective + **to** + verb."
+   },
+   {
+    "label": "The future",
+    "text": "When I'm older, I want to have a street food truck. My dad says there isn't enough money in hot dogs. I say there are too many boring jobs! Thank you!",
+    "note": "Say what you want to do **when you're older**. Finish with something funny."
+   }
+  ]
+ },
+ "useful": [
+  "This year, I'm old enough to…",
+  "I love it because…",
+  "I'm too young to…",
+  "I'm too busy / tired to…",
+  "My parents say…",
+  "There isn't enough…",
+  "When I'm older, I want to…",
+  "I think I'm ready!"
+ ],
+ "think": [
+  "What are you old enough to do now? When did you start?",
+  "What are you too young (or too busy, or too tired) to do?",
+  "Who says so? Do you agree?",
+  "What do you want to do in the future?"
+ ],
+ "cards": [
+  {
+   "label": "Old enough",
+   "hint": "This year, I can…"
+  },
+  {
+   "label": "Too young",
+   "hint": "too young · busy · tired"
+  },
+  {
+   "label": "The future",
+   "hint": "When I'm older…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said something I'm old enough to do.",
+  "I said something I'm **too** young, busy or tired **to** do.",
+  "I talked about the future.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "How old is old enough to have a phone?",
+  "What food is too spicy, too sweet or too strange for you?",
+  "Do you have enough free time? What do you do with it?",
+  "What do you want to buy that is too expensive?"
+ ]
+}

@@ -84,7 +84,7 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
-<script src="../shared/passport.js?v=20261224a"></script>
+<script src="../shared/passport.js?v=20261224b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
 <script src="../shared/cove-auth.js?v=20261223c"></script>
@@ -136,7 +136,7 @@ async function load() {
   $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.topic}`;
   $('topic').textContent = data.topic;
   $('explain').innerHTML = data.explain.map((t) => `<li>${bold(t)}</li>`).join('');
-  $('examples').innerHTML = data.examples.map((x) => `<div class="example"><div class="en">${bold(x.en)}</div>${x.note ? `<div class="note">${esc(x.note)}</div>` : ''}</div>`).join('');
+  $('examples').innerHTML = data.examples.map((x) => `<div class="example"><div class="en">${bold(x.en)}</div>${x.note ? `<div class="note">${bold(x.note)}</div>` : ''}</div>`).join('');
   $('hints').hidden = !(data.es || data.ca);
   $('hints').innerHTML = (data.es ? `<div><b>ES:</b> ${bold(data.es)}</div>` : '') + (data.ca ? `<div><b>CA:</b> ${bold(data.ca)}</div>` : '');
   setSteps(1);
@@ -246,8 +246,8 @@ function finish() {
     ${Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'grammar' + SUF, pct), targetLvl)}
     ${Cove.breakdownHTML(b)}
     <div class="row"><button class="btn primary big" id="againBtn" type="button">Try again</button>
-    <a class="btn ghost big" href="writing.html?place=${placeId}&level=${level}">📝 Writing →</a>
-    <a class="btn ghost big" href="index.html?place=${placeId}&level=${level}">🎧 Listen &amp; read</a></div>`;
+    <a class="btn ghost big" href="writing.html?place=${placeId}&level=${level}${LQ}">📝 Writing →</a>
+    <a class="btn ghost big" href="index.html?place=${placeId}&level=${level}${LQ}">🎧 Listen &amp; read</a></div>`;
   $('againBtn').onclick = () => { data.questions = Cove.shuffle(data.questions); start(); };
 }
 

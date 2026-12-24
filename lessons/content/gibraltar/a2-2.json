@@ -1,0 +1,145 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 2,
+ "title": "Whose Sandwich Is It?",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Ben, who is on a school trip in Gibraltar",
+  "script": "Hi, Mum, it's Ben! We're in Gibraltar, and I've got a funny story. We went to the top of the Rock this morning. Our teacher's first rule was: \"Don't open your bags!\" The monkeys here are very clever. I was careful, but Oscar wasn't. He opened his bag for one second, and a monkey took his lunch box! Then it sat on a wall and opened the box. It ate Oscar's sandwich and his apple, but it didn't like his carrots. It threw the carrots at our teacher! Everybody laughed. Now the lunch box is the monkey's, I think. Oscar was hungry, so I gave him half of mine. Oh, and Mum, don't worry about my new hat. It's not mine any more. It's a monkey's hat now! Bye!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the teacher's first rule?",
+    "options": [
+     "Don't open your bags.",
+     "Don't run on the Rock.",
+     "Don't take any photos."
+    ],
+    "explain": "\"Don't open your bags!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What didn't the monkey like?",
+    "options": [
+     "the carrots",
+     "the apple",
+     "the sandwich"
+    ],
+    "explain": "\"It didn't like his carrots.\""
+   },
+   {
+    "type": "tf",
+    "q": "Ben gave Oscar half of his lunch.",
+    "answer": "true",
+    "explain": "\"Oscar was hungry, so I gave him half of mine.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who has Ben's new hat now?",
+    "options": [
+     "a monkey",
+     "Oscar",
+     "his teacher"
+    ],
+    "explain": "\"It's a monkey's hat now!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Monkeys on the Rock",
+  "paragraphs": [
+   "About 230 monkeys live on the Rock of Gibraltar. They are called Barbary macaques, and they are the only free monkeys in Europe. They have thick, brown hair and almost no tail. They live in groups, and the babies are everybody's babies: males and females look after them together.",
+   "The monkeys' day starts well. Every morning, people bring them fresh water, fruit and vegetables. They also eat leaves, seeds and olives from the trees. Each monkey has a number, and a doctor for animals checks their health.",
+   "But the monkeys are thieves, too! They know that people carry food in their bags, and some of them can open a zip! Is that sandwich yours? Not for long! Don't give them any food, because it's bad for their health. It's also against the law: you can pay 500 pounds! So keep your bag closed, keep your hands in your pockets and say hello from a distance. Remember: the Rock is their home, not ours."
+  ],
+  "glossary": [
+   {
+    "word": "free",
+    "meaning": "not in a zoo or a cage",
+    "es": "libres",
+    "ca": "lliures"
+   },
+   {
+    "word": "tail",
+    "meaning": "the long part at the end of an animal's body",
+    "es": "cola",
+    "ca": "cua"
+   },
+   {
+    "word": "seeds",
+    "meaning": "small, hard parts of a plant; new plants grow from them",
+    "es": "semillas",
+    "ca": "llavors"
+   },
+   {
+    "word": "thieves",
+    "meaning": "people (or animals!) that take things that are not theirs",
+    "es": "ladrones",
+    "ca": "lladres"
+   },
+   {
+    "word": "against the law",
+    "meaning": "not allowed by the rules of a country",
+    "es": "ilegal, contra la ley",
+    "ca": "il·legal, contra la llei"
+   }
+  ],
+  "questions": [
+   {
+    "type": "tf",
+    "q": "The monkeys on the Rock have long tails.",
+    "answer": "false",
+    "explain": "\"They have thick, brown hair and almost no tail.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who looks after the baby monkeys?",
+    "options": [
+     "all the adults in the group",
+     "only their mothers",
+     "people from the zoo"
+    ],
+    "explain": "\"Males and females look after them together.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do people give the monkeys every morning?",
+    "options": [
+     "fruit, vegetables and water",
+     "bread and sandwiches",
+     "olives and leaves"
+    ],
+    "explain": "\"People bring them fresh water, fruit and vegetables.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do the monkeys open people's bags?",
+    "options": [
+     "They want food.",
+     "They like the colours.",
+     "They are looking for water."
+    ],
+    "explain": "\"They know that people carry food in their bags.\""
+   },
+   {
+    "type": "tf",
+    "q": "It is against the law to give the monkeys food.",
+    "answer": "true",
+    "explain": "\"It's also against the law: you can pay 500 pounds!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What must you do with your bag?",
+    "options": [
+     "keep it closed",
+     "leave it on the bus",
+     "put it on your head"
+    ],
+    "explain": "\"Keep your bag closed.\""
+   }
+  ]
+ }
+}

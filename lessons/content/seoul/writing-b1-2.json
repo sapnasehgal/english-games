@@ -1,0 +1,97 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "A New Club",
+ "task": "Your English teacher, Ms. Carter, has written to you: **\"We want to start a new after-school club! What club would you like? What can you do already, and what would you like to be able to do by the end of the year? Is it better to meet at lunchtime or after school? Do you have any questions?\"** Write an **email** to Ms. Carter. Answer **all** her questions. Use **can, could, be able to** and **managed to**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "A Chess Club, Please!",
+  "parts": [
+   {
+    "label": "Hello",
+    "text": "Dear Ms. Carter, Thank you for your email. A new club is a great idea!",
+    "note": "It's your teacher, so start with **Dear**. Be friendly **and** polite."
+   },
+   {
+    "label": "The club",
+    "text": "I would like to have a chess club. Last year, I managed to teach my little brother to play, and now he asks me for a game every day! I think a lot of students would enjoy it, because it's quiet and you don't need expensive things.",
+    "note": "Say **what club** you'd like and **why**. Add a short story from your life."
+   },
+   {
+    "label": "What I can do",
+    "text": "I can play quite well, but I can't think fast enough when there's a clock on the table. When I was ten, I could beat my grandfather, but he has practiced a lot since then! By the end of the year, I'd like to be able to play in a real competition.",
+    "note": "Use **can, could** and **would like to be able to**."
+   },
+   {
+    "label": "When and how",
+    "text": "For me, lunchtime would be better, because I have swimming after school. I also have one question: will beginners be able to join? My friend Lena would love to come, but she can't play yet. Best wishes, Marek",
+    "note": "Answer the last questions, **ask your own question** and finish politely."
+   }
+  ]
+ },
+ "useful": [
+  "Dear Ms. Carter,",
+  "Thank you for your email.",
+  "I would like to have a … club because…",
+  "I think a lot of students would enjoy it.",
+  "I can … quite well, but I can't…",
+  "By the end of the year, I'd like to be able to…",
+  "For me, … would be better, because…",
+  "I also have one question:",
+  "Best wishes,"
+ ],
+ "think": [
+  "What club would you really like at your school? Why?",
+  "What can you do already? What did you manage to do last year?",
+  "What would you like to be able to do by the end of the year?",
+  "When would be the best time? What do you want to ask?"
+ ],
+ "plan": [
+  {
+   "label": "Hello",
+   "hint": "Dear + name + a friendly first line",
+   "starters": [
+    "Dear Ms. Carter,",
+    "Thank you for your email."
+   ]
+  },
+  {
+   "label": "The club",
+   "hint": "What club + why",
+   "starters": [
+    "I would like to have a…",
+    "I think a lot of students…"
+   ]
+  },
+  {
+   "label": "What I can do",
+   "hint": "can / could / would like to be able to",
+   "starters": [
+    "I can…, but I can't…",
+    "By the end of the year, I'd like to be able to…"
+   ]
+  },
+  {
+   "label": "When and how",
+   "hint": "The best time + your question + goodbye",
+   "starters": [
+    "For me, … would be better, because…",
+    "I also have one question:",
+    "Best wishes,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered all of Ms. Carter's questions.",
+  "I asked a question of my own.",
+  "I used **can** or **could** for general ability.",
+  "I used **managed to** or **be able to** correctly.",
+  "I wrote between 120 and 160 words."
+ ],
+ "improve": "Find one sentence with *can* and change the time: *By June, I'll **be able to**…* or *Last year, I **managed to**…*"
+}

@@ -1,0 +1,139 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 2,
+ "title": "The Sooner, the Better",
+ "topic": "The more…, the more… and other ways to compare",
+ "explain": [
+  "**The** + comparative, **the** + comparative: two things change together. *The higher the price, the harder it is to compete.*",
+  "Keep the comparative **together** and put it **first**: *The **more expensive** it got, the less we sold* (not *the more it got expensive*). With a noun: *The **more salad** we produced, the louder we became.*",
+  "When the meaning is clear, you can leave out **be**: *The wider the net, the safer the dinner. The sooner, the better.*",
+  "How big is the difference? **Big:** *far, much, considerably, by far* (+ superlative): *far lower, considerably more fun, by far the best*. **Small:** *slightly, marginally*: *marginally cheaper*.",
+  "With **as … as**: *every bit **as** good **as*** (= just as good), *nowhere near **as** good **as*** (= much worse), *nearly **twice as** dear **as***."
+ ],
+ "examples": [
+  {
+   "en": "**The more** we spent, **the more expensive** our salad got.",
+   "note": "the + comparative, twice"
+  },
+  {
+   "en": "Teaching is **every bit as** tiring **as** farming.",
+   "note": "= just as tiring"
+  },
+  {
+   "en": "Frozen is **nowhere near as** good **as** fresh.",
+   "note": "= fresh is much better"
+  },
+  {
+   "en": "It is **by far the tallest** farm in the country.",
+   "note": "by far + superlative"
+  }
+ ],
+ "es": "*Cuanto más…, más…* = **the more…, the more…**. ¡Ojo con el orden! *Cuanto más caro es, menos vendemos = **The more expensive** it is, the less we sell*. Y *dos veces más rápido* = ***twice as fast*** (no *twice faster*). *Ni de lejos tan bueno como* = ***nowhere near as good as***.",
+ "ca": "*Com més…, més…* = **the more…, the more…**. Compte amb l'ordre! *Com més car és, menys en venem = **The more expensive** it is, the less we sell*. I *dues vegades més ràpid* = ***twice as fast*** (no *twice faster*). *Ni de bon tros tan bo com* = ***nowhere near as good as***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The longer we waited, ___.",
+   "options": [
+    "the hungrier we got",
+    "we got the hungriest",
+    "the more we got hungry"
+   ],
+   "explain": "**the** + comparative + subject + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "This phone is ___ near as good as my old one. I want my money back!",
+   "options": [
+    "nowhere",
+    "somewhere",
+    "never"
+   ],
+   "explain": "**nowhere near as** good **as** = much worse."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the instructions, the fewer mistakes people make.",
+   "options": [
+    "The clearer",
+    "The clearest",
+    "As clear"
+   ],
+   "explain": "**The clearer** (they are), **the fewer**… You can leave out *be*."
+  },
+  {
+   "type": "gap",
+   "q": "The more you learn, the ___ (little) you think you know.",
+   "answer": "less",
+   "explain": "The comparative of *little* is **less**."
+  },
+  {
+   "type": "gap",
+   "q": "The new bus is every ___ as slow as the old one. Nothing has changed!",
+   "answer": "bit",
+   "explain": "**every bit as … as** = just as."
+  },
+  {
+   "type": "gap",
+   "q": "She is by ___ the best player in the team. Nobody else comes close.",
+   "answer": "far",
+   "accept": [
+    "miles"
+   ],
+   "explain": "**by far** + superlative."
+  },
+  {
+   "type": "fix",
+   "q": "The more the tickets are expensive, the fewer people come.",
+   "answer": "The more expensive the tickets are, the fewer people come.",
+   "accept": [
+    "The more expensive the tickets, the fewer people come."
+   ],
+   "explain": "Keep **more expensive** together, at the start."
+  },
+  {
+   "type": "fix",
+   "q": "The train is twice faster than the bus.",
+   "answer": "The train is twice as fast as the bus.",
+   "explain": "**twice as** + adjective + **as**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "older",
+    "I",
+    "get,",
+    "the",
+    "less",
+    "I",
+    "worry"
+   ],
+   "answer": "The older I get, the less I worry",
+   "accept": [
+    "The older I get, the less I worry."
+   ],
+   "explain": "the + comparative + subject + verb, twice."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "far",
+    "more",
+    "difficult",
+    "than",
+    "we",
+    "had",
+    "expected"
+   ],
+   "answer": "It was far more difficult than we had expected",
+   "accept": [
+    "It was far more difficult than we had expected."
+   ],
+   "explain": "**far** + comparative + **than** + clause."
+  }
+ ]
+}

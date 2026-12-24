@@ -1,0 +1,153 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 2,
+ "title": "A Thousand Dollars for a Good Idea",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Harry, a guide in the siege tunnels",
+  "script": "Mind your heads, please! You're now inside the Rock of Gibraltar, in tunnels that soldiers made by hand in 1782. My favourite story from the siege isn't about a general. It's about a boy. We don't know his name, but we know that he had amazing eyes. When the enemy fired, he could see the ball in the air almost as soon as it left the gun! So the officers told him to stand on the wall and watch. When he saw a ball coming, he shouted, and he told the men to get down. The books say there was another boy who was just as good. Can you imagine their first day? \"What did you do at work today, son?\" \"Oh, nothing much, Mum. I looked at the sky.\" Now, please don't touch the walls, because they're wet. And if I tell you to get down, don't ask me why. It's only the ceiling, but it's very hard!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was special about the boy?",
+    "options": [
+     "He could see things very quickly.",
+     "He could hear the enemy talking.",
+     "He could run faster than the soldiers."
+    ],
+    "explain": "\"He could see the ball in the air almost as soon as it left the gun!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the officers tell him to do?",
+    "options": [
+     "watch from the wall",
+     "carry the guns",
+     "hide in the tunnels"
+    ],
+    "explain": "\"The officers told him to stand on the wall and watch.\""
+   },
+   {
+    "type": "tf",
+    "q": "Harry knows the boy's name.",
+    "answer": "false",
+    "explain": "\"We don't know his name.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why should visitors get down when Harry tells them to?",
+    "options": [
+     "The ceiling is low.",
+     "The guns are loud.",
+     "The floor is wet."
+    ],
+    "explain": "\"It's only the ceiling, but it's very hard!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Thousand Dollars for a Good Idea",
+  "paragraphs": [
+   "In May 1782, General Eliott had a problem. Spain and France wanted to take Gibraltar from the British, and their army had been outside the town for almost three years. The enemy's guns were in a place that his own guns couldn't reach. The general looked at the damage around him and thought for a moment. Then he told his men that he would give a thousand dollars to anyone with a good idea.",
+   "Everybody was silent. Then Sergeant-Major Henry Ince stepped forward. Ince was a small, strong man from Cornwall, and he knew a lot about mines. He said that they could make a tunnel through the Rock itself and put the guns high above the enemy. The general listened, and he told Ince to start at once.",
+   "On 25 May, twelve miners began to dig. They had hammers, iron bars and gunpowder, but they had no machines. It was slow, hot and dirty work. Each time they used gunpowder, the tunnel filled with smoke, and the men could hardly breathe.",
+   "One book from that time tells a wonderful story. In July, the men made a hole in the side of the Rock to let in some fresh air. They used so much gunpowder that the noise surprised the whole enemy camp. When the smoke cleared, the miners looked out through the hole and saw the enemy far below. It was the perfect place for a gun! Later, another writer said that this was only a legend, and that the hole had been part of the plan from the beginning.",
+   "Did Ince get his thousand dollars? Nobody knows. But he was given some land high up on the Rock, and people still call it Ince's Farm. The next time somebody asks for ideas and nobody speaks, remember the sergeant-major. Sometimes the most useful thing you can do is step forward and say, \"I've got an idea.\""
+  ],
+  "glossary": [
+   {
+    "word": "damage",
+    "meaning": "harm that has been done to things",
+    "es": "daños",
+    "ca": "danys"
+   },
+   {
+    "word": "miners",
+    "meaning": "people who dig under the ground",
+    "es": "mineros",
+    "ca": "miners"
+   },
+   {
+    "word": "gunpowder",
+    "meaning": "a black powder that explodes",
+    "es": "pólvora",
+    "ca": "pólvora"
+   },
+   {
+    "word": "breathe",
+    "meaning": "take air into your body",
+    "es": "respirar",
+    "ca": "respirar"
+   },
+   {
+    "word": "legend",
+    "meaning": "an old story that may not be true",
+    "es": "leyenda",
+    "ca": "llegenda"
+   },
+   {
+    "word": "stepped forward",
+    "meaning": "moved to the front to offer help",
+    "es": "dio un paso adelante",
+    "ca": "va fer un pas endavant"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was General Eliott's problem?",
+    "options": [
+     "His guns couldn't reach the enemy.",
+     "His soldiers wanted to go home.",
+     "He didn't have enough money."
+    ],
+    "explain": "\"The enemy's guns were in a place that his own guns couldn't reach.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was Henry Ince's idea?",
+    "options": [
+     "to make a tunnel through the Rock",
+     "to build a higher wall",
+     "to attack the enemy at night"
+    ],
+    "explain": "\"He said that they could make a tunnel through the Rock itself.\""
+   },
+   {
+    "type": "tf",
+    "q": "The miners used machines to dig.",
+    "answer": "false",
+    "explain": "\"They had no machines.\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to the first story, why did the men make a hole in the Rock?",
+    "options": [
+     "They needed air.",
+     "They wanted to escape.",
+     "They were looking for water."
+    ],
+    "explain": "\"To let in some fresh air.\""
+   },
+   {
+    "type": "tf",
+    "q": "Not everybody believes the story about the hole.",
+    "answer": "true",
+    "explain": "\"Another writer said that this was only a legend.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer want us to learn from Henry Ince?",
+    "options": [
+     "Share your ideas.",
+     "Always ask for money.",
+     "Never work in the dark."
+    ],
+    "explain": "\"Sometimes the most useful thing you can do is step forward…\""
+   }
+  ]
+ }
+}

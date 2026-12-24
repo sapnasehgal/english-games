@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "I Finally Did It!",
+ "task": "Talk about **something difficult that you finally managed to do** (a sport, a skill, an exam, a game, a recipe…). Say **what you couldn't do at first**, **what was hard** and **how you did it**. Use **could / couldn't**, **managed to** and **be able to**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Grace",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Fourteen Minutes",
+  "parts": [
+   {
+    "label": "The challenge",
+    "text": "Last summer, I decided to learn to solve a Rubik's Cube. My cousin could do it in less than a minute, and I couldn't even finish one side!",
+    "note": "Say **what** you wanted to do and what you **couldn't** do at first."
+   },
+   {
+    "label": "The hard part",
+    "text": "I watched videos, but they were too fast for me. For two weeks, I was able to do the first part, and then everything went wrong. Once, I was so angry that I threw the cube into the laundry basket.",
+    "note": "Say what was **difficult** and how you **felt**. A small detail makes it real."
+   },
+   {
+    "label": "How I did it",
+    "text": "Then, one night, on a very long bus trip, I managed to finish it! It took me fourteen minutes, and I shouted so loudly that I woke up the whole bus. Now I can do it in three. One day, I'd like to be able to beat my cousin. Thank you!",
+    "note": "Use **managed to** for the big moment. Finish with **now I can…** or **one day, I'd like to be able to…**"
+   }
+  ]
+ },
+ "useful": [
+  "Last year, I decided to…",
+  "At first, I couldn't…",
+  "The hardest part was…",
+  "I tried…, but…",
+  "After two weeks, I was able to…",
+  "In the end, I managed to…",
+  "Now I can…",
+  "One day, I'd like to be able to…"
+ ],
+ "think": [
+  "What difficult thing have you managed to do?",
+  "What couldn't you do at first? Who could do it better than you?",
+  "What was the hardest part? How did you feel?",
+  "How did you do it in the end? What's next?"
+ ],
+ "cards": [
+  {
+   "label": "The challenge",
+   "hint": "At first, I couldn't…"
+  },
+  {
+   "label": "The hard part",
+   "hint": "What went wrong? My feelings"
+  },
+  {
+   "label": "How I did it",
+   "hint": "I managed to… · Now I can…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I said what I couldn't do at first.",
+  "I used **managed to** for the big moment.",
+  "I said what I can do now, or what I'd like to be able to do.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is playing video games a sport? Why, or why not?",
+  "Should parents decide how long their children can play?",
+  "What could you do when you were little that you can't do now?",
+  "What would you like to be able to do in five years?"
+ ]
+}

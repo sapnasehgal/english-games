@@ -1,0 +1,79 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "The Place in My Head",
+ "task": "Talk about **a place that your mind keeps going back to**: a kitchen, a classroom, a beach, a street you no longer live in… **What takes you there** (a smell, a song, a sound)? **What do you find there?** And how much of it is **true**, and how much has your memory made up? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Linus",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Runway",
+  "parts": [
+   {
+    "label": "The way in",
+    "text": "All it takes is floor polish. One breath of it, in a museum, in a hospital, in a stranger's hallway, and I'm seven years old, in my socks, at one end of my great-aunt's corridor, about to break the world record for sliding. I don't decide to go there. I'm simply collected, like a parcel.",
+    "note": "**What takes you there?** One smell or sound is stronger than a long explanation."
+   },
+   {
+    "label": "What I find there",
+    "text": "It's always four in the afternoon. The corridor is roughly the length of an airport runway. There's a clock that has never once been right, a piano nobody's allowed to touch, and from the kitchen comes the sound of somebody pretending not to have heard a crash. I could draw you a map. I could tell you which floorboard complains. When I can't sleep, that's where I go: not to count sheep, but to slide.",
+    "note": "Describe it in the **present tense**, through the senses. Let the audience walk in."
+   },
+   {
+    "label": "What I've made up",
+    "text": "Last spring, I went back. The corridor is four metres long. I measured it twice. And there's no piano. There never was, according to my sister, who looked at me with real concern. \"That was at the dentist's,\" she said. So at some point, my memory had gone out, bought a piano and carried it up two flights of stairs without telling me. I ought to have been upset. Oddly enough, I was impressed. We like to think that memory is a photograph. It's much more like an old storyteller who'd rather die than admit that he's forgotten a bit. So I've decided to keep the piano. The corridor can be four metres long in the daytime. But at night, with the light off, it's a runway, and I'm in my socks, and nobody has ever gone faster. Thank you.",
+    "note": "What did your memory **add, lose or improve**? What will you do about it?"
+   }
+  ]
+ },
+ "useful": [
+  "All it takes is…",
+  "One breath of… and I'm…",
+  "It's always four in the afternoon.",
+  "I could tell you which…",
+  "… comes the sound of…",
+  "According to my…, there never was…",
+  "Oddly enough, …",
+  "We like to think that memory is… It's much more like…",
+  "So I've decided to keep…"
+ ],
+ "think": [
+  "Which place does your mind return to? What takes you there?",
+  "What time is it there? What can you hear, smell and touch?",
+  "Which details might your memory have invented or improved? Who could tell you?",
+  "Would you want to go back and check?"
+ ],
+ "cards": [
+  {
+   "label": "The way in",
+   "hint": "a smell · a sound"
+  },
+  {
+   "label": "What I find there",
+   "hint": "present tense · five senses"
+  },
+  {
+   "label": "What I've made up",
+   "hint": "true? improved? lost?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I described the place in the present tense, through the senses.",
+  "I said what my memory may have changed.",
+  "I used pauses instead of saying \"and… and… and…\".",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Can you remember something that never happened? How would you know?",
+  "Would you rather have a perfect memory or a kind one?",
+  "Is it a good idea to go back to a place that you loved as a child?",
+  "Joyce described Gibraltar without ever seeing it. Is that cheating, or is it what writers are for?"
+ ]
+}

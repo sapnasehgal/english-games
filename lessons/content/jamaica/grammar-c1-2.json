@@ -1,0 +1,138 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 2,
+ "title": "With the Volume Turned Up",
+ "topic": "with + object + participle · preposition + -ing",
+ "explain": [
+  "**with + noun + -ing**: the noun is *doing* something. *With everybody **watching**, she sat down at the piano.*",
+  "**with + noun + past participle**: something *has been done* to it. *With the lights **turned off**, the studio looked like a submarine.*",
+  "**with + noun + adjective or place**: *He sleeps with the window **open**. She walked in with a parrot **on her shoulder**.* **Without** works in the same way: *He left without anybody **noticing**.*",
+  "After any **preposition**, the verb takes **-ing**: ***by** taking the voice out, **instead of** complaining, **in spite of** being late, **without** adding a note*.",
+  "**On + -ing** is a formal way to say *when* or *as soon as*: ***On hearing** the news, she burst into tears.*"
+ ],
+ "examples": [
+  {
+   "en": "With his head **buried** in a loudspeaker, he didn't hear the bell.",
+   "note": "with + noun + past participle"
+  },
+  {
+   "en": "I can't work with that drum **going**.",
+   "note": "with + noun + -ing"
+  },
+  {
+   "en": "**On opening** the door, she found forty people dancing.",
+   "note": "on + -ing = when (formal)"
+  },
+  {
+   "en": "He changed the song **without adding** a single note.",
+   "note": "without + -ing"
+  }
+ ],
+ "es": "*Con los ojos cerrados* = **with** her eyes **closed**; *con todo el mundo mirando* = **with** everybody **watching**. *Al abrir la puerta* = **on opening** the door. Después de una preposición, siempre **-ing**: *sin decir nada* = **without saying** anything.",
+ "ca": "*Amb els ulls tancats* = **with** her eyes **closed**; *amb tothom mirant* = **with** everybody **watching**. *En obrir la porta* = **on opening** the door. Després d'una preposició, sempre **-ing**: *sense dir res* = **without saying** anything.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "With the oven ___, we had to eat salad.",
+   "options": [
+    "broken",
+    "breaking",
+    "broke"
+   ],
+   "explain": "**with** + noun + past participle: something has happened to it."
+  },
+  {
+   "type": "mcq",
+   "q": "I can't concentrate with you ___ at me like that.",
+   "options": [
+    "staring",
+    "stared",
+    "to stare"
+   ],
+   "explain": "**with** + noun + **-ing**: you are doing it."
+  },
+  {
+   "type": "mcq",
+   "q": "She left the party without anyone ___.",
+   "options": [
+    "noticing",
+    "noticed",
+    "to notice"
+   ],
+   "explain": "**without** + noun + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "___ hearing the news, he ran out into the street. (= as soon as he heard it)",
+   "answer": "On",
+   "accept": [
+    "upon"
+   ],
+   "explain": "**On + -ing** = when / as soon as (formal)."
+  },
+  {
+   "type": "gap",
+   "q": "He fell asleep ___ the television turned on.",
+   "answer": "with",
+   "explain": "**with** + noun + past participle."
+  },
+  {
+   "type": "gap",
+   "q": "You can save a lot of money by ___ (cook) at home.",
+   "answer": "cooking",
+   "explain": "preposition + **-ing**: *by cooking*."
+  },
+  {
+   "type": "fix",
+   "q": "With the children were asleep, we could finally talk.",
+   "answer": "With the children asleep, we could finally talk.",
+   "accept": [
+    "With the children sleeping, we could finally talk.",
+    "As the children were asleep, we could finally talk.",
+    "When the children were asleep, we could finally talk."
+   ],
+   "explain": "No verb *be* after **with** + noun."
+  },
+  {
+   "type": "fix",
+   "q": "Instead of complain, he helped us to clean up.",
+   "answer": "Instead of complaining, he helped us to clean up.",
+   "explain": "preposition + **-ing**: *instead of complaining*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "sat",
+    "there",
+    "with",
+    "her",
+    "eyes",
+    "closed"
+   ],
+   "answer": "She sat there with her eyes closed",
+   "accept": [
+    "She sat there with her eyes closed."
+   ],
+   "explain": "**with** + noun + past participle"
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "built",
+    "it",
+    "without",
+    "spending",
+    "any",
+    "money"
+   ],
+   "answer": "They built it without spending any money",
+   "accept": [
+    "They built it without spending any money."
+   ],
+   "explain": "**without** + **-ing**"
+  }
+ ]
+}

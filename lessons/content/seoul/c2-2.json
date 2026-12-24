@@ -1,0 +1,156 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 2,
+ "title": "Suspiciously Lucky",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Paul, an American food writer in Seoul",
+  "script": "I'm in one of Seoul's old soup houses, and I've already embarrassed myself: I tasted the seolleongtang and said that it needed salt. Of course it did. It always does. You're supposed to add your own; the pot of salt on the table isn't a decoration. The soup itself is ox bones and beef, simmered for ten hours or more, until the broth turns as white as milk. Ask where it comes from, and you'll be told a lovely story about a king who plowed a field and then shared his soup with the people. It may be true. It may well not be: as one food historian points out, that version only turns up in a book from 1940, and nobody has found an older source. What we do know is less royal and, to my mind, better. A century ago, the soup was sold by butchers, who were looked down on by pretty much everybody. It was filling, it was delicious, and it was dirt cheap. Respectable gentlemen adored it. They just didn't want to be seen adoring it, and neither did the fashionable young things of the 1920s. So what did they do? They had it delivered. Which means that if you've ever ordered dinner from the couch because you couldn't face the outside world, congratulations. You're part of a very distinguished tradition.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Paul embarrass himself?",
+    "options": [
+     "He complained about something normal.",
+     "He ate the decoration on the table.",
+     "He ordered soup in the wrong kind of place."
+    ],
+    "explain": "\"I tasted the seolleongtang and said that it needed salt. Of course it did. It always does.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Paul say about the story of the king?",
+    "options": [
+     "There's no early evidence for it.",
+     "A butcher made it up in the 1920s.",
+     "Historians have shown it to be true."
+    ],
+    "explain": "\"That version only turns up in a book from 1940, and nobody has found an older source.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Respectable gentlemen of the time disliked the taste of the soup.",
+    "answer": "false",
+    "explain": "\"Respectable gentlemen adored it. They just didn't want to be seen adoring it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Deliveries made some of the butchers rich.",
+    "answer": "ng",
+    "explain": "Paul says that people had the soup delivered, but he doesn't say how much money the butchers made."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Too Much of a Good Thing: Hyeon Jin-geon's \"A Lucky Day\"",
+  "paragraphs": [
+   "Be suspicious of a story called \"A Lucky Day\". Hyeon Jin-geon published his in June 1924, when Seoul was under Japanese rule and a rickshaw was still a sensible way to cross it, and it has been making readers uneasy ever since. Its hero is a rickshaw man whom everybody calls Old Kim. He hasn't earned a coin in almost ten days. The extracts below are our own translation from the Korean original.",
+   "> The sky had the sulky gray look that promises snow, but no snow came, only a half-frozen rain that dripped and went on dripping. This was the day on which luck, after a long absence, finally came to call on Old Kim, who pulled a rickshaw inside the Little East Gate.",
+   "By mid-morning, he has carried two passengers and earned eighty jeon, enough for several bowls of hot soup.[1] And soup is precisely what he needs.",
+   "> There was no telling how useful that money would be to him on this of all days. He could wet his dry throat with a cup of rough rice wine and, better still, he could take home a bowl of seolleongtang for his sick wife.",
+   "She has been asking for it for three days. She asked him for something else, too, that very morning, and this is where the reader's stomach begins to tighten: \"Don't go out today. Please, just stay at home. I'm so ill…\" He told her not to talk nonsense, and went.",
+   "He could have stopped after the second fare. He could have bought the soup and been home by noon. He doesn't, because his luck won't let him. A student needs to get to the station, miles away, and Kim hears himself asking an outrageous price. To his astonishment, the boy agrees, and off they go.",
+   "> He was not so much running as flying. The wheels turned so fast that they seemed not to roll at all but to glide, like skates across ice. […] After a while, the runner's legs grew heavy. He was coming close to his own house.",
+   "It is the finest moment in the story. Nobody has said a word about guilt or fear. The legs say it. Once the house is behind him, they grow light again, and the faster he runs, the less he has to think. And still the money comes. This is the engine of the whole story: every new stroke of luck makes us more afraid, and Kim, too. By evening he is rich, by his own modest standards, and in no hurry whatsoever to go home.",
+   "> He struggled to stretch out, if only a little, the time that was left before he ran into his misfortune. The joy of having earned something close to a miracle: he wanted to hold on to it for as long as he possibly could.",
+   "When a friend steps out of a bar, Kim has never been so pleased to see anyone. He drinks, he boasts, he hurls coins at the wall. He bursts into tears and announces that his wife is dead, then claps his hands like a child: of course she isn't! His friend doesn't know whether to believe him. Neither do we, although we have a fair idea, and so, one suspects, does he.",
+   "He does remember the soup. He carries it home through the rain and starts shouting before he has even opened the door, as if noise could change what is waiting behind it. It can't. The story ends with some of the best-known words in Korean literature:",
+   "> \"I've brought you your soup, so why can't you eat it? Why can't you eat it? … It was strange, how lucky I was today…\"",
+   "Is Kim a bad husband? He is certainly not a gentle one: he swears at his wife from the first page to the last, and in passages that we have left out, he does worse. But Hyeon won't let us off so easily. He shows us a man who cannot say \"I'm frightened\", and so says everything else. He also shows us a cruel sum: to feed his family, Kim has to leave them. It isn't really bad luck that breaks him, the story seems to say, so much as a life in which everything depends on luck in the first place."
+  ],
+  "footnotes": [
+   "[1] Seolleongtang (say \"sull-lung-tang\") is a milky soup made by simmering ox bones for hours. In the mid-1920s, a bowl cost between ten and fifteen jeon."
+  ],
+  "glossary": [
+   {
+    "word": "sulky",
+    "meaning": "bad-tempered and silent (here: a sky that looks like that)",
+    "es": "enfurruñado, hosco",
+    "ca": "enfurrunyat, sorrut"
+   },
+   {
+    "word": "fare",
+    "meaning": "a passenger, or the money that a passenger pays",
+    "es": "pasajero; precio del trayecto",
+    "ca": "passatger; preu del trajecte"
+   },
+   {
+    "word": "outrageous",
+    "meaning": "shockingly unreasonable",
+    "es": "desorbitado, escandaloso",
+    "ca": "desorbitat, escandalós"
+   },
+   {
+    "word": "glide",
+    "meaning": "move smoothly and quietly, without effort",
+    "es": "deslizarse",
+    "ca": "lliscar"
+   },
+   {
+    "word": "stroke of luck",
+    "meaning": "a sudden piece of good fortune",
+    "es": "golpe de suerte",
+    "ca": "cop de sort"
+   },
+   {
+    "word": "boasts",
+    "meaning": "talks too proudly about what he has done or owns",
+    "es": "presume, fanfarronea",
+    "ca": "presumeix, fanfarroneja"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What makes the title ironic?",
+    "options": [
+     "The better the day goes, the worse we feel.",
+     "Kim earns much less than he had hoped.",
+     "Nobody but Kim notices how lucky he is."
+    ],
+    "explain": "\"Every new stroke of luck makes us more afraid, and Kim, too.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Kim had enough money for the soup after his first two passengers.",
+    "answer": "true",
+    "explain": "\"Eighty jeon, enough for several bowls of hot soup.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do Kim's legs reveal as he passes his house?",
+    "options": [
+     "a fear that he won't admit to",
+     "an injury that he has hidden",
+     "anger at the student's behavior"
+    ],
+    "explain": "\"Nobody has said a word about guilt or fear. The legs say it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is Kim so pleased to see his friend?",
+    "options": [
+     "He has a reason not to go home yet.",
+     "He wants to borrow some money.",
+     "He needs help to carry the soup."
+    ],
+    "explain": "\"In no hurry whatsoever to go home\": he wants to \"stretch out, if only a little, the time that was left before he ran into his misfortune.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Kim's friend is sure that Kim is telling the truth about his wife.",
+    "answer": "false",
+    "explain": "\"His friend doesn't know whether to believe him.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hyeon based Kim on a rickshaw man whom he knew.",
+    "answer": "ng",
+    "explain": "The text doesn't say where the idea for the character came from."
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 2,
+ "title": "The Disappearance of the Crew",
+ "topic": "Nominalization: turning verbs and adjectives into nouns",
+ "explain": [
+  "**Nominalization** turns verbs and adjectives into nouns: *the crew disappeared → **the disappearance of** the crew* · *evidence is absent → **the absence of** evidence*. It is typical of reports, academic writing and serious journalism.",
+  "It packs a whole event into one phrase, so that you can **say something about it**: ***The discovery of the empty ship** led to wild speculation.*",
+  "Common patterns: noun + **of** + object (*an examination **of** the hull*) · possessive + noun + *to* (*the captain's **refusal to** answer*) · preposition + noun (***on** their arrival*, ***in the absence of** proof*).",
+  "These nouns need the right verb: ***carry out** an investigation, **reach** a conclusion, **cast** doubt **on**, **give rise to** rumours, **raise** an objection, **draw** a comparison*.",
+  "Use it with care. Too much makes writing heavy, and it can hide **who did what**: *There was a failure to lock the door.* (Whose failure?) If a verb is clearer, use the verb."
+ ],
+ "examples": [
+  {
+   "en": "**The disappearance of ten people** has never been explained.",
+   "note": "disappear: a whole event becomes the subject of the sentence"
+  },
+  {
+   "en": "The captain's **refusal to answer** only **gave rise to** more suspicion.",
+   "note": "refuse becomes refusal; give rise to = cause"
+  },
+  {
+   "en": "**In the absence of** proof, **no conclusion could be reached**.",
+   "note": "absent becomes absence; we reach a conclusion"
+  },
+  {
+   "en": "**On discovery of** the damage, the crew **carried out an inspection**.",
+   "note": "Formal: compare the simpler When they discovered the damage, they inspected the ship."
+  }
+ ],
+ "es": "No todos los sustantivos acaban en *-tion*: *arrive → **arrival**, refuse → **refusal**, fail → **failure**, survive → **survival***. Y los verbos no se traducen: *tomar una decisión* = ***make** a decision*, *llegar a una conclusión* = ***reach** a conclusion*.",
+ "ca": "No tots els substantius acaben en *-tion*: *deny → **denial**, depart → **departure**, prove → **proof**, lose → **loss***. I els verbs no es tradueixen: *prendre una decisió* = ***make** a decision*, *treure conclusions* = ***draw** conclusions*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The ___ of the ship's boat suggested that the crew had left in it.",
+   "options": [
+    "absence",
+    "absent",
+    "absentee"
+   ],
+   "explain": "adjective *absent* → noun **absence**: *the absence **of**…*"
+  },
+  {
+   "type": "mcq",
+   "q": "After three months, the court had still failed to ___ a conclusion.",
+   "options": [
+    "reach",
+    "make",
+    "do"
+   ],
+   "explain": "We **reach** (or *come to*) a conclusion."
+  },
+  {
+   "type": "mcq",
+   "q": "New evidence has ___ doubt on the captain's version of events.",
+   "options": [
+    "cast",
+    "given",
+    "made"
+   ],
+   "explain": "Fixed phrase: **cast doubt on** something."
+  },
+  {
+   "type": "gap",
+   "q": "The captain's ___ (refuse) to answer any questions made everyone suspicious.",
+   "answer": "refusal",
+   "explain": "refuse → **refusal** (to do something)."
+  },
+  {
+   "type": "gap",
+   "q": "On the ___ (arrive) of the police, everyone stopped talking.",
+   "answer": "arrival",
+   "explain": "arrive → **arrival**: *on the arrival of…* = when … arrived."
+  },
+  {
+   "type": "gap",
+   "q": "Her sudden departure gave rise ___ all kinds of rumours.",
+   "answer": "to",
+   "explain": "**give rise to** = cause."
+  },
+  {
+   "type": "fix",
+   "q": "The disappear of the crew was never explained.",
+   "answer": "The disappearance of the crew was never explained.",
+   "accept": [
+    "The crew's disappearance was never explained."
+   ],
+   "explain": "disappear (verb) → **disappearance** (noun)."
+  },
+  {
+   "type": "fix",
+   "q": "The police made an investigation into the theft.",
+   "answer": "The police carried out an investigation into the theft.",
+   "accept": [
+    "The police conducted an investigation into the theft.",
+    "The police launched an investigation into the theft.",
+    "The police opened an investigation into the theft.",
+    "The police investigated the theft."
+   ],
+   "explain": "We **carry out** or **conduct** an investigation."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "discovery",
+    "of",
+    "the",
+    "ship",
+    "led",
+    "to",
+    "wild",
+    "speculation"
+   ],
+   "answer": "The discovery of the ship led to wild speculation",
+   "accept": [
+    "The discovery of the ship led to wild speculation."
+   ],
+   "explain": "The whole event (*the discovery of the ship*) is the subject; **lead to** = cause."
+  },
+  {
+   "type": "order",
+   "words": [
+    "In",
+    "the",
+    "absence",
+    "of",
+    "proof,",
+    "no",
+    "conclusion",
+    "could",
+    "be",
+    "reached"
+   ],
+   "answer": "In the absence of proof, no conclusion could be reached",
+   "accept": [
+    "In the absence of proof, no conclusion could be reached."
+   ],
+   "explain": "**in the absence of** + noun; we **reach** a conclusion."
+  }
+ ]
+}

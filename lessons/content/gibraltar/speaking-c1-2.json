@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "I Used to Believe That…",
+ "task": "Talk about **something that you used to believe** and that turned out not to be true: something from your childhood, something about a person, something about yourself… Say **what you believed**, **how you found out the truth** and **what you think now**. Use **the fact that, the impression that, no doubt that…** Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Idris",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Man Who Controlled the Traffic",
+  "parts": [
+   {
+    "label": "What I believed",
+    "text": "Until I was nine, I was absolutely certain that my father could control traffic lights. Whenever we were stuck at a red one, he'd say, \"Right, that's enough,\" and snap his fingers, and it would turn green. I was under the impression that he'd been given this power at work. I told everybody at school. I may even have charged people for rides.",
+    "note": "Describe the belief as you **saw it then**. Don't laugh at yourself too soon."
+   },
+   {
+    "label": "How I found out",
+    "text": "The truth came out on a Tuesday. My uncle was driving, the light was red, and I said, very politely, \"Don't you know how to do the finger thing?\" He laughed so much that he missed the green light altogether. Then he explained that my father had been watching the other lights, the ones for the road that crosses ours. When they went red, he snapped his fingers. I felt as if somebody had switched off the whole city.",
+    "note": "Tell the story of **the moment when you found out**. How did you feel?"
+   },
+   {
+    "label": "What I think now",
+    "text": "What interests me now isn't the trick. It's the fact that he did it for years and never once told me. He must've been tired some evenings. He must've had bad days. But he never missed a light. So I no longer believe that my father controls the traffic. I do believe that there are people who stand guard over your happiness without ever mentioning it, and that's a much better trick. Last week, I drove my little cousin home. The light was red. \"Right,\" I said. \"That's enough.\" Thank you.",
+    "note": "What does it **mean to you now**? Come back to your first image at the end."
+   }
+  ]
+ },
+ "useful": [
+  "Until I was…, I was absolutely certain that…",
+  "I was under the impression that…",
+  "There was no doubt in my mind that…",
+  "The truth came out when…",
+  "I felt as if…",
+  "What interests me now is the fact that…",
+  "I no longer believe that…",
+  "I do believe that…"
+ ],
+ "think": [
+  "What did you believe when you were little? Who told you?",
+  "What did you do because of this belief?",
+  "How did you find out? Who was there?",
+  "What do you think about it now? Are you glad that you believed it?"
+ ],
+ "cards": [
+  {
+   "label": "What I believed",
+   "hint": "I was certain that…"
+  },
+  {
+   "label": "How I found out",
+   "hint": "The truth came out when…"
+  },
+  {
+   "label": "What I think now",
+   "hint": "the fact that · I no longer believe"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described what I believed as if it were still true.",
+  "I told the story of how I found out.",
+  "I used at least two noun + **that** structures.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it all right to let children believe things that aren't true?",
+  "Do you mix languages when you speak? When, and with whom?",
+  "Should schools teach local languages, even if few people speak them?",
+  "Which word in your language can't be translated into English?"
+ ]
+}

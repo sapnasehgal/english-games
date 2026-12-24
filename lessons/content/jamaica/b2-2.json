@@ -1,0 +1,139 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Loudest School Sports Day on Earth",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Tiana, who is sixteen, talking about her first big race",
+  "script": "My coach had warned me about everything except the noise. At Champs, there are about thirty thousand people in the stadium, and they all seem to believe that you'll run faster if they blow something in your ear. I'd been looking forward to that day for three years. I was in the four hundred metres, which is one whole lap and feels like a week, and I'd come up with a brilliant plan: start slowly, catch up with everybody on the last bend, and win. The first part worked perfectly. I started slowly. With a hundred metres to go, I was last, and I'd run out of everything: breath, legs, brilliant plans. Then I heard my grandmother. I don't know how one voice can cut through thirty thousand, but hers can. She wasn't shouting, \"Come on!\" She was shouting, \"Stand up straight, child!\" So I did, and I finished fifth. When I told her that I hadn't lived up to the family name, she looked at me as if I'd said something rude. \"Fifth!\" she said. \"In front of all those people! And did you see your back? Beautiful.\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What had Tiana's coach not told her about?",
+    "options": [
+     "How loud the stadium would be.",
+     "How long the race would feel.",
+     "How early she would have to arrive."
+    ],
+    "explain": "\"My coach had warned me about everything except the noise.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What went wrong with her plan?",
+    "options": [
+     "She had no energy left when she needed it.",
+     "She started the race much too fast.",
+     "She couldn't hear what her coach was saying."
+    ],
+    "explain": "\"I'd run out of everything: breath, legs, brilliant plans.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Tiana's grandmother was disappointed with the result.",
+    "answer": "false",
+    "explain": "\"In front of all those people! And did you see your back? Beautiful.\" She was proud."
+   },
+   {
+    "type": "tfng",
+    "q": "Tiana's grandmother used to be a runner.",
+    "answer": "ng",
+    "explain": "We only know that she has a very powerful voice."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Loudest School Sports Day on Earth",
+  "paragraphs": [
+   "Imagine a stadium with thirty thousand people in it. They are singing, banging drums and blowing plastic horns, and some of them arrived hours ago in order to get a good seat. Down on the track, eight runners are getting ready. Now look more closely. The runners are fifteen years old. This isn't the Olympic Games. It's a school sports day.",
+   "Its official name is the Boys' and Girls' Athletics Championships, but everybody in Jamaica says \"Champs\". It began in 1910, when the head teachers of six schools came up with the idea of a competition for boys. Girls had their own championships until 1999, when the two were finally joined together. Today, more than two thousand athletes take part, and for one week every spring, the country can think of little else.",
+   "Jamaica has fewer than three million people, and yet it keeps producing some of the fastest humans on the planet. Visitors have come up with all sorts of explanations. It's in their genes, say some. It's the yams, say others: Jamaicans are fond of this filling root vegetable. Scientists are more careful. Genes may well play a part, but millions of people in other countries have the same ones, and they can't keep up with Usain Bolt. As for the yams, nobody has managed to prove anything, although it hasn't put anyone off eating them.",
+   "Ask Jamaicans, and many will give you a simpler answer: Champs. In other countries, fast children end up playing football or basketball. Here, they run, because the heroes they look up to are runners. Coaches from American universities fly in to look for the next star. Bolt himself was a schoolboy champion: in 2003, he set a record in the 400 metres that nobody could beat for eleven years.",
+   "Not everybody is comfortable with all this. Some people worry about the pressure on young athletes, and about schools that seem to care more about medals than about exams. For every Bolt, there are hundreds of runners who never make it. And yet, on the last evening of Champs, when the lights come on and the relay teams walk out, it's hard to think about any of that. Thirty thousand people get to their feet. Somebody's little sister is about to run."
+  ],
+  "glossary": [
+   {
+    "word": "genes",
+    "meaning": "the parts of a cell that you get from your parents and that control how you look and grow",
+    "es": "genes",
+    "ca": "gens"
+   },
+   {
+    "word": "yams",
+    "meaning": "large root vegetables that grow in hot countries",
+    "es": "ñames",
+    "ca": "nyams"
+   },
+   {
+    "word": "filling",
+    "meaning": "(of food) making you feel full",
+    "es": "que llena",
+    "ca": "que omple"
+   },
+   {
+    "word": "pressure",
+    "meaning": "a difficult situation in which people expect a lot from you",
+    "es": "presión",
+    "ca": "pressió"
+   },
+   {
+    "word": "relay",
+    "meaning": "a race in which each member of a team runs one part",
+    "es": "relevos",
+    "ca": "relleus"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is surprising about the event in the first paragraph?",
+    "options": [
+     "The size of the crowd for a school competition.",
+     "The age of the people who have come to watch.",
+     "The number of runners in each race."
+    ],
+    "explain": "\"This isn't the Olympic Games. It's a school sports day.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Boys and girls have always competed at the same championships.",
+    "answer": "false",
+    "explain": "\"Girls had their own championships until 1999, when the two were finally joined together.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about genes?",
+    "options": [
+     "They can't be the whole explanation.",
+     "They are less important than diet.",
+     "They have never been studied by scientists."
+    ],
+    "explain": "\"Genes may well play a part, but millions of people in other countries have the same ones…\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to many Jamaicans, why do fast children there become runners?",
+    "options": [
+     "They want to be like their heroes.",
+     "Other sports are too expensive.",
+     "Their schools force them to run."
+    ],
+    "explain": "\"They run, because the heroes they look up to are runners.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Bolt's school record in the 400 metres lasted for more than ten years.",
+    "answer": "true",
+    "explain": "\"…a record in the 400 metres that nobody could beat for eleven years.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most Champs runners go on to study at American universities.",
+    "answer": "ng",
+    "explain": "Coaches from American universities come to look for stars, but we don't know how many runners go."
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "My Favourite Sandwich",
+ "task": "Talk about your **favourite sandwich or snack**. What's in it? **How much** or **how many**? When do you eat it, and why do you like it? Use **a lot of, a few** and **a little**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Ruby",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Sunday Sandwich",
+  "parts": [
+   {
+    "label": "What is it?",
+    "text": "Hi, I'm Ruby. My favourite sandwich is my dad's Sunday Sandwich. He makes it every Sunday after our walk.",
+    "note": "Say its **name** and who makes it."
+   },
+   {
+    "label": "What's in it?",
+    "text": "It has two pieces of brown bread, a lot of cheese, a few pieces of tomato and a little mustard. There isn't much butter in it, because I don't like butter.",
+    "note": "Say what's in it with **a lot of, a few, a little** and **not much**."
+   },
+   {
+    "label": "When and why?",
+    "text": "We always eat it in the kitchen, and we talk about our week. How many can I eat? Two! It's simple, but it's delicious. Thank you!",
+    "note": "Say **when** you eat it and **why** you like it. Ask a question and answer it!"
+   }
+  ]
+ },
+ "useful": [
+  "My favourite … is…",
+  "It has a lot of…",
+  "There are a few…",
+  "There is a little…",
+  "There isn't much…",
+  "We usually eat it…",
+  "I like it because…",
+  "It's simple, but it's delicious!"
+ ],
+ "think": [
+  "What's your favourite sandwich or snack?",
+  "What's in it? How much or how many?",
+  "Who makes it? When do you eat it?",
+  "Why do you like it?"
+ ],
+ "cards": [
+  {
+   "label": "What is it?",
+   "hint": "Name + who makes it"
+  },
+  {
+   "label": "What's in it?",
+   "hint": "a lot of · a few · a little"
+  },
+  {
+   "label": "When and why?",
+   "hint": "When I eat it + why"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what's in my sandwich or snack.",
+  "I used **a lot of**, **a few** and **a little**.",
+  "I said when I eat it and why I like it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What's the messiest food you know? How do you eat it?",
+  "What food never goes on a pizza?",
+  "Do you prefer sweet food or salty food?",
+  "What food should be the official food of your town?"
+ ]
+}

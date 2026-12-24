@@ -1,0 +1,146 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 2,
+ "title": "As Soon as It Gets Dark",
+ "topic": "Time clauses about the future: when, as soon as, until, before, after",
+ "explain": [
+  "After **when, as soon as, before, after** and **until**, we use the **present simple** to talk about the **future**: *As soon as we **enter** the forest, it will get dark.* (not *will enter*)",
+  "The other half of the sentence has **will**, **can**, **must** or an instruction: *When the tram stops, you **can** stand up. **Call** me when you arrive.*",
+  "**as soon as** = immediately after: *I'll text you **as soon as** I get home.* **until** = up to that moment: *Don't stand up **until** the tram stops.*",
+  "If the time clause comes **first**, we use a **comma**: *When it gets dark, the animals wake up.* If it comes **second**, no comma: *The animals wake up when it gets dark.*",
+  "Careful! In a **question** with *when*, we need **will**: ***When will** the show start?* But in a time clause: *We'll sit down **when** the show **starts**.*"
+ ],
+ "examples": [
+  {
+   "en": "I'll be your guide **until we get** back to the entrance.",
+   "note": "until + present simple, future meaning"
+  },
+  {
+   "en": "**When your eyes get used to** the dark, you'll see more.",
+   "note": "when + present simple, then will"
+  },
+  {
+   "en": "Turn off your flash **before we go** in.",
+   "note": "an instruction + before + present simple"
+  },
+  {
+   "en": "**As soon as** the gates **open**, everyone will run to the tram.",
+   "note": "as soon as + present simple, then will"
+  }
+ ],
+ "es": "En español usamos el subjuntivo: *cuando **llegues**, hasta que **pare**, en cuanto **veas***. En inglés usamos el **presente simple**: *when you **arrive**, until it **stops**, as soon as you **see***. ¡Nunca *will* después de *when* en estas frases!",
+ "ca": "En català fem servir el subjuntiu: *quan **arribis**, fins que **pari**, tan bon punt **vegis***. En anglès fem servir el **present simple**: *when you **arrive**, until it **stops**, as soon as you **see***. Mai *will* després de *when* en aquestes frases!",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'll send you a message as soon as I ___ home.",
+   "options": [
+    "get",
+    "will get",
+    "got"
+   ],
+   "explain": "After **as soon as**: present simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Don't open your eyes ___ I say \"now\"!",
+   "options": [
+    "until",
+    "as soon as",
+    "after"
+   ],
+   "explain": "Up to that moment: **until**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you go to bed, don't forget to brush your teeth.",
+   "options": [
+    "Before",
+    "Until",
+    "While"
+   ],
+   "explain": "First brush your teeth, then go to bed: **before**."
+  },
+  {
+   "type": "gap",
+   "q": "When I ___ (be) older, I'll travel around the world.",
+   "answer": "am",
+   "accept": [
+    "'m"
+   ],
+   "explain": "After **when**: present simple, *I **am***."
+  },
+  {
+   "type": "gap",
+   "q": "We can't start ___ everybody is here. Please wait!",
+   "answer": "until",
+   "accept": [
+    "before",
+    "till",
+    "unless"
+   ],
+   "explain": "Up to the moment when everybody is here: **until**."
+  },
+  {
+   "type": "gap",
+   "q": "Call me as ___ as your plane lands.",
+   "answer": "soon",
+   "explain": "**as soon as** = immediately after."
+  },
+  {
+   "type": "fix",
+   "q": "I'll tell her when I will see her.",
+   "answer": "I'll tell her when I see her.",
+   "accept": [
+    "I will tell her when I see her."
+   ],
+   "explain": "No *will* after **when** in a time clause."
+  },
+  {
+   "type": "fix",
+   "q": "Wait here until I will come back.",
+   "answer": "Wait here until I come back.",
+   "accept": [
+    "Wait here until I'm back."
+   ],
+   "explain": "No *will* after **until**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "will",
+    "you",
+    "do",
+    "when",
+    "you",
+    "finish",
+    "school"
+   ],
+   "answer": "What will you do when you finish school",
+   "accept": [
+    "What will you do when you finish school?"
+   ],
+   "explain": "The question has **will**; the time clause has the **present simple**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Turn",
+    "off",
+    "the",
+    "lights",
+    "before",
+    "you",
+    "go",
+    "out"
+   ],
+   "answer": "Turn off the lights before you go out",
+   "accept": [
+    "Turn off the lights before you go out."
+   ],
+   "explain": "instruction + **before** + present simple."
+  }
+ ]
+}

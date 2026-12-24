@@ -105,7 +105,7 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
-<script src="../shared/passport.js?v=20261224a"></script>
+<script src="../shared/passport.js?v=20261224b"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
@@ -402,7 +402,7 @@ async function finish() {
   const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'speaking' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You planned, practised and gave your talk. Every time you speak, it gets easier!</div>
     <div class="send-box" id="sendBox">Checking…</div>${stampHTML}${pointsHTML}
-    <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}">📝 Writing</a>${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
+    <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}${LQ}">📝 Writing</a>${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
   $('againBtn').onclick = () => go(4);
   renderSend();
 }

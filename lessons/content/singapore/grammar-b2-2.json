@@ -1,0 +1,150 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 2,
+ "title": "It's Bound to Rain",
+ "topic": "be about to, be due to, be (un)likely to, be bound to",
+ "explain": [
+  "**be about to** + verb = it's going to happen in the next few moments: *Sit down! The race **is about to** start.*",
+  "**be due to** + verb = it's planned for a particular time: *The race **is due to** start at eight.*",
+  "**be likely to** = it will probably happen. **be unlikely to** = it probably won't: *Drivers **are likely to** lose three kilos. **It's unlikely to** snow in Singapore!*",
+  "**be bound to** = I feel certain that it will happen: *He's late again. **He's bound to** say that he missed the bus.*",
+  "They all work in the **past**, too: *I **was about to** go to bed when somebody knocked. The critics thought that it **was bound to** go wrong.*"
+ ],
+ "examples": [
+  {
+   "en": "The sun **is about to** come up, so I'm going to bed.",
+   "note": "in the next few moments"
+  },
+  {
+   "en": "Our plane **is due to** land at 6.40.",
+   "note": "the timetable says so"
+  },
+  {
+   "en": "Critics **are unlikely to be** satisfied.",
+   "note": "= they probably won't be satisfied"
+  },
+  {
+   "en": "With that much noise, somebody **was bound to** complain.",
+   "note": "past: everyone could see that it would happen"
+  }
+ ],
+ "es": "*Estar a punto de* = **be about to**. Para algo casi seguro (*seguro que…*), usa **be bound to**: *Seguro que se queja = He's **bound to** complain*. ¡Ojo! *Probable* + verbo no se traduce palabra por palabra: *Es probable que llueva = **It's likely to** rain* (la persona o cosa es el sujeto: ***He's likely to** be late*).",
+ "ca": "*Estar a punt de* = **be about to**. Per a una cosa gairebé segura (*segur que…*), fes servir **be bound to**: *Segur que es queixa = He's **bound to** complain*. Compte! *Probable* + verb no es tradueix paraula per paraula: *És probable que plogui = **It's likely to** rain* (la persona o cosa és el subjecte: ***He's likely to** be late*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Quick, take your seats! The film is ___ to start.",
+   "options": [
+    "about",
+    "bound",
+    "likely"
+   ],
+   "explain": "In the next few moments: **about to**."
+  },
+  {
+   "type": "mcq",
+   "q": "The train is ___ to arrive at 9.15, but there's a delay.",
+   "options": [
+    "due",
+    "about",
+    "unlikely"
+   ],
+   "explain": "The timetable says so: **due to**."
+  },
+  {
+   "type": "mcq",
+   "q": "She has studied every day for a year. She's ___ to pass.",
+   "options": [
+    "bound",
+    "unlikely",
+    "due"
+   ],
+   "explain": "I feel certain: **bound to**."
+  },
+  {
+   "type": "gap",
+   "q": "Take a coat. It's ___ to be cold up there, even in August.",
+   "answer": "likely",
+   "accept": [
+    "bound",
+    "sure",
+    "certain"
+   ],
+   "explain": "It will probably be cold: **likely to**."
+  },
+  {
+   "type": "gap",
+   "q": "I was ___ to call you when you called me!",
+   "answer": "about",
+   "accept": [
+    "just about"
+   ],
+   "explain": "In the next few moments, in the past: *was **about** to*."
+  },
+  {
+   "type": "gap",
+   "q": "Ben hates getting up early, so he's ___ to join us at 6 a.m.",
+   "answer": "unlikely",
+   "accept": [
+    "not likely"
+   ],
+   "explain": "He probably won't: **unlikely to**."
+  },
+  {
+   "type": "fix",
+   "q": "The race is due start at eight.",
+   "answer": "The race is due to start at eight.",
+   "accept": [
+    "The race is due to start at 8."
+   ],
+   "explain": "be due **to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "It is unlikely that she wins, but you never know. (Start with: She is…)",
+   "answer": "She is unlikely to win, but you never know.",
+   "accept": [
+    "She's unlikely to win, but you never know.",
+    "She is unlikely to win but you never know."
+   ],
+   "explain": "The person is the subject: *She **is unlikely to** win*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "new",
+    "rules",
+    "are",
+    "bound",
+    "to",
+    "cause",
+    "problems"
+   ],
+   "answer": "The new rules are bound to cause problems",
+   "accept": [
+    "The new rules are bound to cause problems."
+   ],
+   "explain": "subject + be + **bound to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "time",
+    "is",
+    "your",
+    "flight",
+    "due",
+    "to",
+    "leave"
+   ],
+   "answer": "What time is your flight due to leave",
+   "accept": [
+    "What time is your flight due to leave?"
+   ],
+   "explain": "question: **is** + subject + **due to** + verb."
+  }
+ ]
+}

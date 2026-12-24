@@ -1,0 +1,97 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Official report",
+ "title": "The Incident",
+ "task": "Something **inexplicable** has happened at your school, sports club or in your town. (Invent it: the stranger and sillier, the better.) You have been appointed as the **official investigator**. Write a **report** for the head teacher, club president or mayor. Set out the **findings**, consider at least **two theories**, and end with a **conclusion and recommendations**. However ridiculous the event, the style must remain **perfectly formal**. Use **nominalization** (*the disappearance of…, in the absence of…, the refusal of…*).",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Report on the Disappearance of Gerald",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The purpose of this report is to establish the circumstances surrounding the disappearance of a plastic skeleton, known to staff as Gerald, from Laboratory 2 on the night of 6 March, and its subsequent discovery on the roof of the gymnasium. It is based on an examination of both locations and on interviews with staff, pupils and one pigeon-keeper.",
+    "note": "State the **purpose**, the **event** and your **sources**. The comedy comes from never smiling."
+   },
+   {
+    "label": "Findings",
+    "text": "Examination of the laboratory revealed no signs of a break-in. The door was locked, the windows were closed and, in the words of the caretaker, nothing was missing \"except the obvious\". On its recovery, the skeleton was found to be wearing sunglasses and the head teacher's second-best scarf. A half-eaten sandwich lay beside it. Analysis of the sandwich, which was cheese, proved inconclusive.",
+    "note": "Only **facts**, in a neutral order. *Examination of…*, *on its recovery…* and *analysis of…* replace *we looked*, *when we found it* and *we checked*."
+   },
+   {
+    "label": "Theories",
+    "text": "Two explanations have been put forward. The first, that Gerald was removed by members of Year 11, gains some support from an outbreak of giggling during assembly; however, the refusal of all eighty-four pupils to comment makes confirmation impossible. The second, favoured by the younger children, is that he left of his own accord. While the existence of a locked door lends this theory a certain appeal, the absence of any muscles must be regarded as a serious objection.",
+    "note": "Weigh **each theory**: what supports it, then what speaks against it."
+   },
+   {
+    "label": "Conclusion and recommendations",
+    "text": "In the absence of further evidence, responsibility for the incident cannot be established with certainty. It is nevertheless recommended that a signing-out system be introduced for all skeletons, that access to the roof be restricted, and that the scarf be returned without delay. The removal of the sunglasses, on the other hand, is not advised. Since the incident, there has been a marked improvement in attendance at biology lessons.",
+    "note": "Say honestly what is **not** known. Then give practical **recommendations** (*It is recommended that… be introduced*)."
+   }
+  ]
+ },
+ "useful": [
+  "The purpose of this report is to establish…",
+  "It is based on an examination of…",
+  "… revealed no signs of…",
+  "On its recovery / discovery,…",
+  "… proved inconclusive.",
+  "Two explanations have been put forward.",
+  "This theory gains some support from…",
+  "In the absence of further evidence,…",
+  "It is recommended that … be…"
+ ],
+ "think": [
+  "What strange thing happened? Where, when, and what exactly was found?",
+  "Who did you interview? What odd but harmless details can you report with a straight face?",
+  "What are your two theories? What supports each one, and what speaks against it?",
+  "What recommendations would make your reader laugh, while sounding completely serious?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Purpose + event + sources",
+   "starters": [
+    "The purpose of this report is to establish…",
+    "It is based on…"
+   ]
+  },
+  {
+   "label": "Findings",
+   "hint": "Facts only, neutral tone",
+   "starters": [
+    "Examination of … revealed…",
+    "On its discovery,…",
+    "… proved inconclusive."
+   ]
+  },
+  {
+   "label": "Theories",
+   "hint": "Two theories: for and against",
+   "starters": [
+    "Two explanations have been put forward.",
+    "While the existence of…, the absence of…"
+   ]
+  },
+  {
+   "label": "Conclusion and recommendations",
+   "hint": "What is (not) known + what to do",
+   "starters": [
+    "In the absence of further evidence,…",
+    "It is recommended that … be…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My report has a clear purpose, clear sections and a neutral order of events.",
+  "I considered at least two theories and weighed the evidence for each.",
+  "I used at least five **nominalizations**, with the right verbs and prepositions.",
+  "The style stays formal throughout, even when the content is ridiculous.",
+  "My recommendations follow logically from my findings."
+ ],
+ "improve": "Find one sentence that starts with *When* or *Because* and turn it into a noun phrase (*When we found the hat… → **On the discovery of** the hat…*)."
+}

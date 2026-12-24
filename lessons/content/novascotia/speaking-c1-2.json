@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "A Word Worth Saving",
+ "task": "Choose a **word, expression, recipe, song or tradition** from your family, region or language that you would hate to see disappear. Explain **what it is and how you were taught it**, **what would be lost** without it and **how it could be kept alive**. Use passive patterns (*I was taught…, nobody was allowed to…, it could be passed on…*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Isla",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Mauzy",
+  "parts": [
+   {
+    "label": "The word",
+    "text": "The word I'd like to save is \"mauzy\". You won't find it in many dictionaries, but my grandmother, who grew up in Newfoundland, uses it for a day that's damp, grey and foggy, all at once. I was taught it when I was about five, standing at her kitchen window. \"It's some mauzy out there,\" she said, and I understood immediately, because there's no other word that does the job.",
+    "note": "Start with the word itself, then a **small scene**. *I was taught it when…* tells us how you learned it."
+   },
+   {
+    "label": "What would be lost",
+    "text": "When my mom moved to Halifax, she was made to feel embarrassed about the way she spoke. Nobody was actually forbidden to use those words, but kids were laughed at for them, and that works just as well. So she stopped, and I was never encouraged to learn any more. I think that's how words often disappear: not with a law, but with a giggle. And every time, a tiny piece of a place goes with them.",
+    "note": "Go from the **personal** to the **general**: one family's story, then what it shows."
+   },
+   {
+    "label": "Keeping it alive",
+    "text": "So here's my plan. I've started recording my grandmother on my phone, one word a week, and my little cousins are being taught them as a secret code. I'd also love students everywhere to be asked to bring one family word to school. It wouldn't cost anything, and nobody would be made to feel silly. And the next time you're out in thick, wet fog, you'll know exactly what to say. Thank you.",
+    "note": "End with **practical ideas** and a last line that takes us back to the beginning."
+   }
+  ]
+ },
+ "useful": [
+  "The word I'd like to save is…",
+  "I was taught it by…",
+  "There's no other word that…",
+  "Nobody was allowed / forbidden to…",
+  "She was made to feel…",
+  "If it isn't passed on,…",
+  "It could be kept alive by…",
+  "Students could be encouraged to…"
+ ],
+ "think": [
+  "Which word, song, recipe or tradition will you choose? What does it mean?",
+  "How were you taught it, and by whom?",
+  "Why might it disappear? What would disappear with it?",
+  "What could you, your family or your school do to save it?"
+ ],
+ "cards": [
+  {
+   "label": "The word",
+   "hint": "What it means · who taught me"
+  },
+  {
+   "label": "What would be lost",
+   "hint": "Why it's disappearing · what goes"
+  },
+  {
+   "label": "Keeping it alive",
+   "hint": "My plan · last line"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described how I learned it with a small, concrete scene.",
+  "I explained what would be lost, not just that it is \"important\".",
+  "I used at least three different passive patterns.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why are people sometimes made to feel embarrassed about their accent? What could be done about it?",
+  "Should every child be taught a second language that is spoken in their region?",
+  "Can an app or a pop song really help to save a language?",
+  "Which words from your generation will your grandchildren need to have explained?"
+ ]
+}

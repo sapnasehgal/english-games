@@ -1,0 +1,148 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 2,
+ "title": "The Fact That…",
+ "topic": "Nouns followed by that-clauses",
+ "explain": [
+  "After nouns for ideas and feelings, use **that** + a complete sentence: *the **belief that** English opens doors, the **fear that** children will be confused*.",
+  "Useful nouns: **fact, idea, belief, claim, assumption, impression, feeling, fear, hope, possibility, news, evidence**.",
+  "This *that* is not a relative pronoun. You can't change it to *which*: *the claim **that Llanito is dying*** (the claim = Llanito is dying). Compare a relative clause: *the claim **(that/which) they made***.",
+  "After a preposition, use **the fact that**: *in spite of **the fact that** he was tired; it depends on **the fact that**…* (not *in spite of that he was tired*).",
+  "**There is…** is a natural way to begin: *There is **no doubt that**… There is **little hope that**… There is **a chance that**… There is **no evidence that**…*"
+ ],
+ "examples": [
+  {
+   "en": "There was never any **evidence that** it would confuse them.",
+   "note": "evidence + that + complete sentence"
+  },
+  {
+   "en": "I had the **impression that** nobody was listening.",
+   "note": "impression + that + complete sentence"
+  },
+  {
+   "en": "Others point to **the fact that** it is their mother tongue.",
+   "note": "preposition + the fact that"
+  },
+  {
+   "en": "There's **a chance that** she'll call you back.",
+   "note": "There is + noun + that"
+  }
+ ],
+ "es": "*El hecho **de que*** = **the fact that**; *la idea **de que*** = **the idea that**; *la posibilidad **de que*** = **the possibility that** (¡sin *of*!). *A pesar de que* = **in spite of the fact that**. Y no uses *which*: *the idea **that** he is right*, no *the idea which he is right*.",
+ "ca": "*El fet **que*** = **the fact that**; *la idea **que*** = **the idea that**; *la possibilitat **que*** = **the possibility that** (sense *of*!). *Malgrat que* = **in spite of the fact that**. I no facis servir *which*: *the idea **that** he is right*, no *the idea which he is right*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "There is no evidence ___ chocolate makes you clever.",
+   "options": [
+    "that",
+    "which",
+    "of"
+   ],
+   "explain": "evidence + **that** + complete sentence."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ that he might be lying never crossed my mind.",
+   "options": [
+    "possibility",
+    "example",
+    "reason"
+   ],
+   "explain": "the **possibility that** + complete sentence."
+  },
+  {
+   "type": "mcq",
+   "q": "She won in spite of ___ she had hurt her foot.",
+   "options": [
+    "the fact that",
+    "that",
+    "the fact"
+   ],
+   "explain": "preposition + **the fact that** + complete sentence."
+  },
+  {
+   "type": "gap",
+   "q": "I have a strong ___ that somebody is watching us.",
+   "answer": "feeling",
+   "accept": [
+    "impression",
+    "sense",
+    "suspicion"
+   ],
+   "explain": "a **feeling that** + complete sentence."
+  },
+  {
+   "type": "gap",
+   "q": "There's no ___ that she's the best player. Everybody agrees.",
+   "answer": "doubt",
+   "accept": [
+    "question"
+   ],
+   "explain": "There is no **doubt that**…"
+  },
+  {
+   "type": "gap",
+   "q": "The news ___ our school had won spread quickly.",
+   "answer": "that",
+   "explain": "the news **that** + complete sentence."
+  },
+  {
+   "type": "fix",
+   "q": "I like the idea which everybody helps.",
+   "answer": "I like the idea that everybody helps.",
+   "accept": [
+    "I like the idea of everybody helping."
+   ],
+   "explain": "*everybody helps* is a complete sentence: **that**, not *which*."
+  },
+  {
+   "type": "fix",
+   "q": "The fact of that he apologised is important.",
+   "answer": "The fact that he apologised is important.",
+   "accept": [
+    "It is important that he apologised."
+   ],
+   "explain": "No *of*: **the fact that**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "strong",
+    "chance",
+    "that",
+    "it",
+    "will",
+    "snow"
+   ],
+   "answer": "There is a strong chance that it will snow",
+   "accept": [
+    "There is a strong chance that it will snow."
+   ],
+   "explain": "There is + noun + **that** + complete sentence."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "belief",
+    "that",
+    "cats",
+    "hate",
+    "water",
+    "isn't",
+    "always",
+    "true"
+   ],
+   "answer": "The belief that cats hate water isn't always true",
+   "accept": [
+    "The belief that cats hate water isn't always true."
+   ],
+   "explain": "*that cats hate water* explains *the belief*."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "\"Don't Touch That!\"",
+ "task": "Talk about **a rule that somebody told you** and what happened when you **followed** it (or **didn't**!). **Who** told you, and **what** did they tell you to do, or not to do? **What happened?** What do **you** tell other people now? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Leila",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Red Button",
+  "parts": [
+   {
+    "label": "The rule",
+    "text": "When I was seven, I spent a day at my aunt's office. She works at a TV station, and she told me to sit down and not to touch anything. She even gave me some chocolate.",
+    "note": "**Who** told you? **What** did they tell you to do, or not to do?"
+   },
+   {
+    "label": "What happened",
+    "text": "But there was a big red button next to my chair, and nobody was looking. I thought, \"It's only a small push.\" Suddenly, all the lights went out, and I heard somebody shout, \"We're on the air!\" Two thousand people watched a black screen for nine seconds.",
+    "note": "Tell the story in order. What did you **see, hear, think**?"
+   },
+   {
+    "label": "What I say now",
+    "text": "My aunt wasn't angry. She just asked me to write a card to say sorry, and it's still on the wall in her office. Now I tell my little cousins not to touch anything red. And I always tell them why! Thank you.",
+    "note": "What did you **learn**? What do you tell other people?"
+   }
+  ]
+ },
+ "useful": [
+  "When I was…, … told me to…",
+  "She told me not to touch…",
+  "She asked me very nicely.",
+  "But nobody was looking, so…",
+  "I thought, \"…\"",
+  "Suddenly, …",
+  "In the end, … asked me to…",
+  "Now I always tell people to…"
+ ],
+ "think": [
+  "Which rule will you talk about? Who told you?",
+  "Did you follow it? Why, or why not?",
+  "What happened? How did you feel?",
+  "What do you tell other people now?"
+ ],
+ "cards": [
+  {
+   "label": "The rule",
+   "hint": "… told me (not) to…"
+  },
+  {
+   "label": "What happened",
+   "hint": "But… · Suddenly, …"
+  },
+  {
+   "label": "What I say now",
+   "hint": "Now I tell people to…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I said who told me and what the rule was.",
+  "I told the story in order.",
+  "I used **told me to…**, **told me not to…** or **asked me to…**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which rules at your school are useful? Which ones aren't?",
+  "Do you find it easy to share your ideas in class? Why, or why not?",
+  "What do your parents always tell you to do?",
+  "Is it better to ask people nicely or to tell them what to do?"
+ ]
+}

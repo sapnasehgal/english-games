@@ -1,0 +1,145 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Race That Turned Night into Day",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Joe, a mechanic with a motor racing team",
+  "script": "It's five in the morning in Singapore, the sun is about to come up, and I'm about to go to bed. No, I haven't been to a party. I'm a mechanic with a racing team, and we're here for the Grand Prix. It isn't due to start until eight in the evening, which is two in the afternoon back in Europe, so nobody bothers to change their watch. We get up at two in the afternoon, have breakfast while everybody else is finishing lunch, and work until the small hours. The hotel puts thick black curtains in our rooms, and the cleaners aren't supposed to knock before the evening. On my first trip, though, I forgot to hang the sign on my door. So there I was at nine in the morning, in my pyjamas, explaining to a very nice lady that it was the middle of the night. She obviously thought I was unlikely to be telling the truth! But here's the strangest part. I spend a week on the other side of the world, and I never get jet lag. My body simply never finds out that it has left home.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Joe going to bed at five in the morning?",
+    "options": [
+     "His team keeps European time.",
+     "He has been out at a party.",
+     "His plane has only just landed."
+    ],
+    "explain": "\"Two in the afternoon back in Europe, so nobody bothers to change their watch.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened on his first trip?",
+    "options": [
+     "Somebody woke him up.",
+     "He missed the start of the race.",
+     "He couldn't open the curtains."
+    ],
+    "explain": "\"I forgot to hang the sign on my door. So there I was at nine in the morning, in my pyjamas.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Joe suffers from jet lag in Singapore.",
+    "answer": "false",
+    "explain": "\"I never get jet lag.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Joe has worked for the same team for many years.",
+    "answer": "ng",
+    "explain": "He mentions \"my first trip\", but he doesn't say how long he has worked for the team."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Lights Out, Lights On",
+  "paragraphs": [
+   "For a few days every year, some of the busiest roads in Singapore belong to the fastest cars in the world. By Monday evening they are likely to be full of buses again, but on race night, the streets around Marina Bay become a Formula 1 circuit: nineteen corners, hundreds of concrete walls and no second chances.",
+   "When the first race was announced, plenty of people thought that it was bound to go wrong. Nobody had ever held a Formula 1 race at night. Would the lights blind the drivers? What if it rained and the wet road shone like a mirror? The engineers tested everything, and in September 2008 the answer arrived. The floodlights were around four times as bright as those in most stadiums, the cars glittered, and the critics went quiet. Singapore was here to stay.",
+   "The race itself turned out to be unforgettable for another reason. Early on, one driver hit a wall. The accident gave a huge advantage to his teammate, who had just stopped for fuel and tyres, and who went on to win. What bad luck for one, and what good luck for the other! A year later, the truth came out: the driver had been ordered to crash on purpose. The winner had known nothing about it, but two of his team's bosses accepted part of the blame and had to stay out of Formula 1 until 2013.",
+   "Even without a scandal, Singapore is probably the hardest race of the year. The temperature inside the car can reach 60 degrees, the air is as damp as a sauna, and the race often lasts for almost two hours. Drivers are likely to lose as much as three kilos in sweat. To get ready, some of them ride exercise bikes in heated rooms, or go running in the summer in several layers of clothes. \"If you survive Singapore,\" the Spanish driver Carlos Sainz once said, \"then you're fit for anything else in Formula 1!\"",
+   "Not everybody is a fan. A race like this is noisy, it closes roads, and it needs an enormous amount of light. The organisers say that they are working on it: new LED floodlights, installed in 2023, have cut the electricity that the lighting uses by around 30 per cent. Critics are unlikely to be satisfied, and the drivers are bound to complain about the heat. But when the sun goes down and the lights come on, even people who hate racing tend to stop and look."
+  ],
+  "glossary": [
+   {
+    "word": "blind",
+    "meaning": "make somebody unable to see",
+    "es": "cegar, deslumbrar",
+    "ca": "encegar, enlluernar"
+   },
+   {
+    "word": "floodlights",
+    "meaning": "very strong lights used at stadiums and outdoor events",
+    "es": "focos",
+    "ca": "focus"
+   },
+   {
+    "word": "on purpose",
+    "meaning": "not by accident; because you want to",
+    "es": "a propósito",
+    "ca": "a propòsit, expressament"
+   },
+   {
+    "word": "scandal",
+    "meaning": "something that shocks people because it is morally wrong",
+    "es": "escándalo",
+    "ca": "escàndol"
+   },
+   {
+    "word": "damp",
+    "meaning": "slightly wet, usually in an unpleasant way",
+    "es": "húmedo",
+    "ca": "humit"
+   },
+   {
+    "word": "layers",
+    "meaning": "things that lie on top of each other",
+    "es": "capas",
+    "ca": "capes"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What were critics worried about before the first race?",
+    "options": [
+     "Drivers might not be able to see properly.",
+     "Nobody would buy tickets for a night race.",
+     "The roads would be too narrow for buses."
+    ],
+    "explain": "\"Would the lights blind the drivers? What if it rained and the wet road shone like a mirror?\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was discovered a year after the first race?",
+    "options": [
+     "An accident had been planned.",
+     "The winner had broken the rules.",
+     "The lights had failed in the final lap."
+    ],
+    "explain": "\"The driver had been ordered to crash on purpose.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The winner of the 2008 race knew about the plan.",
+    "answer": "false",
+    "explain": "\"The winner had known nothing about it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do some drivers exercise in heated rooms?",
+    "options": [
+     "to prepare for the conditions in the car",
+     "to lose weight before the season starts",
+     "to get used to sleeping during the day"
+    ],
+    "explain": "\"The temperature inside the car can reach 60 degrees, the air is as damp as a sauna.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The new floodlights use less electricity than the old ones.",
+    "answer": "true",
+    "explain": "\"New LED floodlights, installed in 2023, have cut the electricity that the lighting uses by around 30 per cent.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most people who live near the circuit would like the race to stop.",
+    "answer": "ng",
+    "explain": "The text says that \"not everybody is a fan\", but it doesn't say what most local people want."
+   }
+  ]
+ }
+}

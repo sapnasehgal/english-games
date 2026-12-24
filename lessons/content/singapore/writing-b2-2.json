@@ -1,0 +1,96 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Essay",
+ "title": "A Party for the City?",
+ "task": "In your English class, you have been talking about **big events** (races, festivals, championships, concerts). Now write an **essay** for your teacher: **\"Big events bring a city more problems than benefits.\" Do you agree?** Write about: **1.** money · **2.** the people who live there · **3.** your own idea. Use **an example of a real event** in or near your town.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Who Is the Party For?",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Every summer, my town hosts a music festival for 20,000 people, although only 9,000 people live there. It is hard to imagine a better place to ask whether big events really bring more problems than benefits.",
+    "note": "Introduce the topic with a **real example**. You can keep your opinion for the end."
+   },
+   {
+    "label": "Money",
+    "text": "Supporters always mention money, and they have a point. Hotels are full, cafés stay open all night, and young people are likely to find a summer job. On the other hand, the profits do not go to everybody, while the cost of cleaning the streets is bound to be paid by all of us.",
+    "note": "**Note 1.** Give a benefit **and** a problem."
+   },
+   {
+    "label": "The people who live there",
+    "text": "For local people, the experience depends on where they live. My grandmother, whose flat is above the main square, sleeps at our house for three nights. Nevertheless, she would never miss the opening parade.",
+    "note": "**Note 2.** Use people you know. Linking words: *on the other hand, nevertheless, although*."
+   },
+   {
+    "label": "My own idea and conclusion",
+    "text": "There is also something that is difficult to measure: pride. For three days a year, our small town is on television, and children grow up wanting to be musicians. In my opinion, big events are worth the trouble as long as residents are asked first. A city that forgets its own people is unlikely to throw a good party for anyone else.",
+    "note": "**Note 3**, then a **clear answer** to the question."
+   }
+  ]
+ },
+ "useful": [
+  "Every year, my town hosts…",
+  "Supporters always mention…, and they have a point.",
+  "On the other hand, …",
+  "… is likely to…",
+  "… is bound to…",
+  "For local people, …",
+  "Nevertheless, …",
+  "In my opinion, … as long as…",
+  "It is worth the trouble because…"
+ ],
+ "think": [
+  "Which real event will you use as your example? What happens there?",
+  "Who earns money from it? Who pays?",
+  "How do the people who live there feel? Whom could you mention?",
+  "What is your own idea: pride, the environment, tourism, safety…?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "A real example + the question",
+   "starters": [
+    "Every year, my town…",
+    "It is hard to say whether…"
+   ]
+  },
+  {
+   "label": "Money",
+   "hint": "A benefit + a problem",
+   "starters": [
+    "Supporters always mention…",
+    "On the other hand, …"
+   ]
+  },
+  {
+   "label": "The people who live there",
+   "hint": "How they feel + an example",
+   "starters": [
+    "For local people, …",
+    "Nevertheless, …"
+   ]
+  },
+  {
+   "label": "My own idea and conclusion",
+   "hint": "Your idea + your answer",
+   "starters": [
+    "There is also…",
+    "In my opinion, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about money, local people **and** an idea of my own.",
+  "I gave my opinion clearly in the conclusion.",
+  "I used a real event as an example.",
+  "I used linking words (*although, on the other hand, nevertheless*).",
+  "I used **likely to, unlikely to** or **bound to** at least twice."
+ ],
+ "improve": "Find a sentence with *will probably* or *will definitely* and change it: *…**is likely to**…* or *…**is bound to**…*"
+}

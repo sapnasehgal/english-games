@@ -1,0 +1,147 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 2,
+ "title": "From the PC Bang to the World Stage",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Danny, an American exchange student in Seoul",
+  "script": "Hi, it's Danny, and I have to tell you about Saturday. After three tries, I finally managed to get a ticket for LoL Park! It's an arena in the center of Seoul where professional teams play League of Legends. There are only about 450 seats, so the tickets go very fast. The seats go all the way around the stage, and I was able to sit so close that I could see the players' faces. I couldn't understand everything, because the commentators spoke so quickly in Korean, but I could feel the excitement! A lot of fans had signs with funny drawings on them. My team lost the first game, and I felt awful. But then they managed to win the next two! Afterward, the winners came out to meet their fans, and I was able to give my favorite player a card. I wrote it in Korean, all by myself. He read it twice, laughed and said thank you. I think I made a mistake somewhere, but I was too happy to worry about it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why do the tickets go so fast?",
+    "options": [
+     "The arena has few seats.",
+     "They are very cheap.",
+     "There is only one match a year."
+    ],
+    "explain": "\"There are only about 450 seats, so the tickets go very fast.\""
+   },
+   {
+    "type": "tf",
+    "q": "Danny's seat was near the players.",
+    "answer": "true",
+    "explain": "\"I was able to sit so close that I could see the players' faces.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was difficult for Danny during the match?",
+    "options": [
+     "understanding the commentators",
+     "seeing the stage",
+     "finding his friends"
+    ],
+    "explain": "\"I couldn't understand everything, because the commentators spoke so quickly in Korean.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Danny do after the match?",
+    "options": [
+     "He gave a player a card.",
+     "He drew a funny sign.",
+     "He played a game with the fans."
+    ],
+    "explain": "\"I was able to give my favorite player a card.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The King of the Keyboard",
+  "paragraphs": [
+   "School is finished, and a group of friends in Seoul walk down some stairs into a room full of computers. They put on headphones, order some noodles and start to play. This is a PC bang. The word \"bang\" means \"room\", and Koreans have loved these game rooms for almost thirty years.",
+   "In the late 1990s, many families couldn't afford fast internet at home. In a PC bang, people could play for an hour without spending much money. When a space game called StarCraft came out in 1998, everyone wanted to try it. In 1997, there were only about 100 PC bangs in the country. Two years later, there were more than 13,000!",
+   "Soon, people didn't only want to play. They wanted to watch, too. By 2000, Korea had a TV channel just for games, and the best players became stars. Not all parents were happy about it. From 2011 to the end of 2021, children under 16 weren't able to play online computer games between midnight and 6 a.m. People called it the \"Cinderella law\".",
+   "The most famous player of all is Lee Sang-hyeok from Seoul, but his fans call him Faker. He became a professional in 2013, when he was only 16, and he managed to win the League of Legends world championship that same year. He won it again in 2015 and 2016. Then he had to wait seven years for the next one.",
+   "He didn't give up. With his team, T1, he won in 2023 and 2024, and in 2025 they were in the final again. They were losing 2–1, so they needed to win the last two games. They managed to do it! T1 became the first team to win three world championships in a row, and now Faker had six. He was 29. Is that too old for a gamer? Don't tell Faker!"
+  ],
+  "glossary": [
+   {
+    "word": "afford",
+    "meaning": "have enough money to pay for something",
+    "es": "permitirse (pagar)",
+    "ca": "permetre's (pagar)"
+   },
+   {
+    "word": "professional",
+    "meaning": "a person who does a sport or activity as a job",
+    "es": "profesional",
+    "ca": "professional"
+   },
+   {
+    "word": "championship",
+    "meaning": "a competition to find the best player or team",
+    "es": "campeonato",
+    "ca": "campionat"
+   },
+   {
+    "word": "give up",
+    "meaning": "stop trying",
+    "es": "rendirse",
+    "ca": "rendir-se"
+   },
+   {
+    "word": "in a row",
+    "meaning": "one after the other, without a break",
+    "es": "seguidos",
+    "ca": "seguits"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the word \"bang\" mean in Korean?",
+    "options": [
+     "room",
+     "game",
+     "computer"
+    ],
+    "explain": "The text says that \"bang\" means \"room\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why were PC bangs popular in the late 1990s?",
+    "options": [
+     "It didn't cost much to play there.",
+     "The computers were free for students.",
+     "People could meet famous players there."
+    ],
+    "explain": "\"In a PC bang, people could play for an hour without spending much money.\""
+   },
+   {
+    "type": "tf",
+    "q": "There were more than 13,000 PC bangs in Korea in 1999.",
+    "answer": "true",
+    "explain": "\"In 1997, there were only about 100 PC bangs in the country. Two years later, there were more than 13,000!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the \"Cinderella law\" do?",
+    "options": [
+     "It stopped children playing online at night.",
+     "It closed all the PC bangs at midnight.",
+     "It made computer games cheaper for children."
+    ],
+    "explain": "\"Children under 16 weren't able to play online computer games between midnight and 6 a.m.\""
+   },
+   {
+    "type": "tf",
+    "q": "Faker was 20 when he became a professional player.",
+    "answer": "false",
+    "explain": "\"He became a professional in 2013, when he was only 16.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was special about the 2025 final?",
+    "options": [
+     "T1 won for the third year in a row.",
+     "Faker won his first world title.",
+     "T1 won every game in the match."
+    ],
+    "explain": "\"T1 became the first team to win three world championships in a row.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Salad in the Sky",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Kavitha, who used to run a farm on the roof of a car park",
+  "script": "People are always surprised when I tell them that the lettuce was the easy part. Five years ago, two friends and I rented the roof of a multi-storey car park, right in the middle of a housing estate, and turned it into a farm. The view was magnificent, the rent was far lower than for anything at ground level, and within a month we had salad coming out of our ears. What nobody had warned us about was the neighbours. There was a gentleman on the tenth floor who could hear our fans at night, and a lady across the road who could smell our fertiliser whenever the wind changed. And the thing is, they were right! The more we produced, the louder and smellier we became. So we bought quieter fans, and the more we spent on keeping people happy, the more expensive our salad got. In the end, a bag of our lettuce was nearly twice as dear as one that had come by lorry from another country. We closed in our third year. Was it a waste of time? Not in the slightest. These days, I teach gardening in schools, which is every bit as exhausting and considerably more fun, and the gentleman from the tenth floor is my most loyal volunteer. He brings his own watering can.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What turned out to be the hardest part of running the farm?",
+    "options": [
+     "living with the neighbours",
+     "learning to grow vegetables",
+     "finding a roof they could afford"
+    ],
+    "explain": "\"What nobody had warned us about was the neighbours.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does Kavitha feel about the complaints?",
+    "options": [
+     "She thinks they were fair.",
+     "She is still angry about them.",
+     "She believes they were exaggerated."
+    ],
+    "explain": "\"And the thing is, they were right!\""
+   },
+   {
+    "type": "tfng",
+    "q": "Kavitha's lettuce was cheaper than imported lettuce.",
+    "answer": "false",
+    "explain": "\"A bag of our lettuce was nearly twice as dear as one that had come by lorry from another country.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Kavitha earns more money now than she did as a farmer.",
+    "answer": "ng",
+    "explain": "She says that teaching is \"considerably more fun\", but she doesn't mention how much she earns."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Tallest Farm in the World",
+  "paragraphs": [
+   "In an industrial part of western Singapore, there is a farm where nobody has ever been stung by a bee, burnt by the sun or chased by a goose. It is more than 23 metres tall. Its lettuces grow on racks, tended by robots and watched over by artificial intelligence. When it officially opened in January 2026, after fourteen years of planning, Greenphyto was described as the tallest indoor vertical farm in the world. It is also, by any standard, an odd place to go looking for a salad.",
+   "The explanation lies in geography. Singapore has almost everything that a country could wish for, except room. Less than one per cent of its land is used for farming, and more than ninety per cent of its food comes from abroad, from over 180 countries and regions. The wider the net, the safer the dinner: that is the theory. Yet in June 2022, when Malaysia suddenly stopped exporting chickens, the cooks who make chicken rice, the closest thing Singapore has to a national dish, found themselves without fresh meat. Nobody went hungry, because there were plenty of frozen birds. But ask any fan of chicken rice, and you will be told that frozen is nowhere near as good as fresh.",
+   "The obvious answer was to grow more at home. In 2019, the government had announced an ambitious goal: by 2030, the island would be able to produce 30 per cent of the food it needed. That proved considerably harder than anyone had hoped. Of sixteen car-park roofs that were offered to farmers, only seven still had farms on them by late 2025. Another vertical farm, with sixteen levels of greens, went out of business less than a year after its official opening. So in November 2025, the original goal was replaced by more modest ones: by 2035, Singapore hopes to grow a fifth of the vegetables it eats, and to produce 30 per cent of its eggs and seafood.",
+   "Why is it so difficult? The sun, for a start, never sends anybody a bill. An indoor farm has to pay for every ray of light, and the higher the price of electricity, the harder it becomes to compete with a field. Then there are wages, rents and repairs. Shoppers can be ruthless, too: the more a local lettuce costs, the more patriotic you have to be to buy it.",
+   "It would be easy to laugh at all this, and much too early. While the towers were making headlines, less glamorous farms were quietly getting on with the job. More than half of the beansprouts eaten in Singapore are already grown there, and so are more than 30 per cent of the eggs. And at the tallest farm in the world, the founder, Susan Chong, insists that the gadgets are not the point. \"If you don't have good-quality produce, what good is your tech?\" she told reporters. Perhaps the future of food will turn out to be every bit as simple as its past: the better it tastes, the more of it we eat."
+  ],
+  "glossary": [
+   {
+    "word": "racks",
+    "meaning": "sets of shelves or bars for holding things",
+    "es": "estanterías, bandejas",
+    "ca": "prestatgeries, safates"
+   },
+   {
+    "word": "modest",
+    "meaning": "not very big or ambitious",
+    "es": "modesto/a",
+    "ca": "modest/a"
+   },
+   {
+    "word": "ruthless",
+    "meaning": "hard; without kindness or mercy",
+    "es": "despiadado/a, implacable",
+    "ca": "despietat/ada, implacable"
+   },
+   {
+    "word": "patriotic",
+    "meaning": "showing love for your country",
+    "es": "patriótico/a",
+    "ca": "patriòtic/a"
+   },
+   {
+    "word": "beansprouts",
+    "meaning": "the young white shoots of beans, eaten as a vegetable",
+    "es": "brotes de soja",
+    "ca": "brots de soja"
+   },
+   {
+    "word": "produce",
+    "meaning": "(noun) fruit and vegetables that farmers grow to sell",
+    "es": "productos agrícolas",
+    "ca": "productes agrícoles"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention a bee and a goose?",
+    "options": [
+     "to show how unlike a normal farm this one is",
+     "to explain why the building has no windows",
+     "to complain that modern farms harm animals"
+    ],
+    "explain": "\"A farm where nobody has ever been stung by a bee, burnt by the sun or chased by a goose.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the events of June 2022 show?",
+    "options": [
+     "how much a favourite dish relied on one supplier",
+     "that frozen food was no longer safe to eat",
+     "that Singapore had run out of food"
+    ],
+    "explain": "\"When Malaysia suddenly stopped exporting chickens, the cooks who make chicken rice… found themselves without fresh meat.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Singapore already produces more than half of the beansprouts that it eats.",
+    "answer": "true",
+    "explain": "\"More than half of the beansprouts eaten in Singapore are already grown there.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The vertical farm that closed had cost more to build than Greenphyto.",
+    "answer": "ng",
+    "explain": "The text doesn't compare what the two farms cost."
+   },
+   {
+    "type": "mcq",
+    "q": "What point does the writer make about the sun?",
+    "options": [
+     "It gives ordinary farms a free advantage.",
+     "It is too strong for growing salad in Asia.",
+     "It could soon replace electricity indoors."
+    ],
+    "explain": "\"The sun… never sends anybody a bill. An indoor farm has to pay for every ray of light.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does the writer feel about local farming in Singapore?",
+    "options": [
+     "hopeful, but realistic",
+     "certain that it will fail",
+     "annoyed by all the attention"
+    ],
+    "explain": "\"It would be easy to laugh at all this, and much too early.\""
+   }
+  ]
+ }
+}

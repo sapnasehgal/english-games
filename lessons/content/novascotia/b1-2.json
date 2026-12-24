@@ -1,0 +1,153 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Halifax and the Titanic",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Ellie, a guide in the Titanic gallery of a Halifax museum",
+  "script": "Hello, everyone, and welcome to our Titanic gallery. I'm Ellie. Please look at this wooden deckchair. I'm afraid you can't sit in it! It was made for the Titanic, and it was found in the sea by sailors from Halifax. Why was it kept? Well, sailors here had an old tradition. Pieces of wood from a shipwreck were called \"wreckwood\", and they were kept as a way to remember. Some pieces were made into picture frames. Now, who has seen the film Titanic? Do you remember Rose, on a piece of wood at the end? The director, James Cameron, visited this museum, and that piece was copied from a real one in our collection. People often ask me, \"Was the film made here in Halifax?\" Some of it was, yes. But the question I'm asked most is, \"Was there enough space for Jack on that wood, too?\" I'm a museum guide, so I never answer that one!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Ellie say visitors can't do?",
+    "options": [
+     "sit in the deckchair",
+     "take photos of the deckchair",
+     "ask her about the film"
+    ],
+    "explain": "\"I'm afraid you can't sit in it!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did sailors keep \"wreckwood\"?",
+    "options": [
+     "to remember a shipwreck",
+     "to sell it to museums",
+     "to repair their own boats"
+    ],
+    "explain": "\"They were kept as a way to remember.\""
+   },
+   {
+    "type": "tf",
+    "q": "The wood that Rose lies on in the film is the real piece from the museum.",
+    "answer": "false",
+    "explain": "\"That piece was copied from a real one in our collection.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Which question does Ellie never answer?",
+    "options": [
+     "if there was space for Jack",
+     "if the film was made in Halifax",
+     "if the deckchair is really from the ship"
+    ],
+    "explain": "\"Was there enough space for Jack on that wood, too?\" Ellie says: \"I never answer that one!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The City That Went to Help",
+  "paragraphs": [
+   "On the night of April 14, 1912, the Titanic hit an iceberg on its first trip across the Atlantic. Less than three hours later, it sank, about 1,300 kilometres east of Halifax. There were more than 2,200 people on board, and only 705 survived. They were taken to New York by another ship, the Carpathia.",
+   "Halifax was the closest big port, so its sailors were asked to help. On April 17, a ship called the Mackay-Bennett left the harbour. Normally, it was used to repair cables under the sea. This time, its crew had a much sadder job: to look for the people who had died. In total, 328 bodies were found by four ships, and 209 were brought back to Halifax.",
+   "How were they identified? A local man, John Henry Barnstead, had an idea. Every person was given a number, and the things in their pockets were put in a bag with the same number. Details such as clothes, jewellery and tattoos were written down, too. Thanks to this simple system, many families were given answers. Five years later, it was used again, after the terrible Halifax Explosion.",
+   "One story still touches everybody who hears it. The body of a very small boy was found by the Mackay-Bennett, but nobody knew his name. His gravestone was paid for by the ship's crew. For almost a hundred years, he was called the Unknown Child. Then scientists studied the case again, and his name was discovered with DNA tests. He was Sidney Goodwin, a nineteen-month-old boy from England.",
+   "Today, 150 people from the Titanic are buried in three Halifax cemeteries. About a third of them still have no name on their graves, only a number. But they haven't been forgotten. A pair of tiny brown shoes, probably Sidney's, can be seen in the Maritime Museum of the Atlantic, not far from the harbour where the ships came home."
+  ],
+  "glossary": [
+   {
+    "word": "iceberg",
+    "meaning": "a very big piece of ice that floats in the sea",
+    "es": "iceberg",
+    "ca": "iceberg"
+   },
+   {
+    "word": "crew",
+    "meaning": "the people who work on a ship or plane",
+    "es": "tripulación",
+    "ca": "tripulació"
+   },
+   {
+    "word": "identified",
+    "meaning": "when people have found out who somebody is",
+    "es": "identificados",
+    "ca": "identificats"
+   },
+   {
+    "word": "gravestone",
+    "meaning": "a stone with a dead person's name on it",
+    "es": "lápida",
+    "ca": "làpida"
+   },
+   {
+    "word": "buried",
+    "meaning": "put under the ground after death",
+    "es": "enterrados",
+    "ca": "enterrats"
+   },
+   {
+    "word": "cemeteries",
+    "meaning": "places where dead people are buried",
+    "es": "cementerios",
+    "ca": "cementiris"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did the survivors get to New York?",
+    "options": [
+     "They were taken by the Carpathia.",
+     "They were taken by train from Halifax.",
+     "They were taken by the Mackay-Bennett."
+    ],
+    "explain": "\"They were taken to New York by another ship, the Carpathia.\""
+   },
+   {
+    "type": "tf",
+    "q": "Before the disaster, the Mackay-Bennett was used to repair cables under the sea.",
+    "answer": "true",
+    "explain": "\"Normally, it was used to repair cables under the sea.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was John Henry Barnstead's idea?",
+    "options": [
+     "Every person was given a number.",
+     "Every person was photographed.",
+     "Every name was printed in the newspapers."
+    ],
+    "explain": "\"Every person was given a number, and the things in their pockets were put in a bag with the same number.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who was the small boy's gravestone paid for by?",
+    "options": [
+     "the sailors who found him",
+     "his family in England",
+     "the city of Halifax"
+    ],
+    "explain": "\"His gravestone was paid for by the ship's crew.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Unknown Child's real name was never discovered.",
+    "answer": "false",
+    "explain": "\"His name was discovered with DNA tests. He was Sidney Goodwin, a nineteen-month-old boy from England.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can still be seen on some of the graves?",
+    "options": [
+     "a number, but no name",
+     "a photo of the ship",
+     "the name of the captain"
+    ],
+    "explain": "\"About a third of them still have no name on their graves, only a number.\""
+   }
+  ]
+ }
+}

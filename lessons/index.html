@@ -189,7 +189,7 @@
 
 <script src="../shared/cove-kit.js?v=20261218b"></script>
 <script src="../shared/cove-speech.js"></script>
-<script src="../shared/passport.js?v=20261224a"></script>
+<script src="../shared/passport.js?v=20261224b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
 <script src="../shared/cove-auth.js?v=20261223c"></script>
@@ -234,6 +234,7 @@ async function load() {
   $('stampPreview').innerHTML = Cove.stampSVG(place, level, earned && earned.date);
   $('stampPreview').classList.toggle('earned', !!earned);
   $('stampPreview').hidden = LN > 1;   // Lesson 2+: no stamp
+  if (LN > 1) $('step3').textContent = '3 Points';
   $('stampPreview').parentElement.classList.toggle('no-stamp', LN > 1);
 
   if (!place.ready) {
@@ -386,23 +387,34 @@ function renderReading() {
   const R = lesson.reading;
   $('readPart').hidden = false;
   $('readTitle').textContent = R.title;
-  const used = new Set();
-  // "> " at the start = a quoted extract (shown indented); "[1]" = a footnote mark (R.footnotes[0])
-  $('article').innerHTML = R.paragraphs.map((p) => {
+  // "> " at the start = a quoted extract (shown indented); "[1]" = a footnote mark (R.footnotes[0]); *…* = italics (titles)
+  const ital = (t) => t.replace(/\*([^*\n]+?)\*/g, '<i>$1</i>');
+  const paras = R.paragraphs.map((p) => {
     const quote = p.startsWith('> ');
-    let html = esc(quote ? p.slice(2) : p).replace(/\n/g, '<br>');
-    R.glossary.forEach((g, i) => {
-      if (used.has(i)) return;
-      const at = html.indexOf(g.word);
-      if (at >= 0) {
-        used.add(i);
-        html = html.slice(0, at) + `<button type="button" class="gloss" data-i="${i}">${g.word}</button>` + html.slice(at + g.word.length);
+    return { quote, html: esc(quote ? p.slice(2) : p).replace(/\n/g, '<br>'), marks: [] };
+  });
+  // Glossary words: highlight the first whole word that matches. Exact form first, then with a capital letter,
+  // then with a simple ending (plantation → plantations, escape → escaped, sanctuary → sanctuaries).
+  R.glossary.forEach((g, i) => {
+    const w = esc(g.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const forms = [[w, 'gu'], [w, 'giu'], [w.replace(/y$/, '(?:y|ie)') + '(?:s|es|d|ed|ing)?', 'giu']];
+    forms.some(([form, flags]) => paras.some((p) => {
+      const re = new RegExp('(^|[^\\p{L}])(' + form + ')(?!\\p{L})', flags);
+      for (let m; (m = re.exec(p.html));) {
+        const at = m.index + m[1].length, len = m[2].length;
+        if (p.marks.every((k) => at + len <= k.at || at >= k.at + k.len)) { p.marks.push({ at, len, i }); return true; }
       }
+      return false;
+    }));
+  });
+  $('article').innerHTML = paras.map(({ quote, html, marks }) => {
+    marks.sort((a, b) => b.at - a.at).forEach(({ at, len, i }) => {
+      html = html.slice(0, at) + `<button type="button" class="gloss" data-i="${i}">${html.slice(at, at + len)}</button>` + html.slice(at + len);
     });
-    html = html.replace(/\[(\d)\]/g, '<sup class="fn">$1</sup>');
+    html = ital(html).replace(/\[(\d)\]/g, '<sup class="fn">$1</sup>');
     return quote ? `<blockquote class="extract">${html}</blockquote>` : `<p>${html}</p>`;
   }).join('') + (R.footnotes && R.footnotes.length
-    ? `<ol class="footnotes">${R.footnotes.map((f) => `<li>${esc(f)}</li>`).join('')}</ol>` : '');
+    ? `<ol class="footnotes">${R.footnotes.map((f) => `<li>${ital(esc(f))}</li>`).join('')}</ol>` : '');
   $('article').querySelectorAll('.gloss').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); showGloss(b, R.glossary[b.dataset.i]); }));
   $('checkRead').hidden = false;
   $('readHint').textContent = 'Answer every question first.';
@@ -425,7 +437,7 @@ $('readAloud').addEventListener('click', () => {
   const R = lesson.reading;
   if (!Cove.speech.supported && !R.audio) return;
   setPlaying('read');
-  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' ').replace(/(^|\s)> /g, '$1').replace(/\[\d\]/g, ''), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' ').replace(/(^|\s)> /g, '$1').replace(/\[\d\]|\[…\]|[*[\]]/g, ''), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
 });
 
 $('checkRead').addEventListener('click', () => {

@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 2,
+ "genre": "Long turn (discussion)",
+ "title": "Would I Make a Good Spy?",
+ "task": "Give a talk answering the question **\"Would I make a good secret agent?\"** Describe **your strengths**, **your fatal weakness** and **your verdict**. Be funny if you like, but let the talk lead to **something you really believe** about honesty, courage or secrets. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Delphine",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Eleven Minutes",
+  "parts": [
+   {
+    "label": "My strengths",
+    "text": "On paper, I'm perfect. I'm of average height, I own a grey coat, and I'm so easy to overlook that automatic doors don't open for me. I once attended the wrong wedding from beginning to end, and I'm in the photographs. I can eat almost anything, sleep on almost any surface and look interested in almost any conversation. The secret service could do worse.",
+    "note": "Present your qualifications **with a straight face**. Exaggeration works best when it's precise."
+   },
+   {
+    "label": "My fatal weakness",
+    "text": "There is, however, a giveaway. I blush. I don't mean a delicate shade of pink. I mean that I could guide ships into harbour. And I don't even need to be guilty. If a teacher said, \"Somebody in this room has taken my pen,\" thirty heads would turn towards the glow in the third row. I've blushed at customs with nothing in my suitcase but socks. I've blushed while telling the truth about my own birthday. No cover story could survive me.",
+    "note": "One weakness, **several examples**. Let each one be worse than the last."
+   },
+   {
+    "label": "My verdict",
+    "text": "So I've had to give up on espionage and ask myself an awkward question instead. Why do we admire people who are good at hiding what they feel? We call them cool. We've made more than twenty films about one of them. And yet the people I actually trust, the ones I'd ring at three in the morning, are all hopeless at it. You can read their faces like shop windows. So here's my verdict. As a secret agent, I'd last about eleven minutes. As a friend, I come with a built-in lie detector, and it's on the outside, where you can see it. I'm told it's working now. Thank you.",
+    "note": "Turn from the joke to **what you really think**. Then come back to the joke."
+   }
+  ]
+ },
+ "useful": [
+  "On paper, I'm perfect.",
+  "I'm so … that…",
+  "I once…, from beginning to end.",
+  "There is, however, a giveaway.",
+  "I don't even need to…",
+  "Why do we admire people who…?",
+  "And yet the people I actually trust…",
+  "So here's my verdict."
+ ],
+ "think": [
+  "Which of your qualities would be useful to a secret agent?",
+  "What would give you away in the first ten minutes?",
+  "What does your weakness say about you? Is it really a weakness?",
+  "What do you believe about secrets, lies and honesty?"
+ ],
+ "cards": [
+  {
+   "label": "My strengths",
+   "hint": "On paper, I'm…"
+  },
+  {
+   "label": "My fatal weakness",
+   "hint": "the giveaway · worse · worst"
+  },
+  {
+   "label": "My verdict",
+   "hint": "Would I last? What I believe"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I kept a straight face during the funny parts.",
+  "I gave several examples of one weakness.",
+  "I moved from a joke to something I really believe.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it ever right to lie to protect somebody?",
+  "Would you like to share your name with somebody famous? With whom, and with whom not?",
+  "Did Fleming do anything wrong when he borrowed the name? What would you have done in Mr Bond's place?",
+  "Why do we enjoy stories about spies so much?"
+ ]
+}

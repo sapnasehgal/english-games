@@ -1,0 +1,145 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Officially Younger",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Sophie, a British teacher living in Seoul",
+  "script": "On the twenty-seventh of June 2023, I went to bed aged thirty-five. When I woke up the next morning, I was thirty-three. No magic cream was involved, I'm sorry to say, only a change in the law. I'd been teaching in Seoul for six years by then, so I was used to having two ages. According to my Korean friends, I'd been one on the day I was born, and I was entitled to another year every first of January, whether I wanted it or not. That meant I turned thirty twice: the first time with my colleagues, who bought me a cake on New Year's Day, and the second time nearly two years later, on the phone with my mother, who said that this was the real one, and that she ought to know, because she'd been there. What surprised me about the new law was how little it changed the way people talk. New students are still liable to ask my age within five minutes of meeting me. They're not being rude: in Korean, you need to know whether someone's older than you before you can decide how to speak to them. But these days, they often ask a different question: \"What year were you born?\" And that, I've discovered, is much harder to be vague about.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Sophie \"lose\" two years overnight?",
+    "options": [
+     "Korea changed its official way of counting age.",
+     "Her documents had contained a mistake.",
+     "She had been lying about her age."
+    ],
+    "explain": "\"No magic cream was involved, I'm sorry to say, only a change in the law.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Sophie's mother mean by \"she ought to know\"?",
+    "options": [
+     "She had given birth to Sophie.",
+     "She had lived in Korea herself.",
+     "She had read about the new law."
+    ],
+    "explain": "\"She ought to know, because she'd been there.\" She means that she was there when Sophie was born!"
+   },
+   {
+    "type": "tfng",
+    "q": "Sophie's colleagues celebrated her Korean birthday with a cake.",
+    "answer": "true",
+    "explain": "\"The first time with my colleagues, who bought me a cake on New Year's Day.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Sophie thinks her students are being impolite when they ask her age.",
+    "answer": "false",
+    "explain": "\"They're not being rude: in Korean, you need to know whether someone's older than you.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "One Person, Three Ages",
+  "paragraphs": [
+   "On January 1, 2023, the soccer star Son Heung-min was thirty years old. He was also thirty-one and thirty-two. Nobody had made a mistake: South Korea simply had three ways of counting. Under the international system, he was thirty, as his birthday wasn't until July. By \"calendar age\", which some laws used, you subtract the year of birth from the current year, which made him thirty-one. And by the traditional method, known abroad as \"Korean age\", he had just turned thirty-two, along with everyone else born in 1992.",
+   "In the traditional system, babies are one on the day they are born, and they gain a year not on their birthday but on New Year's Day, when families share bowls of rice cake soup. The arithmetic can be startling. A child born on December 31 is one year old. The following morning, after a single night on earth, the same child is two.",
+   "Charming as this may be at a family gathering, it caused real trouble on paper. During the pandemic, the label on one vaccine said that it was \"not recommended for those under the age of 30\", and many people had to ask the authorities which thirty was meant. Contracts were liable to be read in more than one way. So, in December 2022, parliament passed a law, and since June 28, 2023, any age given in a contract or an official document has been understood as the international one, unless otherwise stated. On paper, at least, an entire nation became a year or two younger overnight.",
+   "The small print, however, is longer than the headlines suggested. Voting and pensions already followed the international system, so nobody became entitled to a pension any earlier, or was required to wait any longer to vote. Certain rules, meanwhile, still follow the calendar. Children are eligible to start school in March of the year after they turn six, whatever the date of their birthday. Similarly, nobody is permitted to buy alcohol until January 1 of the year in which they turn nineteen, which means that a whole group of friends reaches that point on the same day.",
+   "What the law couldn't touch was the habit. In one survey carried out after the change, about six in ten Koreans said that they still gave their Korean age when asked. The reason lies in the language. In Korean, the word for \"friend\" is normally kept for people born in the same year, and a gap of a single year can change the whole grammar of a conversation. This may be why some people have found a third answer to the question \"How old are you?\". They simply say, \"I was born in 1990.\" It is an elegant solution. It is always correct, it never changes, and it leaves the other person to do the math."
+  ],
+  "glossary": [
+   {
+    "word": "subtract",
+    "meaning": "take one number away from another",
+    "es": "restar",
+    "ca": "restar"
+   },
+   {
+    "word": "startling",
+    "meaning": "surprising in a way that is almost a shock",
+    "es": "sorprendente, desconcertante",
+    "ca": "sorprenent, desconcertant"
+   },
+   {
+    "word": "gathering",
+    "meaning": "an occasion when people come together",
+    "es": "reunión",
+    "ca": "reunió, trobada"
+   },
+   {
+    "word": "unless otherwise stated",
+    "meaning": "except where something different is written",
+    "es": "salvo que se indique lo contrario",
+    "ca": "si no s'indica el contrari"
+   },
+   {
+    "word": "small print",
+    "meaning": "the details of an agreement that are easy to miss",
+    "es": "letra pequeña",
+    "ca": "lletra petita"
+   },
+   {
+    "word": "habit",
+    "meaning": "something you do regularly, often without thinking",
+    "es": "costumbre, hábito",
+    "ca": "costum, hàbit"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was Son Heung-min \"thirty-two\" on January 1, 2023?",
+    "options": [
+     "Everyone born in 1992 had just gained a year.",
+     "His real birthday was on New Year's Day.",
+     "His club had written his age down wrongly."
+    ],
+    "explain": "\"He had just turned thirty-two, along with everyone else born in 1992.\""
+   },
+   {
+    "type": "tfng",
+    "q": "In the traditional system, a baby can be \"two\" after one day of life.",
+    "answer": "true",
+    "explain": "\"The following morning, after a single night on earth, the same child is two.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was the problem with the vaccine label?",
+    "options": [
+     "It didn't say which age system it meant.",
+     "It had been translated badly into Korean.",
+     "It gave the wrong age for the vaccine."
+    ],
+    "explain": "\"Many people had to ask the authorities which thirty was meant.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Because of the new law, some people received their pensions later.",
+    "answer": "false",
+    "explain": "\"Voting and pensions already followed the international system.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why hasn't the traditional system disappeared?",
+    "options": [
+     "The Korean language makes birth years important.",
+     "The government still uses it in contracts.",
+     "Most people haven't heard of the change."
+    ],
+    "explain": "\"A gap of a single year can change the whole grammar of a conversation.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Older Koreans are more attached to the traditional system than young ones.",
+    "answer": "ng",
+    "explain": "The text gives one figure for everybody (\"about six in ten Koreans\"). It doesn't compare age groups."
+   }
+  ]
+ }
+}

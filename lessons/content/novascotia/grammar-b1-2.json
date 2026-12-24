@@ -1,0 +1,131 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Who Was It Found By?",
+ "topic": "The passive with by and with, and passive questions",
+ "explain": [
+  "In the **passive** (**be + past participle**), we focus on *what happened*, not on who did it: *The deckchair **was found** in the sea.*",
+  "To say **who or what did it**, use **by**: *It was found **by sailors** from Halifax.* If we don't know, or if it isn't important, we leave this part out.",
+  "To say **what tool or material was used**, use **with**: *The box was opened **with a key**. The walls were covered **with photos**.*",
+  "**Questions**: put *is / are / was / were* **before** the subject: ***Was** the film **made** in Halifax? Where **were** the shoes **found**?*",
+  "To ask about the person who did it, put **by** at the **end**: *Who was the photo taken **by**?*"
+ ],
+ "examples": [
+  {
+   "en": "The gravestone **was paid for by** the ship's crew.",
+   "note": "by + the people who did it"
+  },
+  {
+   "en": "His name was discovered **with** DNA tests.",
+   "note": "with + the tool or method that was used"
+  },
+  {
+   "en": "**Was** the film **made** in Halifax? Some of it **was**, yes.",
+   "note": "Question: Was + subject + past participle"
+  },
+  {
+   "en": "**Who** was this system invented **by**?",
+   "note": "To ask about the person: Who… by?"
+  }
+ ],
+ "es": "*Por* puede ser **by** (quién lo hizo: *painted **by** Rosa*), pero *con* + herramienta es **with** (*painted **with** a big brush*). En las preguntas, *was / were* va **antes** del sujeto: *Where **was it** made?* (no *Where was made?*).",
+ "ca": "*Per* pot ser **by** (qui ho va fer: *written **by** a sailor*), però *amb* + eina és **with** (*written **with** a pencil*). A les preguntes, *was / were* va **abans** del subjecte: *When **were they** found?* (no *When were found?*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "This song was written ___ two students from my school.",
+   "options": [
+    "by",
+    "with",
+    "from"
+   ],
+   "explain": "The students did it: **by**."
+  },
+  {
+   "type": "mcq",
+   "q": "The old door was opened ___ a tiny key.",
+   "options": [
+    "with",
+    "by",
+    "of"
+   ],
+   "explain": "A key is a tool: **with**."
+  },
+  {
+   "type": "mcq",
+   "q": "When ___ the museum built?",
+   "options": [
+    "was",
+    "did",
+    "has"
+   ],
+   "explain": "Passive question: **was** + subject + past participle (*built*)."
+  },
+  {
+   "type": "gap",
+   "q": "___ the shoes found on the beach? No, they were kept in a desk.",
+   "answer": "Were",
+   "explain": "*shoes* is plural, and it's a past passive question: **Were** the shoes found…?"
+  },
+  {
+   "type": "gap",
+   "q": "Who was this beautiful photo taken ___? My uncle!",
+   "answer": "by",
+   "explain": "To ask about the person who did it: *Who… **by**?*"
+  },
+  {
+   "type": "gap",
+   "q": "For the party, the room was decorated ___ blue and white flags.",
+   "answer": "with",
+   "explain": "Flags are the material: **with**."
+  },
+  {
+   "type": "fix",
+   "q": "Where was found the deckchair?",
+   "answer": "Where was the deckchair found?",
+   "explain": "Put *was* **before** the subject and the participle **after** it: *Where **was** the deckchair **found**?*"
+  },
+  {
+   "type": "fix",
+   "q": "The film was directed from James Cameron.",
+   "answer": "The film was directed by James Cameron.",
+   "explain": "The person who did it: **by**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Was",
+    "this",
+    "picture",
+    "frame",
+    "made",
+    "by",
+    "hand"
+   ],
+   "answer": "Was this picture frame made by hand",
+   "accept": [
+    "Was this picture frame made by hand?"
+   ],
+   "explain": "**Was** + subject + past participle. *By hand* is a fixed phrase."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "shoes",
+    "were",
+    "kept",
+    "by",
+    "a",
+    "police",
+    "officer"
+   ],
+   "answer": "The shoes were kept by a police officer",
+   "accept": [
+    "The shoes were kept by a police officer."
+   ],
+   "explain": "were + past participle + **by** + the person."
+  }
+ ]
+}

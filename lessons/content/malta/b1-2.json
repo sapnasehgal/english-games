@@ -1,0 +1,163 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 2,
+ "title": "The Village That Hollywood Built",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Kurt, an actor at Popeye Village",
+  "script": "Good morning! I'm Kurt, and for six hours a day I'm Bluto, the bad guy at Popeye Village. It's the best job in the world, as long as you don't mind being shouted at by four-year-olds. \"Go away, Bluto!\" they scream, and I have to look angry when really I want to laugh. My own niece won't speak to me unless I take off my beard first. It's a false one, by the way, and I always carry another one in my bag in case the first one falls into the sea. It's happened twice! Our shows are outside, so we do them every day unless the wind is too strong. The best moment of my career was last summer. After the show, a very small boy walked up to me with half a cheese sandwich. \"This is for you,\" he said, \"in case you're only bad because you're hungry.\" I couldn't speak for a minute. I ate the sandwich, and then I went back to work and lost another fight with Popeye.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Kurt do at Popeye Village?",
+    "options": [
+     "He plays a bad character.",
+     "He builds wooden houses.",
+     "He looks after lost children."
+    ],
+    "explain": "\"I'm Bluto, the bad guy at Popeye Village.\""
+   },
+   {
+    "type": "tf",
+    "q": "Kurt's beard is real.",
+    "answer": "false",
+    "explain": "\"It's a false one, by the way.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Kurt carry something extra in his bag?",
+    "options": [
+     "He could lose his beard in the water.",
+     "He often gets hungry at work.",
+     "He needs new clothes for every show."
+    ],
+    "explain": "\"I always carry another one in my bag in case the first one falls into the sea.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the boy give Kurt a sandwich?",
+    "options": [
+     "He thought Kurt might be hungry.",
+     "He wanted a photo with Kurt.",
+     "He didn't like cheese."
+    ],
+    "explain": "\"In case you're only bad because you're hungry.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Village Where Nobody Was Born",
+  "paragraphs": [
+   "At first, it looks like any old fishing village: about twenty wooden houses beside a small blue bay, with colourful walls and crooked roofs. But look more closely. Almost nothing is straight, the chimneys seem to be dancing, and nobody has ever lived there. This is Popeye Village, and it was built for a film.",
+   "In 1979, a Hollywood company was looking for the right place to make a musical about Popeye, the sailor who becomes strong when he eats spinach. They chose a quiet bay in the north-west of Malta. There was only one problem: there was no village and no wood. There wasn't even a road!",
+   "So they brought everything with them. Tree trunks came from Holland, and wood for the roofs came from Canada. A team of 165 builders used eight tons of nails and thousands of litres of paint. They even put a barrier across the bay in case big waves hit the houses during filming. The work took about seven months.",
+   "When the film was finished, the actors and the cameras went home. Normally, a film set is taken down unless somebody has a good reason to keep it. But this strange little village was too much fun to lose, so the houses stayed. Today it is a park, with live shows, boat rides and a small cinema where you can find out how the film was made.",
+   "Wooden houses beside the sea are never really finished. The sun, the wind and the salt water damage the walls, so somebody always has a paintbrush in their hand. But as long as people look after it, the village that was built for just one film could easily be there in another forty years. That's not bad for a place where nobody was ever born!"
+  ],
+  "glossary": [
+   {
+    "word": "bay",
+    "meaning": "a part of the coast where the land goes in and the sea is calmer",
+    "es": "bahía, cala",
+    "ca": "badia, cala"
+   },
+   {
+    "word": "crooked",
+    "meaning": "not straight",
+    "es": "torcido/a",
+    "ca": "tort/a"
+   },
+   {
+    "word": "spinach",
+    "meaning": "a vegetable with dark green leaves",
+    "es": "espinacas",
+    "ca": "espinacs"
+   },
+   {
+    "word": "trunks",
+    "meaning": "the thick main parts of trees",
+    "es": "troncos",
+    "ca": "troncs"
+   },
+   {
+    "word": "nails",
+    "meaning": "small, thin pieces of metal that hold wood together",
+    "es": "clavos",
+    "ca": "claus"
+   },
+   {
+    "word": "barrier",
+    "meaning": "something that stops things from passing",
+    "es": "barrera",
+    "ca": "barrera"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is unusual about this village?",
+    "options": [
+     "No one has ever lived in it.",
+     "It is much older than it looks.",
+     "Its houses are empty in summer."
+    ],
+    "explain": "\"Nobody has ever lived there.\""
+   },
+   {
+    "type": "tf",
+    "q": "There was already a road to the bay when the film company arrived.",
+    "answer": "false",
+    "explain": "\"There wasn't even a road!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did they put a barrier across the bay?",
+    "options": [
+     "to protect the houses from the sea",
+     "to stop people from watching",
+     "to keep the actors' boats safe"
+    ],
+    "explain": "\"In case big waves hit the houses during filming.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What usually happens to a film set after the film?",
+    "options": [
+     "It is taken down.",
+     "It becomes a park.",
+     "The actors buy it."
+    ],
+    "explain": "\"Normally, a film set is taken down unless somebody has a good reason to keep it.\""
+   },
+   {
+    "type": "tf",
+    "q": "Visitors can learn how the film was made.",
+    "answer": "true",
+    "explain": "\"A small cinema where you can find out how the film was made.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does somebody always have a paintbrush?",
+    "options": [
+     "The weather damages the walls.",
+     "The colours change for every show.",
+     "Children like to paint the houses."
+    ],
+    "explain": "\"The sun, the wind and the salt water damage the walls.\""
+   }
+  ]
+ },
+ "clips": [
+  {
+   "title": "Popeye (1980): a scene from the film",
+   "youtube": "-ncFDuKdgNE",
+   "channel": "Movieclips",
+   "rating": "the film is rated U by the BBFC",
+   "task": "Look at the houses behind the actors. This is the village in the text! Which three adjectives describe it best?",
+   "kind": "clip"
+  }
+ ]
+}

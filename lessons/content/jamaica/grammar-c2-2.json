@@ -1,0 +1,131 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 2,
+ "title": "A Dead Giveaway",
+ "topic": "Nouns and adjectives made from phrasal verbs",
+ "explain": [
+  "Many phrasal verbs have a **noun** twin: *give away* → **a giveaway** (it reveals a secret), *cover up* → **a cover-up**, *get away* → **a getaway**, *break in* → **a break-in**, *mix up* → **a mix-up**.",
+  "Sometimes the small word jumps to the **front**: *break out* → **an outbreak**, *come out* → **the outcome**, *bring up* → **upbringing**, *fall down* → **downfall**.",
+  "**Adjectives** do the same: *run down* → **a run-down hotel**, *make up* → **a made-up name**, *wear out* → **worn-out shoes**, *put off* → **an off-putting smell**.",
+  "The **verb** is always two words: *They tried to **cover up** the mistake.* The noun is one word (*breakthrough, getaway, setback*) or has a hyphen (*cover-up, break-in, mix-up*). If in doubt, check a dictionary.",
+  "The plural goes at the end: *two **break-ins**, several **setbacks***. Exceptions: ***passers-by**, **runners-up***."
+ ],
+ "examples": [
+  {
+   "en": "The mud on his shoes was a dead **giveaway**.",
+   "note": "give away → a giveaway"
+  },
+  {
+   "en": "After a promising start, the team suffered a **setback**.",
+   "note": "set back → a setback"
+  },
+  {
+   "en": "Her strict **upbringing** hadn't prepared her for this.",
+   "note": "bring up → upbringing"
+  },
+  {
+   "en": "He told us a **made-up** story about a shark.",
+   "note": "make up → made-up"
+  }
+ ],
+ "es": "Muchos sustantivos vienen de phrasal verbs: *la huida* = **the getaway**, *el encubrimiento* = **the cover-up**, *el resultado* = **the outcome**, *la educación en casa* = **the upbringing**, *un contratiempo* = **a setback**, *un avance* = **a breakthrough**. El verbo son dos palabras (*to break in*); el sustantivo, una o con guion (*a break-in*).",
+ "ca": "Molts substantius vénen de phrasal verbs: *la fugida* = **the getaway**, *l'encobriment* = **the cover-up**, *el resultat* = **the outcome**, *l'educació a casa* = **the upbringing**, *un contratemps* = **a setback**, *un avenç* = **a breakthrough**. El verb són dues paraules (*to break in*); el substantiu, una o amb guionet (*a break-in*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "He said he'd been at home, but his wet hair was a dead ___.",
+   "options": [
+    "giveaway",
+    "getaway",
+    "takeaway"
+   ],
+   "explain": "**give away** (a secret) → a **giveaway**."
+  },
+  {
+   "type": "mcq",
+   "q": "After ten years of silence, the singer made a spectacular ___.",
+   "options": [
+    "comeback",
+    "setback",
+    "drawback"
+   ],
+   "explain": "**come back** → a **comeback**."
+  },
+  {
+   "type": "mcq",
+   "q": "What an ___ smell! I've lost my appetite.",
+   "options": [
+    "off-putting",
+    "out-putting",
+    "off-put"
+   ],
+   "explain": "**put off** → **off-putting**."
+  },
+  {
+   "type": "gap",
+   "q": "The scientists have made a major ___ in their research. (break through)",
+   "answer": "breakthrough",
+   "explain": "**break through** → a **breakthrough** (one word)."
+  },
+  {
+   "type": "gap",
+   "q": "She had a happy ___ in a small village. (bring up)",
+   "answer": "upbringing",
+   "explain": "**bring up** → **upbringing**: the small word goes first."
+  },
+  {
+   "type": "gap",
+   "q": "The thieves made their ___ on a stolen bicycle. (get away)",
+   "answer": "getaway",
+   "explain": "**get away** → a **getaway**."
+  },
+  {
+   "type": "fix",
+   "q": "There was a break in at our school last night.",
+   "answer": "There was a break-in at our school last night.",
+   "explain": "The noun needs a hyphen: **a break-in**."
+  },
+  {
+   "type": "fix",
+   "q": "They tried to cover-up the mistake.",
+   "answer": "They tried to cover up the mistake.",
+   "explain": "The verb is two words, with no hyphen: **to cover up**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "outcome",
+    "of",
+    "the",
+    "match",
+    "was",
+    "never",
+    "in",
+    "doubt"
+   ],
+   "answer": "The outcome of the match was never in doubt",
+   "accept": [
+    "The outcome of the match was never in doubt."
+   ],
+   "explain": "**come out** → the **outcome**"
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "all",
+    "a",
+    "ridiculous",
+    "mix-up"
+   ],
+   "answer": "It was all a ridiculous mix-up",
+   "accept": [
+    "It was all a ridiculous mix-up."
+   ],
+   "explain": "**mix up** → a **mix-up**"
+  }
+ ]
+}

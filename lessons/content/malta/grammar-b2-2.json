@@ -1,0 +1,143 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Despite the Storm",
+ "topic": "although, even though, despite, in spite of, whereas, however",
+ "explain": [
+  "**although / even though** + subject + verb: ***Although** it was raining, we went out.* **Even though** is stronger.",
+  "**despite / in spite of** + noun or *-ing*: ***Despite** the storm, he took photos. **In spite of** feeling sad, she laughed.* (never *despite of*)",
+  "Do you need a whole sentence after *despite*? Add **the fact that**: ***Despite the fact that** it was raining, we went out.*",
+  "**whereas** shows a contrast between two facts: *I love the sea, **whereas** my brother gets seasick in the bath.*",
+  "**However** starts a new sentence and is followed by a comma: *The arch is gone. **However**, the rocks are still there.* Don't use it to join two sentences with a comma."
+ ],
+ "examples": [
+  {
+   "en": "**Even though** we knew it would happen, it was a shock.",
+   "note": "even though + subject + verb"
+  },
+  {
+   "en": "**In spite of** the shock, people started to make plans.",
+   "note": "in spite of + noun"
+  },
+  {
+   "en": "He's always early, **whereas** I'm always late.",
+   "note": "a contrast between two people"
+  },
+  {
+   "en": "The report was right. **However**, nobody could have saved the arch.",
+   "note": "new sentence + However + comma"
+  }
+ ],
+ "es": "*A pesar de* = **despite** (¡sin *of*!) o **in spite of**: *a pesar de la tormenta = **despite** the storm*. *Aunque* = **although / even though** + frase completa. *Mientras que* = **whereas**. *Sin embargo* = **However**, siempre después de un punto o un punto y coma.",
+ "ca": "*Malgrat / a pesar de* = **despite** (sense *of*!) o **in spite of**: *malgrat la tempesta = **despite** the storm*. *Encara que* = **although / even though** + frase completa. *Mentre que* = **whereas**. *Tanmateix* = **However**, sempre després d'un punt o un punt i coma.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ the terrible weather, we had a wonderful time.",
+   "options": [
+    "Despite",
+    "Although",
+    "However"
+   ],
+   "explain": "noun after it: **Despite**."
+  },
+  {
+   "type": "mcq",
+   "q": "She failed the test ___ she had studied all weekend.",
+   "options": [
+    "even though",
+    "in spite of",
+    "despite"
+   ],
+   "explain": "subject + verb after it: **even though**."
+  },
+  {
+   "type": "mcq",
+   "q": "My sister is tidy, ___ my half of the room looks like a shipwreck.",
+   "options": [
+    "whereas",
+    "despite",
+    "however"
+   ],
+   "explain": "A contrast between two facts: **whereas**."
+  },
+  {
+   "type": "gap",
+   "q": "In ___ of the cold, they went swimming in January.",
+   "answer": "spite",
+   "explain": "**in spite of** + noun."
+  },
+  {
+   "type": "gap",
+   "q": "The hotel was lovely. ___, the food was awful.",
+   "answer": "However",
+   "accept": [
+    "Nevertheless",
+    "Unfortunately",
+    "Still"
+   ],
+   "explain": "A new sentence with a comma: **However**."
+  },
+  {
+   "type": "gap",
+   "q": "Despite the ___ that he was ill, he went to work.",
+   "answer": "fact",
+   "explain": "**despite the fact that** + subject + verb."
+  },
+  {
+   "type": "fix",
+   "q": "Despite of the noise, the baby slept all night.",
+   "answer": "Despite the noise, the baby slept all night.",
+   "accept": [
+    "In spite of the noise, the baby slept all night."
+   ],
+   "explain": "**despite** never goes with *of*."
+  },
+  {
+   "type": "fix",
+   "q": "Although the rain, we finished the match.",
+   "answer": "Despite the rain, we finished the match.",
+   "accept": [
+    "In spite of the rain, we finished the match.",
+    "Although it was raining, we finished the match.",
+    "Although it rained, we finished the match."
+   ],
+   "explain": "*Although* needs a subject and a verb. With a noun: **despite / in spite of**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Despite",
+    "feeling",
+    "nervous,",
+    "she",
+    "sang",
+    "beautifully"
+   ],
+   "answer": "Despite feeling nervous, she sang beautifully",
+   "accept": [
+    "Despite feeling nervous, she sang beautifully."
+   ],
+   "explain": "**despite** + *-ing*, then the main sentence."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "still",
+    "love",
+    "him",
+    "even",
+    "though",
+    "he",
+    "snores"
+   ],
+   "answer": "I still love him even though he snores",
+   "accept": [
+    "I still love him even though he snores."
+   ],
+   "explain": "main sentence + **even though** + subject + verb."
+  }
+ ]
+}

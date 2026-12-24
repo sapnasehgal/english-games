@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "A Night I'll Never Forget",
+ "task": "Talk about **a night you remember well**: a storm, a party, a journey, a power cut, a night with friends… Say **how it started**, **what happened** and **what you'll do the next time it happens**. Use **when, as soon as** or **until**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Adam",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Night the Lights Went Out",
+  "parts": [
+   {
+    "label": "How it started",
+    "text": "Last summer, there was a power cut in my street. It was eight o'clock, we were making dinner, and suddenly everything went black. My little sister screamed, and then she laughed.",
+    "note": "Say **when** and **where** it was, and what people **were doing**."
+   },
+   {
+    "label": "What happened",
+    "text": "At first, we were bored: no television, no internet, no music. Then our neighbours came out with candles and chairs, and my dad brought his guitar. We sat in the street until midnight, and I saw more stars than ever before.",
+    "note": "Tell the story in order. Choose **two or three** details."
+   },
+   {
+    "label": "Next time",
+    "text": "When the lights came back, everybody said, \"Oh, no!\" The next time there's a power cut, I won't worry. As soon as it gets dark, I'll knock on every door in the street and say, \"Bring a chair!\" Thank you.",
+    "note": "Finish with the **future**: *As soon as it gets…, I'll…*"
+   }
+  ]
+ },
+ "useful": [
+  "It was … o'clock, and we were…",
+  "Suddenly, …",
+  "At first, …, but then…",
+  "We stayed there until…",
+  "As soon as…, everybody…",
+  "The next time it happens, I'll…",
+  "As soon as it gets dark, I'll…",
+  "I'll never forget…"
+ ],
+ "think": [
+  "Which night will you talk about? Where were you?",
+  "What were people doing when it started?",
+  "What was the best (or the worst) moment?",
+  "What will you do the next time it happens?"
+ ],
+ "cards": [
+  {
+   "label": "How it started",
+   "hint": "When? Where? Who with?"
+  },
+  {
+   "label": "What happened",
+   "hint": "At first… · Then…"
+  },
+  {
+   "label": "Next time",
+   "hint": "As soon as…, I'll…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I said when and where it was.",
+  "I told the story in order.",
+  "I used **as soon as, when** or **until** with the present to talk about the future.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which jobs do people do at night? Would you like to do one?",
+  "Is it a good idea to keep animals in zoos? Why, or why not?",
+  "What do you do when you can't sleep?",
+  "What's the first thing you'll do when you get home today?"
+ ]
+}

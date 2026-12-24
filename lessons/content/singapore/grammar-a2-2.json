@@ -1,0 +1,143 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 2,
+ "title": "It Will Probably Rain",
+ "topic": "will / won't + probably, maybe, I think, I'm sure",
+ "explain": [
+  "Use **will** + verb to say what you think about the future: *Your plane **will be** late.* It's the same for everybody: *I will, you will, she will*. Short form: *I'll, you'll, she'll*.",
+  "Negative: **won't** (= will not): *I **won't** be bored.* Question: ***Will** it rain?*",
+  "How sure are you? **I'm sure** it will rain. → **I think** it will rain. → It will **probably** rain. → **Maybe** it will rain.",
+  "**Probably** goes **after will**, but **before won't**: *It **will probably** rain. It **probably won't** rain.*",
+  "**Maybe** goes at the **start**: ***Maybe** we'll go by train.* And we usually say *I **don't think** it will rain*, not *I think it won't rain*."
+ ],
+ "examples": [
+  {
+   "en": "You **will probably** be hungry after the flight.",
+   "note": "will + probably + verb"
+  },
+  {
+   "en": "We **probably won't** have time for lunch.",
+   "note": "probably + won't + verb"
+  },
+  {
+   "en": "**Maybe** robots will carry our bags.",
+   "note": "Maybe goes at the start"
+  },
+  {
+   "en": "I **don't think** it **will** snow in Singapore!",
+   "note": "I don't think + will"
+  }
+ ],
+ "es": "En español, el futuro cambia con la persona (*iré, irás, irá*). En inglés, **will** es igual para todos. ¡Ojo con el orden! *Probablemente no lloverá* = *It **probably won't** rain*. Y *creo que no lloverá* = *I **don't think** it will rain*.",
+ "ca": "En català, el futur canvia amb la persona (*aniré, aniràs, anirà*). En anglès, **will** és igual per a tothom. Compte amb l'ordre! *Probablement no plourà* = *It **probably won't** rain*. I *crec que no plourà* = *I **don't think** it will rain*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Take an umbrella. It ___ rain this afternoon.",
+   "options": [
+    "will probably",
+    "probably will to",
+    "wills probably"
+   ],
+   "explain": "**will** + **probably** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Don't worry about the test. It ___ be difficult.",
+   "options": [
+    "won't",
+    "doesn't",
+    "isn't"
+   ],
+   "explain": "The negative of *will* is **won't**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ we'll see a film tonight. I'm not sure.",
+   "options": [
+    "Maybe",
+    "Sure",
+    "Won't"
+   ],
+   "explain": "Not sure = **Maybe**, at the start of the sentence."
+  },
+  {
+   "type": "gap",
+   "q": "Wait for me! I ___ be there in ten minutes.",
+   "answer": "will",
+   "accept": [
+    "'ll"
+   ],
+   "explain": "**will** + verb (*I will be there* / *I'll be there*)."
+  },
+  {
+   "type": "gap",
+   "q": "I don't ___ it will snow tomorrow. It's 30 degrees!",
+   "answer": "think",
+   "explain": "*I **don't think** it will…*"
+  },
+  {
+   "type": "gap",
+   "q": "He's very tired, so he probably ___ (not) come to the party.",
+   "answer": "won't",
+   "accept": [
+    "will not"
+   ],
+   "explain": "**probably** + **won't**."
+  },
+  {
+   "type": "fix",
+   "q": "It will rains tomorrow.",
+   "answer": "It will rain tomorrow.",
+   "accept": [
+    "It'll rain tomorrow."
+   ],
+   "explain": "After *will*, the verb never changes: *will **rain***."
+  },
+  {
+   "type": "fix",
+   "q": "We won't probably win the match.",
+   "answer": "We probably won't win the match.",
+   "accept": [
+    "We will probably not win the match."
+   ],
+   "explain": "**probably** goes **before** *won't*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "will",
+    "airports",
+    "be",
+    "like",
+    "in",
+    "the",
+    "future"
+   ],
+   "answer": "What will airports be like in the future",
+   "accept": [
+    "What will airports be like in the future?"
+   ],
+   "explain": "question word + **will** + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "think",
+    "it",
+    "will",
+    "rain",
+    "today"
+   ],
+   "answer": "I don't think it will rain today",
+   "accept": [
+    "I don't think it will rain today."
+   ],
+   "explain": "*I **don't think** it will…*"
+  }
+ ]
+}

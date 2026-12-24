@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "My Dream Invention",
+ "task": "Alexander Graham Bell had a team of clever people working for him. Imagine you have one, too! Present **one invention** you would **have made**. Explain **what problem it solves**, **how it works** and **how you'd get it tested**. It can be serious or funny. Use **have / get something done**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Theo",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Sock Finder",
+  "parts": [
+   {
+    "label": "The problem",
+    "text": "Every week, I lose at least one sock. I put two in the washing machine, and one comes out. I've asked my friends, and it happens to all of them, so I think it's time somebody did something about it.",
+    "note": "Start with a **real problem** that your listeners will recognize."
+   },
+   {
+    "label": "How it works",
+    "text": "My invention is called the Sock Finder. I'd have a tiny tag put inside every sock, and I'd have an app designed that shows you a map of your home. When a sock goes missing, you tap its picture and it plays a song from under the sofa. I'd have the tags made of soft material, so you wouldn't feel them, and they'd have to survive a hot wash, of course.",
+    "note": "Explain it **step by step**. *I'd have … made / designed* shows that your team does the work."
+   },
+   {
+    "label": "Testing it",
+    "text": "Before selling it, I'd get it tested by the messiest people I know: my brother and his basketball team. If they can find all their socks after a month, it works. And if it doesn't? Well, as Alexander Graham Bell believed, an experiment only fails if you give up. Thank you!",
+    "note": "Say how you'd **get it tested**, then finish with a strong or funny line."
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever…?",
+  "The problem is that…",
+  "My invention is called…",
+  "I'd have it made of…",
+  "I'd have an app designed that…",
+  "I'd get it tested by…",
+  "It would save people…",
+  "What makes it different is…"
+ ],
+ "think": [
+  "What everyday problem annoys you or people you know?",
+  "What would your invention look like? How would it work?",
+  "What would you have your team do?",
+  "Who would you get it tested by? What could go wrong?"
+ ],
+ "cards": [
+  {
+   "label": "The problem",
+   "hint": "Who has it? How often?"
+  },
+  {
+   "label": "How it works",
+   "hint": "I'd have … made / designed"
+  },
+  {
+   "label": "Testing it",
+   "hint": "I'd get it tested by…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained the problem before the invention.",
+  "I used **have / get something done** at least twice.",
+  "I explained how it would be tested.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which invention could you not live without? Which would you \"un-invent\"?",
+  "Do you prefer to repair things or to buy new ones? Why?",
+  "Why do you think Mabel Bell isn't as famous as her husband?",
+  "Is failure useful? Give an example from your own life."
+ ]
+}

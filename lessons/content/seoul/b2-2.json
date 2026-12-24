@@ -1,0 +1,149 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Before the Spotlight: Life as a K-Pop Trainee",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Hana, who used to be a trainee at a small agency",
+  "script": "People always ask me the same question: \"Did you ever meet anyone famous?\" Once, in an elevator, and I had a sandwich in each hand. I was a trainee at a small agency for two years, while I was still in high school. Every day after class, I'd take the subway across town, and we'd practice until about ten. We weren't allowed to use our phones in the studio; we were supposed to leave them in a basket by the door. I hated that at first, but, to be honest, I've never concentrated so well in my life. The scariest part was the monthly test. They made us sing and dance in front of the trainers, one by one, and then we had to watch the video together. On a big screen. My mother had let me try it on one condition: if my grades dropped, I'd stop. They didn't, but after two years I realized that I loved helping the younger girls more than performing myself. So I left, and nobody tried to stop me. Now I teach dance to kids. I let them choose the songs, and there's still a basket by the door. But it's for sandwiches.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does Hana feel now about the phone rule?",
+    "options": [
+     "It helped her to concentrate.",
+     "It was unfair to the students.",
+     "It was impossible to follow."
+    ],
+    "explain": "\"I hated that at first, but, to be honest, I've never concentrated so well in my life.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Hana find most frightening?",
+    "options": [
+     "performing alone for the trainers",
+     "traveling across town at night",
+     "meeting famous singers in the elevator"
+    ],
+    "explain": "\"They made us sing and dance in front of the trainers, one by one.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hana's grades got worse while she was a trainee.",
+    "answer": "false",
+    "explain": "\"If my grades dropped, I'd stop. They didn't.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Some of Hana's students want to become K-pop stars.",
+    "answer": "ng",
+    "explain": "She says that she teaches dance to kids and lets them choose the songs, but she doesn't say what they want to become."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Nine to Ten",
+  "paragraphs": [
+   "When a new K-pop group walks on stage for the first time, the audience sees three minutes of perfect singing and dancing. It doesn't see the years behind those three minutes. Most K-pop stars start out as trainees: young people, usually teenagers, who have passed an audition and joined an entertainment agency, but who aren't stars yet and may never become stars.",
+   "What do trainees actually do all day? At one large agency, the schedule is known as \"nine to ten\". Trainees arrive at nine in the morning, hand in their phones and study languages until lunch. Then they have singing and dancing lessons and practice until about ten at night. Some of the lessons are unexpected. Jiwoo and Kyujin, from the group NMIXX, have described Saturday classes in history, computing and even table manners, where they learned how to set a table in four different styles and were told that they weren't supposed to put their elbows on it. \"This is basically a school,\" said the chef who was interviewing them. And, like a school, it had tests: every month, they had to show what they had learned in up to eleven categories, from choreography to writing rap lyrics.",
+   "Even so, nothing is guaranteed. In 2022, Korean agencies had 1,170 trainees, down from 1,895 two years earlier, and about a third of trainees choose to leave. The singer EJAE joined an agency at eleven and trained for more than ten years, but she never got the chance to debut. So she became a songwriter instead. In 2025, a song that she had co-written and sung for an animated film topped charts around the world, and in 2026 it won an Oscar. It was called \"Golden\".",
+   "Because trainees are often so young, Koreans have been asking some difficult questions. By law, performers under fifteen are not allowed to work more than 35 hours a week or, normally, between ten at night and six in the morning. Since August 2025, agencies haven't been allowed to make young performers miss school or drop out. However, critics say that there is a hole in the law: it protects young people who are already on stage, but its limits on working hours don't cover the years of training before that.",
+   "So is it worth it? Looking back, Kyujin says that the tests were tough, but that they helped her to improve and grow. Others would give you a very different answer. Perhaps the most important question is who is really making the decision. After all, there is a big difference between a teenager who is made to practice until ten o'clock and a teenager who can't be made to stop."
+  ],
+  "glossary": [
+   {
+    "word": "audition",
+    "meaning": "a short performance to show that you are good enough",
+    "es": "audición, prueba",
+    "ca": "audició, prova"
+   },
+   {
+    "word": "hand in",
+    "meaning": "give something to a person in charge",
+    "es": "entregar",
+    "ca": "lliurar"
+   },
+   {
+    "word": "manners",
+    "meaning": "polite ways of behaving",
+    "es": "modales",
+    "ca": "modals, maneres"
+   },
+   {
+    "word": "choreography",
+    "meaning": "the planned movements in a dance",
+    "es": "coreografía",
+    "ca": "coreografia"
+   },
+   {
+    "word": "lyrics",
+    "meaning": "the words of a song",
+    "es": "letra (de una canción)",
+    "ca": "lletra (d'una cançó)"
+   },
+   {
+    "word": "debut",
+    "meaning": "perform in public as a professional for the first time",
+    "es": "debutar",
+    "ca": "debutar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the first paragraph say about trainees?",
+    "options": [
+     "Many of them won't become famous.",
+     "Most of them are already famous.",
+     "Few of them can dance well at first."
+    ],
+    "explain": "The text says that they \"aren't stars yet and may never become stars.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the chef compare the agency to a school?",
+    "options": [
+     "The lessons covered far more than music.",
+     "The trainees had to wear a uniform.",
+     "The trainees did their homework there."
+    ],
+    "explain": "\"Saturday classes in history, computing and even table manners.\""
+   },
+   {
+    "type": "tfng",
+    "q": "There were more trainees in 2020 than in 2022.",
+    "answer": "true",
+    "explain": "\"In 2022, Korean agencies had 1,170 trainees, down from 1,895 two years earlier.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does EJAE's story show?",
+    "options": [
+     "There are other ways to succeed in music.",
+     "Ten years of training always leads to success.",
+     "Songwriters are better paid than singers."
+    ],
+    "explain": "\"She never got the chance to debut. So she became a songwriter instead.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Agencies have to pay trainees for the hours they practice.",
+    "answer": "ng",
+    "explain": "The text talks about working hours and school, but it doesn't say anything about trainees' pay."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the \"hole in the law\"?",
+    "options": [
+     "The hours before a debut aren't limited.",
+     "Performers can work all through the night.",
+     "Agencies can make children leave school."
+    ],
+    "explain": "\"Its limits on working hours don't cover the years of training before that.\""
+   }
+  ]
+ }
+}

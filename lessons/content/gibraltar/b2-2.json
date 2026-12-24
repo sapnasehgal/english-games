@@ -1,0 +1,145 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Dolphin Who Changed Families",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Carmen, who works on a dolphin-watching boat",
+  "script": "I've worked on a dolphin-watching boat for fourteen summers, and people always ask me the same question: \"How do you know which one's Billie?\" It's easy. Billie's a bottlenose dolphin, which means that she's bigger and greyer than the dolphins she lives with. Imagine a basketball player who's joined a family of gymnasts. The day I'll never forget was in August 2016. We'd been out for two hours, and we'd seen nothing except a plastic chair. Half the passengers were asleep, and the other half were seasick. Then somebody pointed at something that was moving very slowly near the surface. It was Billie, and she was all alone, which was strange. She was pushing something small up into the air. Down it went, and up she pushed it again. \"What's she playing with?\" a little boy asked. Nobody answered, because we'd all understood at the same moment. It was a newborn baby, and she was teaching it to breathe. A man who'd been ill all morning burst into tears. I've seen thousands of dolphins since then. But whenever I'm having a bad day, that's the one I think about.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How can Carmen recognise Billie?",
+    "options": [
+     "She is larger than the dolphins around her.",
+     "She has an unusual mark on her back.",
+     "She always swims close to the boat."
+    ],
+    "explain": "\"She's bigger and greyer than the dolphins she lives with.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was strange about Billie that day?",
+    "options": [
+     "There were no other dolphins with her.",
+     "She was swimming faster than usual.",
+     "She seemed to be afraid of the boat."
+    ],
+    "explain": "\"She was all alone, which was strange.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The passengers had already seen several dolphins that morning.",
+    "answer": "false",
+    "explain": "\"We'd seen nothing except a plastic chair.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The man who cried had never been on a boat before.",
+    "answer": "ng",
+    "explain": "We know that he had been ill all morning, but not whether it was his first trip."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Dolphin Who Changed Families",
+  "paragraphs": [
+   "The Bay of Gibraltar is one of the busiest pieces of water in Europe. Ferries, oil tankers and container ships cross it day and night. Surprisingly, it is also a nursery. Common dolphins, which are small, fast and very sociable, come here to feed and to raise their young. And among them, for about twenty years, there has been somebody who doesn't seem to belong.",
+   "Her name is Billie, and she is a bottlenose dolphin, a species that is bigger, greyer and better known: it's the one that usually appears in films. Scientists first noticed her in 2006. Bottlenose dolphins, which normally live with their own kind, can be aggressive towards smaller species. Billie wasn't. She swam with the common dolphins, fed with them and came back to them again and again. Nobody knows where she came from, or why she left the group into which she was born.",
+   "What the researchers saw next was even more unusual. On three occasions, when a common dolphin gave birth, Billie was there to help. She pushed the newborn up to the surface, where it could take its first breath. She stayed for only a few minutes, like a midwife who has other people to visit, and there were always other common dolphins around her.",
+   "Then, on 11 August 2016, she was seen pushing another newborn to the surface. This time, she was alone. The baby had the strong, heavy body of a bottlenose dolphin, but the pattern on its sides was the one that common dolphins have. The scientists, who had photographs of Billie from the weeks before, came to a remarkable conclusion: she had been pregnant. The calf, whose father was probably a common dolphin, was her own. Over the following months, mother and baby were seen together more than a hundred times, nearly always with groups of common dolphin mothers and their young.",
+   "The study was published in 2019. It is full of careful words such as \"probably\" and \"suggests\", which is how scientists talk when they are excited. But anybody who has ever been the odd one out will understand the story without a dictionary. Family, it seems, isn't always the group that you were born into. Sometimes, it's the group that makes room for you."
+  ],
+  "glossary": [
+   {
+    "word": "nursery",
+    "meaning": "a place where babies and young children (or animals) are looked after",
+    "es": "guardería",
+    "ca": "llar d'infants"
+   },
+   {
+    "word": "sociable",
+    "meaning": "liking to be with others",
+    "es": "sociable",
+    "ca": "sociable"
+   },
+   {
+    "word": "species",
+    "meaning": "a type of animal or plant",
+    "es": "especie",
+    "ca": "espècie"
+   },
+   {
+    "word": "midwife",
+    "meaning": "a person whose job is to help when a baby is born",
+    "es": "comadrona, matrona",
+    "ca": "llevadora"
+   },
+   {
+    "word": "pregnant",
+    "meaning": "having a baby growing inside the body",
+    "es": "embarazada, preñada",
+    "ca": "embarassada, prenyada"
+   },
+   {
+    "word": "the odd one out",
+    "meaning": "somebody who is different from the rest of a group",
+    "es": "el diferente del grupo",
+    "ca": "el diferent del grup"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer say \"surprisingly\" in the first paragraph?",
+    "options": [
+     "The bay is full of large ships.",
+     "The water there is extremely cold.",
+     "The bay is a long way from the open sea."
+    ],
+    "explain": "\"Ferries, oil tankers and container ships cross it day and night.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Billie was often aggressive towards the common dolphins.",
+    "answer": "false",
+    "explain": "\"Bottlenose dolphins… can be aggressive towards smaller species. Billie wasn't.\""
+   },
+   {
+    "type": "mcq",
+    "q": "In what way was Billie like a midwife?",
+    "options": [
+     "She helped with births and then left.",
+     "She taught mothers how to feed their young.",
+     "She looked after babies that had no mother."
+    ],
+    "explain": "\"She stayed for only a few minutes, like a midwife who has other people to visit.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What suggested that the calf had parents of two different species?",
+    "options": [
+     "Its shape and its pattern didn't match.",
+     "It made two different kinds of sound.",
+     "Both groups refused to accept it."
+    ],
+    "explain": "\"The strong, heavy body of a bottlenose dolphin, but the pattern on its sides was the one that common dolphins have.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Billie and her calf spent most of their time with common dolphins.",
+    "answer": "true",
+    "explain": "\"Nearly always with groups of common dolphin mothers and their young.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Billie left her first group because of an accident.",
+    "answer": "ng",
+    "explain": "\"Nobody knows where she came from, or why she left the group into which she was born.\""
+   }
+  ]
+ }
+}

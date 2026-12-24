@@ -1,0 +1,97 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Article",
+ "title": "An Object with a Story",
+ "task": "You see this notice in your school magazine: ***Articles wanted! An Object with a Story.** Choose an old or special object from your home, your family or a museum you know. Where does it come from? Who was it made, bought or used by? Why is it important?* Write your **article**. Use the **passive** at least four times, with **by** or **with**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Suitcase Under My Bed",
+  "parts": [
+   {
+    "label": "Hook",
+    "text": "Look under my bed and you'll find an old brown suitcase. It isn't pretty and it smells of dust, but it's my favourite thing in our house.",
+    "note": "Make the reader **curious** about the object. Talk to the reader (*you*)."
+   },
+   {
+    "label": "Its story",
+    "text": "It was made in Portugal almost eighty years ago, and it was bought by my great-grandmother, Rosa, for one long journey across the Atlantic. What was it filled with? Two dresses, a cooking pot and some seeds for her new garden. The lock was broken, so the suitcase was tied with string.",
+    "note": "Use the **passive** to tell its story: *was made in… · was bought by… · was filled with…* A **question** keeps the reader interested."
+   },
+   {
+    "label": "Since then",
+    "text": "Since then, it has been used by everyone in my family. My mom took it to university, my uncle took it to Brazil, and now it's filled with my old toys and letters.",
+    "note": "What happened to it **later**? Who uses it **now**?"
+   },
+   {
+    "label": "Ending",
+    "text": "Some objects are expensive. This one isn't, but it's full of stories. Is there an old thing in your home that nobody asks about? Ask tonight!",
+    "note": "Say why it's **important**. Finish with an idea for the reader."
+   }
+  ]
+ },
+ "useful": [
+  "Look in my kitchen and you'll find…",
+  "It was made in… / by…",
+  "It was given to me by…",
+  "It's covered with…",
+  "It was used by…",
+  "Since then, it has been…",
+  "It isn't expensive, but…",
+  "It reminds me of…",
+  "Ask your family about…"
+ ],
+ "think": [
+  "Which object will you choose? What does it look like?",
+  "Where was it made or found? Who was it bought, made or used by?",
+  "What has happened to it since then?",
+  "Why is it important to you or to other people?"
+ ],
+ "plan": [
+  {
+   "label": "Hook",
+   "hint": "Make the reader curious",
+   "starters": [
+    "Look in … and you'll find…",
+    "It isn't…, but…"
+   ]
+  },
+  {
+   "label": "Its story",
+   "hint": "Where it comes from + who it was used by",
+   "starters": [
+    "It was made in…",
+    "It was bought by…",
+    "What was it used for?"
+   ]
+  },
+  {
+   "label": "Since then",
+   "hint": "What happened later, and now",
+   "starters": [
+    "Since then, it has been…",
+    "Now it's filled with / covered with…"
+   ]
+  },
+  {
+   "label": "Ending",
+   "hint": "Why it matters + an idea for the reader",
+   "starters": [
+    "It's important because…",
+    "Is there an old thing in your home that…?"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article makes the reader curious from the first line.",
+  "I said where the object comes from and why it matters.",
+  "I used the passive at least four times.",
+  "I used **by** for people and **with** for tools or materials.",
+  "I asked the reader at least one question."
+ ],
+ "improve": "Change one active sentence into a **passive** sentence with **by** (for example: *My aunt painted it* → *It was painted **by** my aunt*)."
+}

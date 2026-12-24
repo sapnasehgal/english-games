@@ -1,0 +1,136 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Who Made You Do That?",
+ "topic": "make, let, be allowed to, be supposed to",
+ "explain": [
+  "**make + person + verb** (without *to*) = force or cause: *They **made us sing** in front of everyone.* In the passive, *to* comes back: *We **were made to sing**.*",
+  "**let + person + verb** (without *to*) = give permission: *My mother **let me try**.* We don't normally use *let* in the passive. Use **be allowed to**: *I **was allowed to try**.*",
+  "**be allowed to** works in every tense: *We **weren't allowed to** use our phones. You **won't be allowed to** go in without a ticket.*",
+  "**be supposed to** = what the rule or the plan says. Real life is often different: *We **were supposed to** finish at ten, but we finished at midnight.*",
+  "Compare: *We **were supposed to** hand in our phones.* (That was the rule. Did everyone do it? Maybe not!) *We **were made to** hand in our phones.* (Somebody checked.)"
+ ],
+ "examples": [
+  {
+   "en": "The trainers **made us watch** the video.",
+   "note": "make + person + verb, without *to*"
+  },
+  {
+   "en": "We **were made to watch** the video.",
+   "note": "passive: *to* comes back"
+  },
+  {
+   "en": "My parents **let me stay up** late on Fridays.",
+   "note": "let + person + verb, without *to*"
+  },
+  {
+   "en": "**You're not supposed to** eat in here.",
+   "note": "It's against the rules (but some people do it!)"
+  }
+ ],
+ "es": "En español decimos *me hicieron cantar* y *me dejaron entrar*. En inglés, el verbo va **sin to**: *They **made me sing**. They **let me go in***. Para *se supone que…*, usa **be supposed to**: ***You're supposed to** be here at nine = Se supone que tienes que estar aquí a las nueve*.",
+ "ca": "En català diem *em van fer cantar* i *em van deixar entrar*. En anglès, el verb va **sense to**: *They **made me sing**. They **let me go in***. Per a *se suposa que…*, fes servir **be supposed to**: ***You're supposed to** be here at nine = Se suposa que has de ser aquí a les nou*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Nobody wanted to run in the rain, but the coach ___ us do three laps.",
+   "options": [
+    "made",
+    "let",
+    "allowed"
+   ],
+   "explain": "They didn't want to: **make + person + verb**."
+  },
+  {
+   "type": "mcq",
+   "q": "When I was little, I ___ to eat candy before dinner.",
+   "options": [
+    "wasn't allowed",
+    "didn't let",
+    "wasn't made"
+   ],
+   "explain": "No permission, passive meaning: **be allowed to**."
+  },
+  {
+   "type": "mcq",
+   "q": "Look, everyone has left their shoes by the door. I think we ___ wear them inside.",
+   "options": [
+    "aren't supposed to",
+    "don't let",
+    "weren't made to"
+   ],
+   "explain": "It's against the rules here: **not be supposed to**."
+  },
+  {
+   "type": "gap",
+   "q": "My parents won't ___ me go to the concert on my own.",
+   "answer": "let",
+   "explain": "Permission + person + verb without *to*: **let** me go."
+  },
+  {
+   "type": "gap",
+   "q": "The meeting was ___ to start at nine, but everyone was late.",
+   "answer": "supposed",
+   "accept": [
+    "meant",
+    "scheduled",
+    "due"
+   ],
+   "explain": "That was the plan: *was **supposed** to*."
+  },
+  {
+   "type": "gap",
+   "q": "After practice, we were made ___ (clean) the whole studio.",
+   "answer": "to clean",
+   "explain": "Passive of *make*: **to** comes back."
+  },
+  {
+   "type": "fix",
+   "q": "They made us to sing one by one.",
+   "answer": "They made us sing one by one.",
+   "explain": "**make** + person + verb, **without** *to*."
+  },
+  {
+   "type": "fix",
+   "q": "Are we allowed use our phones in class?",
+   "answer": "Are we allowed to use our phones in class?",
+   "explain": "be allowed **to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "time",
+    "are",
+    "we",
+    "supposed",
+    "to",
+    "arrive"
+   ],
+   "answer": "What time are we supposed to arrive",
+   "accept": [
+    "What time are we supposed to arrive?"
+   ],
+   "explain": "question word + **are we supposed to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "never",
+    "lets",
+    "me",
+    "use",
+    "his",
+    "computer"
+   ],
+   "answer": "My brother never lets me use his computer",
+   "accept": [
+    "My brother never lets me use his computer."
+   ],
+   "explain": "**let** + person + verb, without *to*."
+  }
+ ]
+}

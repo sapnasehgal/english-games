@@ -1,0 +1,141 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 2,
+ "title": "Looking Forward to It",
+ "topic": "Three-part phrasal verbs",
+ "explain": [
+  "Some phrasal verbs have **three parts**: verb + adverb + preposition. Never separate them: *I can't **put up with** this noise. I can't **put up with** it.*",
+  "The last part is a preposition, so a verb after it takes **-ing**: *I'm looking forward to **seeing** you.*",
+  "**People:** *look up to* (admire), *look down on* (think you are better than), *get on with* (be friends), *keep up with* (go as fast as), *catch up with* (reach), *stand up for* (defend).",
+  "**Problems and plans:** *come up with* (think of), *run out of* (have no more), *put up with* (accept), *get away with* (not be punished), *make up for* (give something good after something bad), *live up to* (be as good as).",
+  "In questions and relative clauses, the last part stays at the end: *Who do you look up **to**? It's something I can't put up **with**.*"
+ ],
+ "examples": [
+  {
+   "en": "We've **run out of** milk again.",
+   "note": "= there is no more"
+  },
+  {
+   "en": "She's **looking forward to starting** her new school.",
+   "note": "to + -ing"
+  },
+  {
+   "en": "Slow down! I can't **keep up with** you.",
+   "note": "= go as fast as you"
+  },
+  {
+   "en": "The film didn't **live up to** my expectations.",
+   "note": "= wasn't as good as I had hoped"
+  }
+ ],
+ "es": "*Tener ganas de* = **look forward to + -ing** (no infinitivo): *I'm looking forward to **going***. *Quedarse sin* = **run out of**; *aguantar* = **put up with**; *salirse con la suya* = **get away with**; *admirar* = **look up to**; *ocurrírsele algo* = **come up with**.",
+ "ca": "*Tenir ganes de* = **look forward to + -ing** (no infinitiu): *I'm looking forward to **going***. *Quedar-se sense* = **run out of**; *aguantar* = **put up with**; *sortir-se amb la seva* = **get away with**; *admirar* = **look up to**; *acudir-se-li alguna cosa* = **come up with**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'm really looking forward to ___ you in July.",
+   "options": [
+    "seeing",
+    "see",
+    "have seen"
+   ],
+   "explain": "**look forward to** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "He cheated in the test, and he got ___ it!",
+   "options": [
+    "away with",
+    "up with",
+    "on with"
+   ],
+   "explain": "**get away with** = not be punished."
+  },
+  {
+   "type": "mcq",
+   "q": "Who came ___ this brilliant idea?",
+   "options": [
+    "up with",
+    "up to",
+    "out of"
+   ],
+   "explain": "**come up with** = think of."
+  },
+  {
+   "type": "gap",
+   "q": "We've run ___ of bread. Can you buy some?",
+   "answer": "out",
+   "explain": "**run out of** = have no more."
+  },
+  {
+   "type": "gap",
+   "q": "I'm sorry I missed your party. How can I make ___ for it?",
+   "answer": "up",
+   "explain": "**make up for** = do something good after something bad."
+  },
+  {
+   "type": "gap",
+   "q": "You walk too fast! I can't keep up ___ you.",
+   "answer": "with",
+   "explain": "**keep up with** = go as fast as."
+  },
+  {
+   "type": "fix",
+   "q": "I look forward to hear from you.",
+   "answer": "I look forward to hearing from you.",
+   "accept": [
+    "I'm looking forward to hearing from you.",
+    "I am looking forward to hearing from you."
+   ],
+   "explain": "**look forward to** + -ing."
+  },
+  {
+   "type": "fix",
+   "q": "I can't put this noise up with.",
+   "answer": "I can't put up with this noise.",
+   "accept": [
+    "I cannot put up with this noise."
+   ],
+   "explain": "Never separate a three-part phrasal verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "get",
+    "on",
+    "with",
+    "your",
+    "new",
+    "neighbours"
+   ],
+   "answer": "Do you get on with your new neighbours",
+   "accept": [
+    "Do you get on with your new neighbours?"
+   ],
+   "explain": "**get on with** = be friends with"
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "has",
+    "always",
+    "looked",
+    "up",
+    "to",
+    "her",
+    "older",
+    "sister"
+   ],
+   "answer": "She has always looked up to her older sister",
+   "accept": [
+    "She has always looked up to her older sister.",
+    "She has looked up to her older sister always."
+   ],
+   "explain": "**look up to** = admire"
+  }
+ ]
+}

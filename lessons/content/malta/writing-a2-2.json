@@ -1,0 +1,82 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Story",
+ "title": "The Best Party Ever!",
+ "task": "Look at the three pictures and write the **story**. **1.** 🎈🎂 **2.** 🌧️😟 **3.** 🕯️💃 Say **who** was at the party, **what happened** and **how it ended**. Use **before, after, when** and **then**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Party in the Kitchen",
+  "parts": [
+   {
+    "label": "The beginning",
+    "text": "It was Leo's birthday. Before his friends arrived, he put balloons in the garden. His dad made a big chocolate cake.",
+    "note": "**Picture 1.** Who? Where? What did they do **before** the party?"
+   },
+   {
+    "label": "The problem",
+    "text": "When everybody was in the garden, it started to rain. The balloons flew away, and the cake got very wet. \"My party is finished!\" said Leo.",
+    "note": "**Picture 2.** What went wrong? Write what somebody **said**."
+   },
+   {
+    "label": "The happy ending",
+    "text": "Then his grandma opened the kitchen door. \"Come in!\" she said. She turned off the light and put candles on some biscuits. After that, everybody sang and danced in the kitchen. It was the best party ever!",
+    "note": "**Picture 3.** How did it get better? Use **then** and **after that**."
+   }
+  ]
+ },
+ "useful": [
+  "It was …'s birthday.",
+  "Before the party, …",
+  "When everybody was…, it started to…",
+  "\"Oh, no!\" said…",
+  "Then…",
+  "After that, everybody…",
+  "In the end, …",
+  "It was the best party ever!"
+ ],
+ "think": [
+  "Whose party is it? Where is it?",
+  "What did they do before the party?",
+  "What went wrong? How did they feel?",
+  "Who helped? What did they do then?"
+ ],
+ "plan": [
+  {
+   "label": "The beginning",
+   "hint": "Picture 1: the party",
+   "starters": [
+    "It was…",
+    "Before the party, …"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "Picture 2: the rain",
+   "starters": [
+    "When everybody was…",
+    "\"…!\" said…"
+   ]
+  },
+  {
+   "label": "The happy ending",
+   "hint": "Picture 3: candles and dancing",
+   "starters": [
+    "Then…",
+    "After that, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about all three pictures.",
+  "I used the **past simple**.",
+  "I used **before, after** or **when**, and **then**.",
+  "Somebody says something in my story.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Add one sentence that says how somebody **felt**: *Leo was **sad**. His friends were **surprised**.*"
+}

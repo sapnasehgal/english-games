@@ -1,0 +1,153 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 2,
+ "title": "The Zoo That Opens at Night",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Siti, a guide on the tram at the Night Safari",
+  "script": "Good evening, everyone, and welcome to the Night Safari! I'm Siti, and I'll be your guide on the tram tonight. Before we leave, I have three important rules. First, please turn off the flash on your phones. Bright lights frighten the animals. Second, don't stand up until the tram stops. And third, keep your voices low. As soon as we enter the forest, it will get very dark, but don't worry. When your eyes get used to it, you'll be surprised how much you can see. After we pass the lake, look to the left, and you'll probably meet my favourite, the Malayan tapir. He's black at the front and at the back, but white in the middle, like someone wearing a big white blanket. Sometimes he walks right up to the tram, because he thinks we've brought his dinner. We haven't! So please don't feed him, even if he looks sad. He's a very good actor. Ready? Then let's go!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Siti ask people to do with their phones?",
+    "options": [
+     "turn off the flash",
+     "turn off the sound",
+     "put them in a bag"
+    ],
+    "explain": "\"Please turn off the flash on your phones.\""
+   },
+   {
+    "type": "tf",
+    "q": "Visitors can stand up while the tram is moving.",
+    "answer": "false",
+    "explain": "\"Don't stand up until the tram stops.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What will be easier after a few minutes in the forest?",
+    "options": [
+     "seeing in the dark",
+     "hearing the animals",
+     "taking good photos"
+    ],
+    "explain": "\"When your eyes get used to it, you'll be surprised how much you can see.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the tapir come close to the tram?",
+    "options": [
+     "He hopes to get some food.",
+     "He is angry with the visitors.",
+     "He likes the lights."
+    ],
+    "explain": "\"He thinks we've brought his dinner.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Good Morning, It's Midnight!",
+  "paragraphs": [
+   "Most zoos close when the sun goes down. In Singapore, there is one that does the opposite. The Night Safari opens in the evening, closes at midnight and is full of animals that have just woken up. When it opened in 1994, it was the first zoo of its kind in the world.",
+   "The idea came from a simple problem. Many tropical animals sleep all day and only get up when it gets dark, so people who visit a normal zoo often see a lot of sleeping animals. In 1986, Singapore Zoo tried some night tours, and visitors loved them. Soon the team began to plan a whole park for the night.",
+   "But how can people see animals in the dark? If the lights are too bright, the animals hide. If they are too weak, nobody sees anything. So a lighting expert called Simon Corder created a soft light that looks like moonlight. It's a little brighter than the real moon, but the animals don't mind.",
+   "There was another surprise for the first visitors: they couldn't see any cages. Many of the animals live behind water or deep ditches that are hidden in the dark. When you ride past on the tram, you feel that there is nothing between you and the lions! The park hoped to welcome 400,000 people in its first year. In the end, 760,000 came.",
+   "Today, about 900 animals live there, and four out of ten species are in danger in the wild. One of them is the Sunda pangolin, a shy animal that looks like a walking pine cone. So the next time you can't sleep, think of the pangolins. As soon as you turn off your light, somebody in Singapore will be having breakfast."
+  ],
+  "glossary": [
+   {
+    "word": "tropical",
+    "meaning": "from the hot, wet parts of the world",
+    "es": "tropical",
+    "ca": "tropical"
+   },
+   {
+    "word": "expert",
+    "meaning": "a person who knows a lot about something",
+    "es": "experto/a",
+    "ca": "expert/a"
+   },
+   {
+    "word": "cages",
+    "meaning": "spaces with metal bars where animals are kept",
+    "es": "jaulas",
+    "ca": "gàbies"
+   },
+   {
+    "word": "ditches",
+    "meaning": "long, deep holes in the ground",
+    "es": "zanjas, fosos",
+    "ca": "rases, fossats"
+   },
+   {
+    "word": "species",
+    "meaning": "kinds of animals or plants",
+    "es": "especies",
+    "ca": "espècies"
+   },
+   {
+    "word": "pine cone",
+    "meaning": "the hard, brown fruit of a pine tree",
+    "es": "piña (de pino)",
+    "ca": "pinya (de pi)"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is unusual about the Night Safari?",
+    "options": [
+     "You can't visit it in the morning.",
+     "It has only small animals.",
+     "Visitors can sleep there."
+    ],
+    "explain": "\"The Night Safari opens in the evening, closes at midnight.\""
+   },
+   {
+    "type": "tf",
+    "q": "The first night tours at Singapore Zoo were popular.",
+    "answer": "true",
+    "explain": "\"In 1986, Singapore Zoo tried some night tours, and visitors loved them.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was the light a problem?",
+    "options": [
+     "Strong light makes the animals hide.",
+     "The lights used too much electricity.",
+     "Visitors were afraid of the dark."
+    ],
+    "explain": "\"If the lights are too bright, the animals hide.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do visitors feel very close to the lions?",
+    "options": [
+     "They can't see what is between them.",
+     "The tram goes inside the cages.",
+     "The lions sit next to the path."
+    ],
+    "explain": "\"You feel that there is nothing between you and the lions!\""
+   },
+   {
+    "type": "tf",
+    "q": "More people came in the first year than the park expected.",
+    "answer": "true",
+    "explain": "\"The park hoped to welcome 400,000 people in its first year. In the end, 760,000 came.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention breakfast at the end?",
+    "options": [
+     "Some animals get up when we go to bed.",
+     "The park has a restaurant for visitors.",
+     "Pangolins only eat in the morning."
+    ],
+    "explain": "\"As soon as you turn off your light, somebody in Singapore will be having breakfast.\""
+   }
+  ]
+ }
+}

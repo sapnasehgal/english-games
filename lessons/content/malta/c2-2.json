@@ -1,0 +1,161 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 2,
+ "title": "Malta, as Itself",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Saviour, who has been an extra in films for forty years",
+  "script": "I have been killed in ancient Rome, shipwrecked off Africa and arrested in Athens, and I was home for supper every time. That's the beauty of being an extra in Malta: you travel the world without ever needing a suitcase. Whenever a big production arrives, they put up a notice, and half my village queues for a beard. My wife has been a slave, a countess and, on one unforgettable Tuesday, a corpse. She was magnificent. The director asked her to do it again with her eyes closed. People imagine that it must be glamorous. Mostly, it's standing. You stand in the sun in somebody else's sandals, wherever they put you, for however long they like, and then a very young person with a clipboard tells you to look frightened of something that isn't there. \"Frightened of what?\" I always ask, and they always say, \"We'll add it later.\" But whatever you may think of the finished films, and I've slept through several, there's one moment I'd never miss. The lights go down in our little cinema, the great hero rides into Jerusalem, or Troy, or wherever it happens to be this year, and from somewhere in the dark a voice shouts, \"That's my aunt's balcony!\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Saviour mean by his first sentence?",
+    "options": [
+     "He plays small parts in films set all over the world.",
+     "He has had a dangerous life as a sailor.",
+     "He dreams about adventures that he never had."
+    ],
+    "explain": "\"That's the beauty of being an extra in Malta: you travel the world without ever needing a suitcase.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does he say about the work itself?",
+    "options": [
+     "Most of it consists of waiting around.",
+     "It is better paid than people imagine.",
+     "It takes years to learn how to do it."
+    ],
+    "explain": "\"People imagine that it must be glamorous. Mostly, it's standing.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Saviour has enjoyed every film that he has appeared in.",
+    "answer": "false",
+    "explain": "\"I've slept through several.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Saviour's wife would like to stop working in films.",
+    "answer": "ng",
+    "explain": "He describes three of her parts, but he doesn't say how she feels about the work."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Malta, as Itself",
+  "paragraphs": [
+   "Malta must be the hardest-working actor in the Mediterranean. It has been on the screen since 1925, it never arrives late, and it almost never gets the leading part. In *Gladiator*, it was ancient Rome. In *Troy*, reasonably enough, it was Troy. It has been Alexandria, Seville and Jerusalem; it has been Libya, France and the open sea off the coast of Africa; and in a single thriller, *Munich*, it managed to be Athens, Cyprus and Rome. Wherever the story needed to be, the island obligingly turned out to be there already.",
+   "The reasons are not hard to find. The stone is the colour of honey, the light is the envy of every camera operator, and the government gives film companies a generous share of their money back. There is a seventeenth-century fort, Ricasoli, which has been so many different cities that it could be forgiven for losing count. There are even giant water tanks, in which a cast can be shipwrecked before lunch and dry again by two. And there is something that no studio can build: a population that is not in the least surprised to find a Roman soldier at the bus stop. Whatever you are looking for, Malta has one, or can have one ready by Thursday.",
+   "But what does it do to a place to be always somebody else? Imagine growing up there. You have seen your own street burn down under three different empires, your grandfather has been a senator, a slave and a pirate, and whoever the visitors are photographing on the palace steps, it isn't you. They have come to see King's Landing.[1] Far be it from me to speak for the Maltese, who have, after all, been paid for their trouble. Still, there is something faintly melancholy about a country whose most famous scenes all take place in other countries.",
+   "Then came the call. The makers of *Jurassic World Dominion* (2022) needed an island in the Mediterranean, and for once they did not want it to pretend. According to the country's film commissioner, the director asked for Malta itself to be in the script. Here, at last, was the leading role: Valletta as Valletta, with its own name, its own balconies and its own exhausting flights of steps. And what did Malta do in its big scene, after the best part of a century of patient waiting? It was overrun by dinosaurs. For twenty minutes they charge through the capital, scattering the inhabitants and ruining everybody's lunch. So be it. No one ever said that fame was comfortable.",
+   "There are people who will tell you that none of this matters, that a film set is a film set, and that a stone wall does not mind what it is called. Be that as it may, I would like to suggest an experiment. Go to Mdina, the old walled capital, late on a winter evening, when the coaches have left. No swords, no sandals, no clipboards. A cat crosses the square. Somebody, somewhere, is frying onions. You may have the odd impression that the city has taken off its costume, washed its face and put its feet up. Whoever it was this afternoon, and whatever it may be asked to become tomorrow, tonight it is only itself. It is, I think, its finest performance. Long may it go unfilmed."
+  ],
+  "footnotes": [
+   "The capital city in the television series *Game of Thrones*, whose first season was filmed partly in Malta."
+  ],
+  "glossary": [
+   {
+    "word": "cast",
+    "meaning": "all the actors in a film or play",
+    "es": "reparto",
+    "ca": "repartiment"
+   },
+   {
+    "word": "obligingly",
+    "meaning": "in a helpful, willing way",
+    "es": "amablemente, servicialmente",
+    "ca": "amablement, servicialment"
+   },
+   {
+    "word": "melancholy",
+    "meaning": "sad in a quiet, thoughtful way",
+    "es": "melancólico/a",
+    "ca": "malenconiós/osa"
+   },
+   {
+    "word": "overrun",
+    "meaning": "completely filled by things that nobody wants there",
+    "es": "invadido/a",
+    "ca": "envaït/ïda"
+   },
+   {
+    "word": "scattering",
+    "meaning": "making people run in all directions",
+    "es": "dispersando",
+    "ca": "dispersant"
+   },
+   {
+    "word": "clipboards",
+    "meaning": "boards with a clip at the top, for holding papers",
+    "es": "portapapeles",
+    "ca": "portapapers"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "In the first paragraph, how does the writer present Malta?",
+    "options": [
+     "as a reliable actor that rarely gets the main part",
+     "as a famous star that is difficult to work with",
+     "as a beginner who is waiting for a first part"
+    ],
+    "explain": "\"It never arrives late, and it almost never gets the leading part.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do we learn about the water tanks?",
+    "options": [
+     "They make it possible to stage scenes at sea.",
+     "They were built for a single famous film.",
+     "They are open to visitors in the summer."
+    ],
+    "explain": "\"A cast can be shipwrecked before lunch and dry again by two.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Part of Game of Thrones was filmed in Malta.",
+    "answer": "true",
+    "explain": "Footnote 1: the first season \"was filmed partly in Malta\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was different about Malta's part in Jurassic World Dominion?",
+    "options": [
+     "The island appeared under its own name.",
+     "None of the streets in it were real.",
+     "It was the island's first role in a film."
+    ],
+    "explain": "\"Valletta as Valletta, with its own name…\""
+   },
+   {
+    "type": "tfng",
+    "q": "The dinosaur scenes caused real damage in Valletta.",
+    "answer": "ng",
+    "explain": "The text describes what happens in the story, but not what happened to the real streets."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer recommend Mdina on a winter evening?",
+    "options": [
+     "to see the place when it is not pretending",
+     "to watch a film crew working after dark",
+     "to avoid paying to go into the city"
+    ],
+    "explain": "\"Tonight it is only itself.\""
+   }
+  ]
+ },
+ "clips": [
+  {
+   "title": "Jurassic World Dominion (2022): trailer",
+   "youtube": "nFYAfFs3Emw",
+   "channel": "Universal Pictures UK",
+   "rating": "the film is rated 12A by the BBFC",
+   "task": "Can you spot Valletta? Look for steep, narrow streets, honey-coloured stone and enclosed balconies. What tells you that this is a real city and not a studio?"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 2,
+ "title": "The Man Who Flew Kites for Science",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Neil, who grew up near Baddeck, Nova Scotia",
+  "script": "I was fourteen when my dad got me out of bed one freezing February morning to go and see a hundred-year-old plane. Well, not exactly. The original Silver Dart was damaged beyond repair in 1909, only a few months after its first flight. This was a replica, and it had been built to mark the hundredth anniversary. The pilot was Bjarni Tryggvason, who had actually been to space, so there he was, a real astronaut, sitting out in the open in a machine made of tubes, wire and cloth. No doors, no windows, no heating. People were having their photos taken next to it. I'd had my hair cut really short the day before, and I'd forgotten my hat, so all I could think about was my ears. Then the engine started, the wheels left the ice, and I forgot about my ears completely. It wasn't very fast, and it wasn't very high, but grown men were crying. My dad took one photo that day. He had it framed, and it still hangs above his desk.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Neil say \"Well, not exactly\"?",
+    "options": [
+     "The plane he saw was a copy of the original.",
+     "He was actually a bit younger than fourteen.",
+     "The plane was more than a hundred years old."
+    ],
+    "explain": "\"The original Silver Dart was damaged beyond repair in 1909… This was a replica.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was special about the pilot?",
+    "options": [
+     "He used to be an astronaut.",
+     "He had built the plane himself.",
+     "He was a relative of the first pilot."
+    ],
+    "explain": "\"Bjarni Tryggvason, who had actually been to space… a real astronaut.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Neil was cold because he had forgotten his gloves.",
+    "answer": "false",
+    "explain": "\"I'd forgotten my hat, so all I could think about was my ears.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Neil and his dad met the pilot after the flight.",
+    "answer": "ng",
+    "explain": "Neil talks about the flight and his dad's photo, but he doesn't say if they met the pilot."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Alexander Graham Bell's Other Obsession",
+  "paragraphs": [
+   "Ask anyone what Alexander Graham Bell invented, and they'll say the telephone. Ask the people of Baddeck, a small village on Cape Breton Island, and you may hear a different story. Bell first visited in 1885, fell in love with the place and had a summer home built on the hill across the bay. Over the next decades, his neighbours watched him do something very odd for a world-famous scientist: he flew kites. One local boatman was not impressed. \"It's the greatest foolishness I ever did see,\" he said.",
+   "But these kites weren't toys. Bell wanted to build a machine that was light enough to fly and strong enough to carry a person. His idea was to join together hundreds of small pyramid-shaped frames, each covered with silk. He couldn't make them all himself, of course, so he had them made by local people. Hundreds of farm homes helped to produce the frames, and the kites got bigger every year.",
+   "By 1907, Bell was sixty, and he needed younger brains. It was his wife, Mabel, who suggested setting up a team, the Aerial Experiment Association, and she paid for it with her own money. It brought together two young Canadian engineers, an American army officer and a motorcycle builder. Their goal was simple: \"to get into the air\". That December, their giant kite, the Cygnet, was pulled across the lake by a steamboat with Lieutenant Thomas Selfridge on board. It rose 51 metres and stayed up for seven minutes. The landing was less successful: the rope wasn't released in time, and the kite was destroyed. Luckily, Selfridge was rescued.",
+   "The team soon moved on to planes with engines. The most famous, the Silver Dart, was built in New York State, so they had it taken apart, packed in boxes and shipped to Baddeck. On February 23, 1909, a horse pulled it onto the frozen bay. In front of more than a hundred neighbours, 22-year-old Douglas McCurdy took off, flew 800 metres and landed safely, after avoiding two little girls who were playing on the ice. It was the first powered flight in Canada. McCurdy wanted to go up again at once, but Bell said no and invited everyone home for coffee and raspberry vinegar.",
+   "Bell never stopped experimenting. He was over seventy when one of his boats, the HD-4, set a world speed record on water. Not everything he tried worked, but he had an answer to that, too. If we don't get the results we expected and stop there, he said, \"it is the man that is unsuccessful, not the experiment.\""
+  ],
+  "glossary": [
+   {
+    "word": "foolishness",
+    "meaning": "silly behaviour",
+    "es": "tontería, insensatez",
+    "ca": "ximpleria, insensatesa"
+   },
+   {
+    "word": "frames",
+    "meaning": "the structures that hold something and give it its shape",
+    "es": "armazones, estructuras",
+    "ca": "bastidors, estructures"
+   },
+   {
+    "word": "silk",
+    "meaning": "a fine, light and strong material made by silkworms",
+    "es": "seda",
+    "ca": "seda"
+   },
+   {
+    "word": "steamboat",
+    "meaning": "a boat that is powered by steam from hot water",
+    "es": "barco de vapor",
+    "ca": "vaixell de vapor"
+   },
+   {
+    "word": "released",
+    "meaning": "let go",
+    "es": "soltada",
+    "ca": "deixada anar"
+   },
+   {
+    "word": "engines",
+    "meaning": "the parts of vehicles that make them move",
+    "es": "motores",
+    "ca": "motors"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the local boatman think of Bell's kites?",
+    "options": [
+     "They were a waste of time.",
+     "They were too dangerous.",
+     "They were beautiful to watch."
+    ],
+    "explain": "\"It's the greatest foolishness I ever did see,\" he said."
+   },
+   {
+    "type": "mcq",
+    "q": "How did Bell get so many frames for his kites?",
+    "options": [
+     "Local families made them for him.",
+     "He ordered them from a factory.",
+     "His team built them in New York State."
+    ],
+    "explain": "\"He had them made by local people. Hundreds of farm homes helped to produce the frames.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Mabel Bell paid for the Aerial Experiment Association herself.",
+    "answer": "true",
+    "explain": "\"She paid for it with her own money.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What went wrong with the flight of the Cygnet?",
+    "options": [
+     "The rope was not released when it landed.",
+     "The steamboat was too slow for the wind.",
+     "The kite was too heavy to leave the water."
+    ],
+    "explain": "\"The rope wasn't released in time, and the kite was destroyed.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Bell flew in the Silver Dart later that year.",
+    "answer": "ng",
+    "explain": "The text says McCurdy flew it. It doesn't say if Bell ever flew in it."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Bell's quotation at the end mean?",
+    "options": [
+     "The only real failure is giving up.",
+     "Some people are not suited to science.",
+     "Good experiments always work in the end."
+    ],
+    "explain": "\"If we don't get the results we expected and stop there… it is the man that is unsuccessful, not the experiment.\""
+   }
+  ]
+ }
+}

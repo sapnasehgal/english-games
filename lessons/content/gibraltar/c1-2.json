@@ -1,0 +1,152 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Between Two Languages",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Janine, who teaches in Gibraltar, talking about her mother and her daughters",
+  "script": "My mother is the funniest person in Gibraltar, and my daughters have no idea. That's the sad part. When she's with her friends, she starts a joke in English, trips over into Spanish halfway through and lands on a word that belongs to neither, and they all cry with laughter. Then my girls come in, and she straightens her back and says, in her best English, \"Good afternoon, darlings. How was school?\" It's like watching a singer turn into a bank manager. I used to think that it was my fault, because I'd only ever spoken English to them. Some very well-meaning people had given me the impression that two languages at once would confuse them. There was never any evidence that it would, of course. So last winter, I made a rule. At Sunday lunch, nobody's allowed to finish a sentence in the language they started it in. The first week was chaos. The second week, my younger daughter made her first joke in Llanito. I won't repeat it, because it was about my cooking. But my mother laughed until she had to leave the room, and in the kitchen I could hear her telling it to somebody on the phone.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Janine find sad?",
+    "options": [
+     "Her children don't see how funny their grandmother is.",
+     "Her mother has stopped telling jokes to her friends.",
+     "Her daughters don't enjoy their family lunches."
+    ],
+    "explain": "\"My mother is the funniest person in Gibraltar, and my daughters have no idea.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she compare her mother to a bank manager?",
+    "options": [
+     "She becomes formal when the girls arrive.",
+     "She is very careful with her money.",
+     "She likes telling everybody what to do."
+    ],
+    "explain": "\"She straightens her back and says, in her best English…\""
+   },
+   {
+    "type": "tfng",
+    "q": "Janine has seen proof that two languages confuse young children.",
+    "answer": "false",
+    "explain": "\"There was never any evidence that it would, of course.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Janine's daughters study Spanish at school.",
+    "answer": "ng",
+    "explain": "She talks about the language they use at home, not about their school subjects."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Te Llamo P'atrás",
+  "paragraphs": [
+   "Somewhere in Gibraltar, at this very moment, somebody is starting a sentence in English y la está terminando en español. Nobody around them will notice. \"Hay un call pa ti,\" somebody will shout across an office: there's a call for you. This is Llanito (say \"ya-NEE-toe\"), the everyday speech of the Rock, and outsiders tend to jump to one of two conclusions about it. The first is the assumption that the speaker has forgotten a word. The second is the belief that anybody could do it.",
+   "Anybody couldn't. At the heart of Llanito are the Spanish of Andalusia and the English of Britain, but words from Genoese, Maltese, Portuguese and Hebrew have found their way in too, which is hardly surprising in a port. It is rarely written down, although two dictionaries exist. There is even some doubt about what to call it. Some linguists take the view that it isn't a language at all, but simply a way of switching between two. Others point to the fact that there are Gibraltarians who describe it as their mother tongue.",
+   "Whatever it is, it is in trouble. A group of writers and academics who met to discuss its future signed a manifesto that begins with three blunt words: \"Llanito is dying.\" Their argument is that parents have almost stopped passing it on to their children. One local researcher, Andrew Canessa, has noticed something that will be familiar to families all over the world: older people chat to one another in Spanish, and then switch to English when they talk to a young child.",
+   "Why would they do that? Not out of indifference; quite the opposite. There is a widespread belief that English opens doors, and an old, half-hidden feeling that Spanish is somehow less respectable. The result, in some homes, is a silence across the dinner table. Grandparents and grandchildren love each other dearly, but they have to rely on somebody in the middle to translate the jokes.",
+   "Can anything be done? The authors of the manifesto have no confidence that good intentions will be enough; they want nurseries and primary schools to help. The government has said that it is committed to keeping Llanito in use. But behind all this lies an awkward truth. A language survives because ordinary people go on speaking it when nobody is making them. So perhaps the most hopeful sign isn't a manifesto at all. It is the possibility that, this evening, somebody's grandmother will answer the phone, forget to be careful and tell a small child, \"Te llamo p'atrás.\"[1]"
+  ],
+  "footnotes": [
+   "Word for word, this is the English phrase \"I'll call you back\" in Spanish words. Somebody from Madrid would say te llamo luego, and might look a little puzzled."
+  ],
+  "glossary": [
+   {
+    "word": "assumption",
+    "meaning": "something that you believe is true without checking",
+    "es": "suposición",
+    "ca": "suposició"
+   },
+   {
+    "word": "mother tongue",
+    "meaning": "the first language that you learn as a child",
+    "es": "lengua materna",
+    "ca": "llengua materna"
+   },
+   {
+    "word": "manifesto",
+    "meaning": "a public statement of beliefs and aims",
+    "es": "manifiesto",
+    "ca": "manifest"
+   },
+   {
+    "word": "blunt",
+    "meaning": "very direct, without trying to be polite",
+    "es": "directo/a, franco/a",
+    "ca": "directe/a, franc/a"
+   },
+   {
+    "word": "indifference",
+    "meaning": "a complete lack of interest",
+    "es": "indiferencia",
+    "ca": "indiferència"
+   },
+   {
+    "word": "awkward",
+    "meaning": "difficult to deal with; embarrassing",
+    "es": "incómodo/a",
+    "ca": "incòmode/a"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do outsiders often get wrong about Llanito?",
+    "options": [
+     "They think that people use it because their vocabulary is poor.",
+     "They think that it is spoken only by older people.",
+     "They think that it is a dialect of Italian."
+    ],
+    "explain": "\"The assumption that the speaker has forgotten a word.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Experts disagree about whether Llanito is a language.",
+    "answer": "true",
+    "explain": "\"Some linguists take the view that it isn't a language at all…\" Others disagree."
+   },
+   {
+    "type": "mcq",
+    "q": "What has Andrew Canessa observed?",
+    "options": [
+     "Adults change language when they speak to children.",
+     "Children correct the way their grandparents talk.",
+     "Young people are ashamed of speaking English."
+    ],
+    "explain": "\"Older people chat to one another in Spanish, and then switch to English when they talk to a young child.\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to the text, why do families choose English?",
+    "options": [
+     "They want to give their children the best chances.",
+     "They have been told to do so by the schools.",
+     "They find Spanish too difficult to teach."
+    ],
+    "explain": "\"There is a widespread belief that English opens doors.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The government of Gibraltar has opened a new school for Llanito.",
+    "answer": "ng",
+    "explain": "The text says that the government is committed to keeping Llanito in use, but it doesn't mention a new school."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest in the last paragraph?",
+    "options": [
+     "Languages depend on what people choose to do at home.",
+     "Manifestos are the best way to save a language.",
+     "It is already too late to do anything about Llanito."
+    ],
+    "explain": "\"A language survives because ordinary people go on speaking it when nobody is making them.\""
+   }
+  ]
+ }
+}

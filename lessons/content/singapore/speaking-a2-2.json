@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Welcome to 2050!",
+ "task": "Talk about **a place you know in the year 2050**: your school, your home, your street… What **will be different**? What **won't change**? Use **will, won't, probably** and **maybe**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Amara",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "My School in 2050",
+  "parts": [
+   {
+    "label": "The place today",
+    "text": "Hi, I'm Amara. I'm going to talk about my school. Today, it's small and old, and it's always cold in winter!",
+    "note": "Say **which place** it is and what it's like **today**."
+   },
+   {
+    "label": "What will be different",
+    "text": "In 2050, it will probably have a garden on the roof. Robots will cook our lunch, and maybe they'll make good pizza. We won't carry heavy bags, because all our books will be on one small screen.",
+    "note": "Give **two or three** ideas with **will, won't, probably, maybe**."
+   },
+   {
+    "label": "What won't change",
+    "text": "But some things won't change. There will still be homework. And somebody will still say, \"Sorry, my dog ate it!\" Maybe it will be a robot dog. Thank you!",
+    "note": "Finish with something that **won't change**. Make people smile!"
+   }
+  ]
+ },
+ "useful": [
+  "I'm going to talk about…",
+  "Today, it's…",
+  "In 2050, it will probably have…",
+  "Maybe we'll…",
+  "We won't…, because…",
+  "Some things won't change.",
+  "There will still be…",
+  "I'm sure that…"
+ ],
+ "think": [
+  "Which place do you want to talk about? What's it like today?",
+  "What will be different in 2050? Think of two or three things.",
+  "What won't people do any more?",
+  "What won't change?"
+ ],
+ "cards": [
+  {
+   "label": "The place today",
+   "hint": "Today, it's…"
+  },
+  {
+   "label": "What will be different",
+   "hint": "will · won't · probably · maybe"
+  },
+  {
+   "label": "What won't change",
+   "hint": "There will still be…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what the place is like today.",
+  "I said two things that will be different.",
+  "I said one thing that won't change.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Will people have robots at home in 2050? What will the robots do?",
+  "What will we eat in the future?",
+  "Do you think you'll live in another country one day? Which one?",
+  "What won't change in the next hundred years?"
+ ]
+}

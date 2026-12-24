@@ -1,0 +1,82 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "Come and See My Town!",
+ "task": "Your English friend **Ellis** is coming to your town for a day. Read Ellis's questions: *\"How can I get there from the station? What can we do together? What do I need to bring?\"* Write an **email** to Ellis and answer the **three questions**. Meet in **a nice place in your town** (a park, a lake, a café…): don't write your home address. Use **by bus, on foot, get on, get off**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Bus That Smells of Bread",
+  "parts": [
+   {
+    "label": "How to get there",
+    "text": "Hi Ellis, I'm so happy! Let's meet at the lake. Take the number 12 bus from the station and get off at the bakery. You can smell the bread from the bus! Then it's five minutes on foot.",
+    "note": "Say hello, choose a **place** and explain **the way**."
+   },
+   {
+    "label": "What we can do",
+    "text": "We can go round the lake by bike. You can use my brother's bike, but the bell sounds like a duck. Then we can have a picnic.",
+    "note": "Write **two things** that you can do together."
+   },
+   {
+    "label": "What to bring",
+    "text": "Please bring a jumper, because it's windy. Don't bring food. My dad is making sandwiches for ten people! See you on Saturday, Pia",
+    "note": "Say what your friend **needs**. Then say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Ellis, I'm so happy!",
+  "Let's meet at…",
+  "Take the number … bus from…",
+  "Get off at…",
+  "It's … minutes on foot.",
+  "We can go to … by…",
+  "Please bring…",
+  "See you on…!"
+ ],
+ "think": [
+  "Which nice place in your town can you meet at?",
+  "How can your friend get there from the station?",
+  "What two things can you do together?",
+  "What does your friend need to bring?"
+ ],
+ "plan": [
+  {
+   "label": "How to get there",
+   "hint": "Place + bus, train or on foot",
+   "starters": [
+    "Let's meet at…",
+    "Take the … and get off at…"
+   ]
+  },
+  {
+   "label": "What we can do",
+   "hint": "Two ideas",
+   "starters": [
+    "We can…",
+    "Then we can…"
+   ]
+  },
+  {
+   "label": "What to bring",
+   "hint": "Clothes, food, money + goodbye",
+   "starters": [
+    "Please bring…",
+    "See you on…!"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered Ellis's **three** questions.",
+  "I used **by** + transport or **on foot**.",
+  "I used **get on** or **get off**.",
+  "I said hello and goodbye.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Add **one funny or special detail** about the way: *Get off at the bakery. **You can smell the bread from the bus!***"
+}

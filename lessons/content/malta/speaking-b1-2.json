@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Three Things in My Bag",
+ "task": "What do you **always carry with you**, or what would you take to an empty island? Talk about **three things** and explain **why** you need them. Use **in case, unless** and **as long as**. Then choose **the one thing** that you would keep. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Toby",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "My Grandfather's Pockets",
+  "parts": [
+   {
+    "label": "The bag",
+    "text": "My grandfather has the most useful jacket in the world. It's got eleven pockets, and he never goes out unless they're all full. I've decided to be like him, but I've only got a small backpack.",
+    "note": "Start with a **person** or a **story**, not with a list."
+   },
+   {
+    "label": "Three things",
+    "text": "So I always carry three things. First, a piece of string, in case something breaks. Once, I used it to mend my teacher's glasses! Second, a pencil. A phone is great, as long as it's got a battery. And third, a packet of biscuits, in case I meet somebody sad. It works better than advice!",
+    "note": "Name each thing and give a **reason** with *in case*."
+   },
+   {
+    "label": "The one I'd keep",
+    "text": "If I could only keep one, I'd choose the biscuits. You can borrow a pencil, and you can live without string. But nobody forgets the person who shares the last biscuit. Thank you!",
+    "note": "Choose **one** and say why. Finish with a nice idea."
+   }
+  ]
+ },
+ "useful": [
+  "I never go out unless I've got…",
+  "I always carry three things.",
+  "First, …, in case…",
+  "Second, …",
+  "… is great, as long as…",
+  "And third, …",
+  "Once, I used it to…",
+  "If I could only keep one, I'd choose…"
+ ],
+ "think": [
+  "What's in your bag or your pockets right now?",
+  "Which three things are the most useful? Why?",
+  "Do you have a funny story about one of them?",
+  "If you could only keep one, which would it be?"
+ ],
+ "cards": [
+  {
+   "label": "The bag",
+   "hint": "A person or a story"
+  },
+  {
+   "label": "Three things",
+   "hint": "First… · Second… · Third…"
+  },
+  {
+   "label": "The one I'd keep",
+   "hint": "If I could only keep…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I talked about three things and gave reasons.",
+  "I used **in case, unless** or **as long as** at least twice.",
+  "I chose one thing and said why.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you like to work in a theme park? Which character would you be?",
+  "Have you ever visited a place from a film? What was it like?",
+  "What do you always take on holiday, in case you need it?",
+  "\"You can't be friends with somebody unless you like the same things.\" Do you agree?"
+ ]
+}

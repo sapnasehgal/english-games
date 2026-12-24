@@ -1,0 +1,145 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 2,
+ "title": "The Messiest Sandwich in Canada",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Liam, who works in a donair shop in Halifax",
+  "script": "Hi, I'm Liam, and I work in a small donair shop in Halifax. Friday nights are crazy! We make about two hundred donairs. People always ask me, \"How much sauce do you put on it?\" My answer is: a lot! A good donair has a lot of sweet sauce, some tomatoes and a few onions. So please don't wear your favourite white shirt! We don't have many tables, so most people eat outside. There isn't much time to talk on a Friday, but I love my job. What do I have for dinner at work? A donair, of course! But I only want a little sauce on it, because I don't like much sugar.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How many donairs does the shop make on a Friday night?",
+    "options": [
+     "about two hundred",
+     "about two thousand",
+     "about twenty"
+    ],
+    "explain": "\"We make about two hundred donairs.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Liam say about a good donair?",
+    "options": [
+     "It has a lot of sauce.",
+     "It has a lot of onions.",
+     "It doesn't have any tomatoes."
+    ],
+    "explain": "\"A good donair has a lot of sweet sauce, some tomatoes and a few onions.\""
+   },
+   {
+    "type": "tf",
+    "q": "Most people eat their donairs outside.",
+    "answer": "true",
+    "explain": "\"We don't have many tables, so most people eat outside.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Liam want only a little sauce?",
+    "options": [
+     "He doesn't like much sugar.",
+     "He is wearing a white shirt.",
+     "The sauce is very expensive."
+    ],
+    "explain": "\"I only want a little sauce on it, because I don't like much sugar.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Halifax's Favourite Sandwich",
+  "paragraphs": [
+   "What is the most famous food in Halifax? Fish? Lobster? No, it's the donair! A donair is a warm, soft pita bread with beef, tomatoes, onions and a lot of sweet white sauce. In 2015, the city council had a vote: should the donair be the official food of Halifax? Some people said yes and some people said no. Then the mayor voted, and he said yes!",
+   "The story starts with a man from Greece. Peter Gamoulakos came to Canada in 1959. In the early 1970s, he had a pizza shop near Halifax. He knew how to make gyros, a Greek sandwich, but he wanted to make something that Canadians liked more. So he changed the recipe. In Greece, people often make gyros with lamb, but he used beef and a lot of spices. He also made a sweet sauce. It only has a few ingredients: milk from a can, sugar, vinegar and a little garlic.",
+   "Today, there are a lot of donair shops in the city. You can also find donair pizza, and even donair cupcakes! Do you want to try one? Here is some advice: take a lot of napkins!"
+  ],
+  "glossary": [
+   {
+    "word": "vote",
+    "meaning": "when people say \"yes\" or \"no\" to decide something",
+    "es": "votación",
+    "ca": "votació"
+   },
+   {
+    "word": "mayor",
+    "meaning": "the most important person in a city's government",
+    "es": "alcalde / alcaldesa",
+    "ca": "alcalde / alcaldessa"
+   },
+   {
+    "word": "recipe",
+    "meaning": "instructions for how to make a food",
+    "es": "receta",
+    "ca": "recepta"
+   },
+   {
+    "word": "ingredients",
+    "meaning": "the foods you need to make a dish",
+    "es": "ingredientes",
+    "ca": "ingredients"
+   },
+   {
+    "word": "napkins",
+    "meaning": "small pieces of paper to clean your hands and mouth when you eat",
+    "es": "servilletas",
+    "ca": "tovallons"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What meat is in a Halifax donair?",
+    "options": [
+     "beef",
+     "lamb",
+     "chicken"
+    ],
+    "explain": "\"A donair is a warm, soft pita bread with beef, tomatoes, onions and a lot of sweet white sauce.\""
+   },
+   {
+    "type": "tf",
+    "q": "The mayor voted \"yes\" for the donair.",
+    "answer": "true",
+    "explain": "\"Then the mayor voted, and he said yes!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where was Peter Gamoulakos from?",
+    "options": [
+     "Greece",
+     "Halifax",
+     "Italy"
+    ],
+    "explain": "\"The story starts with a man from Greece.\""
+   },
+   {
+    "type": "tf",
+    "q": "There are a lot of different ingredients in the sauce.",
+    "answer": "false",
+    "explain": "\"It only has a few ingredients: milk from a can, sugar, vinegar and a little garlic.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Peter change the Greek recipe?",
+    "options": [
+     "He wanted to make something Canadians liked.",
+     "He didn't have any meat for his sandwiches.",
+     "The mayor asked him to make a new sandwich."
+    ],
+    "explain": "\"He wanted to make something that Canadians liked more. So he changed the recipe.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say you need when you eat a donair?",
+    "options": [
+     "a lot of napkins",
+     "a knife and fork",
+     "a bottle of water"
+    ],
+    "explain": "\"Here is some advice: take a lot of napkins!\""
+   }
+  ]
+ }
+}

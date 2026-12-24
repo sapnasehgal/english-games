@@ -1,0 +1,95 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Proposal",
+ "title": "Remix, Don't Replace",
+ "task": "Your town council wants to give new life to **one old or unused place** (a station, a market, a kiosk, a playground, a cinema…). The council has very little money and one rule: ***Remix, don't replace!*** The project must **use what is already there**. Write a **proposal** for the council: describe **the place as it is**, explain **your idea**, and say **how different groups of people would benefit**. Use *with + object + participle* and *preposition + -ing*.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "A Cinema at the Deep End",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "This proposal outlines a plan to turn the open-air swimming pool in Mill Lane, which has been closed for six years, into a summer cinema. It describes the present state of the pool, explains how it could be adapted and considers who would benefit.",
+    "note": "Say **what** you're proposing and **what the proposal covers**."
+   },
+   {
+    "label": "The place as it is",
+    "text": "The pool was loved by three generations, but repairing it would cost more than the town can afford. At present, it stands empty, with weeds growing through the tiles. It does, however, have three advantages that no architect would ever think of adding: a floor that slopes gently downwards, walls that keep out the wind, and changing rooms that smell, unmistakably, of everybody's childhood.",
+    "note": "Describe the place **honestly**, then show what is **good** about it."
+   },
+   {
+    "label": "The idea",
+    "text": "With the pool drained, cleaned and painted dark blue, the audience could sit at the shallow end, looking down towards a screen hung at the deep end. The lifeguard's chair would hold the projector. Tickets would be sold from the old ice-cream hatch. By using what is already there, we would avoid building a single new wall. We would also suggest keeping the sign that says NO RUNNING.",
+    "note": "Explain **how it would work**. Exact details are more convincing than adjectives."
+   },
+   {
+    "label": "Benefits and conclusion",
+    "text": "Families would gain a cheap evening out, teenagers would have somewhere to go other than the car park, and older residents would get their pool back, if not their swim. Local musicians have already offered to play before the films in exchange for being allowed to use the echo. We therefore recommend a trial season of eight films next summer. With very little money spent and nothing knocked down, the town would have a place that people remember, and a reason to go back to it.",
+    "note": "Show the benefits for **different groups**, then make **one clear recommendation**."
+   }
+  ]
+ },
+ "useful": [
+  "This proposal outlines a plan to…",
+  "At present, it stands empty, with…",
+  "It does, however, have…",
+  "With the … cleaned and painted, …",
+  "By using what is already there, we would…",
+  "… would gain…, while … would have…",
+  "in exchange for being allowed to…",
+  "We therefore recommend…"
+ ],
+ "think": [
+  "Which old or unused place in your town would you choose? What is wrong with it now?",
+  "What does it already have that is useful, beautiful or funny?",
+  "How would it work after your \"remix\"?",
+  "Who would use it: families, teenagers, older people, musicians…?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "What + what the proposal covers",
+   "starters": [
+    "This proposal outlines…",
+    "It describes… and explains…"
+   ]
+  },
+  {
+   "label": "The place as it is",
+   "hint": "Problems + hidden advantages",
+   "starters": [
+    "At present, it…, with…",
+    "It does, however, have…"
+   ]
+  },
+  {
+   "label": "The idea",
+   "hint": "Exact details",
+   "starters": [
+    "With the … cleaned, …",
+    "By using…, we would…"
+   ]
+  },
+  {
+   "label": "Benefits and conclusion",
+   "hint": "Different groups + recommendation",
+   "starters": [
+    "Families would gain…",
+    "We therefore recommend…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My proposal has a heading for each part.",
+  "I used what is already there: I didn't replace it.",
+  "I showed benefits for at least two groups of people.",
+  "I used **with + object + participle** and **preposition + -ing**.",
+  "I wrote between 250 and 320 words."
+ ],
+ "improve": "Find a vague adjective (*nice, great, interesting*) and replace it with **one exact detail** that proves it."
+}

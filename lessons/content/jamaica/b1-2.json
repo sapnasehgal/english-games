@@ -1,0 +1,149 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Follow the Smoke",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Pearl, who cooks jerk chicken next to a busy road",
+  "script": "People ask me for my secret every day, and every day I give them a different one. On Monday, it's the ginger. On Tuesday, it's my grandmother. The truth is that there's no secret. There's only time. I get up at four. First, I cut the chicken up, and I rub the spices in with my hands. Wear gloves when you do that! My nephew didn't, and then he touched his eye. He's never done it again. Then I put the chicken over the wood and cover it up, so that the smoke stays in. After that comes the hard part: I leave it alone. Young cooks can't do that. They turn it over, they turn it back, they look at it, they take a photo of it. Leave it alone! The other thing you have to watch is the fire. When the fat falls on it, the flames jump up, and then you've got about three seconds. My brother once lost forty chickens and one eyebrow. The eyebrow grew back. The chickens didn't.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Pearl say about her secret?",
+    "options": [
+     "She doesn't really have one.",
+     "She only tells her family.",
+     "She learned it from another cook."
+    ],
+    "explain": "\"The truth is that there's no secret. There's only time.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why should people wear gloves?",
+    "options": [
+     "Because the spices can hurt their eyes.",
+     "Because the chicken is very cold.",
+     "Because the fire burns their hands."
+    ],
+    "explain": "\"My nephew didn't, and then he touched his eye.\""
+   },
+   {
+    "type": "tf",
+    "q": "Pearl thinks that young cooks touch the food too much.",
+    "answer": "true",
+    "explain": "\"They turn it over, they turn it back… Leave it alone!\""
+   },
+   {
+    "type": "tf",
+    "q": "Her brother's eyebrow never grew again.",
+    "answer": "false",
+    "explain": "\"The eyebrow grew back. The chickens didn't.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Follow the Smoke",
+  "paragraphs": [
+   "You can usually smell it before you see it. On many roads in Jamaica, there is a cloud of smoke, a queue of hungry people and a cook who never stops moving. This is jerk: chicken or pork that is covered in a hot, spicy mixture and cooked slowly over wood.",
+   "The story of jerk is also a story about freedom. Hundreds of years ago, many Africans escaped from slavery in Jamaica and went to live in the mountains. They became known as the Maroons. They hunted wild pigs, and because they often had to move on quickly, they covered the meat with salt, hot peppers and spices. This kept it good for longer. They may have learned some of this from the Taíno, the first people of the island.",
+   "The mixture is not for beginners! It includes Scotch bonnet peppers, which are extremely hot, with onion, ginger and the small brown berries of the pimento tree. The wood is important too. The best cooks use branches from the same tree, and the smoke gives the meat its special taste.",
+   "For a long time, you could only find jerk in one part of the island. Then, in the 1930s, the first jerk stand opened in Boston Bay, on the north-east coast, and people began to travel there just for lunch. Cooking it is a dangerous job. When fat falls onto the burning wood, flames shoot up, and the whole team has to pull the food out in seconds.",
+   "Today, you can buy jerk sauce in supermarkets from London to Toronto. The cooks of Boston Bay aren't worried. \"They try to imitate,\" one of them told a journalist, \"but they can't manage us.\" You can put pepper in a bottle. Nobody has found a way to put the smoke in."
+  ],
+  "glossary": [
+   {
+    "word": "queue",
+    "meaning": "a line of people who are waiting",
+    "es": "cola, fila",
+    "ca": "cua"
+   },
+   {
+    "word": "slavery",
+    "meaning": "the system in which people are owned by other people and forced to work",
+    "es": "esclavitud",
+    "ca": "esclavitud"
+   },
+   {
+    "word": "hunted",
+    "meaning": "followed and killed animals for food",
+    "es": "cazaban",
+    "ca": "caçaven"
+   },
+   {
+    "word": "berries",
+    "meaning": "small, round fruit",
+    "es": "bayas",
+    "ca": "baies"
+   },
+   {
+    "word": "flames",
+    "meaning": "the hot, bright parts of a fire",
+    "es": "llamas",
+    "ca": "flames"
+   },
+   {
+    "word": "imitate",
+    "meaning": "to copy somebody or something",
+    "es": "imitar",
+    "ca": "imitar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did the Maroons cover their meat with salt and spices?",
+    "options": [
+     "To keep it good for longer.",
+     "To sell it for more money.",
+     "To hide it from other people."
+    ],
+    "explain": "\"This kept it good for longer.\""
+   },
+   {
+    "type": "tf",
+    "q": "The writer is certain that the Taíno taught the Maroons.",
+    "answer": "false",
+    "explain": "\"They may have learned some of this from the Taíno.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the wood of the pimento tree do?",
+    "options": [
+     "It gives the meat its special taste.",
+     "It makes the fire less dangerous.",
+     "It keeps insects away from the food."
+    ],
+    "explain": "\"The smoke gives the meat its special taste.\""
+   },
+   {
+    "type": "tf",
+    "q": "Some people travelled to Boston Bay only to eat.",
+    "answer": "true",
+    "explain": "\"People began to travel there just for lunch.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the job dangerous?",
+    "options": [
+     "The fire can suddenly get bigger.",
+     "The peppers can burn your hands.",
+     "The cooks use very sharp knives."
+    ],
+    "explain": "\"When fat falls onto the burning wood, flames shoot up…\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the last paragraph tell us?",
+    "options": [
+     "The taste of the smoke can't be copied.",
+     "The cooks want to sell their own sauce.",
+     "Jerk is more popular in London than in Jamaica."
+    ],
+    "explain": "\"Nobody has found a way to put the smoke in.\""
+   }
+  ]
+ }
+}

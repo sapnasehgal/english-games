@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Change I Didn't Want",
+ "task": "Talk about **a change that you didn't want at first**: a new school, a new house, a new brother or sister, the end of something… Say **what you were afraid of**, **what really happened** and **how you see it now**. Use **although, despite** and **whereas**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Nell",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "From a City to a Field",
+  "parts": [
+   {
+    "label": "What I was afraid of",
+    "text": "When I was twelve, my parents told me that we were going to move from a city of half a million people to a village with one shop and a great many sheep. I'd like to say that I was mature about it. In fact, I wrote a four-page letter of complaint and pushed it under their bedroom door.",
+    "note": "Say **what** changed and how you **felt**. Being honest is funny."
+   },
+   {
+    "label": "What really happened",
+    "text": "For the first month, I was miserable, in spite of the garden, the dog and my mum's desperate cheerfulness. Then my bike broke outside the shop. In the city, everybody would've walked past, whereas here three people came out to help, and one of them stayed to argue about football. He's now my best friend.",
+    "note": "Describe **the moment** when things started to change."
+   },
+   {
+    "label": "How I see it now",
+    "text": "Although I still miss the cinema, I wouldn't go back. I've learnt to drive a tractor, and I know all the sheep by name. I've kept that letter, though, and I read it whenever I'm frightened of something new. It's very well written. And it's wrong about absolutely everything. Thank you.",
+    "note": "What do you think **now**? What did you learn?"
+   }
+  ]
+ },
+ "useful": [
+  "When I was…, my parents told me that…",
+  "I'd like to say that I was mature about it. In fact, …",
+  "For the first month, …, in spite of…",
+  "Then, one day, …",
+  "In my old school, …, whereas here…",
+  "Although I still miss…, I wouldn't…",
+  "Looking back, …",
+  "It turned out that…"
+ ],
+ "think": [
+  "Which change will you talk about? Why didn't you want it?",
+  "What were you afraid of? What did you do about it?",
+  "Was there one moment when things began to get better?",
+  "How do you see it now?"
+ ],
+ "cards": [
+  {
+   "label": "What I was afraid of",
+   "hint": "When I was…, …"
+  },
+  {
+   "label": "What really happened",
+   "hint": "in spite of · whereas"
+  },
+  {
+   "label": "How I see it now",
+   "hint": "Although I still miss…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I said honestly how I felt at first.",
+  "I described one moment in detail.",
+  "I used **although, despite / in spite of** or **whereas** at least twice.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "If something beautiful is destroyed by nature, should people rebuild it?",
+  "Is it all right to climb on natural monuments to take a photo? What should happen to people who do?",
+  "Which place near you would you be saddest to lose?",
+  "Do you usually like change, or do you try to avoid it?"
+ ]
+}

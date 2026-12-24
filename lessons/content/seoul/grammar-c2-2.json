@@ -1,0 +1,139 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 2,
+ "title": "He Could Have, but He Didn't",
+ "topic": "Leaving words out: ellipsis and substitution with auxiliaries, to, so and not",
+ "explain": [
+  "English avoids repeating a verb phrase. It simply stops **after the auxiliary**: *She asked him to stay, but he **didn't**. He could have gone home, and he **should have**.* If there is no auxiliary, use **do**: *The rain never stopped, and neither **did** he.*",
+  "Keep enough of the auxiliary to show the meaning: *\"Did he know?\" \"He **must have**.\"* With *be*, keep **been** or **be**: *Kim wasn't happy, although he **should have been**.* British speakers often add *done* or *do* (*He **must have done***); American speakers don't.",
+  "Infinitives can stop at **to**: *He didn't go home, although he **meant to**. \"Are you coming?\" \"I'd **love to**.\"* But keep **be**: *He isn't as calm as he **pretends to be**.*",
+  "**so** and **not** can replace a whole clause after *hope, think, suppose, be afraid* and *if*: *\"Is she any better?\" \"I **hope so**.\" \"I'm **afraid not**.\" **If so**, wonderful; **if not**, call me.*",
+  "Never contract an auxiliary before a gap: *Yes, **they are*** (not *Yes, they're*). In formal style, use **do so**: *He was asked to wait, and he **did so** without complaint.*"
+ ],
+ "examples": [
+  {
+   "en": "He could have stopped after the second fare, but he **didn't**.",
+   "note": "= he didn't stop: the reader fills in the rest"
+  },
+  {
+   "en": "His friend doesn't know what to believe, and **neither do we**.",
+   "note": "neither + auxiliary + subject"
+  },
+  {
+   "en": "He says that he isn't worried. The legs say that he **is**.",
+   "note": "full form before a gap: *he is*, never *he's*"
+  },
+  {
+   "en": "She wanted him to stay at home, and he knew that he **ought to**.",
+   "note": "the infinitive stops at *to*"
+  }
+ ],
+ "es": "En español no podemos dejar solo el auxiliar: *Podría haberlo hecho y debería **haberlo hecho***. En inglés sí: *He could have, and he **should have***. ¡Ojo! *Espero que sí* = ***I hope so***; *espero que no* = ***I hope not*** (no *I don't hope so*). Y *yo tampoco* depende del auxiliar: ***neither do I / neither am I / neither can I***.",
+ "ca": "En català no podem deixar sol l'auxiliar: *Podria haver-ho fet i hauria d'**haver-ho fet***. En anglès sí: *He could have, and he **should have***. Compte! *Espero que sí* = ***I hope so***; *espero que no* = ***I hope not*** (no *I don't hope so*). I *jo tampoc* depèn de l'auxiliar: ***neither do I / neither am I / neither can I***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'm not sure whether Mina locked the door, but she ___. She always does.",
+   "options": [
+    "must have",
+    "must",
+    "must lock"
+   ],
+   "explain": "A deduction about the past: *must have (locked it)*. Keep **have**."
+  },
+  {
+   "type": "mcq",
+   "q": "\"Are we going to miss the last train?\" \"I ___. It's a two-hour walk!\"",
+   "options": [
+    "hope not",
+    "don't hope so",
+    "hope no"
+   ],
+   "explain": "The negative of *I hope so* is **I hope not**."
+  },
+  {
+   "type": "mcq",
+   "q": "She said that she would be the first to arrive, and she ___.",
+   "options": [
+    "was",
+    "did",
+    "has"
+   ],
+   "explain": "The verb left out is *be*: *she **was** (the first to arrive)*."
+  },
+  {
+   "type": "gap",
+   "q": "I haven't read the story yet, but I've been meaning ___ for years.",
+   "answer": "to",
+   "explain": "The infinitive stops at **to**: *meaning to (read it)*."
+  },
+  {
+   "type": "gap",
+   "q": "I can't stand sad endings, and neither ___ my sister, but we always read them.",
+   "answer": "can",
+   "explain": "*neither* + the same auxiliary + subject: **can**."
+  },
+  {
+   "type": "gap",
+   "q": "Nobody thought that the soup needed salt, but it ___.",
+   "answer": "did",
+   "explain": "*needed* has no auxiliary, so use **did**."
+  },
+  {
+   "type": "fix",
+   "q": "They say they're ready, but I don't think they're.",
+   "answer": "They say they're ready, but I don't think they are.",
+   "explain": "Never contract before a gap: *I don't think they **are***."
+  },
+  {
+   "type": "fix",
+   "q": "He isn't as brave as he claims to.",
+   "answer": "He isn't as brave as he claims to be.",
+   "accept": [
+    "He is not as brave as he claims to be."
+   ],
+   "explain": "After *to*, keep **be**: *he claims to **be** (brave)*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "could",
+    "have",
+    "gone",
+    "home",
+    "early,",
+    "but",
+    "he",
+    "chose",
+    "not",
+    "to"
+   ],
+   "answer": "He could have gone home early, but he chose not to",
+   "accept": [
+    "He could have gone home early, but he chose not to."
+   ],
+   "explain": "The infinitive stops at **to**: *he chose not to (go home early)*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "else",
+    "knew",
+    "the",
+    "answer,",
+    "and",
+    "neither",
+    "did",
+    "she"
+   ],
+   "answer": "Nobody else knew the answer, and neither did she",
+   "accept": [
+    "Nobody else knew the answer, and neither did she."
+   ],
+   "explain": "**neither** + auxiliary + subject."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Museum of Me",
+ "task": "It's the year 2100, and there is a museum about **your life**! Choose **two objects** for it. Say what they are, **where they were made, bought or found**, who they were **given to you or made by**, and what visitors will learn about you. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Maya",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Welcome to My Museum",
+  "parts": [
+   {
+    "label": "Object one",
+    "text": "Welcome to the Museum of Maya! In the first room, you can see a pair of very old ice skates. They were given to me by my cousin when I was six. The left one was repaired with silver tape, because I fell so many times!",
+    "note": "Welcome your visitors, then give **details**: *was given to me by… · was repaired with…*"
+   },
+   {
+    "label": "Object two",
+    "text": "In the second room, there's a cookbook. It was written by my grandfather, and it's covered with tomato sauce. Most of the pages can't be read any more, but the pancakes are still perfect.",
+    "note": "A **different** kind of object. A funny detail helps people remember it."
+   },
+   {
+    "label": "What they say about me",
+    "text": "So what will visitors learn about me? I never give up, and I love food! Thank you for visiting, and please don't touch the skates.",
+    "note": "Say what the objects show **about you**, and finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "Welcome to the Museum of…!",
+  "In the first room, you can see…",
+  "It was made in… / by…",
+  "It was given to me by…",
+  "It's covered with / filled with…",
+  "It shows that I…",
+  "Visitors will learn that…",
+  "Thank you for visiting!"
+ ],
+ "think": [
+  "Which two objects tell the story of your life?",
+  "Where were they made, bought or found? Who by?",
+  "What do they look like? Are they broken, old, funny?",
+  "What will visitors learn about you?"
+ ],
+ "cards": [
+  {
+   "label": "Object one",
+   "hint": "What? Given / made by…?"
+  },
+  {
+   "label": "Object two",
+   "hint": "What? Covered / filled with…?"
+  },
+  {
+   "label": "What they say about me",
+   "hint": "Visitors will learn that…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 60 seconds.",
+  "I described two different objects.",
+  "I used the passive with **by** and **with**.",
+  "I said what the objects show about me.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which object from today will people find strange in 2100?",
+  "Should museums keep sad objects as well as beautiful ones? Why?",
+  "Have you ever found something old? What was it?",
+  "If a film was made about your town, what story would it tell?"
+ ]
+}

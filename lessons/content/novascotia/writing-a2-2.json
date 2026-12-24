@@ -1,0 +1,98 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Email",
+ "title": "A Taste of My Town",
+ "task": "Your friend Sam from Halifax is going to visit you! Sam loves food and asks: **\"What food is famous in your town? What's in it? Where can we eat it?\"** Write an **email** to Sam. Answer the **three** questions. Use **a lot of, a little, a few, much** or **many**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Come to Genoa!",
+  "parts": [
+   {
+    "label": "Hello",
+    "text": "Hi Sam, I'm so happy that you're coming to Genoa!",
+    "note": "Start with **Hi** + name. Say something friendly."
+   },
+   {
+    "label": "The food",
+    "text": "The most famous food here is focaccia. It's a kind of bread with a lot of olive oil and a little salt. Some people put a few onions on it, too.",
+    "note": "Name the food and say **what's in it**: *a lot of…, a little…, a few…*"
+   },
+   {
+    "label": "Where to eat it",
+    "text": "There is a good bakery near my house. A big piece doesn't cost much money, and it's always warm. How many pieces can you eat? I can eat three!",
+    "note": "Say **where** and **how much**. Ask Sam a question."
+   },
+   {
+    "label": "Goodbye",
+    "text": "I'm hungry now! See you soon, Giulia",
+    "note": "A short, friendly ending + your name."
+   }
+  ]
+ },
+ "useful": [
+  "Hi Sam,",
+  "I'm so happy that you're coming!",
+  "The most famous food here is…",
+  "It's a kind of…",
+  "It has a lot of… and a little…",
+  "There are a few… in it.",
+  "It doesn't cost much money.",
+  "You can buy it in…",
+  "See you soon,"
+ ],
+ "think": [
+  "What food is famous in your town, region or country?",
+  "What's in it? How much or how many?",
+  "Where can you eat it or buy it? Is it cheap or expensive?",
+  "Do you like it? Who do you eat it with?"
+ ],
+ "plan": [
+  {
+   "label": "Hello",
+   "hint": "Say hi + something friendly",
+   "starters": [
+    "Hi Sam,",
+    "I'm so happy that…"
+   ]
+  },
+  {
+   "label": "The food",
+   "hint": "Its name + what's in it",
+   "starters": [
+    "The most famous food here is…",
+    "It's a kind of…",
+    "It has a lot of… and a little…"
+   ]
+  },
+  {
+   "label": "Where to eat it",
+   "hint": "The place + the price + a question for Sam",
+   "starters": [
+    "You can buy it in…",
+    "It doesn't cost much money.",
+    "How many … can you eat?"
+   ]
+  },
+  {
+   "label": "Goodbye",
+   "hint": "A friendly ending + your name",
+   "starters": [
+    "I'm hungry now!",
+    "See you soon,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I answered all three of Sam's questions.",
+  "I used **a lot of** and **a little** or **a few**.",
+  "I used **many / a few** with plurals and **much / a little** with uncountable nouns.",
+  "I started with *Hi* and finished with my name.",
+  "I wrote between 60 and 90 words."
+ ],
+ "improve": "Add one more detail with **a few** or **a little** (for example: *I like it with **a little** cheese*)."
+}

@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Report",
+ "title": "A Sports Day for Everybody",
+ "task": "Your head teacher has noticed that **half the school hates sports day**. Write a **report** for the head teacher. Describe **what happens now**, say **what students think about it**, and **recommend two or three changes** so that everybody can enjoy the day, including people who don't like sport. Use headings, and some **three-part phrasal verbs**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "A Sports Day for Everybody",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The aim of this report is to look at our present sports day and to suggest ways of improving it. I spoke to thirty students from different years, including some who were hiding in the library at the time.",
+    "note": "Say **what the report is for** and **how you got your information**."
+   },
+   {
+    "label": "What happens now",
+    "text": "The day consists of eleven races and a tug-of-war. The same eight students win almost everything, while the others sit on the grass for four hours. Students who can't run are asked to hold the finishing tape. One of them has been holding it since Year 7.",
+    "note": "Describe the **facts**. Report language is calm, even when the facts are funny."
+   },
+   {
+    "label": "What students think",
+    "text": "Fast runners look forward to the day for months. However, most of the others said that they simply put up with it. Several complained that the water ran out before lunch. Nobody wants to cancel the event, but many people would like to do something useful.",
+    "note": "Give **both sides**. Use *most, several, nobody, a few…*"
+   },
+   {
+    "label": "Recommendations",
+    "text": "I would recommend the following changes. First, we should add events that anybody can win, such as a slow bicycle race. Secondly, students could be in charge of the music, the commentary and the food. Finally, each team should include both teachers and students. If people had a real part to play, the day would live up to its name.",
+    "note": "Make **two or three clear suggestions**, then one sentence to finish."
+   }
+  ]
+ },
+ "useful": [
+  "The aim of this report is to…",
+  "I spoke to … students from…",
+  "The day consists of…",
+  "Most of them said that…",
+  "Several students complained that…",
+  "However, …",
+  "I would recommend…",
+  "First, … Secondly, … Finally, …",
+  "If people had…, the day would…"
+ ],
+ "think": [
+  "What happens at your school's sports day (or another school event)?",
+  "Who enjoys it? Who doesn't? Why?",
+  "What three-part phrasal verbs could you use (*put up with, run out of, look forward to…*)?",
+  "Which two or three changes would help everybody?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Aim + information",
+   "starters": [
+    "The aim of this report is to…",
+    "I spoke to…"
+   ]
+  },
+  {
+   "label": "What happens now",
+   "hint": "Facts",
+   "starters": [
+    "The day consists of…",
+    "… while the others…"
+   ]
+  },
+  {
+   "label": "What students think",
+   "hint": "Both sides",
+   "starters": [
+    "Most students said that…",
+    "However, several…"
+   ]
+  },
+  {
+   "label": "Recommendations",
+   "hint": "Two or three changes",
+   "starters": [
+    "I would recommend…",
+    "If people had…, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "My report has a heading for each part.",
+  "I described the situation before I gave my opinion.",
+  "I recommended two or three clear changes.",
+  "I used at least two three-part phrasal verbs.",
+  "I wrote between 180 and 230 words."
+ ],
+ "improve": "Check your last section: does each recommendation solve a problem that you described earlier? If not, change one of them."
+}

@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Harder Than It Looks",
+ "task": "Talk about **something that turned out to be much harder than it looked** (or much easier!): a job, a sport, a recipe, a game, a language… Say **why it looked easy**, **what really happened** and **what it taught you**. Use **the more…, the more…**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Oscar",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Six Dogs and Me",
+  "parts": [
+   {
+    "label": "Why it looked easy",
+    "text": "Last summer, I decided to earn some money by walking dogs. I'd seen people doing it in the park, strolling along with a coffee in one hand and six happy dogs in the other, and I thought it had to be by far the easiest job in the world. You walk, they walk, somebody pays you. How hard could it be?",
+    "note": "Tell us what you **expected**. A question like *How hard could it be?* makes people smile."
+   },
+   {
+    "label": "What really happened",
+    "text": "On my first morning, I learned that six dogs want to go in six directions. The big ones were no trouble. It was the little ones: the smaller the dog, the stronger its opinions. A sausage dog called Duchess simply sat down in the middle of a zebra crossing and waited for the world to come to her. The more I pulled, the heavier she became. By the time I got home, I'd lost a shoe, my dignity and, for about four minutes, a poodle.",
+    "note": "Describe **one moment** in detail. Notice *the smaller…, the stronger…*."
+   },
+   {
+    "label": "What it taught me",
+    "text": "But I went back the next day, and I discovered something. The calmer I was, the calmer they were. Dogs don't listen to your words; they listen to you. By the end of August, I could cross the whole park without anybody sitting down, not even Duchess. So now, when somebody makes a job look easy, I don't think, \"I could do that.\" I think, \"I wonder how many mornings that took.\" Thank you.",
+    "note": "What did you **learn**? Finish with an idea that is bigger than the story."
+   }
+  ]
+ },
+ "useful": [
+  "I'd seen people doing it, and I thought…",
+  "How hard could it be?",
+  "On my first day, I learned that…",
+  "The more I…, the more…",
+  "By the time I got home, I'd…",
+  "It was nowhere near as easy as…",
+  "It turned out to be by far the…",
+  "So now, when somebody…, I…"
+ ],
+ "think": [
+  "What looked easy (or difficult) before you tried it?",
+  "Which one moment shows how hard it really was?",
+  "What changed when you kept going?",
+  "What do you think now when somebody makes it look easy?"
+ ],
+ "cards": [
+  {
+   "label": "Why it looked easy",
+   "hint": "How hard could it be?"
+  },
+  {
+   "label": "What really happened",
+   "hint": "The more I…, the more…"
+  },
+  {
+   "label": "What it taught me",
+   "hint": "So now, when somebody…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I said what I expected before I tried it.",
+  "I described one moment in detail.",
+  "I used **the more…, the more…** at least once.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you pay more for food that was grown near your home? How much more?",
+  "Should every country try to grow its own food, or should it buy from the countries that do it best?",
+  "\"The more choice we have, the less happy we are.\" Do you agree?",
+  "Which everyday job is far harder than most people think?"
+ ]
+}

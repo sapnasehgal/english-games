@@ -1,0 +1,145 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 2,
+ "title": "The Village Party",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Rita, who lives in a village in Malta",
+  "script": "Hi! I'm Rita, and tonight is the big night of our village festa! This morning, my dad and my uncles put the last flags in our street. Then we had lunch at my grandmother's house. There were twenty-two people and only ten chairs! After lunch, I slept for an hour, because tonight will be very long. When the band starts to play, we'll all go to the main square. I play the trumpet in the children's band, so I'm a bit nervous. Before the fireworks, I'm going to buy some sweets for my little brother. He's four, and he hates loud noises. He always sits under a table with a cushion on his head! After the fireworks, we'll dance until midnight. Come and visit us next year!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Rita sleep after lunch?",
+    "options": [
+     "Tonight will be long.",
+     "She was ill.",
+     "She ate too much."
+    ],
+    "explain": "\"I slept for an hour, because tonight will be very long.\""
+   },
+   {
+    "type": "tf",
+    "q": "Rita plays the guitar.",
+    "answer": "false",
+    "explain": "\"I play the trumpet in the children's band.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What will Rita do before the fireworks?",
+    "options": [
+     "buy some sweets",
+     "dance with her friends",
+     "call her grandmother"
+    ],
+    "explain": "\"Before the fireworks, I'm going to buy some sweets for my little brother.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does her brother sit under a table?",
+    "options": [
+     "He doesn't like the noise.",
+     "He wants to sleep.",
+     "He's playing a game."
+    ],
+    "explain": "\"He hates loud noises.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Longest Party of the Summer",
+  "paragraphs": [
+   "In Malta, summer is the time for the festa. From the end of April to the beginning of October, there is a party in a different village almost every weekend. Every village has its own special saint, and the festa is a party for this saint. People put flags and lights in the streets, and they decorate their balconies, too.",
+   "A festa usually lasts about a week. First, there are concerts, and the village band plays in the streets. When it gets dark, there are fireworks, and they are very loud! On the last day, people carry a heavy statue of the saint through the village. The church bells ring. After that, there is more music and lots of food. Everybody loves nougat, a sweet made with nuts.",
+   "Volunteers from the village work on the festa all year. When one festa finishes, they start to plan the next one! Some villages have a children's festa, too, with a smaller statue. In 2023, the festa went on a special UNESCO list, because it brings families and neighbours together. And what do people do the day after the festa? They sleep!"
+  ],
+  "glossary": [
+   {
+    "word": "saint",
+    "meaning": "a very good person in the Christian religion",
+    "es": "santo/a",
+    "ca": "sant/a"
+   },
+   {
+    "word": "statue",
+    "meaning": "a model of a person, made of wood, stone or metal",
+    "es": "estatua",
+    "ca": "estàtua"
+   },
+   {
+    "word": "decorate",
+    "meaning": "make something beautiful with lights, flags or flowers",
+    "es": "decoran",
+    "ca": "decoren"
+   },
+   {
+    "word": "nougat",
+    "meaning": "a hard or soft sweet made with sugar and nuts",
+    "es": "turrón",
+    "ca": "torró"
+   },
+   {
+    "word": "Volunteers",
+    "meaning": "people who work for no money, because they want to help",
+    "es": "voluntarios",
+    "ca": "voluntaris"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When do villages in Malta have their festa?",
+    "options": [
+     "between April and October",
+     "every weekend in winter",
+     "only on 1 May"
+    ],
+    "explain": "\"From the end of April to the beginning of October…\""
+   },
+   {
+    "type": "tf",
+    "q": "A festa usually finishes after one day.",
+    "answer": "false",
+    "explain": "\"A festa usually lasts about a week.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happens when it gets dark?",
+    "options": [
+     "There are fireworks.",
+     "The church bells ring.",
+     "People carry a statue."
+    ],
+    "explain": "\"When it gets dark, there are fireworks.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is nougat?",
+    "options": [
+     "something sweet to eat",
+     "a kind of music",
+     "a street in the village"
+    ],
+    "explain": "\"Nougat, a sweet made with nuts.\""
+   },
+   {
+    "type": "tf",
+    "q": "The volunteers work on the festa all year.",
+    "answer": "true",
+    "explain": "\"Volunteers from the village work on the festa all year.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the festa on a UNESCO list?",
+    "options": [
+     "It brings people together.",
+     "It is the oldest party in the world.",
+     "It has the loudest fireworks."
+    ],
+    "explain": "\"Because it brings families and neighbours together.\""
+   }
+  ]
+ }
+}

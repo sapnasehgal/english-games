@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Day I Came Last",
+ "task": "Talk about **a time when you lost, failed or came last**: a race, a test, a game, a competition, a recipe… **What happened? How did you feel? What did you learn from it?** Use **three-part phrasal verbs** (*run out of, make up for, look forward to…*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Hamish",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "One C, Two S's",
+  "parts": [
+   {
+    "label": "What happened",
+    "text": "When I was eleven, I entered a spelling competition. My whole class came along to support me, and so did my grandparents, who'd driven for two hours. My first word was \"necessary\". I'd been looking forward to that moment for weeks. I was out in nine seconds.",
+    "note": "Set the scene quickly. **Build up** to the moment when it went wrong."
+   },
+   {
+    "label": "How I felt",
+    "text": "I wanted the floor to open. Instead, I had to sit on the stage, facing everybody, for an hour and a half. I went red, then white, then red again. And then something odd happened. I ran out of embarrassment. I started enjoying the words. I even clapped for the girl who won, and I meant it.",
+    "note": "How did you feel **at first**? Did the feeling **change**?"
+   },
+   {
+    "label": "What I learned",
+    "text": "On the way home, my grandad said, \"Well, you'll never forget how to spell it.\" He was right. One C, two S's. I came away with no medal, but I'd found out that the worst thing had happened, and I was still hungry. I've entered eleven competitions since then, and I've lost nine. I highly recommend it. Thank you.",
+    "note": "What did you **take away** from it? Would you do it again?"
+   }
+  ]
+ },
+ "useful": [
+  "When I was…, I entered…",
+  "I'd been looking forward to… for…",
+  "I was out in… seconds.",
+  "I wanted the floor to open.",
+  "And then something odd happened.",
+  "I came away with…",
+  "I found out that…",
+  "I highly recommend it."
+ ],
+ "think": [
+  "When did you lose, fail or come last?",
+  "Who was there? What went wrong, and how quickly?",
+  "How did you feel at first? Did it change?",
+  "What do you know now that you didn't know before?"
+ ],
+ "cards": [
+  {
+   "label": "What happened",
+   "hint": "I was out in…"
+  },
+  {
+   "label": "How I felt",
+   "hint": "At first… And then…"
+  },
+  {
+   "label": "What I learned",
+   "hint": "I came away with…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I built up to the moment when it went wrong.",
+  "I described how my feelings changed.",
+  "I used at least two three-part phrasal verbs.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Who do you look up to? Why?",
+  "Do we learn more from winning or from losing?",
+  "Should schools give prizes to everybody, or only to the winners?",
+  "How much pressure is too much for a young athlete or musician?"
+ ]
+}

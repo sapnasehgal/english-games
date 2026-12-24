@@ -1,0 +1,149 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Seeing without Being Seen",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Victor, a carpenter who restores old balconies in Valletta",
+  "script": "People think that I repair wood. What I really repair is gossip. My grandmother lived behind one of these balconies for sixty years, and much as she enjoyed television, it never stood a chance against the street. She knew who was late for work, who had quarrelled with whom, and exactly how long the doctor had stayed. And nobody ever saw her; they only saw the curtain moving. When I take an old balcony apart, I find the evidence: hairpins, love letters and, once, a complete set of false teeth. Beautiful though they are, these balconies are hard work. They need painting every few years, and the sun and the salt never take a day off. So a generation ago, plenty of owners replaced them with aluminium. Everyone's very rude about those people nowadays, but I can't bring myself to be. If you had four children and a leaking roof, would you spend your savings on a box for watching the neighbours? The grants have helped, I'm glad to say, and I've now got two apprentices. They're excellent, albeit permanently on their phones. My grandmother would have understood, I think. It's the same thing, isn't it? Looking at other people's lives without being seen.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Victor mean when he says that he repairs gossip?",
+    "options": [
+     "Balconies were places for watching other people.",
+     "His customers like to tell him their secrets.",
+     "He collects old stories about the street."
+    ],
+    "explain": "\"She knew who was late for work, who had quarrelled with whom…\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is his attitude to the owners who chose aluminium?",
+    "options": [
+     "He understands why they did it.",
+     "He blames them for ruining the city.",
+     "He finds their bad taste amusing."
+    ],
+    "explain": "\"Everyone's very rude about those people nowadays, but I can't bring myself to be.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Nobody is learning how to do Victor's job.",
+    "answer": "false",
+    "explain": "\"I've now got two apprentices.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Victor learned his trade from his grandfather.",
+    "answer": "ng",
+    "explain": "He talks about his grandmother, but he doesn't say who taught him."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Box Full of Secrets",
+  "paragraphs": [
+   "Walk down any street in Valletta and you may have the feeling that somebody is watching you. Somebody may well be. Above your head, one on top of another like brightly painted wardrobes, hang the enclosed wooden balconies for which Malta's capital is famous. They are so common that local people scarcely notice them. Visitors photograph little else.",
+   "Maltese though they look, their story probably began elsewhere. Their ancestor is thought to be the muxrabija (say \"moosh-ra-BEE-ya\"), a screened window from the Arab world that allowed the people inside, and women in particular, to see out without being seen. A handful of stone ones still survive in Malta. The wooden version became fashionable in Valletta in the late seventeenth and eighteenth centuries, first on palaces and later on humbler houses, and before long a balcony was a way of telling the whole street how well you were doing. Even the stone supports underneath had a job to do. Many were carved into ugly faces with their tongues sticking out, to frighten away the evil eye.",
+   "For all their elegance, the balconies were thoroughly practical, too. They kept the heat out in August and the wind out in January, and they added a precious square metre or two to a crowded home. When indoor toilets arrived, many families, short of space, had theirs installed in the balcony, behind a small wooden screen. However basic the plumbing may have been, the view must have been superb.",
+   "Then came the age of convenience. Between the 1960s and the 1990s, many of the old balconies were replaced by open stone terraces or by aluminium, which never needs painting. Much as people love a wooden balcony, somebody has to pay for it, and a new one can cost anything from 2,000 to 10,000 euros. In recent years, the authorities have tried to turn the tide. In one part of Valletta, a scheme funded largely by the European Union has paid the entire cost of repairing or replacing them.",
+   "Some architects now put wooden balconies on brand-new buildings. This delights many of their clients and irritates a number of critics, who regard them as fakes. However charming the old ones may be, they argue, copying them is dishonest. It is a fair point, albeit one that is easier to make if you have never stood behind the glass on a stormy evening with a cup of tea, watching an entire street without its knowledge. Most architecture is made to be looked at. A balcony like this one was always meant to be looked out of."
+  ],
+  "glossary": [
+   {
+    "word": "ancestor",
+    "meaning": "an earlier thing or person from which later ones developed",
+    "es": "antepasado",
+    "ca": "avantpassat"
+   },
+   {
+    "word": "humbler",
+    "meaning": "simpler and poorer",
+    "es": "más modestas",
+    "ca": "més modestes"
+   },
+   {
+    "word": "evil eye",
+    "meaning": "a look that is believed to bring bad luck",
+    "es": "mal de ojo",
+    "ca": "mal d'ull"
+   },
+   {
+    "word": "convenience",
+    "meaning": "the quality of being easy and saving time",
+    "es": "comodidad",
+    "ca": "comoditat"
+   },
+   {
+    "word": "turn the tide",
+    "meaning": "change the direction in which things are going",
+    "es": "cambiar el rumbo",
+    "ca": "capgirar la situació"
+   },
+   {
+    "word": "fakes",
+    "meaning": "copies that pretend to be real",
+    "es": "imitaciones, falsificaciones",
+    "ca": "imitacions, falsificacions"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the first paragraph suggest about local people?",
+    "options": [
+     "They have stopped paying attention to the balconies.",
+     "They dislike being photographed by visitors.",
+     "They are proud of how many balconies there are."
+    ],
+    "explain": "\"They are so common that local people scarcely notice them.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The idea of an enclosed balcony was probably invented in Malta.",
+    "answer": "false",
+    "explain": "\"Their story probably began elsewhere.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why were ugly faces carved under many balconies?",
+    "options": [
+     "to protect the house from bad luck",
+     "to show who owned the building",
+     "to frighten away birds and thieves"
+    ],
+    "explain": "\"To frighten away the evil eye.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did many owners give up their wooden balconies?",
+    "options": [
+     "Wood is expensive and needs a lot of care.",
+     "Wood was no longer available on the island.",
+     "The authorities said that they were dangerous."
+    ],
+    "explain": "\"Somebody has to pay for it\"; aluminium \"never needs painting\"."
+   },
+   {
+    "type": "tfng",
+    "q": "New buildings in Malta sometimes have wooden balconies.",
+    "answer": "true",
+    "explain": "\"Some architects now put wooden balconies on brand-new buildings.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's final point?",
+    "options": [
+     "The value of a balcony lies in the view from inside it.",
+     "Modern buildings should never have traditional features.",
+     "The critics have understood something that others haven't."
+    ],
+    "explain": "\"A balcony like this one was always meant to be looked out of.\""
+   }
+  ]
+ }
+}

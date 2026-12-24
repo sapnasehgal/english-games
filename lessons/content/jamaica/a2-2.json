@@ -1,0 +1,141 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 2,
+ "title": "The Waterfall You Can Climb",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Jada, a guide at Dunn's River Falls",
+  "script": "Good morning, everybody! I'm Jada, and I'm your guide today. First, please put on your water shoes, because the rocks are slippery. Where do we start? At the bottom, on the beach! Then we go up, very slowly, to the top. There isn't a lift, sorry! Now, everybody, take the hand of the person next to you. Good! We're a chain, and nobody lets go. Last week, a man climbed with his phone in his hand. He wanted to make a video. Where's that phone now? I think it's in Cuba! So please leave your phones in the lockers. Are you ready? The water's cold, but you're going to laugh a lot. One, two, three… let's go!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where does the climb start?",
+    "options": [
+     "On the beach.",
+     "At the top.",
+     "In the car park."
+    ],
+    "explain": "\"At the bottom, on the beach!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people need water shoes?",
+    "options": [
+     "Because the rocks are slippery.",
+     "Because the sand is hot.",
+     "Because the water is dirty."
+    ],
+    "explain": "\"Please put on your water shoes, because the rocks are slippery.\""
+   },
+   {
+    "type": "tf",
+    "q": "The people in the group hold hands.",
+    "answer": "true",
+    "explain": "\"Take the hand of the person next to you.\""
+   },
+   {
+    "type": "tf",
+    "q": "The man made a very good video.",
+    "answer": "false",
+    "explain": "\"Where's that phone now? I think it's in Cuba!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Waterfall You Can Climb",
+  "paragraphs": [
+   "In most places, people look at waterfalls and take photos. In Jamaica, you can climb one! Dunn's River Falls is near the town of Ocho Rios. The river comes down to the sea over big rocks, and they look like giant stairs. At the bottom, there is a beautiful beach.",
+   "The climb starts on the beach and finishes at the top. It takes about an hour. You walk up through the water, and a guide shows you the way. Many people hold hands, because the rocks are slippery. You can also swim in the small pools. You need a swimsuit and water shoes, and you need to like cold water!",
+   "How do you get there from Kingston? It's too far to go on foot, but you can go by car or by coach. Many people get on the coach in the morning and get off in Ocho Rios about two hours later. Then they go to the falls by taxi. In the evening, they get on the coach again. Their hair is wet, their legs are tired, and they are very, very happy."
+  ],
+  "glossary": [
+   {
+    "word": "waterfalls",
+    "meaning": "places where a river falls down over rocks",
+    "es": "cascadas, cataratas",
+    "ca": "cascades, salts d'aigua"
+   },
+   {
+    "word": "stairs",
+    "meaning": "steps that go up or down in a building",
+    "es": "escaleras",
+    "ca": "escales"
+   },
+   {
+    "word": "slippery",
+    "meaning": "wet and difficult to walk on",
+    "es": "resbaladizo/a",
+    "ca": "relliscós/osa"
+   },
+   {
+    "word": "swimsuit",
+    "meaning": "the clothes that you wear to swim",
+    "es": "bañador",
+    "ca": "banyador"
+   },
+   {
+    "word": "coach",
+    "meaning": "a comfortable bus for long trips",
+    "es": "autocar",
+    "ca": "autocar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is special about Dunn's River Falls?",
+    "options": [
+     "People can climb it.",
+     "The water is hot.",
+     "It is inside a building."
+    ],
+    "explain": "\"In Jamaica, you can climb one!\""
+   },
+   {
+    "type": "tf",
+    "q": "The river goes down to the sea.",
+    "answer": "true",
+    "explain": "\"The river comes down to the sea over big rocks.\""
+   },
+   {
+    "type": "tf",
+    "q": "The climb takes all day.",
+    "answer": "false",
+    "explain": "\"It takes about an hour.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who shows people the way?",
+    "options": [
+     "A guide.",
+     "A taxi driver.",
+     "A map."
+    ],
+    "explain": "\"A guide shows you the way.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How do many people travel from Kingston to Ocho Rios?",
+    "options": [
+     "By coach.",
+     "By boat.",
+     "On foot."
+    ],
+    "explain": "\"Many people get on the coach in the morning…\""
+   },
+   {
+    "type": "mcq",
+    "q": "How do people feel in the evening?",
+    "options": [
+     "Tired but happy.",
+     "Hungry and angry.",
+     "Cold and bored."
+    ],
+    "explain": "\"Their legs are tired, and they are very, very happy.\""
+   }
+  ]
+ }
+}

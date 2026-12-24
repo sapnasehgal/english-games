@@ -1,0 +1,145 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 2,
+ "title": "A Waterfall at the Airport",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Priya, who is leaving a voice message for her cousin Dev",
+  "script": "Hi Dev, it's Priya! I'm at Changi Airport, but your plane will probably be an hour late. Don't worry! I won't be bored. I'm in Jewel, next to the giant waterfall. It's amazing! I think I'll have an ice cream first. Then maybe I'll walk in the garden. When you arrive, you'll probably be tired and hungry, so we'll have dinner here. You won't need any money, because I'll pay. After that, we'll watch the light show on the water. I'm sure you'll love it! Oh, and one more thing. There are a lot of people here, so maybe you won't see me. Look for a big yellow hat. That's me! See you soon!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Priya waiting at the airport?",
+    "options": [
+     "Dev's plane is late.",
+     "Her plane is late.",
+     "The restaurant is closed."
+    ],
+    "explain": "\"Your plane will probably be an hour late.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Priya want to do first?",
+    "options": [
+     "have an ice cream",
+     "walk in the garden",
+     "watch the light show"
+    ],
+    "explain": "\"I think I'll have an ice cream first.\""
+   },
+   {
+    "type": "tf",
+    "q": "Dev will pay for dinner.",
+    "answer": "false",
+    "explain": "\"You won't need any money, because I'll pay.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How will Dev find Priya?",
+    "options": [
+     "She's wearing a yellow hat.",
+     "She's next to a yellow door.",
+     "She has a big sign."
+    ],
+    "explain": "\"Look for a big yellow hat. That's me!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Forest inside a Building",
+  "paragraphs": [
+   "Most people don't like waiting at airports, but Changi Airport in Singapore is different. Next to the terminals, there is a round building with a roof of glass and steel. It is called Jewel. Inside, there are shops, restaurants, a hotel and a forest with about 2,000 trees. And in the middle, there is a waterfall!",
+   "The water falls 40 metres from a big hole in the roof. When Jewel opened in 2019, this was the tallest indoor waterfall in the world. It often rains in Singapore, and the building collects the rainwater and uses it again and again. In the evening, there is a show with lights and music. A train goes through the building, too, so passengers can see the waterfall from their seats.",
+   "You don't need a plane ticket to visit Jewel. Everybody can go in! What will airports be like in the future? They will probably have more trees, and maybe robots will carry our bags. But one thing won't change: somebody will always lose a suitcase!"
+  ],
+  "glossary": [
+   {
+    "word": "terminals",
+    "meaning": "the buildings at an airport where passengers arrive and leave",
+    "es": "terminales",
+    "ca": "terminals"
+   },
+   {
+    "word": "steel",
+    "meaning": "a very strong metal",
+    "es": "acero",
+    "ca": "acer"
+   },
+   {
+    "word": "indoor",
+    "meaning": "inside a building",
+    "es": "interior, cubierto",
+    "ca": "interior, cobert"
+   },
+   {
+    "word": "collects",
+    "meaning": "gets something and keeps it in one place",
+    "es": "recoge",
+    "ca": "recull"
+   },
+   {
+    "word": "suitcase",
+    "meaning": "a big bag for your clothes when you travel",
+    "es": "maleta",
+    "ca": "maleta"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is Jewel?",
+    "options": [
+     "a building at the airport",
+     "a very big plane",
+     "a forest near the city"
+    ],
+    "explain": "\"Next to the terminals, there is a round building… It is called Jewel.\""
+   },
+   {
+    "type": "tf",
+    "q": "There are a lot of trees inside Jewel.",
+    "answer": "true",
+    "explain": "\"A forest with about 2,000 trees.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where does the water come from?",
+    "options": [
+     "the rain",
+     "the sea",
+     "a river"
+    ],
+    "explain": "\"The building collects the rainwater and uses it again and again.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can visitors watch in the evening?",
+    "options": [
+     "a light show",
+     "a film",
+     "a football match"
+    ],
+    "explain": "\"In the evening, there is a show with lights and music.\""
+   },
+   {
+    "type": "tf",
+    "q": "You need a plane ticket to go into Jewel.",
+    "answer": "false",
+    "explain": "\"You don't need a plane ticket to visit Jewel. Everybody can go in!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think about airports in the future?",
+    "options": [
+     "Maybe robots will help passengers.",
+     "They won't have any shops.",
+     "They will be smaller than today."
+    ],
+    "explain": "\"Maybe robots will carry our bags.\""
+   }
+  ]
+ }
+}

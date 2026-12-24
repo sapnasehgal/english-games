@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Letter of application",
+ "title": "Choose Me!",
+ "task": "You have seen this announcement: **\"Young Creators' Week: a free one-week summer program for people who love music, dance, film, art or game design. Places are limited! Tell us about your experience, what you would like to learn and why we should choose you.\"** Write your **letter of application**. Choose something you really do or would really like to learn, and give **real examples from your own life**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Application: Young Creators' Week",
+  "parts": [
+   {
+    "label": "Why I'm writing",
+    "text": "Dear Program Director, I am writing to apply for a place in Young Creators' Week, which I saw advertised at my school. I am sixteen, and I have been drumming for five years: mostly on real drums, and occasionally on my desk.",
+    "note": "Say **what** you are applying for and **where** you saw it. Introduce yourself in one sentence."
+   },
+   {
+    "label": "My experience",
+    "text": "At the moment, I play in a band with three friends. Our school lets us use the music room on Fridays, but we are not allowed to play after five o'clock, so I also practice at home with headphones. Last spring, we performed at a charity event, where I was made to introduce the songs because nobody else would. To my surprise, I really enjoyed it.",
+    "note": "Give **real examples**, not just adjectives. *I was made to…* shows a challenge."
+   },
+   {
+    "label": "What I'd like to learn",
+    "text": "Although I am confident on stage, I have never written a complete song, and I would love to learn how rhythm and lyrics work together. I am also interested in recording, as my own recordings still sound as if they had been made inside a washing machine.",
+    "note": "Show that you **need** the program. A light touch of humor is fine."
+   },
+   {
+    "label": "Why me?",
+    "text": "I believe I would be a good member of the group because I am reliable, I listen to other people's ideas and I do not give up easily. I would be happy to send you a recording. Thank you for considering my application. I look forward to hearing from you. Sincerely, Leah Adler",
+    "note": "Two or three **strengths**, a polite thank-you and a formal ending."
+   }
+  ]
+ },
+ "useful": [
+  "I am writing to apply for…",
+  "I saw your announcement in / on…",
+  "I have been … for … years.",
+  "At the moment, I…",
+  "Last year, I was asked to…",
+  "Although I…, I have never…",
+  "I would love to learn how to…",
+  "I believe I would be a good member of the group because…",
+  "I look forward to hearing from you."
+ ],
+ "think": [
+  "What will you apply for: music, dance, film, art or game design? Why?",
+  "What have you already done? Think of two real examples.",
+  "What can't you do yet? What would you like to learn?",
+  "What are you like to work with? Why should they choose you?"
+ ],
+ "plan": [
+  {
+   "label": "Why I'm writing",
+   "hint": "What you're applying for + who you are",
+   "starters": [
+    "I am writing to apply for…",
+    "I am…, and I have been…"
+   ]
+  },
+  {
+   "label": "My experience",
+   "hint": "Two real examples",
+   "starters": [
+    "At the moment, I…",
+    "Last year, I was asked to…"
+   ]
+  },
+  {
+   "label": "What I'd like to learn",
+   "hint": "What you can't do yet",
+   "starters": [
+    "Although I…, I have never…",
+    "I would love to learn how to…"
+   ]
+  },
+  {
+   "label": "Why me?",
+   "hint": "Strengths + thank you + ending",
+   "starters": [
+    "I believe I would be…",
+    "I look forward to hearing from you."
+   ]
+  }
+ ],
+ "checklist": [
+  "I said what I'm applying for and where I saw it.",
+  "I gave at least two real examples of my experience.",
+  "I said what I would like to learn, and why.",
+  "My style is formal and polite, with a formal ending.",
+  "I used **make, let, be allowed to** or **be supposed to** at least once."
+ ],
+ "improve": "Find one adjective about yourself (*I'm creative, I'm hard-working*) and add **proof**: *I'm hard-working: last year, I…*"
+}

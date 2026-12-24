@@ -1,0 +1,97 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Letter",
+ "title": "Dear Neighbour",
+ "task": "Something that **a neighbour** does is driving you mad: a drum kit, a cockerel, a smell, a hedge, a car alarm… Write a **letter** to them (real or invented). Describe the problem **politely**, show that you **understand their side**, and **suggest a solution** that you could both live with. Your aim is to solve the problem without starting a war!",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "About Elvis",
+  "parts": [
+   {
+    "label": "A friendly start",
+    "text": "Dear Mr and Mrs Lindqvist, I am writing from number 14, the house with the yellow door and the tired-looking people. First of all, welcome to Mill Lane. It is a pleasure to see lights in your windows, and the lemon cake that appeared on our doorstep on the day you moved in was a triumph.",
+    "note": "Say **who you are** and begin with something **kind** (and true)."
+   },
+   {
+    "label": "The problem",
+    "text": "This brings me, with some embarrassment, to Elvis. Much as we admire him, and handsome though he undoubtedly is, he has begun to sing at ten to four every morning. We have tried closed windows, earplugs and, in my father's case, a motorcycle helmet. However hard we try, he gets through. My sister has her final exams in three weeks, and she can now recognise the exact moment at which he takes a breath.",
+    "note": "Describe the problem with **facts and humour**, not with insults. Concession phrases keep it polite."
+   },
+   {
+    "label": "Their side",
+    "text": "I do understand that a cockerel cannot be switched off. I also realise that your house was a farm until 1960, so he arguably has more right to be here than we do. For all our complaining, we would not want him to leave. My grandmother says that the lane has sounded like a lane again since he arrived.",
+    "note": "Show that you can see **their point of view**."
+   },
+   {
+    "label": "A solution",
+    "text": "Might I suggest a compromise? I have read that cockerels stay quiet for longer if they sleep somewhere dark. My father, who is a carpenter (albeit an exhausted one), would be delighted to build Elvis a night shelter at the far end of your garden. We already have the wood. All we would ask in return is silence until seven and, if it isn't too much trouble, the recipe for that cake. With very best wishes from your neighbours at number 14, Astrid Holm",
+    "note": "Offer something **practical**, ask for something in return, and end warmly."
+   }
+  ]
+ },
+ "useful": [
+  "I am writing from number…",
+  "First of all, …",
+  "This brings me, with some embarrassment, to…",
+  "Much as we admire…, …",
+  "However hard we try, …",
+  "I do understand that…",
+  "For all our complaining, …",
+  "Might I suggest a compromise?",
+  "All we would ask in return is…",
+  "With very best wishes, …"
+ ],
+ "think": [
+  "What is the problem? When does it happen? What have you tried?",
+  "What kind thing can you say first?",
+  "How does it look from their side?",
+  "What could you offer? What would you ask for in return?"
+ ],
+ "plan": [
+  {
+   "label": "A friendly start",
+   "hint": "Who you are + something kind",
+   "starters": [
+    "I am writing from…",
+    "First of all, …"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "Facts and humour",
+   "starters": [
+    "This brings me… to…",
+    "Much as we…"
+   ]
+  },
+  {
+   "label": "Their side",
+   "hint": "Show that you understand",
+   "starters": [
+    "I do understand that…",
+    "For all our…, …"
+   ]
+  },
+  {
+   "label": "A solution",
+   "hint": "Offer + ask + goodbye",
+   "starters": [
+    "Might I suggest…?",
+    "All we would ask in return is…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My letter begins and ends in a friendly way.",
+  "I described the problem with facts, not insults.",
+  "I showed that I understand my neighbour's side.",
+  "I used at least three of these: **much as, however** + adjective, adjective + **though, for all, albeit**.",
+  "I wrote between 250 and 320 words."
+ ],
+ "improve": "Find a sentence that sounds like an accusation (*You always…*) and rewrite it so that **you** are the subject: ***We have found it difficult to** sleep since…*"
+}

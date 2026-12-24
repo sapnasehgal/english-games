@@ -1,0 +1,142 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Taught, Made, Forbidden",
+ "topic": "Verb patterns in the passive",
+ "explain": [
+  "Verbs with **two objects** (*teach, give, offer, award, tell, ask, deny*) usually make the **person** the subject: *Visitors **are taught** a new word. They **were denied** the chance to speak.*",
+  "***make*** changes. Active: *They **made** us **wait**.* Passive: *We **were made to wait**.* (with **to**!)",
+  "***let*** has no passive with this meaning. Use **be allowed to** or **be permitted to**: *We **weren't allowed to** speak.*",
+  "Learn the pattern with the verb: be **forbidden / encouraged / forced / expected to do** · be **discouraged / prevented / banned from doing** · be **punished / praised for doing**.",
+  "Passive infinitives and *-ing* forms: *She hopes **to be awarded** a scholarship. · Nobody likes **being told** what to think.*"
+ ],
+ "examples": [
+  {
+   "en": "Emma **was given the news** in Nairobi.",
+   "note": "The person is the subject; the news stays after the verb."
+  },
+  {
+   "en": "Pupils **were made to do** hard labour.",
+   "note": "be made + to + infinitive"
+  },
+  {
+   "en": "Children **were punished for speaking** their own language.",
+   "note": "preposition + -ing after be punished"
+  },
+  {
+   "en": "She remembers **being encouraged to sing** by her teacher.",
+   "note": "remember + being + past participle"
+  }
+ ],
+ "es": "En español no se puede decir *fui dado un premio*, pero en inglés la persona puede ser el sujeto: *I **was given** a prize.* ¡Ojo!: *make* + infinitivo sin *to* en activa (*they made me **go***), pero **con *to*** en pasiva (*I was made **to go***).",
+ "ca": "En català no es pot dir *vaig ser donat un premi*, però en anglès la persona pot ser el subjecte: *She **was offered** a job.* Compte!: *make* + infinitiu sense *to* en activa (*he made us **wait***), però **amb *to*** en passiva (*we were made **to wait***).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "At the old school, the children were made ___ in silence.",
+   "options": [
+    "to eat",
+    "eat",
+    "eating"
+   ],
+   "explain": "Passive of *make*: **be made to do**."
+  },
+  {
+   "type": "mcq",
+   "q": "For years, she was ___ the chance to study in her own language.",
+   "options": [
+    "denied",
+    "prevented",
+    "banned"
+   ],
+   "explain": "*deny* takes two objects: *be **denied** the chance*. (*prevented **from***, *banned **from***)"
+  },
+  {
+   "type": "mcq",
+   "q": "Nobody enjoys ___ what to think.",
+   "options": [
+    "being told",
+    "to be told",
+    "telling"
+   ],
+   "explain": "*enjoy* + **-ing**, in the passive: **being told**."
+  },
+  {
+   "type": "gap",
+   "q": "They didn't let us take photos. = We weren't ___ to take photos.",
+   "answer": "allowed",
+   "accept": [
+    "permitted"
+   ],
+   "explain": "*let* has no passive here: **be allowed to** / **be permitted to**."
+  },
+  {
+   "type": "gap",
+   "q": "In the past, many pupils were discouraged ___ using their first language.",
+   "answer": "from",
+   "explain": "be discouraged **from** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "She is hoping to ___ awarded a scholarship next year.",
+   "answer": "be",
+   "explain": "Passive infinitive: to **be** + past participle."
+  },
+  {
+   "type": "fix",
+   "q": "We were made wait outside for an hour.",
+   "answer": "We were made to wait outside for an hour.",
+   "explain": "In the passive, *make* needs **to**: *made **to wait***."
+  },
+  {
+   "type": "fix",
+   "q": "I was let to stay up late on Fridays.",
+   "answer": "I was allowed to stay up late on Fridays.",
+   "accept": [
+    "I was permitted to stay up late on Fridays.",
+    "They let me stay up late on Fridays.",
+    "My parents let me stay up late on Fridays."
+   ],
+   "explain": "*let* has no passive with this meaning: **was allowed to**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Listeners",
+    "all",
+    "over",
+    "the",
+    "world",
+    "were",
+    "taught",
+    "a",
+    "new",
+    "word"
+   ],
+   "answer": "Listeners all over the world were taught a new word",
+   "accept": [
+    "Listeners all over the world were taught a new word."
+   ],
+   "explain": "The people (*listeners*) are the subject; *a new word* stays after the verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "was",
+    "punished",
+    "for",
+    "speaking",
+    "his",
+    "own",
+    "language"
+   ],
+   "answer": "He was punished for speaking his own language",
+   "accept": [
+    "He was punished for speaking his own language."
+   ],
+   "explain": "be punished **for** + **-ing**."
+  }
+ ]
+}

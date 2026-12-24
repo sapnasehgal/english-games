@@ -1,0 +1,141 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 2,
+ "title": "Be That as It May",
+ "topic": "-ever words and fixed subjunctives",
+ "explain": [
+  "**whoever, whatever, whichever, whenever, wherever, however** = it doesn't matter who, what, which…: ***Whatever** you do, don't look down. **However long** it takes, I'll wait.*",
+  "They can also mean *the person who, the thing that*: ***Whoever** wrote this knows Malta well. Take **whichever** you like.*",
+  "With **may**, the tone becomes more formal or literary: *whatever the critics **may** say, wherever it **may** be*.",
+  "English also keeps a small museum of **fixed subjunctives**: *be that as it may* (= even so), *come what may* (= whatever happens), *so be it* (= I accept it), *suffice it to say* (= I'll say only this), *far be it from me to…* (= I don't want to seem to…).",
+  "You can't change their words or their word order, and one per page is plenty. They sound formal or, used playfully, wonderfully grand."
+ ],
+ "examples": [
+  {
+   "en": "**Whoever** you ask, you'll get the same answer.",
+   "note": "= it doesn't matter who you ask"
+  },
+  {
+   "en": "The film is absurd. **Be that as it may**, I cried twice.",
+   "note": "= even so"
+  },
+  {
+   "en": "**Far be it from me to** criticise, but your shoes are on the wrong feet.",
+   "note": "a polite way to begin a criticism"
+  },
+  {
+   "en": "If they never forgive me, **so be it**.",
+   "note": "= I accept it"
+  }
+ ],
+ "es": "*Sea quien sea* = **whoever** it is; *pase lo que pase* = **whatever** happens / **come what may**; *sea como sea* = **be that as it may**; *que así sea* = **so be it**. ¡Ojo! *Por muy cansado que estés* = ***however tired** you are* (no *however you are tired*). Y no digas *no matter whatever*: elige uno.",
+ "ca": "*Sigui qui sigui* = **whoever** it is; *passi el que passi* = **whatever** happens / **come what may**; *sigui com sigui* = **be that as it may**; *que així sigui* = **so be it**. Compte! *Per cansat que estiguis* = ***however tired** you are* (no *however you are tired*). I no diguis *no matter whatever*: tria'n un.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ told you that was playing a joke on you.",
+   "options": [
+    "Whoever",
+    "Whatever",
+    "However"
+   ],
+   "explain": "= the person who: **Whoever**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ hard I try, I can't keep a straight face.",
+   "options": [
+    "However",
+    "Whatever",
+    "Wherever"
+   ],
+   "explain": "**However** + adverb."
+  },
+  {
+   "type": "mcq",
+   "q": "The critics hated it. ___, I laughed until I cried.",
+   "options": [
+    "Be that as it may",
+    "Be it as that may",
+    "So it be"
+   ],
+   "explain": "Fixed phrase, fixed word order."
+  },
+  {
+   "type": "gap",
+   "q": "Here are two umbrellas. Take ___ you prefer.",
+   "answer": "whichever",
+   "accept": [
+    "whichever one",
+    "whatever"
+   ],
+   "explain": "A choice from a small group: **whichever**."
+  },
+  {
+   "type": "gap",
+   "q": "Come ___ may, I'll be in the front row at your concert.",
+   "answer": "what",
+   "explain": "Fixed phrase: **come what may**."
+  },
+  {
+   "type": "gap",
+   "q": "I won't go into detail. ___ it to say that the cake exploded.",
+   "answer": "Suffice",
+   "explain": "Fixed phrase: **suffice it to say**."
+  },
+  {
+   "type": "fix",
+   "q": "No matter whatever you say, I won't change my mind.",
+   "answer": "Whatever you say, I won't change my mind.",
+   "accept": [
+    "No matter what you say, I won't change my mind."
+   ],
+   "explain": "Choose one: **whatever** or **no matter what**."
+  },
+  {
+   "type": "fix",
+   "q": "However you are tired, you must finish the race.",
+   "answer": "However tired you are, you must finish the race.",
+   "accept": [
+    "No matter how tired you are, you must finish the race."
+   ],
+   "explain": "**However** + adjective + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Whatever",
+    "happens,",
+    "don't",
+    "open",
+    "that",
+    "door"
+   ],
+   "answer": "Whatever happens, don't open that door",
+   "accept": [
+    "Whatever happens, don't open that door."
+   ],
+   "explain": "**Whatever** + verb, then the main sentence."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Far",
+    "be",
+    "it",
+    "from",
+    "me",
+    "to",
+    "criticise",
+    "your",
+    "singing"
+   ],
+   "answer": "Far be it from me to criticise your singing",
+   "accept": [
+    "Far be it from me to criticise your singing."
+   ],
+   "explain": "Fixed phrase + verb."
+  }
+ ]
+}

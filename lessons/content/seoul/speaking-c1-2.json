@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Best Age to Be",
+ "task": "Give a talk answering the question **\"What is the best age to be?\"** Start with **the popular answer**, then defend **your own answer** with evidence from **a real person** you know (it could be you!), and finish by saying **what age really tells us**, and what it doesn't. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Nadia",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "In Defense of Seventy-Eight",
+  "parts": [
+   {
+    "label": "The popular answer",
+    "text": "If you ask people what the best age to be is, most of them will say something in their twenties. You're old enough to decide everything and young enough to recover from it by breakfast. It sounds convincing, until you actually talk to somebody who's twenty-three and sharing a kitchen with five strangers.",
+    "note": "Begin with what **most people** think, then create a small doubt."
+   },
+   {
+    "label": "My answer",
+    "text": "My own candidate is seventy-eight, and I have evidence: my grandfather. He's entitled to cheap train tickets, a discount at the movies and, in his opinion, the last word in every argument. He isn't required to be anywhere before ten. He has taken up the trumpet, which his neighbors are obliged to put up with. And he told me recently that he stopped worrying about what people thought of him at about sixty, and that his only regret was not having started sooner.",
+    "note": "Use a **real person** and precise details. Formal words (*entitled to, obliged to*) sound funny in an informal talk."
+   },
+   {
+    "label": "What age really tells us",
+    "text": "Of course, it isn't that simple. He's been lucky with his health, and plenty of people his age haven't. But that's rather my point. Your age is just the number of times you've been around the sun. It can tell you whether you're eligible for a bus pass. It can't tell you whether you're enjoying the ride. Thank you.",
+    "note": "Admit that there's **another side**, then finish with one memorable sentence."
+   }
+  ]
+ },
+ "useful": [
+  "If you ask people…, most of them will say…",
+  "It sounds convincing, until…",
+  "My own candidate is…",
+  "I have evidence:",
+  "He's / She's entitled to…",
+  "He / She isn't required to…",
+  "Of course, it isn't that simple.",
+  "But that's rather my point."
+ ],
+ "think": [
+  "What do most people think is the best age? Are they right?",
+  "What age would you choose? Who is your evidence?",
+  "What are the disadvantages of that age?",
+  "What can a number tell us about a person? What can't it?"
+ ],
+ "cards": [
+  {
+   "label": "The popular answer",
+   "hint": "Most people say… Why?"
+  },
+  {
+   "label": "My answer",
+   "hint": "My evidence: a real person"
+  },
+  {
+   "label": "What age really tells us",
+   "hint": "It can… · It can't…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I started with the popular answer and questioned it.",
+  "I used a real person as evidence.",
+  "I used at least two formal expressions (**entitled to, required to, eligible for**…).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should people be entitled to vote at sixteen? Why, or why not?",
+  "When is it rude to ask someone's age where you live? When is it useful?",
+  "If you could officially be two years younger, would you want to be?",
+  "Which rule about age in your country makes no sense to you?"
+ ]
+}

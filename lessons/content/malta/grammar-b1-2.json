@@ -1,0 +1,144 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 2,
+ "title": "Unless You're Hungry",
+ "topic": "unless, as long as, in case",
+ "explain": [
+  "**unless** = if … not: *We do the show every day **unless** the wind is too strong.* (= if the wind isn't too strong)",
+  "**as long as** = only if: *You can borrow my bike **as long as** you bring it back.*",
+  "**in case** = because something might happen. You do it **before**, to be safe: *Take a jacket **in case** it gets cold.*",
+  "After all three, use the **present simple** to talk about the future, not *will*: *unless it **rains**, as long as you **are** careful, in case we **need** it.*",
+  "**in case** and **if** are different! *Take an umbrella **in case** it rains.* (= take it now) *Open your umbrella **if** it rains.* (= only when it rains)"
+ ],
+ "examples": [
+  {
+   "en": "My niece won't speak to me **unless** I take off my beard.",
+   "note": "= if I don't take off my beard"
+  },
+  {
+   "en": "It's a great job, **as long as** you like children.",
+   "note": "= only if you like children"
+  },
+  {
+   "en": "I carry another beard **in case** the first one falls into the sea.",
+   "note": "= because it might fall"
+  },
+  {
+   "en": "**Unless** we hurry, we'll miss the boat.",
+   "note": "unless + present, then will"
+  }
+ ],
+ "es": "*A menos que / a no ser que* = **unless**; *siempre que / con tal de que* = **as long as**; *por si (acaso)* = **in case**. En español usamos el subjuntivo (*a menos que **llueva***); en inglés, el **presente simple**: *unless it **rains***. Y no pongas *not* después de *unless*: ya es negativo.",
+ "ca": "*Tret que / si no és que* = **unless**; *sempre que / mentre* = **as long as**; *per si (de cas)* = **in case**. En català fem servir el subjuntiu (*tret que **plogui***); en anglès, el **present simple**: *unless it **rains***. I no posis *not* després de *unless*: ja és negatiu.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Take some water ___ you get thirsty on the way.",
+   "options": [
+    "in case",
+    "unless",
+    "as long as"
+   ],
+   "explain": "You might get thirsty: **in case**."
+  },
+  {
+   "type": "mcq",
+   "q": "You can use my laptop ___ you don't eat near it.",
+   "options": [
+    "as long as",
+    "unless",
+    "in case"
+   ],
+   "explain": "Only if you don't eat near it: **as long as**."
+  },
+  {
+   "type": "mcq",
+   "q": "The dog never bites ___ he's frightened.",
+   "options": [
+    "unless",
+    "as long as",
+    "in case"
+   ],
+   "explain": "= if he isn't frightened: **unless**."
+  },
+  {
+   "type": "gap",
+   "q": "You won't pass the exam ___ you study. So start today!",
+   "answer": "unless",
+   "explain": "= if you don't study: **unless**."
+  },
+  {
+   "type": "gap",
+   "q": "I'll write down the address in ___ my phone stops working.",
+   "answer": "case",
+   "explain": "My phone might stop working: **in case**."
+  },
+  {
+   "type": "gap",
+   "q": "You can stay up late as long as you ___ (be) quiet.",
+   "answer": "are",
+   "accept": [
+    "'re"
+   ],
+   "explain": "Present simple after **as long as**."
+  },
+  {
+   "type": "fix",
+   "q": "Take a coat in case it will be cold.",
+   "answer": "Take a coat in case it is cold.",
+   "accept": [
+    "Take a coat in case it's cold.",
+    "Take a coat in case it gets cold."
+   ],
+   "explain": "No *will* after **in case**."
+  },
+  {
+   "type": "fix",
+   "q": "We'll be late unless we don't leave now.",
+   "answer": "We'll be late unless we leave now.",
+   "accept": [
+    "We'll be late if we don't leave now.",
+    "We will be late unless we leave now."
+   ],
+   "explain": "**unless** is already negative."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "never",
+    "cook",
+    "fish",
+    "unless",
+    "my",
+    "cat",
+    "is",
+    "asleep"
+   ],
+   "answer": "I never cook fish unless my cat is asleep",
+   "accept": [
+    "I never cook fish unless my cat is asleep."
+   ],
+   "explain": "sentence + **unless** + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Take",
+    "a",
+    "map",
+    "in",
+    "case",
+    "you",
+    "get",
+    "lost"
+   ],
+   "answer": "Take a map in case you get lost",
+   "accept": [
+    "Take a map in case you get lost."
+   ],
+   "explain": "instruction + **in case** + present simple."
+  }
+ ]
+}

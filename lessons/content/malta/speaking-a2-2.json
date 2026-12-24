@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "A Special Day",
+ "task": "Talk about **a special day** in your family, your school or your town. **When** is it? What do you do **before** it? What happens **on the day**? What happens **after** it? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Mia",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Pancake Day at My House",
+  "parts": [
+   {
+    "label": "The day",
+    "text": "Hello, I'm Mia. My favourite day is Pancake Day. It's in February or March, and it's always on a Tuesday.",
+    "note": "Say **what** the day is and **when** it is."
+   },
+   {
+    "label": "What we do",
+    "text": "Before breakfast, my brother and I write a list: lemon, chocolate, cheese! When we come home from school, we start to cook. First, I mix the eggs and the milk. Then my dad throws the pancakes in the air. Last year, one landed on the dog!",
+    "note": "Tell us the steps: **before, when, first, then**."
+   },
+   {
+    "label": "After it",
+    "text": "After dinner, nobody can move. We always say, \"Never again!\" But the next year, we do it again. Thank you!",
+    "note": "What happens **after** it? Finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "My favourite day is…",
+  "It's in…",
+  "Before the day, we…",
+  "When we come home, …",
+  "First, … Then…",
+  "After dinner, …",
+  "The best part is…",
+  "Last year, …"
+ ],
+ "think": [
+  "What's your special day? When is it?",
+  "What do you do before it?",
+  "What happens on the day? What do you eat?",
+  "What happens after it?"
+ ],
+ "cards": [
+  {
+   "label": "The day",
+   "hint": "What? When?"
+  },
+  {
+   "label": "What we do",
+   "hint": "before · when · first · then"
+  },
+  {
+   "label": "After it",
+   "hint": "After that, …"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what the day is and when it is.",
+  "I used **before, after** or **when**.",
+  "I said something funny or interesting.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you like fireworks? Why, or why not?",
+  "What do people eat at parties in your country?",
+  "What do you do before you go to a party?",
+  "Do you prefer big parties or small parties?"
+ ]
+}

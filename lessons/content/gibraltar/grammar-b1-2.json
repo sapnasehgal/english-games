@@ -1,0 +1,143 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 2,
+ "title": "He Told Them to Dig",
+ "topic": "say, tell and ask: reported orders and requests",
+ "explain": [
+  "**tell** needs a person: *He **told the men** that he had an idea.* **say** doesn't: *He **said** that he had an idea.*",
+  "With **say**, you need **to** before the person: *He said **to me** that…* (never *He said me*).",
+  "**Orders:** *tell* + person + **to** + verb. *\"Start at once!\" → He **told Ince to start** at once.*",
+  "**Negative orders:** *tell* + person + **not to** + verb. *\"Don't touch the walls!\" → He **told us not to touch** the walls.*",
+  "**Polite requests:** *ask* + person + **(not) to** + verb. *\"Could you help me, please?\" → She **asked me to help** her.*"
+ ],
+ "examples": [
+  {
+   "en": "The general **told Ince to start** at once.",
+   "note": "an order: tell + person + to + verb"
+  },
+  {
+   "en": "The guide **told us not to touch** the walls.",
+   "note": "a negative order: not to + verb"
+  },
+  {
+   "en": "She **asked me to wait**.",
+   "note": "a polite request: ask + person + to + verb"
+  },
+  {
+   "en": "He **said** that it was only a legend.",
+   "note": "say + that: no person"
+  }
+ ],
+ "es": "*Decir* tiene dos traducciones: **say** (algo) y **tell** (a alguien). *Me dijo que…* = *He **told me** that…* (¡nunca *He said me*!). *Me dijo **que esperara*** = *He **told me to wait***. *Me dijo **que no tocara**…* = *He **told me not to touch**…* En inglés usamos **to** + verbo, no *that*.",
+ "ca": "*Dir* té dues traduccions: **say** (alguna cosa) i **tell** (a algú). *Em va dir que…* = *He **told me** that…* (mai *He said me*!). *Em va dir **que esperés*** = *He **told me to wait***. *Em va dir **que no toqués**…* = *He **told me not to touch**…* En anglès fem servir **to** + verb, no *that*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My mum ___ me to tidy my room.",
+   "options": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "explain": "There is a person (*me*): **told**."
+  },
+  {
+   "type": "mcq",
+   "q": "The teacher told us ___ in class.",
+   "options": [
+    "not to eat",
+    "to not eating",
+    "don't eat"
+   ],
+   "explain": "Negative order: **not to** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ that she was tired.",
+   "options": [
+    "said",
+    "told",
+    "asked"
+   ],
+   "explain": "No person after it: **said**."
+  },
+  {
+   "type": "gap",
+   "q": "\"Please close the door.\" → He asked me ___ close the door.",
+   "answer": "to",
+   "explain": "ask + person + **to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "Grandpa ___ us a story about a ghost.",
+   "answer": "told",
+   "explain": "We **tell** (somebody) a story."
+  },
+  {
+   "type": "gap",
+   "q": "\"Don't worry!\" → She told me ___ to worry.",
+   "answer": "not",
+   "explain": "tell + person + **not to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "He said me that he was hungry.",
+   "answer": "He told me that he was hungry.",
+   "accept": [
+    "He said that he was hungry.",
+    "He told me he was hungry.",
+    "He said to me that he was hungry."
+   ],
+   "explain": "*said me* is wrong: **told me**."
+  },
+  {
+   "type": "fix",
+   "q": "The doctor told me that I drink more water.",
+   "answer": "The doctor told me to drink more water.",
+   "accept": [
+    "The doctor said that I should drink more water.",
+    "The doctor told me that I should drink more water."
+   ],
+   "explain": "An order: tell + person + **to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "sister",
+    "asked",
+    "me",
+    "to",
+    "turn",
+    "off",
+    "the",
+    "light"
+   ],
+   "answer": "My sister asked me to turn off the light",
+   "accept": [
+    "My sister asked me to turn off the light."
+   ],
+   "explain": "asked + person + **to** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "guide",
+    "told",
+    "us",
+    "not",
+    "to",
+    "feed",
+    "the",
+    "monkeys"
+   ],
+   "answer": "The guide told us not to feed the monkeys",
+   "accept": [
+    "The guide told us not to feed the monkeys."
+   ],
+   "explain": "told + person + **not to** + verb."
+  }
+ ]
+}

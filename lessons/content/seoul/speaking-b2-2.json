@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Strictest Teacher I Ever Had",
+ "task": "Talk about **the strictest person who ever taught you something**: a teacher, a coach, a grandparent, a big sister… Explain **the rules**, **what they made you do and what they let you do**, and **what you think about it now**. Use **make, let, be allowed to** and **be supposed to**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Eli",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "My Grandmother's Kitchen",
+  "parts": [
+   {
+    "label": "The rules",
+    "text": "The strictest teacher I've ever had is less than five feet tall and wears slippers. She's my grandmother, and she taught me to make dumplings. In her kitchen, nobody was allowed to sit down, and we were supposed to arrive with clean hands and an empty stomach.",
+    "note": "Introduce the person with a **surprising detail**, then give the rules."
+   },
+   {
+    "label": "What she made me do",
+    "text": "She made me fold the same dumpling twenty times. If it opened in the water, I was made to eat it, so I ate a lot of terrible dumplings that winter. But she wasn't only strict. She let me choose the music, and at the end of every lesson, she let me make one monster dumpling, as big as my shoe.",
+    "note": "Use **made me** + verb and **let me** + verb. Show **both sides** of the person."
+   },
+   {
+    "label": "What I think now",
+    "text": "At the time, I thought she was just being difficult. Now I understand that she never let me stop because she was sure I could do it. Last month, I cooked for her, and she tried one of my dumplings. She didn't say a word. She just took another one. From her, that's a standing ovation. Thank you!",
+    "note": "Compare **then** and **now**. Finish with a small moment, not a big speech."
+   }
+  ]
+ },
+ "useful": [
+  "The strictest person who ever taught me was…",
+  "We weren't allowed to…",
+  "We were supposed to…, but…",
+  "She / He made me…",
+  "She / He let me…",
+  "At the time, I thought…",
+  "Now I understand that…",
+  "I'm glad they never let me…"
+ ],
+ "think": [
+  "Who was strict with you? What did they teach you?",
+  "What were the rules? Did everyone follow them?",
+  "What did they make you do? What did they let you do?",
+  "How do you feel about it now? Were they right?"
+ ],
+ "cards": [
+  {
+   "label": "The rules",
+   "hint": "allowed to · supposed to"
+  },
+  {
+   "label": "What she made me do",
+   "hint": "made me… · let me…"
+  },
+  {
+   "label": "What I think now",
+   "hint": "then · now · a small moment"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described at least two rules.",
+  "I used **make** and **let** + verb without *to*.",
+  "I compared what I thought then with what I think now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "How young is too young to work full-time on a dream?",
+  "Should schools let students use their phones? When, and what for?",
+  "Is it ever right to make a child practice an instrument or a sport?",
+  "Which is harder: being famous, or being almost famous?"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "The Odd One Out",
+ "task": "Talk about **a time when you were the odd one out**: a new school, a new country, a party, a team, a club… **What was the situation? How did it feel?** **What, or who, helped?** Use **relative clauses**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Jonah",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Make Something Warm",
+  "parts": [
+   {
+    "label": "The situation",
+    "text": "Last winter, I joined a club by mistake. The poster, which was covered in snowflakes, said, \"Come and make something warm!\" I thought it was a cooking club. When I opened the door, I saw fourteen people who all had knitting needles in their hands and were all at least fifty years older than me.",
+    "note": "**Where** were you, and why were you **different**?"
+   },
+   {
+    "label": "How it felt",
+    "text": "I wanted to run, but there was one empty chair, and a woman whose name was Dolores was already pointing at it. For the first hour, I felt completely ridiculous. Everybody was watching my fingers, which didn't seem to belong to me. I made a scarf that was ten centimetres long.",
+    "note": "Describe your **feelings** honestly. One funny detail helps."
+   },
+   {
+    "label": "What helped",
+    "text": "And then Dolores asked me a question. She didn't ask why I was there. She asked me which colour I liked, which is a much better question. I've been going every week since then. I'm still terrible, but I'm not the odd one out any more. I'm just the one who sits next to Dolores. So if you see somebody who's standing at the door, don't ask them why they've come. Point at a chair. Thank you.",
+    "note": "**Who or what** helped? What would you tell other people?"
+   }
+  ]
+ },
+ "useful": [
+  "It was my first day at…",
+  "Everybody else was…, and I was…",
+  "I wanted to run, but…",
+  "I felt completely…",
+  "…, which made it even worse.",
+  "And then somebody who…",
+  "I'm not the odd one out any more.",
+  "So if you see somebody who…, …"
+ ],
+ "think": [
+  "When were you the odd one out? Why were you different?",
+  "How did you feel? What did you do with your hands, your eyes, your feet?",
+  "What changed? Who helped?",
+  "What do you do now when you see somebody who is alone?"
+ ],
+ "cards": [
+  {
+   "label": "The situation",
+   "hint": "Where? Why different?"
+  },
+  {
+   "label": "How it felt",
+   "hint": "I wanted to…"
+  },
+  {
+   "label": "What helped",
+   "hint": "And then…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained why I was the odd one out.",
+  "I said honestly how I felt.",
+  "I used at least three relative clauses (*who, which, whose, where*).",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it easier to make friends with people who are like you?",
+  "Can animals have friends? Can a person and an animal be real friends?",
+  "Should tourists be allowed to swim with wild dolphins? Why, or why not?",
+  "\"You can choose your friends, but you can't choose your family.\" Do you agree?"
+ ]
+}

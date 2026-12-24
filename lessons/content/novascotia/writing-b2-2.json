@@ -1,0 +1,96 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Report",
+ "title": "A Room for Inventors",
+ "task": "Your school has an old room that nobody uses. The head teacher wants to turn it into a **\"maker space\"**: a place where students can invent, build and repair things. You have been asked to write a **report**. **Describe** what the room is like now (think of a real room in your school!), say **what needs to be done**, and **recommend** two activities that would attract students. Use **have / get something done** at least three times.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Report: A Maker Space for Our School",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The aim of this report is to describe Room 12, next to the library, and to recommend how it could be turned into a maker space. I visited the room twice and spoke to fifteen students.",
+    "note": "Say what the report is **for** and how you got your information. Reports are **neutral** and clear."
+   },
+   {
+    "label": "The room today",
+    "text": "At the moment, the room is used to store broken chairs. It is large and quiet, with three big windows, but the walls have not been painted for years, only one of the lights works and there are no tables.",
+    "note": "Describe the **current situation**: good points **and** problems."
+   },
+   {
+    "label": "What needs to be done",
+    "text": "First of all, we should have the electricity checked by a professional, as tools need safe sockets. I also suggest having the walls painted and getting the broken chairs repaired instead of buying new ones. Finally, a strong cupboard is needed so that expensive tools can be locked away.",
+    "note": "Use **have / get something done** for jobs other people will do. Give a **reason** for each one."
+   },
+   {
+    "label": "Recommendations",
+    "text": "Most students I spoke to said they would come if the activities were practical. I would therefore recommend a weekly \"repair club\", where students can get their bikes or headphones fixed by older pupils, and a yearly competition for the best invention. With a small budget and some help from parents, the room could be open by next term.",
+    "note": "End with clear **recommendations** and a positive final sentence."
+   }
+  ]
+ },
+ "useful": [
+  "The aim of this report is to…",
+  "At the moment, the room is…",
+  "The main problem is that…",
+  "We should have … checked / painted / fixed.",
+  "I also suggest having…",
+  "It would be a good idea to get…",
+  "Most students said that…",
+  "I would therefore recommend…",
+  "This would encourage students to…"
+ ],
+ "think": [
+  "Which room or space will you choose? What is it like now?",
+  "What jobs need to be done? Who could do them?",
+  "Which two activities would really attract students? Why?",
+  "What would it cost, or who could help?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "The aim + how you got your information",
+   "starters": [
+    "The aim of this report is to…",
+    "I visited… and spoke to…"
+   ]
+  },
+  {
+   "label": "The room today",
+   "hint": "Good points + problems",
+   "starters": [
+    "At the moment,…",
+    "It is…, but…"
+   ]
+  },
+  {
+   "label": "What needs to be done",
+   "hint": "Jobs for other people + reasons",
+   "starters": [
+    "First of all, we should have…",
+    "I also suggest having / getting…"
+   ]
+  },
+  {
+   "label": "Recommendations",
+   "hint": "Two activities + a positive ending",
+   "starters": [
+    "I would therefore recommend…",
+    "This would…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My report has a clear aim and clear sections.",
+  "I described the room as it is now, with good points and problems.",
+  "I used **have / get something done** at least three times.",
+  "I gave reasons for my recommendations.",
+  "My style is neutral and polite (no slang, no jokes)."
+ ],
+ "improve": "Find a sentence with *someone* (for example: *Someone should check the lights*) and change it: *We should **have the lights checked***."
+}

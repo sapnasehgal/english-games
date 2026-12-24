@@ -1,0 +1,153 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 2,
+ "title": "Much as I Love It…",
+ "topic": "much as, adjective + though, however + adjective, for all, albeit",
+ "explain": [
+  "**Much as** + subject + verb = although … very much: ***Much as** I love old houses, I wouldn't want to paint one.*",
+  "Adjective + **though** (or **as**) + subject + *be, look, seem…*: ***Beautiful though** they are, they're hard work.* (= Although they are beautiful, …)",
+  "**However** + adjective or adverb + subject + (*may*) verb = it doesn't matter how: ***However charming** it may be, it's still a copy. **However hard** I tried, nothing worked.*",
+  "**For all** + noun = in spite of: ***For all their elegance**, they were practical, too.*",
+  "**albeit** (= although it is) goes before an adjective, an adverb or a noun, never before a full sentence: *They're excellent, **albeit** slow. It's a fair point, **albeit** an annoying one.*"
+ ],
+ "examples": [
+  {
+   "en": "**Much as** she enjoyed television, she preferred the street.",
+   "note": "= although she really enjoyed television"
+  },
+  {
+   "en": "**Maltese though** they look, their story began elsewhere.",
+   "note": "adjective + though + subject + verb"
+  },
+  {
+   "en": "**However basic** the plumbing may have been, the view was superb.",
+   "note": "= it doesn't matter how basic it was"
+  },
+  {
+   "en": "He's a good singer, **albeit** a loud one.",
+   "note": "albeit + noun phrase, no verb"
+  }
+ ],
+ "es": "*Por mucho que me guste…* = **Much as** I like… *Por muy bonito que sea…* = **However beautiful** it may be… (sin *very*, y con el adjetivo justo después de *however*). *Con toda su elegancia…* = **For all** its elegance… *Aunque (sea) lento* = **albeit** slow.",
+ "ca": "*Per molt que m'agradi…* = **Much as** I like… *Per bonic que sigui…* = **However beautiful** it may be… (sense *very*, i amb l'adjectiu just després de *however*). *Amb tota la seva elegància…* = **For all** its elegance… *Encara que (sigui) lent* = **albeit** slow.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ I admire her courage, I think she's making a mistake.",
+   "options": [
+    "Much as",
+    "However",
+    "For all"
+   ],
+   "explain": "subject + verb after it: **Much as**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ his charm, he hasn't got a single friend.",
+   "options": [
+    "For all",
+    "Much as",
+    "Albeit"
+   ],
+   "explain": "noun after it: **For all**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ it may seem, the smallest shop makes the most money.",
+   "options": [
+    "Strange though",
+    "However",
+    "Though strange"
+   ],
+   "explain": "adjective + **though** + subject + verb."
+  },
+  {
+   "type": "gap",
+   "q": "___ hard he tries, he can't whistle.",
+   "answer": "However",
+   "accept": [
+    "No matter how"
+   ],
+   "explain": "**However** + adverb + subject + verb."
+  },
+  {
+   "type": "gap",
+   "q": "It was a useful lesson, ___ a painful one.",
+   "answer": "albeit",
+   "accept": [
+    "though",
+    "if",
+    "although"
+   ],
+   "explain": "**albeit** + noun phrase."
+  },
+  {
+   "type": "gap",
+   "q": "Tired ___ we were, we danced until the band went home.",
+   "answer": "though",
+   "accept": [
+    "as"
+   ],
+   "explain": "adjective + **though / as** + subject + verb."
+  },
+  {
+   "type": "fix",
+   "q": "However it may be difficult, we must try.",
+   "answer": "However difficult it may be, we must try.",
+   "accept": [
+    "However difficult it is, we must try."
+   ],
+   "explain": "**However** + adjective comes first."
+  },
+  {
+   "type": "fix",
+   "q": "He finally apologised, albeit he was not sincere.",
+   "answer": "He finally apologised, albeit not sincerely.",
+   "accept": [
+    "He finally apologised, albeit insincerely.",
+    "He finally apologised, although he was not sincere.",
+    "He finally apologised, though he was not sincere."
+   ],
+   "explain": "No full sentence after **albeit**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Much",
+    "as",
+    "I",
+    "like",
+    "him,",
+    "I",
+    "wouldn't",
+    "lend",
+    "him",
+    "money"
+   ],
+   "answer": "Much as I like him, I wouldn't lend him money",
+   "accept": [
+    "Much as I like him, I wouldn't lend him money."
+   ],
+   "explain": "**Much as** + subject + verb, then the main sentence."
+  },
+  {
+   "type": "order",
+   "words": [
+    "However",
+    "late",
+    "you",
+    "arrive,",
+    "please",
+    "ring",
+    "the",
+    "bell"
+   ],
+   "answer": "However late you arrive, please ring the bell",
+   "accept": [
+    "However late you arrive, please ring the bell."
+   ],
+   "explain": "**However** + adverb + subject + verb, then the main sentence."
+  }
+ ]
+}

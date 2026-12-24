@@ -1,0 +1,96 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 2,
+ "genre": "Article",
+ "title": "Gone, but Not Forgotten",
+ "task": "An international magazine for young people has asked its readers for articles with the title **\"Gone, but Not Forgotten\"**. Write an **article** about **a place, a shop, a tree, a building or a tradition that has disappeared** from your town or your life. **What was it like? Why did it disappear?** And **what, if anything, should take its place?**",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Row C, Seat Nine",
+  "parts": [
+   {
+    "label": "The opening",
+    "text": "Have you ever been homesick for a seat? Mine was number nine, in row C of the Rex, the smallest cinema in our area. It had one screen, 120 seats and a cat called Butter, who slept on the popcorn machine because it was warm.",
+    "note": "Speak to your readers. A **question** and a **surprising detail** make them read on."
+   },
+   {
+    "label": "What it was like",
+    "text": "Despite the broken heating, everybody loved the Rex. On Fridays, the owner, Mr Bell, stood at the door and shook hands with every customer, even though he had known most of us since we were babies. If he thought that a film was bad, he told you so and sold you a cheaper ticket.",
+    "note": "Describe **people** and **habits**, not just a building."
+   },
+   {
+    "label": "Why it disappeared",
+    "text": "Then came a new cinema next to the motorway, with twelve screens and seats that moved. Although we all promised to stay loyal, fewer and fewer of us did. The Rex closed three years ago, and today the building is a supermarket. However, the new manager has kept three of the old seats by the window, and people sit there to eat their sandwiches.",
+    "note": "Explain **what happened**. Use *although, however, even though*."
+   },
+   {
+    "label": "What should come next",
+    "text": "So what should take the place of somewhere like that? Nothing, if you ask me. You can't replace the last cinema, whereas you can still look after the next small, slightly shabby place that you love. Go there this week. Shake somebody's hand. And if there's a cat, be nice to it.",
+    "note": "Give your **opinion**, then finish with some advice for your readers."
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever been homesick for…?",
+  "It had one…, and a… called…",
+  "Despite the…, everybody loved…",
+  "even though…",
+  "Then came…",
+  "Although we all promised to…, …",
+  "However, …",
+  "So what should take its place?",
+  "Nothing, if you ask me."
+ ],
+ "think": [
+  "What has disappeared from your town or your life?",
+  "Which small details do you remember: smells, sounds, people, animals?",
+  "Why did it disappear? Whose fault was it, if anyone's?",
+  "Should something take its place? What?"
+ ],
+ "plan": [
+  {
+   "label": "The opening",
+   "hint": "A question + a surprising detail",
+   "starters": [
+    "Have you ever…?",
+    "Mine was…"
+   ]
+  },
+  {
+   "label": "What it was like",
+   "hint": "People and habits",
+   "starters": [
+    "Despite…, everybody…",
+    "On Fridays, …"
+   ]
+  },
+  {
+   "label": "Why it disappeared",
+   "hint": "What happened",
+   "starters": [
+    "Then came…",
+    "Although we all…, …"
+   ]
+  },
+  {
+   "label": "What should come next",
+   "hint": "Your opinion + advice",
+   "starters": [
+    "So what should…?",
+    "If you ask me, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "My first sentence makes people want to read on.",
+  "I described the place or tradition with small, precise details.",
+  "I explained why it disappeared.",
+  "I used **although / even though** and **despite / in spite of** correctly.",
+  "I wrote between 180 and 230 words."
+ ],
+ "improve": "Find a sentence with *but* and change it: *It was cold, but we loved it → **Despite the cold**, we loved it* or ***Even though it was cold**, we loved it*."
+}

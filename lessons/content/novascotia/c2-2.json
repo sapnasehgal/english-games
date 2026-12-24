@@ -1,0 +1,161 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 2,
+ "title": "How a Ghost Ship Got Its Ghosts",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Hannah, a British podcaster with a weakness for unsolved mysteries",
+  "script": "Everybody knows about the first mystery of the Mary Celeste. Far fewer people have heard of the second, which, unlike the first, was solved, and solved with some relish, in a sweltering Boston courtroom in July 1885. By then the ship had a dreadful reputation. One former owner called her the unluckiest vessel he'd ever heard of. That January, her captain, Gilman Parker, had run her straight onto a reef off Haiti, a reef that was clearly marked on the charts. A tragic accident, he said; and would the insurers kindly pay up for the valuable cargo? The insurers went and had a look. A crate of expensive cutlery turned out to contain dog collars. The elegant ladies' boots were old rubber overshoes, and the herring was so rotten that one expert thought it might do as fertilizer. The difficulty lay in the punishment. Wrecking a ship on purpose could cost you your life, and several members of the jury, it seems, weren't prepared to hang a man over bad fish. They failed to reach a verdict, and Parker walked free, only to die three months later, which did the ship's reputation no good at all. So the famous disappearance may well have been nobody's fault. The ending, I'm afraid, was entirely deliberate.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What made Captain Parker's \"accident\" look suspicious from the start?",
+    "options": [
+     "The reef he hit was shown on the charts.",
+     "He had wrecked another ship on the same reef.",
+     "The weather that day had been perfectly calm."
+    ],
+    "explain": "\"A reef that was clearly marked on the charts.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the insurers find when they examined the cargo?",
+    "options": [
+     "It was practically worthless.",
+     "It had already been sold in Haiti.",
+     "It was worth more than the ship itself."
+    ],
+    "explain": "\"A crate of expensive cutlery turned out to contain dog collars… the herring was so rotten that one expert thought it might do as fertilizer.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The jury found Captain Parker guilty of wrecking the ship on purpose.",
+    "answer": "false",
+    "explain": "\"They failed to reach a verdict, and Parker walked free.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What contrast does Hannah draw in her last two sentences?",
+    "options": [
+     "The first event may have been accidental; the second was planned.",
+     "The first event was tragic; the second was merely embarrassing.",
+     "The first event was solved quickly; the second took many years."
+    ],
+    "explain": "\"The famous disappearance may well have been nobody's fault. The ending, I'm afraid, was entirely deliberate.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Upright Bobbin",
+  "paragraphs": [
+   "In December 1872, the crew of the Dei Gratia came across a ship behaving oddly near the Azores. Nobody on board answered their calls, for the excellent reason that nobody was on board. The Mary Celeste, built in Nova Scotia eleven years earlier under another name, had left New York for Genoa with Captain Benjamin Briggs, his wife, their two-year-old daughter, seven crew and some 1,700 barrels of alcohol. The alcohol was still there. So were six months' supplies, the sailors' clothes and the little girl's toys. The ship's only boat was missing, and so were all ten people.",
+   "An inquiry in Gibraltar produced plenty of suspicion and no proof. The affair might well have faded from memory had it not been for a young doctor with a gift for making things up. In January 1884, the Cornhill Magazine printed, without an author's name, \"J. Habakuk Jephson's Statement\", supposedly the confession of a survivor. It begins in the driest manner imaginable:",
+   "> In the month of December in the year 1873, the British ship Dei Gratia steered into Gibraltar, having in tow the derelict[1] brigantine Marie Celeste, which had been picked up in latitude 38 degrees 40', longitude 17 degrees 15' W. There were several circumstances in connection with the condition and appearance of this abandoned vessel which excited considerable comment at the time, and aroused a curiosity which has never been satisfied.",
+   "Dates, coordinates, the patient voice of officialdom: who would dream of doubting it? Yet the year is wrong, and so is the name of the ship. The narrator goes on to quote a newspaper report, which is, needless to say, just as fictional:",
+   "> She is perfectly watertight. No signs of a struggle or of violence are to be detected, and there is absolutely nothing to account for the disappearance of the crew. There are several indications that a lady was present on board, a sewing-machine being found in the cabin and some articles of female attire. […] As an instance of the mildness of the weather, it may be remarked that a bobbin of silk was found standing upon the sewing-machine, though the least roll of the vessel would have precipitated[2] it to the floor. The boats were intact and slung upon the davits[3]; and the cargo, consisting of tallow and American clocks, was untouched.",
+   "That upright bobbin is a stroke of genius. It tells us, without a word of drama, that the sea was calm, that a woman had been sewing and that whatever happened, happened gently. Above all, it removes every sensible explanation. The real evidence was far less obliging. There was water in the hold, the sails were damaged, one of the pumps had been taken apart, and the boat that the story leaves hanging neatly in its place was in fact gone, which rather suggests that the crew had left in it.",
+   "The author was Arthur Conan Doyle, three years before he introduced the world to Sherlock Holmes, and his fiction simply sank the facts. To this day, people speak of the Marie Celeste. Later writers made improvements of their own: a half-eaten breakfast, cups of tea still warm to the touch. Countless websites now assure us that these, too, were Conan Doyle's inventions. They weren't. Read his story from beginning to end and you won't find a single cup of tea in it. Even the correction of the myth, in other words, has become a myth.",
+   "As for the truth, the explanation many historians favour is almost disappointing: the fear that fumes from the alcohol were about to explode, a hasty evacuation into the boat, a rope that came loose, and a ship that sailed on without them. It accounts for nearly everything. What it lacks is the one thing Conan Doyle understood better than anybody: our deep reluctance to see a good mystery spoiled by a good explanation."
+  ],
+  "footnotes": [
+   "derelict: (here) a ship that has been abandoned at sea.",
+   "precipitated: (formal, here) made something fall suddenly.",
+   "davits: the small cranes on the side of a ship that hold its boats. The extracts are copied from the Project Gutenberg text; […] shows where we have left words out."
+  ],
+  "glossary": [
+   {
+    "word": "obliging",
+    "meaning": "helpful; willing to do what you want (here, ironic)",
+    "es": "servicial, complaciente",
+    "ca": "servicial, complaent"
+   },
+   {
+    "word": "officialdom",
+    "meaning": "people who work in government offices, and their formal way of doing things",
+    "es": "la burocracia, la administración",
+    "ca": "la burocràcia, l'administració"
+   },
+   {
+    "word": "account for",
+    "meaning": "explain the reason for something",
+    "es": "explicar, justificar",
+    "ca": "explicar, justificar"
+   },
+   {
+    "word": "attire",
+    "meaning": "(formal) clothes",
+    "es": "atuendo",
+    "ca": "indumentària"
+   },
+   {
+    "word": "hold",
+    "meaning": "the part of a ship where goods are stored",
+    "es": "bodega",
+    "ca": "bodega"
+   },
+   {
+    "word": "reluctance",
+    "meaning": "a feeling of not wanting to do or accept something",
+    "es": "reticencia, resistencia",
+    "ca": "reticència, resistència"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest about the \"patient voice of officialdom\"?",
+    "options": [
+     "It makes readers trust details that are untrue.",
+     "It was copied from a genuine court document.",
+     "It makes the opening of the story hard to follow."
+    ],
+    "explain": "\"Dates, coordinates, the patient voice of officialdom: who would dream of doubting it? Yet the year is wrong, and so is the name of the ship.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the upright bobbin of silk so effective, according to the writer?",
+    "options": [
+     "It rules out the obvious explanations without saying so.",
+     "It proves that the captain's wife was still on the ship.",
+     "It adds a touch of humour to a frightening scene."
+    ],
+    "explain": "\"It tells us, without a word of drama, that the sea was calm… Above all, it removes every sensible explanation.\""
+   },
+   {
+    "type": "tfng",
+    "q": "In reality, the ship's boat was found hanging in its usual place.",
+    "answer": "false",
+    "explain": "\"The boat that the story leaves hanging neatly in its place was in fact gone.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's point about the cups of warm tea?",
+    "options": [
+     "People repeat a false correction without checking the original.",
+     "The detail was first added by Conan Doyle's magazine.",
+     "The tea was mentioned at the inquiry but later forgotten."
+    ],
+    "explain": "\"Read his story from beginning to end and you won't find a single cup of tea in it. Even the correction of the myth, in other words, has become a myth.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The editor of the Cornhill Magazine believed that the statement was true.",
+    "answer": "ng",
+    "explain": "The text says it was printed without an author's name, but not what the editor believed."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer call the historians' explanation \"almost disappointing\"?",
+    "options": [
+     "It is sensible, and we prefer a story to stay mysterious.",
+     "It ignores most of the evidence found on the ship.",
+     "It suggests that Captain Briggs was a poor sailor."
+    ],
+    "explain": "\"Our deep reluctance to see a good mystery spoiled by a good explanation.\""
+   }
+  ]
+ }
+}

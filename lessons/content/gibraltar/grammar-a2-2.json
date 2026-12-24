@@ -1,0 +1,139 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 2,
+ "title": "Whose Is This?",
+ "topic": "whose, 's and s', mine, yours, his, hers, ours, theirs",
+ "explain": [
+  "**'s** shows who something belongs to: *the **monkey's** hat* (one monkey), ***Oscar's** sandwich*.",
+  "Plurals with *-s* take only an **apostrophe**: *the **monkeys'** home* (many monkeys), *my **parents'** car*. Irregular plurals take **'s**: *the **children's** bags*.",
+  "Ask with **whose**: ***Whose** hat is this? **Whose** is this hat?*",
+  "**mine, yours, his, hers, ours, theirs** replace *my hat, your hat…*: *This isn't **my hat**. = This isn't **mine**.*",
+  "Careful! No noun after **mine, yours…**, and no apostrophe: *It's **hers*** (not *her's*). **Who's** = who is. **Whose** = who does it belong to?"
+ ],
+ "examples": [
+  {
+   "en": "The monkey ate **Oscar's** apple.",
+   "note": "one person: 's"
+  },
+  {
+   "en": "These are the **students'** bags.",
+   "note": "many students: s'"
+  },
+  {
+   "en": "**Whose** sandwich is this? It's **mine**!",
+   "note": "whose…? + mine"
+  },
+  {
+   "en": "Our school is big, but **theirs** is bigger.",
+   "note": "theirs = their school"
+  }
+ ],
+ "es": "En español decimos *el sombrero **de** Oscar*. En inglés, la persona va **primero**: ***Oscar's** hat*. *¿De quién es?* = ***Whose** is it?* *Mío, tuyo, suyo* = **mine, yours, his/hers**. ¡Ojo! ***Whose*** y ***who's*** (= who is) suenan igual.",
+ "ca": "En català diem *el barret **de** l'Oscar*. En anglès, la persona va **primer**: ***Oscar's** hat*. *De qui és?* = ***Whose** is it?* *Meu, teu, seu* = **mine, yours, his/hers**. Compte! ***Whose*** i ***who's*** (= who is) sonen igual.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ phone is this? It was on my chair.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "explain": "You want to know who it belongs to: **Whose**."
+  },
+  {
+   "type": "mcq",
+   "q": "My ___ names are Anna and Paul.",
+   "options": [
+    "parents'",
+    "parent's",
+    "parents"
+   ],
+   "explain": "Two parents: **parents'**."
+  },
+  {
+   "type": "mcq",
+   "q": "This isn't my pen. Is it ___?",
+   "options": [
+    "yours",
+    "your",
+    "you"
+   ],
+   "explain": "= your pen: **yours**."
+  },
+  {
+   "type": "gap",
+   "q": "That's not our dog. ___ (= our dog) is much smaller.",
+   "answer": "Ours",
+   "explain": "our dog = **Ours**."
+  },
+  {
+   "type": "gap",
+   "q": "I've got my ticket. Has Lucy got ___ (= her ticket)?",
+   "answer": "hers",
+   "accept": [
+    "her ticket"
+   ],
+   "explain": "her ticket = **hers** (no apostrophe)."
+  },
+  {
+   "type": "gap",
+   "q": "\"___ bag is this?\" \"It's Tom's.\"",
+   "answer": "Whose",
+   "explain": "The answer is a person's name with 's: **Whose**."
+  },
+  {
+   "type": "fix",
+   "q": "This is the hat of my sister.",
+   "answer": "This is my sister's hat.",
+   "accept": [
+    "It is my sister's hat.",
+    "It's my sister's hat."
+   ],
+   "explain": "person + **'s** + thing."
+  },
+  {
+   "type": "fix",
+   "q": "This book is my.",
+   "answer": "This book is mine.",
+   "accept": [
+    "This is my book."
+   ],
+   "explain": "No noun after it: **mine**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Whose",
+    "shoes",
+    "are",
+    "under",
+    "the",
+    "table"
+   ],
+   "answer": "Whose shoes are under the table",
+   "accept": [
+    "Whose shoes are under the table?"
+   ],
+   "explain": "**Whose** + noun + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "children's",
+    "bags",
+    "are",
+    "on",
+    "the",
+    "bus"
+   ],
+   "answer": "The children's bags are on the bus",
+   "accept": [
+    "The children's bags are on the bus."
+   ],
+   "explain": "**children's** + noun + verb."
+  }
+ ]
+}

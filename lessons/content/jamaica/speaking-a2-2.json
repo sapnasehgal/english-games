@@ -1,0 +1,77 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "A Special Way to Travel",
+ "task": "Talk about **a special way to travel**: something that you did (a horse, a boat, a very old car, a cable car…) or something that you want to try. **What is it? What is it like? Why do you like it?** Use **by, on, in, get on, get off**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Kwame",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "My Grandad's Tractor",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "On Saturdays, my grandad and I go to the market. We don't go by car. We go by tractor! It's red, and it's very, very old.",
+    "note": "Say **what** it is and **where** you go."
+   },
+   {
+    "label": "What it's like",
+    "text": "I get on at the gate and sit next to him. The tractor is slow. People on foot are faster! Last week, a duck walked past us, and my grandad said good morning to it.",
+    "note": "Is it fast or slow? What can you **see and hear**?"
+   },
+   {
+    "label": "Why I like it",
+    "text": "By car, it takes five minutes. By tractor, it takes thirty. But we talk, and we sing. I don't want a fast car. I want a tractor! Thank you.",
+    "note": "Say **why** you like it."
+   }
+  ]
+ },
+ "useful": [
+  "We don't go by car. We go by…!",
+  "I get on at…",
+  "It's very slow / fast / noisy.",
+  "I can see…",
+  "It takes … minutes.",
+  "It's better than a car because…",
+  "I want to try…"
+ ],
+ "think": [
+  "What special way to travel do you know or want to try?",
+  "Where did you go, or where do you want to go?",
+  "What can you see, hear and feel?",
+  "Why is it better than a car?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "We go by…!"
+  },
+  {
+   "label": "What it's like",
+   "hint": "fast? slow? noisy?"
+  },
+  {
+   "label": "Why I like it",
+   "hint": "because…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what it is and where I go.",
+  "I described what it is like.",
+  "I used **by**, **on** or **get on / get off**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "How do you go to school? How long does it take?",
+  "Do you like long trips? What do you do on the way?",
+  "What is the best way to travel: by bike, by train or by plane? Why?",
+  "Do you want to climb a waterfall? Why, or why not?"
+ ]
+}

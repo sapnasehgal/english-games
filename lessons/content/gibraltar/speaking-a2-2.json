@@ -1,0 +1,77 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 2,
+ "genre": "Mini talk",
+ "title": "Something That Isn't Mine",
+ "task": "Talk about **something at home that isn't yours**, but you love it: your brother's guitar, your grandma's chair, your friend's dog… **Whose** is it? **What** is it like? **Why** do you love it? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Ruben",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "My Grandfather's Chair",
+  "parts": [
+   {
+    "label": "Whose is it?",
+    "text": "Hi, I'm Ruben. In our living room, there's an old green chair. It isn't mine, and it isn't my parents'. It's my grandfather's.",
+    "note": "Say **what** it is and **whose** it is."
+   },
+   {
+    "label": "What's it like?",
+    "text": "It's very big and very soft, and it makes a funny noise when you sit down. The cat's favourite place is under it.",
+    "note": "Describe it: **size, colour, sound, smell**."
+   },
+   {
+    "label": "Why I love it",
+    "text": "Every evening, I sit in it before my grandfather comes in. Then he says, \"Excuse me, whose chair is this?\" And I always say, \"Ours!\" Thank you!",
+    "note": "Say **why** you love it. Tell us what somebody **says**."
+   }
+  ]
+ },
+ "useful": [
+  "It isn't mine. It's my…'s.",
+  "It's very big and…",
+  "It makes a funny noise when…",
+  "I love it because…",
+  "Every evening, I…",
+  "\"Whose… is this?\"",
+  "\"It's ours!\""
+ ],
+ "think": [
+  "What do you love that isn't yours?",
+  "Whose is it?",
+  "What does it look like? Does it make a noise?",
+  "Why do you love it? Do you ask before you use it?"
+ ],
+ "cards": [
+  {
+   "label": "Whose is it?",
+   "hint": "It's my …'s."
+  },
+  {
+   "label": "What's it like?",
+   "hint": "big · old · soft"
+  },
+  {
+   "label": "Why I love it",
+   "hint": "I love it because…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said what it is and whose it is.",
+  "I described it.",
+  "I used **mine, yours, his, hers** or **ours**.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you like monkeys? Which wild animal would you like to see?",
+  "What do you share with your brother, sister or friends?",
+  "Did an animal ever take something of yours?",
+  "What's your best friend's favourite thing?"
+ ]
+}

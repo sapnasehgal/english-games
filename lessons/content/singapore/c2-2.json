@@ -1,0 +1,164 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 2,
+ "title": "Crazy Rich, but Is It Singapore?",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Faye, who finds places for films to be shot in",
+  "script": "I tell lies for a living, and I tell them with buildings. I'm what the industry calls a location scout, and if I've done my job properly, you'll leave the movie theater convinced that you've been somewhere you haven't. Take Crazy Rich Asians, which, to my lasting regret, I had nothing to do with. Everybody remembers the grandmother's palatial home in Singapore. It's in Kuala Lumpur, in Malaysia. The snooty London hotel in the opening scene? That's also in Malaysia, on the tropical island of Penang. The New York restaurant? Kuala Lumpur again. The first-class airplane cabin was built from scratch in a convention center. People feel cheated when I tell them this, and I've never quite understood why. Nobody storms out of Hamlet because the actor isn't really Danish. Besides, fakes are often more convincing than the real thing. A genuine mansion has satellite dishes, plastic garden chairs and somebody's bicycle in the hall; a fake one has only what the story needs. There's just one thing I insist on. When you borrow a town, you say whose town it is. So I'm that odd person in row F who won't leave until the lights come up, because the most truthful part of any movie is the long list of thank-yous at the end.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Faye mean when she says that she tells lies?",
+    "options": [
+     "She makes one place pass for another.",
+     "She invents stories about famous actors.",
+     "She hides how much films really cost."
+    ],
+    "explain": "\"You'll leave the movie theater convinced that you've been somewhere you haven't.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she mention Hamlet?",
+    "options": [
+     "to argue that audiences accept pretence all the time",
+     "to complain that actors travel far too little",
+     "to show that old plays are difficult to film"
+    ],
+    "explain": "\"Nobody storms out of Hamlet because the actor isn't really Danish.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Faye found some of the locations for Crazy Rich Asians.",
+    "answer": "false",
+    "explain": "\"Which, to my lasting regret, I had nothing to do with.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The owners of the mansion in Kuala Lumpur were unhappy with the film.",
+    "answer": "ng",
+    "explain": "She says where the house is, but nothing about its owners."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Crazy Rich, but Is It Singapore?",
+  "paragraphs": [
+   "After the best part of a day in the air, and with no sign of a crumpled shirt or a crying baby, the heroine of *Crazy Rich Asians* steps out of the airport in Singapore and is whisked straight to an open-air food centre, where she is handed satay, noodles and a table full of instantly devoted friends. It is a mouth-watering scene. It is also, as anyone who has ever dragged a suitcase through a heatwave will confirm, pure science fiction.",
+   "When the film came out in 2018, it was greeted in the United States as something close to a national holiday. It was the first big Hollywood production with a mostly Asian cast since *The Joy Luck Club*, a quarter of a century earlier, and audiences who were used to seeing faces like their own only in the background, as the hero's sensible friend, wept into their popcorn. In Singapore, the reaction was a good deal cooler. \"People, it's just a movie,\" sighed one commenter on Facebook, while *Variety*'s chief film critic in Asia explained why the excitement did not travel:",
+   "> \"Asians have been seeing themselves on screen in their own domestic films since cinema began.\"[1]",
+   "What did bother people was the label on the tin. More than a fifth of Singapore's residents are Malay or Indian, yet in two hours of film, critics complained, they hardly appear, except in the service of the glamorous main characters. The journalist Cat Wang pointed out that this glossy, sun-drenched version of the country \"renders minorities invisible\". Nor was everyone convinced by the accents. A reviewer for Yahoo decided that two of the funniest actors were \"about as Singaporean as apple pie\", and summed the whole thing up in a single, devastating compound: \"Singapore-lite\".",
+   "The director, Jon M. Chu, had seen this coming. \"This is not the movie to solve all representation issues,\" he told reporters, and it is hard not to feel for him. Nobody complains that James Bond gives an unbalanced picture of the British civil service. The novel behind the film was never meant to be a documentary, either. Kevin Kwan, who lived in Singapore until he was eleven, wrote it as a satire of the spectacularly rich, and stuffed it with cheerful footnotes explaining everything from polite titles to swear words.[2]",
+   "So where would a not-particularly-rich visitor find the real thing? Not at the film's forty-million-dollar wedding, where water trickles down the aisle of a chapel dressed up as a garden. You might do better to take the lift down to the bottom of an ordinary block of flats. About three in four residents live in public housing, and many of the blocks stand on an open, pillar-lined space known as the void deck. Neighbours play chess there, hold funerals there and, in the Malay community especially, have long got married there, with rows of tables, ear-splitting music and a guest list that seems to include everyone who has ever used the lift. Nobody arrives by helicopter, but then nobody has to find a parking space for one.",
+   "In the end, the film does what postcards have always done. A postcard is not a lie; it is simply a picture from which someone has removed the humidity, the queue and the neighbours. The trouble starts only when it is the one picture you are ever sent. What Singapore needs, then, is not a single perfect film but a great many imperfect ones, preferably made by the people who live there. And for the next director who lands at Changi with a suitcase full of good intentions, one small request: let the poor woman have a shower first."
+  ],
+  "footnotes": [
+   "Maggie Lee, speaking to the news agency AFP in 2018. Here, \"domestic\" means \"made in your own country\". It has nothing to do with housework.",
+   "Proof, if any were needed, that footnotes can be fun."
+  ],
+  "glossary": [
+   {
+    "word": "crumpled",
+    "meaning": "full of untidy folds",
+    "es": "arrugado/a",
+    "ca": "arrugat/ada"
+   },
+   {
+    "word": "devoted",
+    "meaning": "very loving and loyal",
+    "es": "entregado/a, fiel",
+    "ca": "lliurat/ada, fidel"
+   },
+   {
+    "word": "glossy",
+    "meaning": "shiny and attractive, but perhaps not very deep",
+    "es": "brillante, de revista",
+    "ca": "brillant, de revista"
+   },
+   {
+    "word": "renders",
+    "meaning": "makes (somebody or something) become",
+    "es": "vuelve, hace",
+    "ca": "torna, fa"
+   },
+   {
+    "word": "satire",
+    "meaning": "writing that uses humour to criticise people or society",
+    "es": "sátira",
+    "ca": "sàtira"
+   },
+   {
+    "word": "humidity",
+    "meaning": "the amount of water in the air",
+    "es": "humedad",
+    "ca": "humitat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer call the food-centre scene science fiction?",
+    "options": [
+     "Real travellers never look so fresh after a long flight.",
+     "The dishes in it do not exist in Singapore.",
+     "The scene was created on a computer."
+    ],
+    "explain": "\"With no sign of a crumpled shirt or a crying baby…\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did reactions in Singapore differ from those in the United States?",
+    "options": [
+     "They were noticeably less emotional.",
+     "They were even more enthusiastic.",
+     "They were mostly about the music."
+    ],
+    "explain": "\"In Singapore, the reaction was a good deal cooler.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Cat Wang felt that the film overlooked part of the population.",
+    "answer": "true",
+    "explain": "It \"renders minorities invisible\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the point of the comparison with James Bond?",
+    "options": [
+     "Entertainment is not usually expected to be a balanced portrait.",
+     "British spy films are fairer to the countries they show.",
+     "The director had already made several action films."
+    ],
+    "explain": "\"Nobody complains that James Bond gives an unbalanced picture of the British civil service.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The wedding scene was the most expensive part of the film to make.",
+    "answer": "ng",
+    "explain": "The wedding in the story costs forty million dollars, but the text doesn't say what the scene cost to film."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer conclude?",
+    "options": [
+     "No single film can stand for a whole country.",
+     "Films should never be set in real places.",
+     "Postcards are more honest than cinema."
+    ],
+    "explain": "\"What Singapore needs, then, is not a single perfect film but a great many imperfect ones.\""
+   }
+  ]
+ },
+ "clips": [
+  {
+   "title": "Crazy Rich Asians (2018): trailer",
+   "youtube": "slB34ZQKBWs",
+   "channel": "Warner Bros. UK & Ireland",
+   "rating": "the film is rated 12A by the BBFC",
+   "task": "Watch it as a location scout: which places could only be Singapore, and which could be anywhere? What would you add to make the trailer more real?"
+  }
+ ]
+}

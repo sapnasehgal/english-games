@@ -1,0 +1,97 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 2,
+ "genre": "Review",
+ "title": "Was It Worth the Hype?",
+ "task": "A website for young people is publishing reviews of **things that promised to change our lives**. Write a **review** of **a product, an app, a gadget or a trend** that you have tried (or watched somebody at home try!). Say **what it promised**, describe **how it turned out in real life**, and tell readers **whether it is worth their money or time, and for whom**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "My Bottle Is Disappointed in Me",
+  "parts": [
+   {
+    "label": "What it promised",
+    "text": "Some people need a personal trainer. According to the advertisement, all I needed was a bottle. The Glug 3000 promised to make me healthier, sharper and, if the smiling model was anything to go by, considerably better-looking. It measures every sip, sends the figures to your phone and glows blue when it is time for a drink. My aunt gave me one for my birthday, and I have now lived with it for two months.",
+    "note": "Say **what it is** and **what it promised**. A light tone catches readers straight away."
+   },
+   {
+    "label": "How it turned out",
+    "text": "At first, I was charmed. I drank far more water than usual, and I had never felt so well looked after by an object. The trouble began in the second week. The more faithfully I obeyed, the more the bottle expected of me. It glowed during exams. It glowed in the cinema, to the delight of nobody. One night, it lit up my entire bedroom, having decided that I was \"slightly behind schedule\". And a bottle that has to be charged is nowhere near as practical as a bottle that does not.",
+    "note": "**Precise, funny details** are better than *it was annoying*. Notice *the more…, the more…*."
+   },
+   {
+    "label": "What is good about it",
+    "text": "To be fair, the design is excellent. It never leaks, it has survived a fall down two flights of stairs, and the water stays cold for hours. What I missed was a reason. My body already has a system that tells me when I need a drink. It is called thirst, it is free, and it has never once asked me for my password.",
+    "note": "A good review is **fair**: say what works as well as what doesn't."
+   },
+   {
+    "label": "The verdict",
+    "text": "Would I recommend it? For athletes in training, or for anyone whose doctor has told them to drink more, it could be every bit as useful as the advertisement claims. For the rest of us, the simpler the bottle, the better. Mine now stands on my desk with a flower in it. It still glows blue from time to time, and I like to think that the flower is grateful.",
+    "note": "Say **who** it is right for and who it isn't. Finish with an image that people will remember."
+   }
+  ]
+ },
+ "useful": [
+  "According to the advertisement, …",
+  "It promised to…",
+  "if … was anything to go by",
+  "At first, I was charmed (sceptical).",
+  "The trouble began when…",
+  "The more I used it, the…",
+  "… is nowhere near as … as …",
+  "To be fair, …",
+  "What I missed was…",
+  "For the rest of us, …"
+ ],
+ "think": [
+  "Which product, app or trend will you review? What did it promise?",
+  "What happened in the first few days? And after a few weeks?",
+  "What is honestly good about it?",
+  "Who should buy it or try it? Who shouldn't?"
+ ],
+ "plan": [
+  {
+   "label": "What it promised",
+   "hint": "What is it? What did the advert say?",
+   "starters": [
+    "According to…",
+    "It promised to…"
+   ]
+  },
+  {
+   "label": "How it turned out",
+   "hint": "Real life: precise details",
+   "starters": [
+    "At first, …",
+    "The trouble began when…"
+   ]
+  },
+  {
+   "label": "What is good about it",
+   "hint": "Be fair",
+   "starters": [
+    "To be fair, …",
+    "What I missed was…"
+   ]
+  },
+  {
+   "label": "The verdict",
+   "hint": "For whom? + a last image",
+   "starters": [
+    "Would I recommend it?",
+    "For the rest of us, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said what the product or trend promised.",
+  "I described real life with at least one precise or funny detail.",
+  "I was fair: I mentioned something good **and** something bad.",
+  "I used **the more…, the more…** and two other comparison phrases.",
+  "I wrote between 250 and 320 words."
+ ],
+ "improve": "Find *much better* or *not as good as* in your text and make it stronger: *…**considerably better** than…*, *…**nowhere near as good as**…*, *…**every bit as good as**…*"
+}

@@ -1,0 +1,147 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 2,
+ "title": "First the Band, Then the Fireworks",
+ "topic": "before, after, when, then, after that",
+ "explain": [
+  "**First**, **then** and **after that** start a new step: ***First**, we eat. **Then** we dance. **After that**, we sleep.*",
+  "**before** and **after** go before a noun: *before **lunch**, after **the fireworks**.* They also join two sentences: *I wash my hands **before I eat**.*",
+  "**when** = at that time, or just after it: ***When** the band starts, everybody dances.*",
+  "The time part can go **first** (with a comma) or **second** (no comma): *After we ate, we danced. = We danced after we ate.*",
+  "Careful! *After* doesn't stand alone. Say **after that** or **then**: *We ate. **After that**, we danced.* (not *After, we danced*)"
+ ],
+ "examples": [
+  {
+   "en": "**Before** the fireworks, I'm going to buy sweets.",
+   "note": "before + noun"
+  },
+  {
+   "en": "I slept for an hour **after** I had lunch.",
+   "note": "after + subject + verb"
+  },
+  {
+   "en": "**When** it gets dark, the fireworks start.",
+   "note": "when + subject + verb, then a comma"
+  },
+  {
+   "en": "First, there's a concert. **After that**, everybody eats.",
+   "note": "a new step"
+  }
+ ],
+ "es": "*Antes de comer* = **before** lunch o **before** I eat. *Después de comer* = **after** lunch. ¡Ojo! *Después, bailamos* = ***Then** we danced* o ***After that**, we danced* (no *After, we danced*).",
+ "ca": "*Abans de dinar* = **before** lunch o **before** I eat. *Després de dinar* = **after** lunch. Compte! *Després, vam ballar* = ***Then** we danced* o ***After that**, we danced* (no *After, we danced*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Wash your hands ___ you eat.",
+   "options": [
+    "before",
+    "after",
+    "then"
+   ],
+   "explain": "First wash, then eat: **before**."
+  },
+  {
+   "type": "mcq",
+   "q": "We had dinner. ___, we watched the fireworks.",
+   "options": [
+    "After that",
+    "After",
+    "When"
+   ],
+   "explain": "A new step: **After that**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the music stopped, everybody went home.",
+   "options": [
+    "When",
+    "Then",
+    "First"
+   ],
+   "explain": "**When** joins two sentences."
+  },
+  {
+   "type": "gap",
+   "q": "First, mix the eggs and the milk. ___ add the flour.",
+   "answer": "Then",
+   "accept": [
+    "Next",
+    "After that",
+    "After that,",
+    "Then,",
+    "Next,"
+   ],
+   "explain": "A new step: **Then**."
+  },
+  {
+   "type": "gap",
+   "q": "Brush your teeth ___ you go to bed, not in bed!",
+   "answer": "before",
+   "explain": "First your teeth, then bed: **before**."
+  },
+  {
+   "type": "gap",
+   "q": "I was very tired ___ the match, so I went to bed early.",
+   "answer": "after",
+   "explain": "First the match, then tired: **after**."
+  },
+  {
+   "type": "fix",
+   "q": "We had lunch. After, we went to the beach.",
+   "answer": "We had lunch. After that, we went to the beach.",
+   "accept": [
+    "We had lunch. Then we went to the beach.",
+    "We had lunch. Then, we went to the beach.",
+    "We had lunch. Afterwards, we went to the beach.",
+    "We had lunch. After lunch, we went to the beach."
+   ],
+   "explain": "Not *After* alone: **After that** or **Then**."
+  },
+  {
+   "type": "fix",
+   "q": "I brush my teeth before go to bed.",
+   "answer": "I brush my teeth before I go to bed.",
+   "accept": [
+    "I brush my teeth before going to bed.",
+    "I brush my teeth before bed."
+   ],
+   "explain": "**before** + **I** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "do",
+    "you",
+    "do",
+    "when",
+    "you",
+    "get",
+    "home"
+   ],
+   "answer": "What do you do when you get home",
+   "accept": [
+    "What do you do when you get home?"
+   ],
+   "explain": "question + **when** + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Then",
+    "everybody",
+    "danced",
+    "in",
+    "the",
+    "street"
+   ],
+   "answer": "Then everybody danced in the street",
+   "accept": [
+    "Then everybody danced in the street."
+   ],
+   "explain": "**Then** + subject + verb."
+  }
+ ]
+}
