@@ -330,7 +330,7 @@ Reminders for Dr. Sapna: delete recordings at the end of each school year (Stora
 - Teacher page tab "🛂 Stamps & Cards" → stamps.html (two tabs; stamps.html#cards): every stamp, and every city's card as Common / Rare / Legendary with the chance of each (Cove.Cards.odds). The Students tab counts stamps and cards; "More" shows the cards that a student has won.
 - Every pop-up box gets its ✕ each time it is filled again (cards, postcards, card duel): the MutationObserver in cove-auth.js. Before, only the first card could be closed.
 - Phones: the long names in the top bar become icons (.bar-icon / .bar-word / .wide-only in cove-game.css; index.html has its own copy). No page may be wider than the screen: run width-test.mjs after every change to a top bar.
-- The homepage date shows the year.
+- The homepage date is written like this: Thursday, December 24, 2026 (month first, two commas; Dr. Sapna, 24 Dec).
 
 ## DOCUMENTS for Dr. Sapna (teacher-notes/ and business/ are private: never publish them)
 - Build: python3 teacher-notes/make-docs.py [facts|next]

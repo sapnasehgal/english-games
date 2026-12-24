@@ -761,7 +761,7 @@
     const draw = (id) => (window.Cove && Cove.chars && Cove.chars[id] ? Cove.chars[id]() : "");
 
     document.getElementById("today").textContent =
-      now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + " · Tap a character to play a game, or a 🎧 place name for lessons";
+      now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" }) + " · Tap a character to play a game, or a 🎧 place name for lessons";
 
     function localTime(tz) {
       const d = new Date();
