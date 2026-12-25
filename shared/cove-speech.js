@@ -10,7 +10,9 @@
  *
  * Long texts are read sentence by sentence (some browsers cut off long speech).
  * Recordings: add "audio": "audio/<file>.mp3" to a lesson's listening / reading / speaking model JSON
- * (path relative to lessons/content/<place>/). See Cove.speech.audioUrl.
+ * (path relative to lessons/content/<place>/). See Cove.speech.audioUrl. Made with AI? Add "voice": "ai" too:
+ * the page then says "AI voice" next to the play button. "accentName": "Korean" (listening) = the accent of the recording.
+ * "audioSpeed": 0.9 = always play this recording a little slower (for A2, when the speaker is fast).
  */
 (function (global) {
   "use strict";

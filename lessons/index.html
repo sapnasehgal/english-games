@@ -171,6 +171,7 @@
       <h2 id="readTitle"></h2>
       <div class="read-tools">
         <button class="btn ghost" id="readAloud" type="button">Listen to the text</button>
+        <span id="readNote" hidden>AI voice</span>
         <span>Tap a <span class="gloss" style="cursor:default">highlighted word</span> to see what it means.</span>
       </div>
       <div class="article" id="article"></div>
@@ -321,7 +322,7 @@ async function renderListening() {
   const L = lesson.listening;
   $('listenPart').hidden = false;
   $('speaker').textContent = `You will hear: ${L.speaker}.`;
-  $('accent').textContent = `🎧 ${Cove.speech.accentName(L.accent)} accent`;
+  $('accent').textContent = `🎧 ${(L.audio && L.accentName) || Cove.speech.accentName(L.accent)} accent`; // "accentName": "Korean" = the accent of the recording
   $('transcript').textContent = L.script;
   $('transcript').hidden = true;
   $('transcriptWrap').hidden = true;
@@ -331,7 +332,8 @@ async function renderListening() {
   $('listenHint').textContent = 'Answer every question first.';
   renderQuestions($('listenQs'), L.questions, 1);
 
-  if (L.audio) { $('voiceNote').textContent = ''; return; } // a real recording: no device voice needed
+  // A recording: no device voice needed. "voice": "ai" in the lesson file = made with ElevenLabs (her own recordings get no note)
+  if (L.audio) { $('voiceNote').textContent = L.voice === 'ai' ? 'AI voice' : ''; return; }
   if (!Cove.speech.supported) {
     $('voiceNote').textContent = "This browser can't read aloud. Read the text instead, or ask your teacher.";
     $('playBtn').disabled = true;
@@ -359,7 +361,7 @@ $('playBtn').addEventListener('click', () => {
   plays++;
   $('plays').textContent = plays === 1 ? 'Played once. Listen again if you need to.' : `Played ${plays} times.`;
   const L = lesson.listening;
-  Cove.speech.speak(L.script, { lang: L.accent, gender: L.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, L.audio), speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(L.script, { lang: L.accent, gender: L.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, L.audio), speed: (L.audioSpeed || 1) * speed, onEnd: () => setPlaying(null) });
 });
 $('speed').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
   $('speed').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
@@ -389,6 +391,7 @@ function renderReading() {
   const R = lesson.reading;
   $('readPart').hidden = false;
   $('readTitle').textContent = R.title;
+  $('readNote').hidden = !(R.audio && R.voice === 'ai');
   // "> " at the start = a quoted extract (shown indented); "[1]" = a footnote mark (R.footnotes[0]); *…* = italics (titles)
   const ital = (t) => t.replace(/\*([^*\n]+?)\*/g, '<i>$1</i>');
   const paras = R.paragraphs.map((p) => {
@@ -439,7 +442,7 @@ $('readAloud').addEventListener('click', () => {
   const R = lesson.reading;
   if (!Cove.speech.supported && !R.audio) return;
   setPlaying('read');
-  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' ').replace(/(^|\s)> /g, '$1').replace(/\[\d\]|\[…\]|[*[\]]/g, ''), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed, onEnd: () => setPlaying(null) });
+  Cove.speech.speak(R.title + '. ' + R.paragraphs.join(' ').replace(/(^|\s)> /g, '$1').replace(/\[\d\]|\[…\]|[*[\]]/g, ''), { lang: R.accent, gender: R.gender, rate: BASE_RATE[level] * speed, audio: Cove.speech.audioUrl(placeId, R.audio), speed: (R.audioSpeed || 1) * speed, onEnd: () => setPlaying(null) });
 });
 
 $('checkRead').addEventListener('click', () => {

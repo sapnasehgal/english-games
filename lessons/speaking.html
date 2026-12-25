@@ -206,7 +206,7 @@ function renderListen() {
   const m = data.model;
   $('stepCard').innerHTML = `<p class="part-label">Step 1 · Listen to a model</p><h2>${esc(m.title)}</h2>
     <p class="muted">${esc(m.speaker)} is giving a mini talk. Listen first, like an audience. Then show the words and see how the talk is built.</p>
-    <div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="play">▶ Listen to ${esc(m.speaker)}</button><button class="btn ghost" type="button" id="reveal">👀 Show the words</button></div>
+    <div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="play">▶ Listen to ${esc(m.speaker)}</button>${m.audio && m.voice === 'ai' ? '<span class="muted" id="voiceNote" style="font-size:12px">AI voice</span>' : ''}<button class="btn ghost" type="button" id="reveal">👀 Show the words</button></div>
     <div id="modelParts" class="hidden-words">${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text)}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}</div>
     ${data.useful ? `<p class="useful"><b>Useful phrases:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
     ${nav(false, 'Next: my ideas →')}`;
@@ -218,7 +218,7 @@ function renderListen() {
     if (playing) { Cove.speech.stop(); setPlay(false); return; }
     setPlay(true);
     const text = m.parts.map((p) => p.text.replace(/\*/g, '')).join(' ');
-    Cove.speech.speak(text, { lang: m.accent || 'en-GB', gender: m.gender, rate: { A2: 0.85, B1: 0.92, B2: 0.98, C1: 1, C2: 1 }[level] || 0.95, audio: Cove.speech.audioUrl(placeId, m.audio), onEnd: () => setPlay(false) });
+    Cove.speech.speak(text, { lang: m.accent || 'en-GB', gender: m.gender, rate: { A2: 0.85, B1: 0.92, B2: 0.98, C1: 1, C2: 1 }[level] || 0.95, audio: Cove.speech.audioUrl(placeId, m.audio), speed: m.audioSpeed || 1, onEnd: () => setPlay(false) });
   };
   $('reveal').onclick = () => { const h = $('modelParts').classList.toggle('hidden-words'); $('reveal').textContent = h ? '👀 Show the words' : '🙈 Hide the words'; };
   $('nextStep').onclick = () => { Cove.sound.play('tap'); go(2); };

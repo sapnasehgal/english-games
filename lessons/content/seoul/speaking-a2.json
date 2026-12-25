@@ -5,7 +5,7 @@
  "task": "Give a short talk **comparing your town (or city) with a big city** you know or would like to visit. Use **comparatives** (*bigger, quieter, more expensive than…*) and **one superlative** (*the best thing about…*).",
  "seconds": [45, 60],
  "model": {
-  "speaker": "Jiwoo", "accent": "en-US", "gender": "female",
+  "speaker": "Jiwoo", "accent": "en-US", "gender": "female", "audio": "audio/a2-speaking.mp3", "voice": "ai", "audioSpeed": 0.9,
   "title": "Jeonju and Seoul",
   "parts": [
    { "label": "Introduction", "text": "Hi! I'm Jiwoo. I live in Seoul now, but I'm from Jeonju, a smaller city in the south of Korea.", "note": "Say **who you are** and the two places." },
