@@ -5,7 +5,7 @@
  "task": "Talk about a time when **something you had been working towards finally happened**: a match, a concert, an exam, a game level, a performance, a goal you set yourself. Say **what you had been doing** to prepare, **what happened** on the day, and **how you felt**. Use the **past perfect continuous**. Don't read: look at your cue cards and talk!",
  "seconds": [90, 120],
  "model": {
-  "speaker": "Ryan", "accent": "en-US", "gender": "male",
+  "speaker": "Ryan", "accent": "en-US", "gender": "male", "audio": "audio/b2-2-speaking.mp3", "voice": "ai",
   "title": "My First Real Concert",
   "parts": [
    { "label": "Before", "text": "Last spring, I played guitar in my first real concert, at a youth festival in my town. I'd been practicing the same three songs every evening for about four months, and honestly, my family had been begging me to stop!", "note": "**had been + -ing** for the preparation leading up to the day." },

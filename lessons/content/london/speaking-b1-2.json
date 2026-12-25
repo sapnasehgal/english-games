@@ -5,7 +5,7 @@
  "task": "Give a short talk about **when you were little** (about five to eight years old). What did you **use to** do, love or be afraid of? Describe one thing you **would** do again and again. Then say how you have changed. Use **used to** and **would**. Don't read: look at your cue cards and talk!",
  "seconds": [60, 90],
  "model": {
-  "speaker": "Grace", "accent": "en-GB", "gender": "female",
+  "speaker": "Grace", "accent": "en-GB", "gender": "female", "audio": "audio/b1-2-speaking.mp3", "voice": "ai", "audioSpeed": 0.9,
   "title": "The Dinosaur Expert",
   "parts": [
    { "label": "Start", "text": "When I was little, I used to be completely crazy about dinosaurs. I knew all their names, and I used to tell everyone the difference between a T. rex and an Allosaurus.", "note": "**used to** for a state or habit that isn't true now." },

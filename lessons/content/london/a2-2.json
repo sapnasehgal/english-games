@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-GB",
   "speaker": "Priya, a zookeeper at London Zoo",
-  "gender": "female",
+  "gender": "female", "audio": "audio/a2-2-listening.mp3", "voice": "ai",
   "script": "Good morning, everyone, and welcome to London Zoo! My name is Priya, and I'm a zookeeper here. This zoo is very old. It opened in 1828, almost two hundred years ago. But at first, only scientists could visit. Ordinary people couldn't come in until 1847. Now, follow me, please. Here are the penguins. They're my favourite animals, because they're very funny and very clever. In a few minutes, we're going to give them their fish. Were you here last year? Then you saw the old penguin pool. This one is much bigger! After the penguins, we're going to see the gorillas. Please don't give the animals any food, and don't knock on the glass. Thank you!",
   "questions": [
    { "type": "mcq", "q": "What is Priya's job?", "options": ["zookeeper", "scientist", "bus driver"], "explain": "She says: \"I'm a zookeeper here.\"" },

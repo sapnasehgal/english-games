@@ -5,7 +5,7 @@
  "task": "Choose a **rule or law** that changed everyday life: in your school, your town or your country (for example a phone ban at school, a smoking ban, a plastic bag charge, a car-free zone). Explain **what changed**, **how people reacted**, and **whether it worked**. Use a few **participle clauses** to sound fluent and precise. Don't read: look at your cue cards and talk!",
  "seconds": [120, 180],
  "model": {
-  "speaker": "Oliver", "accent": "en-GB", "gender": "male",
+  "speaker": "Oliver", "accent": "en-GB", "gender": "male", "audio": "audio/c1-2-speaking.mp3", "voice": "ai",
   "title": "The Day Our Phones Went in a Box",
   "parts": [
    { "label": "The rule", "text": "I'd like to talk about the phone ban at my school. Introduced at the start of last year, it means that every phone goes into a locked pouch at the gate and stays there until the end of the day.", "note": "Start with the rule. *Introduced at…* = participle clause." },

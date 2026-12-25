@@ -10,19 +10,19 @@
   180
  ],
  "model": {
-  "speaker": "Grace",
-  "accent": "en-GB",
-  "gender": "female",
+  "speaker": "Gina",
+  "accent": "en-US",
+  "gender": "female", "audio": "audio/c1-2-speaking.mp3", "voice": "ai",
   "title": "The Quiet Hero",
   "parts": [
    {
     "label": "The two roles",
-    "text": "At first glance, it seems obvious: everyone wants to be the star. Being the star means having your name on the poster, the applause, the attention. But it also means carrying enormous pressure every single night. The swing, on the other hand, might sit in the dressing room for weeks, and then be told fifteen minutes before curtain-up to go on in a part they've never performed in front of an audience.",
+    "text": "At first glance, it seems obvious: everyone wants to be the star. Being the star means having your name on the poster, the applause, the attention. But it also means carrying enormous pressure every single night. The swing, on the other hand, might sit in the dressing room for weeks, and then be told fifteen minutes before showtime to go on in a part they've never performed in front of an audience.",
     "note": "**Compare** the two roles, with the advantages and disadvantages of each. *Means having* = involves."
    },
    {
     "label": "Examples",
-    "text": "I remember reading about a swing who knew eleven different tracks in one show. That's an incredible skill. And it isn't only in the theatre: think of the substitute who comes off the bench in a football final, or the student who steps in to finish a group project when someone's ill.",
+    "text": "I remember reading about a swing who knew eleven different tracks in one show. That's an incredible skill. And it isn't only in the theater: think of the substitute who comes off the bench in a championship game, or the student who steps in to finish a group project when someone's sick.",
     "note": "Give **examples** from different areas. *Remember reading* = a memory."
    },
    {

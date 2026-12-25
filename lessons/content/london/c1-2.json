@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-US",
   "speaker": "Dana, host of the American science podcast Clear Skies",
-  "gender": "female",
+  "gender": "female", "audio": "audio/c1-2-listening.mp3", "voice": "ai",
   "script": "Welcome to Clear Skies. Today: the deadliest weather event most people have never heard of. On Friday the fifth of December, 1952, a thick fog settled over London. That wasn't unusual in itself. What made this one different was the weather around it. Trapped under a layer of still, cold air, with almost no wind to blow it away, the smoke from millions of coal fires, factories and power stations simply stayed where it was, for five days. The fog turned yellowish-black. Buses crawled along behind people walking in front with lights, and some events had to be cancelled because the audience couldn't see the stage. At the time, officials linked about four thousand deaths to the smog. Researchers looking at the records much later put the figure closer to twelve thousand. If you've watched The Crown, you may have seen it dramatized there. The real legacy, though, was legal: the Clean Air Act of 1956, which created areas where only smokeless fuel could be burned.",
   "questions": [
    { "type": "mcq", "q": "According to Dana, what made the 1952 fog different from other London fogs?", "options": ["Still, cold air trapped the smoke for days.", "It came in the summer.", "It was the first fog in London's history."], "explain": "\"Trapped under a layer of still, cold air, with almost no wind… the smoke… simply stayed where it was.\"" },

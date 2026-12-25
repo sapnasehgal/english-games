@@ -5,7 +5,7 @@
  "task": "Roller coasters, horror films, haunted houses, scary stories… Why do so many people **enjoy being frightened**? Give a short talk: **an example** from your own life (or someone you know), **two reasons** why people enjoy it, and **your own opinion**. Use **state verbs** correctly (*seem, feel, believe, prefer, I think…*). Don't read: look at your cue cards and talk!",
  "seconds": [90, 120],
  "model": {
-  "speaker": "Marcus", "accent": "en-US", "gender": "male",
+  "speaker": "Marcus", "accent": "en-US", "gender": "male", "audio": "audio/b2-2-speaking.mp3", "voice": "ai",
   "title": "Safe Fear",
   "parts": [
    { "label": "Example", "text": "I don't actually like heights, but last summer I rode the Cyclone at Coney Island. On the way up, I was absolutely terrified. Two minutes later, I was laughing and asking to go again.", "note": "Start with a **real example**: it makes your talk come alive." },

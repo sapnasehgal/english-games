@@ -5,7 +5,7 @@
  "listening": {
   "accent": "en-US",
   "gender": "male",
-  "speaker": "The audio guide at the Ellis Island museum",
+  "speaker": "The audio guide at the Ellis Island museum", "audio": "audio/b1-listening.mp3", "voice": "ai",
   "script": "Welcome to Ellis Island. Between 1892 and 1954, about twelve million people arrived in the United States through this building. Most of them had crossed the Atlantic Ocean from Europe, often in crowded ships. When they arrived, they climbed the stairs to this Great Hall. Doctors watched them carefully as they walked up, looking for anyone who seemed ill. Then officers asked them questions: What is your name? Where are you going? Do you have a job? For most people, the process took just a few hours. Only about two percent were sent back home. Today, millions of Americans have a relative who first stepped onto American soil right here.",
   "questions": [
    {

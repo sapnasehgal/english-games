@@ -5,7 +5,7 @@
  "task": "Tell the story of **a day when something went wrong** (travel, a party, a match, a trip…). Use the **past continuous** for the background (*I was walking…*) and the **past simple** for what happened (*…when I dropped my phone*). Use your cue cards, not a script.",
  "seconds": [60, 90],
  "model": {
-  "speaker": "Sam", "accent": "en-GB", "gender": "male",
+  "speaker": "Sam", "accent": "en-GB", "gender": "male", "audio": "audio/b1-speaking.mp3", "voice": "ai", "audioSpeed": 0.85,
   "title": "The Wrong Train",
   "parts": [
    { "label": "Set the scene", "text": "I'd like to tell you about a day that went completely wrong. It was a cold Saturday in December, and I was travelling to London to see a football match with my dad.", "note": "Set the scene: **when**, **where**, **who**, and the weather or mood." },

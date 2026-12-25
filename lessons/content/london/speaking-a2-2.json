@@ -5,7 +5,7 @@
  "task": "Choose an **old photo** of you or your family (or imagine one). Give a short talk about it: **who was there**, **where you were**, and **what happened that day**. Use **was / were** and the past simple. Don't read: look at your cue cards and talk!",
  "seconds": [30, 60],
  "model": {
-  "speaker": "Leo", "accent": "en-GB", "gender": "male",
+  "speaker": "Leo", "accent": "en-GB", "gender": "male", "audio": "audio/a2-2-speaking.mp3", "voice": "ai", "audioSpeed": 0.9,
   "title": "Me and My Dad at the Beach",
   "parts": [
    { "label": "Start", "text": "Hello! This is an old photo of me and my dad. I was four years old, and we were at the beach in summer.", "note": "Say **who** and **where** at the start: *I was… We were…*" },

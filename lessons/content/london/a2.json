@@ -4,7 +4,7 @@
  "title": "Welcome to London",
  "listening": {
   "accent": "en-GB",
-  "speaker": "Emma, a tour guide on a London bus",
+  "speaker": "Emma, a tour guide on a London bus", "audio": "audio/a2-listening.mp3", "voice": "ai", "audioSpeed": 0.85,
   "script": "Hello everyone, and welcome to London! My name is Emma, and I'm your guide today. On our left is the River Thames. It is the longest river in England. In front of us, you can see the Houses of Parliament and the famous clock tower. The big bell inside the tower is called Big Ben. Now look to the right. That's the London Eye. It's a giant wheel, and one ride takes about thirty minutes. After lunch, we're going to visit Buckingham Palace. If we're lucky, we can see the Changing of the Guard. Please stay with the group, and enjoy the tour!",
   "questions": [
    {

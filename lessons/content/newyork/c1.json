@@ -3,10 +3,10 @@
  "level": "C1",
  "title": "New York: Grids and Ghosts of New Amsterdam",
  "listening": {
-  "accent": "en-GB",
+  "accent": "en-US",
   "gender": "male",
-  "speaker": "Tom, a British journalist reporting from New York",
-  "script": "Good evening. I'm Tom, and I'm standing at the corner of Fifth Avenue and Forty-Second Street, which is a good place to talk about why Manhattan looks the way it does. In 1811, city commissioners approved a plan that laid a rigid grid of twelve avenues and a hundred and fifty-five streets over an island that was, at the time, mostly farms, hills and marshes. Critics complained that it ignored the landscape entirely, and they were right: hills were flattened to make it work. The great exception is Broadway, which cuts diagonally across the grid because it's thought to follow a route that was in use long before the plan was drawn. There's a delightful side effect, too. Because the grid is tilted roughly twenty-nine degrees from true north, twice a year the setting sun lines up perfectly with the cross streets. New Yorkers call it Manhattanhenge, and on those evenings, the crowds stop traffic just to take a photograph.",
+  "speaker": "Eddie, a radio reporter from Queens, New York", "audio": "audio/c1-listening.mp3", "voice": "ai", "accentName": "New York",
+  "script": "Good evening. I'm Eddie, and I'm standing at the corner of Fifth Avenue and Forty-Second Street, which is a good place to talk about why Manhattan looks the way it does. In 1811, city commissioners approved a plan that laid a rigid grid of twelve avenues and a hundred and fifty-five streets over an island that was, at the time, mostly farms, hills and marshes. Critics complained that it ignored the landscape entirely, and they were right: hills were flattened to make it work. The great exception is Broadway, which cuts diagonally across the grid because it's thought to follow a route that was in use long before the plan was drawn. There's a delightful side effect, too. Because the grid is tilted roughly twenty-nine degrees from true north, twice a year the setting sun lines up perfectly with the cross streets. New Yorkers call it Manhattanhenge, and on those evenings, the crowds stop traffic just to take a photograph.",
   "questions": [
    {
     "type": "mcq",
@@ -20,7 +20,7 @@
    },
    {
     "type": "tfng",
-    "q": "Tom agrees with the critics who said the plan ignored the landscape.",
+    "q": "Eddie agrees with the critics who said the plan ignored the landscape.",
     "answer": "true",
     "explain": "\"They were right: hills were flattened to make it work.\""
    },

@@ -5,7 +5,7 @@
  "task": "Give a talk about **a place or routine from your childhood** and how it has changed (or how you have). Use **used to** and **would** for past habits, and mix narrative tenses naturally. Speak from keyword cards only, as if you were telling friends a story.",
  "seconds": [120, 180],
  "model": {
-  "speaker": "Dan", "accent": "en-US", "gender": "male",
+  "speaker": "Dan", "accent": "en-US", "gender": "male", "audio": "audio/c1-speaking.mp3", "voice": "ai",
   "title": "Grandma's Corner Shop",
   "parts": [
    { "label": "Opening", "text": "When I think about my childhood, I don't picture our house: I picture my grandmother's corner shop. It was tiny, it smelled of coffee and newspapers, and for most of my early life it was the centre of my world.", "note": "Open with a **vivid image** rather than \"Today I'm going to talk about…\"." },

@@ -5,7 +5,7 @@
  "task": "Give a short talk about **your favorite place to relax**: a room, a park, a library, the beach, your grandma's kitchen… Say **where it is**, **what you usually do there** and **how you feel**. Use **always, usually, often, sometimes** or **never**. Don't read: look at your cue cards and talk!",
  "seconds": [30, 60],
  "model": {
-  "speaker": "Ava", "accent": "en-US", "gender": "female",
+  "speaker": "Ava", "accent": "en-US", "gender": "female", "audio": "audio/a2-2-speaking.mp3", "voice": "ai", "audioSpeed": 0.95,
   "title": "The Reading Room",
   "parts": [
    { "label": "Where", "text": "Hi! My favorite place to relax is the big library on Fifth Avenue, in New York. It's very old and very beautiful.", "note": "Say **what** and **where** at the start." },

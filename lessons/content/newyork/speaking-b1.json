@@ -5,7 +5,7 @@
  "task": "Give a talk about **places you have been** and one place you **have never been** but want to visit. Use the **present perfect** for experiences (*I've been to…*, *I've never…*) and the **past simple** for details (*I went there in 2023. It was…*).",
  "seconds": [60, 90],
  "model": {
-  "speaker": "Carlos", "accent": "en-US", "gender": "male",
+  "speaker": "Carlos", "accent": "en-US", "gender": "male", "audio": "audio/b1-speaking.mp3", "voice": "ai", "audioSpeed": 0.95,
   "title": "Big Cities and Small Towns",
   "parts": [
    { "label": "Opening", "text": "Have you ever been somewhere that surprised you? I'd like to talk about the places I've been, and one place I've always wanted to see.", "note": "A **question** is a friendly way to start." },

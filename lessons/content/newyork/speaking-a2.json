@@ -5,7 +5,7 @@
  "task": "Give a short talk about **your normal day** and **what you are doing this week**. Use the **present simple** for habits (*I get up at 7*) and the **present continuous** for now (*This week I'm staying with my aunt*). Look at your cue cards and talk!",
  "seconds": [30, 60],
  "model": {
-  "speaker": "Maria", "accent": "en-US", "gender": "female",
+  "speaker": "Maria", "accent": "en-US", "gender": "female", "audio": "audio/a2-speaking.mp3", "voice": "ai", "audioSpeed": 0.85,
   "title": "My Day on the Ferry",
   "parts": [
    { "label": "Start", "text": "Hi! I'm Maria, and I work on the Staten Island Ferry in New York.", "note": "Say **who** you are first." },

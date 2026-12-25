@@ -5,7 +5,7 @@
  "task": "Give a short talk about **a great day out** you had (a trip, a visit, a special day). Speak in the **past simple** and use **First, Then** and **Finally**. Don't read: look at your cue cards and talk!",
  "seconds": [30, 60],
  "model": {
-  "speaker": "Emma", "accent": "en-GB", "gender": "female",
+  "speaker": "Emma", "accent": "en-GB", "gender": "female", "audio": "audio/a2-speaking.mp3", "voice": "ai", "audioSpeed": 0.85,
   "title": "My Day at the Zoo",
   "parts": [
    { "label": "Start", "text": "Hi everyone! I want to tell you about a great day out. Last summer, I went to London Zoo with my little brother.", "note": "Say **when**, **where** and **who** at the start." },

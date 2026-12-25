@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-US",
   "gender": "male",
-  "speaker": "Luis, a guitarist who plays in New York subway stations",
+  "speaker": "Luis, a guitarist who plays in New York subway stations", "audio": "audio/b1-2-listening.mp3", "voice": "ai", "audioSpeed": 0.95,
   "script": "Hi, I'm Luis, and I play guitar in the subway. Lots of musicians play down here, but I'm part of a special program called Music Under New York. To join, you have to pass an audition. Every year, musicians play for a group of judges in front of a big crowd at Grand Central. I've already done two auditions. The first time, I failed! But I tried again the next year, and I got in. I've just finished my first year in the program, and I've played in more than twenty stations. I haven't played at Times Square yet. That's my dream, because it's the busiest station of all. People often ask me if it's hard to play when trains are so loud. Yes, it is! When a train comes in, I just stop and smile. The best part? Yesterday a little girl danced in front of me for ten minutes. She's still in my head. That's why I love this job.",
   "questions": [
    {

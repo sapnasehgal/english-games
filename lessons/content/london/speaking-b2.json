@@ -5,7 +5,7 @@
  "task": "Tell the story of a time you arrived **just in time** or **just too late** for something important. Use the **past perfect** to go back further in the story (*By the time I got there, the doors **had closed***). Speak from your cue cards, not a script.",
  "seconds": [90, 120],
  "model": {
-  "speaker": "Jess", "accent": "en-US", "gender": "female",
+  "speaker": "Jess", "accent": "en-US", "gender": "female", "audio": "audio/b2-speaking.mp3", "voice": "ai",
   "title": "The Last Ticket",
   "parts": [
    { "label": "Hook", "text": "Have you ever wanted something so much that you ran the whole way to get it? That's what happened to me two years ago, on my first trip to London.", "note": "Start with a **question** or a surprising sentence to catch your listeners' attention." },

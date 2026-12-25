@@ -5,7 +5,7 @@
  "task": "A **bucket list** is a list of things you want to do in your life. Give a short talk about yours: **one thing you've already done** and are proud of, **two things you haven't done yet**, and **why** they are on your list. Use the present perfect with **just, already, yet** and **still**. Don't read: look at your cue cards and talk!",
  "seconds": [60, 90],
  "model": {
-  "speaker": "Nia", "accent": "en-US", "gender": "female",
+  "speaker": "Nia", "accent": "en-US", "gender": "female", "audio": "audio/b1-2-speaking.mp3", "voice": "ai",
   "title": "Small Dreams, Big Dreams",
   "parts": [
    { "label": "Already done", "text": "Hi, I'm Nia. My bucket list is quite long, but I've already done one thing on it. Last summer, I swam in the ocean at Coney Island. The water was freezing, but I did it!", "note": "Start with something you've **already** done. Then give details in the **past simple** (*Last summer, I swam*)." },

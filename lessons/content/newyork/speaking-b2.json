@@ -5,7 +5,7 @@
  "task": "Give a talk about **a project, hobby or skill you've been working on** recently. Use the **present perfect continuous** for the activity and how long (*I've been learning the guitar for six months*) and the **present perfect simple** for results (*I've learned five songs*).",
  "seconds": [90, 120],
  "model": {
-  "speaker": "Hannah", "accent": "en-GB", "gender": "female",
+  "speaker": "Hannah", "accent": "en-GB", "gender": "female", "audio": "audio/b2-speaking.mp3", "voice": "ai",
   "title": "My Podcast Project",
   "parts": [
    { "label": "Hook", "text": "If you'd told me a year ago that I'd be talking into a microphone every week, I'd have laughed. But for the last eleven months, I've been making a travel podcast.", "note": "A surprising start makes people want to listen." },

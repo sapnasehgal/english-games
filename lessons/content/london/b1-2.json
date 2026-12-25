@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-GB",
   "speaker": "Mr Hughes, a volunteer who plays a Victorian teacher at a museum in east London",
-  "gender": "male",
+  "gender": "male", "audio": "audio/b1-2-listening.mp3", "voice": "ai",
   "script": "Good morning, class! Sit up straight, please. Welcome to our Victorian classroom. This building next to the canal used to be a warehouse. Then, in 1877, Dr Barnardo opened a free school here for poor children from the East End. Children didn't use to write on paper, because paper was expensive. They used to write on small slates with chalk, and then wipe them clean. Lessons were very strict. When the teacher came in, the children would all stand up and say \"Good morning, sir!\" Nobody would talk without permission. But many children didn't come to school every day. Their families needed money, so they would sell flowers or matches in the street instead. Now, take your slates, please, and write your name.",
   "questions": [
    { "type": "mcq", "q": "What was the building before it was a school?", "options": ["a warehouse", "a church", "a factory"], "explain": "\"This building next to the canal used to be a warehouse.\"" },

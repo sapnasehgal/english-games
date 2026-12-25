@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-GB",
   "speaker": "Marcus, presenter of a British sports radio programme",
-  "gender": "male",
+  "gender": "male", "audio": "audio/b2-2-listening.mp3", "voice": "ai",
   "script": "Welcome back to the Sports Hour. Here's a quiz question for you: which was the first city to host the Summer Olympics three times? The answer is London: in 1908, 1948 and 2012. Paris only joined the club in 2024. Now, the 1908 Games gave us one of the strangest moments in Olympic history. The marathon started at Windsor Castle and finished in the stadium in west London, and that course is where the famous distance of twenty-six miles, three hundred and eighty-five yards comes from. The Italian runner Dorando Pietri entered the stadium first, but he'd been running for nearly three hours in the heat and he was exhausted. He fell several times, and officials helped him across the line. He was disqualified, but the crowd loved him, and Queen Alexandra gave him a special cup the next day. Sometimes losing makes you more famous than winning!",
   "questions": [
    { "type": "mcq", "q": "Why does Marcus mention Paris?", "options": ["Paris has now also hosted the Games three times.", "Paris hosted the Games before London.", "Paris wanted to host the 2012 Games."], "explain": "\"Paris only joined the club in 2024\" = it now has three Games too, but London was first." },

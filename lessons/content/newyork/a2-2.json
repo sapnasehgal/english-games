@@ -6,7 +6,7 @@
  "listening": {
   "accent": "en-US",
   "gender": "male",
-  "speaker": "Sam, a volunteer guide at the New York Public Library",
+  "speaker": "Sam, a volunteer guide at the New York Public Library", "audio": "audio/a2-2-listening.mp3", "voice": "ai",
   "script": "Hello, and welcome to the New York Public Library! I'm Sam, and I'm a volunteer here. I usually work on Saturdays, and I always start my tour outside, next to the lions. Visitors often ask me, 'Are they real?' No, they aren't! They're made of stone. Every day, hundreds of people take photos with them. Please don't climb on them, though! In December, the lions usually wear big green wreaths. Now, inside the library there are millions of books, and you never have to pay to come in. It's free for everyone. Ready? Let's go inside!",
   "questions": [
    {
