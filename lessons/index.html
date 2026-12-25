@@ -191,11 +191,11 @@
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
 <script src="../shared/cove-speech.js"></script>
-<script src="../shared/passport.js?v=20261224d"></script>
+<script src="../shared/passport.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261224d"></script>
-<script src="../shared/vocab.js?v=20261224a"></script>
+<script src="../shared/cove-auth.js?v=20261225a"></script>
+<script src="../shared/vocab.js?v=20261225a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -247,14 +247,13 @@ async function load() {
     return;
   }
   try {
-    const r = await fetch(`content/${place.id}/${level.toLowerCase()}${SUF}.json`);
-    if (!r.ok) throw new Error();
-    lesson = await r.json();
+    lesson = await Cove.loadContent(`lessons/content/${place.id}/${level.toLowerCase()}${SUF}.json`);
     Cove.showSources(place.id, level, 'read' + SUF);
     Cove.showClips(lesson.clips);
   } catch (e) {
-    $('title').textContent = 'The lesson could not load';
-    $('sub').textContent = 'Please open it from the website (not as a file on your computer).';
+    $('title').textContent = { members_only: place.name, not_open: place.name }[e.code] || 'The lesson could not load';
+    $('sub').innerHTML = Cove.contentProblem(e, 'Please open it from the website (not as a file on your computer).');
+    ['listenPart', 'readPart', 'resultPart'].forEach((id) => ($(id).hidden = true));
     return;
   }
   listenScore = readScore = null; plays = 0;

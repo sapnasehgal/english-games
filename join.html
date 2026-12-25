@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<!-- The sign-up page (Dec 25, 2026; database update 19). Closed until Dr. Sapna opens it: Teacher page → Backups & clean-up → "Sign-up page".
+     join.html?preview=1 shows every step without saving anything. ?lang=es|ca|en chooses the language.
+     Who may give permission: signAge() in shared/cove-auth.js. The database checks every answer again (new_account() in update 19). -->
+<meta name="robots" content="noindex">
+<title>Crea una cuenta gratis · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  .doc { position: relative; z-index: 1; width: min(680px, calc(100% - 24px)); margin: 24px auto 40px; padding: clamp(20px, 4vw, 38px); border-radius: 26px; background: rgba(255,255,255,.98); box-shadow: var(--shadow-lg); line-height: 1.55; font-size: 17px; }
+  .doc h1, .doc h2 { margin: 0; color: var(--deep-sea); font-family: var(--font-display); font-weight: 600; text-wrap: balance; }
+  .doc h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.1; }
+  .doc h1:focus, .doc h2:focus { outline: none; }
+  .doc h2 { margin-top: 22px; font-size: 24px; }
+  .doc a:not(.btn) { color: #0A6A9C; font-weight: 800; }
+  .top { display: grid; grid-template-columns: 1fr 104px; gap: 14px; align-items: center; }
+  .top svg { width: 104px; height: auto; display: block; }
+  .top p { margin: 10px 0 0; color: #3c5b6c; }
+  .langs { display: flex; padding: 3px; border-radius: 999px; background: var(--cove-mist); }
+  .langs button { border: 0; background: none; border-radius: 999px; min-width: 44px; min-height: 38px; padding: 0 10px; font: inherit; font-weight: 900; font-size: 14px; color: #3c6a84; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--deep-sea); color: #fff; }
+  .prog { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 0; padding: 0; }
+  .prog li { padding-top: 8px; border-top: 6px solid #D9EEF6; font-size: 14px; line-height: 1.25; font-weight: 800; color: #56788a; }
+  .prog li.on { border-color: var(--cove-blue); color: var(--deep-sea); }
+  .prog li.done { border-color: #7CCDE6; }
+  fieldset { min-width: 0; margin: 22px 0 0; padding: 0; border: 0; }
+  legend, .field > label { display: block; padding: 0; margin: 0 0 6px; color: var(--deep-sea); font-weight: 900; }
+  .field { margin-top: 22px; }
+  .hint { display: block; margin: 6px 0 0; font-size: 15px; font-weight: 600; line-height: 1.45; color: #48697b; }
+  .field input, .field select, .two select { width: 100%; min-height: 50px; border: 2px solid #BFE3F0; border-radius: 14px; padding: 10px 13px; background: #fff; color: #12384c; font: inherit; font-size: 17px; }
+  .field input:focus, .field select:focus, .two select:focus { border-color: var(--cove-blue); outline: 3px solid rgba(27,187,226,.25); }
+  .two { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; }
+  .choice { display: flex; gap: 11px; align-items: flex-start; padding: 12px 14px; margin-top: 8px; border-radius: 14px; border: 2px solid #CFE8F2; background: #fff; font-weight: 800; cursor: pointer; }
+  .choice:has(input:checked) { border-color: var(--cove-blue); background: #EAF8FC; }
+  .choice:has(input:focus-visible) { outline: 3px solid rgba(27,187,226,.4); outline-offset: 2px; }
+  .choice input { width: 21px; height: 21px; margin: 2px 0 0; flex: 0 0 21px; accent-color: #0A7FAE; }
+  .choice small { display: block; font-size: 15px; line-height: 1.4; font-weight: 600; color: #48697b; }
+  .choice b { color: var(--deep-sea); }
+  .note { margin-top: 18px; padding: 13px 16px; border-radius: 16px; background: #FFF6E0; border: 2px solid #F4D58D; font-weight: 700; }
+  .note.good { background: #E3F6EF; border-color: #9ADBC0; color: #0C5B45; }
+  .facts { margin-top: 24px; padding: 14px 18px 16px; border-radius: 18px; background: #F1FAFD; border: 2px solid #CFE8F2; }
+  .facts h2 { margin: 0; font-size: 20px; }
+  .facts ul { margin: 8px 0 10px; padding-left: 20px; }
+  .facts li { margin: 4px 0; }
+  .facts p { margin: 8px 0 0; }
+  .pass { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 24px; }
+  .msg { min-height: 1.5em; margin: 12px 0 0; color: #8E4B0E; font-weight: 800; }
+  .free { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+  .free a { display: block; padding: 13px 16px; border-radius: 14px; border: 2px solid #CFE8F2; background: #F7FCFE; text-decoration: none; }
+  .free a:hover { border-color: var(--cove-blue); background: #EAF8FC; }
+  .previewbar { position: relative; z-index: 1; margin: 0; padding: 10px 16px; background: #DDF3FB; border-bottom: 2px dashed #7CCDE6; color: #0B4A6B; font-weight: 800; text-align: center; }
+  [hidden] { display: none !important; }
+  @media (max-width: 560px) {
+    .cove-header .game-name, .cove-header .divider { display: none; }
+    .top { grid-template-columns: 1fr 78px; } .top svg { width: 78px; }
+    .row .btn { flex: 1 1 auto; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">The Teaching Cove<small>English Games</small></span></a>
+  <div class="cove-actions">
+    <div class="langs" role="group" aria-label="Idioma · Llengua · Language"><button type="button" data-set="es" aria-label="Español">ES</button><button type="button" data-set="ca" aria-label="Català">CA</button><button type="button" data-set="en" aria-label="English">EN</button></div>
+    <span id="coveAccount" hidden></span>
+    <a class="btn" href="index.html" id="mapBtn">Map</a>
+  </div>
+</header>
+<p class="previewbar" id="previewBar" hidden>👀 Preview: you can try every step. Nothing is saved and no email is sent.</p>
+<main class="cove-stage"><article class="doc" id="doc"></article></main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script>const LINK_ERROR = /error/.test(location.hash + location.search);   // an old link from the email (read before the login code cleans the address)</script>
+<script src="shared/cove-kit.js?v=20261224c"></script>
+<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/characters.js?v=20261224a"></script>
+<script src="shared/nickname-filter.js?v=20261216b"></script>
+<script src="shared/privacy-contact.js?v=20261225a"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js?v=20261225a"></script>
+<script>
+const FORM_VERSION = "signup 2026-12-25";   // change it when the permission text below changes
+const LEVELS = ["A2", "B1", "B2", "C1", "C2"], LANGS = ["es", "ca", "en"], $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MAIL = (Cove.PRIVACY_CONTACT.match(/<a [^>]*>[^<]*<\/a>/) || [""])[0];
+
+const TEXT = {
+  es: {
+    title: "Crea una cuenta gratis", lead: "Son tres pasos cortos, unos dos minutos.", map: "Mapa",
+    get: "Con la cuenta gratis: las lecciones 1 y 2 de Londres y Nueva York, dos juegos, un pasaporte con sellos, puntos y un cuaderno de vocabulario. Sin anuncios y sin datos de pago.",
+    steps: ["El alumno", "Apodo y nivel", "Permiso y datos para entrar"], next: "Siguiente", back: "Atrás", choose: "Elige…",
+    who: "¿Quién rellena esta página?", whoP: "Su madre, su padre o su tutor legal", whoPs: "La cuenta es para mi hijo o mi hija", whoS: "El propio alumno", whoSs: "La cuenta es para mí",
+    born: "¿Cuándo nació el alumno?", month: "Mes", year: "Año", bornH: "Solo el mes y el año. Los demás alumnos no lo ven nunca.",
+    home: "¿Dónde vive?", homes: { ES: "España", US: "Estados Unidos", other: "Otro país" }, homeH: "Nada más exacto. La edad para dar permiso uno mismo cambia según el país.",
+    needParent: "👪 A tu edad, el permiso lo tiene que dar tu madre, tu padre o tu tutor legal. Pídele que siga contigo y que marque la primera opción.",
+    usYoung: "👪 Para los niños de 12 años o menos que viven en Estados Unidos, la ley nos pide comprobar antes que el permiso lo da su madre, su padre o su tutor. Escribe a {mail} y la Dra. Sapna creará la cuenta contigo.",
+    alone: "✅ Tienes {age} años o más, así que la cuenta la puedes crear tú.",
+    nick: "Apodo", nickH: "Es lo que ven los demás alumnos: mejor que no sea el nombre real. De 3 a 16 letras o números.",
+    level: "Nivel de inglés", levels: { A2: ["Elemental", "frases sencillas sobre la familia, la casa y las aficiones"], B1: ["Intermedio", "contar una historia y entender las ideas principales"], B2: ["Intermedio alto", "dar opiniones con detalle y entender películas y artículos"], C1: ["Avanzado", "hablar con soltura y entender textos largos"], C2: ["Dominio", "casi como una persona nativa con estudios"] },
+    test: "¿No lo tienes claro? <a href=\"level-test.html\" target=\"_blank\">Haz el test de nivel gratis</a>: 5 a 10 minutos, en otra pestaña. Después vuelve aquí.", fromTest: "🔎 El test de nivel de este dispositivo dice {level}.",
+    email: "Tu correo electrónico", emailP: "El alumno entra con este correo y la contraseña. Te enviamos un mensaje para confirmarlo, y nada de publicidad.", emailS: "Entrarás con este correo y la contraseña. Te enviamos un mensaje para confirmarlo, y nada de publicidad.",
+    two: "¿Más de un hijo? Cada uno necesita su cuenta. En Gmail y Outlook puedes añadir una palabra a tu misma dirección, por ejemplo nombre+marta@gmail.com: los mensajes llegan a tu buzón de siempre.",
+    pass: "Contraseña", passH: "Al menos 8 caracteres. Apúntala en un lugar seguro.", show: "Ver", hide: "Ocultar",
+    keep: "Qué datos guardamos", facts: ["apodo, nivel, mes y año de nacimiento, y si vive en España, en Estados Unidos o en otro país", "el correo y la contraseña (cifrada) para entrar", "puntos, sellos, vocabulario y redacciones", "tu nombre completo y la fecha, para demostrar que hay permiso"],
+    keep2: "Los demás alumnos solo ven el apodo, un avatar dibujado y lo que el alumno decida compartir. No hay publicidad y no se vende ningún dato. Puedes pedir en cualquier momento que te enseñemos los datos, que los corrijamos o que los borremos: escribe a {mail}.",
+    notice: "<a href=\"privacy.html?lang=es\" target=\"_blank\">Toda la información de privacidad</a>",
+    name: "Tu nombre y apellidos", rel: "Relación con el alumno", rels: ["Madre", "Padre", "Tutor o tutora legal", "Otra persona con la patria potestad"],
+    tickP: ["Soy su madre, su padre o su tutor legal.", "Doy permiso para crear esta cuenta y guardar estos datos. He leído la información de privacidad."],
+    tickS: ["El alumno soy yo y tengo {age} años o más.", "Quiero crear esta cuenta y acepto que se guarden estos datos. He leído la información de privacidad."],
+    later: "🔒 Las grabaciones de voz y enseñar textos a otras personas están desactivadas. Se deciden más adelante, en el formulario de permisos.",
+    make: "Crear la cuenta gratis", making: "Creando la cuenta…",
+    sent: "Mira tu correo 📬", sentP: "Hemos enviado un mensaje a <b>{email}</b>. Ábrelo y haz clic en el enlace: la cuenta quedará lista.", spam: "¿No lo encuentras? Puede tardar un par de minutos. Mira también en la carpeta de correo no deseado (spam).", again: "Enviarlo otra vez", againOk: "Enviado otra vez.", other: "Cambiar la dirección",
+    ready: "¡La cuenta está lista! 🎉", readyP: "¡Hola, {nick}! El pasaporte ya te espera.", openMap: "Abrir el mapa", avatar: "Diseñar el avatar",
+    old: "Este enlace ya no funciona", oldP: "Puede que haya caducado o que ya lo hayas usado. Si la cuenta ya funciona, solo tienes que entrar. Si no, escribe aquí el correo y te enviamos un enlace nuevo.", login: "Entrar", newLink: "Enviar un enlace nuevo", newLinkOk: "Hecho. Si hay una cuenta pendiente con este correo, el enlace llegará en un par de minutos.",
+    inside: "Ya hay una sesión abierta", insideP: "Has entrado como <b>{nick}</b>. Para crear otra cuenta, sal primero de esta.", out: "Salir y crear otra cuenta",
+    closed: "Las cuentas nuevas se abrirán pronto", closedP: "Mientras tanto, todo esto es gratis y no hace falta cuenta:", closedT: "¿La Dra. Sapna es tu profesora? Ella te crea la cuenta: pídesela en clase.",
+    free: ["Lecciones de Londres", "Lecciones de Nueva York", "Juego: Sadie's Big City Race", "Juego: Stella's Deli Dash", "Test de nivel"], loading: "Un momento…",
+    e: { who: "Marca quién rellena esta página.", born: "Elige el mes y el año de nacimiento.", home: "Elige dónde vive el alumno.", nickShort: "El apodo necesita al menos 3 caracteres.", nickLong: "El apodo puede tener 16 caracteres como máximo.", nickMail: "No uses el correo como apodo.", nickChars: "Usa solo letras, números, espacios, - _ o punto.", nickNo: "Este apodo no se puede usar. Elige otro.", level: "Elige un nivel.", mail: "Revisa la dirección de correo.", pass: "La contraseña necesita al menos 8 caracteres.", name: "Escribe tu nombre y tus apellidos.", rel: "Elige tu relación con el alumno.", ticks: "Marca las dos casillas.", exists: "Ya hay una cuenta con este correo. Entra con ella, o usa otra dirección (por ejemplo nombre+marta@gmail.com).", weak: "Esta contraseña es demasiado fácil de adivinar. Prueba, por ejemplo, con tres palabras y un número.", rate: "Hemos enviado demasiados mensajes en poco tiempo. Prueba otra vez dentro de una hora.", net: "No hay conexión. Comprueba internet y vuelve a intentarlo.", other: "No hemos podido crear la cuenta. Revisa los datos y vuelve a intentarlo. Si sigue sin funcionar, escribe a {mail}." },
+  },
+  ca: {
+    title: "Crea un compte gratuït", lead: "Són tres passos curts, uns dos minuts.", map: "Mapa",
+    get: "Amb el compte gratuït: les lliçons 1 i 2 de Londres i Nova York, dos jocs, un passaport amb segells, punts i una llibreta de vocabulari. Sense anuncis i sense dades de pagament.",
+    steps: ["L'alumne", "Sobrenom i nivell", "Permís i dades per entrar"], next: "Següent", back: "Enrere", choose: "Tria…",
+    who: "Qui omple aquesta pàgina?", whoP: "La seva mare, el seu pare o el seu tutor legal", whoPs: "El compte és per al meu fill o la meva filla", whoS: "El mateix alumne", whoSs: "El compte és per a mi",
+    born: "Quan va néixer l'alumne?", month: "Mes", year: "Any", bornH: "Només el mes i l'any. Els altres alumnes no ho veuen mai.",
+    home: "On viu?", homes: { ES: "Espanya", US: "Estats Units", other: "Un altre país" }, homeH: "Res més exacte. L'edat per donar permís un mateix canvia segons el país.",
+    needParent: "👪 A la teva edat, el permís l'ha de donar la teva mare, el teu pare o el teu tutor legal. Demana-li que continuï amb tu i que marqui la primera opció.",
+    usYoung: "👪 Per als nens de 12 anys o menys que viuen als Estats Units, la llei ens demana que comprovem abans que el permís el dona la seva mare, el seu pare o el seu tutor. Escriu a {mail} i la Dra. Sapna crearà el compte amb tu.",
+    alone: "✅ Tens {age} anys o més, així que el compte el pots crear tu.",
+    nick: "Sobrenom", nickH: "És el que veuen els altres alumnes: millor que no sigui el nom real. De 3 a 16 lletres o números.",
+    level: "Nivell d'anglès", levels: { A2: ["Elemental", "frases senzilles sobre la família, la casa i les aficions"], B1: ["Intermedi", "explicar una història i entendre les idees principals"], B2: ["Intermedi alt", "donar opinions amb detall i entendre pel·lícules i articles"], C1: ["Avançat", "parlar amb fluïdesa i entendre textos llargs"], C2: ["Domini", "gairebé com una persona nativa amb estudis"] },
+    test: "No ho tens clar? <a href=\"level-test.html\" target=\"_blank\">Fes el test de nivell gratuït</a>: de 5 a 10 minuts, en una altra pestanya. Després torna aquí.", fromTest: "🔎 El test de nivell d'aquest dispositiu diu {level}.",
+    email: "El teu correu electrònic", emailP: "L'alumne entra amb aquest correu i la contrasenya. T'enviem un missatge per confirmar-lo, i res de publicitat.", emailS: "Entraràs amb aquest correu i la contrasenya. T'enviem un missatge per confirmar-lo, i res de publicitat.",
+    two: "Més d'un fill? Cadascun necessita el seu compte. A Gmail i Outlook pots afegir una paraula a la teva mateixa adreça, per exemple nom+marta@gmail.com: els missatges arriben a la teva bústia de sempre.",
+    pass: "Contrasenya", passH: "Com a mínim 8 caràcters. Apunta-la en un lloc segur.", show: "Mostra", hide: "Amaga",
+    keep: "Quines dades guardem", facts: ["sobrenom, nivell, mes i any de naixement, i si viu a Espanya, als Estats Units o en un altre país", "el correu i la contrasenya (xifrada) per entrar", "punts, segells, vocabulari i redaccions", "el teu nom complet i la data, per demostrar que hi ha permís"],
+    keep2: "Els altres alumnes només veuen el sobrenom, un avatar dibuixat i allò que l'alumne decideixi compartir. No hi ha publicitat i no es ven cap dada. Pots demanar en qualsevol moment que t'ensenyem les dades, que les corregim o que les esborrem: escriu a {mail}.",
+    notice: "<a href=\"privacy.html?lang=ca\" target=\"_blank\">Tota la informació de privacitat</a>",
+    name: "El teu nom i cognoms", rel: "Relació amb l'alumne", rels: ["Mare", "Pare", "Tutor o tutora legal", "Una altra persona amb la pàtria potestat"],
+    tickP: ["Soc la seva mare, el seu pare o el seu tutor legal.", "Dono permís per crear aquest compte i guardar aquestes dades. He llegit la informació de privacitat."],
+    tickS: ["L'alumne soc jo i tinc {age} anys o més.", "Vull crear aquest compte i accepto que es guardin aquestes dades. He llegit la informació de privacitat."],
+    later: "🔒 Els enregistraments de veu i ensenyar textos a altres persones estan desactivats. Es decideixen més endavant, al formulari de permisos.",
+    make: "Crea el compte gratuït", making: "Creant el compte…",
+    sent: "Mira el teu correu 📬", sentP: "Hem enviat un missatge a <b>{email}</b>. Obre'l i fes clic a l'enllaç: el compte quedarà a punt.", spam: "No el trobes? Pot trigar un parell de minuts. Mira també a la carpeta de correu brossa (spam).", again: "Torna'l a enviar", againOk: "Enviat una altra vegada.", other: "Canvia l'adreça",
+    ready: "El compte ja està a punt! 🎉", readyP: "Hola, {nick}! El passaport ja t'espera.", openMap: "Obre el mapa", avatar: "Dissenya l'avatar",
+    old: "Aquest enllaç ja no funciona", oldP: "Potser ha caducat o ja l'has fet servir. Si el compte ja funciona, només cal que entris. Si no, escriu aquí el correu i t'enviem un enllaç nou.", login: "Entra", newLink: "Envia un enllaç nou", newLinkOk: "Fet. Si hi ha un compte pendent amb aquest correu, l'enllaç arribarà en un parell de minuts.",
+    inside: "Ja hi ha una sessió oberta", insideP: "Has entrat com a <b>{nick}</b>. Per crear un altre compte, primer surt d'aquest.", out: "Surt i crea un altre compte",
+    closed: "Els comptes nous s'obriran aviat", closedP: "Mentrestant, tot això és gratuït i no cal cap compte:", closedT: "La Dra. Sapna és la teva professora? Ella et crea el compte: demana-l'hi a classe.",
+    free: ["Lliçons de Londres", "Lliçons de Nova York", "Joc: Sadie's Big City Race", "Joc: Stella's Deli Dash", "Test de nivell"], loading: "Un moment…",
+    e: { who: "Marca qui omple aquesta pàgina.", born: "Tria el mes i l'any de naixement.", home: "Tria on viu l'alumne.", nickShort: "El sobrenom necessita com a mínim 3 caràcters.", nickLong: "El sobrenom pot tenir 16 caràcters com a màxim.", nickMail: "No facis servir el correu com a sobrenom.", nickChars: "Fes servir només lletres, números, espais, - _ o punt.", nickNo: "Aquest sobrenom no es pot fer servir. Tria'n un altre.", level: "Tria un nivell.", mail: "Revisa l'adreça de correu.", pass: "La contrasenya necessita com a mínim 8 caràcters.", name: "Escriu el teu nom i els teus cognoms.", rel: "Tria la teva relació amb l'alumne.", ticks: "Marca les dues caselles.", exists: "Ja hi ha un compte amb aquest correu. Entra-hi, o fes servir una altra adreça (per exemple nom+marta@gmail.com).", weak: "Aquesta contrasenya és massa fàcil d'endevinar. Prova, per exemple, amb tres paraules i un número.", rate: "Hem enviat massa missatges en poc temps. Torna-ho a provar d'aquí a una hora.", net: "No hi ha connexió. Comprova internet i torna-ho a provar.", other: "No hem pogut crear el compte. Revisa les dades i torna-ho a provar. Si continua sense funcionar, escriu a {mail}." },
+  },
+  en: {
+    title: "Create a free account", lead: "Three short steps, about two minutes.", map: "Map",
+    get: "With a free account: Lessons 1 and 2 in London and New York, two games, a passport with stamps, points and a vocabulary notebook. No ads and no payment details.",
+    steps: ["The student", "Nickname and level", "Permission and login"], next: "Next", back: "Back", choose: "Choose…",
+    who: "Who is filling in this page?", whoP: "A parent or legal guardian", whoPs: "The account is for my child", whoS: "The student", whoSs: "The account is for me",
+    born: "When was the student born?", month: "Month", year: "Year", bornH: "Only the month and the year. Other students never see it.",
+    home: "Where does the student live?", homes: { ES: "Spain", US: "United States", other: "Another country" }, homeH: "Nothing more exact. The age for giving permission yourself is different in each country.",
+    needParent: "👪 At your age, a parent or legal guardian has to give permission. Ask one of them to carry on with you here, and to choose the first option.",
+    usYoung: "👪 For children aged 12 or younger who live in the United States, the law asks us to check first that a parent or guardian is giving permission. Please write to {mail}, and Dr. Sapna will make the account with you.",
+    alone: "✅ You're {age} or older, so you can create the account yourself.",
+    nick: "Nickname", nickH: "This is what other students see, so please don't use the real name. 3 to 16 letters or numbers.",
+    level: "English level", levels: { A2: ["Elementary", "simple sentences about family, home and hobbies"], B1: ["Intermediate", "telling a story and understanding the main ideas"], B2: ["Upper intermediate", "giving detailed opinions and understanding films and articles"], C1: ["Advanced", "speaking easily and understanding long texts"], C2: ["Proficient", "almost like an educated native speaker"] },
+    test: "Not sure? <a href=\"level-test.html\" target=\"_blank\">Take the free level test</a>: 5 to 10 minutes, in another tab. Then come back here.", fromTest: "🔎 The level test on this device says {level}.",
+    email: "Your email address", emailP: "The student logs in with this email and the password. We send you one message to confirm it, and no advertising.", emailS: "You'll log in with this email and the password. We send you one message to confirm it, and no advertising.",
+    two: "More than one child? Each one needs an account. With Gmail and Outlook you can add a word to your own address, for example name+marta@gmail.com: the messages still arrive in your usual mailbox.",
+    pass: "Password", passH: "At least 8 characters. Write it down somewhere safe.", show: "Show", hide: "Hide",
+    keep: "What we keep", facts: ["nickname, level, month and year of birth, and whether the student lives in Spain, the United States or another country", "the email and the password (encrypted) to log in", "points, stamps, vocabulary and writing", "your full name and the date, to show that there is permission"],
+    keep2: "Other students only see the nickname, a drawn avatar and what the student chooses to share. There are no ads, and no data is sold. You can ask us at any time to show you the data, correct it or delete it: write to {mail}.",
+    notice: "<a href=\"privacy.html?lang=en\" target=\"_blank\">Read the full privacy notice</a>",
+    name: "Your first name and surname", rel: "Relationship to the student", rels: ["Mother", "Father", "Legal guardian", "Another person with parental responsibility"],
+    tickP: ["I am the student's parent or legal guardian.", "I give permission to create this account and keep this information. I've read the privacy notice."],
+    tickS: ["I am the student, and I'm {age} or older.", "I want to create this account, and I agree that this information is kept. I've read the privacy notice."],
+    later: "🔒 Voice recordings and showing texts to other people are switched off. You can decide about them later, on the permission form.",
+    make: "Create the free account", making: "Creating the account…",
+    sent: "Check your email 📬", sentP: "We've sent a message to <b>{email}</b>. Open it and click the link: then the account is ready.", spam: "Can't find it? It can take a couple of minutes. Please check the spam folder too.", again: "Send it again", againOk: "Sent again.", other: "Change the address",
+    ready: "The account is ready! 🎉", readyP: "Hello, {nick}! Your passport is waiting for you.", openMap: "Open the map", avatar: "Design the avatar",
+    old: "This link doesn't work any more", oldP: "It may be too old, or you've already used it. If the account already works, just log in. If not, type the email here and we'll send you a new link.", login: "Log in", newLink: "Send a new link", newLinkOk: "Done. If there is an account waiting for this email, the link will arrive in a couple of minutes.",
+    inside: "Somebody is already logged in", insideP: "You're logged in as <b>{nick}</b>. To create another account, log out of this one first.", out: "Log out and create another account",
+    closed: "New accounts open soon", closedP: "Until then, all of this is free, and you don't need an account:", closedT: "Is Dr. Sapna your teacher? She makes your account for you: just ask her in class.",
+    free: ["Lessons in London", "Lessons in New York", "Game: Sadie's Big City Race", "Game: Stella's Deli Dash", "Level test"], loading: "One moment…",
+    e: { who: "Please choose who is filling in this page.", born: "Please choose the month and the year of birth.", home: "Please choose where the student lives.", nickShort: "The nickname needs at least 3 characters.", nickLong: "The nickname can have 16 characters at most.", nickMail: "Please don't use your email as the nickname.", nickChars: "Use only letters, numbers, spaces, - _ or a full stop.", nickNo: "That nickname can't be used. Please choose another one.", level: "Please choose a level.", mail: "Please check the email address.", pass: "The password needs at least 8 characters.", name: "Please write your first name and surname.", rel: "Please choose your relationship to the student.", ticks: "Please tick both boxes.", exists: "There is already an account with this email. Log in with it, or use another address (for example name+marta@gmail.com).", weak: "This password is too easy to guess. Try three words and a number, for example.", rate: "We've sent too many messages in a short time. Please try again in an hour.", net: "There's no connection. Please check your internet and try again.", other: "We couldn't create the account. Please check your answers and try again. If it still doesn't work, write to {mail}." },
+  },
+};
+const RELS = ["Mother", "Father", "Legal guardian", "Another person with parental responsibility"];   // saved in English for Dr. Sapna
+const FREE = ["lessons/index.html?place=london", "lessons/index.html?place=newyork", "games/city-race/index.html", "games/deli-dash/index.html", "level-test.html"];
+
+const params = new URLSearchParams(location.search), PREVIEW = params.get("preview") === "1", FROM_EMAIL = params.get("ok") === "1";
+let lang = [params.get("lang"), saved("cove-parents-lang"), (navigator.language || "es").slice(0, 2)].find((l) => LANGS.includes(l)) || "es";
+let step = 1, sentTo = "", isOpen = PREVIEW ? true : null, made = false, shown = "";
+const S = { who: "", month: "", year: "", home: "", nick: "", level: "", email: "", pass: "", name: "", rel: "", t0: false, t1: false };   // only in this tab, never saved on the device
+
+function saved(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+const t = () => TEXT[lang], fill = (s, x) => s.replace(/\{(\w+)\}/g, (_, k) => (k === "mail" ? MAIL : esc((x || {})[k])));
+const person = () => ({ birth_year: Number(S.year) || null, birth_month: Number(S.month) || null, lives_in: S.home || null });
+const known = () => !!(S.month && S.year && S.home), age = () => Cove.Auth.signAge(person());
+const alone = () => known() && Cove.Auth.canSignAlone(person()) === true;
+const usYoung = () => known() && S.home === "US" && Cove.Auth.isAtLeast(person(), 13) === false;
+const testLevel = () => { try { const l = JSON.parse(saved("cove-level-test")).level; return LEVELS.includes(l) ? l : ""; } catch (e) { return ""; } };
+
+// ---------- The screens ----------
+const frame = (inside) => `<div class="top"><div><h1 id="head" tabindex="-1">${t().title}</h1><p>${t().lead}</p></div><div aria-hidden="true">${Cove.chars.henry()}</div></div>
+  ${step === 1 ? `<p>${t().get}</p>` : ""}
+  <ol class="prog">${t().steps.map((s, i) => `<li class="${i + 1 === step ? "on" : i + 1 < step ? "done" : ""}"${i + 1 === step ? ' aria-current="step"' : ""}>${i + 1}. ${s}</li>`).join("")}</ol>
+  <form id="form" novalidate autocomplete="on">${inside}<p class="msg" id="msg" role="alert"></p></form>`;
+const radio = (key, value, main, small) => `<label class="choice"><input type="radio" name="${key}" data-k="${key}" value="${value}" ${S[key] === value ? "checked" : ""}><span>${main}${small ? `<small>${small}</small>` : ""}</span></label>`;
+const options = (list, value) => list.map(([v, label]) => `<option value="${v}" ${String(v) === String(value) ? "selected" : ""}>${label}</option>`).join("");
+
+const SCREENS = {
+  loading: () => `<p>${t().loading}</p>`,
+  step1() {
+    const T = t(), y = new Date().getFullYear();
+    const months = Array.from({ length: 12 }, (_, i) => [i + 1, new Date(2001, i, 15).toLocaleDateString(lang, { month: "long" })]), years = Array.from({ length: y - 3 - 1930 + 1 }, (_, i) => [y - 3 - i, y - 3 - i]);
+    return frame(`<fieldset><legend>${T.who}</legend>${radio("who", "parent", T.whoP, T.whoPs)}${radio("who", "student", T.whoS, T.whoSs)}</fieldset>
+      <fieldset><legend>${T.born}</legend><div class="two"><select data-k="month" id="month" aria-label="${T.month}"><option value="">${T.month}</option>${options(months, S.month)}</select><select data-k="year" id="year" aria-label="${T.year}"><option value="">${T.year}</option>${options(years, S.year)}</select></div><small class="hint">${T.bornH}</small></fieldset>
+      <div class="field"><label for="home">${T.home}</label><select data-k="home" id="home"><option value="">${T.choose}</option>${options(Object.entries(T.homes), S.home)}</select><small class="hint">${T.homeH}</small></div>
+      <div id="gate" aria-live="polite"></div>
+      <div class="row"><button class="btn primary big" type="submit" id="next">${T.next}</button></div>`);
+  },
+  step2() {
+    const T = t(), from = testLevel(); if (!S.level && from) S.level = from;
+    return frame(`<div class="field"><label for="nick">${T.nick}</label><input id="nick" data-k="nick" maxlength="16" autocomplete="off" autocapitalize="none" spellcheck="false" value="${esc(S.nick)}"><small class="hint">${T.nickH}</small></div>
+      <fieldset><legend>${T.level}</legend>${LEVELS.map((l) => radio("level", l, `<b>${l}</b> · ${T.levels[l][0]}`, T.levels[l][1])).join("")}
+      <p class="hint">${from ? fill(T.fromTest, { level: from }) : T.test}</p></fieldset>
+      <div class="row"><button class="btn ghost" type="button" data-back>${T.back}</button><button class="btn primary big" type="submit" id="next">${T.next}</button></div>`);
+  },
+  step3() {
+    const T = t(), parent = S.who === "parent", ticks = parent ? T.tickP : T.tickS;
+    return frame(`<div class="field"><label for="email">${T.email}</label><input id="email" data-k="email" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="120" value="${esc(S.email)}"><small class="hint">${parent ? T.emailP : T.emailS}</small>${parent ? `<small class="hint">${T.two}</small>` : ""}</div>
+      <div class="field"><label for="pass">${T.pass}</label><div class="pass"><input id="pass" data-k="pass" type="password" autocomplete="new-password" maxlength="72" value="${esc(S.pass)}"><button class="btn ghost" type="button" id="eye" aria-pressed="false">${T.show}</button></div><small class="hint">${T.passH}</small></div>
+      <div class="facts"><h2>${T.keep}</h2><ul>${T.facts.map((f) => `<li>${f}</li>`).join("")}</ul><p>${fill(T.keep2)}</p><p>${T.notice}</p></div>
+      <div class="field"><label for="name">${T.name}</label><input id="name" data-k="name" maxlength="120" autocomplete="name" value="${esc(S.name)}"></div>
+      ${parent ? `<div class="field"><label for="rel">${T.rel}</label><select id="rel" data-k="rel"><option value="">${T.choose}</option>${options(RELS.map((r, i) => [r, T.rels[i]]), S.rel)}</select></div>` : ""}
+      <fieldset>${ticks.map((s, i) => `<label class="choice"><input type="checkbox" data-k="t${i}" ${S["t" + i] ? "checked" : ""}><span>${fill(s, { age: age() })}</span></label>`).join("")}</fieldset>
+      <p class="hint">${T.later}</p>
+      <div class="row"><button class="btn ghost" type="button" data-back>${T.back}</button><button class="btn primary big" type="submit" id="next">${T.make}</button></div>`);
+  },
+  sent: () => `<h1 id="head" tabindex="-1">${t().sent}</h1><p>${fill(t().sentP, { email: sentTo })}</p><p>${t().spam}</p><div class="row"><button class="btn primary" type="button" id="again">${t().again}</button><button class="btn ghost" type="button" id="otherMail">${t().other}</button></div><p class="msg" id="msg" role="alert"></p>`,
+  ready: () => `<h1 id="head" tabindex="-1">${t().ready}</h1><p>${fill(t().readyP, { nick: nickname() })}</p><div class="row"><a class="btn primary big" href="index.html">${t().openMap}</a><a class="btn ghost" href="profile.html">${t().avatar}</a></div>`,
+  old: () => `<h1 id="head" tabindex="-1">${t().old}</h1><p>${t().oldP}</p><form id="oldForm" novalidate><div class="field"><label for="oldMail">${t().email}</label><input id="oldMail" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="120"></div><div class="row"><button class="btn primary" type="submit">${t().newLink}</button><a class="btn ghost" href="index.html?login=1">${t().login}</a></div><p class="msg" id="msg" role="alert"></p></form>`,
+  inside: () => `<h1 id="head" tabindex="-1">${t().inside}</h1><p>${fill(t().insideP, { nick: nickname() })}</p><div class="row"><a class="btn primary" href="index.html">${t().openMap}</a><button class="btn ghost" type="button" id="out">${t().out}</button></div>`,
+  closed: () => `<h1 id="head" tabindex="-1">${t().closed}</h1><p>${t().closedP}</p><ul class="free">${FREE.map((h, i) => `<li><a href="${h}">${t().free[i]}</a></li>`).join("")}</ul><p>${t().closedT}</p>`,
+};
+const nickname = () => { const A = Cove.Auth.state, p = A.profile || Cove.Auth.cachedProfile() || {}; return p.nickname || S.nick || "★"; };
+
+function which() {
+  const A = Cove.Auth.state;
+  if (sentTo) return "sent";
+  if (!PREVIEW) {
+    if (!A.checked) return "loading";
+    if (A.user) return FROM_EMAIL || made ? "ready" : "inside";
+    if (FROM_EMAIL) return "old";
+    if (isOpen === null) return "loading";
+    if (!isOpen) return "closed";
+  }
+  return "step" + step;
+}
+function render(focus) {
+  const now = which(), T = t();
+  document.documentElement.lang = lang; document.title = T.title + " · The Teaching Cove"; $("mapBtn").textContent = T.map;
+  document.querySelectorAll("[data-set]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.set === lang)));
+  $("doc").innerHTML = SCREENS[now]();
+  if (now === "step1") gate();
+  if (focus && now !== shown) { scrollTo(0, 0); const h = $("head"); if (h) h.focus({ preventScroll: true }); }
+  shown = now;
+}
+// Step 1: may this person carry on?
+function gate() {
+  const T = t(), box = $("gate"); if (!box) return;
+  const html = !known() || !S.who ? "" : S.who === "student" && !alone() ? [T.needParent] : usYoung() ? [T.usYoung] : S.who === "student" ? [T.alone, "good"] : "";
+  box.innerHTML = html ? `<div class="note ${html[1] || ""}">${fill(html[0], { age: age() })}</div>` : "";
+  $("next").disabled = !!html && !html[1];
+}
+
+// ---------- Checks: [message, field] or null ----------
+const words = (s) => s.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w)).length;
+function problem(n) {
+  const e = t().e;
+  if (n === 1) return !S.who ? [e.who] : !S.month || !S.year ? [e.born, S.month ? "year" : "month"] : !S.home ? [e.home, "home"] : $("next").disabled ? [""] : null;
+  if (n === 2) {
+    const nick = S.nick.trim(), ok = checkNickname(nick);
+    if (!ok.ok) return [nick.length < 3 ? e.nickShort : nick.length > 16 ? e.nickLong : /@/.test(nick) ? e.nickMail : /letters, numbers/.test(ok.reason) ? e.nickChars : e.nickNo, "nick"];
+    return S.level ? null : [e.level];
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(S.email.trim())) return [e.mail, "email"];
+  if (S.pass.length < 8) return [e.pass, "pass"];
+  if (words(S.name) < 2) return [e.name, "name"];
+  if (S.who === "parent" && !S.rel) return [e.rel, "rel"];
+  return S.t0 && S.t1 ? null : [e.ticks];
+}
+function say(html, field) { const m = $("msg"); if (m) m.innerHTML = html || ""; if (field && $(field)) $(field).focus(); }
+function errorText(error) {
+  const e = t().e, s = `${(error || {}).code || ""} ${(error || {}).message || ""}`;
+  if (/already_exists|already registered/i.test(s)) return e.exists;
+  if (/weak_password|password/i.test(s)) return e.weak;
+  if (/rate.?limit|too many|429/i.test(s)) return e.rate;
+  if (/email_address|validate email|invalid format/i.test(s)) return e.mail;
+  if (/fetch|network|time.?out|timed|connection|slow/i.test(s)) return e.net;
+  return fill(e.other);
+}
+
+async function submit() {
+  const bad = problem(step);
+  if (bad) return say(bad[0], bad[1]);
+  if (step < 3) { step++; S.t0 = S.t1 = false; return render(true); }
+  if (PREVIEW) { sentTo = S.email.trim(); return render(true); }
+  const btn = $("next"); btn.disabled = true; say(t().making);
+  try {
+    const parent = S.who === "parent";
+    const r = await Cove.Auth.signUp(S.email, S.pass, { birth_year: Number(S.year), birth_month: Number(S.month), lives_in: S.home, nickname: S.nick.trim(), level: S.level, signed_by: S.who, signer_name: S.name.trim().replace(/\s+/g, " "), relationship: parent ? S.rel : "", form_version: FORM_VERSION, language: lang });
+    if (r.exists) { btn.disabled = false; return say(t().e.exists, "email"); }
+    S.pass = "";
+    if (r.ready) { made = true; await Cove.Auth.refresh(); }   // "Confirm email" is off in Supabase: the account works at once
+    else sentTo = S.email.trim();
+    render(true);
+  } catch (error) {
+    if (/signup_disabled|not allowed for this instance/i.test(`${error.code} ${error.message}`)) { isOpen = false; return render(true); }
+    btn.disabled = false; say(errorText(error));
+  }
+}
+let wait = 0;
+async function resend(email, done) {
+  const btn = document.querySelector("#again, #oldForm [type=submit]"), T = t();
+  if (Date.now() < wait) return say(T.spam);
+  btn.disabled = true; say("");
+  try { if (!PREVIEW) await Cove.Auth.resendSignup(email, lang); wait = Date.now() + 60000; say(done); } catch (error) { say(errorText(error)); }
+  btn.disabled = false;
+}
+
+// ---------- Clicks and typing ----------
+const doc = $("doc");
+const typed = (event) => { const el = event.target, k = el.dataset && el.dataset.k; if (!k) return; S[k] = el.type === "checkbox" ? el.checked : el.value; if (step === 1) gate(); };
+doc.addEventListener("input", typed); doc.addEventListener("change", typed);
+doc.addEventListener("submit", (event) => { event.preventDefault(); if (event.target.id === "oldForm") { const v = $("oldMail").value.trim(); return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? resend(v, t().newLinkOk) : say(t().e.mail, "oldMail"); } submit(); });
+doc.addEventListener("click", async (event) => {
+  const el = event.target.closest("button"); if (!el) return;
+  if (el.hasAttribute("data-back")) { step--; render(true); }
+  else if (el.id === "eye") { const p = $("pass"), on = p.type === "password"; p.type = on ? "text" : "password"; el.textContent = on ? t().hide : t().show; el.setAttribute("aria-pressed", String(on)); }
+  else if (el.id === "again") resend(sentTo, t().againOk);
+  else if (el.id === "otherMail") { sentTo = ""; step = 3; render(true); $("email").focus(); }
+  else if (el.id === "out") { el.disabled = true; await Cove.Auth.signOut(); made = false; look(); }
+});
+document.querySelectorAll("[data-set]").forEach((b) => { b.onclick = () => { lang = b.dataset.set; try { localStorage.setItem("cove-parents-lang", lang); } catch (e) {} render(); }; });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && which() === "step2" && !S.level && testLevel()) render(); });   // back from the level test
+
+async function look() {
+  if (!PREVIEW && Cove.Auth.state.checked && !Cove.Auth.state.user && isOpen === null) isOpen = await Cove.Auth.signupOpen();
+  if (which() !== shown) render(true);
+}
+$("previewBar").hidden = !PREVIEW;
+addEventListener("cove-auth", look);
+render(); look();
+</script>
+</body>
+</html>

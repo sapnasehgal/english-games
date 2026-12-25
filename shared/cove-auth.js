@@ -33,11 +33,15 @@
   const CACHE_KEY = "cove-profile-cache";
   function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
   function writeCache(profile) {
-    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, teacher: !!state.isTeacher }));
+    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, teacher: !!state.isTeacher, access: state.access }));
     else localStorage.removeItem(CACHE_KEY);
   }
   // Teachers (update 6): every level everywhere, no passport, not on the leaderboards
   state.isTeacher = !!(readCache() || {}).teacher;
+  // What this account may open (update 19): member = all lessons and games, feedback = gets Dr. Sapna's corrections.
+  // Before update 19 is run, every account is "my student": everything open, with feedback.
+  const MY_STUDENT = { member: true, feedback: true, plan: "student", until: null };
+  state.access = (readCache() || {}).access || MY_STUDENT;
 
   // Tell the page that the login state changed: window.addEventListener("cove-auth", ...)
   // Hide level buttons above the student's profile level (map, games, online rooms, lessons).
@@ -91,7 +95,7 @@
     }
     const user = session ? session.user : null;
     state.user = user;
-    // New accounts start with the temporary password (Cove-1234): the student must
+    // New accounts start with a first password from Dr. Sapna: the student must
     // choose their own before playing. Also after a "Forgot my password" email link.
     state.mustSetPassword = !!user && (!(user.user_metadata && user.user_metadata.password_set) || sessionStorage.getItem("cove-recovery") === "1");
     if (!user) {
@@ -104,8 +108,14 @@
       const result = await withTimeout(supabase.from("profiles").select("*").eq("id", user.id).maybeSingle(), 10000);
       if (!result.error) { state.profile = result.data || null; writeCache(state.profile); }
     } catch (error) { /* keep the cached profile */ }
-    // Teachers (table "teachers", update 6) get a Teacher button in the top bar
-    try { const r = await withTimeout(supabase.rpc("is_teacher"), 8000); state.isTeacher = !r.error && r.data === true; writeCache(state.profile); } catch (error) { /* keep what we had */ }
+    // Is this a teacher (table "teachers", update 6)? What may this account open (update 19)?
+    // Both questions go out together, so the page doesn't wait twice. No answer = keep what we had.
+    const ask = (name) => withTimeout(supabase.rpc(name), 8000).then((r) => r, () => null);
+    const [teacher, access] = await Promise.all([ask("is_teacher"), ask("my_access")]);
+    if (teacher) state.isTeacher = !teacher.error && teacher.data === true;
+    if (access && !access.error && access.data && "member" in access.data) state.access = access.data;
+    else if (access && access.error && /my_access|schema cache/i.test(access.error.message || "")) state.access = MY_STUDENT;   // update 19 isn't there yet
+    writeCache(state.profile);
     state.teachLevels = (user.user_metadata && user.user_metadata.teach_levels) || ["A2", "B1", "B2", "C1", "C2"];
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
     try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
@@ -130,6 +140,7 @@
     state.user = null;
     state.profile = null;
     state.isTeacher = false;
+    state.access = MY_STUDENT;
     writeCache(null);
     localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
     localStorage.removeItem("cove-activities");
@@ -617,6 +628,31 @@
     return true;
   }
 
+  // ---------- Sign-up (update 19; join.html) ----------
+  async function signupOpen() {
+    if (!supabase) return false;
+    try { const { data, error } = await withTimeout(supabase.from("site_switches").select("signup_open").maybeSingle(), 8000); return !error && !!(data && data.signup_open); } catch (e) { return false; }
+  }
+  // signup = the answers of the form; the database checks them again (age, who gives permission) and makes the profile
+  async function signUp(email, password, signup) {
+    if (!supabase) throw new Error("Supabase is not loaded.");
+    const { data, error } = await withTimeout(supabase.auth.signUp({ email: email.trim(), password, options: { data: { signup, password_set: true }, emailRedirectTo: ROOT + "join.html?ok=1&lang=" + signup.language } }), 20000);
+    if (error) throw error;
+    const who = data && data.user;
+    // An email that already has an account: Supabase answers with a user without "identities"
+    return { ready: !!(data && data.session), exists: !!(who && !data.session && Array.isArray(who.identities) && !who.identities.length) };
+  }
+  // The line "No account yet? …" in the login boxes: only while sign-up is open
+  async function offerJoin(line) {
+    if (line && line.hidden && await signupOpen()) line.hidden = false;
+  }
+  async function resendSignup(email, language) {
+    if (!supabase) throw new Error("Supabase is not loaded.");
+    const { error } = await withTimeout(supabase.auth.resend({ type: "signup", email: email.trim(), options: { emailRedirectTo: ROOT + "join.html?ok=1&lang=" + language } }), 20000);
+    if (error) throw error;
+    return true;
+  }
+
   async function resetPassword(email) {
     if (!supabase) throw new Error("Supabase is not loaded.");
     const clean = email.trim();
@@ -645,6 +681,10 @@
     getLeaderboard,
     resetPassword,
     setPassword,
+    signupOpen,
+    offerJoin,
+    signUp,
+    resendSignup,
     saveWriting,
     saveActivity,
     getMyWriting,
@@ -684,7 +724,75 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london") && (parseInt(url.searchParams.get("lesson"), 10) || 1) <= FREE.lessons;
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html|\/join\.html)$/.test(p);
+  };
+  // ---------- Lesson and game files (the lock, Dec 25) ----------
+  // Free files are always ordinary files of the website. The members' files are too, until the site moves to its own address:
+  // the public copy that goes there is made without them and with LOCKED = true, and then they come from the database,
+  // which only gives them to members (content_get, update 19). See .preview-tmp/tools/public-copy.py.
+  const LOCKED = false;
+  Cove.contentLocked = LOCKED;
+  Cove.isFreeFile = function (path) {   // path from the site's root, e.g. "lessons/content/malta/grammar-b1-2.json"
+    const l = path.match(/^lessons\/content\/([a-z]+)\/(?:(?:grammar|writing|speaking)-)?(?:a2|b1|b2|c1|c2)(?:-(\d))?\.json$/);
+    if (l) return FREE.places.includes(l[1]) && Number(l[2] || 1) <= FREE.lessons;
+    const g = path.match(/^games\/([a-z-]+)\/content\//);
+    return g ? FREE.games.includes(g[1]) : true;
+  };
+  const contentError = (code) => Object.assign(new Error("content: " + code), { code });   // missing | members_only | not_open | offline
+  let waiting = null;   // files asked for at the same moment travel together
+  function fromDatabase(path) {
+    return new Promise((ok, no) => {
+      if (!waiting) { waiting = []; setTimeout(askDatabase, 10); }
+      waiting.push({ path, ok, no });
+    });
+  }
+  async function askDatabase() {
+    const all = waiting; waiting = null;
+    const paths = [...new Set(all.map((x) => x.path))];
+    for (let i = 0; i < paths.length; i += 60) {
+      const part = paths.slice(i, i + 60);
+      let data = null, error = null;
+      try { ({ data, error } = await withTimeout(supabase.rpc("content_get", { p_paths: part }), 15000)); } catch (e) { error = e; }
+      if (error && refreshing) await refreshing;   // logged out, or only a bad connection?
+      all.filter((x) => part.includes(x.path)).forEach((x) => {
+        const r = !error && data && data[x.path];
+        if (r && r.body) x.ok(JSON.parse(JSON.stringify(r.body)));
+        else x.no(contentError(error ? (state.user ? "offline" : "members_only") : (r && r.no) || "missing"));
+      });
+    }
+  }
+  // A free account, or a pass that has ended: only the free files, and the lessons that the student finished during a pass
+  function closedForMe(path) {
+    const a = state.access, here = state.user || (!state.checked && readCache());   // before the login check has finished: who was here last time
+    if (!here || state.isTeacher || !a || Cove.isFreeFile(path)) return false;
+    if (a.member !== false && !(a.until && a.until < Cove.localDate())) return false;
+    const l = path.match(/^lessons\/content\/([a-z]+)\/(?:(grammar|writing|speaking)-)?(a2|b1|b2|c1|c2)(?:-(\d))?\.json$/);
+    if (!l || state.access.plan === "free") return true;
+    let done = {};
+    try { done = JSON.parse(localStorage.getItem("cove-activities")) || {}; } catch (e) { /* nothing finished here */ }
+    return !(((done[l[1]] || {})[l[3].toUpperCase()] || {})[(l[2] || "read") + (l[4] ? "-" + l[4] : "")]);
+  }
+  Cove.loadContent = async function (path) {
+    // A returning student is known from last time, so the lesson doesn't wait for the login check (slow phones).
+    // Only somebody we don't know yet, or a lesson that looks closed, waits for the answer.
+    if (refreshing && !Cove.isFreeFile(path) && (!(readCache() || {}).access || closedForMe(path))) await refreshing;
+    if (closedForMe(path)) throw contentError("members_only");
+    if (LOCKED && !Cove.isFreeFile(path)) {
+      if (!supabase) throw contentError("offline");
+      return fromDatabase(path);
+    }
+    let r;
+    try { r = await fetch(ROOT + path); } catch (e) { throw contentError("offline"); }
+    if (!r.ok) throw contentError("missing");
+    return r.json();
+  };
+  // A friendly box for a page that could not load its file. other = the page's own text for all other problems (HTML)
+  Cove.contentProblem = function (error, other) {
+    const code = error && error.code, a = (href, text) => '<a href="' + ROOT + href + '" style="color:inherit;font-weight:900">' + text + "</a>";
+    if (code === "members_only") return "🔒 <b>This one is for members.</b> Lessons 1 and 2 are free in " + a("lessons/index.html?place=london", "London") + " and " + a("lessons/index.html?place=newyork", "New York") + ", and so are " + a("games/city-race/index.html", "Sadie's Big City Race") + " and " + a("games/deli-dash/index.html", "Stella's Deli Dash") + ".";
+    if (code === "not_open") return "🌊 <b>This lesson isn't open yet.</b> Come back soon!";
+    if (code === "offline") return "We couldn't load this just now. Please check your internet and try again.";
+    return other;
   };
   const pageIsOpen = global.location ? Cove.isFreePage(global.location.href) : true;
   const needsLogin = global.document && !pageIsOpen;

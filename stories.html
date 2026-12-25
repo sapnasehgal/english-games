@@ -55,7 +55,7 @@
 <main class="cove-stage"><div class="wrap">
   <section class="hero">
     <h1>📚 Students' stories and writing</h1>
-    <p>Read what Teaching Cove students write! <b>Story Swap stories</b> are written by two students taking turns: 3 to 5 sentences each, six turns. <b>Students' writing</b> is their own final copy of a writing task, after feedback from Dr. Sapna. Every piece is shared by its writers and checked by Dr. Sapna.</p>
+    <p>Read what Teaching Cove students write! <b>Story Swap stories</b> are written by two students taking turns: 3 to 5 sentences each, six turns. <b>Students' writing</b> is their own final copy of a writing task. Every piece is shared by its writers and checked by Dr. Sapna.</p>
   </section>
   <p class="note" id="note"></p>
   <div class="tabs" role="tablist"><button class="tab" type="button" data-show="swap" role="tab">✍️ Story Swap stories <span id="nSwap"></span></button><button class="tab" type="button" data-show="writing" role="tab">📝 Students' writing <span id="nWriting"></span></button></div>
@@ -67,13 +67,13 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224d"></script>
+<script src="shared/passport.js?v=20261225a"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="shared/avatar-maker.js?v=20261216d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224d"></script>
-<script src="shared/story-swap.js?v=20261223a"></script>
+<script src="shared/cove-auth.js?v=20261225a"></script>
+<script src="shared/story-swap.js?v=20261225a"></script>
 <script>
 /* The Story Wall (update 14): finished Story Swap stories that BOTH writers chose to share and Dr. Sapna approved.
    Everyone sees the public ones; logged-in users also see the ones shared with Cove students only. */
@@ -85,7 +85,7 @@ let show = /[?&]show=writing/.test(location.search) ? "writing" : "swap";
 const TITLES = {};   // writing task titles, from lessons/content/<place>/writing-<level>.json
 async function title(place, lv, n) {
   const k = place + "|" + lv + "|" + (n || 1);
-  if (!(k in TITLES)) TITLES[k] = fetch(`lessons/content/${place}/writing-${lv.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).then((r) => r.json()).then((j) => j.title || "").catch(() => "");
+  if (!(k in TITLES)) TITLES[k] = Cove.loadContent(`lessons/content/${place}/writing-${lv.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).then((j) => j.title || "").catch(() => "");
   return TITLES[k];
 }
 document.querySelectorAll("[data-show]").forEach((b) => b.onclick = () => { show = b.dataset.show; draw(); });
@@ -107,7 +107,7 @@ async function load() {
     stories = data || [];
     const r2 = await sb.rpc("writing_wall");
     if (r2.error) writingMissing = true; else writing = r2.data || [];
-    await Promise.all(writing.map(async (w) => { w.title = await title(w.place_id, w.level, w.lesson); }));
+    await Promise.all(writing.map(async (w) => { w.title = w.title || await title(w.place_id, w.level, w.lesson); }));
   } catch (e) { stories = []; $("wall").innerHTML = `<p class="empty">We couldn't load the stories just now. Please try again in a moment.</p>`; return; }
   loaded = true;
   if (Cove.Auth.avatarReady) await Cove.Auth.avatarReady();

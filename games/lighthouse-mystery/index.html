@@ -282,7 +282,7 @@
 <script src="../../shared/cove-kit.js?v=20261224c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../../shared/supabase-config.js"></script>
-<script src="../../shared/cove-auth.js?v=20261224d"></script>
+<script src="../../shared/cove-auth.js?v=20261225a"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -352,13 +352,11 @@ async function newCase(same) {   // same = start this case again; otherwise a ca
   syncButtons();
   try {
     if (!(same === true && cs)) {
-      const r = await fetch(`content/${level.toLowerCase()}.json`);
-      if (!r.ok) throw new Error();
-      const data = await r.json(), all = [data].concat(data.more || []);   // the first case + "more"
+      const data = await Cove.loadContent(`games/lighthouse-mystery/content/${level.toLowerCase()}.json`), all = [data].concat(data.more || []);   // the first case + "more"
       cs = (rng ? shuf(all) : Cove.freshOrder('lighthouse-mystery-' + level, all))[0];
     }
   } catch (e) {
-    $('stage').innerHTML = '<div class="card"><p class="lead">The case could not load. Please open the game from the website (not as a file on your computer).</p></div>';
+    $('stage').innerHTML = `<div class="card"><p class="lead">${Cove.contentProblem(e, 'The case could not load. Please open the game from the website (not as a file on your computer).')}</p></div>`;
     return;
   }
   const count = mode === 'pass' ? 2 : 1;

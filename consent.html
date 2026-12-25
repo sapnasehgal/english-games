@@ -9,6 +9,9 @@
 <link rel="stylesheet" href="shared/cove-game.css">
 <style>
   .doc { position: relative; z-index: 1; width: min(760px, calc(100% - 28px)); margin: 28px auto; padding: clamp(20px, 4vw, 38px); border-radius: 26px; background: rgba(255,255,255,.97); box-shadow: var(--shadow-lg); line-height: 1.6; }
+  .langs { display: flex; width: fit-content; margin: 0 0 18px; padding: 3px; border-radius: 999px; background: var(--cove-mist); }
+  .langs button { border: 0; background: none; border-radius: 999px; min-height: 40px; padding: 0 16px; font: inherit; font-weight: 900; font-size: 15px; color: #3c6a84; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--deep-sea); color: #fff; }
   .doc h1 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(26px, 4vw, 34px); }
   .doc h2 { margin: 22px 0 6px; color: var(--deep-sea); font-size: 20px; }
   .doc a { color: var(--deep-sea); font-weight: 800; }
@@ -45,159 +48,307 @@
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Permission form<small>For parents, guardians and older students</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name"><span id="hName">Permission form</span><small id="hSmall">For parents, guardians and older students</small></span></a>
   <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage">
-  <article class="doc" id="doc"><p>Loading…</p></article>
+  <article class="doc">
+    <div class="langs" role="group" aria-label="Language · Idioma · Llengua"><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="es" lang="es">Español</button><button type="button" data-set="ca" lang="ca">Català</button></div>
+    <div id="doc"><p>Loading…</p></div>
+  </article>
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224d"></script>
-<script src="shared/privacy-contact.js"></script>
+<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/privacy-contact.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224d"></script>
+<script src="shared/cove-auth.js?v=20261225a"></script>
 <script>
 /* Permission form (two parts since update 14):
    🎤 recordings: the student may send voice recordings to Dr. Sapna (speaking_consent.recordings)
    ✍️ Story Swap: finished stories may go on the Story Wall: 'none' / 'students' / 'public' (speaking_consent.story_share)
    Signing adds a row (approved = false); Dr. Sapna checks it and approves it on the Teacher page.
-   Changing the answers sends it back to her. Withdrawing deletes the form and the recordings. */
-const FORM_VERSION = "2026-12-24";
+   Changing the answers sends it back to her. Withdrawing deletes the form and the recordings.
+   Three languages: when a text changes, change all three AND the date of FORM_VERSION. */
+const FORM_VERSION = "2026-12-25";   // saved with the language that the family read, e.g. "2026-12-25 es"
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
 const back = /^(lessons\/speaking\.html\?[\w=&-]*|my-writing\.html|profile\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
-const backBtn = () => back ? `<a class="btn primary" href="${esc(back)}">← Back</a>` : `<a class="btn primary" href="index.html">Back to the map</a>`;
-const day = (d) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
-const SHARE = {
-  none: "No: keep everything private (only Dr. Sapna, and the Story Swap partner, can read it)",
-  students: "Yes, for logged-in students only (other Teaching Cove students can read it on the Story Wall)",
-  public: "Yes, public (anyone can read it on the Story Wall, and The Teaching Cove may show it to promote the games)",
-};
-let busy = false, changing = false;
+const RELS = ["Mother", "Father", "Legal guardian", "Other carer with parental responsibility"];   // saved in English for Dr. Sapna
+const dot = (s) => (s.endsWith(".") ? s : s + ".");   // "Anna T." already ends with a full stop
+const caDe = (s) => (/^[aeiouhàèéíòóú]/i.test(s) ? "d'" : "de ") + s;   // Catalan: "d'Anna", "de Pol"
 
-const REC_FACTS = `<ul class="facts">
-  <li>🎤 In Speaking activities, students give short talks (30 seconds to 3 minutes) and can record them. <b>Voice only</b>: no video, no photos.</li>
-  <li>📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.</li>
-  <li>🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.</li>
-  <li>🗓️ Recordings are <b>deleted at the end of each school year</b> at the latest.</li>
-  <li>✅ Without permission, students can still practise and record for themselves: those recordings stay on their device and are never uploaded.</li>
-</ul>`;
-const STORY_FACTS = `<ul class="facts">
-  <li>✍️ <b>Story Swap</b> is a writing game. Two students who finished the same writing activity write a story <b>together</b>, taking turns: 3 to 5 sentences each, six turns in all. They don't need to be online at the same time. First they play a short grammar quiz (the “card duel”).</li>
-  <li>🛟 Partners only see each other's <b>nickname</b> and <b>avatar</b> (a drawn sea animal, never a photo). There is <b>no chat</b>, emails, links and phone numbers are blocked, students can report anything unkind, and Dr. Sapna can read every story.</li>
-  <li>📝 Students also write on their own: in each city's <b>Writing</b> activity they write a story, an article, a blog post or an opinion piece, and improve it with Dr. Sapna's feedback until it is a <b>final copy</b>.</li>
-  <li>🌊 The <b>Story Wall</b> is a page that shows students' work to inspire others: finished Story Swap stories (only when <b>both</b> writers say yes) and final copies of students' own writing. <b>Dr. Sapna checks every piece</b> before it appears, and won't show anything personal. The wall shows the text, the city, the level and the nickname and avatar: never real names, ages, schools or photos.</li>
-  <li>🙋 Even with your permission, the student decides for each piece whether to share it, and can take it off again at any time. Without permission, students can still write and play Story Swap: their work just stays private.</li>
-</ul>`;
-const ENDNOTE = `<p>↩️ You can <b>change your answers or withdraw</b> at any time on this page. Full details: <a href="privacy.html" target="_blank">privacy notice</a>. Questions: ${Cove.PRIVACY_CONTACT}.</p>`;
+const TEXT = {
+  en: {
+    title: "Permission form · The Teaching Cove", name: "Permission form", small: "For parents, guardians and older students", date: "en-US",
+    h1: "Permission form", h1for: (s) => `Permission form for ${s}`, h1change: "Change the permission form", someone: "this student",
+    rec: "🎤 Voice recordings", stories: "✍️ Stories and writing", wall: "✍️ Stories and writing on the Story Wall", part: (n) => `Part ${n} · `,
+    recFacts: [
+      "🎤 In Speaking activities, students give short talks (30 seconds to 3 minutes) and can record them. <b>Voice only</b>: no video, no photos.",
+      "📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.",
+      "🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.",
+      "🗓️ Recordings are <b>deleted at the end of each school year</b> at the latest.",
+      "✅ Without permission, students can still practise and record for themselves: those recordings stay on their device and are never uploaded."],
+    storyFacts: [
+      "✍️ <b>Story Swap</b> is a writing game. Two students who finished the same writing activity write a story <b>together</b>, taking turns: at least 3 sentences each time, six turns in all. They don't need to be online at the same time. First they play a short grammar quiz (the “card duel”).",
+      "🛟 Partners only see each other's <b>nickname</b> and <b>avatar</b> (a drawn sea animal, never a photo). There is <b>no chat</b>, emails, links and phone numbers are blocked, students can report anything unkind, and Dr. Sapna can read every story.",
+      "📝 Students also write on their own: in each city's <b>Writing</b> activity they write a story, an article, a blog post or an opinion piece, and improve it until it is a <b>final copy</b>.",
+      "🌊 The <b>Story Wall</b> is a page that shows students' work to inspire others: finished Story Swap stories (only when <b>both</b> writers say yes) and final copies of students' own writing. <b>Dr. Sapna checks every piece</b> before it appears, and won't show anything personal. The wall shows the text, the city, the level and the nickname and avatar: never real names, ages, schools or photos.",
+      "🙋 Even with your permission, the student decides for each piece whether to share it, and can take it off again at any time. Without permission, students can still write and play Story Swap: their work just stays private."],
+    share: {
+      none: "No: keep everything private (only Dr. Sapna, and the Story Swap partner, can read it)",
+      students: "Yes, for logged-in students only (other Teaching Cove students can read it on the Story Wall)",
+      public: "Yes, public (anyone can read it on the Story Wall, and The Teaching Cove may show it to promote the games)" },
+    shareSmall: "For example on The Teaching Cove's website or social media. Always under the nickname only.",
+    end: (contact) => `↩️ You can <b>change your answers or withdraw</b> at any time on this page. Full details: <a href="privacy.html?lang=en" target="_blank">privacy notice</a>. Questions: ${contact}.`,
+    loginFirst: "🔑 <b>The student needs to log in first</b>, so the form is saved to the right account.", login: "Log in",
+    failed: "We couldn't load the form just now. Please check your internet and try again in a moment.",
+    ok: "✅ <b>Thank you: Dr. Sapna has checked this form.</b>", signed: (name, d) => `Signed by ${name} on ${d}`,
+    wait: "⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.",
+    waitUS: " For children aged 12 or younger in the USA, the law asks her to check that a parent or guardian signed, so she'll contact you: a short video call is enough.",
+    ansRec: "🎤 <b>Voice recordings:</b> ", ansYes: (s) => `Yes, ${s} may send recordings to Dr. Sapna`, ansNo: "No recordings", ansWall: "✍️ <b>Stories and writing on the Story Wall:</b> ",
+    back: "← Back", map: "Back to the map", change: "✏️ Change my answers", withdraw: "Withdraw permission", cancelForm: "Cancel this form",
+    askWithdraw: "Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted too.) Stories already on the Story Wall are taken off.",
+    withdrawFailed: "Sorry, that didn't work. Please try again, or ask Dr. Sapna to delete them.",
+    alone: (n) => `✅ <b>You're ${n} or older, so you can fill in this form yourself.</b> A parent or guardian can do it too.`,
+    parent: "👪 <b>Student: please give this device to your parent or guardian.</b>", ifOlder: (n) => ` If you are ${n} or older, you can fill it in yourself.`,
+    recYes: (s) => `Yes, ${s} may send voice recordings to Dr. Sapna for feedback`, recNo: "No recordings", recDelete: "Recordings already sent will be deleted.",
+    who: "Who is filling in this form?", whoP: "I'm a parent or guardian", whoPs: (s) => `of ${s}`, whoS: "I'm the student", whoSs: (n) => `and I'm ${n} or older`,
+    rule: "A parent or guardian needs to sign for students aged 13 or younger in Spain and the USA, and for students aged 15 or younger in other countries.",
+    fullName: "Your full name", rel: "Relationship to the student", choose: "Choose…", rels: RELS,
+    ticks: "Please tick to agree", tick1: "I have read the information above, and my answers above are my choice.",
+    tickP: (s) => dot(`I am the parent or legal guardian of ${s}`), tickS: (n) => `I am the student named on this account, and I am ${n} years old or older.`,
+    tick3: "I understand that I can change my answers or withdraw this permission at any time on this page.",
+    sig: "Signature: type your full name again", today: "Date:", send: "Sign and send ✍️", cancel: "Cancel", later: "Do this later",
+    eNothing: (all) => `You said no${all ? " to every part" : ""}, so there's nothing to send. That's fine: you can close this page.`,
+    eName: "Please write your first name and surname.", eRel: "Please choose your relationship to the student.", eTicks: "Please tick all three boxes.", eSig: "The signature must be the same as your full name.",
+    askNoRec: "You chose no recordings. This deletes the recordings already sent. Carry on?", eSave: "Sorry, the form couldn't be saved. Please check your internet and try again.",
+  },
+  es: {
+    title: "Formulario de permisos · The Teaching Cove", name: "Formulario de permisos", small: "Para madres, padres, tutores y alumnos mayores", date: "es-ES",
+    h1: "Formulario de permisos", h1for: (s) => `Formulario de permisos: ${s}`, h1change: "Cambiar el formulario de permisos", someone: "este alumno",
+    rec: "🎤 Grabaciones de voz", stories: "✍️ Historias y redacciones", wall: "✍️ Historias y redacciones en Story Wall", part: (n) => `Parte ${n} · `,
+    recFacts: [
+      "🎤 En las actividades orales, los alumnos hacen presentaciones cortas (de 30 segundos a 3 minutos) y pueden grabarlas. <b>Solo la voz</b>: sin vídeo y sin fotos.",
+      "📮 Con tu permiso, pueden <b>enviar</b> una grabación a la Dra. Sapna para que la escuche y les dé consejos por escrito.",
+      "🔒 Solo el alumno y la Dra. Sapna pueden escucharla. Las grabaciones <b>nunca son públicas</b>, nunca se comparten con otros alumnos y nunca se usan para anuncios ni para entrenar inteligencia artificial.",
+      "🗓️ Las grabaciones <b>se borran al final de cada curso escolar</b>, como muy tarde.",
+      "✅ Sin permiso, los alumnos pueden practicar y grabarse igualmente: esas grabaciones se quedan en su dispositivo y no se envían nunca."],
+    storyFacts: [
+      "✍️ <b>Story Swap</b> es un juego de escritura. Dos alumnos que han terminado la misma redacción escriben una historia <b>juntos</b>, por turnos: al menos 3 frases cada vez, seis turnos en total. No hace falta que estén conectados a la vez. Antes juegan un pequeño test de gramática (el «card duel»).",
+      "🛟 Cada uno ve solo el <b>apodo</b> y el <b>avatar</b> del otro (un animal marino dibujado, nunca una foto). <b>No hay chat</b>; los correos, los enlaces y los teléfonos se bloquean; los alumnos pueden avisar si algo no está bien, y la Dra. Sapna puede leer todas las historias.",
+      "📝 Los alumnos también escriben solos: en la actividad <b>Writing</b> de cada ciudad escriben una historia, un artículo, una entrada de blog o un texto de opinión, y lo mejoran hasta tener la <b>versión final</b>.",
+      "🌊 <b>Story Wall</b> es una página que muestra trabajos de los alumnos para animar a los demás: historias terminadas de Story Swap (solo si <b>los dos</b> autores quieren) y versiones finales de sus propias redacciones. <b>La Dra. Sapna revisa cada texto</b> antes de que aparezca, y no muestra nada personal. La página enseña el texto, la ciudad, el nivel, el apodo y el avatar: nunca nombres reales, edades, colegios ni fotos.",
+      "🙋 Aunque des permiso, el alumno decide con cada texto si quiere compartirlo, y puede retirarlo cuando quiera. Sin permiso, los alumnos pueden escribir y jugar a Story Swap igualmente: sus textos se quedan en privado."],
+    share: {
+      none: "No: que todo siga en privado (solo pueden leerlo la Dra. Sapna y el compañero de Story Swap)",
+      students: "Sí, solo para alumnos con la sesión iniciada (otros alumnos de The Teaching Cove pueden leerlo en Story Wall)",
+      public: "Sí, público (cualquiera puede leerlo en Story Wall, y The Teaching Cove puede enseñarlo para dar a conocer los juegos)" },
+    shareSmall: "Por ejemplo, en la web o en las redes sociales de The Teaching Cove. Siempre solo con el apodo.",
+    end: (contact) => `↩️ Puedes <b>cambiar tus respuestas o retirar el permiso</b> en cualquier momento en esta página. Toda la información: <a href="privacy.html?lang=es" target="_blank">aviso de privacidad</a>. Si tienes preguntas, ${contact}.`,
+    loginFirst: "🔑 <b>Primero tiene que entrar el alumno con su cuenta</b>, para que el formulario se guarde en la cuenta correcta.", login: "Entrar",
+    failed: "No hemos podido cargar el formulario. Comprueba tu conexión a internet y vuelve a intentarlo en un momento.",
+    ok: "✅ <b>Gracias: la Dra. Sapna ya ha revisado este formulario.</b>", signed: (name, d) => `Firmado por ${name} el ${d}`,
+    wait: "⏳ <b>¡Gracias! El formulario está pendiente de que lo revise la Dra. Sapna.</b> Lo revisará (puede que se ponga en contacto con la familia) y después lo activará.",
+    waitUS: " Para los niños de 12 años o menos que viven en Estados Unidos, la ley le pide comprobar que ha firmado la madre, el padre o el tutor legal, así que se pondrá en contacto contigo: basta con una videollamada corta.",
+    ansRec: "🎤 <b>Grabaciones de voz:</b> ", ansYes: (s) => `Sí, ${s} puede enviar grabaciones a la Dra. Sapna`, ansNo: "Sin grabaciones", ansWall: "✍️ <b>Historias y redacciones en Story Wall:</b> ",
+    back: "← Volver", map: "Volver al mapa", change: "✏️ Cambiar mis respuestas", withdraw: "Retirar el permiso", cancelForm: "Cancelar este formulario",
+    askWithdraw: "¿Retirar el permiso? Se borrarán el formulario y TODAS las grabaciones que ha enviado este alumno. (También se borran los comentarios escritos de la Dra. Sapna sobre ellas.) Las historias que ya están en Story Wall se retiran.",
+    withdrawFailed: "Lo sentimos, no ha funcionado. Inténtalo otra vez, o pide a la Dra. Sapna que las borre.",
+    alone: (n) => `✅ <b>Tienes ${n} años o más, así que puedes rellenar este formulario por tu cuenta.</b> También puede hacerlo tu madre, tu padre o tu tutor legal.`,
+    parent: "👪 <b>Alumno: dale este dispositivo a tu madre, a tu padre o a tu tutor legal, por favor.</b>", ifOlder: (n) => ` Si tienes ${n} años o más, puedes rellenarlo por tu cuenta.`,
+    recYes: (s) => `Sí, ${s} puede enviar grabaciones de voz a la Dra. Sapna para que le dé consejos`, recNo: "Sin grabaciones", recDelete: "Las grabaciones que ya se han enviado se borrarán.",
+    who: "¿Quién rellena este formulario?", whoP: "Soy la madre, el padre o el tutor legal", whoPs: (s) => `de ${s}`, whoS: "Soy el alumno o la alumna", whoSs: (n) => `y tengo ${n} años o más`,
+    rule: "Para los alumnos de 13 años o menos en España y Estados Unidos, y de 15 años o menos en otros países, tiene que firmar su madre, su padre o su tutor legal.",
+    fullName: "Tu nombre y apellidos", rel: "Relación con el alumno", choose: "Elige…", rels: ["Madre", "Padre", "Tutor o tutora legal", "Otra persona con la patria potestad"],
+    ticks: "Marca las casillas si estás de acuerdo", tick1: "He leído la información de esta página, y mis respuestas son lo que quiero.",
+    tickP: (s) => dot(`Soy la madre, el padre o el tutor legal de ${s}`), tickS: (n) => `Soy el alumno o la alumna de esta cuenta, y tengo ${n} años o más.`,
+    tick3: "Sé que puedo cambiar mis respuestas o retirar este permiso en cualquier momento en esta página.",
+    sig: "Firma: escribe otra vez tu nombre y apellidos", today: "Fecha:", send: "Firmar y enviar ✍️", cancel: "Cancelar", later: "Hacerlo más tarde",
+    eNothing: (all) => `Has dicho que no${all ? " a todo" : ""}, así que no hay nada que enviar. No pasa nada: puedes cerrar esta página.`,
+    eName: "Escribe tu nombre y tu apellido, por favor.", eRel: "Elige tu relación con el alumno, por favor.", eTicks: "Marca las tres casillas, por favor.", eSig: "La firma tiene que ser igual que el nombre y los apellidos que has escrito arriba.",
+    askNoRec: "Has elegido «Sin grabaciones». Se borrarán las grabaciones que ya se han enviado. ¿Quieres continuar?", eSave: "Lo sentimos, no hemos podido guardar el formulario. Comprueba tu conexión a internet y vuelve a intentarlo.",
+  },
+  ca: {
+    title: "Formulari de permisos · The Teaching Cove", name: "Formulari de permisos", small: "Per a mares, pares, tutors i alumnes grans", date: "ca-ES",
+    h1: "Formulari de permisos", h1for: (s) => `Formulari de permisos: ${s}`, h1change: "Canviar el formulari de permisos", someone: "aquest alumne",
+    rec: "🎤 Enregistraments de veu", stories: "✍️ Històries i redaccions", wall: "✍️ Històries i redaccions a Story Wall", part: (n) => `Part ${n} · `,
+    recFacts: [
+      "🎤 A les activitats orals, els alumnes fan presentacions curtes (de 30 segons a 3 minuts) i les poden enregistrar. <b>Només la veu</b>: sense vídeo i sense fotos.",
+      "📮 Amb el teu permís, poden <b>enviar</b> un enregistrament a la Dra. Sapna perquè l'escolti i els doni consells per escrit.",
+      "🔒 Només l'alumne i la Dra. Sapna el poden escoltar. Els enregistraments <b>no són mai públics</b>, no es comparteixen mai amb altres alumnes i no es fan servir mai per a anuncis ni per entrenar intel·ligència artificial.",
+      "🗓️ Els enregistraments <b>s'esborren al final de cada curs escolar</b>, com a molt tard.",
+      "✅ Sense permís, els alumnes poden practicar i enregistrar-se igualment: aquests enregistraments es queden al seu dispositiu i no s'envien mai."],
+    storyFacts: [
+      "✍️ <b>Story Swap</b> és un joc d'escriptura. Dos alumnes que han acabat la mateixa redacció escriuen una història <b>junts</b>, per torns: almenys 3 frases cada vegada, sis torns en total. No cal que estiguin connectats alhora. Abans juguen un petit test de gramàtica (el «card duel»).",
+      "🛟 Cadascú veu només el <b>sobrenom</b> i l'<b>avatar</b> de l'altre (un animal marí dibuixat, mai una foto). <b>No hi ha xat</b>; els correus, els enllaços i els telèfons es bloquegen; els alumnes poden avisar si alguna cosa no està bé, i la Dra. Sapna pot llegir totes les històries.",
+      "📝 Els alumnes també escriuen sols: a l'activitat <b>Writing</b> de cada ciutat escriuen una història, un article, una entrada de blog o un text d'opinió, i el milloren fins a tenir la <b>versió final</b>.",
+      "🌊 <b>Story Wall</b> és una pàgina que mostra treballs dels alumnes per animar els altres: històries acabades de Story Swap (només si <b>tots dos</b> autors volen) i versions finals de les seves pròpies redaccions. <b>La Dra. Sapna revisa cada text</b> abans que aparegui, i no mostra res personal. La pàgina ensenya el text, la ciutat, el nivell, el sobrenom i l'avatar: mai noms reals, edats, escoles ni fotos.",
+      "🙋 Encara que donis permís, l'alumne decideix amb cada text si el vol compartir, i el pot retirar quan vulgui. Sense permís, els alumnes poden escriure i jugar a Story Swap igualment: els seus textos es queden en privat."],
+    share: {
+      none: "No: que tot continuï en privat (només ho poden llegir la Dra. Sapna i el company de Story Swap)",
+      students: "Sí, només per a alumnes amb la sessió iniciada (altres alumnes de The Teaching Cove ho poden llegir a Story Wall)",
+      public: "Sí, públic (qualsevol persona ho pot llegir a Story Wall, i The Teaching Cove ho pot ensenyar per donar a conèixer els jocs)" },
+    shareSmall: "Per exemple, al web o a les xarxes socials de The Teaching Cove. Sempre només amb el sobrenom.",
+    end: (contact) => `↩️ Pots <b>canviar les teves respostes o retirar el permís</b> en qualsevol moment en aquesta pàgina. Tota la informació: <a href="privacy.html?lang=ca" target="_blank">avís de privacitat</a>. Si tens preguntes, ${contact}.`,
+    loginFirst: "🔑 <b>Primer ha d'entrar l'alumne amb el seu compte</b>, perquè el formulari es desi al compte correcte.", login: "Entrar",
+    failed: "No hem pogut carregar el formulari. Comprova la teva connexió a internet i torna-ho a provar d'aquí a un moment.",
+    ok: "✅ <b>Gràcies: la Dra. Sapna ja ha revisat aquest formulari.</b>", signed: (name, d) => `Signat per ${name} el ${d}`,
+    wait: "⏳ <b>Gràcies! El formulari està pendent que el revisi la Dra. Sapna.</b> El revisarà (potser es posarà en contacte amb la família) i després l'activarà.",
+    waitUS: " Per als nens i nenes de 12 anys o menys que viuen als Estats Units, la llei li demana que comprovi que ha signat la mare, el pare o el tutor legal, així que es posarà en contacte amb tu: n'hi ha prou amb una videotrucada curta.",
+    ansRec: "🎤 <b>Enregistraments de veu:</b> ", ansYes: (s) => `Sí, ${s} pot enviar enregistraments a la Dra. Sapna`, ansNo: "Sense enregistraments", ansWall: "✍️ <b>Històries i redaccions a Story Wall:</b> ",
+    back: "← Tornar", map: "Tornar al mapa", change: "✏️ Canviar les meves respostes", withdraw: "Retirar el permís", cancelForm: "Cancel·lar aquest formulari",
+    askWithdraw: "Vols retirar el permís? S'esborraran el formulari i TOTS els enregistraments que ha enviat aquest alumne. (També s'esborren els comentaris escrits de la Dra. Sapna sobre aquests enregistraments.) Les històries que ja són a Story Wall es retiren.",
+    withdrawFailed: "Ho sentim, no ha funcionat. Torna-ho a provar, o demana a la Dra. Sapna que els esborri.",
+    alone: (n) => `✅ <b>Tens ${n} anys o més, així que pots omplir aquest formulari pel teu compte.</b> També ho pot fer la teva mare, el teu pare o el teu tutor legal.`,
+    parent: "👪 <b>Alumne: dona aquest dispositiu a la teva mare, al teu pare o al teu tutor legal, si us plau.</b>", ifOlder: (n) => ` Si tens ${n} anys o més, el pots omplir pel teu compte.`,
+    recYes: (s) => `Sí, ${s} pot enviar enregistraments de veu a la Dra. Sapna perquè li doni consells`, recNo: "Sense enregistraments", recDelete: "Els enregistraments que ja s'han enviat s'esborraran.",
+    who: "Qui omple aquest formulari?", whoP: "Soc la mare, el pare o el tutor legal", whoPs: caDe, whoS: "Soc l'alumne o l'alumna", whoSs: (n) => `i tinc ${n} anys o més`,
+    rule: "Per als alumnes de 13 anys o menys a Espanya i als Estats Units, i de 15 anys o menys en altres països, ha de signar la seva mare, el seu pare o el seu tutor legal.",
+    fullName: "El teu nom i cognoms", rel: "Relació amb l'alumne", choose: "Tria…", rels: ["Mare", "Pare", "Tutor o tutora legal", "Una altra persona amb la pàtria potestat"],
+    ticks: "Marca les caselles si hi estàs d'acord", tick1: "He llegit la informació d'aquesta pàgina, i les meves respostes són el que vull.",
+    tickP: (s) => dot(`Soc la mare, el pare o el tutor legal ${caDe(s)}`), tickS: (n) => `Soc l'alumne o l'alumna d'aquest compte, i tinc ${n} anys o més.`,
+    tick3: "Sé que puc canviar les meves respostes o retirar aquest permís en qualsevol moment en aquesta pàgina.",
+    sig: "Signatura: torna a escriure el teu nom i cognoms", today: "Data:", send: "Signar i enviar ✍️", cancel: "Cancel·lar", later: "Fer-ho més tard",
+    eNothing: (all) => `Has dit que no${all ? " a tot" : ""}, així que no hi ha res per enviar. No passa res: pots tancar aquesta pàgina.`,
+    eName: "Escriu el teu nom i el teu cognom, si us plau.", eRel: "Tria la teva relació amb l'alumne, si us plau.", eTicks: "Marca les tres caselles, si us plau.", eSig: "La signatura ha de ser igual que el nom i els cognoms que has escrit a dalt.",
+    askNoRec: "Has triat «Sense enregistraments». S'esborraran els enregistraments que ja s'han enviat. Vols continuar?", eSave: "Ho sentim, no hem pogut desar el formulari. Comprova la teva connexió a internet i torna-ho a provar.",
+  },
+};
+let lang = "en", T = TEXT.en;
+let busy = false, changing = false;
+let loaded = null;   // the form from the database: { user, c }. A change of language doesn't ask for it again
+let msgNow = null;   // the message under the button, as a function, so that it changes language too
+const list = (a) => `<ul class="facts">${a.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+const say = (f) => { msgNow = f; const m = $("msg"); if (m) m.textContent = f ? f(T) : ""; };
+const pick = (n) => (document.querySelector(`input[name="${n}"]:checked`) || {}).value;
+// What somebody has already typed stays when the language changes
+function typed() {
+  if (!$("form")) return null;
+  return { radio: ["rec", "share", "who"].map((n) => [n, pick(n)]), text: ["name", "rel", "sig"].map((id) => [id, $(id).value]), ticks: [...document.querySelectorAll(".agree")].map((x) => x.checked) };
+}
+function typeAgain(t) {
+  t.radio.forEach(([n, v]) => { const r = v && document.querySelector(`input[name="${n}"][value="${v}"]`); if (r) r.checked = true; });
+  t.text.forEach(([id, v]) => { $(id).value = v; });
+  document.querySelectorAll(".agree").forEach((x, i) => { x.checked = !!t.ticks[i]; });
+}
 
 async function render() {
   const A = Cove.Auth;
   if (!A || !A.state.checked || busy) return;
-  const doc = $("doc");
+  const doc = $("doc"), contact = Cove.contactLine;
   if (!A.state.user) {
-    doc.innerHTML = `<h1>Permission form</h1><div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div><div class="part"><h2>✍️ Stories and writing</h2>${STORY_FACTS}</div>
-      <div class="status none" style="margin-top:18px">🔑 <b>The student needs to log in first</b>, so the form is saved to the right account.<div class="row"><a class="btn primary" href="profile.html">Log in</a></div></div>`;
+    loaded = null;
+    doc.innerHTML = `<h1>${T.h1}</h1><div class="part"><h2>${T.rec}</h2>${list(T.recFacts)}</div><div class="part"><h2>${T.stories}</h2>${list(T.storyFacts)}</div>
+      <div class="status none" style="margin-top:18px">${T.loginFirst}<div class="row"><a class="btn primary" href="profile.html">${T.login}</a></div></div>
+      <p>${T.end(contact(lang))}</p>`;
     return;
   }
-  busy = true;
-  let c = null, failed = false;
-  try { c = await A.getSpeakingConsent(); } catch (e) { failed = true; }
-  busy = false;
-  const p = A.state.profile || {};
-  const student = esc([p.first_name, p.surname_initial ? p.surname_initial + "." : ""].filter(Boolean).join(" ") || p.nickname || "this student");
-  if (failed) {
-    doc.innerHTML = `<h1>Permission form</h1><div class="status none">We couldn't load the form just now. Please check your internet and try again in a moment.</div>`;
-    return;
+  if (!loaded || loaded.user !== A.state.user.id) {
+    busy = true;
+    try { loaded = { user: A.state.user.id, c: await A.getSpeakingConsent() }; } catch (e) { loaded = null; }
+    busy = false;
   }
+  if (!loaded) { doc.innerHTML = `<h1>${T.h1}</h1><div class="status none">${T.failed}</div>`; return; }
+  const c = loaded.c, p = A.state.profile || {}, L = lang, day = (d) => new Date(d).toLocaleDateString(TEXT[L].date, { month: "long", day: "numeric", year: "numeric" });
+  const plain = [p.first_name, p.surname_initial ? p.surname_initial + "." : ""].filter(Boolean).join(" ") || p.nickname || T.someone, student = esc(plain);
+  const backBtn = back ? `<a class="btn primary" href="${esc(back)}">${T.back}</a>` : `<a class="btn primary" href="index.html">${T.map}</a>`;
+  const END = `<p>${T.end(contact(lang))}</p>`;
   // The age rule is in cove-auth.js: 14 in Spain and the USA, 16 in other countries
   const alone = A.canSignAlone(p), age = A.signAge(p);   // alone: true / false / null (birthday not known)
   const usUnder13 = p.lives_in === "US" && A.isAtLeast(p, 13) === false;   // US law (COPPA): check that it was a parent who signed
   const twoParts = !c || "story_share" in c;   // before update 14 the form only had the recordings part
+  // Without Dr. Sapna's feedback (update 19) a student can't send talks: only the part about stories and writing
+  const talks = !twoParts || !A.state.access || A.state.access.feedback !== false || !!(c && c.recordings !== false);
   if (c && !changing) {
-    const rec = c.recordings !== false, share = c.story_share || "none";
-    doc.innerHTML = `<h1>Permission form for ${student}</h1>
-      ${c.approved
-        ? `<div class="status ok">✅ <b>Thank you: Dr. Sapna has checked this form.</b>${c.signed_at ? `<br><small>Signed by ${esc(c.signer_name || "")} on ${day(c.signed_at)}</small>` : ""}</div>`
-        : `<div class="status wait">⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.${usUnder13 ? " For children aged 12 or younger in the USA, the law asks her to check that a parent or guardian signed, so she'll contact you: a short video call is enough." : ""}<br><small>Signed by ${esc(c.signer_name || "")} on ${c.signed_at ? day(c.signed_at) : ""}</small></div>`}
-      <ul class="answers"><li>🎤 <b>Voice recordings:</b> ${rec ? `Yes, ${student} may send recordings to Dr. Sapna` : "No recordings"}</li>
-        ${twoParts ? `<li>✍️ <b>Stories and writing on the Story Wall:</b> ${esc(SHARE[share])}</li>` : ""}</ul>
-      <div class="part"><h2>🎤 Voice recordings</h2>${REC_FACTS}</div>
-      ${twoParts ? `<div class="part"><h2>✍️ Stories and writing</h2>${STORY_FACTS}</div>` : ""}
-      ${ENDNOTE}
-      <div class="row">${backBtn()}${twoParts ? `<button class="btn" type="button" id="change">✏️ Change my answers</button>` : ""}<button class="btn ghost" type="button" id="withdraw">${c.approved ? "Withdraw permission" : "Cancel this form"}</button></div>
+    const rec = c.recordings !== false, share = c.story_share || "none", signed = c.signed_at ? `<br><small>${T.signed(esc(c.signer_name || ""), day(c.signed_at))}</small>` : "";
+    doc.innerHTML = `<h1>${T.h1for(student)}</h1>
+      ${c.approved ? `<div class="status ok">${T.ok}${signed}</div>` : `<div class="status wait">${T.wait}${usUnder13 ? T.waitUS : ""}${signed}</div>`}
+      <ul class="answers">${talks ? `<li>${T.ansRec}${rec ? T.ansYes(student) : T.ansNo}</li>` : ""}
+        ${twoParts ? `<li>${T.ansWall}${esc(T.share[share])}</li>` : ""}</ul>
+      ${talks ? `<div class="part"><h2>${T.rec}</h2>${list(T.recFacts)}</div>` : ""}
+      ${twoParts ? `<div class="part"><h2>${T.stories}</h2>${list(T.storyFacts)}</div>` : ""}
+      ${END}
+      <div class="row">${backBtn}${twoParts ? `<button class="btn" type="button" id="change">${T.change}</button>` : ""}<button class="btn ghost" type="button" id="withdraw">${c.approved ? T.withdraw : T.cancelForm}</button></div>
       <p class="msg" id="msg"></p>`;
-    if ($("change")) $("change").onclick = () => { changing = true; render(); };
+    say(msgNow);
+    if ($("change")) $("change").onclick = () => { changing = true; say(null); render(); };
     $("withdraw").onclick = async () => {
-      if (!confirm("Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted too.) Stories already on the Story Wall are taken off.")) return;
+      if (!confirm(T.askWithdraw)) return;
       $("withdraw").disabled = true;
-      try { await A.withdrawConsent(); render(); }
-      catch (e) { $("withdraw").disabled = false; $("msg").textContent = "Sorry, that didn't work. Please try again, or ask Dr. Sapna to delete them."; }
+      try { await A.withdrawConsent(); loaded = null; say(null); render(); }
+      catch (e) { $("withdraw").disabled = false; say((t) => t.withdrawFailed); }
     };
     return;
   }
+  const before = typed();
   const rec0 = c ? c.recordings !== false : true, share0 = c ? (c.story_share || "none") : "none";
-  doc.innerHTML = `<h1>${c ? "Change the permission form" : "Permission form"}</h1>
-    <p class="hello">${alone ? `✅ <b>You're ${age} or older, so you can fill in this form yourself.</b> A parent or guardian can do it too.` : `👪 <b>Student: please give this device to your parent or guardian.</b>${alone === null ? ` If you are ${age} or older, you can fill it in yourself.` : ""}`}</p>
+  doc.innerHTML = `<h1>${c ? T.h1change : T.h1}</h1>
+    <p class="hello">${alone ? T.alone(age) : T.parent + (alone === null ? T.ifOlder(age) : "")}</p>
     <form id="form" autocomplete="off">
-    <div class="part"><h2>Part 1 · 🎤 Voice recordings</h2>${REC_FACTS}
-      <label class="choice"><input type="radio" name="rec" value="yes" ${rec0 ? "checked" : ""}><span>Yes, ${student} may send voice recordings to Dr. Sapna for feedback</span></label>
-      <label class="choice"><input type="radio" name="rec" value="no" ${rec0 ? "" : "checked"}><span>No recordings${c && rec0 ? `<small>Recordings already sent will be deleted.</small>` : ""}</span></label></div>
-    ${twoParts ? `<div class="part"><h2>Part 2 · ✍️ Stories and writing on the Story Wall</h2>${STORY_FACTS}
-      ${["none", "students", "public"].map((k) => `<label class="choice"><input type="radio" name="share" value="${k}" ${k === share0 ? "checked" : ""}><span>${esc(SHARE[k])}${k === "public" ? "<small>For example on The Teaching Cove's website or social media. Always under the nickname only.</small>" : ""}</span></label>`).join("")}</div>` : ""}
-    <h2>Who is filling in this form?</h2>
+    ${talks ? `<div class="part"><h2>${twoParts ? T.part(1) : ""}${T.rec}</h2>${list(T.recFacts)}
+      <label class="choice"><input type="radio" name="rec" value="yes" ${rec0 ? "checked" : ""}><span>${T.recYes(student)}</span></label>
+      <label class="choice"><input type="radio" name="rec" value="no" ${rec0 ? "" : "checked"}><span>${T.recNo}${c && rec0 ? `<small>${T.recDelete}</small>` : ""}</span></label></div>` : ""}
+    ${twoParts ? `<div class="part"><h2>${talks ? T.part(2) : ""}${T.wall}</h2>${list(T.storyFacts)}
+      ${["none", "students", "public"].map((k) => `<label class="choice"><input type="radio" name="share" value="${k}" ${k === share0 ? "checked" : ""}><span>${esc(T.share[k])}${k === "public" ? `<small>${T.shareSmall}</small>` : ""}</span></label>`).join("")}</div>` : ""}
+    <h2>${T.who}</h2>
     <div class="who">
-      <label><input type="radio" name="who" value="parent" ${alone ? "" : "checked"}><span>I'm a parent or guardian<small>of ${student}</small></span></label>
-      ${alone === false ? "" : `<label><input type="radio" name="who" value="student14" ${alone ? "checked" : ""}><span>I'm the student<small>and I'm ${age} or older</small></span></label>`}
+      <label><input type="radio" name="who" value="parent" ${alone ? "" : "checked"}><span>${T.whoP}<small>${T.whoPs(student)}</small></span></label>
+      ${alone === false ? "" : `<label><input type="radio" name="who" value="student14" ${alone ? "checked" : ""}><span>${T.whoS}<small>${T.whoSs(age)}</small></span></label>`}
     </div>
-    <p class="muted">A parent or guardian needs to sign for students aged 13 or younger in Spain and the USA, and for students aged 15 or younger in other countries.</p>
-      <div class="field"><label for="name">Your full name</label><input id="name" maxlength="120" required></div>
-      <div class="field" id="relField"><label for="rel">Relationship to the student</label>
-        <select id="rel"><option value="">Choose…</option><option>Mother</option><option>Father</option><option>Legal guardian</option><option>Other carer with parental responsibility</option></select></div>
-      <h2>Please tick to agree</h2>
-      <label class="check"><input type="checkbox" class="agree"> <span>I have read the information above, and my answers above are my choice.</span></label>
-      <label class="check"><input type="checkbox" class="agree"> <span id="agreeWho">I am the parent or legal guardian of ${student}.</span></label>
-      <label class="check"><input type="checkbox" class="agree"> <span>I understand that I can change my answers or withdraw this permission at any time on this page.</span></label>
-      <div class="field"><label for="sig">Signature: type your full name again</label><input id="sig" class="sig" maxlength="120" required></div>
-      <p class="muted">Date: <b>${day(new Date())}</b></p>
-      <div class="row"><button class="btn primary big" type="submit" id="send">Sign and send ✍️</button>${c ? `<button class="btn ghost" type="button" id="cancelChange">Cancel</button>` : back ? `<a class="btn ghost" href="${esc(back)}">Do this later</a>` : ""}</div>
+    <p class="muted">${T.rule}</p>
+      <div class="field"><label for="name">${T.fullName}</label><input id="name" maxlength="120" required></div>
+      <div class="field" id="relField"><label for="rel">${T.rel}</label>
+        <select id="rel"><option value="">${T.choose}</option>${RELS.map((r, i) => `<option value="${r}">${T.rels[i]}</option>`).join("")}</select></div>
+      <h2>${T.ticks}</h2>
+      <label class="check"><input type="checkbox" class="agree"> <span>${T.tick1}</span></label>
+      <label class="check"><input type="checkbox" class="agree"> <span id="agreeWho"></span></label>
+      <label class="check"><input type="checkbox" class="agree"> <span>${T.tick3}</span></label>
+      <div class="field"><label for="sig">${T.sig}</label><input id="sig" class="sig" maxlength="120" required></div>
+      <p class="muted">${T.today} <b>${day(new Date())}</b></p>
+      <div class="row"><button class="btn primary big" type="submit" id="send">${T.send}</button>${c ? `<button class="btn ghost" type="button" id="cancelChange">${T.cancel}</button>` : back ? `<a class="btn ghost" href="${esc(back)}">${T.later}</a>` : ""}</div>
       <p class="msg" id="msg"></p>
-    </form>${ENDNOTE}`;
-  if ($("cancelChange")) $("cancelChange").onclick = () => { changing = false; render(); };
-  const who = () => document.querySelector('input[name="who"]:checked').value;
+    </form>${END}`;
+  if (before) typeAgain(before);
+  say(msgNow);
+  if ($("cancelChange")) $("cancelChange").onclick = () => { changing = false; say(null); render(); };
   const showWho = () => {
-    const parent = who() === "parent";
+    const parent = pick("who") === "parent";
     $("relField").hidden = !parent;
-    $("agreeWho").textContent = parent ? `I am the parent or legal guardian of ${student.replace(/&amp;/g, "&")}.` : `I am the student named on this account, and I am ${age} years old or older.`;
+    $("agreeWho").textContent = parent ? T.tickP(plain) : T.tickS(age);
   };
   document.querySelectorAll('input[name="who"]').forEach((r) => r.onchange = showWho);
   showWho();
   $("form").onsubmit = async (e) => {
     e.preventDefault();
-    const name = $("name").value.trim(), sig = $("sig").value.trim(), parent = who() === "parent";
-    const rec = document.querySelector('input[name="rec"]:checked').value === "yes";
-    const share = twoParts ? document.querySelector('input[name="share"]:checked').value : undefined;
+    const name = $("name").value.trim(), sig = $("sig").value.trim(), parent = pick("who") === "parent";
+    const rec = talks && pick("rec") === "yes";
+    const share = twoParts ? pick("share") : undefined;
     const norm = (s) => s.toLowerCase().replace(/\s+/g, " ");
-    if (!rec && (!twoParts || share === "none") && !c) { $("msg").textContent = "You said no to every part, so there's nothing to send. That's fine: you can close this page."; return; }
-    if (name.split(/\s+/).length < 2) { $("msg").textContent = "Please write your first name and surname."; return; }
-    if (parent && !$("rel").value) { $("msg").textContent = "Please choose your relationship to the student."; return; }
-    if (![...document.querySelectorAll(".agree")].every((x) => x.checked)) { $("msg").textContent = "Please tick all three boxes."; return; }
-    if (norm(sig) !== norm(name)) { $("msg").textContent = "The signature must be the same as your full name."; return; }
-    if (c && c.recordings !== false && !rec && !confirm("You chose no recordings. This deletes the recordings already sent. Carry on?")) return;
-    $("send").disabled = true; $("msg").textContent = "";
+    if (!rec && (!twoParts || share === "none") && !c) { say((t) => t.eNothing(talks)); return; }
+    if (name.split(/\s+/).length < 2) { say((t) => t.eName); return; }
+    if (parent && !$("rel").value) { say((t) => t.eRel); return; }
+    if (![...document.querySelectorAll(".agree")].every((x) => x.checked)) { say((t) => t.eTicks); return; }
+    if (norm(sig) !== norm(name)) { say((t) => t.eSig); return; }
+    if (c && c.recordings !== false && !rec && !confirm(T.askNoRec)) return;
+    $("send").disabled = true; say(null);
     try {
-      const fields = { signed_by: who(), signer_name: name, relationship: parent ? $("rel").value : `self (${age}+)`, signature: sig, form_version: FORM_VERSION };
+      const fields = { signed_by: pick("who"), signer_name: name, relationship: parent ? $("rel").value : `self (${age}+)`, signature: sig, form_version: `${FORM_VERSION} ${lang}` };
       if (twoParts) Object.assign(fields, { recordings: rec, story_share: share });
       await A.submitConsent(fields, !!c);
-      changing = false;
+      changing = false; loaded = null; $("form").remove();   // sent: nothing to type again
       Cove.sound.play("win");
       render();
-    } catch (err) { $("send").disabled = false; $("msg").textContent = "Sorry, the form couldn't be saved. Please check your internet and try again."; }
+    } catch (err) { $("send").disabled = false; say((t) => t.eSave); }
   };
 }
+Cove.familyLang((l) => {
+  lang = l; T = TEXT[l];
+  document.title = T.title; $("hName").textContent = T.name; $("hSmall").textContent = T.small;
+  render();
+});
 window.addEventListener("cove-auth", render);
 render();
 </script>

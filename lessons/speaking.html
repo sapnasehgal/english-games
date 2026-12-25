@@ -105,11 +105,11 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
-<script src="../shared/passport.js?v=20261224d"></script>
+<script src="../shared/passport.js?v=20261225a"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261224d"></script>
+<script src="../shared/cove-auth.js?v=20261225a"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -148,6 +148,8 @@ function noPaste(el) {
   el.addEventListener('paste', stop); el.addEventListener('drop', stop);
 }
 
+const MISSING = $('missing').innerHTML;
+function showMissing(e) { const own = Cove.contentProblem(e, ''); $('missing').innerHTML = own ? `<p class="empty-note">${own}</p>` : MISSING; $('missing').hidden = false; }
 async function load() {
   document.title = `Speaking · ${place.name} · The Teaching Cove`;
   $('headTitle').innerHTML = `Speaking · ${esc(place.name)}<small>Plan, practise, speak</small>`;
@@ -166,13 +168,11 @@ async function load() {
   $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'speaking', LN);
   ['taskCard', 'stepCard', 'discussCard', 'missing'].forEach((id) => $(id).hidden = true);
   try {
-    const res = await fetch(`content/${placeId}/speaking-${level.toLowerCase()}${SUF}.json`);
-    if (!res.ok) throw new Error('missing');
-    data = await res.json();
+    data = await Cove.loadContent(`lessons/content/${placeId}/speaking-${level.toLowerCase()}${SUF}.json`);
     Cove.showSources(placeId, level, 'speaking' + SUF);
     Cove.showClips(data.clips);
   } catch (e) {
-    $('title').textContent = `${place.name} speaking`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
+    $('title').textContent = `${place.name} speaking`; $('sub').textContent = level; $('steps').innerHTML = ''; showMissing(e); return;
   }
   work = loadLocal() || freshWork();
   const [min, max] = data.seconds;
@@ -402,7 +402,7 @@ async function finish() {
   const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'speaking' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You planned, practised and gave your talk. Every time you speak, it gets easier!</div>
     <div class="send-box" id="sendBox">Checking…</div>${stampHTML}${pointsHTML}
-    <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}${LQ}">📝 Writing</a>${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
+    <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}${LQ}">📝 Writing</a>${Cove.Auth?.state.user ? `<a class="btn ghost" href="../my-writing.html">📬 My work${Cove.Auth.state.access?.feedback === false ? '' : ' &amp; feedback'}</a>` : ''}</div>`;
   $('againBtn').onclick = () => go(4);
   renderSend();
 }
@@ -411,6 +411,7 @@ async function renderSend() {
   const take = takes.find((t) => t.blob);
   const A = Cove.Auth;
   if (!A?.state.user) { box.innerHTML = '🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.'; return; }
+  if (A.state.access?.feedback === false) { box.innerHTML = '🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. It counts for your stamp!'; return; }
   let c = null;
   try { c = await A.getSpeakingConsent(); } catch (e) { c = null; }
   if (!c) { const alone = A.canSignAlone(); box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? '. You\'re old enough to sign it yourself' : ' from a parent or guardian'}. Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">${alone ? '📝 Open the form' : '👪 Get a parent'}</a></div>`; return; }
@@ -435,7 +436,7 @@ async function renderSend() {
 const consentURL = () => `../consent.html?back=${encodeURIComponent(`lessons/speaking.html?place=${placeId}&level=${level}${LQ}`)}`;
 async function askPermission() {
   const A = Cove.Auth;
-  if (!A?.state.user || sessionStorage.getItem('cove-consent-later')) return;
+  if (!A?.state.user || A.state.access?.feedback === false || sessionStorage.getItem('cove-consent-later')) return;
   let c;
   try { c = await A.getSpeakingConsent(); } catch (e) { return; }   // e.g. update 5 not run yet: don't nag
   if (c) return;

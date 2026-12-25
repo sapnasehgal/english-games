@@ -311,8 +311,7 @@
   const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
   const accepted = (q) => [].concat(q.answer, q.accept || []);
   async function questions(s) {
-    const base = (Cove.Auth && Cove.Auth.root ? Cove.Auth.root : "") + `lessons/content/${s.place_id}/`;
-    const g = await fetch(base + `grammar-${s.level.toLowerCase()}.json`).then((r) => r.json());
+    const g = await Cove.loadContent(`lessons/content/${s.place_id}/grammar-${s.level.toLowerCase()}.json`);
     const r = rng(Number(s.id) * 7919 + 17);
     const all = g.questions || [];
     // Tap and short-typing questions first (multiple choice, gap, word order); "fix the mistake" only if needed

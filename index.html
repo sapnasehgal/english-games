@@ -605,6 +605,7 @@
         <button class="link-button" id="forgotPassword" type="button" style="border:0;background:none;margin-top:10px;color:var(--deep-sea);font-weight:900;text-decoration:underline">Forgot my password</button>
         <p id="loginMessage" style="min-height:20px;margin:10px 0 0"></p>
       </form>
+      <p id="joinLine" hidden>No account yet? <a href="join.html" style="color:var(--deep-sea);font-weight:900">Create a free account</a></p>
       <label style="display:flex;align-items:center;gap:8px;margin:8px 0;color:var(--muted);font-size:14px;font-weight:800">
         <input id="rememberMe" type="checkbox" checked> Remember me on this device
       </label>
@@ -617,8 +618,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
-  <script src="shared/passport.js?v=20261224d"></script>
-  <script src="shared/cove-auth.js?v=20261224d"></script>
+  <script src="shared/passport.js?v=20261225a"></script>
+  <script src="shared/cove-auth.js?v=20261225a"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -693,6 +694,7 @@
       document.getElementById("loginMessage").textContent = nextPage ? "Please log in to play." : "";
       modal.classList.add("open");
       setTimeout(() => document.getElementById("loginEmail").focus(), 50);
+      Cove.Auth.offerJoin(document.getElementById("joinLine"));
     }
     loginButton.onclick = () => {
       if (isLoggedIn()) Cove.Auth.openAccountMenu(loginButton);

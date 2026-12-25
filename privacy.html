@@ -18,17 +18,22 @@
   .doc th, .doc td { padding: 8px 10px; border-bottom: 1px solid var(--cove-foam); text-align: left; vertical-align: top; }
   .doc th { color: var(--deep-sea); }
   .doc a { color: var(--deep-sea); font-weight: 800; }
+  .langs { display: flex; width: fit-content; margin: 0 0 18px; padding: 3px; border-radius: 999px; background: var(--cove-mist); }
+  .langs button { border: 0; background: none; border-radius: 999px; min-height: 40px; padding: 0 16px; font: inherit; font-weight: 900; font-size: 15px; color: #3c6a84; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--deep-sea); color: #fff; }
 </style>
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Privacy<small>How we look after your information</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name"><span id="hName">Privacy</span><small id="hSmall">How we look after your information</small></span></a>
   <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage">
   <article class="doc">
+    <div class="langs" role="group" aria-label="Language · Idioma · Llengua"><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="es" lang="es">Español</button><button type="button" data-set="ca" lang="ca">Català</button></div>
+    <div data-lang="en" lang="en">
     <h1>Privacy notice</h1>
-    <p class="updated">The Teaching Cove: English Games · Last updated December 24, 2026</p>
+    <p class="updated">The Teaching Cove: English Games · Last updated December 25, 2026</p>
 
     <div class="short">
       <b>The short version (for students and families)</b>
@@ -46,26 +51,31 @@
     </div>
 
     <h2>Who is responsible</h2>
-    <p>This website is run by Dr. Sapna Sehgal (The Teaching Cove), who is responsible for the information on it (the "data controller"). Questions or requests: <span id="contact"></span>.</p>
+    <p>This website is run by Dr. Sapna Sehgal (The Teaching Cove), who is responsible for the information on it (the "data controller"). Questions or requests: <span class="contact"></span>.</p>
 
     <h2>Playing without a login</h2>
     <p>Some places and games are free to play without logging in. Then we collect <b>nothing</b>. Your points, stamps, chosen level, sound setting and avatar are saved only in your own browser on your device. You can delete them by clearing your browser's site data.</p>
 
     <h2>What we keep when you have an account</h2>
-    <p>Accounts are created by Dr. Sapna for her students only. There is no public sign-up.</p>
+    <p>Dr. Sapna makes the accounts for her own students. When the site's sign-up page is open, a parent or guardian (or a student who is <a href="#ages">old enough</a>) can create an account there too.</p>
     <table>
       <tr><th>Information</th><th>Why</th></tr>
-      <tr><td>Login email and password (the email can be a made-up school username)</td><td>So you can log in</td></tr>
-      <tr><td>First name and surname initial, nickname, English level</td><td>So Dr. Sapna knows whose work it is; the nickname is what other students see</td></tr>
+      <tr><td>Login email and password (for Dr. Sapna's own students, the email can be a made-up one)</td><td>So you can log in. On the sign-up page, we also use the email to confirm the account</td></tr>
+      <tr><td>On the sign-up page: the full name of the person who gives permission, their relationship with the student, the date and the language they used</td><td>To show that there is permission. Only the family and Dr. Sapna can see it</td></tr>
+      <tr><td>The kind of account, and the last day of a pass</td><td>So the site knows which lessons to open</td></tr>
+      <tr><td>First name and surname initial (the sign-up page doesn't ask for them), nickname, English level</td><td>So Dr. Sapna knows whose work it is; the nickname is what other students see</td></tr>
       <tr><td>Birthday: month and year only (no day)</td><td>To know if a student is old enough to give permission without a parent or guardian. Only the student and Dr. Sapna see it</td></tr>
       <tr><td>Where you live: Spain, the USA or another country (nothing more exact)</td><td>The age for giving permission yourself is different in each country. Only the student and Dr. Sapna see it</td></tr>
       <tr><td>Story Swap stories, and the choices about sharing stories and writing</td><td>Writing practice with a partner; the Story Wall, only when the writers (and, for younger students, a parent or guardian) say yes</td></tr>
       <tr><td>Optional profile facts you choose to add (countries, languages, fun facts, “About me”) and your avatar design</td><td>Writing practice and fun, and Meet Other Players if you choose to be listed. We never ask for a real photo</td></tr>
       <tr><td>Points, passport stamps, finished activities, when you last played</td><td>Your progress, the leaderboard and passport</td></tr>
       <tr><td>Your vocabulary notebook: which lessons' words are in it and your quiz results for each word</td><td>So you can practise the words again on any device. Only you and Dr. Sapna can see it</td></tr>
-      <tr><td>Writing you finish, and the talks you choose to send</td><td>So Dr. Sapna can give you feedback</td></tr>
+      <tr><td>Writing you finish, and the talks you choose to send</td><td>So you can improve and finish your writing. Dr. Sapna can read it, and she gives feedback to the students she teaches</td></tr>
       <tr><td>Dr. Sapna's feedback</td><td>So you can read it on your "My work" page</td></tr>
     </table>
+
+    <h2>Why we may use it</h2>
+    <p>The law lets us use this information because you, or your parent or guardian, have said yes to it. You can take that permission back at any time (see "Your rights").</p>
 
     <h2>Voice recordings (Speaking activities)</h2>
     <p>In Speaking activities you can record yourself and listen back. These practice recordings <b>stay on your device</b> and disappear when you leave the page. A recording is uploaded only if you press <b>Send</b>, and only after permission has been given on the <a href="consent.html">permission form</a>: by a parent or guardian for <a href="#ages">younger students</a>, or by older students themselves. Dr. Sapna checks each form before sending is switched on.</p>
@@ -83,30 +93,209 @@
       <li><b>YouTube</b>: a few lessons and the Cove Cinema show film and TV trailers. Nothing loads from YouTube until you press play; then it plays in YouTube's privacy-enhanced mode, and YouTube's own privacy rules apply to that video.</li>
     </ul>
     <p>Like any website host, these services may see technical information such as your IP address when your browser loads the site. Listening activities use the voices built into your own device or browser.</p>
+    <p>Some of these companies are in the United States. EU law allows this only with extra guarantees for your data. They are in the companies' contracts (the EU's "standard contractual clauses").</p>
 
     <h2>How long we keep information</h2>
-    <p>Account information, progress and writing are kept while you are a student of Dr. Sapna, and deleted when you stop classes or when you ask. Voice recordings are deleted at the end of each school year at the latest.</p>
+    <p>Account information, progress and writing are kept while you are a student of Dr. Sapna, and deleted when you stop classes or when you ask. Accounts made on the sign-up page are kept until you ask us to delete them. If the email of a new account is never confirmed, the account is deleted, normally after a week. Voice recordings are deleted at the end of each school year at the latest.</p>
 
     <h2>Your rights</h2>
-    <p>You (or your parent or guardian) can ask to <b>see</b>, <b>correct</b> or <b>delete</b> your information, ask us to stop using it, and <b>withdraw permission</b> at any time. You can also complain to your data protection authority (in Spain: the Agencia Española de Protección de Datos, <a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
+    <p>You (or your parent or guardian) can ask to <b>see</b>, <b>correct</b> or <b>delete</b> your information, get a copy to take with you, ask us to stop using it, and <b>withdraw permission</b> at any time. You can also complain to your data protection authority (in Spain: the Agencia Española de Protección de Datos, <a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
 
-    <h2 id="ages">Children, and who gives permission</h2>
+    <h2 class="ages">Children, and who gives permission</h2>
     <p>Many of our students are children. A parent or guardian must agree before an account is used, before any voice recording is sent and before any writing goes on the Story Wall, if the student is:</p>
     <ul>
       <li><b>13 or younger</b> and lives in <b>Spain or the United States</b>;</li>
       <li><b>15 or younger</b> and lives in <b>another country</b>.</li>
     </ul>
-    <p>Older students can give permission themselves. For children aged 12 or younger in the United States, Dr. Sapna also checks that it really was a parent or guardian who signed (for example in a short video call), as US law asks.</p>
+    <p>Older students can give permission themselves. For children aged 12 or younger in the United States, Dr. Sapna also checks that it really was a parent or guardian who signed (for example in a short video call), as US law asks. These accounts can't be made on the sign-up page: Dr. Sapna makes them with the family.</p>
     <p>We keep children's information to the minimum, and other students only ever see a nickname and an avatar, plus any profile details the student chooses to show in Meet Other Players, and the sentences they write in a Story Swap (plus, only with permission, stories on the Story Wall).</p>
+    </div>
+
+    <div data-lang="es" lang="es" hidden>
+    <h1>Aviso de privacidad</h1>
+    <p class="updated">The Teaching Cove: English Games · Última actualización: 25 de diciembre de 2026</p>
+
+    <div class="short">
+      <b>En pocas palabras (para alumnos y familias)</b>
+      <ul>
+        <li>Recogemos el mínimo de datos: solo los que hacen falta para enseñar y corregir.</li>
+        <li>Sin anuncios, sin seguimiento y sin vender datos. Nunca.</li>
+        <li>Los demás alumnos solo ven tu <b>apodo y tu avatar</b> (por ejemplo, en la clasificación y en el mapa). Nunca ven tu correo ni tu nombre real.</li>
+        <li><b>Meet Other Players</b> es una lista de jugadores que solo pueden ver quienes han iniciado sesión. <b>No</b> apareces en ella si no marcas «Show me in Meet Other Players» en tu perfil. Si la marcas, los demás ven tu apodo, tu avatar y solo los datos que tú elijas (por ejemplo, tu texto «About me» o tus aficiones). Puedes desmarcarla cuando quieras.</li>
+        <li><b>Story Swap</b> permite que dos alumnos que han terminado la misma redacción escriban una historia juntos, por turnos. Solo empieza si el alumno lo elige. Cada uno ve solo el apodo, el avatar, los puntos del juego de cartas y las frases del otro. No hay chat, y los datos de contacto (correos, enlaces, teléfonos, nombres de usuario) se bloquean. Si algo no está bien, el alumno puede avisar: el texto se oculta al momento. La profesora puede leer todas las historias.</li>
+        <li><b>Story Wall</b> (stories.html) es una página que muestra historias terminadas de Story Swap (solo si <b>los dos</b> autores quieren) y versiones finales de redacciones que los alumnos deciden compartir, siempre después de que la Dra. Sapna las revise. <a href="#ages">Los alumnos más jóvenes</a> necesitan además el «sí» de su madre, su padre o su tutor legal en el <a href="consent.html">formulario de permisos</a>; los mayores pueden decidir ellos mismos. La familia (o el alumno mayor) elige entre <b>solo para alumnos con la sesión iniciada</b> y <b>público</b>. «Público» significa que cualquiera puede leerlo y que The Teaching Cove puede enseñarlo para dar a conocer los juegos (por ejemplo, en su web o en redes sociales). La página muestra solo el texto, la ciudad, el nivel, y los apodos y avatares de los autores: nunca nombres reales, edades, colegios ni fotos. El alumno, la familia o la Dra. Sapna pueden retirar un texto en cualquier momento, y los cambios en el formulario de permisos se aplican al instante.</li>
+        <li>Tus redacciones y tus grabaciones de voz son privadas: solo tú y la Dra. Sapna podéis leerlas o escucharlas.</li>
+        <li>Las grabaciones de voz solo se envían con permiso. Lo da la madre, el padre o el tutor legal si tienes <b>13 años o menos</b> y vives en España o Estados Unidos, o <b>15 años o menos</b> y vives en otro país. Se borran, como muy tarde, al final de cada curso escolar.</li>
+        <li>Puedes pedir en cualquier momento ver, corregir o borrar tus datos.</li>
+      </ul>
+    </div>
+
+    <h2>Quién es responsable</h2>
+    <p>La responsable de esta web y de los datos que hay en ella es la Dra. Sapna Sehgal (The Teaching Cove). Si tienes una pregunta o una petición, <span class="contact"></span>.</p>
+
+    <h2>Jugar sin cuenta</h2>
+    <p>Algunas ciudades y algunos juegos son gratis y no hace falta cuenta. En ese caso <b>no recogemos nada</b>. Tus puntos, tus sellos, el nivel, el sonido y tu avatar se guardan solo en el navegador de tu dispositivo. Puedes borrarlos: elimina en tu navegador los datos de esta web.</p>
+
+    <h2>Qué guardamos cuando tienes una cuenta</h2>
+    <p>La Dra. Sapna crea las cuentas de sus propios alumnos. Cuando la página de registro está abierta, una madre, un padre o un tutor legal también puede crear allí una cuenta, y un alumno que tenga <a href="#ages">la edad suficiente</a>, también.</p>
+    <table>
+      <tr><th>Datos</th><th>Para qué</th></tr>
+      <tr><td>El correo y la contraseña para entrar (para los alumnos de la Dra. Sapna, el correo puede ser inventado)</td><td>Para que puedas entrar. En la página de registro usamos también el correo para confirmar la cuenta</td></tr>
+      <tr><td>En la página de registro: el nombre completo de quien da permiso, su relación con el alumno, la fecha y el idioma que usó</td><td>Para demostrar que hay permiso. Solo lo ven la familia y la Dra. Sapna</td></tr>
+      <tr><td>El tipo de cuenta y el último día de la cuota</td><td>Para que la web sepa qué lecciones tiene que abrir</td></tr>
+      <tr><td>El nombre y la inicial del apellido (la página de registro no los pide), el apodo y el nivel de inglés</td><td>Para que la Dra. Sapna sepa de quién es cada trabajo. El apodo es lo que ven los demás alumnos</td></tr>
+      <tr><td>El cumpleaños: solo el mes y el año, sin el día</td><td>Para saber si el alumno puede dar permiso sin su madre, su padre o su tutor legal. Solo lo ven el alumno y la Dra. Sapna</td></tr>
+      <tr><td>Dónde vives: España, Estados Unidos u otro país (nada más exacto)</td><td>La edad para dar permiso uno mismo cambia según el país. Solo lo ven el alumno y la Dra. Sapna</td></tr>
+      <tr><td>Las historias de Story Swap y lo que has decidido sobre compartir historias y redacciones</td><td>Para practicar la escritura con un compañero, y para Story Wall, solo si los autores dicen que sí (y también la familia, si son más jóvenes)</td></tr>
+      <tr><td>Los datos opcionales que añadas a tu perfil (países, idiomas, curiosidades, «About me») y el diseño de tu avatar</td><td>Para practicar la escritura y divertirte, y para Meet Other Players si quieres aparecer. Nunca pedimos una foto real</td></tr>
+      <tr><td>Los puntos, los sellos del pasaporte, las actividades terminadas y la última vez que jugaste</td><td>Para tu progreso, la clasificación y el pasaporte</td></tr>
+      <tr><td>Tu cuaderno de vocabulario: las lecciones de las que vienen las palabras y tus resultados con cada una</td><td>Para que puedas repasar las palabras en cualquier dispositivo. Solo lo veis tú y la Dra. Sapna</td></tr>
+      <tr><td>Las redacciones que terminas y las presentaciones orales que decides enviar</td><td>Para que puedas mejorar y terminar tus redacciones. La Dra. Sapna puede leerlas, y corrige las de los alumnos a los que da clase</td></tr>
+      <tr><td>Las correcciones de la Dra. Sapna</td><td>Para que puedas leerlas en tu página «My work»</td></tr>
+    </table>
+
+    <h2>Por qué podemos usar estos datos</h2>
+    <p>La ley nos permite usarlos porque tú, o tu madre, tu padre o tu tutor legal, habéis dado permiso. El permiso se puede retirar en cualquier momento (mira «Tus derechos»).</p>
+
+    <h2>Grabaciones de voz (actividades orales)</h2>
+    <p>En las actividades orales puedes grabarte y escucharte. Estas grabaciones de práctica <b>se quedan en tu dispositivo</b> y desaparecen cuando sales de la página. Una grabación se envía solo si pulsas <b>Send</b>, y solo cuando ya hay permiso en el <a href="consent.html">formulario de permisos</a>: el de la madre, el padre o el tutor legal para <a href="#ages">los alumnos más jóvenes</a>, o el del propio alumno si es mayor. La Dra. Sapna revisa cada formulario antes de activar el envío.</p>
+    <p>Las grabaciones enviadas son solo de voz (sin vídeo ni fotos). Se guardan en privado, y solo tú y la Dra. Sapna podéis escucharlas. Nunca se hacen públicas, nunca se comparten con otros alumnos y nunca se usan para anuncios ni para entrenar inteligencia artificial. Se borran <b>al final de cada curso escolar, como muy tarde</b>. El permiso se puede retirar en cualquier momento en la página del formulario, y entonces las grabaciones se borran enseguida.</p>
+
+    <h2>Carreras en línea</h2>
+    <p>Cuando juegas una carrera en línea, los demás jugadores de la misma sala ven tu nombre en la carrera y por dónde vas. Después de la carrera no se guarda.</p>
+
+    <h2>Servicios que usamos</h2>
+    <ul>
+      <li><b>Supabase</b>: nuestra base de datos, el inicio de sesión y el almacenamiento privado de archivos (cuentas, progreso, redacciones, grabaciones).</li>
+      <li><b>GitHub Pages</b>: aloja los archivos de la web.</li>
+      <li><b>jsDelivr</b>: proporciona los tipos de letra y las bibliotecas de código.</li>
+      <li><b>Google Forms</b>: solo si usas el cuadro «Suggest our next destination». Allí no recogemos correos.</li>
+      <li><b>YouTube</b>: algunas lecciones y Cove Cinema muestran tráileres de cine y televisión. No se carga nada de YouTube hasta que pulsas el botón de reproducción. Entonces el vídeo se ve en el modo de privacidad mejorada de YouTube, con las normas de privacidad de YouTube.</li>
+    </ul>
+    <p>Como cualquier servicio que aloja webs, estos pueden ver datos técnicos, por ejemplo tu dirección IP, cuando tu navegador carga la página. Las actividades de escucha usan las voces de tu propio dispositivo o navegador.</p>
+    <p>Algunas de estas empresas están en Estados Unidos. La ley europea lo permite solo con garantías adicionales para tus datos. Están en los contratos de esas empresas (las «cláusulas contractuales tipo» de la Unión Europea).</p>
+
+    <h2>Cuánto tiempo guardamos los datos</h2>
+    <p>Los datos de la cuenta, el progreso y las redacciones se guardan mientras das clase con la Dra. Sapna, y se borran cuando dejas las clases o cuando lo pides. Las cuentas creadas en la página de registro se guardan hasta que nos pides que las borremos. Si nadie confirma el correo de una cuenta nueva, la cuenta se borra, normalmente después de una semana. Las grabaciones de voz se borran al final de cada curso escolar, como muy tarde.</p>
+
+    <h2>Tus derechos</h2>
+    <p>Tú (o tu madre, tu padre o tu tutor legal) puedes pedir en cualquier momento <b>ver</b>, <b>corregir</b> o <b>borrar</b> tus datos, recibir una copia para llevártela, que dejemos de usarlos y <b>retirar el permiso</b>. También puedes reclamar ante la autoridad de protección de datos (en España, la Agencia Española de Protección de Datos, <a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
+
+    <h2 class="ages">Los menores, y quién da permiso</h2>
+    <p>Muchos de nuestros alumnos son menores. La madre, el padre o el tutor legal tiene que dar permiso antes de que se use la cuenta, antes de que se envíe una grabación de voz y antes de que una redacción aparezca en Story Wall, si el alumno:</p>
+    <ul>
+      <li>tiene <b>13 años o menos</b> y vive en <b>España o Estados Unidos</b>;</li>
+      <li>tiene <b>15 años o menos</b> y vive en <b>otro país</b>.</li>
+    </ul>
+    <p>Los alumnos mayores pueden dar permiso ellos mismos. Si el niño o la niña tiene 12 años o menos y vive en Estados Unidos, la Dra. Sapna comprueba además que ha firmado realmente su madre, su padre o su tutor legal (por ejemplo, con una videollamada corta), como pide la ley de ese país. Estas cuentas no se pueden crear en la página de registro: las crea la Dra. Sapna con la familia.</p>
+    <p>De los menores guardamos el mínimo de datos posible. Los demás alumnos solo ven un apodo y un avatar, los datos del perfil que el alumno decida mostrar en Meet Other Players y las frases que escriba en Story Swap (y, solo con permiso, los textos de Story Wall).</p>
+    </div>
+
+    <div data-lang="ca" lang="ca" hidden>
+    <h1>Avís de privacitat</h1>
+    <p class="updated">The Teaching Cove: English Games · Última actualització: 25 de desembre de 2026</p>
+
+    <div class="short">
+      <b>En poques paraules (per a alumnes i famílies)</b>
+      <ul>
+        <li>Recollim tan poques dades com podem: només les que calen per ensenyar i corregir.</li>
+        <li>Sense anuncis, sense seguiment i sense vendre dades. Mai.</li>
+        <li>Els altres alumnes només veuen el teu <b>sobrenom i el teu avatar</b> (per exemple, a la classificació i al mapa). No veuen mai el teu correu ni el teu nom real.</li>
+        <li><b>Meet Other Players</b> és una llista de jugadors que només poden veure els qui han iniciat la sessió. <b>No</b> hi surts si no marques «Show me in Meet Other Players» al teu perfil. Si la marques, els altres veuen el teu sobrenom, el teu avatar i només les dades que tu triïs (per exemple, el teu text «About me» o les teves aficions). La pots desmarcar quan vulguis.</li>
+        <li><b>Story Swap</b> permet que dos alumnes que han acabat la mateixa redacció escriguin una història junts, per torns. Només comença si l'alumne ho tria. Cadascú veu només el sobrenom, l'avatar, els punts del joc de cartes i les frases de l'altre. No hi ha xat, i les dades de contacte (correus, enllaços, telèfons, noms d'usuari) es bloquegen. Si alguna cosa no està bé, l'alumne pot avisar: el text s'amaga a l'instant. La professora pot llegir totes les històries.</li>
+        <li><b>Story Wall</b> (stories.html) és una pàgina que mostra històries acabades de Story Swap (només si <b>tots dos</b> autors volen) i versions finals de redaccions que els alumnes decideixen compartir, sempre després que la Dra. Sapna les revisi. <a href="#ages">Els alumnes més joves</a> necessiten a més el «sí» de la seva mare, el seu pare o el seu tutor legal al <a href="consent.html">formulari de permisos</a>; els més grans ho poden decidir ells mateixos. La família (o l'alumne gran) tria entre <b>només per a alumnes amb la sessió iniciada</b> i <b>públic</b>. «Públic» vol dir que qualsevol persona ho pot llegir i que The Teaching Cove ho pot ensenyar per donar a conèixer els jocs (per exemple, al seu web o a les xarxes socials). La pàgina mostra només el text, la ciutat, el nivell, i els sobrenoms i avatars dels autors: mai noms reals, edats, escoles ni fotos. L'alumne, la família o la Dra. Sapna poden retirar un text en qualsevol moment, i els canvis al formulari de permisos s'apliquen a l'instant.</li>
+        <li>Les teves redaccions i els teus enregistraments de veu són privats: només tu i la Dra. Sapna els podeu llegir o escoltar.</li>
+        <li>Els enregistraments de veu només s'envien amb permís. El dona la mare, el pare o el tutor legal si tens <b>13 anys o menys</b> i vius a Espanya o als Estats Units, o <b>15 anys o menys</b> i vius en un altre país. S'esborren, com a molt tard, al final de cada curs escolar.</li>
+        <li>Pots demanar en qualsevol moment veure, corregir o esborrar les teves dades.</li>
+      </ul>
+    </div>
+
+    <h2>Qui n'és responsable</h2>
+    <p>La responsable d'aquest web i de les dades que hi ha és la Dra. Sapna Sehgal (The Teaching Cove). Si tens una pregunta o una petició, <span class="contact"></span>.</p>
+
+    <h2>Jugar sense compte</h2>
+    <p>Algunes ciutats i alguns jocs són gratuïts i no cal compte. En aquest cas <b>no recollim res</b>. Els teus punts, els teus segells, el nivell, el so i el teu avatar es guarden només al navegador del teu dispositiu. Els pots esborrar: elimina al teu navegador les dades d'aquest web.</p>
+
+    <h2>Què guardem quan tens un compte</h2>
+    <p>La Dra. Sapna crea els comptes dels seus propis alumnes. Quan la pàgina de registre està oberta, una mare, un pare o un tutor legal també hi pot crear un compte, i un alumne que tingui <a href="#ages">l'edat suficient</a>, també.</p>
+    <table>
+      <tr><th>Dades</th><th>Per a què</th></tr>
+      <tr><td>El correu i la contrasenya per entrar (per als alumnes de la Dra. Sapna, el correu pot ser inventat)</td><td>Perquè puguis entrar. A la pàgina de registre fem servir també el correu per confirmar el compte</td></tr>
+      <tr><td>A la pàgina de registre: el nom complet de qui dona permís, la seva relació amb l'alumne, la data i l'idioma que va fer servir</td><td>Per demostrar que hi ha permís. Només ho veuen la família i la Dra. Sapna</td></tr>
+      <tr><td>El tipus de compte i l'últim dia de la quota</td><td>Perquè el web sàpiga quines lliçons ha d'obrir</td></tr>
+      <tr><td>El nom i la inicial del cognom (la pàgina de registre no els demana), el sobrenom i el nivell d'anglès</td><td>Perquè la Dra. Sapna sàpiga de qui és cada treball. El sobrenom és el que veuen els altres alumnes</td></tr>
+      <tr><td>L'aniversari: només el mes i l'any, sense el dia</td><td>Per saber si l'alumne pot donar permís sense la seva mare, el seu pare o el seu tutor legal. Només ho veuen l'alumne i la Dra. Sapna</td></tr>
+      <tr><td>On vius: Espanya, Estats Units o un altre país (res més exacte)</td><td>L'edat per donar permís un mateix canvia segons el país. Només ho veuen l'alumne i la Dra. Sapna</td></tr>
+      <tr><td>Les històries de Story Swap i el que has decidit sobre compartir històries i redaccions</td><td>Per practicar l'escriptura amb un company, i per a Story Wall, només si els autors diuen que sí (i també la família, si són més joves)</td></tr>
+      <tr><td>Les dades opcionals que afegeixis al teu perfil (països, idiomes, curiositats, «About me») i el disseny del teu avatar</td><td>Per practicar l'escriptura i divertir-te, i per a Meet Other Players si hi vols sortir. No demanem mai una foto real</td></tr>
+      <tr><td>Els punts, els segells del passaport, les activitats acabades i l'última vegada que vas jugar</td><td>Per al teu progrés, la classificació i el passaport</td></tr>
+      <tr><td>La teva llibreta de vocabulari: les lliçons d'on venen les paraules i els teus resultats amb cadascuna</td><td>Perquè puguis repassar les paraules en qualsevol dispositiu. Només ho veieu tu i la Dra. Sapna</td></tr>
+      <tr><td>Les redaccions que acabes i les presentacions orals que decideixes enviar</td><td>Perquè puguis millorar i acabar les teves redaccions. La Dra. Sapna les pot llegir, i corregeix les dels alumnes a qui fa classe</td></tr>
+      <tr><td>Les correccions de la Dra. Sapna</td><td>Perquè les puguis llegir a la teva pàgina «My work»</td></tr>
+    </table>
+
+    <h2>Per què podem fer servir aquestes dades</h2>
+    <p>La llei ens permet fer-les servir perquè tu, o la teva mare, el teu pare o el teu tutor legal, heu donat permís. El permís es pot retirar en qualsevol moment (mira «Els teus drets»).</p>
+
+    <h2>Enregistraments de veu (activitats orals)</h2>
+    <p>A les activitats orals et pots enregistrar i escoltar. Aquests enregistraments de pràctica <b>es queden al teu dispositiu</b> i desapareixen quan surts de la pàgina. Un enregistrament s'envia només si prems <b>Send</b>, i només quan ja hi ha permís al <a href="consent.html">formulari de permisos</a>: el de la mare, el pare o el tutor legal per als <a href="#ages">alumnes més joves</a>, o el del mateix alumne si és més gran. La Dra. Sapna revisa cada formulari abans d'activar l'enviament.</p>
+    <p>Els enregistraments enviats són només de veu (sense vídeo ni fotos). Es guarden en privat, i només tu i la Dra. Sapna els podeu escoltar. No es fan mai públics, no es comparteixen mai amb altres alumnes i no es fan servir mai per a anuncis ni per entrenar intel·ligència artificial. S'esborren <b>al final de cada curs escolar, com a molt tard</b>. El permís es pot retirar en qualsevol moment a la pàgina del formulari, i aleshores els enregistraments s'esborren de seguida.</p>
+
+    <h2>Curses en línia</h2>
+    <p>Quan jugues una cursa en línia, els altres jugadors de la mateixa sala veuen el teu nom a la cursa i per on vas. Després de la cursa no es guarda.</p>
+
+    <h2>Serveis que fem servir</h2>
+    <ul>
+      <li><b>Supabase</b>: la nostra base de dades, l'inici de sessió i l'emmagatzematge privat de fitxers (comptes, progrés, redaccions, enregistraments).</li>
+      <li><b>GitHub Pages</b>: allotja els fitxers del web.</li>
+      <li><b>jsDelivr</b>: proporciona els tipus de lletra i les biblioteques de codi.</li>
+      <li><b>Google Forms</b>: només si fas servir el quadre «Suggest our next destination». Allà no recollim correus.</li>
+      <li><b>YouTube</b>: algunes lliçons i Cove Cinema mostren tràilers de cinema i televisió. No es carrega res de YouTube fins que prems el botó de reproducció. Aleshores el vídeo es veu en el mode de privadesa millorada de YouTube, amb les normes de privadesa de YouTube.</li>
+    </ul>
+    <p>Com qualsevol servei que allotja webs, aquests poden veure dades tècniques, per exemple la teva adreça IP, quan el teu navegador carrega la pàgina. Les activitats d'escolta fan servir les veus del teu propi dispositiu o navegador.</p>
+    <p>Algunes d'aquestes empreses són als Estats Units. La llei europea ho permet només amb garanties addicionals per a les teves dades. Són als contractes d'aquestes empreses (les «clàusules contractuals tipus» de la Unió Europea).</p>
+
+    <h2>Quant de temps guardem les dades</h2>
+    <p>Les dades del compte, el progrés i les redaccions es guarden mentre fas classe amb la Dra. Sapna, i s'esborren quan deixes les classes o quan ho demanes. Els comptes creats a la pàgina de registre es guarden fins que ens demanes que els esborrem. Si ningú no confirma el correu d'un compte nou, el compte s'esborra, normalment després d'una setmana. Els enregistraments de veu s'esborren al final de cada curs escolar, com a molt tard.</p>
+
+    <h2>Els teus drets</h2>
+    <p>Tu (o la teva mare, el teu pare o el teu tutor legal) pots demanar en qualsevol moment <b>veure</b>, <b>corregir</b> o <b>esborrar</b> les teves dades, rebre'n una còpia per emportar-te-la, que deixem de fer-les servir i <b>retirar el permís</b>. També pots reclamar a l'autoritat de protecció de dades (a Espanya, l'Agència Espanyola de Protecció de Dades, <a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
+
+    <h2 class="ages">Els menors, i qui dona permís</h2>
+    <p>Molts dels nostres alumnes són menors. La mare, el pare o el tutor legal ha de donar permís abans que es faci servir el compte, abans que s'enviï un enregistrament de veu i abans que una redacció surti a Story Wall, si l'alumne:</p>
+    <ul>
+      <li>té <b>13 anys o menys</b> i viu a <b>Espanya o als Estats Units</b>;</li>
+      <li>té <b>15 anys o menys</b> i viu en <b>un altre país</b>.</li>
+    </ul>
+    <p>Els alumnes més grans poden donar permís ells mateixos. Si el nen o la nena té 12 anys o menys i viu als Estats Units, la Dra. Sapna comprova a més que ha signat realment la seva mare, el seu pare o el seu tutor legal (per exemple, amb una videotrucada curta), com demana la llei d'aquest país. Aquests comptes no es poden crear a la pàgina de registre: els crea la Dra. Sapna amb la família.</p>
+    <p>Dels menors guardem el mínim de dades possible. Els altres alumnes només veuen un sobrenom i un avatar, les dades del perfil que l'alumne decideixi mostrar a Meet Other Players i les frases que escrigui a Story Swap (i, només amb permís, els textos de Story Wall).</p>
+    </div>
   </article>
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224d"></script>
-<script src="shared/privacy-contact.js"></script>
+<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/privacy-contact.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224d"></script>
-<script>document.getElementById("contact").innerHTML = Cove.PRIVACY_CONTACT;</script>
+<script src="shared/cove-auth.js?v=20261225a"></script>
+<script>
+// One page, three languages. When the text changes, change all three (and the date under the title).
+const HEAD = {
+  en: ["Privacy · The Teaching Cove", "Privacy", "How we look after your information"],
+  es: ["Privacidad · The Teaching Cove", "Privacidad", "Cómo cuidamos tus datos"],
+  ca: ["Privacitat · The Teaching Cove", "Privacitat", "Com cuidem les teves dades"],
+};
+document.querySelectorAll("[data-lang]").forEach((d) => { const c = d.querySelector(".contact"); if (c) c.innerHTML = Cove.contactLine(d.dataset.lang); });
+Cove.familyLang((lang) => {
+  document.querySelectorAll("[data-lang]").forEach((d) => {
+    d.hidden = d.dataset.lang !== lang;
+    d.querySelector(".ages").id = d.hidden ? "" : "ages";
+    d.querySelectorAll('a[href^="consent.html"]').forEach((a) => { a.href = "consent.html?lang=" + d.dataset.lang; });
+  });
+  document.title = HEAD[lang][0]; document.getElementById("hName").textContent = HEAD[lang][1]; document.getElementById("hSmall").textContent = HEAD[lang][2];
+  if (location.hash === "#ages") document.getElementById("ages").scrollIntoView();
+});
+</script>
 </body>
 </html>

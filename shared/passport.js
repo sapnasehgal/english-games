@@ -60,13 +60,17 @@
   Cove.LESSON_READY = { london: 3, newyork: 3, novascotia: 3, seoul: 3, singapore: 3, malta: 3, gibraltar: 3, jamaica: 3 };
   const teacherHere = () => { try { return !!(JSON.parse(localStorage.getItem("cove-profile-cache")) || {}).teacher; } catch (e) { return false; } };
   Cove.lessonHidden = (id, n) => n > (Cove.LESSON_COUNT[id] || 1);
-  // In the free cities, visitors see a 🔒 on the lessons for members (FREE.lessons in cove-auth.js)
+  // In the free cities, visitors see a 🔒 on the lessons for members (FREE.lessons in cove-auth.js).
+  // A free account, or a pass that has ended (update 19), sees it on every lesson that isn't free.
+  const notMember = () => { const a = Cove.Auth.state; return !!((a.user || Cove.Auth.cachedProfile()) && !a.isTeacher && a.access && a.access.member === false); };
   Cove.lessonLocked = (id, n) => {
     const link = "lessons/index.html?place=" + id;
-    return !!(n > 1 && Cove.isFreePage && Cove.isFreePage(link) && !Cove.isFreePage(link + "&lesson=" + n) && !Cove.Auth.state.user && !Cove.Auth.cachedProfile());
+    if (!Cove.isFreePage || Cove.isFreePage(link + (n > 1 ? "&lesson=" + n : ""))) return false;
+    if (Cove.Auth.state.user || Cove.Auth.cachedProfile()) return notMember();
+    return n > 1 && Cove.isFreePage(link);
   };
   Cove.lessonMark = (id, n) => (Cove.lessonHidden(id, n) ? " 👀" : Cove.lessonLocked(id, n) ? " 🔒" : "");
-  Cove.lessonNote = (id, n) => (Cove.lessonHidden(id, n) ? `Only teachers can see Lesson ${n}. Students can't open it yet.` : Cove.lessonLocked(id, n) ? `Lesson ${n} is for members: log in to open it.` : "");
+  Cove.lessonNote = (id, n) => (Cove.lessonHidden(id, n) ? `Only teachers can see Lesson ${n}. Students can't open it yet.` : Cove.lessonLocked(id, n) ? `Lesson ${n} is for members${notMember() ? "" : ": log in to open it"}.` : "");
   Cove.lessonsFor = (id) => Math.max(Cove.LESSON_COUNT[id] || 1, teacherHere() ? Cove.LESSON_READY[id] || 1 : 1);
   Cove.lessonNo = function () {
     const q = new URLSearchParams(global.location ? global.location.search : ""), id = q.get("place");

@@ -90,7 +90,7 @@
   const files = new Map();
   function loadLesson(l) {
     const f = "lessons/content/" + l.place + "/" + l.level.toLowerCase() + (l.n > 1 ? "-" + l.n : "") + ".json";
-    if (!files.has(f)) files.set(f, fetch(((Cove.Auth && Cove.Auth.root) || "") + f).then((r) => { if (!r.ok) throw new Error(f); return r.json(); }).catch((e) => { files.delete(f); throw e; }));
+    if (!files.has(f)) files.set(f, Cove.loadContent(f).catch((e) => { files.delete(f); throw e; }));
     return files.get(f);
   }
 

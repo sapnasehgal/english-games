@@ -71,10 +71,10 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
-<script src="../shared/passport.js?v=20261224d"></script>
+<script src="../shared/passport.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261224d"></script>
+<script src="../shared/cove-auth.js?v=20261225a"></script>
 <script>
 /* Writing activity. Content: content/<place>/writing-<level>.json
    Five steps: 1 Model (see how good writing works) · 2 Think (your own ideas) · 3 Plan
@@ -112,6 +112,8 @@ function noPaste(el) {
   el.addEventListener('paste', stop); el.addEventListener('drop', stop);
 }
 
+const MISSING = $('missing').innerHTML;
+function showMissing(e) { const own = Cove.contentProblem(e, ''); $('missing').innerHTML = own ? `<p class="empty-note">${own}</p>` : MISSING; $('missing').hidden = false; }
 async function load() {
   document.title = `Writing · ${place.name} · The Teaching Cove`;
   $('headTitle').innerHTML = `Writing · ${esc(place.name)}<small>Think, plan, write</small>`;
@@ -129,13 +131,11 @@ async function load() {
   $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'writing', LN);
   ['taskCard', 'stepCard', 'missing'].forEach((id) => $(id).hidden = true);
   try {
-    const res = await fetch(`content/${placeId}/writing-${level.toLowerCase()}${SUF}.json`);
-    if (!res.ok) throw new Error('missing');
-    data = await res.json();
+    data = await Cove.loadContent(`lessons/content/${placeId}/writing-${level.toLowerCase()}${SUF}.json`);
     Cove.showSources(placeId, level, 'writing' + SUF);
     Cove.showClips(data.clips);
   } catch (e) {
-    $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; $('missing').hidden = false; return;
+    $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; showMissing(e); return;
   }
   work = loadLocal() || freshWork();
   $('title').textContent = data.title;
@@ -263,17 +263,18 @@ async function finish() {
   }
   work.done = true; saveLocal();
   let saved = 'Your writing is saved on this device.';
+  const alone = Cove.Auth?.state.user && Cove.Auth.state.access?.feedback === false;   // finishes without Dr. Sapna (update 19)
   if (Cove.Auth?.state.user && Cove.Auth.saveWriting) {
     try {
       await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { ...(LN > 1 ? { lesson: LN } : {}), think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect } });
-      saved = 'Your writing is saved to your account, so Dr. Sapna can read it. 📬';
+      saved = alone ? 'Your writing is saved. <b>One more step wins your card:</b> check it with the list on My work and write your final copy. 🃏' : 'Your writing is saved to your account, so Dr. Sapna can read it. 📬';
     } catch (e) { saved = "Saved on this device. (We couldn't reach your account just now. Try Save again later.)"; }
   }
   Cove.sound.play('win');
   const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'writing' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You thought about your ideas, planned, wrote and improved your work. That's what good writers do.<br>${saved}</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="copyBtn">Copy my writing</button><button class="btn ghost" type="button" id="newBtn">Start a new piece</button>
-    <a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}${Cove.Auth?.state.user ? '<a class="btn ghost" href="../my-writing.html">📬 My work &amp; feedback</a>' : ''}</div>`;
+    <a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}${Cove.Auth?.state.user ? `<a class="btn ${alone ? 'primary' : 'ghost'}" href="../my-writing.html">${alone ? '🔍 Check it and finish it' : '📬 My work &amp; feedback'}</a>` : ''}</div>`;
   $('copyBtn').onclick = async () => { try { await navigator.clipboard.writeText(fullText()); toast('Copied!'); } catch (e) { toast('Select the text above to copy it.'); } };
   $('newBtn').onclick = () => { if (confirm('Start again with an empty page? (Your finished writing is still saved.)')) { work = freshWork(); saveLocal(); go(1); } };
 }

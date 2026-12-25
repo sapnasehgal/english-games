@@ -62,6 +62,12 @@
   .stampgrid b { display: block; color: var(--deep-sea); }
   .lv { display: inline-block; width: 28px; text-align: center; border-radius: 6px; font-weight: 900; font-size: 11px; padding: 2px 0; margin-right: 2px; background: #EEF3F5; color: #9AA9B3; }
   .lv.got { background: var(--cove-blue); color: #fff; }
+  .switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 800; white-space: nowrap; }
+  .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .switch i { width: 42px; height: 24px; border-radius: 999px; background: #C9D6DD; position: relative; flex: 0 0 42px; transition: background .15s; }
+  .switch i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: left .15s; box-shadow: 0 1px 3px rgba(7,40,64,.35); }
+  .switch input:checked + i { background: #17714A; } .switch input:checked + i::after { left: 21px; }
+  .switch input:focus-visible + i { outline: 3px solid var(--cove-blue); outline-offset: 2px; }
   .cardrow { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
   .cardrow .cv-slot { width: 96px; }
   .boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
@@ -106,14 +112,14 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261224d"></script>
+<script src="shared/passport.js?v=20261225a"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261224d"></script>
+<script src="shared/cove-auth.js?v=20261225a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -125,7 +131,7 @@ const day = (d) => d ? new Date(d).toLocaleDateString("en-US", { month: "short",
 const when = (d) => d ? new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
-const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false };
+const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {} };
 const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
 // The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
 const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
@@ -161,7 +167,8 @@ function gate(html) { $("heroLine").textContent = "Teachers only"; $("app").inne
 /* ---------- Data ---------- */
 async function loadAll() {
   const q = (p) => p.then((r) => r, (e) => ({ error: e }));
-  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns] = await Promise.all([
+  q(db().rpc("tidy_signups"));   // deletes sign-ups whose email was never confirmed, after a week (update 19)
+  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns, access, signups] = await Promise.all([
     q(db().rpc("teacher_students")),
     q(db().from("profiles").select("*")),
     q(db().from("writing_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
@@ -171,6 +178,8 @@ async function loadAll() {
     q(db().from("activity_progress").select("user_id, place_id, level, activity, pct, done_on")),
     q(db().from("story_swaps").select("*").order("updated_at", { ascending: false }).limit(500)),
     q(db().from("story_turns").select("*").order("turn_no").limit(3000)),
+    q(db().from("student_access").select("*")),
+    q(db().from("signups").select("*")),
   ]);
   const me = Cove.Auth.state.user.id;
   const byId = {};
@@ -187,6 +196,9 @@ async function loadAll() {
   D.swapsMissing = !!swaps.error; // before update 12 the tables don't exist
   D.swaps = swaps.data || [];
   D.turns = turns.data || [];
+  D.accessMissing = !!access.error; // before update 19: everybody is your own student, with your feedback
+  D.access = Object.fromEntries((access.data || []).map((a) => [a.user_id, a]));
+  D.signups = Object.fromEntries((signups.data || []).map((x) => [x.user_id, x]));
   const problems = [emails, profiles, writing, speaking, consent, stamps, acts].filter((r) => r.error);
   $("heroLine").textContent = `${D.students.length} student${D.students.length === 1 ? "" : "s"} · ${todo("writing")} writing and ${todo("speaking")} talk${todo("speaking") === 1 ? "" : "s"} waiting for feedback · ${D.consent.filter((c) => !c.approved).length} form(s) to check` + (problems.length ? " · ⚠️ some data didn't load: reload the page" : "");
 }
@@ -200,7 +212,12 @@ function pieces() {
     .sort((a, b) => new Date(last(b).created_at) - new Date(last(a).created_at));
 }
 const last = (t) => t[t.length - 1];
-const todo = (k) => k === "writing" && draftsOn() ? pieces().filter((t) => statusOf(last(t)) === "submitted").length : D[k].filter((r) => !(r.feedback || "").trim()).length;
+// "Gets my feedback" (update 19): off = the student checks and finishes the writing alone, and sends no talks
+const accessOf = (id) => D.access[id] || { plan: "student", until: null, feedback: true };
+const passEnded = (a) => a.plan === "member" && !!a.until && a.until < Cove.localDate();
+const fbOn = (id) => { const a = accessOf(id); return !!a.feedback && !passEnded(a); };
+const waits = (t) => statusOf(last(t)) === "submitted" && fbOn(last(t).user_id);   // a piece of writing that waits for you
+const todo = (k) => k === "writing" && draftsOn() ? pieces().filter(waits).length : D[k].filter((r) => !(r.feedback || "").trim() && fbOn(r.user_id)).length;
 // Collector cards: one for every finished piece, the same as on the student's My work page
 const cardsOf = (id) => draftsOn() ? pieces().filter((t) => t[0].user_id === id && statusOf(last(t)) === "final").map((t) => Cove.Cards.fromPiece(t[0], last(t), (student(id).profile || {}).nickname)) : [];
 function nameOf(s) {
@@ -253,24 +270,25 @@ function renderStudents() {
     const p = s.profile;
     const w = D.writing.filter((x) => x.user_id === s.id), t = D.speaking.filter((x) => x.user_id === s.id);
     const c = consentOf(s.id);
-    const wTodo = w.filter((x) => draftsOn() ? statusOf(x) === "submitted" : !(x.feedback || "").trim()).length, tTodo = t.filter((x) => !(x.feedback || "").trim()).length;
+    const on = fbOn(s.id), wTodo = !on ? 0 : w.filter((x) => draftsOn() ? statusOf(x) === "submitted" : !(x.feedback || "").trim()).length, tTodo = !on ? 0 : t.filter((x) => !(x.feedback || "").trim()).length;
     return `<tr>
       <td>${whoHTML(s.id)}</td>
       <td>${p ? `<select data-level="${s.id}" aria-label="Level">${LEVELS.map((l) => `<option${l === p.level ? " selected" : ""}>${l}</option>`).join("")}</select>` : '<span class="tag none">—</span>'}</td>
       <td>${ageHTML(p)}</td>
-      <td>${ago(p && p.last_active_at || s.last_sign_in_at)}</td>
+      <td>${D.signups[s.id] && !s.last_sign_in_at ? '<span class="tag wait" title="This family signed up, but has not clicked the link in the email yet. After a week without a click, the account is deleted.">email not confirmed</span>' : ago(p && p.last_active_at || s.last_sign_in_at)}</td>
       <td style="white-space:nowrap">🛂 ${stampCount(s.id)} · 🃏 ${cardsOf(s.id).length}</td>
       <td>${w.length}${wTodo ? ` <span class="tag wait">${wTodo} new</span>` : ""}</td>
       <td>${t.length}${tTodo ? ` <span class="tag wait">${tTodo} new</span>` : ""}</td>
+      ${D.accessMissing ? "" : `<td><label class="switch"><input type="checkbox" data-fb="${s.id}" ${accessOf(s.id).feedback ? "checked" : ""}><i aria-hidden="true"></i><span>${accessOf(s.id).feedback ? "on" : "off"}</span></label></td>`}
       <td>${c ? (c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">to check</span>') : '<span class="tag none">no form</span>'}</td>
       <td><button class="btn ghost small" type="button" data-open="${s.id}">More</button></td>
     </tr>
-    <tr id="more-${s.id}" hidden><td colspan="9">${moreHTML(s)}</td></tr>`;
+    <tr id="more-${s.id}" hidden><td colspan="10">${moreHTML(s)}</td></tr>`;
   }).join("");
   $("panel").innerHTML = `<h2>Students</h2>
-    <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).</p>
+    <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).${D.accessMissing ? "" : " <b>Gets my feedback</b> off: the student checks the writing with a list and finishes it alone, and sends you no talks. You can still read and comment on everything."}</p>
     <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
-    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th><th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
+    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th>${D.accessMissing ? "" : "<th>Gets my feedback</th>"}<th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
   bindLevelChips(renderStudents);
   $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
     const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less";
@@ -284,6 +302,24 @@ function renderStudents() {
     student(sel.dataset.level).profile.level = sel.value;
     flash(sel, "Saved ✓");
   });
+  $("panel").querySelectorAll("[data-fb]").forEach((box) => box.onchange = async () => {
+    const id = box.dataset.fb;
+    box.disabled = true;
+    // An account that you made yourself after sign-up opened starts as a free account: with your feedback, it's your own student
+    const mine = box.checked && accessOf(id).plan === "free" && !D.signups[id];
+    const ok = await saveAccess(id, mine ? { feedback: true, plan: "student", until: null } : { feedback: box.checked });
+    box.disabled = false;
+    if (!ok) { box.checked = !box.checked; return; }
+    render();   // the numbers on the tabs change too
+  });
+  $("panel").querySelectorAll("[data-plan]").forEach((sel) => {
+    const id = sel.dataset.plan, until = $("until-" + id), msg = $("planmsg-" + id);
+    sel.onchange = () => { until.parentElement.hidden = sel.value !== "member"; };
+    $("plansave-" + id).onclick = async () => {
+      if (sel.value === "member" && !until.value) { msg.className = "oops"; msg.textContent = "Choose the last day of the pass first."; return; }
+      if (await saveAccess(id, { plan: sel.value, until: sel.value === "member" ? until.value : null })) { msg.className = "saved"; msg.textContent = "Saved ✓"; }
+    };
+  });
   $("panel").querySelectorAll("[data-nick]").forEach((b) => b.onclick = async () => {
     const id = b.dataset.nick, input = $("nick-" + id), msg = $("nickmsg-" + id);
     const check = window.checkNickname ? checkNickname(input.value) : { ok: true };
@@ -296,6 +332,24 @@ function renderStudents() {
     msg.className = "saved"; msg.textContent = "Saved ✓ (the leaderboard and map show the new nickname)";
   });
 }
+// Save what a student may open, or if they get your feedback (table student_access, update 19)
+async function saveAccess(id, change) {
+  const old = accessOf(id), row = { user_id: id, plan: old.plan, until: old.until, feedback: old.feedback, ...change, updated_at: new Date().toISOString() };
+  const { error } = await db().from("student_access").upsert(row, { onConflict: "user_id" });
+  if (error) { alert("Couldn't save: " + error.message); return false; }
+  D.access[id] = row;
+  return true;
+}
+const PLANS = { student: "My own student: everything open", member: "Member: everything open until…", free: "Free account: only the free lessons" };
+function accessHTML(id) {
+  if (D.accessMissing) return "";
+  const a = accessOf(id), g = D.signups[id];
+  return `<div class="row" style="margin-top:12px"><label for="plan-${id}"><b>Account</b></label>
+      <select id="plan-${id}" data-plan="${id}">${Object.entries(PLANS).map(([k, t]) => `<option value="${k}"${k === a.plan ? " selected" : ""}>${t}</option>`).join("")}</select>
+      <label${a.plan === "member" ? "" : " hidden"}>last day <input type="date" id="until-${id}" value="${esc(a.until || "")}"></label>
+      <button class="btn small" type="button" id="plansave-${id}">Save</button><span id="planmsg-${id}">${passEnded(a) ? '<span class="tag wait">this pass has ended</span>' : ""}</span></div>
+    ${g ? `<p class="muted" style="margin:6px 0 0;font-size:13px">Signed up on the site. ${g.signed_by === "parent" ? `Permission from <b>${esc(g.signer_name)}</b> (${esc(g.relationship || "parent or guardian")})` : `The student said yes: <b>${esc(g.signer_name)}</b>`} on ${day(g.signed_at)}.</p>` : ""}`;
+}
 function moreHTML(s) {
   const p = s.profile;
   const placesHTML = (Cove.PLACES || []).map((pl) => {
@@ -304,6 +358,7 @@ function moreHTML(s) {
   }).join("");
   return `<div class="stampgrid">${placesHTML}</div>
     <div class="cardrow" data-cards="${s.id}"></div>
+    ${accessHTML(s.id)}
     ${p ? `<div class="row" style="margin-top:12px"><label for="nick-${s.id}"><b>Nickname</b></label><input id="nick-${s.id}" value="${esc(p.nickname)}" maxlength="16"><button class="btn small" type="button" data-nick="${s.id}">Rename</button><span id="nickmsg-${s.id}"></span></div>
     <p class="muted" style="margin:8px 0 0;font-size:13px">Member since ${day(p.member_since)}${s.email ? " · login: " + esc(s.email) : ""}</p>` : `<p class="muted">No profile yet${s.email ? " · login: " + esc(s.email) : ""}${s.created_at ? " · account made " + day(s.created_at) : ""}.</p>`}`;
 }
@@ -322,7 +377,7 @@ const lessonNoOf = (kind, r) => { const f = kind === "writing" && r.first_id ? (
 const lessonTag = (kind, r) => { const n = lessonNoOf(kind, r); return n > 1 ? ` · Lesson ${n}` : ""; };
 function lessonFile(kind, placeId, level, n) {
   const key = `${kind}-${placeId}-${level}-${n || 1}`;
-  if (!lessonCache[key]) lessonCache[key] = fetch(`lessons/content/${placeId}/${kind}-${level.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).then((r) => r.ok ? r.json() : null).catch(() => null);
+  if (!lessonCache[key]) lessonCache[key] = Cove.loadContent(`lessons/content/${placeId}/${kind}-${level.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).catch(() => null);
   return lessonCache[key];
 }
 function renderWork(kind) {
@@ -330,12 +385,12 @@ function renderWork(kind) {
   const isW = kind === "writing";
   const fKey = isW ? "wFilter" : "sFilter";
   const all = D[kind];
-  const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || !(r.feedback || "").trim()) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
+  const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || (!(r.feedback || "").trim() && fbOn(r.user_id))) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
   const ids = [...new Set(all.map((r) => r.user_id))];
   const placesUsed = [...new Set(all.map((r) => r.place_id))];
   $("panel").innerHTML = `<h2>${isW ? "📝 Writing" : "🎤 Talks"}</h2>
     <div class="bar">
-      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((r) => showLevel(r.level) && !(r.feedback || "").trim()).length})</button>
+      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((r) => showLevel(r.level) && !(r.feedback || "").trim() && fbOn(r.user_id)).length})</button>
       <button class="chip ${UI[fKey] === "all" ? "on" : ""}" data-f="all" type="button">All (${all.filter((r) => showLevel(r.level)).length})</button>
       <select id="fStudent" aria-label="Student"><option value="">All students</option>${ids.map((id) => `<option value="${id}"${UI.student === id ? " selected" : ""}>${esc(nameOf(student(id)))}</option>`).join("")}</select>
       ${levelChipsHTML()}
@@ -421,13 +476,13 @@ const DRAFT_TAG = {
 const draftName = (r) => statusOf(r) === "final" ? "Final copy" : "Draft " + (r.draft || 1);
 function renderWriting() {
   const all = pieces().filter((t) => showLevel(last(t).level));
-  const list = all.filter((t) => (UI.wFilter === "all" || statusOf(last(t)) === "submitted") && (!UI.student || last(t).user_id === UI.student) && (!UI.place || last(t).place_id === UI.place));
+  const list = all.filter((t) => (UI.wFilter === "all" || waits(t)) && (!UI.student || last(t).user_id === UI.student) && (!UI.place || last(t).place_id === UI.place));
   const ids = [...new Set(D.writing.map((r) => r.user_id))];
   const placesUsed = [...new Set(D.writing.map((r) => r.place_id))];
   $("panel").innerHTML = `<h2>📝 Writing</h2>
     <p class="muted" style="margin-top:-4px">Correct the text straight in the box: the student sees your changes as tracked changes. Add tips, then send it back for another draft, or mark it as the final draft.</p>
     <div class="bar">
-      <button class="chip ${UI.wFilter === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((t) => statusOf(last(t)) === "submitted").length})</button>
+      <button class="chip ${UI.wFilter === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter(waits).length})</button>
       <button class="chip ${UI.wFilter === "all" ? "on" : ""}" data-f="all" type="button">All (${all.length})</button>
       <select id="fStudent" aria-label="Student"><option value="">All students</option>${ids.map((id) => `<option value="${id}"${UI.student === id ? " selected" : ""}>${esc(nameOf(student(id)))}</option>`).join("")}</select>
       ${levelChipsHTML()}
@@ -484,8 +539,9 @@ function pieceHTML(t) {
   return `<details class="card" data-id="${r.id}">
     <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag("writing", r)} <span class="draftno">${draftName(r)}</span></h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${r.word_count} words</span>
-      ${DRAFT_TAG[st](n)}</summary>
+      ${["submitted", "returned"].includes(st) && !fbOn(r.user_id) ? '<span class="tag none">finishes it alone</span>' : DRAFT_TAG[st](n)}</summary>
     <div class="inside">
+      ${["submitted", "returned"].includes(st) && !fbOn(r.user_id) ? '<p class="muted" style="margin:0 0 10px">This student finishes the writing without you: “Gets my feedback” is off. If you correct it or add a tip and press “Send back”, they see it on My work before they finish.</p>' : ""}
       ${t.length > 1 ? `<p class="muted" style="font-weight:800;margin:0 0 6px">Earlier drafts</p>${t.slice(0, -1).map(oldDraftHTML).join("")}` : ""}
       ${body}
       <details class="notes"><summary>Their notes from Draft 1 (ideas, plan, checklist)</summary><div class="notes-body muted">Loading…</div></details>
@@ -746,12 +802,21 @@ function renderBackup() {
           <button class="btn small" type="button" data-csv="stamps">Stamps</button>
           <button class="btn small" type="button" data-csv="consent">Permission forms</button>
         </div></div>
+      ${D.accessMissing ? "" : `<div class="box"><h3>👪 Sign-up page</h3>
+        <p class="muted">On <a href="join.html" target="_blank">join.html</a>, families make a free account themselves, with a parent's permission for younger students. The accounts that you make in Supabase stay your own students.</p>
+        <p id="suState" style="font-weight:800;margin:8px 0">Checking…</p>
+        <div class="row"><button class="btn ghost small" id="suBtn" type="button" disabled>…</button><span id="suMsg"></span></div></div>
+      <div class="box"><h3>🔒 Members' lessons</h3>
+        <p class="muted">This is for the day when the site moves to its own address: from then on, the members' lessons and games come from the database, and only members can open them. Today the site doesn't use this copy yet.</p>
+        <p id="cfState" style="font-weight:800;margin:8px 0">Checking…</p>
+        <div class="row"><button class="btn small" id="cfBtn" type="button">Choose the lessons file…</button><input type="file" id="cfFile" accept=".json,application/json" hidden><span id="cfMsg" role="status"></span></div></div>`}
       <div class="box danger"><h3>End of the school year: delete recordings</h3>
         <p class="muted">For privacy, delete students' talk recordings at the end of each school year (the privacy notice promises this). Your written feedback is kept, and so is the list of talks. This can't be undone.</p>
         <div class="row"><button class="btn ghost small" id="countRec" type="button">How many recordings are there?</button><span id="recMsg" class="muted"></span></div>
         <div class="row"><button class="btn small" id="delRec" type="button" style="background:#C9772B;border-color:#C9772B">Delete all recordings…</button></div></div>
     </div>`;
   $("panel").querySelectorAll("[data-csv]").forEach((b) => b.onclick = () => downloadCSV(b.dataset.csv));
+  if (!D.accessMissing) { signupBox(); lessonsBox(); }
   $("countRec").onclick = async () => { $("recMsg").textContent = "Counting…"; try { const files = await allRecordings(); $("recMsg").textContent = `${files.length} recording${files.length === 1 ? "" : "s"} saved.`; } catch (e) { $("recMsg").textContent = "Couldn't count: " + e.message; } };
   $("delRec").onclick = async () => {
     const answer = prompt("This deletes EVERY student's recordings. Your feedback is kept.\n\nType DELETE to confirm:");
@@ -765,6 +830,59 @@ function renderBackup() {
       }
       $("recMsg").textContent = `Done: ${files.length} recording${files.length === 1 ? "" : "s"} deleted.`;
     } catch (e) { $("recMsg").textContent = "Couldn't delete: " + e.message; }
+  };
+}
+// Sign-up open or closed (table site_switches, update 19)
+async function signupBox() {
+  const { data, error } = await db().from("site_switches").select("signup_open").maybeSingle();
+  if (!$("suState")) return;
+  if (error || !data) { $("suState").textContent = "Couldn't check just now."; return; }
+  const open = !!data.signup_open, btn = $("suBtn");
+  $("suState").innerHTML = open ? '<span class="tag ok">open</span> New families can sign up.' : '<span class="tag none">closed</span> Only you can make accounts.';
+  btn.disabled = false; btn.textContent = open ? "Close sign-up" : "Open sign-up…";
+  btn.onclick = async () => {
+    if (!open && !confirm("Open sign-up?\n\nFirst check that the email service works: families get a link to confirm their email.\n\nThen switch on 'Allow new users to sign up' in Supabase, and leave 'Confirm email' on.\n\nFrom then on, every new account starts as a free account. For a student whose account you make yourself, switch on 'Gets my feedback' in the list of students.")) return;
+    if (open && !confirm("Close sign-up?\n\nAlso switch off 'Allow new users to sign up' in Supabase.")) return;
+    btn.disabled = true;
+    const r = await db().from("site_switches").update({ signup_open: !open }).eq("id", true);
+    if (r.error) { $("suMsg").className = "oops"; $("suMsg").textContent = "Couldn't save: " + r.error.message; btn.disabled = false; return; }
+    signupBox();
+  };
+}
+// The members' lessons and games in the database (table content_files). The file comes from .preview-tmp/tools/members-file.py
+async function lessonsBox() {
+  const read = async () => {
+    const { data, error } = await db().from("content_files").select("path, hash, updated_at").limit(1000);
+    if (error) throw error;
+    return data || [];
+  };
+  const say = (cls, text) => { const m = $("cfMsg"); if (m) { m.className = cls; m.textContent = text; } };
+  const show = (rows) => { if ($("cfState")) $("cfState").textContent = rows.length ? `${rows.length} files in the database, the newest from ${day(rows.map((r) => r.updated_at).sort().pop())}.` : "Nothing in the database yet."; };
+  try { show(await read()); } catch (e) { $("cfState").textContent = "Couldn't check just now."; }
+  if (!$("cfBtn")) return;
+  $("cfBtn").onclick = () => $("cfFile").click();
+  $("cfFile").onchange = async () => {
+    const file = $("cfFile").files[0]; $("cfFile").value = "";
+    if (!file) return;
+    let pack = null;
+    try { pack = JSON.parse(await file.text()); } catch (e) { /* not a JSON file */ }
+    if (!pack || pack.kind !== "cove-members-lessons" || !Array.isArray(pack.files)) { say("oops", "This isn't the lessons file."); return; }
+    $("cfBtn").disabled = true;
+    try {
+      const have = new Map((await read()).map((r) => [r.path, r.hash])), wanted = new Set(pack.files.map((f) => f.path));
+      const fresh = pack.files.filter((f) => have.get(f.path) !== f.hash), old = [...have.keys()].filter((p) => !wanted.has(p));
+      for (let i = 0; i < fresh.length; i += 20) {
+        say("muted", `Saving ${Math.min(i + 20, fresh.length)} of ${fresh.length}…`);
+        const { error } = await db().from("content_files").upsert(fresh.slice(i, i + 20).map((f) => ({ path: f.path, body: f.body, hash: f.hash, updated_at: new Date().toISOString() })), { onConflict: "path" });
+        if (error) throw error;
+      }
+      for (let i = 0; i < old.length; i += 50) { const { error } = await db().from("content_files").delete().in("path", old.slice(i, i + 50)); if (error) throw error; }
+      const { error } = await db().from("content_open").upsert(Object.entries(pack.open || {}).map(([place_id, lessons]) => ({ place_id, lessons })), { onConflict: "place_id" });
+      if (error) throw error;
+      show(await read());
+      say("saved", fresh.length || old.length ? `Done ✓ ${fresh.length} saved${old.length ? `, ${old.length} removed` : ""}.` : "Everything was up to date ✓");
+    } catch (e) { say("oops", "Couldn't save everything: " + (e.message || e) + ". Try again: it carries on where it stopped."); }
+    if ($("cfBtn")) $("cfBtn").disabled = false;
   };
 }
 async function allRecordings() {
@@ -782,7 +900,7 @@ async function allRecordings() {
 function downloadCSV(kind) {
   const nm = (id) => nameOf(student(id)), nick = (id) => (student(id).profile || {}).nickname || "", mail = (id) => student(id).email || "";
   const sets = {
-    students: [["name", "nickname", "email", "level", "birth_month", "birth_year", "lives_in", "member_since", "last_active", "stamps", "writing", "talks"], D.students.map((s) => [nameOf(s), nick(s.id), s.email || "", (s.profile || {}).level || "", (s.profile || {}).birth_month || "", (s.profile || {}).birth_year || "", COUNTRY[(s.profile || {}).lives_in] || "", (s.profile || {}).member_since || "", (s.profile || {}).last_active_at || "", stampCount(s.id), D.writing.filter((x) => x.user_id === s.id).length, D.speaking.filter((x) => x.user_id === s.id).length])],
+    students: [["name", "nickname", "email", "level", "birth_month", "birth_year", "lives_in", "account", "pass_until", "gets_feedback", "member_since", "last_active", "stamps", "writing", "talks"], D.students.map((s) => [nameOf(s), nick(s.id), s.email || "", (s.profile || {}).level || "", (s.profile || {}).birth_month || "", (s.profile || {}).birth_year || "", COUNTRY[(s.profile || {}).lives_in] || "", accessOf(s.id).plan, accessOf(s.id).until || "", accessOf(s.id).feedback ? "yes" : "no", (s.profile || {}).member_since || "", (s.profile || {}).last_active_at || "", stampCount(s.id), D.writing.filter((x) => x.user_id === s.id).length, D.speaking.filter((x) => x.user_id === s.id).length])],
     writing: [["date", "name", "nickname", "email", "place", "level", "draft", "status", "piece_id", "words", "text", "corrected_text", "tips", "feedback_date", "notes"], D.writing.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.draft || 1, statusOf(r), r.first_id || r.id, r.word_count, r.text, r.corrected_text || "", r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     speaking: [["date", "name", "nickname", "email", "place", "level", "seconds", "file", "feedback", "feedback_date", "notes"], D.speaking.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.seconds, r.audio_path, r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     stamps: [["name", "nickname", "place", "level", "score", "earned_on"], D.stamps.map((r) => [nm(r.user_id), nick(r.user_id), placeName(r.place_id), r.level, r.pct, r.earned_on])],
