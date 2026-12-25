@@ -115,6 +115,15 @@
     if (teacher) state.isTeacher = !teacher.error && teacher.data === true;
     if (access && !access.error && access.data && "member" in access.data) state.access = access.data;
     else if (access && access.error && /my_access|schema cache/i.test(access.error.message || "")) state.access = MY_STUDENT;   // update 19 isn't there yet
+    // USA, 12 or younger (update 20): the account waits until Dr. Sapna has confirmed the parent's permission.
+    // Nobody stays logged in and nothing is saved (the database refuses it too). The free games and lessons work without a login.
+    if (state.access.waiting && !state.isTeacher) {
+      Object.assign(state, { waiting: true, user: null, profile: null, mustSetPassword: false, access: MY_STUDENT });
+      writeCache(null);
+      try { await withTimeout(supabase.auth.signOut({ scope: "local" }), 8000); } catch (error) { /* the page shows the message anyway */ }
+      announce();
+      return state;
+    }
     writeCache(state.profile);
     state.teachLevels = (user.user_metadata && user.user_metadata.teach_levels) || ["A2", "B1", "B2", "C1", "C2"];
     try { await loadPassportStamps(); } catch (error) { /* stamps stay as they were on this device */ }
@@ -132,7 +141,9 @@
     const { data, error } = await withTimeout(supabase.auth.signInWithPassword({ email: email.trim(), password }), 12000);
     if (error) throw error;
     state.user = data.user;
+    state.waiting = false;
     await refresh();
+    if (state.waiting) throw Object.assign(new Error("⏳ Almost ready! Dr. Sapna still has to open this account. She'll write to your parent or guardian. Until then, you can play all the free games and lessons without logging in."), { waiting: true });
     return data;
   }
 
@@ -308,7 +319,7 @@
     };
     // Birthday: month + year (update 14). Students only; before update 14 the columns don't exist (see below).
     if ("birth_year" in profile) Object.assign(row, { birth_year: profile.birth_year || null, birth_month: profile.birth_month || null });
-    // Where they live: 'ES' | 'US' | 'other' (update 18). Before update 18 the column doesn't exist (see below).
+    // Where they live: 'ES' | 'CA' | 'US' | 'other' (updates 18 + 20). Before update 18 the column doesn't exist (see below).
     if ("lives_in" in profile) row.lives_in = profile.lives_in || null;
     // Players' directory (update 11). Before update 11 is run these columns don't exist: save without them.
     if ("blurb" in profile) Object.assign(row, { blurb: profile.blurb || null, in_directory: !!profile.in_directory, directory_fields: profile.directory_fields || [] });
@@ -563,12 +574,13 @@
     const d1 = await withTimeout(supabase.from("speaking_submissions").delete().eq("user_id", state.user.id), 12000);
     if (d1.error) throw d1.error;
   }
-  // From what age may a student give permission without a parent? (update 18; the same rule is in the database: can_sign_alone)
-  // Spain 14 · USA 14 (US law says 13, but The Teaching Cove is in Spain) · another country 16 (EU countries choose 13 to 16)
+  // From what age may a student give permission without a parent? (updates 18 + 20; the same rule is in the database: can_sign_alone)
+  // Spain 14 · Canada 14 (Quebec's law; the federal privacy office says 13) · USA 14 (US law says 13, but The Teaching Cove is in Spain)
+  // · another country 16 (EU countries choose 13 to 16)
   function signAge(p) {
     p = p || state.profile;
     if (p && !("lives_in" in p)) return 14;   // before update 18: 14 everywhere
-    return p && (p.lives_in === "ES" || p.lives_in === "US") ? 14 : 16;
+    return p && ["ES", "CA", "US"].includes(p.lives_in) ? 14 : 16;
   }
   // Has the student reached this age? From the birth month + year (counted from the last day of that month). null = not known.
   function isAtLeast(p, years) {
@@ -578,6 +590,14 @@
   }
   // true = old enough to give permission alone, false = needs a parent or guardian, null = birthday not known
   function canSignAlone(p) { p = p || state.profile; return isAtLeast(p, signAge(p)); }
+  // USA, 12 or younger: other people may read what the student writes (Story Swap, Meet Other Players) only after a parent
+  // has signed the permission form and Dr. Sapna has approved it. The database checks it too (update 20: needs_us_form).
+  function usChild(p) { p = p || state.profile; return !!p && p.lives_in === "US" && isAtLeast(p, 13) === false; }
+  async function needsUsForm() {
+    if (state.isTeacher || !usChild()) return false;
+    const form = await getSpeakingConsent();
+    return !(form && form.approved);
+  }
   // Withdraw permission: delete the student's recordings (files + rows), then the form
   async function withdrawConsent() {
     if (!supabase || !state.user) throw new Error("Please log in first.");
@@ -700,6 +720,8 @@
     signAge,
     isAtLeast,
     canSignAlone,
+    usChild,
+    needsUsForm,
     withdrawConsent,
     saveSpeaking,
     getMySpeaking,

@@ -305,6 +305,10 @@
     .modal p { margin: 0 0 18px; color: var(--muted); }
     .modal input { width: 100%; height: 48px; margin-bottom: 10px; padding: 0 14px; border: 2px solid var(--cove-foam); border-radius: 12px; outline: none; font: inherit; }
     .modal input:focus { border-color: var(--cove-blue); }
+    .modal input[type=checkbox] { width: 20px; height: 20px; margin: 0; flex: 0 0 20px; accent-color: var(--deep-sea); }
+    .modal { position: relative; }
+    .modal .cove-welcome-x { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: #EAF8FC; color: #075384; font: 900 22px/1 inherit; cursor: pointer; display: grid; place-items: center; }
+    .modal .cove-welcome-x:hover { background: #A8E3F2; }
     .primary-button { width: 100%; height: 48px; border: 0; border-radius: 12px; background: var(--deep-sea); color: var(--white); font-weight: 900; }
     .link-button {
       display: inline-block;
@@ -606,7 +610,7 @@
         <p id="loginMessage" style="min-height:20px;margin:10px 0 0"></p>
       </form>
       <p id="joinLine" hidden>No account yet? <a href="join.html" style="color:var(--deep-sea);font-weight:900">Create a free account</a></p>
-      <label style="display:flex;align-items:center;gap:8px;margin:8px 0;color:var(--muted);font-size:14px;font-weight:800">
+      <label style="display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0;color:var(--muted);font-size:14px;font-weight:800">
         <input id="rememberMe" type="checkbox" checked> Remember me on this device
       </label>
     </div>
@@ -619,7 +623,7 @@
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
   <script src="shared/passport.js?v=20261225a"></script>
-  <script src="shared/cove-auth.js?v=20261225a"></script>
+  <script src="shared/cove-auth.js?v=20261225b"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -731,7 +735,7 @@
         document.getElementById("loginPassword").value = "";
         if (nextPage) window.location.href = nextPage;
       } catch (error) {
-        message.textContent = (error.message || "Login failed.") + " Please check your email and password.";
+        message.textContent = error.waiting ? error.message : (error.message || "Login failed.") + " Please check your email and password.";
       } finally {
         button.disabled = false;
       }

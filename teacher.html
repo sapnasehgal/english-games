@@ -119,7 +119,7 @@
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225a"></script>
+<script src="shared/cove-auth.js?v=20261225b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -131,7 +131,7 @@ const day = (d) => d ? new Date(d).toLocaleDateString("en-US", { month: "short",
 const when = (d) => d ? new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
-const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {} };
+const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {}, waiting: [] };
 const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
 // The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
 const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
@@ -168,7 +168,7 @@ function gate(html) { $("heroLine").textContent = "Teachers only"; $("app").inne
 async function loadAll() {
   const q = (p) => p.then((r) => r, (e) => ({ error: e }));
   q(db().rpc("tidy_signups"));   // deletes sign-ups whose email was never confirmed, after a week (update 19)
-  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns, access, signups] = await Promise.all([
+  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns, access, signups, waiting] = await Promise.all([
     q(db().rpc("teacher_students")),
     q(db().from("profiles").select("*")),
     q(db().from("writing_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
@@ -180,12 +180,15 @@ async function loadAll() {
     q(db().from("story_turns").select("*").order("turn_no").limit(3000)),
     q(db().from("student_access").select("*")),
     q(db().from("signups").select("*")),
+    q(db().rpc("teacher_waiting")),   // update 20
   ]);
   const me = Cove.Auth.state.user.id;
   const byId = {};
   (emails.data || []).forEach((u) => { byId[u.id] = { id: u.id, email: u.email, created_at: u.created_at, last_sign_in_at: u.last_sign_in_at }; });
   (profiles.data || []).forEach((p) => { if (p.id === me) return; byId[p.id] = Object.assign(byId[p.id] || { id: p.id }, { profile: p }); });
   delete byId[me];
+  D.waiting = Array.isArray(waiting.data) ? waiting.data : [];
+  D.waiting.forEach((w) => delete byId[w.user_id]);   // not students yet: they have their own box
   D.byId = byId;
   D.students = Object.values(byId).sort((a, b) => nameOf(a).localeCompare(nameOf(b)));
   D.writing = writing.data || [];
@@ -200,8 +203,9 @@ async function loadAll() {
   D.access = Object.fromEntries((access.data || []).map((a) => [a.user_id, a]));
   D.signups = Object.fromEntries((signups.data || []).map((x) => [x.user_id, x]));
   const problems = [emails, profiles, writing, speaking, consent, stamps, acts].filter((r) => r.error);
-  $("heroLine").textContent = `${D.students.length} student${D.students.length === 1 ? "" : "s"} · ${todo("writing")} writing and ${todo("speaking")} talk${todo("speaking") === 1 ? "" : "s"} waiting for feedback · ${D.consent.filter((c) => !c.approved).length} form(s) to check` + (problems.length ? " · ⚠️ some data didn't load: reload the page" : "");
+  $("heroLine").textContent = `${D.students.length} student${D.students.length === 1 ? "" : "s"} · ${todo("writing")} writing and ${todo("speaking")} talk${todo("speaking") === 1 ? "" : "s"} waiting for feedback · ${D.consent.filter((c) => !c.approved).length} form(s) to check${toOpen() ? ` · ${toOpen()} account${toOpen() === 1 ? "" : "s"} to open` : ""}` + (problems.length ? " · ⚠️ some data didn't load: reload the page" : "");
 }
+const toOpen = () => D.waiting.filter((w) => w.confirmed).length;   // the parent has clicked the link in the first email
 /* Writing comes in drafts (update 7): one "piece" = Draft 1 + every later draft (same first_id) */
 const draftsOn = () => !D.writing.length || "status" in D.writing[0];
 const statusOf = (r) => r.status || ((r.feedback || "").trim() ? "returned" : "submitted");
@@ -239,7 +243,7 @@ const TABS = [
   ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps & Cards"],
 ];
 function render() {
-  const counts = { writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
+  const counts = { students: toOpen(), writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
   $("app").innerHTML = `<nav class="tabs">${TABS.map(([k, label]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${counts[k] ? `<span class="count">${counts[k]}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
   $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => {
     if (b.dataset.tab === "stamps") { location.href = "stamps.html"; return; }
@@ -250,8 +254,8 @@ function render() {
 
 /* ---------- Students ---------- */
 // Age from the birthday (month + year, update 14), country (update 18), and who gives permission: the rule is in cove-auth.js (signAge)
-const COUNTRY = { ES: "Spain", US: "USA", other: "another country" };
-const usUnder13 = (p) => !!p && p.lives_in === "US" && Cove.Auth.isAtLeast(p, 13) === false;   // US law (COPPA): check that it was a parent who signed
+const COUNTRY = { ES: "Spain", CA: "Canada", US: "USA", other: "another country" };
+const usUnder13 = (p) => !!p && Cove.Auth.usChild(p);   // US law (COPPA): check that it was a parent who signed
 function ageHTML(p) {
   if (!p || !p.birth_year || !p.birth_month) return '<span class="tag none">not given</span>';
   const t = new Date(), a = t.getFullYear() - p.birth_year - (t.getMonth() + 1 < p.birth_month ? 1 : 0);
@@ -262,6 +266,84 @@ const SHARE_TXT = { none: "keep private", students: "🔒 logged-in students", p
 function stampCount(id) {
   const rows = D.stamps.filter((x) => x.user_id === id), country = rows.filter((x) => String(x.place_id).startsWith("country:"));
   return rows.length - country.length + new Set(country.map((x) => x.place_id)).size;
+}
+// USA, 12 or younger (update 20): a parent has signed up, and US law asks for a second email before the child uses the account
+const CONFIRM = {
+  en: (w, d) => [`The Teaching Cove: ${w.nickname}'s account`, `Hello ${w.signer_name},
+
+On ${d} you gave permission for a free account at The Teaching Cove for "${w.nickname}". Because this student is 12 or younger and lives in the United States, US law asks me to confirm this with you once more.
+
+What I keep: the nickname, the level, the month and year of birth, that you live in the United States, your email address, the password (encrypted), points, stamps, vocabulary and writing, and your name with the date of your permission. I only use it so that the student can play and learn on the site. Other students only see the nickname, a drawn avatar and the points. There are no ads, and I never sell any data. Voice recordings, Story Swap, the Story Wall and the list of players stay closed, unless you sign the permission form on the site later.
+Privacy notice: ${Cove.SITE_URL}privacy.html?lang=en
+
+Is everything right? Then you don't need to do anything. The account is open now. The login is this email address and the password you chose:
+${Cove.SITE_URL}
+
+If it wasn't you, or if you change your mind later, just reply to this email. I'll delete the account and everything in it.
+
+Dr. Sapna Sehgal
+The Teaching Cove`],
+  es: (w, d) => [`The Teaching Cove: la cuenta de ${w.nickname}`, `Hola, ${w.signer_name}:
+
+El ${d} diste permiso para crear una cuenta gratis en The Teaching Cove para «${w.nickname}». Como tiene 12 años o menos y vive en Estados Unidos, la ley de ese país me pide que lo confirme contigo una vez más.
+
+Qué datos guardo: el apodo, el nivel, el mes y el año de nacimiento, que vivís en Estados Unidos, tu correo, la contraseña (cifrada), puntos, sellos, vocabulario y redacciones, y tu nombre con la fecha del permiso. Solo los uso para que pueda jugar y aprender en la web. Los demás alumnos solo ven el apodo, un avatar dibujado y los puntos. No hay publicidad y nunca vendo datos. Las grabaciones de voz, Story Swap, Story Wall y la lista de jugadores siguen cerrados, a no ser que más adelante firmes el formulario de permisos en la web.
+Aviso de privacidad: ${Cove.SITE_URL}privacy.html?lang=es
+
+¿Está todo bien? Entonces no tienes que hacer nada. La cuenta ya está abierta. Se entra con este correo y la contraseña que elegiste:
+${Cove.SITE_URL}
+
+Si no fuiste tú, o si más adelante cambias de idea, responde a este correo. Borraré la cuenta y todo lo que contiene.
+
+Dra. Sapna Sehgal
+The Teaching Cove`],
+  ca: (w, d) => [`The Teaching Cove: el compte de ${w.nickname}`, `Hola, ${w.signer_name}:
+
+El ${d} vas donar permís per crear un compte gratuït a The Teaching Cove per a «${w.nickname}». Com que té 12 anys o menys i viu als Estats Units, la llei d'aquest país em demana que ho confirmi amb tu una vegada més.
+
+Quines dades guardo: el sobrenom, el nivell, el mes i l'any de naixement, que viviu als Estats Units, el teu correu, la contrasenya (xifrada), punts, segells, vocabulari i redaccions, i el teu nom amb la data del permís. Només les faig servir perquè pugui jugar i aprendre al web. Els altres alumnes només veuen el sobrenom, un avatar dibuixat i els punts. No hi ha publicitat i mai no venc dades. Els enregistraments de veu, Story Swap, Story Wall i la llista de jugadors continuen tancats, tret que més endavant signis el formulari de permisos al web.
+Avís de privacitat: ${Cove.SITE_URL}privacy.html?lang=ca
+
+Està tot bé? Doncs no has de fer res. El compte ja està obert. S'hi entra amb aquest correu i la contrasenya que vas triar:
+${Cove.SITE_URL}
+
+Si no vas ser tu, o si més endavant canvies d'idea, respon aquest correu. Esborraré el compte i tot el que conté.
+
+Dra. Sapna Sehgal
+The Teaching Cove`],
+};
+function confirmMail(w) {
+  const lang = CONFIRM[w.language] ? w.language : "en", d = new Date(w.signed_at).toLocaleDateString({ en: "en-US", es: "es-ES", ca: "ca-ES" }[lang], { month: "long", day: "numeric", year: "numeric" });
+  const [subject, text] = CONFIRM[lang](w, d);
+  return { text, mail: `mailto:${encodeURIComponent(w.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`,
+    gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(w.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}` };
+}
+function waitingHTML() {
+  if (!D.waiting.length) return "";
+  return `<h2>👪 Accounts waiting for your OK (${D.waiting.length})</h2>
+    <p class="muted">Children aged 12 or younger in the USA. A parent has signed up and given permission. US law asks you to send the parent a second email before the child uses the account. It's ready: you only press Send. If you don't open an account within 30 days, it's deleted.</p>
+    ${D.waiting.map((w) => { const m = confirmMail(w), t = new Date(), age = t.getFullYear() - w.birth_year - (t.getMonth() + 1 < w.birth_month ? 1 : 0); return `<div class="card" style="padding:14px 16px;margin:12px 0" data-wait="${w.user_id}">
+      <p style="margin:0;line-height:1.6"><b>${esc(w.nickname)}</b> · ${age} · ${COUNTRY[w.lives_in] || ""} · ${esc(w.level)}<br>Permission from <b>${esc(w.signer_name)}</b> (${esc((w.relationship || "parent").toLowerCase())}) on ${day(w.signed_at)} · ${esc(w.email)}</p>
+      ${w.confirmed ? `<div class="row"><b>1.</b> <a class="btn small" href="${m.mail}">✉️ Write the email</a> <a class="btn ghost small" href="${m.gmail}" target="_blank" rel="noopener">In Gmail</a> <button class="btn ghost small" type="button" data-copymail>📋 Copy the text</button></div>
+      <div class="row"><b>2.</b> <button class="btn primary small" type="button" data-answer="1">✓ I've sent it: open the account</button> <button class="btn ghost small" type="button" data-answer="0">Delete this request</button></div>`
+      : `<p class="muted" style="margin:8px 0 0">⏳ The parent hasn't clicked the link in the first email yet. After a week without a click, the request is deleted.</p>`}
+      <p class="oops" data-waitmsg style="margin:8px 0 0" hidden></p></div>`; }).join("")}`;
+}
+function bindWaiting() {
+  $("panel").querySelectorAll("[data-wait]").forEach((card) => {
+    const w = D.waiting.find((x) => x.user_id === card.dataset.wait), msg = card.querySelector("[data-waitmsg]");
+    const say = (text) => { msg.hidden = !text; msg.textContent = text; };
+    const copy = card.querySelector("[data-copymail]");
+    if (copy) copy.onclick = async () => { try { await navigator.clipboard.writeText(confirmMail(w).text); flash(copy, "Copied ✓"); } catch (e) { say("Couldn't copy the text. Use one of the other two buttons."); } };
+    card.querySelectorAll("[data-answer]").forEach((b) => b.onclick = async () => {
+      const ok = b.dataset.answer === "1";
+      if (!ok && !confirm(`Delete this request?\n\nDo this if it wasn't a parent who signed up. The family can sign up again.`)) return;
+      b.disabled = true;
+      const { error } = await db().rpc("teacher_answer", { p_user: w.user_id, p_ok: ok });
+      if (error) { b.disabled = false; say("That didn't work: " + error.message); return; }
+      await loadAll(); render();
+    });
+  });
 }
 function renderStudents() {
   const consentOf = (id) => D.consent.find((c) => c.user_id === id);
@@ -285,11 +367,12 @@ function renderStudents() {
     </tr>
     <tr id="more-${s.id}" hidden><td colspan="10">${moreHTML(s)}</td></tr>`;
   }).join("");
-  $("panel").innerHTML = `<h2>Students</h2>
+  $("panel").innerHTML = `${waitingHTML()}<h2>Students</h2>
     <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).${D.accessMissing ? "" : " <b>Gets my feedback</b> off: the student checks the writing with a list and finishes it alone, and sends you no talks. You can still read and comment on everything."}</p>
     <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
     ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th>${D.accessMissing ? "" : "<th>Gets my feedback</th>"}<th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
   bindLevelChips(renderStudents);
+  bindWaiting();
   $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
     const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less";
     const box = r.querySelector("[data-cards]"); if (box && !r.hidden) showCards(box);
@@ -305,8 +388,8 @@ function renderStudents() {
   $("panel").querySelectorAll("[data-fb]").forEach((box) => box.onchange = async () => {
     const id = box.dataset.fb;
     box.disabled = true;
-    // An account that you made yourself after sign-up opened starts as a free account: with your feedback, it's your own student
-    const mine = box.checked && accessOf(id).plan === "free" && !D.signups[id];
+    // A free account that gets your feedback is normally your own student. For somebody who signed up on the site, it asks first.
+    const mine = box.checked && accessOf(id).plan === "free" && (!D.signups[id] || confirm(`Is ${(student(id).profile || {}).nickname || "this student"} one of your own students?\n\nOK = yes: everything on the site opens for them.\nCancel = no: they only get your feedback.`));
     const ok = await saveAccess(id, mine ? { feedback: true, plan: "student", until: null } : { feedback: box.checked });
     box.disabled = false;
     if (!ok) { box.checked = !box.checked; return; }
@@ -750,7 +833,7 @@ function renderConsent() {
       <div class="row">${c.approved ? `<button class="btn ghost small" type="button" data-approve="${c.user_id}" data-v="0">Switch off</button>` : `<button class="btn small" type="button" data-approve="${c.user_id}" data-v="1">✓ Approve</button>`}
         <button class="btn ghost small" type="button" data-remove="${c.user_id}">Remove form</button></div></div>`;
   $("panel").innerHTML = `<h2>👪 Permission forms</h2>
-    <p class="muted">Families fill in the form on the site: Part 1 voice recordings, Part 2 Story Swap stories on the Story Wall. Check it (for example with a quick message to the family), then approve it. Only then does it count. If a family changes their answers, the form comes back here to check again. Who signs? A parent or guardian for students aged 13 or younger in Spain and the USA, and 15 or younger in other countries. Older students can sign it themselves, and can share their own stories without a form.</p>
+    <p class="muted">Families fill in the form on the site: Part 1 voice recordings, Part 2 Story Swap stories on the Story Wall. Check it (for example with a quick message to the family), then approve it. Only then does it count. If a family changes their answers, the form comes back here to check again. Who signs? A parent or guardian for students aged 13 or younger in Spain, Canada and the USA, and 15 or younger in other countries. Older students can sign it themselves, and can share their own stories without a form.</p>
     <h3>Waiting for you (${waiting.length})</h3>${waiting.length ? waiting.map(formHTML).join("") : '<div class="empty">No forms waiting.</div>'}
     <h3>Approved (${ok.length})</h3>${ok.length ? ok.map(formHTML).join("") : '<div class="empty">None yet.</div>'}
     <h3>Got a paper or emailed form?</h3>

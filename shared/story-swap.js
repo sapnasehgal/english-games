@@ -32,7 +32,7 @@
     jamaica: "On a beach near Kingston, a baby turtle climbs out of the sand… next to a bottle with a message inside.",
   };
 
-  let host = null, owned = [], swaps = [], missing = false, loading = false;
+  let host = null, owned = [], swaps = [], missing = false, loading = false, needsForm = false;
 
   function style() {
     if (document.getElementById("story-swap-style")) return;
@@ -117,6 +117,7 @@
     .replace(/the (\w+) card/g, (m, id) => `the ${placeOf(id).name} card`);
 
   async function load() {
+    needsForm = !!Cove.Auth.needsUsForm && await Cove.Auth.needsUsForm();   // USA, 12 or younger: a parent signs first (update 20)
     try { swaps = (await Cove.Auth.story("story_swap_mine")) || []; missing = false; }
     catch (e) { if (/story_swap|function|schema cache|does not exist/i.test(e.message || "")) { missing = true; swaps = []; } else throw e; }
   }
@@ -147,6 +148,7 @@
         <li>You don't need to be online at the same time. Come back to My work to see your partner's turn.</li>
       </ol><p style="margin:10px 0 0"><a class="btn" href="${(Cove.Auth && Cove.Auth.root) || ""}stories.html">📚 See students' Story Swap stories</a></p><p class="safe">🛟 Your partner only sees your <b>nickname</b> and <b>avatar</b>. No chat, no personal details. If something isn't kind, press <b>🚩 Report</b>.</p></div>`;
     if (missing) { host.innerHTML = how + `<div class="ss-wait">✍️ Story Swap opens after the next update. Check back soon!</div>`; return; }
+    if (needsForm) { host.innerHTML = how + `<div class="ss-wait">👪 <b>Ask a parent or guardian first.</b> In the USA, students aged 12 or younger need the permission form before a partner can read their writing. Story Swap opens when Dr. Sapna has checked the form.<p style="margin:10px 0 0"><a class="btn primary" href="consent.html?back=my-writing.html">Open the permission form</a></p></div>`; return; }
     if (!owned.length) { host.innerHTML = how + `<div class="ss-wait">Finish a writing (your final copy) to get your first card. Then you can start a Story Swap with it!</div>`; return; }
     const busyKeys = new Set(swaps.filter((s) => turnState(s) !== "done").map((s) => s.place_id + "|" + s.level));
     const free = owned.filter((c) => !busyKeys.has(c.place_id + "|" + c.level));

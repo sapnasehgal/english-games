@@ -83,7 +83,7 @@
 <script src="shared/privacy-contact.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225a"></script>
+<script src="shared/cove-auth.js?v=20261225b"></script>
 <script>
 const FORM_VERSION = "signup 2026-12-25";   // change it when the permission text below changes
 const LEVELS = ["A2", "B1", "B2", "C1", "C2"], LANGS = ["es", "ca", "en"], $ = (id) => document.getElementById(id);
@@ -97,9 +97,9 @@ const TEXT = {
     steps: ["El alumno", "Apodo y nivel", "Permiso y datos para entrar"], next: "Siguiente", back: "Atrás", choose: "Elige…",
     who: "¿Quién rellena esta página?", whoP: "Su madre, su padre o su tutor legal", whoPs: "La cuenta es para mi hijo o mi hija", whoS: "El propio alumno", whoSs: "La cuenta es para mí",
     born: "¿Cuándo nació el alumno?", month: "Mes", year: "Año", bornH: "Solo el mes y el año. Los demás alumnos no lo ven nunca.",
-    home: "¿Dónde vive?", homes: { ES: "España", US: "Estados Unidos", other: "Otro país" }, homeH: "Nada más exacto. La edad para dar permiso uno mismo cambia según el país.",
+    home: "¿Dónde vive?", homes: { ES: "España", CA: "Canadá", US: "Estados Unidos", other: "Otro país" }, homeH: "Nada más exacto. La edad para dar permiso uno mismo cambia según el país.",
     needParent: "👪 A tu edad, el permiso lo tiene que dar tu madre, tu padre o tu tutor legal. Pídele que siga contigo y que marque la primera opción.",
-    usYoung: "👪 Para los niños de 12 años o menos que viven en Estados Unidos, la ley nos pide comprobar antes que el permiso lo da su madre, su padre o su tutor. Escribe a {mail} y la Dra. Sapna creará la cuenta contigo.",
+    usYoung: "👪 Para los niños de 12 años o menos que viven en Estados Unidos hay un paso más. La ley nos pide confirmar tu permiso: la Dra. Sapna te enviará un segundo correo y abrirá la cuenta. Tú no tienes que hacer nada más.",
     alone: "✅ Tienes {age} años o más, así que la cuenta la puedes crear tú.",
     nick: "Apodo", nickH: "Es lo que ven los demás alumnos: mejor que no sea el nombre real. De 3 a 16 letras o números.",
     level: "Nivel de inglés", levels: { A2: ["Elemental", "frases sencillas sobre la familia, la casa y las aficiones"], B1: ["Intermedio", "contar una historia y entender las ideas principales"], B2: ["Intermedio alto", "dar opiniones con detalle y entender películas y artículos"], C1: ["Avanzado", "hablar con soltura y entender textos largos"], C2: ["Dominio", "casi como una persona nativa con estudios"] },
@@ -107,16 +107,18 @@ const TEXT = {
     email: "Tu correo electrónico", emailP: "El alumno entra con este correo y la contraseña. Te enviamos un mensaje para confirmarlo, y nada de publicidad.", emailS: "Entrarás con este correo y la contraseña. Te enviamos un mensaje para confirmarlo, y nada de publicidad.",
     two: "¿Más de un hijo? Cada uno necesita su cuenta. En Gmail y Outlook puedes añadir una palabra a tu misma dirección, por ejemplo nombre+marta@gmail.com: los mensajes llegan a tu buzón de siempre.",
     pass: "Contraseña", passH: "Al menos 8 caracteres. Apúntala en un lugar seguro.", show: "Ver", hide: "Ocultar",
-    keep: "Qué datos guardamos", facts: ["apodo, nivel, mes y año de nacimiento, y si vive en España, en Estados Unidos o en otro país", "el correo y la contraseña (cifrada) para entrar", "puntos, sellos, vocabulario y redacciones", "tu nombre completo y la fecha, para demostrar que hay permiso"],
+    keep: "Qué datos guardamos", facts: ["apodo, nivel, mes y año de nacimiento, y si vive en España, en Canadá, en Estados Unidos o en otro país", "el correo y la contraseña (cifrada) para entrar", "puntos, sellos, vocabulario y redacciones", "tu nombre completo y la fecha, para demostrar que hay permiso"],
     keep2: "Los demás alumnos solo ven el apodo, un avatar dibujado y lo que el alumno decida compartir. No hay publicidad y no se vende ningún dato. Puedes pedir en cualquier momento que te enseñemos los datos, que los corrijamos o que los borremos: escribe a {mail}.",
     notice: "<a href=\"privacy.html?lang=es\" target=\"_blank\">Toda la información de privacidad</a>",
     name: "Tu nombre y apellidos", rel: "Relación con el alumno", rels: ["Madre", "Padre", "Tutor o tutora legal", "Otra persona con la patria potestad"],
     tickP: ["Soy su madre, su padre o su tutor legal.", "Doy permiso para crear esta cuenta y guardar estos datos. He leído la información de privacidad."],
     tickS: ["El alumno soy yo y tengo {age} años o más.", "Quiero crear esta cuenta y acepto que se guarden estos datos. He leído la información de privacidad."],
-    later: "🔒 Las grabaciones de voz y enseñar textos a otras personas están desactivadas. Se deciden más adelante, en el formulario de permisos.",
+    later: "🔒 Las grabaciones de voz y Story Wall (la página donde otras personas leen textos de los alumnos) están desactivadas. Se deciden más adelante, en el formulario de permisos.",
+    laterUS: "🔒 Las grabaciones de voz y todo lo que enseña textos a otras personas (Story Swap, Story Wall y la lista de jugadores) están desactivados. Se deciden más adelante, en el formulario de permisos.",
     make: "Crear la cuenta gratis", making: "Creando la cuenta…",
-    sent: "Mira tu correo 📬", sentP: "Hemos enviado un mensaje a <b>{email}</b>. Ábrelo y haz clic en el enlace: la cuenta quedará lista.", spam: "¿No lo encuentras? Puede tardar un par de minutos. Mira también en la carpeta de correo no deseado (spam).", again: "Enviarlo otra vez", againOk: "Enviado otra vez.", other: "Cambiar la dirección",
+    sent: "Mira tu correo 📬", sentP: "Hemos enviado un mensaje a <b>{email}</b>. Ábrelo y haz clic en el enlace: la cuenta quedará lista.", sentUS: "Hemos enviado un mensaje a <b>{email}</b>. Ábrelo y haz clic en el enlace. Después, la Dra. Sapna te enviará un segundo correo y abrirá la cuenta.", spam: "¿No lo encuentras? Puede tardar un par de minutos. Mira también en la carpeta de correo no deseado (spam).", again: "Enviarlo otra vez", againOk: "Enviado otra vez.", other: "Cambiar la dirección",
     ready: "¡La cuenta está lista! 🎉", readyP: "¡Hola, {nick}! El pasaporte ya te espera.", openMap: "Abrir el mapa", avatar: "Diseñar el avatar",
+    waiting: "¡Gracias! Ya casi está ⏳", waitingP: "Tu correo está confirmado. Ahora la Dra. Sapna confirma tu permiso con un segundo correo y abre la cuenta. Lo hace ella personalmente, así que puede tardar unos días.",
     old: "Este enlace ya no funciona", oldP: "Puede que haya caducado o que ya lo hayas usado. Si la cuenta ya funciona, solo tienes que entrar. Si no, escribe aquí el correo y te enviamos un enlace nuevo.", login: "Entrar", newLink: "Enviar un enlace nuevo", newLinkOk: "Hecho. Si hay una cuenta pendiente con este correo, el enlace llegará en un par de minutos.",
     inside: "Ya hay una sesión abierta", insideP: "Has entrado como <b>{nick}</b>. Para crear otra cuenta, sal primero de esta.", out: "Salir y crear otra cuenta",
     closed: "Las cuentas nuevas se abrirán pronto", closedP: "Mientras tanto, todo esto es gratis y no hace falta cuenta:", closedT: "¿La Dra. Sapna es tu profesora? Ella te crea la cuenta: pídesela en clase.",
@@ -129,9 +131,9 @@ const TEXT = {
     steps: ["L'alumne", "Sobrenom i nivell", "Permís i dades per entrar"], next: "Següent", back: "Enrere", choose: "Tria…",
     who: "Qui omple aquesta pàgina?", whoP: "La seva mare, el seu pare o el seu tutor legal", whoPs: "El compte és per al meu fill o la meva filla", whoS: "El mateix alumne", whoSs: "El compte és per a mi",
     born: "Quan va néixer l'alumne?", month: "Mes", year: "Any", bornH: "Només el mes i l'any. Els altres alumnes no ho veuen mai.",
-    home: "On viu?", homes: { ES: "Espanya", US: "Estats Units", other: "Un altre país" }, homeH: "Res més exacte. L'edat per donar permís un mateix canvia segons el país.",
+    home: "On viu?", homes: { ES: "Espanya", CA: "Canadà", US: "Estats Units", other: "Un altre país" }, homeH: "Res més exacte. L'edat per donar permís un mateix canvia segons el país.",
     needParent: "👪 A la teva edat, el permís l'ha de donar la teva mare, el teu pare o el teu tutor legal. Demana-li que continuï amb tu i que marqui la primera opció.",
-    usYoung: "👪 Per als nens de 12 anys o menys que viuen als Estats Units, la llei ens demana que comprovem abans que el permís el dona la seva mare, el seu pare o el seu tutor. Escriu a {mail} i la Dra. Sapna crearà el compte amb tu.",
+    usYoung: "👪 Per als nens de 12 anys o menys que viuen als Estats Units hi ha un pas més. La llei ens demana que confirmem el teu permís: la Dra. Sapna t'enviarà un segon correu i obrirà el compte. Tu no has de fer res més.",
     alone: "✅ Tens {age} anys o més, així que el compte el pots crear tu.",
     nick: "Sobrenom", nickH: "És el que veuen els altres alumnes: millor que no sigui el nom real. De 3 a 16 lletres o números.",
     level: "Nivell d'anglès", levels: { A2: ["Elemental", "frases senzilles sobre la família, la casa i les aficions"], B1: ["Intermedi", "explicar una història i entendre les idees principals"], B2: ["Intermedi alt", "donar opinions amb detall i entendre pel·lícules i articles"], C1: ["Avançat", "parlar amb fluïdesa i entendre textos llargs"], C2: ["Domini", "gairebé com una persona nativa amb estudis"] },
@@ -139,16 +141,18 @@ const TEXT = {
     email: "El teu correu electrònic", emailP: "L'alumne entra amb aquest correu i la contrasenya. T'enviem un missatge per confirmar-lo, i res de publicitat.", emailS: "Entraràs amb aquest correu i la contrasenya. T'enviem un missatge per confirmar-lo, i res de publicitat.",
     two: "Més d'un fill? Cadascun necessita el seu compte. A Gmail i Outlook pots afegir una paraula a la teva mateixa adreça, per exemple nom+marta@gmail.com: els missatges arriben a la teva bústia de sempre.",
     pass: "Contrasenya", passH: "Com a mínim 8 caràcters. Apunta-la en un lloc segur.", show: "Mostra", hide: "Amaga",
-    keep: "Quines dades guardem", facts: ["sobrenom, nivell, mes i any de naixement, i si viu a Espanya, als Estats Units o en un altre país", "el correu i la contrasenya (xifrada) per entrar", "punts, segells, vocabulari i redaccions", "el teu nom complet i la data, per demostrar que hi ha permís"],
+    keep: "Quines dades guardem", facts: ["sobrenom, nivell, mes i any de naixement, i si viu a Espanya, al Canadà, als Estats Units o en un altre país", "el correu i la contrasenya (xifrada) per entrar", "punts, segells, vocabulari i redaccions", "el teu nom complet i la data, per demostrar que hi ha permís"],
     keep2: "Els altres alumnes només veuen el sobrenom, un avatar dibuixat i allò que l'alumne decideixi compartir. No hi ha publicitat i no es ven cap dada. Pots demanar en qualsevol moment que t'ensenyem les dades, que les corregim o que les esborrem: escriu a {mail}.",
     notice: "<a href=\"privacy.html?lang=ca\" target=\"_blank\">Tota la informació de privacitat</a>",
     name: "El teu nom i cognoms", rel: "Relació amb l'alumne", rels: ["Mare", "Pare", "Tutor o tutora legal", "Una altra persona amb la pàtria potestat"],
     tickP: ["Soc la seva mare, el seu pare o el seu tutor legal.", "Dono permís per crear aquest compte i guardar aquestes dades. He llegit la informació de privacitat."],
     tickS: ["L'alumne soc jo i tinc {age} anys o més.", "Vull crear aquest compte i accepto que es guardin aquestes dades. He llegit la informació de privacitat."],
-    later: "🔒 Els enregistraments de veu i ensenyar textos a altres persones estan desactivats. Es decideixen més endavant, al formulari de permisos.",
+    later: "🔒 Els enregistraments de veu i Story Wall (la pàgina on altres persones llegeixen textos dels alumnes) estan desactivats. Es decideixen més endavant, al formulari de permisos.",
+    laterUS: "🔒 Els enregistraments de veu i tot el que ensenya textos a altres persones (Story Swap, Story Wall i la llista de jugadors) estan desactivats. Es decideixen més endavant, al formulari de permisos.",
     make: "Crea el compte gratuït", making: "Creant el compte…",
-    sent: "Mira el teu correu 📬", sentP: "Hem enviat un missatge a <b>{email}</b>. Obre'l i fes clic a l'enllaç: el compte quedarà a punt.", spam: "No el trobes? Pot trigar un parell de minuts. Mira també a la carpeta de correu brossa (spam).", again: "Torna'l a enviar", againOk: "Enviat una altra vegada.", other: "Canvia l'adreça",
+    sent: "Mira el teu correu 📬", sentP: "Hem enviat un missatge a <b>{email}</b>. Obre'l i fes clic a l'enllaç: el compte quedarà a punt.", sentUS: "Hem enviat un missatge a <b>{email}</b>. Obre'l i fes clic a l'enllaç. Després, la Dra. Sapna t'enviarà un segon correu i obrirà el compte.", spam: "No el trobes? Pot trigar un parell de minuts. Mira també a la carpeta de correu brossa (spam).", again: "Torna'l a enviar", againOk: "Enviat una altra vegada.", other: "Canvia l'adreça",
     ready: "El compte ja està a punt! 🎉", readyP: "Hola, {nick}! El passaport ja t'espera.", openMap: "Obre el mapa", avatar: "Dissenya l'avatar",
+    waiting: "Gràcies! Ja gairebé està ⏳", waitingP: "El teu correu està confirmat. Ara la Dra. Sapna confirma el teu permís amb un segon correu i obre el compte. Ho fa ella personalment, així que pot trigar uns dies.",
     old: "Aquest enllaç ja no funciona", oldP: "Potser ha caducat o ja l'has fet servir. Si el compte ja funciona, només cal que entris. Si no, escriu aquí el correu i t'enviem un enllaç nou.", login: "Entra", newLink: "Envia un enllaç nou", newLinkOk: "Fet. Si hi ha un compte pendent amb aquest correu, l'enllaç arribarà en un parell de minuts.",
     inside: "Ja hi ha una sessió oberta", insideP: "Has entrat com a <b>{nick}</b>. Per crear un altre compte, primer surt d'aquest.", out: "Surt i crea un altre compte",
     closed: "Els comptes nous s'obriran aviat", closedP: "Mentrestant, tot això és gratuït i no cal cap compte:", closedT: "La Dra. Sapna és la teva professora? Ella et crea el compte: demana-l'hi a classe.",
@@ -161,9 +165,9 @@ const TEXT = {
     steps: ["The student", "Nickname and level", "Permission and login"], next: "Next", back: "Back", choose: "Choose…",
     who: "Who is filling in this page?", whoP: "A parent or legal guardian", whoPs: "The account is for my child", whoS: "The student", whoSs: "The account is for me",
     born: "When was the student born?", month: "Month", year: "Year", bornH: "Only the month and the year. Other students never see it.",
-    home: "Where does the student live?", homes: { ES: "Spain", US: "United States", other: "Another country" }, homeH: "Nothing more exact. The age for giving permission yourself is different in each country.",
+    home: "Where does the student live?", homes: { ES: "Spain", CA: "Canada", US: "United States", other: "Another country" }, homeH: "Nothing more exact. The age for giving permission yourself is different in each country.",
     needParent: "👪 At your age, a parent or legal guardian has to give permission. Ask one of them to carry on with you here, and to choose the first option.",
-    usYoung: "👪 For children aged 12 or younger who live in the United States, the law asks us to check first that a parent or guardian is giving permission. Please write to {mail}, and Dr. Sapna will make the account with you.",
+    usYoung: "👪 For children aged 12 or younger who live in the United States, there's one extra step. The law asks us to confirm your permission: Dr. Sapna will send you a second email and open the account. You don't need to do anything else.",
     alone: "✅ You're {age} or older, so you can create the account yourself.",
     nick: "Nickname", nickH: "This is what other students see, so please don't use the real name. 3 to 16 letters or numbers.",
     level: "English level", levels: { A2: ["Elementary", "simple sentences about family, home and hobbies"], B1: ["Intermediate", "telling a story and understanding the main ideas"], B2: ["Upper intermediate", "giving detailed opinions and understanding films and articles"], C1: ["Advanced", "speaking easily and understanding long texts"], C2: ["Proficient", "almost like an educated native speaker"] },
@@ -171,16 +175,18 @@ const TEXT = {
     email: "Your email address", emailP: "The student logs in with this email and the password. We send you one message to confirm it, and no advertising.", emailS: "You'll log in with this email and the password. We send you one message to confirm it, and no advertising.",
     two: "More than one child? Each one needs an account. With Gmail and Outlook you can add a word to your own address, for example name+marta@gmail.com: the messages still arrive in your usual mailbox.",
     pass: "Password", passH: "At least 8 characters. Write it down somewhere safe.", show: "Show", hide: "Hide",
-    keep: "What we keep", facts: ["nickname, level, month and year of birth, and whether the student lives in Spain, the United States or another country", "the email and the password (encrypted) to log in", "points, stamps, vocabulary and writing", "your full name and the date, to show that there is permission"],
+    keep: "What we keep", facts: ["nickname, level, month and year of birth, and whether the student lives in Spain, Canada, the United States or another country", "the email and the password (encrypted) to log in", "points, stamps, vocabulary and writing", "your full name and the date, to show that there is permission"],
     keep2: "Other students only see the nickname, a drawn avatar and what the student chooses to share. There are no ads, and no data is sold. You can ask us at any time to show you the data, correct it or delete it: write to {mail}.",
     notice: "<a href=\"privacy.html?lang=en\" target=\"_blank\">Read the full privacy notice</a>",
     name: "Your first name and surname", rel: "Relationship to the student", rels: ["Mother", "Father", "Legal guardian", "Another person with parental responsibility"],
     tickP: ["I am the student's parent or legal guardian.", "I give permission to create this account and keep this information. I've read the privacy notice."],
     tickS: ["I am the student, and I'm {age} or older.", "I want to create this account, and I agree that this information is kept. I've read the privacy notice."],
-    later: "🔒 Voice recordings and showing texts to other people are switched off. You can decide about them later, on the permission form.",
+    later: "🔒 Voice recordings and the Story Wall (the page where other people read students' texts) are switched off. You can decide about them later, on the permission form.",
+    laterUS: "🔒 Voice recordings and everything that shows texts to other people (Story Swap, the Story Wall and the list of players) are switched off. You can decide about them later, on the permission form.",
     make: "Create the free account", making: "Creating the account…",
-    sent: "Check your email 📬", sentP: "We've sent a message to <b>{email}</b>. Open it and click the link: then the account is ready.", spam: "Can't find it? It can take a couple of minutes. Please check the spam folder too.", again: "Send it again", againOk: "Sent again.", other: "Change the address",
+    sent: "Check your email 📬", sentP: "We've sent a message to <b>{email}</b>. Open it and click the link: then the account is ready.", sentUS: "We've sent a message to <b>{email}</b>. Open it and click the link. After that, Dr. Sapna will send you a second email and open the account.", spam: "Can't find it? It can take a couple of minutes. Please check the spam folder too.", again: "Send it again", againOk: "Sent again.", other: "Change the address",
     ready: "The account is ready! 🎉", readyP: "Hello, {nick}! Your passport is waiting for you.", openMap: "Open the map", avatar: "Design the avatar",
+    waiting: "Thank you! Almost ready ⏳", waitingP: "Your email address is confirmed. Now Dr. Sapna confirms your permission with a second email and opens the account. She does this herself, so it can take a few days.",
     old: "This link doesn't work any more", oldP: "It may be too old, or you've already used it. If the account already works, just log in. If not, type the email here and we'll send you a new link.", login: "Log in", newLink: "Send a new link", newLinkOk: "Done. If there is an account waiting for this email, the link will arrive in a couple of minutes.",
     inside: "Somebody is already logged in", insideP: "You're logged in as <b>{nick}</b>. To create another account, log out of this one first.", out: "Log out and create another account",
     closed: "New accounts open soon", closedP: "Until then, all of this is free, and you don't need an account:", closedT: "Is Dr. Sapna your teacher? She makes your account for you: just ask her in class.",
@@ -201,7 +207,7 @@ const t = () => TEXT[lang], fill = (s, x) => s.replace(/\{(\w+)\}/g, (_, k) => (
 const person = () => ({ birth_year: Number(S.year) || null, birth_month: Number(S.month) || null, lives_in: S.home || null });
 const known = () => !!(S.month && S.year && S.home), age = () => Cove.Auth.signAge(person());
 const alone = () => known() && Cove.Auth.canSignAlone(person()) === true;
-const usYoung = () => known() && S.home === "US" && Cove.Auth.isAtLeast(person(), 13) === false;
+const usYoung = () => known() && Cove.Auth.usChild(person());   // USA, 12 or younger: Dr. Sapna opens the account after a second email (update 20)
 const testLevel = () => { try { const l = JSON.parse(saved("cove-level-test")).level; return LEVELS.includes(l) ? l : ""; } catch (e) { return ""; } };
 
 // ---------- The screens ----------
@@ -238,15 +244,17 @@ const SCREENS = {
       <div class="field"><label for="name">${T.name}</label><input id="name" data-k="name" maxlength="120" autocomplete="name" value="${esc(S.name)}"></div>
       ${parent ? `<div class="field"><label for="rel">${T.rel}</label><select id="rel" data-k="rel"><option value="">${T.choose}</option>${options(RELS.map((r, i) => [r, T.rels[i]]), S.rel)}</select></div>` : ""}
       <fieldset>${ticks.map((s, i) => `<label class="choice"><input type="checkbox" data-k="t${i}" ${S["t" + i] ? "checked" : ""}><span>${fill(s, { age: age() })}</span></label>`).join("")}</fieldset>
-      <p class="hint">${T.later}</p>
+      <p class="hint">${usYoung() ? T.laterUS : T.later}</p>
       <div class="row"><button class="btn ghost" type="button" data-back>${T.back}</button><button class="btn primary big" type="submit" id="next">${T.make}</button></div>`);
   },
-  sent: () => `<h1 id="head" tabindex="-1">${t().sent}</h1><p>${fill(t().sentP, { email: sentTo })}</p><p>${t().spam}</p><div class="row"><button class="btn primary" type="button" id="again">${t().again}</button><button class="btn ghost" type="button" id="otherMail">${t().other}</button></div><p class="msg" id="msg" role="alert"></p>`,
+  sent: () => `<h1 id="head" tabindex="-1">${t().sent}</h1><p>${fill(usYoung() ? t().sentUS : t().sentP, { email: sentTo })}</p><p>${t().spam}</p><div class="row"><button class="btn primary" type="button" id="again">${t().again}</button><button class="btn ghost" type="button" id="otherMail">${t().other}</button></div><p class="msg" id="msg" role="alert"></p>`,
   ready: () => `<h1 id="head" tabindex="-1">${t().ready}</h1><p>${fill(t().readyP, { nick: nickname() })}</p><div class="row"><a class="btn primary big" href="index.html">${t().openMap}</a><a class="btn ghost" href="profile.html">${t().avatar}</a></div>`,
   old: () => `<h1 id="head" tabindex="-1">${t().old}</h1><p>${t().oldP}</p><form id="oldForm" novalidate><div class="field"><label for="oldMail">${t().email}</label><input id="oldMail" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="120"></div><div class="row"><button class="btn primary" type="submit">${t().newLink}</button><a class="btn ghost" href="index.html?login=1">${t().login}</a></div><p class="msg" id="msg" role="alert"></p></form>`,
   inside: () => `<h1 id="head" tabindex="-1">${t().inside}</h1><p>${fill(t().insideP, { nick: nickname() })}</p><div class="row"><a class="btn primary" href="index.html">${t().openMap}</a><button class="btn ghost" type="button" id="out">${t().out}</button></div>`,
-  closed: () => `<h1 id="head" tabindex="-1">${t().closed}</h1><p>${t().closedP}</p><ul class="free">${FREE.map((h, i) => `<li><a href="${h}">${t().free[i]}</a></li>`).join("")}</ul><p>${t().closedT}</p>`,
+  waiting: () => `<h1 id="head" tabindex="-1">${t().waiting}</h1><p>${t().waitingP}</p><p>${t().closedP}</p>${freeList()}`,
+  closed: () => `<h1 id="head" tabindex="-1">${t().closed}</h1><p>${t().closedP}</p>${freeList()}<p>${t().closedT}</p>`,
 };
+const freeList = () => `<ul class="free">${FREE.map((h, i) => `<li><a href="${h}">${t().free[i]}</a></li>`).join("")}</ul>`;
 const nickname = () => { const A = Cove.Auth.state, p = A.profile || Cove.Auth.cachedProfile() || {}; return p.nickname || S.nick || "★"; };
 
 function which() {
@@ -254,6 +262,7 @@ function which() {
   if (sentTo) return "sent";
   if (!PREVIEW) {
     if (!A.checked) return "loading";
+    if (A.waiting) return "waiting";
     if (A.user) return FROM_EMAIL || made ? "ready" : "inside";
     if (FROM_EMAIL) return "old";
     if (isOpen === null) return "loading";
@@ -273,7 +282,7 @@ function render(focus) {
 // Step 1: may this person carry on?
 function gate() {
   const T = t(), box = $("gate"); if (!box) return;
-  const html = !known() || !S.who ? "" : S.who === "student" && !alone() ? [T.needParent] : usYoung() ? [T.usYoung] : S.who === "student" ? [T.alone, "good"] : "";
+  const html = !known() || !S.who ? "" : S.who === "student" && !alone() ? [T.needParent] : usYoung() ? [T.usYoung, "good"] : S.who === "student" ? [T.alone, "good"] : "";
   box.innerHTML = html ? `<div class="note ${html[1] || ""}">${fill(html[0], { age: age() })}</div>` : "";
   $("next").disabled = !!html && !html[1];
 }
