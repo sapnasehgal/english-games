@@ -9,11 +9,11 @@
   "parts": [
    { "label": "Hello", "text": "Hi Marta! Welcome to Brooklyn. It's a big part of New York City, and I live here with my family.", "note": "Start by saying **hello** and **where** the place is." },
    { "label": "Places", "text": "You can walk across Brooklyn Bridge. The view of Manhattan is amazing! On Saturdays, there is a big market in the park.", "note": "Tell your reader **what to see**. *You can…* is useful for giving ideas." },
-   { "label": "Food", "text": "You can try a slice of pizza. It's cheap and very good. My favourite place is a small café near my school.", "note": "Give a **personal** tip: something only you know!" },
+   { "label": "Food", "text": "You can try a slice of pizza. It's cheap and very good. My favorite place is a small café near my school.", "note": "Give a **personal** tip: something only you know!" },
    { "label": "Getting around", "text": "The subway is fast, but it's very busy in the morning. See you soon!", "note": "Give **practical** information and finish in a friendly way." }
   ]
  },
- "useful": ["You can…", "There is / There are…", "My favourite…", "It's (cheap / beautiful / busy)", "and", "but", "because", "See you soon!"],
+ "useful": ["You can…", "There is / There are…", "My favorite…", "It's (cheap / beautiful / busy)", "and", "but", "because", "See you soon!"],
  "think": [
   "What is the name of your town or city? Is it big or small?",
   "Which two places do you love there? Why?",
@@ -22,7 +22,7 @@
  ],
  "plan": [
   { "label": "Hello", "hint": "Say hello to Ava and say where your town is.", "starters": ["Hi Ava! Welcome to…", "My town is in…", "It's a … town."] },
-  { "label": "Places", "hint": "Two places to visit and why.", "starters": ["You can visit…", "There is a … where…", "My favourite place is…"] },
+  { "label": "Places", "hint": "Two places to visit and why.", "starters": ["You can visit…", "There is a … where…", "My favorite place is…"] },
   { "label": "Food", "hint": "One food to try and where.", "starters": ["You can try…", "It's … and …", "The best place for … is…"] },
   { "label": "Getting around", "hint": "How to travel, and a friendly goodbye.", "starters": ["The best way to travel is…", "You can take…", "See you soon!"] }
  ],

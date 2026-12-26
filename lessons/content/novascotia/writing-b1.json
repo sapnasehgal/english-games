@@ -9,15 +9,15 @@
   "parts": [
    { "label": "Headline", "text": "Two Tonnes of Rubbish Removed from Halifax Harbour", "note": "Headlines often use the passive without **be**: *Rubbish (was) Removed*." },
    { "label": "Lead", "text": "More than two tonnes of rubbish were collected from Halifax Harbour last weekend, when over 300 volunteers took part in the city's biggest ever clean-up.", "note": "The **lead** sentence gives the most important facts. *were collected* = passive." },
-   { "label": "Details", "text": "The event was organised by a group of high school students. Volunteers were given gloves and bags, and the rubbish was sorted on the waterfront. Most of it was plastic, but a bicycle and even a shopping trolley were pulled out of the water.", "note": "The passive focuses on **what happened**, not who did it." },
-   { "label": "Quote", "text": "\"We were amazed by how many people came,\" said organiser Maya Chen, 16. \"Everyone was working together.\"", "note": "A **quote** makes a report feel real." },
+   { "label": "Details", "text": "The event was organized by a group of high school students. Volunteers were given gloves and bags, and the rubbish was sorted on the waterfront. Most of it was plastic, but a bicycle and even a shopping trolley were pulled out of the water.", "note": "The passive focuses on **what happened**, not who did it." },
+   { "label": "Quote", "text": "\"We were amazed by how many people came,\" said organizer Maya Chen, 16. \"Everyone was working together.\"", "note": "A **quote** makes a report feel real." },
    { "label": "What next", "text": "The plastic will be recycled, and another clean-up is planned for the spring.", "note": "End with **what happens next**." }
   ]
  },
- "useful": ["was organised by…", "were collected / given / invited", "is used for…", "took part in…", "\"…,\" said…", "According to…", "will be…", "is planned for…"],
+ "useful": ["was organized by…", "were collected / given / invited", "is used for…", "took part in…", "\"…,\" said…", "According to…", "will be…", "is planned for…"],
  "think": [
   "What good news happened in your town or school? When?",
-  "Who organised it? Who took part?",
+  "Who organized it? Who took part?",
   "What was done? (Think of passive verbs: *was built, were collected, was opened…*)",
   "What did someone say about it? (You can imagine a quote.)",
   "What will happen next?"
@@ -25,14 +25,14 @@
  "plan": [
   { "label": "Headline", "hint": "Short. Use a number or a strong verb.", "starters": ["… Opened in…", "… Collected by…"] },
   { "label": "Lead", "hint": "The most important facts in one or two sentences.", "starters": ["Last…, …", "More than…"] },
-  { "label": "Details", "hint": "How was it done? Use the passive.", "starters": ["The event was organised by…", "… were given…", "Most of the … was…"] },
+  { "label": "Details", "hint": "How was it done? Use the passive.", "starters": ["The event was organized by…", "… were given…", "Most of the … was…"] },
   { "label": "Quote", "hint": "What did someone say?", "starters": ["\"…,\" said…", "According to…,"] },
   { "label": "What next", "hint": "What will happen in the future?", "starters": ["… will be…", "Another … is planned for…"] }
  ],
  "checklist": [
   "My headline is short and clear.",
   "My lead sentence answers what, where, when and who.",
-  "I used the passive at least four times (*was organised, were collected…*).",
+  "I used the passive at least four times (*was organized, were collected…*).",
   "I included a quote with speech marks.",
   "I said what will happen next.",
   "I checked my past participles (*built, given, taken, chosen*)."

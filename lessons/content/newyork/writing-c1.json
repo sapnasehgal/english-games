@@ -1,21 +1,21 @@
 {
  "place": "newyork", "level": "C1",
  "genre": "Expository essay",
- "title": "Why Neighbourhoods Change",
- "task": "Write an expository essay that **explains how and why a neighbourhood or town you know has changed** (or is changing). Analyse at least two causes and their effects on different groups of people. Use your own observations as evidence; you do not need statistics, but your reasoning must be clear and balanced.",
+ "title": "Why Neighborhoods Change",
+ "task": "Write an expository essay that **explains how and why a neighborhood or town you know has changed** (or is changing). Analyze at least two causes and their effects on different groups of people. Use your own observations as evidence; you do not need statistics, but your reasoning must be clear and balanced.",
  "words": [250, 320],
  "model": {
   "title": "The High Line Effect",
   "parts": [
-   { "label": "Introduction & thesis", "text": "When an abandoned elevated railway on Manhattan's West Side reopened as a public park in 2009, it was celebrated as a triumph of urban design. Its story, however, also illustrates a broader pattern: improvements to a neighbourhood rarely benefit everyone equally.", "note": "The **thesis** (last sentence) tells the reader what the essay will argue. It is specific and a little surprising." },
+   { "label": "Introduction & thesis", "text": "When an abandoned elevated railway on Manhattan's West Side reopened as a public park in 2009, it was celebrated as a triumph of urban design. Its story, however, also illustrates a broader pattern: improvements to a neighborhood rarely benefit everyone equally.", "note": "The **thesis** (last sentence) tells the reader what the essay will argue. It is specific and a little surprising." },
    { "label": "Cause 1 & effects", "text": "The first and most visible change was physical. A disused structure became a green walkway, attracting millions of visitors. Shops and cafés followed the crowds, and many residents gained an attractive space on their doorstep.", "note": "One paragraph = one **cause** with its **effects**. A clear topic sentence starts the paragraph." },
-   { "label": "Cause 2 & effects", "text": "This popularity, in turn, drew investment. New luxury buildings appeared along the route, and as the area became more desirable, rents rose. For long-term tenants and small, older businesses, the very success of the park made the neighbourhood harder to afford.", "note": "**Cause and effect chains** (*in turn, as… , the very success…*) show deeper analysis. The writer considers **different groups**." },
+   { "label": "Cause 2 & effects", "text": "This popularity, in turn, drew investment. New luxury buildings appeared along the route, and as the area became more desirable, rents rose. For long-term tenants and small, older businesses, the very success of the park made the neighborhood harder to afford.", "note": "**Cause and effect chains** (*in turn, as… , the very success…*) show deeper analysis. The writer considers **different groups**." },
    { "label": "Conclusion", "text": "The High Line therefore raises a question that applies far beyond New York: when a place is improved, who is it improved for? Some cities now try to answer that question before construction begins, by protecting affordable housing alongside new projects.", "note": "The conclusion **sums up** and **widens** the discussion, without simply repeating the introduction." }
   ]
  },
  "useful": ["This, in turn, led to…", "As a result,", "a knock-on effect", "Whereas some residents…, others…", "It could be argued that…", "This illustrates…", "therefore", "to a certain extent", "the very…"],
  "think": [
-  "Which neighbourhood, town or village will you write about? What has changed (buildings, shops, people, prices, transport, tourism…)?",
+  "Which neighborhood, town or village will you write about? What has changed (buildings, shops, people, prices, transport, tourism…)?",
   "What do you think caused these changes? Try to find at least two causes, and link them if you can.",
   "Who has benefited from the changes, and who has lost something? Think of at least two different groups.",
   "What is your overall view? What question or lesson does your example raise for other places?"

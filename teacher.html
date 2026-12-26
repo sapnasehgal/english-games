@@ -77,6 +77,7 @@
   .gate { text-align: center; padding: 40px 20px; }
   .gate pre { text-align: left; white-space: pre-wrap; background: #f4fbfd; padding: 12px; border-radius: 12px; font-size: 13px; }
   .empty { padding: 26px; text-align: center; color: var(--muted); font-weight: 750; }
+  .more-levels { padding: 16px; margin-top: 12px; border-radius: 16px; background: #EAF7FB; color: #0F4C6B; } .more-levels .chip { margin-left: 8px; }
   .btn.small { padding: 7px 12px; font-size: 14px; }
   .tc-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .tc-wrap label { font-weight: 900; color: var(--deep-sea); display: block; margin-bottom: 6px; }
@@ -112,7 +113,7 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261226c"></script>
+<script src="shared/passport.js?v=20261226d"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
@@ -145,7 +146,14 @@ function bindLevelChips(again) {
     UI.levels = LEVELS.filter((l) => now.has(l));
     again();
   });
+  $("panel").querySelectorAll("[data-showlv]").forEach((b) => b.onclick = () => { UI.levels = LEVELS.filter((l) => showLevel(l) || b.dataset.showlv.split(",").includes(l)); again(); });
 }
+// Work that waits at a level that is switched off: say so (the number on the tab counts every level). levels = the level of each of these pieces
+function hiddenLevelsHTML(levels) {
+  const off = LEVELS.filter((l) => levels.includes(l)), names = off.length > 1 ? off.slice(0, -1).join(", ") + " and " + off[off.length - 1] : off[0];
+  return off.length ? `<div class="empty more-levels">👀 ${levels.length === 1 ? "One more is" : levels.length + " more are"} waiting at ${names}. ${off.length === 1 ? "That level is" : "Those levels are"} switched off above. <button class="chip" data-showlv="${off.join()}" type="button">Show ${names}</button></div>` : "";
+}
+const NOTHING = "Nothing is waiting at the levels that are switched on.";
 let started = false;
 
 /* ---------- Who is this? ---------- */
@@ -473,6 +481,7 @@ function renderWork(kind) {
   const fKey = isW ? "wFilter" : "sFilter";
   const all = D[kind];
   const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || (!(r.feedback || "").trim() && fbOn(r.user_id))) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
+  const hid = all.filter((r) => !showLevel(r.level) && !(r.feedback || "").trim() && fbOn(r.user_id) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place)).map((r) => r.level);
   const ids = [...new Set(all.map((r) => r.user_id))];
   const placesUsed = [...new Set(all.map((r) => r.place_id))];
   $("panel").innerHTML = `<h2>${isW ? "📝 Writing" : "🎤 Talks"}</h2>
@@ -483,7 +492,7 @@ function renderWork(kind) {
       ${levelChipsHTML()}
       <select id="fPlace" aria-label="Place"><option value="">All places</option>${placesUsed.map((id) => `<option value="${id}"${UI.place === id ? " selected" : ""}>${esc(placeName(id))}</option>`).join("")}</select>
     </div>
-    <div id="cards">${list.length ? list.map((r) => cardHTML(kind, r)).join("") : `<div class="empty">${UI[fKey] === "todo" ? "🎉 Nothing waiting: everything has feedback." : "Nothing here yet."}</div>`}</div>`;
+    <div id="cards">${list.length ? list.map((r) => cardHTML(kind, r)).join("") : `<div class="empty">${UI[fKey] !== "todo" ? "Nothing here yet." : hid.length ? NOTHING : "🎉 Nothing waiting: everything has feedback."}</div>`}</div>${hiddenLevelsHTML(hid)}`;
   $("panel").querySelectorAll("[data-f]").forEach((b) => b.onclick = () => { UI[fKey] = b.dataset.f; renderWork(kind); });
   $("fStudent").onchange = (e) => { UI.student = e.target.value; renderWork(kind); };
   $("fPlace").onchange = (e) => { UI.place = e.target.value; renderWork(kind); };
@@ -572,11 +581,12 @@ const DRAFT_TAG = {
 const draftName = (r) => statusOf(r) === "final" ? "Final copy" : "Draft " + (r.draft || 1);
 function renderWriting() {
   const all = pieces().filter((t) => showLevel(last(t).level));
+  const hid = pieces().filter((t) => !showLevel(last(t).level) && waits(t) && (!UI.student || last(t).user_id === UI.student) && (!UI.place || last(t).place_id === UI.place)).map((t) => last(t).level);
   const list = all.filter((t) => (UI.wFilter === "all" || waits(t)) && (!UI.student || last(t).user_id === UI.student) && (!UI.place || last(t).place_id === UI.place));
   const ids = [...new Set(D.writing.map((r) => r.user_id))];
   const placesUsed = [...new Set(D.writing.map((r) => r.place_id))];
   $("panel").innerHTML = `<h2>📝 Writing</h2>
-    <p class="muted" style="margin-top:-4px">Correct the text straight in the box: the student sees your changes as tracked changes. Add tips, then send it back for another draft, or mark it as the final draft.</p>
+    <p class="muted" style="margin:-4px 0 14px">Correct the text straight in the box: the student sees your changes as tracked changes. Add tips, then send it back for another draft, or mark it as the final draft.</p>
     <div class="bar">
       <button class="chip ${UI.wFilter === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter(waits).length})</button>
       <button class="chip ${UI.wFilter === "all" ? "on" : ""}" data-f="all" type="button">All (${all.length})</button>
@@ -584,7 +594,7 @@ function renderWriting() {
       ${levelChipsHTML()}
       <select id="fPlace" aria-label="Place"><option value="">All places</option>${placesUsed.map((id) => `<option value="${id}"${UI.place === id ? " selected" : ""}>${esc(placeName(id))}</option>`).join("")}</select>
     </div>
-    <div id="cards">${list.length ? list.map(pieceHTML).join("") : `<div class="empty">${UI.wFilter === "todo" ? "🎉 Nothing waiting: every draft has feedback." : "Nothing here yet."}</div>`}</div>`;
+    <div id="cards">${list.length ? list.map(pieceHTML).join("") : `<div class="empty">${UI.wFilter !== "todo" ? "Nothing here yet." : hid.length ? NOTHING : "🎉 Nothing waiting: every draft has feedback."}</div>`}</div>${hiddenLevelsHTML(hid)}`;
   $("panel").querySelectorAll("[data-f]").forEach((b) => b.onclick = () => { UI.wFilter = b.dataset.f; renderWriting(); });
   $("fStudent").onchange = (e) => { UI.student = e.target.value; renderWriting(); };
   $("fPlace").onchange = (e) => { UI.place = e.target.value; renderWriting(); };

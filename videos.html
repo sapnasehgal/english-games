@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#075384">
 <!-- Public but quiet (Dec 25, 2026, Dr. Sapna): no login, not on the map or in the menus, one small link at the bottom of cinema.html and stage.html.
      YouTube's rules: nobody may have to pay or finish something to watch a video, and nobody may get anything for watching one.
-     So this page has every trailer of the cinema and every talk of the stage, with no ticket, no pass, no quiz and no points.
+     So this page has every trailer of the cinema and every talk of the stage, with no ticket, no quiz and no points.
      The four film clips in members' lessons are here, too. videos.html?show=talks opens the talks. -->
 <meta name="robots" content="noindex">
 <title>Videos · The Teaching Cove</title>
@@ -75,7 +75,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove · <a href="privacy.html">Privacy</a></footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261226c"></script>
+<script src="shared/passport.js?v=20261226d"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -97,7 +97,7 @@ const SHELVES = {
   },
   talks: {
     title: 'Short talks', small: 'talks',
-    lead: (n) => `All ${n} talks from The Cove Stage: funny, brave and surprising. Free to watch: no login, no stage pass.`,
+    lead: (n) => `All ${n} talks from The Cove Stage: funny, brave and surprising. Free to watch: no login, no ticket.`,
     note: `The talks come from the official YouTube channels of the speakers, events, broadcasters and film-makers. ${PRIVATE}`,
     groups: {
       all: { title: 'For everybody', small: 'short talks from around the world', has: (t) => !t.age },

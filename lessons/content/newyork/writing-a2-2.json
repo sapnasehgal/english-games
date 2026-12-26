@@ -2,7 +2,7 @@
  "place": "newyork", "level": "A2", "lesson": 2,
  "genre": "Email",
  "title": "Hello, New E-pal!",
- "task": "You have a new **e-pal** in New York. Write your **first email** to them. Say **who you are**, **what you usually do** after school or at the weekend, and **your favorite place to relax**. Use at least **three adverbs of frequency** (*always, usually, often, sometimes, never*), and ask your e-pal **one question** at the end.",
+ "task": "You have a new **e-pal** in New York. Write your **first email** to them. Say **who you are**, **what you usually do** after school or on the weekend, and **your favorite place to relax**. Use at least **three adverbs of frequency** (*always, usually, often, sometimes, never*), and ask your e-pal **one question** at the end.",
  "words": [60, 90],
  "model": {
   "title": "Hi Jayden!",
@@ -15,7 +15,7 @@
  "useful": ["Hi …!", "My name is…", "I live in…", "I usually…", "After school, I often…", "I sometimes…", "I never…", "My favorite place to relax is…", "What do you usually…?", "Do you ever…?", "Write soon!"],
  "think": [
   "What do you want your e-pal to know about you?",
-  "What do you usually do after school? And at the weekend?",
+  "What do you usually do after school? And on the weekend?",
   "What do you never do? (Something funny is OK!)",
   "Where do you relax? What question can you ask your e-pal?"
  ],

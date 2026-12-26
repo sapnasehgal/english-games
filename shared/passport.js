@@ -15,6 +15,7 @@
  *   Cove.passport.count()             -> total stamps
  *   Cove.stampSVG(place, level, date) -> level stamp (round ink stamp with the flag)
  *   Cove.flagStampSVG(place, date, {locked, levels}) -> country stamp (postal stamp with a landmark)
+ *   Cove.stageTicketSVG({ id, place, level, title, by, mic, stamp }) -> theatre ticket for The Cove Stage
  *   Cove.flagSVG(placeId, x, y, w, h) -> drawn flag (no emoji)
  *
  * Stamps are kept in this browser (localStorage) until student login (Supabase) is added.
@@ -49,7 +50,8 @@
   ];
   /* THE COVE STAGE (Dec 25, 2026, Dr. Sapna): short talks, funny or uplifting, for level B1 and up (the shows: shared/stage-talks.json).
      The same YouTube rules as for the cinema: every talk is open to everybody on videos.html, and nobody gets anything for watching one.
-     A STAGE PASS = a finished Speaking activity (any lesson) at that place and level; "cove" = the opening shows, open to everybody from that level on (B1, B2, C1).
+     A THEATRE TICKET = a finished Speaking activity (any lesson) at that place and level; "cove" = the opening shows, open to everybody from that level on.
+     (Until Dec 26 it was a "stage pass", and the code still says pass. Dr. Sapna: "Shouldn't it be a ticket?" Yes: the audience has tickets, a pass is for people who work behind the stage.)
      The prize for the student's avatar comes with their OWN one-minute talk on the stage: the first one at each level.
      An own talk is saved like a stamp (place "stage:london", level "B1"), so it syncs through passport_stamps, like the country stamps. */
   Cove.STAGE_SHOWS = { cove: ["B1", "B2", "C1", "C2"], london: ["B1", "B2", "C1", "C2"], newyork: ["B1", "B2", "C1", "C2"], novascotia: ["B1"], seoul: ["B1", "B2"], singapore: ["B1", "B2"], malta: ["B1"], gibraltar: ["B2", "C1"], jamaica: ["B1", "C1"] };
@@ -113,7 +115,8 @@
   };
   Cove.lessonSuffix = (n) => (n > 1 ? "-" + n : "");
   Cove.lessonQuery = (n) => (n > 1 ? "&lesson=" + n : "");
-  // The Cove Stage comes after Speaking (Dec 26, Dr. Sapna: "when are students going to use it?"): 🎫 = the pass is ready, ✓ = own talk given.
+  Cove.theatre = (id) => (id === "newyork" ? "theater" : "theatre");   // American spelling in New York
+  // The Cove Stage comes after Speaking (Dec 26, Dr. Sapna: "when are students going to use it?"): 🎫 = the ticket is ready, ✓ = own talk given.
   // Only where this city has a show at this level. The stage needs a login, so visitors see a 🔒.
   Cove.stageMark = (id, level) => {
     const s = Cove.stage, a = Cove.Auth, inside = !!(a && (a.state.user || a.cachedProfile()));
@@ -121,7 +124,7 @@
     if (teacherHere() || (a && a.state.isTeacher)) return { state: "teacher", mark: "", note: "Teachers can open every show" };
     if (!inside) return { state: "login", mark: " 🔒", note: "The Cove Stage is for students with a login" };
     return s.talk(id, level) ? { state: "done", mark: " ✓", note: "You have given your talk here" }
-      : s.pass(id, level) ? { state: "pass", mark: " 🎫", note: "Your stage pass is ready!" } : { state: "no", mark: "", note: "Finish Speaking, and you get your stage pass" };
+      : s.pass(id, level) ? { state: "pass", mark: " 🎫", note: `Your ${Cove.theatre(id)} ticket is ready!` } : { state: "no", mark: "", note: `Finish Speaking, and you get your ${Cove.theatre(id)} ticket` };
   };
   // One line for a city card on the map: the show at the student's level, or the nearest one below (visitors and teachers always see a show)
   Cove.stageRowHTML = (id, level) => {
@@ -129,8 +132,8 @@
     if (!s || (!upTo && s.state !== "login" && s.state !== "teacher")) return "";
     const show = `stage.html?place=${id}&level=${lv}`, link = (href, text) => `<a href="${href}" title="${s.note}">${text}</a>`;
     return `<div class="acts lesson-n stage-line"><span class="ln">🎭 The Cove Stage${s.mark === " 🔒" ? s.mark : ""}</span>${
-      s.state === "done" ? link(show, `Your ${lv} talk <b class="tick">✓</b>`) : s.state === "pass" ? link(show, `🎫 Your ${lv} stage pass is ready!`)
-      : s.state === "no" ? link(`lessons/speaking.html?place=${id}&level=${lv}`, `Finish 🎤 Speaking ${lv} to get the pass`) : link(show, `The ${lv} show`)}</div>`;
+      s.state === "done" ? link(show, `Your ${lv} talk <b class="tick">✓</b>`) : s.state === "pass" ? link(show, `🎫 Your ${lv} ${Cove.theatre(id)} ticket is ready!`)
+      : s.state === "no" ? link(`lessons/speaking.html?place=${id}&level=${lv}`, `Finish 🎤 Speaking ${lv} to get the ticket`) : link(show, `The ${lv} show`)}</div>`;
   };
   // Activity links for the top of a lesson page (relative to lessons/). Speaking only where it exists.
   // With more than one lesson at this place: Lesson 1 / Lesson 2 tabs first.
@@ -301,7 +304,8 @@
   /* What to show after an activity: the new stamp, or which activities are still needed.
      Links are relative to the lessons/ folder. */
   Cove.stampStatusHTML = (place, level, result, targetLevel) => statusHTML(place, level, result, targetLevel) +
-    (result.stagePass && Cove.Auth && Cove.Auth.state.user ? `<div class="stamp-status stage-pass"><p>🎭 Your talk also won you a <b>stage pass</b>: the ${place.name} ${level} show is open for you on The Cove Stage! Play the quiz, then step into the spotlight yourself. Your minute on stage is worth <b>50 points</b>, and your first time at each level wins you a prize for your avatar.</p><p><a class="btn ghost" href="../stage.html?place=${place.id}&level=${level}">Go to the show</a></p></div>` : "");
+    (result.stagePass && Cove.Auth && Cove.Auth.state.user ? `<div class="stamp-status stage-pass"><div style="max-width:344px;margin:4px auto 14px;filter:drop-shadow(0 7px 10px rgba(3,34,56,.2))">${Cove.stageTicketSVG({ id: `${place.id}-${level}`, place: place.id, level, title: "Tonight in " + place.name, by: "a guest star, and then you!" })}</div>
+      <p>🎭 Your talk also won you a <b>${Cove.theatre(place.id)} ticket</b>: the ${place.name} ${level} show is open for you on The Cove Stage! Play the quiz, then step into the spotlight yourself. Your minute on stage is worth <b>50 points</b>, and your first time at each level wins you a prize for your avatar.</p><p><a class="btn ghost" href="../stage.html?place=${place.id}&level=${level}">Go to the show</a></p></div>` : "");
   const statusHTML = function (place, level, result, targetLevel) {
     if (result.lesson) {
       if (!result.passed) return "";
@@ -702,4 +706,51 @@
       ${when ? `<text x="60" y="77" text-anchor="middle" font-family="inherit" font-size="6.5" font-weight="800" fill="${c}">${when}</text>` : ""}
     </svg>`;
   };
+
+  /* THEATRE TICKETS for The Cove Stage (Dec 26, 2026, Dr. Sapna: "Can you make the graphic more realistic? Shouldn't it be a ticket instead of a stage pass?").
+     Yes: the audience has tickets, and a backstage pass is for people who may go behind the stage. In the code, a ticket is still called "pass" (Cove.stage.pass).
+     Cove.stageTicketSVG({ id, place, level, title, by, mic, stamp: ["YOU SPOKE HERE", "DEC 20, 2026"] }): place "cove" = an opening show, mic = the student's own poem (open mic).
+     Row, seat, barcode and number come from the id, so a ticket always looks the same. The foil strip has the colours of the level, like the country stamps. */
+  {
+    const BODY = "Nunito Variable, Nunito, sans-serif", SHOW = "Fredoka Variable, Fredoka, sans-serif", TYPE = "ui-monospace, Menlo, Consolas, 'Courier New', monospace";
+    const esc = (t) => String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    // About how wide a text is, in em (up to 5% less than in the real fonts): good enough to choose size and line breaks, also before the fonts are there
+    const wide = (t) => [...String(t)].reduce((n, c) => n + (/[iljI.,'’!|:;]/.test(c) ? .28 : /[ftr ()]/.test(c) ? .36 : c === "W" ? 1.1 : /[mwM]/.test(c) ? .84 : /[A-Z]/.test(c) ? .66 : .56), 0);
+    // The best way to break a text into n lines: lines of about the same length, and no "a" or "the" alone at the end of a line
+    const split = (words, n) => n === 1 ? [[words.join(" ")]] : words.slice(0, words.length - n + 1).flatMap((_, i) => split(words.slice(i + 1), n - 1).map((rest) => [words.slice(0, i + 1).join(" "), ...rest]));
+    const cost = (l) => Math.max(...l.map(wide)) + l.slice(0, -1).reduce((n, x) => n + (/(^| )(a|an|the|to|of|in|for|my)$/i.test(x) ? 1.5 : /,$/.test(x) ? -.8 : 0), 0);
+    const fit = (text, width, sizes) => {
+      const words = String(text).split(" "); let last = null;
+      for (const [size, n] of sizes) { if (n > words.length) continue; const l = split(words, n).sort((a, b) => cost(a) - cost(b))[0]; last = { size, l }; if (l.every((x) => wide(x) * size <= width)) return last; }
+      return { l: last.l, size: +(width / Math.max(...last.l.map(wide))).toFixed(1) };   // a very long name: smaller letters
+    };
+    const hash = (t) => [...String(t)].reduce((n, c) => (Math.imul(n, 31) + c.charCodeAt(0)) >>> 0, 7);
+    const H = 156, HOLES = Array.from({ length: 19 }, (_, k) => 6 + k * 8);   // the holes where the stub tears off
+    const MAIN = "M7 0H270" + HOLES.map((y) => `V${y - 1.9}a1.9 1.9 0 0 0 0 3.8`).join("") + `V${H}H7A7 7 0 0 0 0 ${H - 7}V7A7 7 0 0 0 7 0z`;
+    const STUB = `M270 0H337A7 7 0 0 0 344 7V${H - 7}A7 7 0 0 0 337 ${H}H270` + HOLES.slice().reverse().map((y) => `V${y + 1.9}a1.9 1.9 0 0 0 0-3.8`).join("") + "V0z";
+    const WAVES = Array.from({ length: 11 }, (_, k) => { let d = ""; for (let x = 84; x <= 346; x += 5) d += (d ? "L" : "M") + x + " " + (92 + Math.sin(x / 23 + k * .31) * (31 - k * 2.3) + (k - 5) * 5).toFixed(1); return d; }).join("");   // fine lines, as on real tickets
+    const CURTAIN = '<path d="M0 0H27C27 46 20 79 8 101C14 116 18 135 19 156H0z" fill="#1F4E79"/><path d="M4 0C5 42 5 75 3 100C5 118 6 137 6 156H0V0z" fill="#143656"/><path d="M12 0C13 42 10 77 5 100L8 101C17 79 19 42 19 0z" fill="#2F659A"/><path d="M22 0C22 42 16 79 7.500 100.500L8 101C20 79 27 46 27 0z" fill="#17406A"/><path d="M9 104C12 121 13 137 13 156H10C10 137 8 118 6 104z" fill="#2F659A"/><path d="M0 97C4 95 8 96 11 99.500C8 104 4 106 0 105z" fill="#A9C8E4"/><path d="M0 101H10" stroke="#5F87AE" stroke-width=".8"/>';
+    const PLANKS = '<path d="M0 118H78V156H0z" fill="#C49A73"/><path d="M31 118L6 156M36 118L25 156M42 118L53 156M47 118L72 156M24 118L-14 156M54 118L92 156" stroke="#9A724F" stroke-width=".9"/><path d="M0 118H78" stroke="#8A6545" stroke-width="1.200"/><ellipse cx="39" cy="134" rx="27" ry="8" fill="#fff" opacity=".42"/>';
+    const MIC = '<ellipse cx="39" cy="135.500" rx="12" ry="3.400" fill="#22303A"/><ellipse cx="39" cy="134.300" rx="10.500" ry="2.600" fill="#5B6B76"/><path d="M39 134V83" stroke="#5B6B76" stroke-width="2.800"/><path d="M38.300 133V84" stroke="#E9F0F3" stroke-width=".9"/><path d="M34 84.500H44L42 90H36z" fill="#3C4A54"/><rect x="28.500" y="52" width="21" height="33" rx="9.500" fill="url(#IDm)" stroke="#3C4A54"/><path d="M32.500 58V70M35.700 55.500V70M42.300 55.500V70M45.500 58V70M32.500 75V79.500M35.700 75V81.500M42.300 75V81.500M45.500 75V79.500" stroke="#2B3841" stroke-width="1.500" stroke-linecap="round"/><rect x="37.400" y="52.500" width="3.200" height="32" fill="#F6FAFB" opacity=".9"/><path d="M28.700 72.500H49.300" stroke="#3C4A54" stroke-width="2.200"/><path d="M29 72.100H49" stroke="#E3EBEF" stroke-width=".7"/><path d="M31 60C31 56 33.500 54 36 53.600" stroke="#fff" stroke-width="1.200" fill="none" stroke-linecap="round"/>';
+    const VALANCE = '<path d="M0 0H78V16C74 24 65 24 58.500 16.500C52 24 45 24 39 16.500C33 24 26 24 19.500 16.500C13 24 4 24 0 16z" fill="#285B8C"/><path d="M0 16C4 24 13 24 19.500 16.500C26 24 33 24 39 16.500C45 24 52 24 58.500 16.500C65 24 74 24 78 16" fill="none" stroke="#A9C8E4" stroke-width="1.600"/><path d="M19.500 0V16M39 0V16M58.500 0V16" stroke="#17406A" stroke-width="1.200"/>';
+    Cove.stageTicketSVG = function (o) {
+      const u = "tk" + Math.random().toString(36).slice(2, 8), foil = Cove.FOILS[o.level] || Cove.FOILS.B1, h = hash(o.id || o.title), W = 171, X = 95, cove = o.place === "cove", place = Cove.PLACES.find((p) => p.id === o.place);
+      const by = fit(o.by, 162, [[13, 1], [12, 1], [11.5, 2], [10.5, 2]]), t = fit(o.title, W, by.l.length > 1 ? [[17, 1], [16, 2], [15, 2], [13, 3]] : [[19, 1], [18, 2], [17, 2], [16, 2], [15, 2], [15, 3], [14, 3], [13, 3]]);
+      const lh = t.size * 1.09, gap = 2.5 + by.size, high = t.size * .72 + (t.l.length - 1) * lh + gap + (by.l.length - 1) * 12.5, top = 46 + (112 - 46 - high) / 2 + t.size * .72, end = top + (t.l.length - 1) * lh;   // in the middle, between the city and the boxes
+      const text = (l, y0, step) => l.map((x, i) => `<text x="${X}" y="${(y0 + i * step).toFixed(1)}">${esc(x)}</text>`).join("");
+      const cells = o.mic ? [["ENTRANCE", "STAGE DOOR", 0], ["LEVEL", o.level, 119]] : [["ROW", "ABCDEFGHJKLM"[h % 12], 0], ["SEAT", 1 + (h >>> 5) % 28, 50], ["LEVEL", o.level, 112]];
+      const boxes = `<rect width="${W}" height="31" rx="2.500" fill="#fff" fill-opacity=".72" stroke="#1F4E79" stroke-opacity=".5" stroke-width=".9"/>` + cells.map(([k, v, x]) => (x ? `<path d="M${x} 0V31" stroke="#1F4E79" stroke-opacity=".38" stroke-width=".9"/>` : "") + `<text x="${x + 7}" y="10.700" font-family="${BODY}" font-weight="800" font-size="7.500" letter-spacing=".8" fill="#476471">${k}</text><text x="${x + 6.5}" y="26" font-family="${TYPE}" font-weight="700" font-size="15" fill="#16262F">${v}</text>`).join("");
+      const ink = o.stamp && `<g transform="translate(${W / 2} 14.500) rotate(-4)" stroke="#1F7A60"><rect x="-83" y="-17.500" width="166" height="35" rx="5" fill="#F4FBF8" fill-opacity=".9" stroke-width="2.200"/><rect x="-79.500" y="-14" width="159" height="28" rx="3" fill="none" stroke-width=".8"/><g stroke="none" fill="#1F7A60" text-anchor="middle" font-family="${BODY}" font-weight="900"><text y="-1.500" font-size="12.500" letter-spacing=".7">✓ ${esc(o.stamp[0])}</text><text y="10.500" font-size="10.500" letter-spacing=".6">${esc(o.stamp[1])}</text></g></g>`;
+      let bars = "", b = 34, r = h; while (b < H - 13) { r = Math.imul(r ^ (r >>> 13), 0x5bd1e995) >>> 0; const w = 1 + r % 3 * .9; bars += `<rect x="305" y="${b.toFixed(1)}" width="21" height="${Math.min(w, H - 12 - b).toFixed(1)}"/>`; b += w + 1.1 + (r >>> 7) % 3 * .8; }
+      const paper = (d, inside) => `<path d="${d}" fill="url(#${u}p)"/><g clip-path="url(#${u}${d === MAIN ? "c" : "d"})"><path d="${WAVES}" fill="none" stroke="#6FBFE0" stroke-opacity=".32" stroke-width=".6"/>${inside}<path d="${d}" fill="url(#${u}g)"/></g><path d="${d}" fill="none" stroke="#0D2740" stroke-opacity=".24" stroke-width=".7"/>`;
+      const grad = (id, stops, more = 'x2="1" y2="1"') => `<linearGradient id="${u}${id}" ${more}>${stops.map(([at, c, a]) => `<stop offset="${at}" stop-color="${c}"${a == null ? "" : ` stop-opacity="${a}"`}/>`).join("")}</linearGradient>`;
+      return `<svg viewBox="0 0 344 158" class="tk" aria-hidden="true" focusable="false"><defs>${grad("p", [[0, "#FFFEFB"], [.6, "#FDFBF5"], [1, "#F7F3E9"]])}${grad("g", [[0, "#fff", .2], [.3, "#fff", 0], [.62, "#fff", .08], [1, "#032238", .06]])}${grad("f", [[0, foil[0]], [.2, foil[1]], [.38, foil[2]], [.55, foil[3]], [.7, foil[1]], [.86, foil[2]], [1, foil[0]]], 'x2=".6" y2="1"')}${grad("m", [[0, "#7E8E99"], [.25, "#F3F7F9"], [.55, "#A9B7C0"], [.8, "#DDE6EB"], [1, "#5F6F7A"]], 'x2="1"')}${grad("l", [[0, "#fff", .95], [1, "#fff", .18]], 'x2="0" y2="1"')}
+        <radialGradient id="${u}w" gradientUnits="userSpaceOnUse" cx="39" cy="82" r="80"><stop offset="0" stop-color="#fff"/><stop offset=".34" stop-color="#D9EFF9"/><stop offset="1" stop-color="#5FA9CC"/></radialGradient><clipPath id="${u}c"><path d="${MAIN}"/></clipPath><clipPath id="${u}d"><path d="${STUB}"/></clipPath></defs>
+        <g class="tk-main"><rect x="7" y="${H - .4}" width="263" height="1.700" fill="#AFC1CB"/>${paper(MAIN, `<svg width="78" height="${H}" overflow="hidden"><rect width="78" height="${H}" fill="url(#${u}w)"/><path d="M34-4H44L68 130H10z" fill="url(#${u}l)"/>${PLANKS}${MIC.replace("IDm", u + "m")}${CURTAIN}<g transform="matrix(-1 0 0 1 78 0)">${CURTAIN}</g>${VALANCE}</svg>
+          <rect x="78" width="7" height="${H}" fill="url(#${u}f)"/><path d="${Array.from({ length: 28 }, (_, k) => `M78 ${k * 6 + 4}l7-6`).join("")}" stroke="#fff" stroke-opacity=".5" stroke-width=".7"/><rect x="85" width="186" height="24" fill="#1F4E79"/><text x="${X}" y="16.300" font-family="${SHOW}" font-weight="600" font-size="13" letter-spacing="1.900" fill="#fff">${o.mic ? "OPEN MIC NIGHT" : "THE COVE STAGE"}</text>
+          ${cove ? "" : Cove.flagSVG(o.place, X, 32, 16.5, 11)}<text x="${X + (cove ? 0 : 22)}" y="41.300" font-family="${BODY}" font-weight="900" font-size="11" letter-spacing=".9" fill="#476471">${cove ? "OPENING SHOW" : esc(place.name.toUpperCase())}</text>
+          <g font-family="${SHOW}" font-weight="600" font-size="${t.size}" fill="#103646">${text(t.l, top, lh)}</g><g font-family="${BODY}" font-weight="800" font-size="${by.size}" fill="#3A5764">${text(by.l, end + gap, 12.5)}</g><g transform="translate(${X} 116)">${ink || boxes}</g>`)}</g>
+        <g class="tk-stub"><rect x="270" y="${H - .4}" width="67" height="1.700" fill="#AFC1CB"/>${paper(STUB, `<rect x="269" width="76" height="24" fill="#1F4E79"/><text x="308" y="17" text-anchor="middle" font-family="${SHOW}" font-weight="600" font-size="14.500" letter-spacing=".5" fill="#fff">${o.level}</text><text transform="translate(294 ${H / 2 + 12}) rotate(-90)" text-anchor="middle" font-family="${SHOW}" font-weight="600" font-size="${o.mic ? 14.5 : 16}" letter-spacing="1.500" fill="#103646">${o.mic ? "PERFORMER" : "ADMIT ONE"}</text><g fill="#223039">${bars}</g><text transform="translate(336 ${H / 2 + 11}) rotate(-90)" text-anchor="middle" font-family="${TYPE}" font-weight="600" font-size="7.500" letter-spacing="1.200" fill="#3A5764">No. ${100000 + h % 899999}</text>`)}</g></svg>`;
+    };
+  }
 })(typeof window !== "undefined" ? window : globalThis);

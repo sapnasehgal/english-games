@@ -5,13 +5,13 @@
  "explain": [
   "Storytellers often switch to the **historic present** to make a past story feel immediate and dramatic, especially in jokes and anecdotes: *So last night I **walk** into the store, and there's this cat sitting on the bread…* Use it consistently: don't jump back and forth without a reason.",
   "**Headlines** use the present simple for recent past events (*Mayor **Rejects** Cat Ban*), and **live commentary** uses it for quick actions happening now (*She **passes**, he **shoots**, he **scores**!*). Summaries of plots and books also use the present: *Soapy **tries** to get arrested but **fails**.*",
-  "**State verbs** (be, have, think, see, taste…) are usually not continuous, but many can be, with a **change of meaning**: *She **is** rude* (her character) vs *She**'s being** rude* (her behaviour right now). *I **think** so* (opinion) vs *I**'m thinking** about it* (a process). *We **have** a cat* (possession) vs *We**'re having** a party* (an activity). *I **see** what you mean* vs *I**'m seeing** a friend tonight* (meeting).",
+  "**State verbs** (be, have, think, see, taste…) are usually not continuous, but many can be, with a **change of meaning**: *She **is** rude* (her character) vs *She**'s being** rude* (her behavior right now). *I **think** so* (opinion) vs *I**'m thinking** about it* (a process). *We **have** a cat* (possession) vs *We**'re having** a party* (an activity). *I **see** what you mean* vs *I**'m seeing** a friend tonight* (meeting).",
   "In informal English, the continuous with *love* or *like* adds enthusiasm about something temporary: *I**'m loving** this weather.* Avoid it in formal writing."
  ],
  "examples": [
   { "en": "So then the policeman **turns** round and **says**, \"What are you doing here?\"", "note": "historic present: an anecdote told dramatically" },
   { "en": "Bodega Owners **Win** Fight Over Shop Cats", "note": "headline: present simple for a recent past event" },
-  { "en": "You**'re being** very mysterious today.", "note": "be + -ing = temporary behaviour, not character" },
+  { "en": "You**'re being** very mysterious today.", "note": "be + -ing = temporary behavior, not character" },
   { "en": "This soup **tastes** of ginger. / The chef**'s tasting** the soup.", "note": "state (it has this flavor) vs action (testing it)" },
   { "en": "In the final scene, Soapy **hears** the organ and **decides** to change his life.", "note": "present simple for summarizing a plot" }
  ],

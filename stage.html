@@ -14,7 +14,7 @@
     --velvet: #1F4E79; --velvet-light: #2F659A; --velvet-dark: #163A5C; --valance: #285B8C; --seam: #0D2740; --ribbon: #A9C8E4;
     --house1: #E1F2FA; --house2: #BEE3F4; --house3: #8ECFEB; --poster1: #0F86A8; --poster2: #085A74; --pit: #0C222C;
     --pale: #BFDCE8; --paler: #EBF5FA; --ring: #C1DBE7; --light1: #FFFDF8; --light2: #D0E7F0; --light3: #5B95AE; --live2: #AFD1DF; --live3: #255C74;
-    --line: #ABCBD9; --line2: #CEE1E9; --box: #F7FBFC; --chip: #E3EEF2; --pass-line: #D1E3EA; --slot: #B5CBD4; --band-ink: #0B232D;
+    --line: #ABCBD9; --line2: #CEE1E9; --box: #F7FBFC; --chip: #E3EEF2;
     --crowd1: #5FA9C4; --crowd2: #74B8D0; --dim: rgba(8, 18, 22, .86); --shade: 17, 54, 69;
     --on: #073450; --on-soft: #1E445C; --on-caps: #2A526C; --glass: 9, 73, 113; }   /* words and buttons directly on the theatre */
   .wrap { position: relative; z-index: 1; max-width: 1020px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -168,21 +168,16 @@
   .opts button.wrong { border-color: #F2A65A; background: #FFF4EA; }
   .fb { min-height: 22px; margin: 8px 0 0; font-weight: 700; color: #3d6a86; }
 
-  /* ---------- Stage passes: badges on a ribbon ---------- */
+  /* ---------- Theatre tickets (drawn in shared/passport.js: Cove.stageTicketSVG) ---------- */
   .passes-card > p, .prizes-card > p { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
   .passes-card > .worth { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--ink2); font-size: 14.5px; } .worth[hidden] { display: none; }
   .bubble a { color: var(--deep-sea); }
-  .passes { display: grid; grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); gap: 30px 16px; padding-top: 20px; }
-  .pass { --band: #8AD6EC; --band2: #E8F8FC; position: relative; display: grid; grid-template-rows: auto auto 1fr auto; justify-items: center; gap: 5px; min-height: 196px; padding: 20px 12px 12px; border: 2px solid var(--pass-line); border-radius: 18px; background: #FFFDF8; font: inherit; color: var(--text); text-align: center; cursor: pointer; box-shadow: 0 6px 16px rgba(var(--shade),.16); transition: transform .15s; }
-  .pass::before { content: ""; position: absolute; left: 50%; top: -20px; width: 34px; height: 26px; transform: translateX(-50%); background: linear-gradient(90deg, var(--velvet), var(--ribbon), var(--velvet)); clip-path: polygon(0 0, 100% 0, 66% 100%, 34% 100%); }
-  .pass::after { content: ""; position: absolute; left: 50%; top: 6px; width: 30px; height: 8px; transform: translateX(-50%); border-radius: 8px; background: var(--slot); box-shadow: inset 0 1px 2px rgba(var(--shade),.4); }
-  .pass:hover, .pass:focus-visible { transform: translateY(-3px); outline: none; }
+  .passes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 18px 14px; }
+  .pass { display: block; width: 100%; max-width: 440px; margin: 0; padding: 0; border: 0; border-radius: 9px; background: none; font: inherit; cursor: pointer; transition: transform .15s; }
+  .pass:hover, .pass:focus-visible { transform: translateY(-3px) rotate(-.6deg); outline: none; }
   .pass:focus-visible { box-shadow: 0 0 0 3px var(--cove-blue); }
-  .pass .band { display: flex; align-items: center; justify-content: center; gap: 8px; width: calc(100% + 24px); padding: 5px 8px; background: linear-gradient(90deg, var(--band2), var(--band), var(--band2)); font-size: 12px; font-weight: 900; letter-spacing: .12em; color: var(--band-ink); }
-  .pass .where { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 900; color: var(--ink2); } .pass .where svg { width: 21px; height: 14px; border-radius: 2px; } .pass .where img { width: 18px; height: 18px; }
-  .pass .title { align-self: center; font-family: var(--font-display, inherit); font-weight: 600; font-size: 17.5px; line-height: 1.18; color: var(--ink); }
-  .pass .by { font-size: 13px; font-weight: 800; color: var(--ink2); line-height: 1.25; }
-  .pass .here { display: block; margin-top: 3px; color: #1f7a60; font-weight: 900; font-size: 12.5px; }
+  .pass .tk { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 1px 1px rgba(var(--shade),.22)) drop-shadow(0 7px 10px rgba(var(--shade),.18)); }
+  .pass .tk-stub { transform-box: fill-box; transform-origin: 0 50%; transition: transform .55s, opacity .55s; } .pass.torn .tk-stub { transform: translate(26px, 60px) rotate(26deg); opacity: 0; }
   .toearn h3 { margin: 24px 0 8px; color: var(--deep-sea); font-size: 19px; }
   .toearn ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; }
   .toearn li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; padding: 11px 14px; border-radius: 16px; background: var(--box); border: 2px dashed var(--line2); }
@@ -206,13 +201,12 @@
   @media (max-width: 620px) {
     .turn.live .cue:has(input:not(:placeholder-shown)) span, .turn.live .useful { display: none; }   /* on a phone, their own key words are enough */
     .cues { grid-template-columns: minmax(0, 1fr); } .cue { grid-template-columns: minmax(0, 1fr); }
-    .passes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 12px; } .pass .title { font-size: 16px; }
     .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .bubble { left: 58%; max-width: 40%; padding: 7px 9px; } .who { height: 62%; } .scene.host .who, .scene.host .cone, .scene.host .floor::after { left: 30%; }
     .acts button { font-size: 13.5px; } .acts button small { font-size: 10px; }
     .crowd { height: 40px; }
   }
-  @media (prefers-reduced-motion: reduce) { .drape, .dim, .cone { transition: none !important; } .who.bow svg, .crowd.clap g, .bouquet, .rec::before { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .drape, .dim, .cone { transition: none !important; } .who.bow svg, .crowd.clap g, .bouquet, .rec::before { animation: none; } .pass, .pass .tk-stub { transition: none; } }
 </style>
 </head>
 <body>
@@ -220,7 +214,7 @@
   <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
     <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
     <span class="divider"></span>
-    <span class="game-name">The Cove Stage<small>Use your stage passes</small></span>
+    <span class="game-name">The Cove Stage<small>Use your tickets</small></span>
   </a>
   <div class="cove-actions">
     <button class="btn ghost icon-btn" id="sound" type="button"></button>
@@ -255,12 +249,12 @@
 
   <section class="card challenge" id="challenge" hidden>
     <h2>🎭 Stage challenge</h2>
-    <p style="margin:0;color:var(--muted);font-weight:700">Every stage pass comes with a quick quiz: 1 question about the programme (the answer is in the text under the stage) and 2 about stage English. Points for every right answer!</p>
+    <p style="margin:0;color:var(--muted);font-weight:700">Every ticket comes with a quick quiz: 1 question about the programme (the answer is in the text under the stage) and 2 about stage English. Points for every right answer!</p>
     <div id="chBody"></div>
   </section>
 
   <section class="card passes-card" id="passesCard">
-    <h2>🎫 My stage passes</h2>
+    <h2>🎫 My theatre tickets</h2>
     <p id="passesIntro"></p>
     <p class="worth" id="worth"><span>🎭 <b>Stage challenge:</b> up to 95 points</span><span>🎤 <b>Your turn in the spotlight:</b> 50 points</span><span>🎁 <b>Your first time at each level:</b> a prize for your avatar</span></p>
     <div class="empty-note" id="emptyNote" hidden></div>
@@ -280,13 +274,13 @@
     <p style="margin:10px 0 0;color:var(--muted);font-size:13px">Both are correct! British and American English just use different words, or spell them in a different way.</p>
   </section>
 
-  <p class="small-print">The talks come from the official YouTube channels of the speakers, events, broadcasters and film-makers. Nothing loads from YouTube until you press play.<br>Just want to watch? <a href="videos.html?show=talks">Every talk is free on the video page</a>, with or without a stage pass.</p>
+  <p class="small-print">The talks come from the official YouTube channels of the speakers, events, broadcasters and film-makers. Nothing loads from YouTube until you press play.<br>Just want to watch? <a href="videos.html?show=talks">Every talk is free on the video page</a>, with or without a ticket.</p>
 </main>
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261226c"></script>
+<script src="shared/passport.js?v=20261226d"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
@@ -294,9 +288,9 @@
 <script src="shared/cove-auth.js?v=20261226c"></script>
 <script>
 /* THE COVE STAGE (Dec 25, 2026, Dr. Sapna's idea): the same setup as The Cove Cinema, for short talks that are funny or uplifting (B1 and up).
-   Stage pass = a finished Speaking activity at that place and level (Cove.stage in shared/passport.js); the opening shows are open to everybody from their level on.
+   Theatre ticket ("pass" in the code) = a finished Speaking activity at that place and level (Cove.stage in shared/passport.js); the opening shows are open to everybody from their level on.
    Act 1 the talk · Act 2 a quiz (programme + stage English) · Act 3 the student's own one-minute talk on the same stage.
-   YouTube's rules: nobody has to watch anything to go on, and nobody gets anything for watching. The quiz starts with the pass, and the
+   YouTube's rules: nobody has to watch anything to go on, and nobody gets anything for watching. The quiz starts with the ticket, and the
    prize for the avatar comes with the student's OWN talk. All talks are free on videos.html.
    When? After Speaking in a city: the result box there, the lesson tabs and the city cards on the map lead to the show (stage.html?place=…&level=…).
    Points: Stage challenge like every quiz (3 questions, up to 95), own talk or poem 50, both through Cove.Score.
@@ -343,22 +337,21 @@ const scene = (who, extra = '', cls = '') => `<div class="scene ${cls}"><div cla
 const host = (text) => scene(Cove.chars.stella(), `<div class="bubble">${text}</div>`, 'host');
 function hello(text) {
   const low = LV.indexOf(targetLevel()) < 1 && !teacher();
-  return host(text || (low ? '<b>Hi, I\'m Stella!</b> The stage opens at B1. Keep giving talks in your Speaking lessons: I\'m saving a place for you!' : '<b>Hi, I\'m Stella!</b> Choose a stage pass, and the show starts.'));
+  return host(text || (low ? '<b>Hi, I\'m Stella!</b> The stage opens at B1. Keep giving talks in your Speaking lessons: I\'m saving a place for you!' : '<b>Hi, I\'m Stella!</b> Choose a ticket, and the show starts.'));
 }
 
-/* ---------- Passes ---------- */
-const open = (s) => teacher() || (s.place === 'cove' ? LV.indexOf(targetLevel()) >= LV.indexOf(s.level) : Cove.stage.pass(s.place, s.level));   // the opening shows need no pass, only the level
+/* ---------- Tickets ---------- */
+const open = (s) => teacher() || (s.place === 'cove' ? LV.indexOf(targetLevel()) >= LV.indexOf(s.level) : Cove.stage.pass(s.place, s.level));   // the opening shows are for everybody at that level
 const day = (d) => new Date(d + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 function render() {
   if (!data) return;
   const T = teacher(), target = targetLevel(), mine = data.shows.filter(open);
   $('passes').innerHTML = mine.concat(LV.indexOf(target) >= 1 || T ? poems : []).map((s) => {
-    const foil = (Cove.FOILS && Cove.FOILS[s.level]) || ['#8AD6EC', '#E8F8FC'], own = !T && Cove.stage.talk(s.place, s.level);
-    return `<button type="button" class="pass" data-id="${s.id}" style="--band:${foil[0]};--band2:${foil[1]}" aria-label="${s.text ? 'Open mic' : 'Use your stage pass'}: ${esc(s.title)}, ${esc(s.speaker)}">
-      <span class="band">${s.text ? 'OPEN MIC' : 'STAGE PASS'}<span>${s.level}</span></span><span class="where">${flag(s.place)}${esc(place(s.place).name)}</span>
-      <span class="title">${esc(s.title)}</span><span class="by">${KIND[s.kind] || '🎤'} ${esc(s.speaker)}${own ? `<span class="here">✓ You ${s.text ? 'performed it' : 'spoke here'}<br>${day(own.date)}</span>` : ''}</span></button>`;
+    const own = !T && Cove.stage.talk(s.place, s.level), at = Cove.poemPlace(s.place) || s.place, by = s.text ? 'by ' + (((Cove.Auth.state.profile || Cove.Auth.cachedProfile() || {}).nickname) || 'you') : 'with ' + s.speaker;
+    return `<button type="button" class="pass" data-id="${s.id}" aria-label="${s.text ? 'Open mic, your own poem' : 'Use your ticket'}: ${esc(s.title)}, ${esc(by)}. ${esc(place(at).name)}, ${s.level}.${own ? ` You ${s.text ? 'performed it' : 'spoke here'} on ${day(own.date)}.` : ''}">${
+      Cove.stageTicketSVG({ id: s.id, place: at, level: s.level, title: s.title, by, mic: !!s.text, stamp: own && [s.text ? 'YOU PERFORMED IT' : 'YOU SPOKE HERE', day(own.date).toUpperCase()] })}</button>`;
   }).join('');
-  document.querySelectorAll('.pass').forEach((b) => b.addEventListener('click', () => usePass(b.dataset.id)));
+  document.querySelectorAll('.pass').forEach((b) => b.addEventListener('click', () => tear(b)));
   // Still to earn: one row per city, with a chip for every show
   let more = '';
   if (LV.indexOf(target) >= 1 || T) Cove.PLACES.filter((p) => (Cove.STAGE_SHOWS[p.id] || []).length).forEach((p) => {
@@ -366,10 +359,10 @@ function render() {
     if (list.every(open)) return;
     const next = list.find((s) => !open(s) && LV.indexOf(s.level) <= LV.indexOf(target)), later = list.find((s) => !open(s));
     more += `<li><span class="place">${flag(p.id)}${esc(p.name)}</span><span class="lvls">${list.map((s) => (open(s) ? `<i class="got">${s.level} ✓</i>` : `<i>${s.level}</i>`)).join('')}</span>
-      <span class="how">${next ? `🔒 Finish <a href="lessons/speaking.html?place=${p.id}&amp;level=${next.level}">🎤 Speaking ${next.level} in ${esc(p.name)}</a> to get this pass.` : `When you move up to ${later.level}, you can earn this pass.`}</span></li>`;
+      <span class="how">${next ? `🔒 Finish <a href="lessons/speaking.html?place=${p.id}&amp;level=${next.level}">🎤 Speaking ${next.level} in ${esc(p.name)}</a> to get this ticket.` : `When you move up to ${later.level}, you can earn this ticket.`}</span></li>`;
   });
   $('toEarn').hidden = !more;
-  $('toEarn').innerHTML = more ? `<h3>Passes to earn</h3><ul>${more}</ul>` : '';
+  $('toEarn').innerHTML = more ? `<h3>Tickets to earn</h3><ul>${more}</ul>` : '';
   const low = LV.indexOf(target) < 1 && !T;
   $('emptyNote').hidden = !low; $('worth').hidden = low;
   $('emptyNote').innerHTML = `The shows start at level B1. You're at A2 now, so keep giving your talks in the 🎤 Speaking lessons: soon you'll be ready for this stage! <a href="index.html#exploreTitle">Find a lesson →</a>`;
@@ -386,6 +379,11 @@ function renderPrizes(T) {
 }
 
 /* ---------- The show ---------- */
+function tear(b) {   // the stub comes off, then the show starts
+  document.querySelectorAll('.pass.torn').forEach((x) => x.classList.remove('torn'));
+  b.classList.add('torn'); Cove.sound.play('flip');
+  setTimeout(() => usePass(b.dataset.id), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 420);
+}
 function usePass(id) {
   show = data.shows.concat(poems).find((s) => s.id === id);
   if (!show) return;
@@ -422,7 +420,7 @@ function leave() {   // lights up: the show is over
   stopEverything(); lights(false);
   document.querySelectorAll('#acts button').forEach((b) => b.removeAttribute('aria-current'));
   $('house').classList.remove('mine', 'tall'); $('acts').hidden = true; $('under').innerHTML = ''; act = '';
-  change(hello('<b>Thanks for coming!</b> Choose another stage pass, or try the Stage challenge below.'));
+  change(hello('<b>Thanks for coming!</b> Choose another ticket, or try the Stage challenge below.'));
   render();
 }
 const poster = (again) => `<button type="button" class="play-big" id="playBig" aria-label="${again ? 'Watch again' : 'Play'}: ${esc(show.title)}, ${esc(show.speaker)}"><span class="disc"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" style="fill:var(--ink)"/></svg></span><b>${esc(show.title)}</b><small>${again ? '↻ Watch again' : `${KIND[show.kind] || '🎤'} ${esc(show.speaker)} · ${mmss(show.seconds)} minutes`}</small></button>`;
@@ -689,7 +687,7 @@ function bravo(seconds) {
   $('after').innerHTML = `<div class="bravo"><h3>Bravo! 👏</h3><p>${show.text ? 'Your poem took' : 'You talked for'} <b>${mmss(seconds)}</b>, and the audience loved it.${takes.length ? ' Listen back: what went well?' : ''}</p>
     ${T ? '<p class="note">Teacher view: nothing is saved. A student wins a prize for the avatar with the first talk at each level.</p>' : won.map((p) => `<div class="prize">${Cove.AvatarMaker.souvenir(p.id)}<span>You won <b>${esc(p.some)}</b> for your avatar!</span></div>`).join('') + (won.length ? '<p><a href="profile.html#prizes">Put it on your avatar →</a></p>'.replace('it on', won.length > 1 ? 'them on' : 'it on') : '')}
     <div id="takesBox">${takesHTML()}</div><div class="send" id="sendBox" hidden></div>${Cove.breakdownHTML(score)}
-    <div class="controls"><button class="btn ghost" type="button" id="onceMore">🎤 Try again</button><button class="btn primary" type="button" id="moreShows">🎫 Choose another stage pass</button></div></div>`;
+    <div class="controls"><button class="btn ghost" type="button" id="onceMore">🎤 Try again</button><button class="btn primary" type="button" id="moreShows">🎫 Choose another ticket</button></div></div>`;
   $('onceMore').addEventListener('click', () => {   // their key words stay on the cards, and the earlier recordings come back after the next talk
     $('content').querySelectorAll('.bouquet').forEach((x) => x.remove()); $('timer').textContent = '0:00'; $('timer').className = 'timer';
     $('after').innerHTML = ''; $('say').textContent = show.text ? 'Slower? Louder? Softer? Then press Start.' : 'Change your key words if you like. Then press Start.'; moment('');
@@ -726,7 +724,7 @@ function start() {
 }
 let asked = new URLSearchParams(location.search);
 const askedShow = () => (asked && asked.get('place') && !asked.get('poem') ? data.shows.find((s) => s.place === asked.get('place') && s.level === asked.get('level')) : null);
-function notYet() {   // no pass for this show yet: Stella says how to get it
+function notYet() {   // no ticket for this show yet: Stella says how to get it
   const s = askedShow();
   return s && !open(s) && s.place !== 'cove' && LV.indexOf(s.level) <= LV.indexOf(targetLevel()) ? `<b>Not yet!</b> First give your talk in <a href="lessons/speaking.html?place=${s.place}&amp;level=${s.level}">🎤 Speaking ${s.level}, ${esc(place(s.place).name)}</a>. Then this show is yours!` : '';
 }
