@@ -50,7 +50,7 @@
 <script src="shared/cove-kit.js?v=20261226e"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="shared/nickname-filter.js?v=20261216c"></script>
-<script src="shared/passport.js?v=20261226d"></script>
+<script src="shared/passport.js?v=20261226e"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/cove-auth.js?v=20261226c"></script>
 <script>
@@ -96,7 +96,7 @@ fillDirectory({});$('inDirectory').addEventListener('change',dirState);$('blurb'
 const dirFields=()=>[...document.querySelectorAll('#dirFields input:checked')].filter(x=>x.closest('label').offsetParent!==null).map(x=>x.value);
 /* Birthday (update 14): month + year, required for students */
 $('birthMonth').innerHTML+=['January','February','March','April','May','June','July','August','September','October','November','December'].map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
-{const y=new Date().getFullYear();let o='';for(let k=y-3;k>=1930;k--)o+=`<option>${k}</option>`;$('birthYear').innerHTML+=o}
+{const y=new Date().getFullYear();let o='';for(let k=y-3;k>=1920;k--)o+=`<option>${k}</option>`;$('birthYear').innerHTML+=o}
 /* Where they live (update 18): the age for giving permission is different in each country. The rule itself is in cove-auth.js (signAge). */
 const asksCountry=()=>!Cove.Auth.state.profile||'lives_in' in Cove.Auth.state.profile;   // before update 18 the column doesn't exist
 const ageNow=()=>({birth_year:Number($('birthYear').value)||null,birth_month:Number($('birthMonth').value)||null,...(asksCountry()?{lives_in:$('livesIn').value||null}:{})});

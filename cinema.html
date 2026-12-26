@@ -60,27 +60,12 @@
   /* ---------- Tickets ---------- */
   .tickets-card h2 { margin: 0 0 4px; color: var(--deep-sea); }
   .tickets-card > p { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
-  .tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
-  .ticket { --band: #A8E3F2; --band2: #E8F8FC; position: relative; display: grid; grid-template-columns: 1fr 64px; min-height: 118px; text-align: left;
-    border: 0; padding: 0; border-radius: 14px; background: none; font: inherit; color: var(--deep-sea); cursor: pointer;
-    filter: drop-shadow(0 4px 10px rgba(7,83,132,.18)); transition: transform .15s; }
+  .tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 18px 14px; }
+  .ticket { display: block; width: 100%; max-width: 440px; margin: 0; padding: 0; border: 0; border-radius: 6px; background: none; font: inherit; cursor: pointer; transition: transform .15s; }   /* drawn in shared/passport.js: Cove.cinemaTicketSVG */
   .ticket:hover, .ticket:focus-visible { transform: translateY(-3px) rotate(-.6deg); outline: none; }
-  .ticket:focus-visible .main { box-shadow: 0 0 0 3px var(--cove-blue) inset; }
-  .ticket .main, .ticket .stub { background: #FFFDF8; }
-  .ticket .main { border-radius: 14px 0 0 14px; padding: 12px 12px 10px 14px; position: relative; overflow: hidden;
-    -webkit-mask: radial-gradient(circle 9px at 100% 50%, transparent 98%, #000); mask: radial-gradient(circle 9px at 100% 50%, transparent 98%, #000); }
-  .ticket .main::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 7px; background: linear-gradient(180deg, var(--band), var(--band2), var(--band)); }
-  .ticket .stub { border-radius: 0 14px 14px 0; border-left: 2px dashed #CFE3EC; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
-    -webkit-mask: radial-gradient(circle 9px at 0 50%, transparent 98%, #000); mask: radial-gradient(circle 9px at 0 50%, transparent 98%, #000);
-    transition: transform .7s cubic-bezier(.3,.7,.4,1), opacity .7s; transform-origin: 0 100%; }
-  .ticket .stub b { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 11px; letter-spacing: .14em; font-weight: 900; color: #5b7c91; }
-  .ticket .stub .lv { font-size: 12px; font-weight: 900; padding: 2px 6px; border-radius: 8px; background: var(--band2); color: var(--deep-sea); }
-  .ticket.torn .stub { transform: translate(26px, 60px) rotate(28deg); opacity: 0; }
-  .ticket .where { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #5b7c91; }
-  .ticket .where svg { width: 21px; height: 14px; border-radius: 2px; flex: none; }
-  .ticket .title { display: block; margin: 5px 0 3px; font-family: var(--font-display, inherit); font-weight: 700; font-size: 19px; line-height: 1.15; }
-  .ticket .meta { font-size: 12.5px; font-weight: 800; color: #5b7c91; }
-  .ticket .watched { position: absolute; right: 10px; bottom: 8px; font-size: 12px; font-weight: 900; color: #2c8c74; }
+  .ticket:focus-visible { box-shadow: 0 0 0 3px var(--cove-blue); }
+  .ticket .tk { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 1px 1px rgba(3,34,56,.22)) drop-shadow(0 7px 10px rgba(3,34,56,.18)); }
+  .ticket .tk-stub { transform-box: fill-box; transform-origin: 0 50%; transition: transform .55s, opacity .55s; } .ticket.torn .tk-stub { transform: translate(26px, 60px) rotate(26deg); opacity: 0; }
   /* Tickets still to earn: one row per city */
   .toearn h3 { margin: 22px 0 8px; color: var(--deep-sea); font-size: 19px; }
   .toearn ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 10px; }
@@ -189,7 +174,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261226d"></script>
+<script src="shared/passport.js?v=20261226e"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
@@ -250,12 +235,9 @@ function render() {
     const films = (byPlace[p.id] || []).sort((a, b) => LV.indexOf(a.level) - LV.indexOf(b.level));
     const top = tops[p.id], isOpen = (f) => top && LV.indexOf(f.level) <= LV.indexOf(top);
     films.filter(isOpen).forEach((f) => {
-      const foil = (Cove.FOILS && Cove.FOILS[f.level]) || ['#A8E3F2', '#E8F8FC'];
       earned++;
-      html += `<button type="button" class="ticket" data-id="${f.id}" style="--band:${foil[0]};--band2:${foil[1]}" aria-label="Use your ticket: ${esc(f.title)}">
-        <span class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">${esc(f.title)}</span>
-        <span class="meta">${esc(f.year)} · ${esc(rated(f))}</span>${seen[f.id] ? '<span class="watched">✓ Used</span>' : ''}</span>
-        <span class="stub"><b>ADMIT ONE</b><span class="lv">${f.level}</span></span></button>`;
+      html += `<button type="button" class="ticket" data-id="${f.id}" aria-label="Use your ticket: ${esc(f.title)}. ${esc(p.name)}, ${f.level}. ${esc([f.year, rated(f)].filter(Boolean).join(' · '))}.${seen[f.id] ? ' Used.' : ''}">${
+        Cove.cinemaTicketSVG({ id: f.id, place: p.id, level: f.level, title: f.title, year: f.year, rating: f.rating || String(f.note || '').split(' ')[0], tv: f.tv, used: seen[f.id] })}</button>`;
     });
     // Still to earn: one row per city, with a chip for every level
     const next = films.find((f) => !isOpen(f));

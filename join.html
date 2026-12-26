@@ -77,7 +77,7 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script>const LINK_ERROR = /error/.test(location.hash + location.search);   // an old link from the email (read before the login code cleans the address)</script>
 <script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261226d"></script>
+<script src="shared/passport.js?v=20261226e"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="shared/nickname-filter.js?v=20261216b"></script>
 <script src="shared/privacy-contact.js?v=20261225a"></script>
@@ -95,7 +95,7 @@ const TEXT = {
     title: "Crea una cuenta gratis", lead: "Son tres pasos cortos, unos dos minutos.", map: "Mapa",
     get: "Con la cuenta gratis: las lecciones 1 y 2 de Londres y Nueva York, dos juegos, un pasaporte con sellos, puntos y un cuaderno de vocabulario. Sin anuncios y sin datos de pago.",
     steps: ["El alumno", "Apodo y nivel", "Permiso y datos para entrar"], next: "Siguiente", back: "Atrás", choose: "Elige…",
-    who: "¿Quién rellena esta página?", whoP: "Su madre, su padre o su tutor legal", whoPs: "La cuenta es para mi hijo o mi hija", whoS: "El propio alumno", whoSs: "La cuenta es para mí",
+    who: "¿Quién rellena esta página?", whoP: "Su madre, su padre o su tutor legal", whoPs: "La cuenta es para mi hijo o mi hija", whoS: "El propio alumno", whoSs: "La cuenta es para mí (¡los adultos también son bienvenidos!)",
     born: "¿Cuándo nació el alumno?", month: "Mes", year: "Año", bornH: "Solo el mes y el año. Los demás alumnos no lo ven nunca.",
     home: "¿Dónde vive?", homes: { ES: "España", CA: "Canadá", US: "Estados Unidos", other: "Otro país" }, homeH: "Nada más exacto. La edad para dar permiso uno mismo cambia según el país.",
     needParent: "👪 A tu edad, el permiso lo tiene que dar tu madre, tu padre o tu tutor legal. Pídele que siga contigo y que marque la primera opción.",
@@ -129,7 +129,7 @@ const TEXT = {
     title: "Crea un compte gratuït", lead: "Són tres passos curts, uns dos minuts.", map: "Mapa",
     get: "Amb el compte gratuït: les lliçons 1 i 2 de Londres i Nova York, dos jocs, un passaport amb segells, punts i una llibreta de vocabulari. Sense anuncis i sense dades de pagament.",
     steps: ["L'alumne", "Sobrenom i nivell", "Permís i dades per entrar"], next: "Següent", back: "Enrere", choose: "Tria…",
-    who: "Qui omple aquesta pàgina?", whoP: "La seva mare, el seu pare o el seu tutor legal", whoPs: "El compte és per al meu fill o la meva filla", whoS: "El mateix alumne", whoSs: "El compte és per a mi",
+    who: "Qui omple aquesta pàgina?", whoP: "La seva mare, el seu pare o el seu tutor legal", whoPs: "El compte és per al meu fill o la meva filla", whoS: "El mateix alumne", whoSs: "El compte és per a mi (els adults també són benvinguts!)",
     born: "Quan va néixer l'alumne?", month: "Mes", year: "Any", bornH: "Només el mes i l'any. Els altres alumnes no ho veuen mai.",
     home: "On viu?", homes: { ES: "Espanya", CA: "Canadà", US: "Estats Units", other: "Un altre país" }, homeH: "Res més exacte. L'edat per donar permís un mateix canvia segons el país.",
     needParent: "👪 A la teva edat, el permís l'ha de donar la teva mare, el teu pare o el teu tutor legal. Demana-li que continuï amb tu i que marqui la primera opció.",
@@ -163,7 +163,7 @@ const TEXT = {
     title: "Create a free account", lead: "Three short steps, about two minutes.", map: "Map",
     get: "With a free account: Lessons 1 and 2 in London and New York, two games, a passport with stamps, points and a vocabulary notebook. No ads and no payment details.",
     steps: ["The student", "Nickname and level", "Permission and login"], next: "Next", back: "Back", choose: "Choose…",
-    who: "Who is filling in this page?", whoP: "A parent or legal guardian", whoPs: "The account is for my child", whoS: "The student", whoSs: "The account is for me",
+    who: "Who is filling in this page?", whoP: "A parent or legal guardian", whoPs: "The account is for my child", whoS: "The student", whoSs: "The account is for me (adults are welcome, too!)",
     born: "When was the student born?", month: "Month", year: "Year", bornH: "Only the month and the year. Other students never see it.",
     home: "Where does the student live?", homes: { ES: "Spain", CA: "Canada", US: "United States", other: "Another country" }, homeH: "Nothing more exact. The age for giving permission yourself is different in each country.",
     needParent: "👪 At your age, a parent or legal guardian has to give permission. Ask one of them to carry on with you here, and to choose the first option.",
@@ -222,7 +222,7 @@ const SCREENS = {
   loading: () => `<p>${t().loading}</p>`,
   step1() {
     const T = t(), y = new Date().getFullYear();
-    const months = Array.from({ length: 12 }, (_, i) => [i + 1, new Date(2001, i, 15).toLocaleDateString(lang, { month: "long" })]), years = Array.from({ length: y - 3 - 1930 + 1 }, (_, i) => [y - 3 - i, y - 3 - i]);
+    const months = Array.from({ length: 12 }, (_, i) => [i + 1, new Date(2001, i, 15).toLocaleDateString(lang, { month: "long" })]), years = Array.from({ length: y - 3 - 1920 + 1 }, (_, i) => [y - 3 - i, y - 3 - i]);
     return frame(`<fieldset><legend>${T.who}</legend>${radio("who", "parent", T.whoP, T.whoPs)}${radio("who", "student", T.whoS, T.whoSs)}</fieldset>
       <fieldset><legend>${T.born}</legend><div class="two"><select data-k="month" id="month" aria-label="${T.month}"><option value="">${T.month}</option>${options(months, S.month)}</select><select data-k="year" id="year" aria-label="${T.year}"><option value="">${T.year}</option>${options(years, S.year)}</select></div><small class="hint">${T.bornH}</small></fieldset>
       <div class="field"><label for="home">${T.home}</label><select data-k="home" id="home"><option value="">${T.choose}</option>${options(Object.entries(T.homes), S.home)}</select><small class="hint">${T.homeH}</small></div>
