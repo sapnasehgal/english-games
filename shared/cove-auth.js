@@ -33,7 +33,7 @@
   const CACHE_KEY = "cove-profile-cache";
   function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
   function writeCache(profile) {
-    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, teacher: !!state.isTeacher, access: state.access }));
+    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, last_place: profile.last_place || null, teacher: !!state.isTeacher, access: state.access }));
     else localStorage.removeItem(CACHE_KEY);
   }
   // Teachers (update 6): every level everywhere, no passport, not on the leaderboards
@@ -130,9 +130,25 @@
     try { await loadActivities(); } catch (error) { /* activity ticks stay as they were on this device */ }
     announce();
     if (state.profile) {
-      supabase.from("profiles").update({ last_active_at: new Date().toISOString() }).eq("id", user.id).then(() => {}, () => {});
+      const now = { last_active_at: new Date().toISOString() }, city = cityHere(), save = (row) => supabase.from("profiles").update(row).eq("id", user.id);
+      save(city ? { ...now, last_place: city } : now).then((r) => {
+        if (!city) return;
+        if (r && r.error) save(now).then(() => {}, () => {});   // before update 22 there is no last_place: save only the time, as before
+        else if (state.profile) { state.profile.last_place = city; writeCache(state.profile); }
+      }, () => {});
     }
     return state;
+  }
+
+  // The map shows players in the city where they last played (update 22): the city of this lesson, or the home of the game's Cove friend.
+  // It's a city in the game, never where somebody really is. null = this page has no city (profile, passport, map…).
+  const GAME_CITY = { "tide-pools": "jamaica", "sandcastle-rescue": "cove", "lighthouse-mystery": "novascotia", "sound-stage": "seoul", "splash-dash": "singapore", "deli-dash": "newyork", "colour-change": "malta" };
+  function cityHere() {
+    const path = global.location.pathname, game = (path.match(/\/games\/([\w-]+)\//) || [])[1], d = new Date();
+    if (game === "city-race") return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 86400000) % 2 ? "newyork" : "london";   // where Sadie is today, as on the map
+    if (game) return GAME_CITY[game] || null;
+    const id = /\/(lessons\/|stage(\.html)?$)/.test(path) ? new URLSearchParams(global.location.search).get("place") : null;
+    return id && /^[a-z]{2,20}$/.test(id) ? id : null;
   }
 
   async function signIn(email, password, remember = true) {
@@ -753,7 +769,7 @@
   // To change what is free (e.g. for a paywall later), edit FREE here.
   const FREE = { places: ["london", "newyork"], lessons: 2, games: ["city-race", "deli-dash"] };
   Cove.FREE = FREE;
-  const freeLesson = (n) => (parseInt(n, 10) || 1) <= FREE.lessons;   // the poem in New York is lesson 9 (Cove.POEM in passport.js), so it's for members
+  const freeLesson = (n) => (parseInt(n, 10) || 1) <= FREE.lessons;   // the poems (New York, London) are lesson 9 (Cove.POEM in passport.js), so they're for members
   // Is this page free? Takes a full URL or a path relative to the site root
   // (e.g. "lessons/index.html?place=london").
   Cove.isFreePage = function (link) {

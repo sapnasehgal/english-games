@@ -1,0 +1,278 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "A Story in Limericks",
+ "poet": {
+  "title": "Meet a poet: Edward Lear",
+  "text": [
+   "Edward Lear was born in Holloway, today a part of London, in 1812. At eighteen, he asked London Zoo if he could draw its parrots, and his pictures became his first book. Later, he even gave a few drawing lessons to Queen Victoria.",
+   "But it was pure nonsense that made him famous. In 1846, he published a book of short, silly poems with a strong beat. Today we call them **limericks**. Here's one of them:",
+   "> There was an Old Man with a beard,\nWho said, “It is just as I feared!\nTwo Owls and a Hen,\nFour Larks and a Wren,\nHave all built their nests in my beard!”",
+   "He loved inventing words, too. In one of his poems, an owl and a cat eat with a *runcible* spoon. What does it look like? That's up to you."
+  ]
+ },
+ "task": "Tell a **mini-story in three limericks** about an invented character: an animal, a robot, a very unusual grandmother… A limerick has **five lines**. Lines 1, 2 and 5 are longer and rhyme with each other; lines 3 and 4 are shorter and share another rhyme (**AABBA**). Give your character **a problem**, and save **the best for the last line**. Good nonsense is kind, so please don't laugh at real people.",
+ "words": [
+  80,
+  130
+ ],
+ "model": {
+  "title": "The Pigeon and the Clock",
+  "parts": [
+   {
+    "label": "Who and where",
+    "text": "A pigeon who slept by Big Ben\ngot woken again and again.\nIt went BONG! With a cry,\nshe shot into the sky\nand forgot how to count up to ten.",
+    "note": "Line 1 introduces the **character and the place**. The rhymes go **AABBA**: *Ben, again, ten* and *cry, sky*."
+   },
+   {
+    "label": "The problem",
+    "text": "She wrote to the clock in despair:\n“Dear Clock, this is simply not fair!\nIf you have to go BONG,\ncould you play me a song\nthat a pigeon can sleep to up there?”",
+    "note": "**Direct speech** makes it lively. And the beat never changes: *She **wrote** to the **clock** in des**pair***."
+   },
+   {
+    "label": "The answer",
+    "text": "The clock, which is old and polite,\nsaid, “Madam, you're perfectly right.\nBut the city's asleep,\nand a promise I keep\nis to tell it the time through the night.”",
+    "note": "Everything leads to the **last line**. It can be silly or, as here, suddenly a little serious."
+   }
+  ]
+ },
+ "sound": {
+  "intro": "A limerick is a small machine made of beats and rhymes. Turn your sound on, and let's take it apart.",
+  "rhythm": {
+   "text": "A limerick gallops like a horse: da **DUM** da da **DUM** da da **DUM**. There are **two weak syllables** between the strong ones. Only the start is free: one weak syllable, or two.",
+   "beat": 0.56,
+   "tap": [
+    "She *wrote* to the *clock* in de·*spair*",
+    "got *wo*·ken a·*gain* and a·*gain*",
+    "and for·*got* how to *count* up to *ten*"
+   ],
+   "ask": {
+    "q": "Which first line has the limerick beat?",
+    "options": [
+     "A teacher who lived in Madrid",
+     "My teacher lives in Madrid",
+     "There was a teacher in the centre of Madrid"
+    ],
+    "note": "A **TEACH**er who **LIVED** in Ma**DRID**: da DUM da da DUM da da DUM. The place at the end gives you a rhyme."
+   }
+  },
+  "rhyme": {
+   "text": "Limericks need **full rhymes**: the same sound from the last strong vowel to the end. Watch out for words that only look alike!",
+   "labels": [
+    "They rhyme",
+    "They don't"
+   ],
+   "pairs": [
+    [
+     "height",
+     "weight",
+     1,
+     "*Height* rhymes with *light*. *Weight* rhymes with *late*."
+    ],
+    [
+     "beard",
+     "feared",
+     0,
+     "Lear's own rhyme. *Weird* works, too!"
+    ],
+    [
+     "tough",
+     "though",
+     1,
+     "*Tough* rhymes with *stuff*. *Though* rhymes with *go*."
+    ],
+    [
+     "queue",
+     "view",
+     0,
+     "*Queue, view, new, few*: four spellings, one rhyme."
+    ],
+    [
+     "daughter",
+     "laughter",
+     1,
+     "*Daughter* rhymes with *water*. *Laughter* rhymes with *after*."
+    ],
+    [
+     "choir",
+     "fire",
+     0,
+     "*Choir* begins like *quite* and rhymes with *fire* and *higher*."
+    ],
+    [
+     "wear",
+     "hear",
+     1,
+     "*Wear* rhymes with *chair*. *Hear* rhymes with *cheer*."
+    ],
+    [
+     "guest",
+     "best",
+     0,
+     "The *u* in *guest* is silent."
+    ]
+   ]
+  },
+  "more": {
+   "title": "🧩 Order, surprise and nonsense",
+   "text": "Somebody has mixed up this limerick. Tap the lines in the right order: the rhymes (AABBA) and the story will help you.",
+   "order": {
+    "lines": [
+     "A guard at the palace, in red,",
+     "had a spider asleep on his head.",
+     "He had promised to stand",
+     "like a statue, as planned,",
+     "but he whispered, “Get off me!” instead."
+    ],
+    "hint": "Lines 1, 2 and 5 rhyme. So do the two short ones.",
+    "note": "A: *red, head, instead*. B: *stand, planned*. The ear decides, not the spelling."
+   },
+   "items": [
+    {
+     "q": "“The duchess danced daintily down to the dock.” What makes this line fun to say?",
+     "options": [
+      "Many words begin with the same sound",
+      "It has a full rhyme in the middle",
+      "It's an invented word"
+     ],
+     "note": "**Alliteration**: *d, d, d, d, d*. Try to say it fast three times!"
+    },
+    {
+     "q": "“He had only a snack: two roast geese and a chair.” Why is it funny?",
+     "options": [
+      "The last word breaks the pattern",
+      "Every word is long",
+      "The beat gets faster and faster"
+     ],
+     "note": "First a normal list, then: *a chair*. **Surprise** needs a good rhythm, and it comes last."
+    },
+    {
+     "q": "What is a *runcible* spoon?",
+     "options": [
+      "Whatever you like: Lear invented the word",
+      "A very old spoon",
+      "A spoon made of silver"
+     ],
+     "note": "It sounds right, and that's enough. You may **invent a word**, too!"
+    }
+   ]
+  },
+  "tools": [
+   {
+    "id": "beat",
+    "icon": "🥁",
+    "name": "The gallop",
+    "hint": "da DUM da da DUM da da DUM",
+    "fixed": true,
+    "check": "I read my limericks aloud, and nobody would trip: the **beat** is the same in all three."
+   },
+   {
+    "id": "rhyme",
+    "icon": "🔔",
+    "name": "AABBA",
+    "hint": "*Ben, again · cry, sky · ten*",
+    "fixed": true,
+    "check": "My rhymes go **AABBA**, and they work for the ear."
+   },
+   {
+    "id": "first",
+    "icon": "🔤",
+    "name": "The same first sound",
+    "hint": "*danced daintily down to the dock*",
+    "check": "Somewhere, several words begin with the **same sound**."
+   },
+   {
+    "id": "speech",
+    "icon": "💬",
+    "name": "Direct speech",
+    "hint": "Somebody says, whispers or shouts something.",
+    "check": "I used **direct speech**, with quotation marks in the right places."
+   },
+   {
+    "id": "word",
+    "icon": "🥄",
+    "name": "An invented word",
+    "hint": "Like Lear's *runcible* spoon",
+    "check": "I **invented a word**, and it sounds right."
+   },
+   {
+    "id": "long",
+    "icon": "👯",
+    "name": "A two-syllable rhyme",
+    "hint": "*daughter / water, sleeping / keeping*",
+    "check": "One of my rhymes has **two syllables**."
+   },
+   {
+    "id": "back",
+    "icon": "🔁",
+    "name": "The beginning comes back",
+    "hint": "Lear often used the same word at the end of lines 1 and 5.",
+    "check": "Something from the beginning **comes back** at the end."
+   }
+  ],
+  "bank": [
+   "Spain · rain · train · explain · complain",
+   "Rome · home · foam · dome",
+   "France · dance · chance · glance",
+   "Kent · went · sent · spent · meant",
+   "Crete · feet · street · complete · tweet",
+   "York · fork · pork · cork",
+   "Peru · shoe · through · knew · zoo",
+   "Dover · over · clover · moreover"
+  ]
+ },
+ "useful": [
+  "There once was a…",
+  "A … who…",
+  "who was always…",
+  "in despair",
+  "With a cry,",
+  "so she decided to…",
+  "but instead,",
+  "to everybody's surprise,"
+ ],
+ "think": [
+  "Who is your character? Choose a place with an easy rhyme, too (*Spain / rain, Rome / home*).",
+  "What does your character want, lose, hate or eat too much of? The sillier, the better.",
+  "Which words belong to your story? Choose three of them and find two rhymes for each.",
+  "How does the story end? Invent the **last line** first: then you know where you're going."
+ ],
+ "plan": [
+  {
+   "label": "Who and where",
+   "hint": "Your character, the place and the first trouble. Note your rhymes, too.",
+   "starters": [
+    "A … who…",
+    "There once was a…",
+    "A … from…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "Let it get worse. Who does your character complain to?",
+   "starters": [
+    "She wrote to…",
+    "He shouted,",
+    "“Dear …,"
+   ]
+  },
+  {
+   "label": "The answer",
+   "hint": "The end of the story, with the best in the last line",
+   "starters": [
+    "The …, which…",
+    "So now…",
+    "And ever since then,"
+   ]
+  }
+ ],
+ "checklist": [
+  "Each limerick has **five lines**, and lines 3 and 4 are shorter.",
+  "The three limericks tell **one story** with a problem.",
+  "The joke, or the surprise, comes in the **last line**.",
+  "My nonsense is kind: I'm not laughing at a real person."
+ ],
+ "improve": "Find a line that's too long for the beat and cut it (for example: *She decided to write a long letter to the clock* → *She wrote to the clock in despair*)."
+}

@@ -82,11 +82,14 @@
      Logged-in teachers already see it, with a 👀. To open a city: change its number in LESSON_COUNT to 3. */
   Cove.LESSON_READY = { london: 3, newyork: 3, novascotia: 3, seoul: 3, singapore: 3, malta: 3, gibraltar: 3, jamaica: 3 };
   /* THE POEM (Dec 25, 2026; Dr. Sapna: "Have kids write a poem?"): one extra writing activity at every level, in New York, where Amanda Gorman read
-     "An Ode We Owe" at the United Nations. It uses the writing page and everything behind it (My work, feedback, card, Story Wall), without a stamp.
+     "An Ode We Owe" at the United Nations, and in London (Dec 26), a guided one with the step "Sound": rhythm, rhyme and other effects. It uses the writing page and everything behind it (My work, feedback, card, Story Wall), without a stamp.
      Inside, it has the lesson number 9: writing-<level>-9.json, sources "writing-9", activity "writing-9", notes.lesson 9. For MEMBERS, like Lesson 3 (Dr. Sapna).
-     The finished poem can be performed on The Cove Stage (open mic: stage.html?poem=<level>). */
+     The finished poem can be performed on The Cove Stage (open mic: stage.html?poem=<level>&place=<place>). */
   Cove.POEM = 9;
-  Cove.hasPoem = (id) => id === "newyork";
+  Cove.POEM_PLACES = ["newyork", "london"];
+  Cove.hasPoem = (id) => Cove.POEM_PLACES.includes(id);
+  Cove.poemStage = (id) => (id === "newyork" ? "poem" : "poem-" + id);   // a performed poem is saved as "stage:poem" (New York) or "stage:poem-london"
+  Cove.poemPlace = (stage) => Cove.POEM_PLACES.find((id) => Cove.poemStage(id) === stage) || null;
   Cove.lessonName = (n) => (n === Cove.POEM ? "Poem" : "Lesson " + n);
   const teacherHere = () => { try { return !!(JSON.parse(localStorage.getItem("cove-profile-cache")) || {}).teacher; } catch (e) { return false; } };
   Cove.lessonHidden = (id, n) => n !== Cove.POEM && n > (Cove.LESSON_COUNT[id] || 1);
@@ -156,11 +159,11 @@
   const normalizeLevel = (level) => LEVELS.includes(String(level || '').toUpperCase()) ? String(level).toUpperCase() : Cove.level.get();
 
   Cove.stage = {
-    has: (id, level) => (id === "poem" ? LEVELS.includes(level) : (Cove.STAGE_SHOWS[id] || []).includes(level)),   // "poem" = the open mic: the student's own poem
+    has: (id, level) => (Cove.poemPlace(id) ? LEVELS.includes(level) : (Cove.STAGE_SHOWS[id] || []).includes(level)),   // "poem" = the open mic: the student's own poem
     pass(id, level) { return this.has(id, level) && (id === "cove" || Object.keys(Cove.passport.done(id, level)).some((k) => /^speaking(-\d)?$/.test(k))); },
     talk: (id, level) => Cove.passport.get("stage:" + id, level),   // the student's own talk after this show: { date } or null
     prizes() {
-      const p = read(), top = Math.max(-1, ...Object.keys(Cove.STAGE_SHOWS).concat("poem").flatMap((id) => Object.keys(p["stage:" + id] || {}).map((l) => LEVELS.indexOf(l))));
+      const p = read(), top = Math.max(-1, ...Object.keys(Cove.STAGE_SHOWS).concat(Cove.POEM_PLACES.map(Cove.poemStage)).flatMap((id) => Object.keys(p["stage:" + id] || {}).map((l) => LEVELS.indexOf(l))));
       return Cove.STAGE_PRIZES.filter((s) => LEVELS.indexOf(s.level) <= top);
     },
     giveTalk(id, level) {   // returns the prizes that are new
@@ -454,7 +457,7 @@
         : "The listening and reading texts were written for The Teaching Cove. The facts in them come from:")
       : base === "grammar"
         ? "Grammar explanations were written for The Teaching Cove, based on:"
-        : (orig ? "The model text was written for The Teaching Cove (it is original)." + (refs.length ? " Facts and grammar come from:" : "") : "Sources:");
+        : (orig ? "The model text was written for The Teaching Cove (it is original)." + (list.includes("excerpt") ? " The quoted old lines are in the public domain." : list.includes("quoted") ? " The short quotations belong to their author; they're only here so that we can talk about them." : "") + (refs.length ? " Facts and grammar come from:" : "") : "Sources:");
     const [first, ...more] = refs;
     box.innerHTML = `<p class="part-label" style="margin:0 0 4px">📚 Sources</p>
       <p style="margin:0 0 8px;color:var(--muted)">${intro}</p>

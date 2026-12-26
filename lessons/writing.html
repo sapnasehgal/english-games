@@ -35,6 +35,36 @@
   .final-text { white-space: pre-wrap; padding: 16px; border-radius: 14px; background: #fff; border: 2px solid var(--cove-foam); line-height: 1.7; }
   .toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; transform: translateX(-50%); padding: 12px 18px; border-radius: 14px; background: #9A5A1A; color: #fff; font-weight: 800; box-shadow: var(--shadow); max-width: 90%; text-align: center; }
   .poet p { margin: 0 0 10px; line-height: 1.6; } .poet p:last-child { margin-bottom: 0; } .poet h2 { margin: 0 0 8px; }
+  .poet blockquote { margin: 4px 0 14px; padding: 10px 16px; border-left: 4px solid var(--cove-blue); border-radius: 0 12px 12px 0; background: #F4FBFD; color: var(--deep-sea); font-weight: 700; line-height: 1.6; }
+  /* The step "Sound" of a guided poem (shared/poem-sound.js) */
+  .lab { margin-top: 18px; padding: 16px 18px; border: 2px solid var(--cove-foam); border-radius: 18px; background: #FBFEFF; }
+  .lab h3 { margin: 0 0 6px; color: var(--deep-sea); font-size: 20px; } .lab p { margin: 0 0 10px; } .lab .do { color: var(--deep-sea); font-weight: 700; }
+  .lab .row.tight, .helper .row.tight { margin-top: 10px; }
+  .beat-line { padding: 12px 0 14px; border-top: 1px dashed var(--cove-foam); }
+  .syls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-height: 48px; } .wd { display: inline-flex; } .wd.pause { margin-right: 24px; }
+  .wd .syl:not(:first-child) { margin-left: -2px; border-top-left-radius: 0; border-bottom-left-radius: 0; } .wd .syl:not(:last-child) { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+  .syl { min-width: 38px; min-height: 44px; padding: 4px 9px; border: 2px solid var(--cove-foam); border-radius: 11px; background: #fff; color: var(--deep-sea); font: inherit; font-size: 18px; font-weight: 800; line-height: 1.2; }
+  span.syl { display: inline-flex; align-items: center; justify-content: center; min-height: 38px; }
+  button.syl:not(:disabled) { cursor: pointer; } button.syl:not(:disabled):hover { border-color: var(--cove-blue); }
+  .syl[aria-pressed="true"], .syl.strong { background: var(--deep-sea); border-color: var(--deep-sea); color: #fff; }
+  .syl.weak { background: transparent; border-color: transparent; color: var(--muted); font-size: 16px; font-weight: 700; padding: 4px 3px; min-width: 0; }
+  .syl.now { outline: 4px solid #FFC83D; outline-offset: 1px; } .syl.weak.now { background: #FFF3CE; }
+  .same { margin: 6px 0 4px; padding-top: 12px; border-top: 1px dashed var(--cove-foam); } .same .syls { min-height: 44px; margin-bottom: 8px; padding: 6px 12px; border-radius: 14px; background: #F0F9FC; }
+  .ask { padding-top: 12px; border-top: 1px dashed var(--cove-foam); margin-top: 12px; } .ask .q { margin: 0 0 8px; color: var(--ink); font-weight: 800; line-height: 1.45; }
+  .lab .why { margin: 8px 0 0; color: var(--muted); font-size: 15px; font-weight: 700; } .lab .why:empty { display: none; } .lab .why.good { color: #0C6B50; } .lab .why.try { color: #9A5A1A; }
+  .pairs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+  .pair { padding: 10px 12px; border-radius: 14px; background: #F4FBFD; } .pair .two { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; color: var(--deep-sea); font-size: 19px; min-height: 40px; }
+  .pair .choice { width: auto; flex: 1 1 auto; min-height: 40px; padding: 6px 12px; font-size: 15px; text-align: center; }
+  .hear { width: 40px; height: 40px; margin-left: auto; border: 0; border-radius: 50%; background: #fff; box-shadow: var(--shadow-sm); font-size: 18px; cursor: pointer; }
+  .order .mine { margin: 0 0 10px; padding-left: 26px; color: var(--muted); font-weight: 800; } .order .mine li { margin: 6px 0; } .order .mine .choice { width: 100%; }
+  .slot { display: block; min-height: 44px; border: 2px dashed var(--cove-foam); border-radius: 12px; }
+  .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 10px; margin-bottom: 14px; }
+  .tool { display: flex; align-items: flex-start; gap: 9px; padding: 11px 12px; border: 2px solid var(--cove-foam); border-radius: 14px; background: #fff; color: var(--deep-sea); line-height: 1.35; cursor: pointer; }
+  .tool:has(input:checked) { border-color: var(--cove-blue); background: #EAF8FC; } .tool.fixed { cursor: default; }
+  .tool input { flex: 0 0 20px; width: 20px; height: 20px; margin: 1px 0 0; } .tool .ic { font-size: 20px; line-height: 1.1; } .tool small { display: block; margin-top: 2px; color: var(--muted); font-size: 13.5px; font-weight: 700; }
+  .mytools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0; color: var(--deep-sea); } .mytools .chip { padding: 4px 11px; border-radius: 999px; background: #EAF8FC; font-size: 14px; font-weight: 800; }
+  .helpers { display: grid; gap: 8px; margin: 12px 0; } .helper { padding: 0 14px; border-radius: 14px; background: #F4FBFD; } .helper summary { padding: 11px 0; color: var(--deep-sea); font-weight: 800; cursor: pointer; } .helper p { margin: 0 0 10px; }
+  .helper[open] { padding-bottom: 12px; } .bank { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 4px 18px; margin: 0; padding: 0; list-style: none; color: var(--ink); line-height: 1.5; }
   @media (max-width: 600px) { .model-part { grid-template-columns: 1fr; } .model-label { justify-self: start; } }
 </style>
 </head>
@@ -73,15 +103,18 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
-<script src="../shared/passport.js?v=20261226b"></script>
+<script src="../shared/passport.js?v=20261226c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261226b"></script>
+<script src="../shared/cove-auth.js?v=20261226c"></script>
+<script src="../shared/cove-speech.js"></script>
+<script src="../shared/poem-sound.js?v=20261226c"></script>
 <script>
 /* Writing activity. Content: content/<place>/writing-<level>.json
    Five steps: 1 Model (see how good writing works) · 2 Think (your own ideas) · 3 Plan
    · 4 Write (paragraph by paragraph, pasting switched off) · 5 Check & improve.
-   A POEM (New York, ?lesson=9, see Cove.POEM in passport.js) uses the same steps, verse by verse, and starts with a text about a poet ("poet" in the JSON).
+   A POEM (New York and London, ?lesson=9, see Cove.POEM in passport.js) uses the same steps, verse by verse, and starts with a text about a poet ("poet" in the JSON;
+   a paragraph that begins with "> " is a quotation). With "sound" in the JSON there's one more step after the model: rhythm, rhyme, other effects and a toolbox (shared/poem-sound.js).
    Work is saved on this device as the student goes; when finished it is also saved to
    their account (if logged in) so Dr. Sapna can read it. */
 const $ = (id) => document.getElementById(id);
@@ -95,7 +128,8 @@ const POEM = LN === Cove.POEM, PART = POEM ? 'verse' : 'paragraph', LINE = POEM 
 let targetLvl = 'C2';   // the student's profile level (for the country flag stamp)
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 let data = null, step = 1, work = null;
-const STEPS = ['Model', 'Think', 'Plan', 'Write', 'Check'];
+let STEPS = ['Model', 'Think', 'Plan', 'Write', 'Check'];   // set again in load(): a guided poem has "Sound", too
+const stepNo = (name) => STEPS.indexOf(name) + 1, SOUND = () => data.sound;
 const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#3F6FB5', '#8C6A4A', '#5F7A8A'];   // sea colours: no purple, no gold
 const saveKey = () => `cove-writing-${placeId}-${level}${SUF}`;
 const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
@@ -139,25 +173,27 @@ async function load() {
     Cove.showSources(placeId, level, 'writing' + SUF);
     Cove.showClips(data.clips);
     if (data.poet) {
-      $('poetCard').innerHTML = `<h2>📖 ${esc(data.poet.title)}</h2>${data.poet.text.map((t) => `<p>${bold(t)}</p>`).join('')}`;
+      $('poetCard').innerHTML = `<h2>📖 ${esc(data.poet.title)}</h2>${data.poet.text.map((t) => (t.startsWith('> ') ? `<blockquote>${bold(t.slice(2)).replace(/\n/g, '<br>')}</blockquote>` : `<p>${bold(t)}</p>`)).join('')}`;
       document.querySelector('.intro').after($('poetCard')); $('poetCard').hidden = false;   // before the video
     }
   } catch (e) {
     $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; showMissing(e); return;
   }
+  STEPS = ['Model', ...(data.sound ? ['Sound'] : []), 'Think', 'Plan', 'Write', 'Check'];
   work = loadLocal() || freshWork();
   $('title').textContent = data.title;
   $('sub').textContent = `${POEM ? '📜 ' : LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${data.words[0]}–${data.words[1]} words`;
   $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
   $('taskCard').hidden = false;
-  go(work.step || 1, true);
+  go(Math.min(work.step || 1, STEPS.length), true);
 }
 
 function go(n, opening) {
+  Cove.PoemSound.stop();
   step = n; work.step = n; saveLocal();
   $('steps').innerHTML = STEPS.map((s, i) => `<li class="${i + 1 < n ? 'done' : i + 1 === n ? 'now' : ''}">${i + 1} ${s}</li>`).join('');
   $('stepCard').hidden = false;
-  [renderModel, renderThink, renderPlan, renderWrite, renderCheck][n - 1]();
+  ({ Model: renderModel, Sound: renderSound, Think: renderThink, Plan: renderPlan, Write: renderWrite, Check: renderCheck })[STEPS[n - 1]]();
   if (!opening || n > 1) window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });   // a page that has just opened stays at the top
 }
 const nav = (back, nextLabel) => `<div class="row">${back ? `<button class="btn ghost big" type="button" data-go="${step - 1}">← Back</button>` : ''}<button class="btn primary big" type="button" id="nextStep">${nextLabel}</button></div><p class="muted" id="stepMsg" style="min-height:1.4em"></p>`;
@@ -166,18 +202,31 @@ function bindNav() { $('stepCard').querySelectorAll('[data-go]').forEach((b) => 
 /* 1 · Model */
 function renderModel() {
   const m = data.model;
-  $('stepCard').innerHTML = `<p class="part-label">Step 1 · Look at a model</p><h2>${esc(m.title)}</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Look at a model</p><h2>${esc(m.title)}</h2>
     <p class="muted">${POEM ? 'Read this poem aloud. Look at the labels: every verse has a job. Then you will write your own, about <b>your</b> ideas.' : 'Read this example. Look at the labels: each part of the text has a job. You will write your own, about <b>your</b> ideas.'}</p>
     ${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text).replace(/\n/g, '<br>')}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}
     ${data.useful ? `<p class="useful"><b>Useful words:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
-    ${nav(false, "I've read it: let's think! →")}`;
+    ${nav(false, SOUND() ? "I've read it: how does it make music? →" : "I've read it: let's think! →")}`;
   bindNav();
-  $('nextStep').onclick = () => { Cove.sound.play('tap'); go(2); };
+  $('nextStep').onclick = () => { Cove.sound.play('tap'); go(step + 1); };
+}
+
+/* Sound (guided poems only): experiments with rhythm, rhyme and other effects, then a toolbox for the student's own poem */
+function renderSound() {
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Sound</p><h2>How does a poem make music?</h2><div id="soundLab"></div>${nav(true, 'Next: think →')}`;
+  bindNav();
+  Cove.PoemSound.mount($('soundLab'), data.sound, work, () => { saveLocal(); $('stepMsg').textContent = ''; });
+  $('nextStep').onclick = () => {
+    const open = Cove.PoemSound.open(data.sound, work), missing = Cove.PoemSound.missing(data.sound, work);
+    if (open) { $('stepMsg').textContent = `${open === 1 ? 'One experiment is' : open + ' experiments are'} still waiting for you. Just try: you can't break anything!`; Cove.sound.play('try'); const b = Cove.PoemSound.firstOpen($('soundLab')); if (b) window.scrollTo({ top: b.getBoundingClientRect().top + window.scrollY - 110, behavior: 'smooth' }); return; }
+    if (missing) { $('stepMsg').textContent = `Choose ${missing === 1 ? 'one more tool' : 'two tools'} for your own poem.`; Cove.sound.play('try'); return; }
+    Cove.sound.play('tap'); go(step + 1);
+  };
 }
 
 /* 2 · Think */
 function renderThink() {
-  $('stepCard').innerHTML = `<p class="part-label">Step 2 · Think</p><h2>Your ideas first</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Think</p><h2>Your ideas first</h2>
     <p class="muted">Write short notes, not full sentences. There are no wrong answers: these are <b>your</b> ideas and experiences.</p>
     ${data.think.map((q, i) => `<div class="field"><label for="think${i}">${bold(q)}</label><textarea id="think${i}" rows="2">${esc(work.think[i] || '')}</textarea></div>`).join('')}
     ${nav(true, 'Next: plan →')}`;
@@ -186,16 +235,17 @@ function renderThink() {
   $('nextStep').onclick = () => {
     const empty = data.think.filter((q, i) => words(work.think[i] || '') < 2).length;
     if (empty) { $('stepMsg').textContent = `Add a few words to every question first (${empty} still empty). Short notes are fine!`; Cove.sound.play('try'); return; }
-    Cove.sound.play('tap'); go(3);
+    Cove.sound.play('tap'); go(step + 1);
   };
 }
 
 /* 3 · Plan */
 function renderPlan() {
   const notes = data.think.map((q, i) => work.think[i] ? `<div style="margin-top:4px"><span style="font-size:13px">${bold(q)}</span><br>• <b style="color:var(--deep-sea)">${esc(work.think[i])}</b></div>` : '').join('');
-  $('stepCard').innerHTML = `<p class="part-label">Step 3 · Plan</p><h2>Plan each ${PART}</h2>
-    <p class="muted">Decide what goes in each part before you write. Use your ideas from Step 2.</p>
-    <div class="notes-box"><b>💡 Your ideas from Step 2 (Think):</b> here is what you wrote on the last page.${notes}</div>
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Plan</p><h2>Plan each ${PART}</h2>
+    <p class="muted">Decide what goes in each part before you write. Use your ideas from Step ${stepNo('Think')}.</p>
+    ${Cove.PoemSound.chipsHTML(SOUND(), work)}
+    <div class="notes-box"><b>💡 Your ideas from Step ${stepNo('Think')} (Think):</b> here is what you wrote on the last page.${notes}</div>
     ${data.plan.map((p, i) => `<div class="field"><label for="plan${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(p.label)}</span></label><small>${bold(p.hint)}</small><textarea id="plan${i}" rows="2">${esc(work.plan[i] || '')}</textarea></div>`).join('')}
     ${nav(true, 'Next: write →')}`;
   bindNav();
@@ -203,7 +253,7 @@ function renderPlan() {
   $('nextStep').onclick = () => {
     const empty = data.plan.filter((p, i) => words(work.plan[i] || '') < 2).length;
     if (empty) { $('stepMsg').textContent = `Plan every ${PART} first (${empty} still empty). A few words for each is enough.`; Cove.sound.play('try'); return; }
-    Cove.sound.play('tap'); go(4);
+    Cove.sound.play('tap'); go(step + 1);
   };
 }
 
@@ -211,15 +261,16 @@ function renderPlan() {
 function totalWords() { return data.plan.reduce((n, p, i) => n + words(work.paras[i] || ''), 0); }
 function renderWrite() {
   const [min, max] = data.words;
-  $('stepCard').innerHTML = `<p class="part-label">Step 4 · Write</p><h2>Write it, ${PART} by ${PART}</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Write</p><h2>Write it, ${PART} by ${PART}</h2>
     <p class="muted">Use your plan. Tap a sentence starter if you need help to begin. ${POEM ? 'Press Enter after every line: in a poem, short lines are good. ' : ''}Write in your own words: pasting is switched off.</p>
+    ${Cove.PoemSound.chipsHTML(SOUND(), work)}${Cove.PoemSound.helpHTML(SOUND())}
     ${data.plan.map((p, i) => `<div class="field"><label for="para${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(p.label)}</span> <span class="muted" style="font-weight:700">Your plan: ${esc(work.plan[i] || '')}</span></label>
       ${p.starters?.length ? `<div class="starters">${p.starters.map((s) => `<button class="starter" type="button" data-para="${i}">${esc(s)}</button>`).join('')}</div>` : ''}
       <textarea id="para${i}" rows="4" spellcheck="true">${esc(work.paras[i] || '')}</textarea></div>`).join('')}
     ${data.useful ? `<p class="useful"><b>Useful words:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
     <div class="wordcount" id="wc"><span id="wcText"></span><span class="meter"><i id="wcBar"></i></span></div>
     ${nav(true, 'Next: check →')}`;
-  bindNav();
+  bindNav(); Cove.PoemSound.bindHelp($('stepCard'));
   const update = () => {
     const n = totalWords();
     $('wcText').textContent = `${n} words (aim: ${min}–${max})`;
@@ -238,23 +289,25 @@ function renderWrite() {
     const empty = data.plan.filter((p, i) => words(work.paras[i] || '') < 3).length;
     if (empty) { $('stepMsg').textContent = `Every ${PART} needs some writing (${empty} still empty).`; Cove.sound.play('try'); return; }
     if (totalWords() < min) { $('stepMsg').textContent = `Nearly there! Try to write at least ${min} words. Look at your plan for more ideas.`; Cove.sound.play('try'); return; }
-    Cove.sound.play('tap'); go(5);
+    Cove.sound.play('tap'); go(step + 1);
   };
 }
 
 /* 5 · Check & improve */
 function fullText() { return data.plan.map((p, i) => (work.paras[i] || '').trim()).filter(Boolean).join('\n\n'); }
+const toolLines = () => Cove.PoemSound.tools(SOUND(), work).filter((t) => t.check);   // the student's sound tools become lines of the checklist
 function renderCheck() {
-  $('stepCard').innerHTML = `<p class="part-label">Step 5 · Check &amp; improve</p><h2>${POEM ? 'Read it aloud, like a poet' : 'Read it again like a teacher'}</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step ${step} · Check &amp; improve</p><h2>${POEM ? 'Read it aloud, like a poet' : 'Read it again like a teacher'}</h2>
     <div class="final-text">${esc(fullText())}</div>
     <h3 style="color:var(--deep-sea);margin:20px 0 4px">Checklist</h3><p class="muted" style="margin:0">Tick only what is really true. If not, go back and fix it!</p>
     ${data.checklist.map((c, i) => `<label class="check-item"><input type="checkbox" data-i="${i}" ${work.checks[i] ? 'checked' : ''}> <span>${bold(c)}</span></label>`).join('')}
+    ${toolLines().map((t) => `<label class="check-item"><input type="checkbox" data-tool="${t.id}" ${(work.toolChecks || {})[t.id] ? 'checked' : ''}> <span>${t.icon} ${bold(t.check)}</span></label>`).join('')}
     <div class="field"><label for="before">Improve one ${LINE}. ${bold(data.improve)}</label><small>Copy one of your ${LINE}s here:</small><textarea id="before" rows="2">${esc(work.before)}</textarea></div>
     <div class="field"><label for="after">Your better version:</label><textarea id="after" rows="2">${esc(work.after)}</textarea></div>
     <div class="field"><label for="reflect">What was the hardest part, and what will you do differently next time?</label><textarea id="reflect" rows="2">${esc(work.reflect)}</textarea></div>
     ${nav(true, work.done ? 'Save again ✓' : 'Finish ✓')}<div id="finishBox"></div>`;
   bindNav();
-  $('stepCard').querySelectorAll('.check-item input').forEach((c) => c.onchange = () => { work.checks[c.dataset.i] = c.checked; saveLocal(); });
+  $('stepCard').querySelectorAll('.check-item input').forEach((c) => c.onchange = () => { if (c.dataset.tool) (work.toolChecks = work.toolChecks || {})[c.dataset.tool] = c.checked; else work.checks[c.dataset.i] = c.checked; saveLocal(); });
   ['after', 'reflect'].forEach((id) => { const t = $(id); noPaste(t); t.oninput = () => { work[id] = t.value; saveLocal(); }; });
   $('before').oninput = () => { work.before = $('before').value; saveLocal(); };  // copying their OWN sentence is allowed
   $('nextStep').onclick = finish;
@@ -262,7 +315,7 @@ function renderCheck() {
 
 async function finish() {
   if (words(work.after) < 3 || words(work.reflect) < 3) { $('stepMsg').textContent = `Write your better ${LINE} and answer the last question first.`; Cove.sound.play('try'); return; }
-  const allTicked = data.checklist.every((c, i) => work.checks[i]);
+  const allTicked = data.checklist.every((c, i) => work.checks[i]) && toolLines().every((t) => (work.toolChecks || {})[t.id]);
   let pointsHTML = '';
   if (!work.done) {
     const score = new Cove.Score({ game: 'writing-' + placeId + SUF, level });
@@ -275,7 +328,7 @@ async function finish() {
   const alone = Cove.Auth?.state.user && Cove.Auth.state.access?.feedback === false;   // finishes without Dr. Sapna (update 19)
   if (Cove.Auth?.state.user && Cove.Auth.saveWriting) {
     try {
-      await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { ...(LN > 1 ? { lesson: LN } : {}), think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect } });
+      await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { ...(LN > 1 ? { lesson: LN } : {}), think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect, ...(SOUND() ? { tools: Cove.PoemSound.tools(SOUND(), work).map((t) => ({ name: `${t.icon} ${t.name}`, done: !!(work.toolChecks || {})[t.id] })) } : {}) } });
       onStage = POEM && Cove.LEVELS.indexOf(targetLvl) >= 1;
       saved = alone ? 'Your writing is saved. <b>One more step wins your card:</b> check it with the list on My work and write your final copy. 🃏' : 'Your writing is saved to your account, so Dr. Sapna can read it. 📬';
     } catch (e) { saved = "Saved on this device. (We couldn't reach your account just now. Try Save again later.)"; }
@@ -284,7 +337,7 @@ async function finish() {
   const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'writing' + SUF, 100), targetLvl);
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! ${POEM ? 'You wrote a poem! Now read it aloud to somebody: that\'s what poems are for.' : 'You thought about your ideas, planned, wrote and improved your work. That\'s what good writers do.'}<br>${saved}</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="copyBtn">Copy my writing</button><button class="btn ghost" type="button" id="newBtn">Start a new piece</button>
-    ${POEM ? (onStage ? `<a class="btn ${alone ? 'ghost' : 'primary'}" href="../stage.html?poem=${level}">🎤 Perform it on The Cove Stage</a>` : '') : `<a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}`}${Cove.Auth?.state.user ? `<a class="btn ${alone ? 'primary' : 'ghost'}" href="../my-writing.html">${alone ? '🔍 Check it and finish it' : '📬 My work &amp; feedback'}</a>` : ''}</div>`;
+    ${POEM ? (onStage ? `<a class="btn ${alone ? 'ghost' : 'primary'}" href="../stage.html?poem=${level}&place=${placeId}">🎤 Perform it on The Cove Stage</a>` : '') : `<a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}`}${Cove.Auth?.state.user ? `<a class="btn ${alone ? 'primary' : 'ghost'}" href="../my-writing.html">${alone ? '🔍 Check it and finish it' : '📬 My work &amp; feedback'}</a>` : ''}</div>`;
   $('copyBtn').onclick = async () => { try { await navigator.clipboard.writeText(fullText()); toast('Copied!'); } catch (e) { toast('Select the text above to copy it.'); } };
   $('newBtn').onclick = () => { if (confirm('Start again with an empty page? (Your finished writing is still saved.)')) { work = freshWork(); saveLocal(); go(1); } };
 }

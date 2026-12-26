@@ -671,7 +671,7 @@
      "But today, …"
     ]
    },
-   "write": true
+   "write": "london"
   },
   {
    "id": "gu",
@@ -1289,7 +1289,7 @@
      "accessed": "25 December 2026"
     }
    ],
-   "write": true
+   "write": "london"
   },
   {
    "id": "mirror",
@@ -1398,7 +1398,7 @@
    },
    "tall": true,
    "note": "Some other poems on this channel have strong language.",
-   "write": true
+   "write": "london"
   },
   {
    "id": "silentletters",
@@ -1861,7 +1861,7 @@
    },
    "tall": true,
    "note": "Some other poems on this channel have strong language.",
-   "write": true
+   "write": "london"
   },
   {
    "id": "ode",
@@ -1955,7 +1955,7 @@
      "year": "2021"
     }
    ],
-   "write": true,
+   "write": "newyork",
    "more": {
     "title": "More about Amanda Gorman",
     "facts": [

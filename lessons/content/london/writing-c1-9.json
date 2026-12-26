@@ -1,0 +1,282 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "Between Two Stops",
+ "poet": {
+  "title": "Meet Poems on the Underground",
+  "text": [
+   "In January 1986, three friends, the writer Judith Chernaik and the poets Cicely Herbert and Gerard Benson, persuaded the London Underground to put a few poems up in its trains. It was meant as an experiment.",
+   "Forty years later, the poems are still travelling: old ones and new ones, famous ones and ones that hardly anyone knows, in front of three million passengers a day. The idea has got off at other stations, too: cities all over the world have followed.",
+   "A poem on a train has to work fast. Most of its readers are tired, half asleep or on their way somewhere else, and in two minutes the doors will open."
+  ]
+ },
+ "task": "Write a poem that a passenger could read **between two stops**. Take **one small moment on a journey** (on a bus, in a lift, on a ferry, in a queue) and look at it so closely that a stranger would put their phone away. Use at least two **half rhymes** (*full / wall*), **break your lines on purpose**, and resist the temptation to explain what it all means.",
+ "words": [
+  90,
+  160
+ ],
+ "model": {
+  "title": "Between Two Stops",
+  "parts": [
+   {
+    "label": "The moment",
+    "text": "At Angel, a man gets on with a cake\nbox, held in both hands like a full\nglass. Nobody speaks. Nobody looks.\nThis is the Tube. We study the wall.",
+    "note": "The first line ends on *cake*, and for a second you see one. Then the next line says *box*. That's a **line break** with a purpose. *Full / wall* is a **half rhyme**."
+   },
+   {
+    "label": "The change",
+    "text": "Then the train leans into the bend, and we lean\nwith it, a field of strangers in the wind,\nand the box slides, and eleven hands\n(I counted them) shoot out at once, and stand",
+    "note": "*And the **box slides***: two strong syllables side by side, like brakes. The verse stops in the middle of the sentence, so the hands really hang in the air."
+   },
+   {
+    "label": "The close-up",
+    "text": "there, holding up the corner of a night\nthat isn't ours. He nods. We let it go\nand put our hands away, in coats,\nin pockets, behind phones.",
+    "note": "Nobody says *how kind of you all*. We only see hands going back into pockets. *Night / coats* and *go / phones* are **half rhymes**."
+   },
+   {
+    "label": "The last image",
+    "text": "Old Street. The doors breathe out. He climbs towards home,\nand no one says a word. We'll never know\nthe name, the age, the wish. But on my thumb\nthere's sugar, white and fine, like early snow.",
+    "note": "After all the half rhymes, one **full rhyme** (*know / snow*) closes the poem like a door. The last image is tiny, and you could draw it."
+   }
+  ]
+ },
+ "sound": {
+  "intro": "No regular beat, no birthday-card rhymes, and yet it's music. Turn your sound on and find out how it's made.",
+  "rhythm": {
+   "text": "**Free verse** has no fixed beat, but it does have rhythm. Weak syllables make a line run. **Strong syllables side by side** work like brakes.",
+   "tap": [
+    "a *field* of *stran*·gers in the *wind*",
+    "The *doors* *breathe* *out*.",
+    "and the *box* *slides*, and e·*lev*·en *hands*"
+   ],
+   "ask": {
+    "q": "With the drum, “a field of strangers in the wind” and “The doors breathe out.” take the same time. Why?",
+    "options": [
+     "Both have three strong beats",
+     "Both have the same number of syllables",
+     "Both are complete sentences"
+    ],
+    "note": "Eight syllables against four, but three beats each. The second line has almost nothing light in it, so your voice slows down. Use that where you want us to stop and look."
+   }
+  },
+  "rhyme": {
+   "text": "A **full rhyme** matches from the last strong vowel to the end (*snow / know*). A **half rhyme** (or *slant rhyme*) only matches in part, often in the last consonant (*full / wall*). It's quieter, and it leaves the door open.",
+   "labels": [
+    "Full rhyme",
+    "Half rhyme",
+    "Only for the eye"
+   ],
+   "pairs": [
+    [
+     "weight",
+     "straight",
+     0,
+     "Very different spellings, a perfect match."
+    ],
+    [
+     "home",
+     "thumb",
+     1,
+     "Only the *m* at the end matches."
+    ],
+    [
+     "cough",
+     "though",
+     2,
+     "*Cough* rhymes with *off*, *though* with *go*. Only the spelling is alike."
+    ],
+    [
+     "friend",
+     "hand",
+     1,
+     "The ending *nd* matches, the vowel doesn't."
+    ],
+    [
+     "aisle",
+     "smile",
+     0,
+     "The *s* in *aisle* is silent: it sounds exactly like *I'll*."
+    ],
+    [
+     "plough",
+     "rough",
+     2,
+     "*Plough* rhymes with *cow*, *rough* with *stuff*."
+    ],
+    [
+     "light",
+     "late",
+     1,
+     "*L* and *t* stay, the vowel changes. Poets call this a *pararhyme*."
+    ],
+    [
+     "below",
+     "allow",
+     2,
+     "*Below* rhymes with *go*, *allow* with *cow*."
+    ]
+   ]
+  },
+  "more": {
+   "title": "✂️ Line breaks and other quiet music",
+   "text": "What are these lines doing to you?",
+   "items": [
+    {
+     "q": "“a man gets on with a cake / box, held in both hands” – what does the line break do?",
+     "options": [
+      "For a moment you see a cake, then only a box",
+      "It shows where the sentence ends",
+      "It creates a full rhyme"
+     ],
+     "note": "The eye rests for a moment at the end of every line. What you leave hanging there is up to you. (The French name is *enjambement*.)"
+    },
+    {
+     "q": "“The lift / falls / silent.” Why three lines?",
+     "options": [
+      "For a second, the lift really falls",
+      "The sentence is too long for one line",
+      "So that the words can rhyme"
+     ],
+     "note": "*Falls* stands alone, and your stomach drops. Then comes *silent*, and you breathe again."
+    },
+    {
+     "q": "“slow, cold, old road home”: what makes the music?",
+     "options": [
+      "The same vowel, five times",
+      "The same first letter",
+      "A rhyme at the end of every line"
+     ],
+     "note": "One long vowel, again and again: that's **assonance**. It makes you slow, too."
+    },
+    {
+     "q": "“the click of the lock at the back of the dark”: and here?",
+     "options": [
+      "The same hard consonant, like a key in a door",
+      "The same vowel in every word",
+      "A word that comes back"
+     ],
+     "note": "*Click, lock, back, dark*: that's **consonance**, the engine of the half rhyme."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "id": "half",
+    "icon": "🌓",
+    "name": "Half rhymes",
+    "hint": "*full / wall, home / thumb*",
+    "fixed": true,
+    "check": "At least two **half rhymes** connect my lines."
+   },
+   {
+    "id": "breaks",
+    "icon": "✂️",
+    "name": "Line breaks with a purpose",
+    "hint": "*with a cake / box*",
+    "fixed": true,
+    "check": "At least one **line break** makes the reader wait, or see something else for a second."
+   },
+   {
+    "id": "brakes",
+    "icon": "🧱",
+    "name": "Strong syllables side by side",
+    "hint": "*The doors breathe out.*",
+    "check": "In one place, **strong syllables side by side** slow the reader down."
+   },
+   {
+    "id": "vowel",
+    "icon": "🎶",
+    "name": "One vowel, again and again",
+    "hint": "*slow, cold, old road home*",
+    "check": "In at least one line, I repeated **the same vowel sound**."
+   },
+   {
+    "id": "consonant",
+    "icon": "🔑",
+    "name": "One consonant, again and again",
+    "hint": "*click, lock, back, dark*",
+    "check": "In at least one line, I repeated **the same consonant** on purpose."
+   },
+   {
+    "id": "silence",
+    "icon": "🤫",
+    "name": "Silence",
+    "hint": "A full stop in the middle of a line, or a line with one word",
+    "check": "There's a **silence** somewhere, and it says something."
+   }
+  ],
+  "bankTitle": "Half-rhyme bank",
+  "bank": [
+   "m: home · thumb · time · calm · dream",
+   "l: full · wall · smile · feel · tell",
+   "nd: hand · friend · wind · mind · found",
+   "k: look · back · wake · dark · speak",
+   "t: night · coat · late · street · wait",
+   "s: face · glass · voice · house · yes",
+   "n: rain · again · stone · gone · seen"
+  ]
+ },
+ "useful": [
+  "For a second,",
+  "as if on cue,",
+  "Nobody … . Nobody … .",
+  "(I counted.)",
+  "and then nothing.",
+  "It isn't ours.",
+  "We'll never know…",
+  "But on my…,"
+ ],
+ "think": [
+  "Which journey do you make again and again? Where do people look, and where don't they look?",
+  "Which tiny moment have you noticed there, or could you imagine? (A song from somebody's headphones, a forgotten umbrella, a stranger who laughs at a message…)",
+  "Slow it down: what happens in the first second, the second, the third? What do hands, eyes and feet do?",
+  "Which single object should stay in the reader's mind at the end?"
+ ],
+ "plan": [
+  {
+   "label": "The moment",
+   "hint": "Where are we, and what catches your eye? Start in the middle of things.",
+   "starters": [
+    "At …, a…",
+    "Nobody…",
+    "On the 8.15 to…"
+   ]
+  },
+  {
+   "label": "The change",
+   "hint": "Something small moves, falls or speaks. Slow it down.",
+   "starters": [
+    "Then the…",
+    "For a second,",
+    "and…"
+   ]
+  },
+  {
+   "label": "The close-up",
+   "hint": "Zoom in: hands, faces, a detail that only you have noticed",
+   "starters": [
+    "(I counted…)",
+    "as if…",
+    "He nods. We…"
+   ]
+  },
+  {
+   "label": "The last image",
+   "hint": "Stop early. One concrete thing, and no explanation",
+   "starters": [
+    "We'll never know…",
+    "But on my…",
+    "And all day,"
+   ]
+  }
+ ],
+ "checklist": [
+  "Everything happens within **a few minutes**, in one place.",
+  "I don't explain the feeling, and I don't use words like *beautiful*, *sad* or *amazing*.",
+  "My last line is an **image** that somebody could draw.",
+  "I read my poem **aloud** and moved at least one line break afterwards."
+ ],
+ "improve": "Take a line that explains something and replace it with something we can see (for example: *people can be so kind* → *eleven hands shoot out at once*)."
+}

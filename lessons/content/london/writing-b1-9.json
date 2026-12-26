@@ -1,0 +1,286 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "Mind the Gap",
+ "poet": {
+  "title": "Meet a voice: “Mind the gap!”",
+  "text": [
+   "On the London Underground, there's sometimes a space between the train and the platform. That's why a voice says: “Mind the gap!” Millions of people hear these words, and many of them don't really listen any more.",
+   "Margaret McCollum listened. At Embankment station, the voice belonged to her husband, an actor called Oswald Laurence. After he died in 2007, she sometimes sat on the platform and waited for the next train, just to hear him again.",
+   "One day in 2012, there was a new system, and Oswald's voice was gone. Margaret asked if she could have a copy of the recording. The Underground gave her one, and then did even more: they brought his voice back to Embankment.",
+   "The same three words. For most people, they're a warning. For Margaret, they were much more."
+  ]
+ },
+ "task": "Write a **poem with a refrain**: one short line that **comes back** at the end of every verse. Choose words that you hear again and again: an announcement, a sign, or something that your family or your teachers always say (*Shoes off! · Have you got your keys? · Five more minutes!*). Tell a **small story** around them. At the end, your refrain should **mean something new**. You can use rhymes, but you don't have to.",
+ "words": [
+  60,
+  110
+ ],
+ "model": {
+  "title": "Mind the Gap",
+  "parts": [
+   {
+    "label": "The place",
+    "text": "The doors slide open. In we go.\nIt's late, it's hot, the train is slow.\nMy friend and I don't say hello.\nMind the gap.",
+    "note": "Here, the **refrain** is an announcement: be careful, there's a space! The three long lines **rhyme**: *go, slow, hello*."
+   },
+   {
+    "label": "The problem",
+    "text": "There is an empty seat between\nmy bag and Zoe's magazine,\nthe biggest gap I've ever seen.\nMind the gap.",
+    "note": "The same words, but now the gap is an **empty seat**. Something is wrong."
+   },
+   {
+    "label": "What happened",
+    "text": "We had a fight about a game.\nI shouted first. She did the same.\nIt's hard to say who was to blame.\nMind the gap.",
+    "note": "Now it's a gap between **two friends**. The poem doesn't say *I was sad*. You can feel it."
+   },
+   {
+    "label": "The change",
+    "text": "The train stops – bump! – and from her lap\nher lunch flies out and hits my cap.\nShe laughs. I laugh. There is no gap.\nWhat gap?",
+    "note": "*Bump!* is a **sound word**. And at the end, the refrain **changes**, because everything has changed."
+   }
+  ]
+ },
+ "sound": {
+  "intro": "A poem is written for the ear. Turn your sound on: here are three short experiments.",
+  "rhythm": {
+   "text": "In English, the words with the **meaning** are strong: nouns, verbs, adjectives. Little words (*the, is, and, to*) are weak. A long word has one strong syllable: a**NOTH**er, **MORN**ing.",
+   "tap": [
+    "It's *late*, it's *hot*, the *train* is *slow*.",
+    "The *bag* is *full* of *books* and *bread*.",
+    "a·*noth*·er *bus*, a·*noth*·er *day*"
+   ],
+   "same": [
+    "*Trains* *run* *late*.",
+    "The *trains* are *run*·ning *late*.",
+    "The *trains* to the *ci*·ty are *late*."
+   ],
+   "ask": {
+    "q": "Listen again. What stays the same?",
+    "options": [
+     "The time between the strong beats",
+     "The number of syllables",
+     "The number of words"
+    ],
+    "note": "In a poem, the strong beats keep time like a clock, and the weak syllables hurry in between. So count the **beats**, not the syllables!"
+   }
+  },
+  "rhyme": {
+   "text": "Two words rhyme when they sound the same **from the last strong vowel to the end**. The spelling doesn't count!",
+   "labels": [
+    "They rhyme",
+    "They don't"
+   ],
+   "pairs": [
+    [
+     "laugh",
+     "half",
+     0,
+     "The *gh* in *laugh* sounds like *f*, and the *l* in *half* is silent."
+    ],
+    [
+     "great",
+     "meat",
+     1,
+     "*Great* rhymes with *late*. *Meat* rhymes with *feet*."
+    ],
+    [
+     "word",
+     "bird",
+     0,
+     "*Word, bird, heard, third*: different letters, one sound."
+    ],
+    [
+     "love",
+     "move",
+     1,
+     "*Love* rhymes with *above*. *Move* rhymes with *improve*."
+    ],
+    [
+     "phone",
+     "own",
+     0,
+     "*Phone, own, alone, known*: they all rhyme."
+    ],
+    [
+     "own",
+     "town",
+     1,
+     "*Own* rhymes with *phone*. *Town* rhymes with *down*."
+    ],
+    [
+     "said",
+     "paid",
+     1,
+     "*Said* rhymes with *bed*. *Paid* rhymes with *made*."
+    ],
+    [
+     "through",
+     "new",
+     0,
+     "*Through* sounds just like *threw*. It rhymes with *new, blue* and *you*."
+    ]
+   ]
+  },
+  "more": {
+   "title": "✨ Music without rhymes",
+   "text": "Many poems don't rhyme at all, but you can still hear music. Which trick is it?",
+   "items": [
+    {
+     "q": "“Big bags bump along the bus.”",
+     "options": [
+      "Words with the same first sound",
+      "A word that comes back",
+      "A pause"
+     ],
+     "note": "*B, b, b, b*: you can almost hear the bags. The long name for this trick is **alliteration**."
+    },
+    {
+     "q": "“No seat, no space, no air, no phone.”",
+     "options": [
+      "A word that comes back",
+      "Words with the same first sound",
+      "Words that sound like the thing"
+     ],
+     "note": "**Repetition**: every *no* hits the same drum."
+    },
+    {
+     "q": "“The doors hiss shut. The wheels go clack.”",
+     "options": [
+      "Words that sound like the thing",
+      "A pause",
+      "A word that comes back"
+     ],
+     "note": "*Hiss* and *clack* are **sound words**. (The Greek name is *onomatopoeia*.)"
+    },
+    {
+     "q": "“I looked at her. She looked at me. And… nothing.”",
+     "options": [
+      "A pause",
+      "Words with the same first sound",
+      "Words that sound like the thing"
+     ],
+     "note": "The three dots make us wait. **Silence** is music, too."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "id": "refrain",
+    "icon": "🔁",
+    "name": "A refrain",
+    "hint": "One line comes back after every verse.",
+    "fixed": true,
+    "check": "My **refrain** comes back at the end of every verse."
+   },
+   {
+    "id": "beat",
+    "icon": "🥁",
+    "name": "A steady beat",
+    "hint": "The long lines have the same number of strong beats.",
+    "check": "I counted the **strong beats**: most of my long lines have the same number."
+   },
+   {
+    "id": "rhyme",
+    "icon": "🔔",
+    "name": "Rhymes",
+    "hint": "*go / slow / hello*",
+    "check": "My **rhymes** work for the ear, and they make sense in the story."
+   },
+   {
+    "id": "first",
+    "icon": "🔤",
+    "name": "The same first sound",
+    "hint": "*Big bags bump…*",
+    "check": "Somewhere, three or more words begin with the **same sound**."
+   },
+   {
+    "id": "sounds",
+    "icon": "💥",
+    "name": "Sound words",
+    "hint": "*hiss, clack, bump*",
+    "check": "You can hear something in my poem: I used **sound words**."
+   },
+   {
+    "id": "pause",
+    "icon": "⏸️",
+    "name": "A pause",
+    "hint": "Three dots, a dash, or a very short line",
+    "check": "There's a **pause** in the right place."
+   }
+  ],
+  "bank": [
+   "gap · map · cap · lap · nap · snap",
+   "go · slow · know · hello · show",
+   "door · more · before · floor",
+   "wait · late · eight · plate · straight",
+   "light · night · right · quite · polite",
+   "seat · feet · street · meet · repeat",
+   "me · see · key · free · agree",
+   "day · way · say · they · away"
+  ]
+ },
+ "useful": [
+  "Every morning,",
+  "Again and again,",
+  "the same old words:",
+  "as always.",
+  "Nobody listens.",
+  "Suddenly,",
+  "This time,",
+  "And just like that,"
+ ],
+ "think": [
+  "Which words do you hear again and again? Write three or four: at home, at school, on the bus, in a shop…",
+  "Who says them? How does the voice sound: tired, friendly, angry, like a robot?",
+  "What could happen while you hear these words? Think of a small story with a problem.",
+  "How could the same words mean something new at the end?"
+ ],
+ "plan": [
+  {
+   "label": "The place",
+   "hint": "Where are we? Who is there? End with your **refrain**.",
+   "starters": [
+    "The doors…",
+    "Every morning,",
+    "My friend and I…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "Something isn't right. Your **refrain** comes back.",
+   "starters": [
+    "There is…",
+    "Nobody…",
+    "It's the …est … I've ever…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "What happened before? Your **refrain** comes back.",
+   "starters": [
+    "We had…",
+    "I said…",
+    "It's hard to…"
+   ]
+  },
+  {
+   "label": "The change",
+   "hint": "Something happens, and your **refrain** means something new.",
+   "starters": [
+    "Suddenly,",
+    "This time,",
+    "And just like that,"
+   ]
+  }
+ ],
+ "checklist": [
+  "My poem tells a small story with a problem.",
+  "I show the feelings with details. I don't just name them (*sad, happy*).",
+  "At the end, my refrain **means something new**, or it changes a little.",
+  "I read my poem **aloud** and changed one line because of its sound."
+ ],
+ "improve": "Find a line that's too long and make it shorter (for example: *I was the first person who started to shout* → *I shouted first*)."
+}

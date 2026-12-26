@@ -1,0 +1,264 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "My Street at Eight",
+ "poet": {
+  "title": "Meet London's singing bells",
+  "text": [
+   "London has a very old song about its churches. In this song, the bells can talk! Every church says something in its own music:",
+   "> Oranges and lemons,\nSay the bells of St Clement's.",
+   "There was already a song with this name in 1665. Children changed the words again and again, and added more churches. One long version has 15!",
+   "Your street has music, too. Can you hear it?"
+  ]
+ },
+ "task": "Write a **poem about the sounds of a morning**: at home, in your street or on your way to school. Write **pairs of lines**: two lines that belong together. Use **sound words** (*tick, beep, splash*), and finish with a **surprise**! Rhymes are fun, but you don't have to use them. Please don't write your address.",
+ "words": [
+  35,
+  70
+ ],
+ "model": {
+  "title": "My Street at Eight",
+  "parts": [
+   {
+    "label": "At home",
+    "text": "The clock goes tick, the clock goes tock,\nmy neighbour's door goes knock, knock, knock.",
+    "note": "**Sound words**: *tick, tock, knock*. You can hear them! *Tock* and *knock* **rhyme**: they sound the same at the end."
+   },
+   {
+    "label": "In the street",
+    "text": "The big red bus goes beep, beep, beep,\nbut Mr Black is still asleep.\n\nThe rain goes drip, the rain goes drop,\nI run and run. “Hey, driver! Stop!”",
+    "note": "Every line has **four strong beats**: *The **rain** goes **drip**, the **rain** goes **drop***. You can clap it."
+   },
+   {
+    "label": "Surprise!",
+    "text": "But where's my class? Where's Mrs Gray?\nOh no… there is no school today!",
+    "note": "The last two lines are a **surprise**. *Gray* and *today* look different, but they rhyme."
+   }
+  ]
+ },
+ "sound": {
+  "intro": "A poem is music made of words. Turn your sound on and try three small experiments!",
+  "rhythm": {
+   "text": "English words have strong and weak parts: **LON**don, to**DAY**. In a poem, the strong parts are the drum.",
+   "tap": [
+    "*Lon*·don / to·*day* / um·*brel*·la / a·*sleep*",
+    "The *clock* goes *tick*, the *clock* goes *tock*,",
+    "The *bus* is *big*, the *bus* is *red*."
+   ],
+   "same": [
+    "*Rain* *falls* *here*.",
+    "The *rain* is *fall*·ing *here*.",
+    "The *rain* is *fall*·ing in *Lon*·don."
+   ],
+   "ask": {
+    "q": "What is the same in all three lines?",
+    "options": [
+     "Three strong beats",
+     "The number of words",
+     "The number of letters"
+    ],
+    "note": "Three strong beats every time! The small, weak parts run quickly between them."
+   }
+  },
+  "rhyme": {
+   "text": "Two words rhyme when they **sound** the same at the end. Don't look at the letters: listen!",
+   "labels": [
+    "They rhyme",
+    "They don't"
+   ],
+   "pairs": [
+    [
+     "late",
+     "eight",
+     0,
+     "Different letters, the same sound!"
+    ],
+    [
+     "home",
+     "come",
+     1,
+     "*Home* rhymes with *Rome*. *Come* rhymes with *drum*."
+    ],
+    [
+     "blue",
+     "shoe",
+     0,
+     "*Blue, shoe, two, you*: they all rhyme."
+    ],
+    [
+     "good",
+     "food",
+     1,
+     "*Good* rhymes with *wood*. *Food* has a long sound: *fooood*."
+    ],
+    [
+     "chair",
+     "bear",
+     0,
+     "*Chair, bear, there*: three spellings, one sound."
+    ],
+    [
+     "cow",
+     "snow",
+     1,
+     "*Cow* rhymes with *now*. *Snow* rhymes with *go*."
+    ],
+    [
+     "said",
+     "bed",
+     0,
+     "*Said* rhymes with *red* and *bed*."
+    ],
+    [
+     "five",
+     "give",
+     1,
+     "*Five* rhymes with *drive*. *Give* rhymes with *live* (I live in London)."
+    ]
+   ]
+  },
+  "more": {
+   "title": "💥 Music without rhymes",
+   "text": "Some words sound like the thing: *beep, splash*. And when a word comes back, it is an **echo**.",
+   "items": [
+    {
+     "q": "I jump into the pool: …!",
+     "options": [
+      "splash",
+      "tick",
+      "ring"
+     ],
+     "note": "*Splash!* You can hear the water."
+    },
+    {
+     "q": "The cat is happy on my sofa: …",
+     "options": [
+      "purr",
+      "beep",
+      "bang"
+     ],
+     "note": "*Purr* is long and soft, like a happy cat."
+    },
+    {
+     "q": "Somebody closes the door, and all the windows shake: …!",
+     "options": [
+      "bang",
+      "drip",
+      "buzz"
+     ],
+     "note": "*Bang!* is short, hard and loud."
+    },
+    {
+     "q": "Where is the echo?",
+     "options": [
+      "I wait and wait and wait.",
+      "I wait for the bus.",
+      "The bus is ten minutes late."
+     ],
+     "note": "*Wait and wait and wait*: now the reader waits, too!"
+    }
+   ]
+  },
+  "tools": [
+   {
+    "id": "sounds",
+    "icon": "💥",
+    "name": "Sound words",
+    "hint": "*tick, beep, splash*",
+    "fixed": true,
+    "check": "I used three or more **sound words**."
+   },
+   {
+    "id": "beat",
+    "icon": "🥁",
+    "name": "Strong beats",
+    "hint": "You can clap your lines.",
+    "check": "I clapped my lines, and I can hear the **strong beats**."
+   },
+   {
+    "id": "rhyme",
+    "icon": "🔔",
+    "name": "Rhymes",
+    "hint": "*tock / knock* at the end of two lines",
+    "check": "Some of my lines **rhyme** (for the ear, not for the eye)."
+   },
+   {
+    "id": "echo",
+    "icon": "🔁",
+    "name": "An echo",
+    "hint": "One word comes back: *knock, knock, knock*",
+    "check": "One word comes back like an **echo**."
+   },
+   {
+    "id": "quiet",
+    "icon": "🤫",
+    "name": "A quiet moment",
+    "hint": "A very short line, or three dots…",
+    "check": "There is a **quiet moment** in my poem."
+   }
+  ],
+  "bank": [
+   "clock · tock · knock · sock",
+   "beep · asleep · keep · sheep",
+   "drop · stop · shop · hop",
+   "day · today · play · say · away",
+   "late · eight · wait · great",
+   "car · far · star · are",
+   "bed · red · said · head",
+   "rain · train · plane · brain"
+  ]
+ },
+ "useful": [
+  "The clock goes…",
+  "The rain goes…",
+  "beep · ring · buzz · bang · splash",
+  "… is still asleep.",
+  "I run and run.",
+  "But where's…?",
+  "Oh no…",
+  "Shh! Listen!"
+ ],
+ "think": [
+  "What can you hear at home in the morning? Write three things.",
+  "What can you hear in the street, or on your way to school?",
+  "Which sound do you love? Which sound do you hate?",
+  "What could be the surprise at the end? (A mistake? An animal? Something funny?)"
+ ],
+ "plan": [
+  {
+   "label": "At home",
+   "hint": "Two lines: what do you hear first?",
+   "starters": [
+    "The clock goes…",
+    "My phone goes…",
+    "Somebody…"
+   ]
+  },
+  {
+   "label": "In the street",
+   "hint": "Two or four lines: cars, birds, people, rain…",
+   "starters": [
+    "The bus goes…",
+    "The birds…",
+    "I run and…"
+   ]
+  },
+  {
+   "label": "Surprise!",
+   "hint": "The last two lines: what is different today?",
+   "starters": [
+    "But where's…?",
+    "Oh no…",
+    "And then…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My lines come in **pairs**.",
+  "My last two lines are a **surprise**.",
+  "I read my poem **aloud**, slowly, and it sounds good."
+ ],
+ "improve": "Change one easy verb into a sound (for example: *the door closes* → *the door goes bang*)."
+}

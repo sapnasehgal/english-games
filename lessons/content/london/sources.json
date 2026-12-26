@@ -141,6 +141,28 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    "excerpt",
+    {
+     "who": "London Museum",
+     "title": "Oranges and Lemons",
+     "url": "https://www.londonmuseum.org.uk/visit/families/rhymes-in-time/oranges-and-lemons/",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Onomatopoeia",
+     "url": "https://poets.org/glossary/onomatopoeia",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Rhyme",
+     "url": "https://poets.org/glossary/rhyme",
+     "accessed": "26 December 2026"
+    }
    ]
   },
   "B1": {
@@ -286,6 +308,35 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "BBC News",
+     "title": "Mind the Gap Tube announcement returns after wife's plea",
+     "url": "https://www.bbc.co.uk/news/uk-england-london-21719848",
+     "year": "2013",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "CBS News",
+     "title": "“Mind the Gap” announcer's widow brings back husband's voice on London's Tube",
+     "url": "https://www.cbsnews.com/news/mind-the-gap-announcers-widow-brings-back-husbands-voice-on-londons-tube",
+     "year": "2013",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "refrain",
+     "url": "https://dictionary.cambridge.org/dictionary/english/refrain",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Alliteration",
+     "url": "https://poets.org/glossary/alliteration",
+     "accessed": "26 December 2026"
+    }
    ]
   },
   "B2": {
@@ -435,6 +486,35 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    "excerpt",
+    {
+     "who": "Academy of American Poets",
+     "title": "Limerick (with the text of Lear's poem)",
+     "url": "https://poets.org/glossary/limerick",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Lear, E.",
+     "title": "A Book of Nonsense. Public domain text from Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/13646",
+     "year": "1846",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "The Edward Lear Society",
+     "title": "Biography",
+     "url": "https://edwardlearsociety.org/biography/",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "University of Kansas Libraries",
+     "title": "Edward Lear (1812–1888)",
+     "url": "https://exhibits.lib.ku.edu/exhibits/show/gould/art/edward_lear",
+     "accessed": "26 December 2026"
+    }
    ]
   },
   "C1": {
@@ -589,6 +669,39 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "Poems on the Underground",
+     "title": "About Us",
+     "url": "https://poemsontheunderground.org/about-us",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Enjambment",
+     "url": "https://poets.org/glossary/enjambment",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Rhyme",
+     "url": "https://poets.org/glossary/rhyme",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Assonance",
+     "url": "https://poets.org/glossary/assonance",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Free Verse",
+     "url": "https://poets.org/glossary/free-verse",
+     "accessed": "26 December 2026"
+    }
    ]
   },
   "C2": {
@@ -826,6 +939,40 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    "quoted",
+    {
+     "who": "Penguin",
+     "title": "Lucas Jones",
+     "url": "https://www.penguin.co.uk/authors/318941/lucas-jones",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Rhyme",
+     "url": "https://poets.org/glossary/rhyme",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Free Verse",
+     "url": "https://poets.org/glossary/free-verse",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Meter",
+     "url": "https://poets.org/glossary/meter",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Repetition",
+     "url": "https://poets.org/glossary/repetition",
+     "accessed": "26 December 2026"
+    }
    ]
   }
  }

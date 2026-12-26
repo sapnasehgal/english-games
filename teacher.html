@@ -112,21 +112,21 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261226b"></script>
+<script src="shared/passport.js?v=20261226c"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261226b"></script>
+<script src="shared/cove-auth.js?v=20261226c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const db = () => Cove.Auth.supabase;
 const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
 const place = (id) => (Cove.PLACES || []).find((p) => p.id === id) || { id, name: id, flag: "" };
-const placeName = (id) => id === "cove" ? "The Cove Stage: opening show" : String(id).startsWith("country:") ? place(id.slice(8)).name + " (country stamp)" : String(id).startsWith("stage:") ? (id === "stage:cove" ? "The Cove Stage: opening show" : id === "stage:poem" ? "The Cove Stage: own poem" : "The Cove Stage: " + place(id.slice(6)).name) + " (own talk)" : place(id).name;
+const placeName = (id) => id === "cove" ? "The Cove Stage: opening show" : String(id).startsWith("country:") ? place(id.slice(8)).name + " (country stamp)" : String(id).startsWith("stage:") ? (id === "stage:cove" ? "The Cove Stage: opening show" : Cove.poemPlace(String(id).slice(6)) ? "The Cove Stage: own poem, " + place(Cove.poemPlace(id.slice(6))).name : "The Cove Stage: " + place(id.slice(6)).name) + " (own talk)" : place(id).name;
 const day = (d) => d ? new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
 const when = (d) => d ? new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
@@ -444,7 +444,7 @@ function moreHTML(s) {
   }).join("");
   return `<div class="stampgrid">${placesHTML}</div>
     <div class="cardrow" data-cards="${s.id}"></div>
-    ${stageTalks(s.id).length ? `<p style="margin:10px 0 0">🎭 <b>Own talks on The Cove Stage:</b> ${stageTalks(s.id).map((x) => `${x.place_id === "stage:cove" ? "opening show" : x.place_id === "stage:poem" ? "own poem" : esc(place(x.place_id.slice(6)).name)} ${x.level} (${day(x.earned_on + "T12:00")})`).join(" · ")}</p>` : ""}
+    ${stageTalks(s.id).length ? `<p style="margin:10px 0 0">🎭 <b>Own talks on The Cove Stage:</b> ${stageTalks(s.id).map((x) => `${x.place_id === "stage:cove" ? "opening show" : Cove.poemPlace(x.place_id.slice(6)) ? "own poem, " + esc(place(Cove.poemPlace(x.place_id.slice(6))).name) : esc(place(x.place_id.slice(6)).name)} ${x.level} (${day(x.earned_on + "T12:00")})`).join(" · ")}</p>` : ""}
     ${accessHTML(s.id)}
     ${p ? `<div class="row" style="margin-top:12px"><label for="nick-${s.id}"><b>Nickname</b></label><input id="nick-${s.id}" value="${esc(p.nickname)}" maxlength="16"><button class="btn small" type="button" data-nick="${s.id}">Rename</button><span id="nickmsg-${s.id}"></span></div>
     <p class="muted" style="margin:8px 0 0;font-size:13px">Member since ${day(p.member_since)}${s.email ? " · login: " + esc(s.email) : ""}</p>` : `<p class="muted">No profile yet${s.email ? " · login: " + esc(s.email) : ""}${s.created_at ? " · account made " + day(s.created_at) : ""}.</p>`}`;
@@ -522,6 +522,7 @@ async function openCard(kind, d) {
     if (lesson && lesson.title) items.push(["Task", (lesson.title + "\n" + (lesson.task || "")).replace(/\*/g, "")]);
     (n.think || []).forEach((a, i) => a && items.push([((lesson && lesson.think && lesson.think[i]) || "Idea " + (i + 1)).replace(/\*/g, ""), a]));
     (n.plan || []).forEach((a, i) => a && items.push(["Plan · " + ((lesson && lesson.plan && lesson.plan[i] && lesson.plan[i].label) || "part " + (i + 1)), a]));
+    if (Array.isArray(n.tools) && n.tools.length) items.push(["Sound tools in their poem", n.tools.map((t) => (t.done ? "✓ " : "– ") + t.name).join("\n")]);   // the guided poem (Dec 26)
     if (n.before || n.after) items.push(["Sentence they improved", `Before: ${n.before || ""}\nAfter: ${n.after || ""}`]);
   } else if (onStage) {
     const show = n.stage === "poem" ? null : (await stageShows()).find((x) => x.id === n.stage), topic = show && [show.turn, show.turn2].find((x) => x && x.title === n.title);

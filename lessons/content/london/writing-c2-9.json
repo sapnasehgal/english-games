@@ -1,0 +1,297 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "The Two of Me",
+ "poet": {
+  "title": "Meet a poet: Lucas Jones",
+  "text": [
+   "“Did the dream come true?” asks the six-year-old in the mirror, and the grown-up answers: “Yeah, we made it.” It's a lie, of course, and the child knows it. That's how “The Child in the Mirror” begins, a poem by Lucas Jones, an actor and poet who lives in London.",
+   "Listen to how it's made. Almost the whole first half hangs on a single vowel: *too, room, you, truth, cool, do, choose, drew*. Some of these words rhyme perfectly, others only almost, and you hardly notice, because it sounds like somebody talking.",
+   "And listen out for one little question: “Did we do it?” At the beginning, the child asks it. Who asks it at the end, and whom?"
+  ]
+ },
+ "clips": [
+  {
+   "title": "Lucas Jones: “The Child in the Mirror” (2026)",
+   "youtube": "1MMPMUSA7FA",
+   "channel": "Lucas Jones",
+   "kind": "poem",
+   "task": "Listen twice: first for the story, then for the sound. Which rhymes hide in the middle of a sentence?"
+  }
+ ],
+ "task": "Write a poem for **two voices: you, and another you**. The other one may be six or eighty, or the one who took the other road: who stayed, said yes, never gave up the piano. Let the two of you **talk**: questions and answers, a letter and its reply, an argument in the kitchen. Make it sound like **real speech**, hide at least two **rhymes inside your lines**, and leave **one silence** where the truth is.",
+ "words": [
+  110,
+  200
+ ],
+ "model": {
+  "title": "Dear Me, Aged Seven",
+  "parts": [
+   {
+    "label": "The easy questions",
+    "text": "You ask if we are tall. We're tall\nenough to reach the biscuits, which is all\nyou wanted it for.\nYou ask about the dog. There isn't one.\nThere is a cactus, and its name is Dog.\nIt never fetches, but it never runs.",
+    "note": "It's a reply to a letter that we never see, so we hear **two voices** although only one is speaking. *Tall / all* is a full rhyme, *one / runs* a **slant rhyme**: it only almost matches."
+   },
+   {
+    "label": "The honest answers",
+    "text": "You ask, in green felt pen, if we are brave.\nLast week, I gave\na stranger at the bus stop my umbrella\nand walked home soaked, and secretly quite proud.\nDoes that count? You'd have said so. And out loud.\nYou ask if we live on the moon yet. No.\nThe rent is worse up there. We have a room\nabove a shop that mends old phones, and Dog\ngets all the sun.",
+    "note": "The rhythm is the rhythm of **talking**: full stops in the middle of a line, a short line, a joke about the rent. *Moon / room* rhymes only almost, and it's hidden **inside** the lines."
+   },
+   {
+    "label": "The question that matters",
+    "text": "And then, in letters bigger than the rest:\nIS IT GOOD?\n\nI've read that line so often that the fold\nhas worn the paper thin. I've tried out *fine*.\nI've tried *it's complicated*. But you're seven.\nYou want it plain.",
+    "note": "After the question comes an empty line: that's the **silence**. Then *line, thin, fine, plain*: four words that nearly rhyme, like four answers that are nearly right."
+   },
+   {
+    "label": "The last word",
+    "text": "It's good.\n\nIt's not the moon. But from our kitchen window,\non a clear night, if you lean out (we can: we're tall),\nyou see it, whole,\nabove the launderette.\n\nCome here. I'll lift you up.",
+    "note": "Two small words stand alone, and they carry the most weight. *The moon* and *tall* **come back, changed**."
+   }
+  ]
+ },
+ "sound": {
+  "intro": "Some poems don't march, they talk. Turn your sound on, and hear what holds them together.",
+  "rhythm": {
+   "text": "Say these lines as you'd say them to a friend across the table. Mark only the syllables that you would really stress. (That's where the poem gets its beat: from **ordinary speech**.)",
+   "tap": [
+    "The *rent* is *worse* up *there*.",
+    "You *want* it *plain*. / It's *good*.",
+    "I *bought* the *bread*, the *milk*, the *cheese*, the *tea*."
+   ],
+   "ask": {
+    "q": "The last line is only a shopping list, but Shakespeare would have recognised its beat. Why?",
+    "options": [
+     "It has five beats: da DUM da DUM da DUM da DUM da DUM",
+     "It has a rhyme in the middle",
+     "It has ten words, like every sonnet"
+    ],
+    "note": "That's an *iambic pentameter*, the line that Shakespeare used again and again. Everyday English falls into it surprisingly easily. And when something important comes, break it: *It's good.*"
+   }
+  },
+  "rhyme": {
+   "text": "A **slant rhyme** only almost matches (*thin / fine*). Put it **inside** a line instead of at the end, and it holds the poem together without jingling.",
+   "labels": [
+    "Full rhyme",
+    "Slant rhyme",
+    "Only for the eye"
+   ],
+   "pairs": [
+    [
+     "thin",
+     "fine",
+     1,
+     "The last consonant matches, the vowel doesn't."
+    ],
+    [
+     "quay",
+     "tea",
+     0,
+     "*Quay* sounds exactly like *key*."
+    ],
+    [
+     "moon",
+     "room",
+     1,
+     "Here, the vowel matches, and *n* and *m* are close neighbours."
+    ],
+    [
+     "anger",
+     "danger",
+     2,
+     "*Anger* has a hard *g*. *Danger* rhymes with *stranger*."
+    ],
+    [
+     "colonel",
+     "journal",
+     0,
+     "*Colonel* sounds exactly like *kernel*. The spelling is no help at all."
+    ],
+    [
+     "whole",
+     "tall",
+     1,
+     "From the last verse of the model: only the *l* holds them together."
+    ],
+    [
+     "bough",
+     "cough",
+     2,
+     "*Bough* (a big branch) rhymes with *cow*, *cough* with *off*."
+    ],
+    [
+     "heir",
+     "stare",
+     0,
+     "The *h* in *heir* is silent: it sounds just like *air*."
+    ]
+   ]
+  },
+  "more": {
+   "title": "🔗 Hidden rhymes, echoes and silence",
+   "text": "What are these lines up to?",
+   "items": [
+    {
+     "q": "“I said I'd stay, then packed before the day was grey.” Where's the music?",
+     "options": [
+      "The rhymes sit inside the line",
+      "Every word begins with the same sound",
+      "There isn't any: it's prose"
+     ],
+     "note": "*Stay, day, grey*: an **internal rhyme**. You feel it before you notice it."
+    },
+    {
+     "q": "“We don't talk about the piano. / We don't talk about the piano. / We sold the piano.” Why say it twice?",
+     "options": [
+      "So that the third line hits harder",
+      "In case the reader wasn't listening",
+      "To make the poem longer"
+     ],
+     "note": "**Repetition** builds an expectation. The art lies in breaking it."
+    },
+    {
+     "q": "“In reply to your letter of 3 March: no, there is no dog.” Why is this funny in a letter to a seven-year-old?",
+     "options": [
+      "The tone is far too official for the reader",
+      "The date is wrong",
+      "Dogs are always funny"
+     ],
+     "note": "Two **registers** collide: the office and the nursery. That's a kind of music for the mind."
+    },
+    {
+     "q": "“It's good.” stands alone, with white space above and below. What does the space do?",
+     "options": [
+      "It makes us wait, so that two small words become heavy",
+      "It shows that a line has been cut",
+      "It turns the poem into a letter"
+     ],
+     "note": "On a stage, white space is **silence**. Hold it for two whole seconds. The audience isn't bored: it's thinking."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "id": "voices",
+    "icon": "🗣️",
+    "name": "Two voices",
+    "hint": "You, and another you",
+    "fixed": true,
+    "check": "You can tell the **two voices** apart without *he said, she said*."
+   },
+   {
+    "id": "inside",
+    "icon": "🔗",
+    "name": "Rhymes inside the line",
+    "hint": "*stay … day … grey*",
+    "fixed": true,
+    "check": "At least two rhymes, full or slant, are hidden **inside** my lines."
+   },
+   {
+    "id": "silence",
+    "icon": "🤫",
+    "name": "A silence",
+    "hint": "A line on its own, with space around it",
+    "fixed": true,
+    "check": "There's one real **silence**, and it stands where the truth is."
+   },
+   {
+    "id": "slant",
+    "icon": "🌓",
+    "name": "Slant rhymes at the end",
+    "hint": "*one / runs, thin / fine*",
+    "check": "Some of my line endings match **only almost**, and that's on purpose."
+   },
+   {
+    "id": "echo",
+    "icon": "🔁",
+    "name": "An echo that changes",
+    "hint": "*We don't talk about… · We sold…*",
+    "check": "A phrase **comes back, changed**."
+   },
+   {
+    "id": "register",
+    "icon": "🎚️",
+    "name": "Two registers",
+    "hint": "Stiff and official next to small and silly",
+    "check": "Two **registers** collide somewhere, on purpose."
+   },
+   {
+    "id": "five",
+    "icon": "🎭",
+    "name": "Shakespeare's five beats",
+    "hint": "*I bought the bread, the milk, the cheese, the tea.*",
+    "check": "At least two of my lines have **five beats**, and they still sound like speech."
+   }
+  ],
+  "bankTitle": "Slant-rhyme bank",
+  "bank": [
+   "n: thin · fine · plain · alone · again",
+   "m: home · room · time · calm · name",
+   "l: tall · whole · small · smile · still",
+   "t: late · light · quiet · forget · not",
+   "th: truth · mouth · both · breath · path",
+   "ng: young · long · wrong · bring · song"
+  ]
+ },
+ "useful": [
+  "You ask if… . We do.",
+  "Strictly speaking,",
+  "If it's any comfort,",
+  "Don't look at me like that.",
+  "What nobody told you is that…",
+  "You'd be surprised how…",
+  "Ask me something easier.",
+  "I'd like to say yes."
+ ],
+ "think": [
+  "Which other you would you like to talk to: aged six, aged eighty, or the one who took the other road? Where do you two meet?",
+  "What would that person ask first? And which question would come last, because it matters most?",
+  "What would you have to admit? What are you secretly proud of?",
+  "How do the two voices differ: in their words, their jokes, the length of their sentences?"
+ ],
+ "plan": [
+  {
+   "label": "The easy questions",
+   "hint": "Start lightly, in the middle of the conversation. We should hear at once that there are two of you.",
+   "starters": [
+    "You ask if…",
+    "So you're…",
+    "Don't look at me like that."
+   ]
+  },
+  {
+   "label": "The honest answers",
+   "hint": "Concrete things instead of big words: a bus stop, an umbrella, the rent",
+   "starters": [
+    "Last week, I…",
+    "Strictly speaking,",
+    "What nobody told you is that…"
+   ]
+  },
+  {
+   "label": "The question that matters",
+   "hint": "The one that you've both been avoiding. Leave a **silence** around it.",
+   "starters": [
+    "And then,",
+    "I've tried…",
+    "You want it plain."
+   ]
+  },
+  {
+   "label": "The last word",
+   "hint": "Something from the beginning comes back, changed.",
+   "starters": [
+    "It's not … . But…",
+    "If you…,",
+    "Come here."
+   ]
+  }
+ ],
+ "checklist": [
+  "It sounds like somebody **talking**. I said it aloud and cut whatever I'd never say.",
+  "My details are small and concrete (*the biscuits*, not *my dreams*).",
+  "Something from the beginning **comes back, changed**, at the end."
+ ],
+ "improve": "Take a line that sounds like *a poem* and make it sound like you (for example: *my heart was filled with pride* → *secretly quite proud*)."
+}

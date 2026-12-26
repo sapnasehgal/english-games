@@ -286,12 +286,12 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261226b"></script>
+<script src="shared/passport.js?v=20261226c"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261226b"></script>
+<script src="shared/cove-auth.js?v=20261226c"></script>
 <script>
 /* THE COVE STAGE (Dec 25, 2026, Dr. Sapna's idea): the same setup as The Cove Cinema, for short talks that are funny or uplifting (B1 and up).
    Stage pass = a finished Speaking activity at that place and level (Cove.stage in shared/passport.js); the opening shows are open to everybody from their level on.
@@ -306,8 +306,8 @@ const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const LV = Cove.LEVELS;
 Cove.sound.bindButton($('sound'));
-const flag = (id) => (id === 'cove' || id === 'poem' ? '<img src="shared/brand/shell-mark.png" alt="">' : Cove.flagSVG(id, 0, 0, 30, 20).replace('<svg ', '<svg aria-hidden="true" '));
-const place = (id) => (id === 'cove' ? { id, name: 'Opening show' } : id === 'poem' ? { id, name: 'Your own poem' } : Cove.PLACES.find((p) => p.id === id));
+const flag = (id) => (id === 'cove' ? '<img src="shared/brand/shell-mark.png" alt="">' : Cove.flagSVG(Cove.poemPlace(id) || id, 0, 0, 30, 20).replace('<svg ', '<svg aria-hidden="true" '));
+const place = (id) => (id === 'cove' ? { id, name: 'Opening show' } : Cove.poemPlace(id) ? { id, name: 'Your poem · ' + place(Cove.poemPlace(id)).name } : Cove.PLACES.find((p) => p.id === id));
 $('ukFlag').innerHTML = flag('london') + 'UK: <b>theatre</b>'; $('usFlag').innerHTML = flag('newyork') + 'US: <b>theater</b>';
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const min = (s) => (s.text ? 15 : LV.indexOf(s.level) >= 3 ? 45 : 30), target = (s) => (s.text ? 150 : 60), longest = (s) => (s.text ? 180 : 120);   // seconds of an own talk; s.text = a poem: three minutes, as at a poetry slam
@@ -440,7 +440,7 @@ function programme() {
     <div class="sides"><div><b>Yes, because…</b><ul>${li(s.debate.yes)}</ul></div><div><b>No, because…</b><ul>${li(s.debate.no)}</ul></div></div>
     <p style="margin-bottom:0"><b>Talk about it</b> with your class or your family:</p><ol>${li(s.debate.ask)}</ol>
     <p><b>In class:</b> make two teams, “Yes” and “No”. After five minutes, change sides!</p></details>` : '';
-  const write = s.write ? `<p class="write"><a class="btn ghost" href="lessons/writing.html?place=newyork&amp;lesson=${Cove.POEM}">✍️ Write your own poem</a></p>` : '';
+  const write = s.write ? `<p class="write"><a class="btn ghost" href="lessons/writing.html?place=${s.write === true ? 'newyork' : s.write}&amp;level=${s.level}&amp;lesson=${Cove.POEM}">✍️ Write your own poem</a></p>` : '';
   return `<article class="paper"><p class="eyebrow">${PROG(s)} · ${esc(place(s.place).name)} · ${s.level}</p><h2>${esc(s.title)}</h2><p class="by">${esc(s.speaker)} · ${esc(s.kind)}</p>
     <p id="about">${esc(s.about)}</p>
     <p style="margin-bottom:0"><b>Good words to know:</b></p><ul class="words3">${s.words.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)} <i>(ES: ${esc(w.es)} · CA: ${esc(w.ca)})</i></li>`).join('')}</ul>${more}${debate}${write}
@@ -494,7 +494,7 @@ function myAvatar() {
   const p = Cove.Auth.state.profile || Cove.Auth.cachedProfile() || {}, a = p.avatar || {};
   return a.custom ? Cove.AvatarMaker.draw({ ...a.custom, bare: true }) : Cove.Auth.avatarHTML(a);   // bare = without its own background: it stands on our stage
 }
-/* Open mic (Dec 25): the student's own poems from New York's "Write a poem", the newest version from their account (never from the device: somebody else may use it, too) */
+/* Open mic (Dec 25): the student's own poems from "Write a poem" in New York and London, the newest version from their account (never from the device: somebody else may use it, too) */
 let poemsFor = '';
 async function loadPoems() {
   const me = Cove.Auth.state.user && Cove.Auth.state.user.id;
@@ -502,14 +502,14 @@ async function loadPoems() {
   poemsFor = me; poems = [];
   let found = [];
   try {
-    const rows = (await Cove.Auth.getMyWriting()).filter((r) => r.place_id === 'newyork'), first = (r) => (r.first_id && rows.find((x) => x.id === r.first_id)) || r;
-    found = LV.map((level) => rows.find((r) => r.level === level && Number((first(r).notes || {}).lesson) === Cove.POEM && r.text)).filter(Boolean);
+    const rows = (await Cove.Auth.getMyWriting()).filter((r) => Cove.hasPoem(r.place_id)), first = (r) => (r.first_id && rows.find((x) => x.id === r.first_id)) || r;
+    found = LV.flatMap((level) => Cove.POEM_PLACES.map((p) => rows.find((r) => r.place_id === p && r.level === level && Number((first(r).notes || {}).lesson) === Cove.POEM && r.text))).filter(Boolean);
   } catch (e) { return; }   // no connection: no open mic today
-  poems = await Promise.all(found.map(async (r) => ({ id: 'poem-' + r.level, place: 'poem', level: r.level, kind: 'poem', speaker: 'by you', text: r.text,
-    title: await Cove.loadContent(`lessons/content/newyork/writing-${r.level.toLowerCase()}-${Cove.POEM}.json`).then((d) => d.title).catch(() => 'My poem') })));
+  poems = await Promise.all(found.map(async (r) => ({ id: `poem-${r.place_id}-${r.level}`, from: r.place_id, place: Cove.poemStage(r.place_id), level: r.level, kind: 'poem', speaker: 'by you', text: r.text,
+    title: await Cove.loadContent(`lessons/content/${r.place_id}/writing-${r.level.toLowerCase()}-${Cove.POEM}.json`).then((d) => d.title).catch(() => 'My poem') })));
   render();
-  const now = new URLSearchParams(location.search).get('poem');   // coming from the writing page
-  if (now && !act && document.querySelector(`.pass[data-id="poem-${CSS.escape(now)}"]`)) usePass('poem-' + now);
+  const q = new URLSearchParams(location.search), now = poems.find((x) => x.level === q.get('poem') && x.from === (q.get('place') || 'newyork'));   // coming from the writing page
+  if (now && !act && document.querySelector(`.pass[data-id="${now.id}"]`)) usePass(now.id);
 }
 const TIPS = `<details class="nerves"><summary>🦋 Butterflies in your stomach? Stella's three tips</summary><ul><li>Breathe out slowly, twice. It helps your body to calm down.</li><li>Learn your first sentence by heart. After that, it gets easier.</li><li>Made a mistake? Smile and go on. The audience almost never notices.</li></ul></details>`;
 const mayRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
@@ -640,7 +640,7 @@ const SEND = '📮 Send to Dr. Sapna for feedback';
 const takesHTML = (send) => (takes.length ? `<div class="takes">${takes.map((t, i) => `<div class="take">🎧 ${show.text ? 'Poem' : 'Talk'} ${takes.length - i} · ${mmss(t.seconds)} <audio controls src="${t.url}"></audio>${t.sent ? '<b>✅ Sent</b>' : send && canSend(t) ? `<button class="btn ghost" type="button" data-send="${i}">${SEND}</button>` : ''}</div>`).join('')}</div>` : '');
 /* "Can't we give them the option to practice and record for feedback?" (Dr. Sapna, Dec 25): the student listens back, chooses the best talk and sends it.
    One talk per topic and visit, so that she can really listen to all of them. */
-const backTo = () => 'stage.html?' + (show.text ? 'poem=' + show.level : `place=${show.place}&level=${show.level}`);
+const backTo = () => 'stage.html?' + (show.text ? `poem=${show.level}&place=${show.from}` : `place=${show.place}&level=${show.level}`);
 const teacherSend = () => `🧑‍🏫 <b>Teacher view:</b> after a talk, students with an approved permission form see this button next to every recording. What they send arrives on your Teacher page, under 🎤 Talks.<div class="row"><button class="btn ghost" type="button" disabled>${SEND}</button></div>`;
 async function sendHint() {
   const box = $('sendHint'); if (!box) return;
@@ -669,7 +669,7 @@ async function offerSend() {
     $('takesBox').querySelectorAll('[data-send]').forEach((b) => b.addEventListener('click', async () => {
       const t = takes[+b.dataset.send]; $('takesBox').querySelectorAll('[data-send]').forEach((x) => { x.disabled = true; }); b.textContent = 'Sending…';
       try {
-        await Cove.Auth.saveSpeaking({ place: here.text ? 'newyork' : here.place, level: here.level, blob: t.blob, seconds: t.seconds, notes: { stage: here.text ? 'poem' : here.id, title: t.title, cards: t.cards, ...(here.text ? { poem: here.text.slice(0, 4000) } : {}) } });
+        await Cove.Auth.saveSpeaking({ place: here.text ? here.from : here.place, level: here.level, blob: t.blob, seconds: t.seconds, notes: { stage: here.text ? 'poem' : here.id, title: t.title, cards: t.cards, ...(here.text ? { poem: here.text.slice(0, 4000) } : {}) } });
         t.sent = true; sent[[here.id, t.topic].join('/')] = true; Cove.sound.play('good');
         if ($('sendBox') === box) draw(DONE);
       } catch (e) { if ($('sendBox') === box) draw(`😕 We couldn't send it just now. Check your internet and try again.`); }
@@ -725,7 +725,7 @@ function start() {
   render(); loadPoems(); fromLesson();
 }
 let asked = new URLSearchParams(location.search);
-const askedShow = () => (asked && asked.get('place') ? data.shows.find((s) => s.place === asked.get('place') && s.level === asked.get('level')) : null);
+const askedShow = () => (asked && asked.get('place') && !asked.get('poem') ? data.shows.find((s) => s.place === asked.get('place') && s.level === asked.get('level')) : null);
 function notYet() {   // no pass for this show yet: Stella says how to get it
   const s = askedShow();
   return s && !open(s) && s.place !== 'cove' && LV.indexOf(s.level) <= LV.indexOf(targetLevel()) ? `<b>Not yet!</b> First give your talk in <a href="lessons/speaking.html?place=${s.place}&amp;level=${s.level}">🎤 Speaking ${s.level}, ${esc(place(s.place).name)}</a>. Then this show is yours!` : '';

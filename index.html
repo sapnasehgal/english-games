@@ -388,6 +388,8 @@
     /* The logged-in student's avatar jumps to the place they choose */
     .student-avatar:hover { z-index: 30; } .student-avatar:hover .face { transform: scale(1.9); } .student-avatar:hover .student-name { max-width: none; transform: translateY(14px); }
     .student-avatar .student-name { font-size: 10px; padding: 1px 6px; transition: transform .16s ease; }
+    .student-avatar[hidden] { display: none; }
+    .student-avatar.rest .face { display: grid; place-items: center; background: #075384; color: #fff; font-weight: 900; font-size: clamp(9px, 1.15vw, 14px); }
     .student-avatar.me { z-index: 5; transition: left .8s cubic-bezier(.45,0,.55,1), top .8s cubic-bezier(.45,0,.55,1); }
     .student-avatar.me.jumping > * { animation: hop .8s ease-in-out; }
     @keyframes hop { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-70%) scale(1.15); } }
@@ -447,7 +449,7 @@
           <details class="fold" name="about">
             <summary>🎮 Games and points</summary>
             <p>Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>. So do the lessons, 🎟️ <a href="cinema.html">The Cove Cinema</a> and 🎭 <a href="stage.html">The Cove Stage</a>. You can play alone, with a friend on the same device, or online.</p>
-            <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, around the Cove.</p>
+            <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, in the city where they last played.</p>
           </details>
           <details class="fold" name="about">
             <summary>📒 My vocabulary notebook</summary>
@@ -627,8 +629,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
-  <script src="shared/passport.js?v=20261226b"></script>
-  <script src="shared/cove-auth.js?v=20261226b"></script>
+  <script src="shared/passport.js?v=20261226c"></script>
+  <script src="shared/cove-auth.js?v=20261226c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -999,13 +1001,14 @@
       ["nationality", "From"], ["languages", "Speaks"], ["favourite_animal", "Favourite animal"], ["favourite_food", "Favourite food"],
       ["hobbies", "Hobbies"], ["dream_job", "Dream job"], ["dream_place", "Would love to visit"]
     ];
-    function playerMore(r, isMe) {
+    function playerMore(r, isMe, city) {
       const d = r.details || {};
       const val = (v) => escHTML(Array.isArray(v) ? v.join(", ") : v);
       const facts = DIR_LABELS.filter(([k]) => d[k] && (!Array.isArray(d[k]) || d[k].length))
         .map(([k, label]) => `<li><b>${label}:</b> ${val(d[k])}</li>`).join("");
       return `<span class="more" aria-hidden="true"><span class="big">${studentAvatarHTML(r.avatar)}</span><strong>${r.teacher ? "🧑‍🏫 " : ""}${escHTML(r.nickname || "Explorer")}</strong>`
         + (r.teacher ? `<span class="lvl">Teacher</span>` : d.level ? `<span class="lvl">Level ${escHTML(d.level)}${isMe ? " · ⭐ That's you!" : ""}</span>` : isMe ? `<span class="lvl">⭐ That's you!</span>` : "")
+        + (city ? `<span class="pl">📍 Last played in ${city}</span>` : "")
         + (d.blurb ? `<span class="blurb">${escHTML(d.blurb)}</span>` : "")
         + (facts ? `<ul class="facts">${facts}</ul>` : "")
         + `<span class="gm">${isMe ? "Tap to edit your profile" : "🌍 More in Meet Other Players"}</span></span>`;
@@ -1018,17 +1021,22 @@
       let data = [];
       if (Cove.Auth.state.user) {
         const since = new Date(); since.setDate(since.getDate() - 61); // about 2 months
-        const result = await Cove.Auth.supabase
-          .from("public_profiles")
-          .select("id,nickname,avatar,last_active_at")
-          .gte("last_active_at", since.toISOString())
-          .order("last_active_at", { ascending: false })
-          .limit(20);
+        const ask = (cols) => Cove.Auth.supabase.from("public_profiles").select(cols)
+          .gte("last_active_at", since.toISOString()).order("last_active_at", { ascending: false }).limit(300);
+        let result = await ask("id,nickname,avatar,last_active_at,last_place");
+        if (result.error) result = await ask("id,nickname,avatar,last_active_at");   // before update 22: everybody around the Cove
         if (!result.error && result.data) data = result.data;
       }
       const me = currentProfile();
       const myId = Cove.Auth.state.user?.id;
-      if (me) data = [{ ...me, id: myId, me: true }, ...data.filter((student) => student.id !== myId)].slice(0, 20);
+      if (me) data = [{ ...me, id: myId, me: true }, ...data.filter((student) => student.id !== myId)];
+      // Every city shows its newest players; the others are counted in a "+12" next to it (placeStudentsClear)
+      const crowd = {};
+      data = data.filter((student) => {
+        const id = cityOf(student.last_place).id, c = (crowd[id] = crowd[id] || { shown: 0, more: 0 });
+        if (c.shown < (id === "cove" ? 20 : PER_CITY)) { c.shown++; return true; }
+        c.more++; return false;
+      });
       // Players who chose "Show me in Meet Other Players" get a hover card with the details they chose to share
       const shared = new Map();
       if (data.length && Cove.Auth && Cove.Auth.getDirectory) {
@@ -1037,28 +1045,35 @@
       document.querySelectorAll("#people .student-avatar").forEach((el) => el.remove());
       if (!data.length) return;
 
-      const offsets = [[-62,-44],[62,-44],[-86,16],[86,16],[-45,70],[45,70],[-120,-18],[120,-18],[-135,52],[135,52],[-20,-92],[20,-92],[-170,-50],[170,-50],[-175,20],[175,20],[-95,108],[95,108],[-60,-130],[60,-130]];
-      document.getElementById("people").insertAdjacentHTML("beforeend", data.map((student, i) => {
-        const [dx, dy] = offsets[i];
+      document.getElementById("people").insertAdjacentHTML("beforeend", data.map((student) => {
+        const city = cityOf(student.last_place), at = `data-city="${city.id}" style="${pct(city.x, city.y)}"`, where = city.name ? " · last played in " + city.name : " · played in the last 2 months";
         const isTeacher = !!(student.avatar && student.avatar.custom && Cove.AvatarMaker && Cove.AvatarMaker.isTeacherAnimal(student.avatar.custom.animal));
         const name = (isTeacher ? "🧑‍🏫 " : "") + escHTML(student.nickname || "Explorer");
         const card = shared.get(student.id);
-        const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>' + (card ? playerMore(card, !!student.me) : "");
+        const inner = '<span class="face">' + studentAvatarHTML(student.avatar) + '</span><span class="student-name">' + name + '</span>' + (card ? playerMore(card, !!student.me, city.name) : "");
         return student.me
-          ? '<a class="student-avatar me" href="profile.html" style="' + pct(cove.x + dx, cove.y + dy) + '"' + (card ? "" : ' title="' + name + ' (that\'s you!) · Tap to edit your profile"') + ' aria-label="Edit my profile">' + inner + '</a>'
+          ? '<a class="student-avatar me" href="profile.html" ' + at + (card ? "" : ' title="' + name + ' (that\'s you!)' + (city.name ? where : "") + ' · Tap to edit your profile"') + ' aria-label="Edit my profile">' + inner + '</a>'
           : card
-            ? '<a class="student-avatar" href="players.html" style="' + pct(cove.x + dx, cove.y + dy) + '" aria-label="' + name + ': see more in Meet Other Players">' + inner + '</a>'
-            : '<span class="student-avatar" style="' + pct(cove.x + dx, cove.y + dy) + '" title="' + name + ' · played in the last 2 months">' + inner + '</span>';
-      }).join(""));
+            ? '<a class="student-avatar" href="players.html" ' + at + ' aria-label="' + name + ': see more in Meet Other Players">' + inner + '</a>'
+            : '<span class="student-avatar" ' + at + ' title="' + name + where + '">' + inner + '</span>';
+      }).join("") + Object.entries(crowd).map(([id, c]) => { const city = cityOf(id); return `<span class="student-avatar rest" data-city="${id}" data-more="${c.more}" style="${pct(city.x, city.y)}" hidden><span class="face"></span><span class="student-name">more</span></span>`; }).join(""));
       placeStudentsClear();
     }
+    // Where a player stands: next to the name of the city where they last played (a city of the game). No city yet, or Henry's game = around the Cove.
+    const PER_CITY = 8;
+    function cityOf(id) {
+      const label = id && document.querySelector(`#people a.city.place-link[href*="place=${CSS.escape(id)}"]`), place = label && Cove.PLACES.find((p) => p.id === id);
+      return place ? { id, name: place.name, x: parseFloat(label.style.left) / 100 * W.W, y: parseFloat(label.style.top) / 100 * W.H } : { id: "cove", name: "", x: cove.x, y: cove.y };
+    }
 
-    // Move players' pictures so they never cover a place name, a character or the Cove's name.
-    // Tries spots in rings around the Cove (closest first) and takes the first free one.
+    // Move players' pictures so they never cover a place name, a character, the Cove's name or each other.
+    // Tries spots in rings around the player's city (closest first) and takes the first free one. A player who doesn't fit near the city
+    // is counted in its "+12" (a whole class can play London at the same time, and nobody should stand next to Kingston then).
     function placeStudentsClear() {
       const layer = document.getElementById("people");
-      const avatars = [...layer.querySelectorAll(".student-avatar:not(.jumping)")];
+      const avatars = [...layer.querySelectorAll(".student-avatar:not(.jumping):not(.rest)")];
       if (!avatars.length) return;
+      avatars.forEach((el) => { el.hidden = false; });
       const box = (avatars[0].offsetParent || layer).getBoundingClientRect();
       if (!box.width || !box.height) return;
       const pad = 4;
@@ -1067,31 +1082,57 @@
         .filter((r) => r.width)
         .map((r) => ({ l: r.left - box.left - pad, t: r.top - box.top - pad, r: r.right - box.left + pad, b: r.bottom - box.top + pad }));
       const sx = box.width / W.W, sy = box.height / W.H;
-      const spots = [];
-      for (let ring = 1; ring <= 14; ring++) {
-        const rad = 38 + ring * 26, n = 6 + ring * 4;
-        for (let k = 0; k < n; k++) {
-          const a = (k / n) * Math.PI * 2 + ring * 0.37;
-          spots.push({ x: cove.x + Math.cos(a) * rad * 1.35, y: cove.y + Math.sin(a) * rad });
+      const rings = (x, y, first, step, count, wide) => {
+        const spots = [];
+        for (let ring = 1; ring <= count; ring++) {
+          const rad = first + ring * step, n = 6 + ring * 4;
+          for (let k = 0; k < n; k++) {
+            const a = (k / n) * Math.PI * 2 + ring * 0.37;
+            spots.push({ x: x + Math.cos(a) * rad * wide, y: y + Math.sin(a) * rad });
+          }
         }
-      }
-      avatars.forEach((el) => {
-        const w = el.offsetWidth, h = el.offsetHeight;
-        const fits = (s) => {
-          const cx = s.x * sx, cy = s.y * sy;
-          const r = { l: cx - w / 2, t: cy - h / 2, r: cx + w / 2, b: cy + h / 2 };
-          if (r.l < 0 || r.t < 0 || r.r > box.width || r.b > box.height) return null;
-          return taken.some((o) => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t) ? null : r;
-        };
-        for (const s of spots) {
-          if (s.used) continue;
-          const r = fits(s);
+        return spots;
+      };
+      const near = {}, standing = {}, left = {}, turn = {}, w = avatars[0].offsetWidth, h = avatars[0].offsetHeight;
+      const spotsNear = (id) => near[id] || (near[id] = (([c, first, step, count, wide]) => rings(c.x, c.y, first, step, count, wide))([cityOf(id), ...(id === "cove" ? [38, 26, 14, 1.35] : [16, 12, 10, 1.25])]));
+      const fits = (s) => {
+        const cx = s.x * sx, cy = s.y * sy, r = { l: cx - w / 2, t: cy - h / 2, r: cx + w / 2, b: cy + h / 2 };
+        if (r.l < 0 || r.t < 0 || r.r > box.width || r.b > box.height) return null;
+        return taken.some((o) => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t) ? null : r;
+      };
+      const put = (el) => {
+        for (const s of spotsNear(el.dataset.city)) {
+          const r = !s.used && fits(s);
           if (!r) continue;
           s.used = true;
           taken.push({ l: r.l - pad, t: r.t - pad, r: r.r + pad, b: r.b + pad });
           el.setAttribute("style", pct(s.x, s.y));
-          return;
+          return true;
         }
+        return false;
+      };
+      // My own picture first. Then one player for every city, then a second one…, always starting with the city that has the least space around it.
+      const room = {};
+      avatars.map((el) => {
+        const id = el.dataset.city;
+        if (!(id in room)) room[id] = spotsNear(id).filter(fits).length;
+        turn[id] = (turn[id] || 0) + 1;
+        return { el, id, n: el.classList.contains("me") ? 0 : turn[id] };
+      }).sort((a, b) => a.n - b.n || room[a.id] - room[b.id]).forEach(({ el, id, n }) => {
+        if (put(el)) (standing[id] = standing[id] || []).push(el);
+        else if (n) { el.hidden = true; left[id] = (left[id] || 0) + 1; }
+      });
+      layer.querySelectorAll(".student-avatar.rest").forEach((pill) => {
+        const id = pill.dataset.city; let n = +pill.dataset.more + (left[id] || 0);
+        pill.hidden = !n;
+        if (!n) return;
+        if (!put(pill)) {   // no free spot for the "+12": it takes the place of the last player here
+          const last = (standing[id] || []).filter((el) => !el.classList.contains("me")).pop();
+          if (!last) { pill.hidden = true; return; }
+          last.hidden = true; n++; pill.setAttribute("style", last.getAttribute("style"));
+        }
+        pill.querySelector(".face").textContent = "+" + n;
+        pill.title = n + (n === 1 ? " more player" : " more players") + (id === "cove" ? " in the last 2 months" : " last played in " + cityOf(id).name);
       });
     }
     let clearTimer;
