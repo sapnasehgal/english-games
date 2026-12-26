@@ -190,7 +190,7 @@
 
 <div class="gloss-pop" id="glossPop" hidden role="tooltip"></div>
 
-<script src="../shared/cove-kit.js?v=20261224c"></script>
+<script src="../shared/cove-kit.js?v=20261226e"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="../shared/passport.js?v=20261226d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
@@ -428,7 +428,7 @@ function renderReading() {
 
 function showGloss(anchor, g) {
   const pop = $('glossPop');
-  pop.innerHTML = `<b>${esc(g.word)}</b>${esc(g.meaning)}<span>ES: ${esc(g.es)} · CA: ${esc(g.ca)}</span>`;
+  pop.innerHTML = `<b>${esc(g.word)}</b>${esc(g.meaning)}<span>${Cove.langTag('es')} ${esc(g.es)} · ${Cove.langTag('ca')} ${esc(g.ca)}</span>`;
   pop.hidden = false;
   const r = anchor.getBoundingClientRect();
   const w = pop.offsetWidth;

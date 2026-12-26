@@ -83,7 +83,7 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="../shared/cove-kit.js?v=20261224c"></script>
+<script src="../shared/cove-kit.js?v=20261226e"></script>
 <script src="../shared/passport.js?v=20261226d"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
@@ -138,7 +138,7 @@ async function load() {
   $('explain').innerHTML = data.explain.map((t) => `<li>${bold(t)}</li>`).join('');
   $('examples').innerHTML = data.examples.map((x) => `<div class="example"><div class="en">${bold(x.en)}</div>${x.note ? `<div class="note">${bold(x.note)}</div>` : ''}</div>`).join('');
   $('hints').hidden = !(data.es || data.ca);
-  $('hints').innerHTML = (data.es ? `<div><b>ES:</b> ${bold(data.es)}</div>` : '') + (data.ca ? `<div><b>CA:</b> ${bold(data.ca)}</div>` : '');
+  $('hints').innerHTML = (data.es ? `<div>${Cove.langTag('es')} ${bold(data.es)}</div>` : '') + (data.ca ? `<div>${Cove.langTag('ca')} ${bold(data.ca)}</div>` : '');
   setSteps(1);
   $('learnPart').hidden = false;
 }

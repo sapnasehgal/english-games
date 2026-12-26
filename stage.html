@@ -279,7 +279,7 @@
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261224c"></script>
+<script src="shared/cove-kit.js?v=20261226e"></script>
 <script src="shared/passport.js?v=20261226d"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
@@ -441,7 +441,7 @@ function programme() {
   const write = s.write ? `<p class="write"><a class="btn ghost" href="lessons/writing.html?place=${s.write === true ? 'newyork' : s.write}&amp;level=${s.level}&amp;lesson=${Cove.POEM}">✍️ Write your own poem</a></p>` : '';
   return `<article class="paper"><p class="eyebrow">${PROG(s)} · ${esc(place(s.place).name)} · ${s.level}</p><h2>${esc(s.title)}</h2><p class="by">${esc(s.speaker)} · ${esc(s.kind)}</p>
     <p id="about">${esc(s.about)}</p>
-    <p style="margin-bottom:0"><b>Good words to know:</b></p><ul class="words3">${s.words.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)} <i>(ES: ${esc(w.es)} · CA: ${esc(w.ca)})</i></li>`).join('')}</ul>${more}${debate}${write}
+    <p style="margin-bottom:0"><b>Good words to know:</b></p><ul class="words3">${s.words.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)} <i>(${Cove.langTag('es')} ${esc(w.es)} · ${Cove.langTag('ca')} ${esc(w.ca)})</i></li>`).join('')}</ul>${more}${debate}${write}
     <p class="credit">Video: ${esc(s.channel)} (${esc(s.year)}) on YouTube${s.part ? ', ' + esc(s.part) : ''}. If it doesn't play here, <a href="https://www.youtube.com/watch?v=${s.youtube}${s.start ? '&amp;t=' + s.start + 's' : ''}" target="_blank" rel="noopener">open it on YouTube</a>. ${s.note ? esc(s.note) + ' ' : ''}We wrote this ${PROG(s)} for The Teaching Cove.</p>
     <details class="credit"><summary>📚 Sources</summary>${s.sources.map(ref).join('')}</details></article>`;
 }

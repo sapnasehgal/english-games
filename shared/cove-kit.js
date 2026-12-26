@@ -5,6 +5,7 @@
  *   Cove.sound.bindButton(buttonElement)   // mute button; choice remembered on this device
  *   Cove.Score  — the shared points scale (same in every game, see CLAUDE.md)
  *   Cove.popPoints(element, "+10")         // small floating points label
+ *   Cove.langTag("ca")                     // "CA" in front of a translation: point at it or tap it, and a bubble says "Catalan"
  *
  * Progress is kept in this browser (localStorage) until student login (Supabase) is added.
  */
@@ -244,6 +245,37 @@
     pop.style.top = rect.top + "px";
     document.body.appendChild(pop);
     setTimeout(() => pop.remove(), 1200);
+  };
+
+  /* ES and CA in front of a translation (Dr. Sapna, Dec 26, 2026: outside Spain, students and parents don't know that CA is Catalan).
+     Point at the letters, tap them or reach them with the keyboard, and a bubble names the language. */
+  const LANGS = { es: ["ES", "Spanish (español)"], ca: ["CA", "Catalan (català)"] };
+  let langTip = null;
+  function sayLang(tag) {
+    if (!langTip) { langTip = document.createElement("div"); langTip.className = "lang-tip"; langTip.setAttribute("aria-hidden", "true"); document.body.appendChild(langTip); }
+    langTip.textContent = `${tag.textContent} = ${tag.dataset.tip}`; langTip.hidden = false;
+    const r = tag.getBoundingClientRect(), w = langTip.offsetWidth, h = langTip.offsetHeight;
+    langTip.style.left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, document.documentElement.clientWidth - w - 8)) + "px";
+    langTip.style.top = (r.bottom + h + 12 < global.innerHeight ? r.bottom + 6 : r.top - h - 6) + "px";   // under the letters, so the word above stays readable
+  }
+  Cove.langTag = function (code) {
+    if (!document.getElementById("cove-lang-style")) {
+      const st = document.createElement("style"); st.id = "cove-lang-style";
+      st.textContent = `.lang-tag { all: unset; box-sizing: border-box; display: inline-block; margin: -5px 1px -5px -3px; padding: 5px 3px; font: inherit; font-weight: 900; color: inherit; cursor: help; text-decoration: underline dotted 1.5px; text-underline-offset: 3px; }
+        .lang-tag:focus-visible { outline: 2px solid var(--cove-blue, #1BBBE2); border-radius: 6px; }
+        .lang-tip { position: fixed; z-index: 4100; max-width: min(260px, calc(100vw - 16px)); padding: 8px 13px; border-radius: 12px; border: 2px solid #fff; background: var(--deep-sea, #075384); color: #fff; font-size: 14px; font-weight: 800; line-height: 1.35; box-shadow: 0 8px 20px rgba(3, 34, 56, .3); pointer-events: none; }
+        .lang-tip[hidden] { display: none; }`;
+      document.head.appendChild(st);
+      const at = (e) => e.target.closest && e.target.closest(".lang-tag"), hide = () => { if (langTip) langTip.hidden = true; };
+      document.addEventListener("pointerover", (e) => { if (at(e)) sayLang(at(e)); });
+      document.addEventListener("pointerout", (e) => { if (at(e) && e.pointerType === "mouse") hide(); });
+      document.addEventListener("focusin", (e) => { if (at(e)) sayLang(at(e)); });
+      document.addEventListener("focusout", (e) => { if (at(e)) hide(); });
+      document.addEventListener("click", (e) => { if (at(e)) sayLang(at(e)); else hide(); });
+      document.addEventListener("scroll", hide, true);
+    }
+    const [short, name] = LANGS[code];
+    return `<button type="button" class="lang-tag" data-tip="${name}" aria-label="${name.split(" (")[0]}">${short}</button>`;
   };
 
   Cove.shuffle = function (items) {

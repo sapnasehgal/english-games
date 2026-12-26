@@ -173,7 +173,7 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261224c"></script>
+<script src="shared/cove-kit.js?v=20261226e"></script>
 <script src="shared/passport.js?v=20261226d"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="shared/cove-speech.js"></script>
@@ -238,7 +238,7 @@ function render(turnPage) {
       ${cities.length > 1 ? `<select class="chip" id="city" aria-label="City"><option value="all">All cities</option>${cities.map((p) => `<option value="${p.id}"${show.city === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('')}</select>` : ''}
       <span class="gap"></span>
       <button type="button" class="chip" id="coverBtn" aria-pressed="${show.cover}">Hide meanings</button>
-      <button type="button" class="chip" id="trBtn" aria-pressed="${show.tr}" title="Spanish and Catalan">ES · CA</button>
+      <button type="button" class="chip" id="trBtn" aria-pressed="${show.tr}" title="Show or hide the translations">Spanish · Catalan</button>
     </div><div id="rows"></div>`;
   if (turnPage) turn('fade');
   paper.querySelectorAll('[data-status]').forEach((b) => b.addEventListener('click', () => { show.status = b.dataset.status; paper.querySelectorAll('[data-status]').forEach((x) => x.setAttribute('aria-pressed', x === b)); Cove.sound.play('tap'); rows(); }));
@@ -261,7 +261,7 @@ function rows() {
     const p = place(f.place);
     return `<section class="lesson"><h2>${flag(f.place)}<a href="lessons/index.html?place=${f.place}&level=${level}${Cove.lessonQuery(f.n)}">${esc(p.name)}</a><small>${Cove.lessonsFor(f.place) > 1 ? `Lesson ${f.n} · ` : ''}${esc(f.title)}</small>${f.date === today && !teacher ? '<span class="fresh">New today</span>' : ''}</h2>
       ${words.map((w) => { const s = V.strength(w), st = V.status(w); return `<div class="w"><div class="left"><div class="word"><span>${esc(w.word)}</span>${sayBtn(w)}</div>${teacher ? '' : `<div class="how">${shells(s)}${STATUS[st]}</div>`}</div>
-        <div class="right"><p class="mean">${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : ''}${show.tr ? `<p class="tr"><span lang="es"><i>ES</i>${esc(w.es)}</span><span lang="ca"><i>CA</i>${esc(w.ca)}</span></p>` : ''}</div></div>`; }).join('')}</section>`;
+        <div class="right"><p class="mean">${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : ''}${show.tr ? `<p class="tr"><span lang="es"><i>${Cove.langTag('es')}</i>${esc(w.es)}</span><span lang="ca"><i>${Cove.langTag('ca')}</i>${esc(w.ca)}</span></p>` : ''}</div></div>`; }).join('')}</section>`;
   }).join('') || `<p class="none"><b>No words here</b>Choose another list above.</p>`;
   if (show.cover) box.querySelectorAll('.right').forEach((r) => { r.tabIndex = 0; const look = () => r.classList.add('peek'); r.addEventListener('click', look); r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); look(); } }); });
   const n = words.length, enough = n >= V.MIN_WORDS;
