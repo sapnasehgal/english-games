@@ -560,6 +560,7 @@
     if (!supabase || !state.user) throw new Error("Please log in first.");
     const row = { user_id: state.user.id, approved: false, signed_by, signer_name, relationship, signature, form_version, signed_at: new Date().toISOString(), given_on: Cove.localDate() };
     if (recordings !== undefined) Object.assign(row, { recordings: !!recordings, story_share: story_share || "none" });
+    if (change) delete row.user_id;   // nobody may change whose form it is: with it, the database refuses the whole row
     if (change && recordings === false) await deleteMyRecordings();
     const q = change ? supabase.from("speaking_consent").update(row).eq("user_id", state.user.id) : supabase.from("speaking_consent").insert(row);
     const { error } = await withTimeout(q, 12000);
