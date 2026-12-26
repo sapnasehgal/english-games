@@ -59,11 +59,11 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
 <script src="shared/privacy-contact.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261226a"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script>
 /* Permission form (two parts since update 14):
    🎤 recordings: the student may send voice recordings to Dr. Sapna (speaking_consent.recordings)
@@ -71,11 +71,11 @@
    Signing adds a row (approved = false); Dr. Sapna checks it and approves it on the Teacher page.
    Changing the answers sends it back to her. Withdrawing deletes the form and the recordings.
    Three languages: when a text changes, change all three AND the date of FORM_VERSION. */
-const FORM_VERSION = "2026-12-25";   // saved with the language that the family read, e.g. "2026-12-25 es"
+const FORM_VERSION = "2026-12-26";   // saved with the language that the family read, e.g. "2026-12-25 es"
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
-const back = /^(lessons\/speaking\.html\?[\w=&-]*|my-writing\.html|profile\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
+const back = /^(lessons\/speaking\.html\?[\w=&-]*|stage\.html\?[\w=&-]*|my-writing\.html|profile\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
 const RELS = ["Mother", "Father", "Legal guardian", "Other carer with parental responsibility"];   // saved in English for Dr. Sapna
 const dot = (s) => (s.endsWith(".") ? s : s + ".");   // "Anna T." already ends with a full stop
 const caDe = (s) => (/^[aeiouhàèéíòóú]/i.test(s) ? "d'" : "de ") + s;   // Catalan: "d'Anna", "de Pol"
@@ -86,7 +86,7 @@ const TEXT = {
     h1: "Permission form", h1for: (s) => `Permission form for ${s}`, h1change: "Change the permission form", someone: "this student",
     rec: "🎤 Voice recordings", stories: "✍️ Stories and writing", wall: "✍️ Stories and writing on the Story Wall", part: (n) => `Part ${n} · `,
     recFacts: [
-      "🎤 In Speaking activities, students give short talks (30 seconds to 3 minutes) and can record them. <b>Voice only</b>: no video, no photos.",
+      "🎤 In Speaking activities and on The Cove Stage, students give short talks (3 minutes at most) and can record them. <b>Voice only</b>: no video, no photos.",
       "📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.",
       "🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.",
       "🗓️ Recordings are <b>deleted at the end of each school year</b> at the latest.",
@@ -111,9 +111,9 @@ const TEXT = {
     waitUS: " For children aged 12 or younger in the USA, the law asks her to check that a parent or guardian signed, so she'll contact you: a short video call is enough.",
     ansRec: "🎤 <b>Voice recordings:</b> ", ansYes: (s) => `Yes, ${s} may send recordings to Dr. Sapna`, ansNo: "No recordings", ansWall: "✍️ <b>Stories and writing on the Story Wall:</b> ",
     back: "← Back", map: "Back to the map", change: "✏️ Change my answers", withdraw: "Withdraw permission", cancelForm: "Cancel this form",
-    askWithdraw: "Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted too.) Stories already on the Story Wall are taken off.",
+    askWithdraw: "Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted, too.) Stories already on the Story Wall are taken off.",
     withdrawFailed: "Sorry, that didn't work. Please try again, or ask Dr. Sapna to delete them.",
-    alone: (n) => `✅ <b>You're ${n} or older, so you can fill in this form yourself.</b> A parent or guardian can do it too.`,
+    alone: (n) => `✅ <b>You're ${n} or older, so you can fill in this form yourself.</b> A parent or guardian can do it, too.`,
     parent: "👪 <b>Student: please give this device to your parent or guardian.</b>", ifOlder: (n) => ` If you are ${n} or older, you can fill it in yourself.`,
     recYes: (s) => `Yes, ${s} may send voice recordings to Dr. Sapna for feedback`, recNo: "No recordings", recDelete: "Recordings already sent will be deleted.",
     who: "Who is filling in this form?", whoP: "I'm a parent or guardian", whoPs: (s) => `of ${s}`, whoS: "I'm the student", whoSs: (n) => `and I'm ${n} or older`,
@@ -132,7 +132,7 @@ const TEXT = {
     h1: "Formulario de permisos", h1for: (s) => `Formulario de permisos: ${s}`, h1change: "Cambiar el formulario de permisos", someone: "este alumno",
     rec: "🎤 Grabaciones de voz", stories: "✍️ Historias y redacciones", wall: "✍️ Historias y redacciones en Story Wall", part: (n) => `Parte ${n} · `,
     recFacts: [
-      "🎤 En las actividades orales, los alumnos hacen presentaciones cortas (de 30 segundos a 3 minutos) y pueden grabarlas. <b>Solo la voz</b>: sin vídeo y sin fotos.",
+      "🎤 En las actividades orales y en The Cove Stage, los alumnos hacen presentaciones cortas (de 3 minutos como máximo) y pueden grabarlas. <b>Solo la voz</b>: sin vídeo y sin fotos.",
       "📮 Con tu permiso, pueden <b>enviar</b> una grabación a la Dra. Sapna para que la escuche y les dé consejos por escrito.",
       "🔒 Solo el alumno y la Dra. Sapna pueden escucharla. Las grabaciones <b>nunca son públicas</b>, nunca se comparten con otros alumnos y nunca se usan para anuncios ni para entrenar inteligencia artificial.",
       "🗓️ Las grabaciones <b>se borran al final de cada curso escolar</b>, como muy tarde.",
@@ -178,7 +178,7 @@ const TEXT = {
     h1: "Formulari de permisos", h1for: (s) => `Formulari de permisos: ${s}`, h1change: "Canviar el formulari de permisos", someone: "aquest alumne",
     rec: "🎤 Enregistraments de veu", stories: "✍️ Històries i redaccions", wall: "✍️ Històries i redaccions a Story Wall", part: (n) => `Part ${n} · `,
     recFacts: [
-      "🎤 A les activitats orals, els alumnes fan presentacions curtes (de 30 segons a 3 minuts) i les poden enregistrar. <b>Només la veu</b>: sense vídeo i sense fotos.",
+      "🎤 A les activitats orals i a The Cove Stage, els alumnes fan presentacions curtes (de 3 minuts com a màxim) i les poden enregistrar. <b>Només la veu</b>: sense vídeo i sense fotos.",
       "📮 Amb el teu permís, poden <b>enviar</b> un enregistrament a la Dra. Sapna perquè l'escolti i els doni consells per escrit.",
       "🔒 Només l'alumne i la Dra. Sapna el poden escoltar. Els enregistraments <b>no són mai públics</b>, no es comparteixen mai amb altres alumnes i no es fan servir mai per a anuncis ni per entrenar intel·ligència artificial.",
       "🗓️ Els enregistraments <b>s'esborren al final de cada curs escolar</b>, com a molt tard.",

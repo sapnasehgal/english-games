@@ -9,7 +9,7 @@
   "title": "My Village by the Sea",
   "parts": [
    { "label": "Start", "text": "Hi, I'm Claire. I live in a small fishing village near Peggy's Cove, in Nova Scotia.", "note": "Say **where** you live." },
-   { "label": "What's there", "text": "There's a famous lighthouse on the rocks, and there are some colourful houses and fishing boats. There's a little café too. But there aren't any big shops, and there isn't a cinema.", "note": "**There's / There are some** for things you have. **There aren't any / There isn't a** for things you don't have." },
+   { "label": "What's there", "text": "There's a famous lighthouse on the rocks, and there are some colourful houses and fishing boats. There's a little café, too. But there aren't any big shops, and there isn't a cinema.", "note": "**There's / There are some** for things you have. **There aren't any / There isn't a** for things you don't have." },
    { "label": "End", "text": "My favourite place is the harbour, because it's quiet and I can watch the boats. Thank you for listening!", "note": "Say your **favourite** place and **why**." }
   ]
  },

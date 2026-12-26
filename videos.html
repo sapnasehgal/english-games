@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<!-- Public but quiet (Dec 25, 2026, Dr. Sapna): no login, not on the map or in the menus, one small link at the bottom of cinema.html and stage.html.
+     YouTube's rules: nobody may have to pay or finish something to watch a video, and nobody may get anything for watching one.
+     So this page has every trailer of the cinema and every talk of the stage, with no ticket, no pass, no quiz and no points.
+     The four film clips in members' lessons are here, too. videos.html?show=talks opens the talks. -->
+<meta name="robots" content="noindex">
+<title>Videos · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  .wrap { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  h1 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(26px, 4.4vw, 38px); }
+  .lead { margin: 0; font-weight: 700; color: var(--ink, #12384F); }
+  .grown { margin: 12px 0 0; padding: 11px 14px; border-radius: 14px; background: #EAF8FC; color: #12384F; font-weight: 700; line-height: 1.45; }
+  .tabs { display: flex; gap: 8px; margin-top: 16px; }
+  .tabs button { flex: 1; min-height: 48px; padding: 8px 12px; border: 2px solid var(--cove-foam); border-radius: 16px; background: #fff; color: var(--deep-sea); font: inherit; font-size: 17px; font-weight: 900; cursor: pointer; }
+  .tabs button[aria-selected=true] { background: var(--deep-sea); border-color: var(--deep-sea); color: #fff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chips button { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 6px 13px; border: 2px solid var(--cove-foam); border-radius: 999px; background: #fff; color: var(--deep-sea); font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .chips button[aria-pressed=true] { background: var(--deep-sea); border-color: var(--deep-sea); color: #fff; }
+  .chips svg, .where svg { width: 22px; height: 15px; border-radius: 2px; flex: none; }
+  .chips img, .where img { width: 20px; height: 20px; flex: none; }
+  .group > summary, .group > h2 { margin: 0; font-family: var(--font-display, inherit); font-weight: 600; font-size: 21px; color: var(--deep-sea); }
+  .group > summary { cursor: pointer; padding: 2px 0; }
+  .group small { font-family: 'Nunito Variable', Nunito, sans-serif; font-size: 14px; font-weight: 700; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 18px; margin-top: 14px; }
+  .film { display: grid; align-content: start; gap: 5px; }
+  .frame { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: radial-gradient(120% 110% at 50% 0%, #1287b8 0%, #075384 58%, #053a5e 100%); }
+  .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .frame.tall { aspect-ratio: 3 / 4; }   /* an upright film (made for phones), while it's playing */
+  .frame button { position: absolute; inset: 0; width: 100%; border: 0; background: none; color: #fff; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; padding: 10px; }
+  .frame .disc { width: 58px; height: 58px; border-radius: 50%; background: rgba(255,255,255,.95); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(0,0,0,.28); transition: transform .15s; }
+  .frame button:hover .disc, .frame button:focus-visible .disc { transform: scale(1.08); }
+  .frame .name { font-family: var(--font-display, inherit); font-weight: 600; font-size: 18px; line-height: 1.2; text-align: center; }
+  .where { display: flex; align-items: center; gap: 7px; margin-top: 4px; font-size: 13px; font-weight: 900; color: #4d7087; }
+  .film .who { font-weight: 800; color: #4d7087; }
+  .film h3 { margin: 0; font-size: 18px; line-height: 1.2; color: var(--deep-sea); }
+  .film p { margin: 0; font-size: 14.5px; line-height: 1.45; }
+  .film .from { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+  .film .from a, .note a { color: var(--deep-sea); } footer a { color: inherit; }
+  .none { margin: 14px 0 0; font-weight: 700; color: var(--muted); }
+  .note { margin: 0; text-align: center; font-size: 13px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .frame .disc { transition: none; } }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
+    <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
+    <span class="divider"></span>
+    <span class="game-name">Videos<small>Free for everybody</small></span>
+  </a>
+  <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h1 id="title">Film and TV trailers</h1>
+    <p class="lead" id="lead">Free to watch: no login, no ticket.</p>
+    <p class="grown">👪 <b>Under 13? Ask a grown-up first.</b> The videos come from YouTube. Nothing loads until you press play.</p>
+    <div class="tabs" role="tablist" aria-label="What would you like to watch?"><button type="button" role="tab" data-show="trailers">🎬 Trailers</button><button type="button" role="tab" data-show="talks">🎤 Talks</button></div>
+    <div class="chips" id="chips" role="group" aria-label="Choose a place"></div>
+  </section>
+  <section class="card group" id="all"></section>
+  <details class="card group" id="twelve"></details>
+  <details class="card group" id="older"></details>
+  <p class="note" id="note"></p>
+</main>
+
+<footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove · <a href="privacy.html">Privacy</a></footer>
+
+<script src="shared/cove-kit.js?v=20261224c"></script>
+<script src="shared/passport.js?v=20261225c"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const flag = (id) => (id === 'cove' ? '<img src="shared/brand/shell-mark.png" alt="">' : Cove.flagSVG(id, 0, 0, 30, 20).replace('<svg ', '<svg aria-hidden="true" '));
+const place = (id) => (id === 'cove' ? { id, name: 'The Cove' } : Cove.PLACES.find((p) => p.id === id) || { id, name: id });
+const PRIVATE = 'They play in YouTube\'s privacy mode, and YouTube\'s own rules apply to them.';
+// Two shelves, and inside each one the videos for older students stay in closed boxes
+const SHELVES = {
+  trailers: {
+    title: 'Film and TV trailers', small: 'trailers',
+    lead: (n) => `All ${n} trailers from the Cove Cinema. Free to watch: no login, no ticket.`,
+    note: `The trailers and clips come from the film and TV companies' own YouTube channels or licensed trailer channels (any exception is named under the video). ${PRIVATE} The age ratings are the films' UK ratings (BBFC), if there is one.`,
+    groups: {
+      all: { title: 'For everybody', small: 'rated U or PG, and two documentaries without a rating', has: (f) => !/12|15|18|14/.test(rating(f)) },
+      twelve: { title: 'From age 12', small: 'rated 12 or 12A', has: (f) => /^12A?$/.test(rating(f)) },
+      older: { title: 'For older students', small: 'rated 15 (UK) or TV-14 (USA)', has: (f) => /15|18|14/.test(rating(f)) },
+    },
+    list: [],
+  },
+  talks: {
+    title: 'Short talks', small: 'talks',
+    lead: (n) => `All ${n} talks from The Cove Stage: funny, brave and surprising. Free to watch: no login, no stage pass.`,
+    note: `The talks come from the official YouTube channels of the speakers, events, broadcasters and film-makers. ${PRIVATE}`,
+    groups: {
+      all: { title: 'For everybody', small: 'short talks from around the world', has: (t) => !t.age },
+      twelve: { title: 'From age 12', small: 'for older students', has: (t) => t.age === 12 },
+      older: { has: () => false },
+    },
+    list: [],
+  },
+};
+const rating = (f) => f.rating || f.note || '';
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+let show = new URLSearchParams(location.search).get('show') === 'talks' ? 'talks' : 'trailers', city = '';
+const shelf = () => SHELVES[show];
+
+function card(f) {
+  const talk = show === 'talks', clip = f.kind === 'clip', what = talk ? 'talk' : clip ? 'film clip' : 'trailer';
+  const from = talk ? `${esc(f.year)} · ${mmss(f.seconds)} minutes${f.part ? ' (' + esc(f.part) + ')' : ''} · from ${esc(f.channel)}`
+    : `${esc(f.year)}${f.tv ? ' · TV series' : ''}${rating(f) ? ' · Rated ' + esc(rating(f)) : ''} · ${f.unofficial ? `trailer uploaded by ${esc(f.channel)}, a film website (not the film company)` : `${clip ? 'official clip' : 'trailer'} from ${esc(f.channel)}`}`;
+  return `<article class="film" data-id="${f.id}">
+    <div class="frame"><button type="button" aria-label="Play the ${what}: ${esc(f.title)}"><span class="disc"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span><span class="name">${esc(f.title)}</span></button></div>
+    <span class="where">${flag(f.place)}${esc(place(f.place).name)}${talk ? ' · ' + f.level : ''}</span>
+    <h3>${esc(f.title)}</h3>${talk ? `<p class="who">${esc(f.speaker)}</p>` : ''}
+    <p>${esc(f.about)}</p>
+    <p class="from">${from} · <a href="https://www.youtube.com/watch?v=${f.youtube}${f.start ? '&amp;t=' + f.start + 's' : ''}" target="_blank" rel="noopener">Open on YouTube</a>${f.note ? ' · ' + esc(f.note) : ''}</p>
+  </article>`;
+}
+function render() {
+  const S = shelf(), here = [{ id: 'cove', name: 'The Cove' }, ...Cove.PLACES].filter((p) => S.list.some((f) => f.place === p.id));
+  if (city && !here.some((p) => p.id === city)) city = '';
+  $('title').textContent = S.title; $('lead').textContent = S.lead(S.list.length);
+  $('note').innerHTML = S.note + ' <a href="privacy.html">Privacy</a>';
+  document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.show === show)));
+  $('chips').innerHTML = [{ id: '', name: 'All places' }, ...here].map((p) => `<button type="button" data-city="${p.id}" aria-pressed="${p.id === city}">${p.id ? flag(p.id) : ''}${esc(p.name)}</button>`).join('');
+  $('chips').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { city = b.dataset.city; render(); $('chips').querySelector(`[data-city="${city}"]`).focus(); }));
+  Object.entries(S.groups).forEach(([id, g]) => {
+    const all = S.list.filter(g.has), list = all.filter((f) => !city || f.place === city), tag = id === 'all' ? 'h2' : 'summary';
+    $(id).hidden = !all.length;
+    $(id).innerHTML = `<${tag}>${g.title} <small>(${list.length}) · ${g.small}</small></${tag}>` + (list.length ? `<div class="grid">${list.map(card).join('')}</div>` : `<p class="none">No ${S.small} here for ${esc(place(city).name)}.</p>`);
+  });
+  document.querySelectorAll('.film').forEach(ready);
+}
+function ready(el) { el.querySelector('.frame button').addEventListener('click', () => play(el)); }
+function play(el) {
+  const f = shelf().list.find((x) => x.id === el.dataset.id), box = el.querySelector('.frame');
+  document.querySelectorAll('.film iframe').forEach((x) => again(x.closest('.film')));   // only one video at a time
+  box.classList.toggle('tall', !!f.tall);
+  box.replaceChildren(Cove.player(f, (show === 'talks' ? 'Talk: ' : f.kind === 'clip' ? 'Film clip: ' : 'Trailer: ') + f.title, () => again(el)));
+}
+function again(el) {   // the video is over, or another one starts: back to the play button
+  const f = SHELVES.trailers.list.concat(SHELVES.talks.list).find((x) => x.id === el.dataset.id), fresh = document.createElement('div');
+  if (!f || !el.isConnected) return;
+  fresh.innerHTML = card(f); ready(fresh.firstElementChild); el.replaceWith(fresh.firstElementChild);
+}
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
+  show = b.dataset.show; city = ''; $('twelve').open = $('older').open = false; render();
+  history.replaceState(null, '', show === 'talks' ? '?show=talks' : location.pathname);
+}));
+const order = ['cove', ...Cove.PLACES.map((p) => p.id)], sorted = (list) => list.slice().sort((a, b) => order.indexOf(a.place) - order.indexOf(b.place) || Cove.LEVELS.indexOf(a.level) - Cove.LEVELS.indexOf(b.level));
+Promise.all(['shared/cinema-films.json', 'shared/stage-talks.json'].map((f) => fetch(f).then((r) => r.json()))).then(([films, talks]) => {
+  SHELVES.trailers.list = sorted(films.films); SHELVES.talks.list = sorted(talks.shows); render();
+}).catch(() => { $('all').innerHTML = '<p class="none">The videos could not open. Please try again later.</p>'; });
+</script>
+</body>
+</html>

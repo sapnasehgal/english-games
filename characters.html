@@ -60,7 +60,7 @@
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script>
 const FRIENDS = [
   { char: "henry", name: "Henry the Hermit Crab", where: "🏝️ At home on the Cove",
@@ -102,13 +102,13 @@ const FRIENDS = [
   { char: "stella", name: "Stella the Starfish", where: "📍 New York, USA", place: "newyork",
     age: "On stage, she can be anyone from 7 to 70.",
     about: "Stella is a starfish with a big dream: she wants to be a Broadway star! She sings, she dances, and she knows every song from every musical. She is funny, chatty and very good with people.",
-    more: "While she waits for her big break, Stella works at a busy deli in New York. Customers want bagels, pickles and coffee, and they want them fast! She practises her lines between orders.",
+    more: "While she waits for her big break, Stella works at a busy deli in New York. Customers want bagels, pickles and coffee, and they want them fast! She practises her lines between orders. In the evening, she's the host of <b>The Cove Stage</b>, where you can listen to great short talks and then give your own!",
     fact: "Real starfish can grow back a lost arm. Stella says that's useful when you carry five trays at once!",
-    game: { name: "Stella's Deli Dash", href: "games/deli-dash/index.html" } },
+    game: { name: "Stella's Deli Dash", href: "games/deli-dash/index.html" }, stage: true },
   { char: "cuthbert", name: "Cody the Cuttlefish", where: "📍 Valletta, Malta", place: "malta",
     age: "When he wears his fake moustache, he says he's 35. Nobody believes him.",
     about: "Cody is a cuttlefish and a master of disguise. He can change his colour and his pattern in less than a second, so he can hide almost anywhere: next to a rock, a boat or a golden wall.",
-    more: "Cody lives in the Grand Harbour in Malta. He loves words because they can change too: happy, unhappy, happiness! He always carries a fake moustache, just in case he needs a new disguise.",
+    more: "Cody lives in the Grand Harbour in Malta. He loves words because they can change, too: happy, unhappy, happiness! He always carries a fake moustache, just in case he needs a new disguise.",
     fact: "Real cuttlefish have three hearts and blue-green blood!",
     game: { name: "Cody's Colour Change", href: "games/colour-change/index.html" } }
 ];
@@ -127,7 +127,7 @@ document.getElementById("friends").innerHTML = FRIENDS.map((f) => {
       <p>${f.more}</p>
       <p class="fact">⭐ <b>Fun fact:</b> ${f.fact}</p>
       <div class="links">
-        <a class="btn primary" href="${f.game.href}">▶ Play ${f.game.name}</a>
+        <a class="btn primary" href="${f.game.href}">▶ Play ${f.game.name}</a>${f.stage ? '\n        <a class="btn ghost" href="stage.html">🎭 The Cove Stage</a>' : ""}
         ${f.place ? lessonLink(f.place) : ""}${f.place2 ? lessonLink(f.place2) : ""}
       </div>
     </div>

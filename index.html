@@ -109,7 +109,7 @@
     .trip .acts a { color: var(--deep-sea); font-size: 13px; font-weight: 900; text-decoration: none; padding: 3px 0; }
     .trip .acts .tick { color: #00A37A; }
     .trip .acts.lesson-n { margin-top: 6px; padding-top: 6px; border-top: 1.5px dashed #E7D9C6; display: flex; flex-wrap: wrap; gap: 0 12px; }
-    .trip .acts.lesson-n a { font-size: 12.5px; white-space: nowrap; }
+    .trip .acts.lesson-n a { font-size: 12.5px; white-space: nowrap; } .trip .acts.stage-line a { white-space: normal; }
     .trip .acts .ln { flex-basis: 100%; font-size: 12px; font-weight: 900; color: var(--muted); }
     .trip .acts a:hover { color: var(--c); text-decoration: underline; }
     .trip .go { margin-top: auto; color: var(--deep-sea); font-size: 13px; font-weight: 900; }
@@ -446,8 +446,12 @@
           </details>
           <details class="fold" name="about">
             <summary>🎮 Games and points</summary>
-            <p>Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>. You can play alone, with a friend on the same device, or online.</p>
+            <p>Each friend has a different game to practise your English, and every game earns you <b>points</b> for the <a href="leaderboard.html">leaderboard</a>. So do the lessons, the 🎟️ <a href="cinema.html">Cove Cinema</a> and 🎭 <a href="stage.html">The Cove Stage</a>. You can play alone, with a friend on the same device, or online.</p>
             <p class="small">Meet Other Players is a list of teachers and players (login needed). Players who have played in the last 60 days also appear on the map, around the Cove.</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>📒 My vocabulary notebook</summary>
+            <p>When you finish a 🎧 Listen &amp; read lesson, its new words go into your own <a href="notebook.html"><b>vocabulary notebook</b></a> (open the menu next to your name). Listen to the words, learn them, then take a quiz: get <b>80% or more</b> to win points.</p>
           </details>
           <details class="fold" name="about">
             <summary>🔓 Free places and logins</summary>
@@ -457,22 +461,23 @@
         <div class="about-card passport-info">
           <div class="mini-stamp" id="miniStamp" aria-hidden="true"></div>
           <h2>How your passport works</h2>
-          <p class="lead">Choose a place below the map in <a href="#exploreTitle">Explore the world</a>, finish its activities and collect <b>stamps</b>, <b>cinema tickets</b> and <b>points</b>.</p>
+          <p class="lead">Choose a place below the map in <a href="#exploreTitle">Explore the world</a>, finish its activities and collect <b>stamps</b>, <b>tickets</b> and <b>points</b>.</p>
           <details class="fold" name="about">
             <summary>🛂 How do I earn a stamp?</summary>
             <p>Every place on the map has lessons: London, New York, Halifax, Seoul, Singapore, Malta, Gibraltar and Kingston (Jamaica). To earn a stamp for your level (A2, B1, B2, C1 or C2) in your <a href="passport.html">Cove Passport</a>, finish <b>every activity</b> for that place and level: 🎧 Listen &amp; read and ✏️ Grammar with <b>80% or more</b>, 📝 Writing (all five steps) and 🎤 Speaking (your practice talk).</p>
           </details>
           <details class="fold" name="about">
             <summary>🖼️ Country stamps and upgrades</summary>
-            <p>Earn the A2 stamp at a place and you get its <b>country stamp</b> too. It's yours for good! Then it goes up one level at a time: finish B1, then B2, and so on. Each new level gives you an <b>upgraded</b> stamp.</p>
-          </details>
-          <details class="fold" name="about">
-            <summary>📒 My vocabulary notebook</summary>
-            <p>When you finish a 🎧 Listen &amp; read lesson, its new words go into your own <a href="notebook.html"><b>vocabulary notebook</b></a> (open the menu next to your name). Listen to the words, learn them, then take a quiz: get <b>80% or more</b> to win points.</p>
+            <p>Earn the A2 stamp at a place and you get its <b>country stamp</b>, too. It's yours for good! Then it goes up one level at a time: finish B1, then B2, and so on. Each new level gives you an <b>upgraded</b> stamp.</p>
           </details>
           <details class="fold" name="about">
             <summary>🎟️ Cove Cinema and the Trailer challenge</summary>
-            <p>Each place has its own films and TV series at the <a href="cinema.html">Cove Cinema</a>. Every country stamp gives you a <b>cinema ticket</b> to watch the trailer of a film with a link to that place, and every upgrade gives you a new ticket. After the trailer, play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>.</p>
+            <p>Each place has its own films and TV series at the <a href="cinema.html">Cove Cinema</a>. Every country stamp, and every upgrade, gives you a <b>cinema ticket</b>. The lights go down, the curtain opens and you play the 🍿 <b>Trailer challenge</b>, a quick quiz about the film and cinema English, for <b>extra points</b>. Your first ticket at each level also brings you a <b>souvenir for your avatar</b>, from popcorn to a film award!</p>
+          </details>
+          <details class="fold" name="about">
+            <summary>🎭 The Cove Stage: a talk, then your own!</summary>
+            <p>Finish 🎤 Speaking in a city (from level B1) and you win a <b>stage pass</b> for its show on <a href="stage.html">The Cove Stage</a>: a short talk by a comedian, an astronaut, a tennis star, a poet… The opening shows need no pass. Listen, then play the <b>Stage challenge</b>: three quick questions for <b>up to 95 points</b>.</p>
+            <p>Now it's <b>your turn</b>: give your own one-minute talk in the spotlight for <b>50 points</b>. Your first talk at each level also wins you a <b>prize for your avatar</b>. Practise as often as you like! With a permission form, you can send your best talk to Dr. Sapna for feedback.</p>
           </details>
           <details class="fold" name="about">
             <summary>🔐 Do I need a login?</summary>
@@ -617,13 +622,13 @@
   </div>
 
   <script src="shared/characters.js?v=20261224a"></script>
-  <script src="shared/avatar-maker.js?v=20261216d"></script>
+  <script src="shared/avatar-maker.js?v=20261225b"></script>
   <script src="shared/world-map.js?v=20261217a"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
   <script src="shared/cove-kit.js?v=20261224c"></script>
-  <script src="shared/passport.js?v=20261225a"></script>
-  <script src="shared/cove-auth.js?v=20261225b"></script>
+  <script src="shared/passport.js?v=20261225c"></script>
+  <script src="shared/cove-auth.js?v=20261225c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -692,7 +697,7 @@
     }
     // Where to go after logging in (only pages of this site)
     let nextPage = null;
-    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile|cinema)\.html$/.test(value) ? value : null);
+    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile|cinema)\.html$|^stage\.html(\?[\w=&-]*)?$/.test(value) ? value : null);
     function openLogin(next) {
       nextPage = safeNext(next);
       document.getElementById("loginMessage").textContent = nextPage ? "Please log in to play." : "";
@@ -714,7 +719,7 @@
       const link = event.target.closest("a[href]");
       if (!link || isLoggedIn()) return;
       const href = link.getAttribute("href");
-      if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html|cinema\.html)/.test(href)) return;
+      if (!/^(games\/|lessons\/|passport\.html|leaderboard\.html|cinema\.html|stage\.html)/.test(href)) return;
       if (Cove.isFreePage && Cove.isFreePage(href)) return; // London + New York are free
       event.preventDefault();
       event.stopImmediatePropagation();
@@ -813,7 +818,7 @@
       const flag = Cove.flagSVG ? `<svg class="flag" viewBox="0 0 30 20" aria-hidden="true">${Cove.flagSVG(id, 0, 0, 30, 20)}</svg>` : "";
       const free = Cove.isFreePage && Cove.isFreePage(href) ? `<span class="free-note">Free! No login needed</span>` : "";
       const games = info.games.length ? `<span class="gms">🎮 ${info.games.join(" · ")}</span>` : "";
-      return `<span class="more" aria-hidden="true" data-tz="${info.tz}">${flag}<strong>${place.name}</strong><span class="pl">📍 ${place.country}<span class="lt"></span></span>${free}<span class="st">${info.text}</span><span class="acts">🎧 Listen &amp; read · ✏️ Grammar · 📝 Writing · 🎤 Speaking</span>${games}<span class="gm">Tap to explore ${place.name}</span></span>`;
+      return `<span class="more" aria-hidden="true" data-tz="${info.tz}">${flag}<strong>${place.name}</strong><span class="pl">📍 ${place.country}<span class="lt"></span></span>${free}<span class="st">${info.text}</span><span class="acts">🎧 Listen &amp; read · ✏️ Grammar · 📝 Writing · 🎤 Speaking${(Cove.STAGE_SHOWS[id] || []).length ? " · 🎭 The Cove Stage" : ""}</span>${games}<span class="gm">Tap to explore ${place.name}</span></span>`;
     };
     const addPin = (lonlat, label, dx, dy, href, noFreeTag) => {
       const p = W.project(...lonlat);
@@ -931,7 +936,8 @@
         const done = Cove.passport.done(p.id, tickLevel);
         html += `<div class="acts lesson-n"><span class="ln"${Cove.lessonNote(p.id, n) ? ` title="${Cove.lessonNote(p.id, n)}"` : ""}>📘 Lesson ${n}${Cove.lessonMark(p.id, n)}</span>${["read", "grammar", "writing", "speaking"].filter((k) => k !== "speaking" || Cove.hasActivity(p.id, k)).map((k) => { const page = { read: "index", grammar: "grammar", writing: "writing", speaking: "speaking" }[k]; return `<a href="lessons/${page}.html?place=${p.id}&lesson=${n}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}${done[k + "-" + n] ? ' <b class="tick">✓</b>' : ""}</a>`; }).join("")}</div>`;
       }
-      return html;
+      if (Cove.hasPoem && Cove.hasPoem(p.id)) html += `<div class="acts lesson-n"><span class="ln"${Cove.lessonNote(p.id, Cove.POEM) ? ` title="${Cove.lessonNote(p.id, Cove.POEM)}"` : ""}>📜 Extra${Cove.lessonMark(p.id, Cove.POEM)}</span><a href="lessons/writing.html?place=${p.id}&lesson=${Cove.POEM}">✍️ Write a poem${Cove.passport.done(p.id, tickLevel)["writing-" + Cove.POEM] ? ' <b class="tick">✓</b>' : ""}</a></div>`;
+      return html + Cove.stageRowHTML(p.id, tickLevel);
     }
     function renderTrips(targetLevel) {
       targetLevel = targetLevel || profileLevel();

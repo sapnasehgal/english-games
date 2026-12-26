@@ -210,6 +210,7 @@
     else items.push(["📬", "My work", "my-writing.html"]);
     items.push(["📒", state.isTeacher ? "Vocabulary" : "My vocabulary", "notebook.html"]);
     items.push(["🎟️", "Cove Cinema", "cinema.html"]);
+    items.push(["🎭", "The Cove Stage", "stage.html"]);
     items.push(["🌍", "Meet Other Players", "players.html"]);
     const here = location.pathname.replace(/^.*\//, "") || "index.html";
     const m = document.createElement("div");
@@ -607,6 +608,19 @@
     if (d2.error) throw d2.error;
     return true;
   }
+  // May this student send a recording to Dr. Sapna? One rule for the Speaking lessons and The Cove Stage; the database checks the same (update 19).
+  // { ok: true } or { ok: false, html }: one friendly line with the next step. counts = what the talk is good for anyway; back = page to come back to after the form.
+  async function sendStatus({ counts, back }) {
+    const no = (html) => ({ ok: false, html }), form = `${/\/lessons\//.test(global.location.pathname) ? "../" : ""}consent.html?back=${encodeURIComponent(back)}`;
+    if (!state.user) return no("🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.");
+    if (state.access && state.access.feedback === false) return no(`🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. ${counts}`);
+    let c = null;
+    try { c = await getSpeakingConsent(); } catch (e) { c = null; }
+    if (!c) { const alone = canSignAlone(); return no(`📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? ". You're old enough to sign it yourself" : " from a parent or guardian"}. ${counts}<div class="row" style="margin-top:8px"><a class="btn primary" href="${form}">${alone ? "📝 Open the form" : "👪 Get a parent"}</a></div>`); }
+    if (c.recordings === false) return no(`📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. ${canSignAlone() ? "You" : "A parent or guardian"} can change this on the <a href="${form}">permission form</a>. ${counts}`);
+    if (!c.approved) return no(`⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. ${counts}`);
+    return { ok: true };
+  }
   // Upload a recording into the student's own private folder, then save a row about it
   async function saveSpeaking({ place, level, blob, seconds, notes }) {
     if (!supabase || !state.user) throw new Error("Please log in first.");
@@ -716,7 +730,7 @@
     getVocab,
     saveVocab,
     hasSpeakingConsent,
-    getSpeakingConsent,
+    getSpeakingConsent, sendStatus,
     submitConsent,
     signAge,
     isAtLeast,
@@ -739,6 +753,7 @@
   // To change what is free (e.g. for a paywall later), edit FREE here.
   const FREE = { places: ["london", "newyork"], lessons: 2, games: ["city-race", "deli-dash"] };
   Cove.FREE = FREE;
+  const freeLesson = (n) => (parseInt(n, 10) || 1) <= FREE.lessons;   // the poem in New York is lesson 9 (Cove.POEM in passport.js), so it's for members
   // Is this page free? Takes a full URL or a path relative to the site root
   // (e.g. "lessons/index.html?place=london").
   Cove.isFreePage = function (link) {
@@ -746,8 +761,8 @@
     const p = url.pathname;
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
-    if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london") && (parseInt(url.searchParams.get("lesson"), 10) || 1) <= FREE.lessons;
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html|\/join\.html)$/.test(p);
+    if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london") && freeLesson(url.searchParams.get("lesson"));
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html|\/join\.html|\/videos\.html)$/.test(p);
   };
   // ---------- Lesson and game files (the lock, Dec 25) ----------
   // Free files are always ordinary files of the website. The members' files are too, until the site moves to its own address:
@@ -757,7 +772,7 @@
   Cove.contentLocked = LOCKED;
   Cove.isFreeFile = function (path) {   // path from the site's root, e.g. "lessons/content/malta/grammar-b1-2.json"
     const l = path.match(/^lessons\/content\/([a-z]+)\/(?:(?:grammar|writing|speaking)-)?(?:a2|b1|b2|c1|c2)(?:-(\d))?\.json$/);
-    if (l) return FREE.places.includes(l[1]) && Number(l[2] || 1) <= FREE.lessons;
+    if (l) return FREE.places.includes(l[1]) && freeLesson(l[2]);
     const g = path.match(/^games\/([a-z-]+)\/content\//);
     return g ? FREE.games.includes(g[1]) : true;
   };

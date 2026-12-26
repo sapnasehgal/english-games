@@ -105,11 +105,11 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
-<script src="../shared/passport.js?v=20261225a"></script>
+<script src="../shared/passport.js?v=20261225c"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261225b"></script>
+<script src="../shared/cove-auth.js?v=20261225c"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -128,7 +128,7 @@ let targetLvl = 'C2';
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 let data = null, step = 1, work = null;
 const STEPS = ['Listen', 'Think', 'Cue cards', 'Speak', 'Check'];
-const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#8E74C8', '#D99A1E', '#C95C54'];
+const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#3F6FB5', '#8C6A4A', '#5F7A8A'];   // sea colours: no purple, no gold
 const MAX_CUE_WORDS = 5;
 const saveKey = () => `cove-speaking-${placeId}-${level}${SUF}`;
 const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
@@ -187,16 +187,16 @@ async function load() {
     const prof = Cove.Auth?.state.profile || Cove.Auth?.cachedProfile?.();
     avatarSVG = Cove.Auth?.avatarHTML ? Cove.Auth.avatarHTML(prof && prof.avatar) : '';
   } catch (e) { avatarSVG = ''; }
-  go(work.step || 1);
+  go(work.step || 1, true);
 }
 
-function go(n) {
+function go(n, opening) {
   stopEverything();
   step = n; work.step = n; saveLocal();
   $('steps').innerHTML = STEPS.map((s, i) => `<li class="${i + 1 < n ? 'done' : i + 1 === n ? 'now' : ''}">${i + 1} ${s}</li>`).join('');
   $('stepCard').hidden = false;
   [renderListen, renderThink, renderCards, renderSpeak, renderCheck][n - 1]();
-  window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });
+  if (!opening || n > 1) window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });   // a page that has just opened stays at the top
 }
 const nav = (back, nextLabel) => `<div class="row">${back ? `<button class="btn ghost big" type="button" data-go="${step - 1}">← Back</button>` : ''}<button class="btn primary big" type="button" id="nextStep">${nextLabel}</button></div><p class="muted" id="stepMsg" style="min-height:1.4em"></p>`;
 function bindNav() { $('stepCard').querySelectorAll('[data-go]').forEach((b) => b.onclick = () => go(+b.dataset.go)); }
@@ -408,15 +408,9 @@ async function finish() {
 }
 async function renderSend() {
   const box = $('sendBox'); if (!box) return;
-  const take = takes.find((t) => t.blob);
-  const A = Cove.Auth;
-  if (!A?.state.user) { box.innerHTML = '🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.'; return; }
-  if (A.state.access?.feedback === false) { box.innerHTML = '🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. It counts for your stamp!'; return; }
-  let c = null;
-  try { c = await A.getSpeakingConsent(); } catch (e) { c = null; }
-  if (!c) { const alone = A.canSignAlone(); box.innerHTML = `📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? '. You\'re old enough to sign it yourself' : ' from a parent or guardian'}. Your practice still counts for your stamp!<div class="row" style="margin-top:8px"><a class="btn primary" href="${consentURL()}">${alone ? '📝 Open the form' : '👪 Get a parent'}</a></div>`; return; }
-  if (c.recordings === false) { box.innerHTML = `📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. A parent or guardian can change this on the <a href="${consentURL()}">permission form</a>. Your practice still counts for your stamp!`; return; }
-  if (!c.approved) { box.innerHTML = '⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. Your practice still counts for your stamp!'; return; }
+  const take = takes.find((t) => t.blob), A = Cove.Auth;
+  const may = await A.sendStatus({ counts: LN > 1 ? 'Your practice still counts: you have your points and your ✓!' : 'Your practice still counts for your stamp!', back: consentBack() });   // the same rule as on The Cove Stage
+  if (!may.ok) { box.innerHTML = may.html; return; }
   if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
   box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to Dr. Sapna for feedback?</b> Only you and Dr. Sapna can listen to it.<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;
   $('sendBtn').onclick = async () => {
@@ -433,7 +427,8 @@ async function renderSend() {
 }
 
 /* Permission prompt: logged-in students without a signed form (once per visit) */
-const consentURL = () => `../consent.html?back=${encodeURIComponent(`lessons/speaking.html?place=${placeId}&level=${level}${LQ}`)}`;
+const consentBack = () => `lessons/speaking.html?place=${placeId}&level=${level}${LQ}`;
+const consentURL = () => `../consent.html?back=${encodeURIComponent(consentBack())}`;
 async function askPermission() {
   const A = Cove.Auth;
   if (!A?.state.user || A.state.access?.feedback === false || sessionStorage.getItem('cove-consent-later')) return;

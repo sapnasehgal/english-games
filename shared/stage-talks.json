@@ -1,0 +1,2204 @@
+{
+ "note": "The Cove Stage (Dec 25, 2026, Dr. Sapna). One show per place and level (B1-C2) for some places; 'cove' = the opening shows, open to everybody at that level (B1, B2, C1, C2). The list must match Cove.STAGE_SHOWS in shared/passport.js. OFFICIAL uploads only (the own channel of the speaker, the event, the broadcaster or the people who made the film), embeddable, watched and approved by Dr. Sapna. No TED/TEDx (their licence excludes commercial use). start/end = seconds, when only a part is shown; seconds = how long the part is; age 12 = 'from age 12' on videos.html. The quiz question must be answerable from 'about': nobody may have to watch the video (YouTube's rules). Extras: turn2 = a second topic for the own talk (Act 3), debate = questions for a class or a family, more = facts about the speaker (all three under the programme or in Act 3), write = a link to the poem activity in New York, tall = an upright film (made for phones), note = a short warning next to the link to YouTube. Sources: journal + issue + doi = an academic article (full citation), debate = also shown right under the facts of the debate.",
+ "shows": [
+  {
+   "id": "alcaraz",
+   "place": "cove",
+   "level": "B1",
+   "title": "A Joke for the King",
+   "speaker": "Carlos Alcaraz",
+   "kind": "interview",
+   "year": "2023",
+   "youtube": "JpE_mAuzU1c",
+   "start": 157,
+   "end": 257,
+   "seconds": 100,
+   "part": "from 2:37 to 4:17",
+   "channel": "Wimbledon",
+   "about": "Carlos Alcaraz is 20, and he has just won Wimbledon for the first time. Thousands of people are listening, and one of them is the King of Spain! English isn't Carlos's first language. He takes lessons, he watches series in English, and he still makes mistakes. That doesn't stop him: he even makes a joke for the King, and the King laughs.",
+   "quiz": {
+    "q": "How does Carlos Alcaraz learn English?",
+    "options": [
+     "He takes lessons and watches series in English.",
+     "He reads a dictionary every night.",
+     "He spoke English at home as a child."
+    ]
+   },
+   "words": [
+    {
+     "word": "a dream come true",
+     "meaning": "something wonderful that you've always wanted, and now it's real",
+     "es": "un sueño hecho realidad",
+     "ca": "un somni fet realitat"
+    },
+    {
+     "word": "support somebody",
+     "meaning": "help somebody, or cheer for them",
+     "es": "apoyar o animar a alguien",
+     "ca": "donar suport a algú, animar-lo"
+    },
+    {
+     "word": "grass",
+     "meaning": "the short green plant in parks and gardens; at Wimbledon they play on it",
+     "es": "la hierba, el césped",
+     "ca": "l'herba, la gespa"
+    }
+   ],
+   "turn": {
+    "title": "The Day I Was Brave in English",
+    "task": "Carlos makes mistakes in English, and the audience loves him. Tell us about a day when you had to speak English (or another language) and you were nervous: with a tourist, on a trip, on the phone, in an exam… What happened?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Where were you? Who did you speak to?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What did you want to say? What went wrong, or what was funny?"
+     },
+     {
+      "label": "End",
+      "hint": "How did it end? What would you say to somebody who's afraid of making mistakes?"
+     }
+    ],
+    "useful": [
+     "I was so nervous that…",
+     "I didn't know the word for…, so I…",
+     "In the end, …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "HOLA! USA",
+     "title": "Wimbledon champion makes King Felipe of Spain laugh in Royal Box",
+     "url": "https://www.hola.com/us/royals/20230717537106/king-felipe-spain-laughs-wimbledon-winner-carlos-alcaraz/",
+     "accessed": "25 December 2026",
+     "year": "2023"
+    },
+    {
+     "who": "BNP Paribas Open",
+     "title": "Here to Defend: Carlos Alcaraz Eyes Back-to-Back Titles With a Smile",
+     "url": "https://bnpparibasopen.com/news/carlos-alcaraz-2024-bnp-paribas-open-title-here-to-defend",
+     "accessed": "25 December 2026",
+     "year": "2024"
+    }
+   ]
+  },
+  {
+   "id": "mrbean",
+   "place": "london",
+   "level": "B1",
+   "title": "Mr Bean Explains a Painting",
+   "speaker": "Mr Bean (Rowan Atkinson)",
+   "kind": "comedy",
+   "year": "1997",
+   "youtube": "NNzMjrJQKsc",
+   "seconds": 180,
+   "channel": "Movieclips",
+   "about": "Mr Bean works as a guard in a London art gallery, but in America everybody thinks that he's a famous art expert. Now he has to give a speech about a very expensive painting, and he doesn't know what to say! This is a scene from the film Bean (1997). The real painting, known as Whistler's Mother, was painted in London in 1871.",
+   "quiz": {
+    "q": "What is Mr Bean's real job?",
+    "options": [
+     "He's a guard in an art gallery.",
+     "He's an art expert.",
+     "He's a painter."
+    ]
+   },
+   "words": [
+    {
+     "word": "microscopic",
+     "meaning": "so small that you can hardly see it",
+     "es": "microscópico, diminuto",
+     "ca": "microscòpic, diminut"
+    },
+    {
+     "word": "a shame",
+     "meaning": "something sad or disappointing: “What a shame!”",
+     "es": "una pena, una lástima",
+     "ca": "una pena, una llàstima"
+    },
+    {
+     "word": "think the world of somebody",
+     "meaning": "love or admire somebody very much",
+     "es": "adorar a alguien",
+     "ca": "adorar algú"
+    }
+   ],
+   "turn": {
+    "title": "The Expert Who Knows Nothing",
+    "task": "Choose any picture: a poster on your wall, a photo on your phone, the cover of a book. Explain it to your audience like a very famous expert. You can invent everything!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "“Good evening. Tonight we're looking at…”"
+     },
+     {
+      "label": "Middle",
+      "hint": "What can we see? What's the (invented!) story behind it?"
+     },
+     {
+      "label": "End",
+      "hint": "Why is it worth a million euros?"
+     }
+    ],
+    "useful": [
+     "Well, firstly, …",
+     "As you can see, …",
+     "It's worth a lot of money because…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "University of Glasgow, The Paintings of James McNeill Whistler",
+     "title": "Arrangement in Grey and Black: Portrait of the Painter's Mother",
+     "url": "https://whistlerpaintings.gla.ac.uk/catalogue/display/?mid=y101",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "British Board of Film Classification",
+     "title": "Bean: The Ultimate Disaster Movie (rated PG)",
+     "url": "https://www.bbfc.co.uk/search?q=Bean+The+Ultimate+Disaster+Movie",
+     "accessed": "25 December 2026",
+     "year": "1997"
+    }
+   ]
+  },
+  {
+   "id": "rogers",
+   "place": "newyork",
+   "level": "B1",
+   "title": "Ten Seconds of Silence",
+   "speaker": "Fred Rogers",
+   "kind": "thank-you speech",
+   "year": "1997",
+   "youtube": "Upm9LnuCBUM",
+   "seconds": 192,
+   "channel": "The Emmy Awards",
+   "about": "Fred Rogers made one of the most famous TV programs for children in the USA, Mister Rogers' Neighborhood. In 1997, he won a big TV prize in New York for his life's work. But he didn't talk about himself! He asked everybody in the theater to be quiet for ten seconds and to think of the people who had helped them.",
+   "quiz": {
+    "q": "What did Fred Rogers ask the audience to do?",
+    "options": [
+     "be quiet for ten seconds and think of somebody",
+     "sing his TV song with him",
+     "stand up and clap"
+    ]
+   },
+   "words": [
+    {
+     "word": "care about somebody",
+     "meaning": "like somebody and want them to be happy",
+     "es": "preocuparse por alguien, quererlo",
+     "ca": "preocupar-se per algú, estimar-lo"
+    },
+    {
+     "word": "pleased",
+     "meaning": "happy about something",
+     "es": "contento",
+     "ca": "content"
+    },
+    {
+     "word": "a co-worker",
+     "meaning": "somebody who works with you (UK: a colleague)",
+     "es": "un compañero de trabajo",
+     "ca": "un company de feina"
+    }
+   ],
+   "turn": {
+    "title": "And the Prize Goes to… You!",
+    "task": "Imagine that you've just won a prize: a real one, or a funny one like “Best Sleeper of the Year”. Give a one-minute thank-you speech.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Which prize is it? How do you feel?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Who helped you? What did they do for you?"
+     },
+     {
+      "label": "End",
+      "hint": "Say thank you in your own words."
+     }
+    ],
+    "useful": [
+     "I'd like to thank…",
+     "Without you, I would never have…",
+     "This prize is also for…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "American Rhetoric",
+     "title": "Fred Rogers: Lifetime Achievement Award Acceptance, 24th Annual Daytime Emmy Awards",
+     "url": "https://www.americanrhetoric.com/speeches/fredrogerslifetimeachievementemmyaward.htm",
+     "accessed": "25 December 2026",
+     "year": "1997"
+    },
+    {
+     "who": "Mister Rogers' Neighborhood (official website)",
+     "title": "About Fred Rogers",
+     "url": "https://www.misterrogers.org/about-fred-rogers/",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "hadfield",
+   "place": "novascotia",
+   "level": "B1",
+   "title": "A Wet Cloth in Space",
+   "speaker": "Chris Hadfield",
+   "kind": "science",
+   "year": "2013",
+   "youtube": "o8TssbmY-GM",
+   "seconds": 198,
+   "channel": "Canadian Space Agency",
+   "about": "What happens if you wring out a wet cloth in space? (To wring out = to twist it hard so that the water comes out.) Two high school students from Fall River, near Halifax, asked this question and won a national science contest. Canadian astronaut Chris Hadfield did their experiment on the International Space Station.",
+   "quiz": {
+    "q": "Who had the idea for this experiment?",
+    "options": [
+     "two high school students from near Halifax",
+     "an astronaut from the USA",
+     "a science teacher from Toronto"
+    ]
+   },
+   "words": [
+    {
+     "word": "a washcloth",
+     "meaning": "a small cloth for washing your face (UK: a flannel)",
+     "es": "una toallita para la cara",
+     "ca": "una tovalloleta per a la cara"
+    },
+    {
+     "word": "soaking wet",
+     "meaning": "completely wet",
+     "es": "empapado",
+     "ca": "xop, ben moll"
+    },
+    {
+     "word": "squirt",
+     "meaning": "push liquid out fast in a thin line",
+     "es": "echar un chorro de",
+     "ca": "llançar un raig de"
+    }
+   ],
+   "turn": {
+    "title": "What Happens If…?",
+    "task": "Do a small, safe experiment for your audience, like Chris Hadfield. What happens if you drop a pencil and a book at the same time? Can you fold a piece of paper in half eight times? First, say what you think will happen. Then try it!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What's the question? What do you need?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What do you think will happen? Do it, and say what you see."
+     },
+     {
+      "label": "End",
+      "hint": "What's the answer? Were you right?"
+     }
+    ],
+    "useful": [
+     "The question is: what happens if…?",
+     "I think it will…, because…",
+     "Look! It's…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Canadian Space Agency",
+     "title": "Wringing out water on the ISS: for science!",
+     "url": "https://www.asc-csa.gc.ca/eng/multimedia/search/video/17862",
+     "accessed": "25 December 2026",
+     "year": "2013"
+    },
+    {
+     "who": "Government of Canada",
+     "title": "Canadian astronaut Chris Hadfield performs winning science experiment from Nova Scotia school",
+     "url": "https://www.canada.ca/en/news/archive/2013/04/canadian-astronaut-chris-hadfield-performs-winning-science-experiment-nova-scotia-school.html",
+     "accessed": "25 December 2026",
+     "year": "2013"
+    }
+   ]
+  },
+  {
+   "id": "latteart",
+   "place": "seoul",
+   "level": "B1",
+   "title": "A Tiger in Your Coffee",
+   "speaker": "Caleb Cha",
+   "kind": "one-minute film",
+   "year": "2017",
+   "youtube": "UU6B7DkOrKM",
+   "seconds": 68,
+   "channel": "60 Second Docs",
+   "about": "Caleb Cha grew up in Seoul and worked in finance, but he felt that something was missing. He moved to Melbourne, Australia, and at first nobody wanted to give him a job. Then he discovered latte art: pictures that you make with milk on a cup of coffee. In 2015, he won the world championship. Look out for his tiger!",
+   "quiz": {
+    "q": "What is latte art?",
+    "options": [
+     "pictures made with milk on a cup of coffee",
+     "old paintings of people in cafés",
+     "a very strong kind of coffee"
+    ]
+   },
+   "words": [
+    {
+     "word": "hire",
+     "meaning": "give somebody a job",
+     "es": "contratar",
+     "ca": "contractar"
+    },
+    {
+     "word": "pour",
+     "meaning": "make a drink run from a jug into a cup",
+     "es": "verter, echar",
+     "ca": "abocar"
+    },
+    {
+     "word": "inspire",
+     "meaning": "make somebody want to do something great",
+     "es": "inspirar",
+     "ca": "inspirar"
+    }
+   ],
+   "turn": {
+    "title": "One Year Somewhere Else",
+    "task": "Caleb left his job and his country, and he found something that he loves. Imagine that you can live anywhere for one year. Where would you go, and what would you learn there?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Which place would you choose, and why?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What would you learn there? What would be difficult at first?"
+     },
+     {
+      "label": "End",
+      "hint": "What would you bring home with you?"
+     }
+    ],
+    "useful": [
+     "If I could live anywhere for a year, I'd…",
+     "At first, it would be hard to…",
+     "I'd come home with…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Daily Coffee News",
+     "title": "Here Are the 2015 World Champions of Coffee",
+     "url": "https://dailycoffeenews.com/2015/06/18/here-are-the-2015-world-champions-of-coffee",
+     "accessed": "25 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "BeanScene Magazine",
+     "title": "Get to know former World Latte Art Champion Caleb Cha",
+     "url": "https://www.beanscenemag.com.au/get-to-know-former-world-latte-art-champion-caleb-cha",
+     "accessed": "25 December 2026",
+     "year": "2024"
+    }
+   ]
+  },
+  {
+   "id": "singlish",
+   "place": "singapore",
+   "level": "B1",
+   "title": "Do You Speak Singlish?",
+   "speaker": "the stars of Crazy Rich Asians",
+   "kind": "word game",
+   "year": "2018",
+   "youtube": "kUS8kyc79aQ",
+   "end": 157,
+   "seconds": 157,
+   "part": "the first two and a half minutes",
+   "channel": "Variety",
+   "about": "Singlish is the everyday English of Singapore, with lots of words from Malay, Chinese and Tamil. In this game, four stars of the film Crazy Rich Asians take a word out of a bucket and say what it means. Some of them know, and some of them only guess! One of the words is “shiok”: great, or delicious. It has been in the Oxford English Dictionary since 2016.",
+   "quiz": {
+    "q": "What does “shiok” mean?",
+    "options": [
+     "great, delicious",
+     "very tired",
+     "see you later"
+    ]
+   },
+   "words": [
+    {
+     "word": "squabble",
+     "meaning": "argue about something that isn't important",
+     "es": "discutir por una tontería",
+     "ca": "discutir per una ximpleria"
+    },
+    {
+     "word": "delightful",
+     "meaning": "lovely; very pleasant",
+     "es": "encantador, delicioso",
+     "ca": "encantador, deliciós"
+    },
+    {
+     "word": "drip",
+     "meaning": "fall in small drops",
+     "es": "gotear",
+     "ca": "degotar, regalimar"
+    }
+   ],
+   "turn": {
+    "title": "Guess My Word!",
+    "task": "Play the game with your audience! Choose three words and explain them, but never say the words themselves. The last one is a special word from your language, your town or your family.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "An easy word: What do you use it for? Where can you find it?"
+     },
+     {
+      "label": "Middle",
+      "hint": "A harder one: What does it look like? What is it similar to?"
+     },
+     {
+      "label": "End",
+      "hint": "Your special word: Say it. Can anybody guess what it means?"
+     }
+    ],
+    "useful": [
+     "It's a thing that you use to…",
+     "It's a bit like…, but…",
+     "People say it when…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Yahoo News Singapore",
+     "title": "“Shiok”! New Singlish words are added to the Oxford English Dictionary",
+     "url": "https://sg.news.yahoo.com/shiok-new-singlish-words-are-added-to-the-085407457.html",
+     "accessed": "25 December 2026",
+     "year": "2016"
+    },
+    {
+     "who": "EBSCO Research Starters",
+     "title": "Singlish",
+     "url": "https://www.ebsco.com/research-starters/language-and-linguistics/singlish",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "giorgia",
+   "place": "malta",
+   "level": "B1",
+   "title": "A Golden Buzzer for a Girl from Malta",
+   "speaker": "Giorgia Borg",
+   "kind": "audition",
+   "year": "2019",
+   "youtube": "M2D7JarYBmA",
+   "seconds": 379,
+   "channel": "Britain's Got Talent",
+   "about": "Giorgia Borg from Malta is only ten, but she walks onto the huge stage of Britain's Got Talent and talks to the judges like a star. Then she sings “Ten”, a song that she wrote with the songwriter Muxu. It's about adults who don't listen to children. One of the judges presses the golden buzzer, and that sends Giorgia straight to the live shows!",
+   "quiz": {
+    "q": "What is Giorgia's song about?",
+    "options": [
+     "adults who don't listen to children",
+     "ten friends on a school trip",
+     "her tenth birthday party"
+    ]
+   },
+   "words": [
+    {
+     "word": "an audition",
+     "meaning": "a short performance to show what you can do",
+     "es": "una audición, una prueba",
+     "ca": "una audició, una prova"
+    },
+    {
+     "word": "a judge",
+     "meaning": "a person who decides who is good enough to go on",
+     "es": "un miembro del jurado",
+     "ca": "un membre del jurat"
+    },
+    {
+     "word": "floor somebody",
+     "meaning": "(informal) surprise somebody so much that they can't speak",
+     "es": "dejar a alguien de piedra",
+     "ca": "deixar algú de pedra"
+    }
+   ],
+   "turn": {
+    "title": "Dear Grown-Ups…",
+    "task": "Giorgia wants adults to listen. What should the grown-ups in your life hear? (Are you a grown-up yourself? Then talk to your boss, or to yourself at the age of ten!) Say one important thing: politely, clearly and with a good example.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who are you talking to: parents, teachers, all adults?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What don't they notice? Tell a short story."
+     },
+     {
+      "label": "End",
+      "hint": "What should they do from tomorrow?"
+     }
+    ],
+    "useful": [
+     "Dear grown-ups, please…",
+     "Maybe you don't notice, but…",
+     "It would be great if you…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "MaltaToday",
+     "title": "Maltese ten-year-old gets “golden buzzer” on Britain's Got Talent",
+     "url": "https://www.maltatoday.com.mt/lifestyle/television/94621/golden_buzzer_on_britains_got_talent_for_maltese_tenyearold_",
+     "accessed": "25 December 2026",
+     "year": "2019"
+    },
+    {
+     "who": "HuffPost UK",
+     "title": "Britain's Got Talent: Giorgia Borg Is Youngest Ever Golden Buzzer Star",
+     "url": "https://www.huffingtonpost.co.uk/entry/britains-got-talent-golden-buzzer-giorgia-borg_uk_5cc56660e4b0fd8e35bd5369",
+     "accessed": "25 December 2026",
+     "year": "2019"
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "place": "jamaica",
+   "level": "B1",
+   "title": "I Want to Be the Sky",
+   "speaker": "Demarjay Smith",
+   "kind": "speech",
+   "year": "2017",
+   "youtube": "S_w023qyn_k",
+   "seconds": 48,
+   "channel": "Demarjay Smith",
+   "about": "Demarjay Smith calls himself the Young Jamaican Trainer. When he was eight, a video of him went around the world, and an American TV show invited him to race against Usain Bolt. He won! In this short speech he's ten, and he tells us never to listen to people who say that we can't do something. He has even thrown the word “can't” out of his vocabulary.",
+   "quiz": {
+    "q": "Which word has Demarjay thrown out of his vocabulary?",
+    "options": [
+     "can't",
+     "sorry",
+     "tomorrow"
+    ]
+   },
+   "words": [
+    {
+     "word": "positivity",
+     "meaning": "seeing the good side of things",
+     "es": "positividad, actitud positiva",
+     "ca": "positivitat, actitud positiva"
+    },
+    {
+     "word": "mindset",
+     "meaning": "the way that somebody thinks",
+     "es": "mentalidad",
+     "ca": "mentalitat"
+    },
+    {
+     "word": "eliminate",
+     "meaning": "take something out completely",
+     "es": "eliminar",
+     "ca": "eliminar"
+    }
+   ],
+   "turn": {
+    "title": "I Want to Be…",
+    "task": "Demarjay wants to be the sky, because the sky has no limit. What do YOU want to be: the sea, a tree, a cat, a satellite? Tell your audience why, and what they can learn from you.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "“I want to be…” Say it slowly and look at your audience."
+     },
+     {
+      "label": "Middle",
+      "hint": "Why? What can it do that people can't? Give two reasons."
+     },
+     {
+      "label": "End",
+      "hint": "Which word have you thrown out of your vocabulary?"
+     }
+    ],
+    "useful": [
+     "Do you know why I want to be…? Because…",
+     "A… never…",
+     "I may only be… years old, but…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Caribbean National Weekly",
+     "title": "Usain Bolt races viral video star on “Ellen DeGeneres Show”",
+     "url": "https://www.caribbeannationalweekly.com/posts/usain-bolt-races-viral-video-star-on-ellen-degeneres-show",
+     "accessed": "25 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "The Ellen DeGeneres Show (official channel)",
+     "title": "Jamaican Kid Trainer Challenges Usain Bolt to a Race!",
+     "url": "https://www.youtube.com/watch?v=SSMPZNOSm8g",
+     "accessed": "25 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "HistoryLink.org",
+     "title": "Slam Poetry: A Brief History from Chicago to Seattle",
+     "url": "https://www.historylink.org/file/3448",
+     "accessed": "25 December 2026"
+    }
+   ],
+   "turn2": {
+    "title": "My First Slam Poem",
+    "task": "At a poetry slam, poets perform their own poems on a stage, and people from the audience give them points. Turn your talk into a small slam poem: begin at least four lines with “I want to be…”. Use your voice, your hands and your eyes!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "“I want to be the sea, because the sea never sleeps.” Say your first line twice."
+     },
+     {
+      "label": "Middle",
+      "hint": "Three more lines: “I want to be…, because…” One of them can be funny."
+     },
+     {
+      "label": "End",
+      "hint": "A surprise in the last line: “But today, I'm happy to be…”"
+     }
+    ],
+    "useful": [
+     "I want to be…, because…",
+     "I don't want to be…",
+     "But today, …"
+    ]
+   },
+   "write": true
+  },
+  {
+   "id": "gu",
+   "place": "cove",
+   "level": "B2",
+   "title": "More Than Good Enough",
+   "speaker": "Eileen Gu",
+   "kind": "press conference",
+   "year": "2026",
+   "youtube": "CAhmzgTSBTI",
+   "seconds": 49,
+   "channel": "Reuters",
+   "about": "Eileen Gu was born in San Francisco and skis for China. On February 16, 2026, at the Winter Olympics in Italy, she had just won her second silver medal when a reporter asked if she saw “two silvers gained or two golds lost”. She burst out laughing. Then she gave an answer that went viral. Six days later, she won a gold medal, too.",
+   "quiz": {
+    "q": "What did Eileen Gu win six days after this press conference?",
+    "options": [
+     "a gold medal",
+     "a third silver medal",
+     "nothing"
+    ]
+   },
+   "words": [
+    {
+     "word": "the most decorated",
+     "meaning": "with the most medals",
+     "es": "la más laureada",
+     "ca": "la més guardonada"
+    },
+    {
+     "word": "in and of itself",
+     "meaning": "by itself: you don't need to add anything",
+     "es": "por sí solo/a",
+     "ca": "per si sol/a"
+    },
+    {
+     "word": "to be quite frank",
+     "meaning": "to say honestly what I think",
+     "es": "para ser sincero/a",
+     "ca": "per ser sincer/a"
+    }
+   ],
+   "turn": {
+    "title": "My Silver Medal",
+    "task": "You're at your own press conference! Tell everybody about something that wasn't perfect, but that you're proud of: a second place, a 7 out of 10 in maths, a cake that fell apart but tasted wonderful. A reporter asks: “Are you disappointed?” Answer with a smile!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What did you do? Say it proudly."
+     },
+     {
+      "label": "Middle",
+      "hint": "What was hard about it? Why is “disappointed” the wrong word?"
+     },
+     {
+      "label": "End",
+      "hint": "One strong, friendly last sentence for the reporter."
+     }
+    ],
+    "useful": [
+     "To be quite frank, …",
+     "What people don't see is…",
+     "And that's more than good enough, because…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "International Ski and Snowboard Federation (FIS)",
+     "title": "Gu becomes most decorated Olympic freestyle skier with Milano Cortina Halfpipe gold",
+     "url": "https://www.fis-ski.com/freeski-park-and-pipe/news/2025-26/gu-becomes-most-decorated-olympic-freestyle-skier-with-halfpipe-gold",
+     "accessed": "25 December 2026",
+     "year": "2026"
+    },
+    {
+     "who": "CBC Sports",
+     "title": "A reporter's question to ski star Eileen Gu went viral. Was it fair, or was it offside?",
+     "url": "https://www.cbc.ca/sports/olympics/winter/freestyle-skiing/milano-cortina-olympics-eileen-gu-shireen-ahmed-feb20-9.7099520",
+     "accessed": "25 December 2026",
+     "year": "2026"
+    },
+    {
+     "who": "NBC Bay Area",
+     "title": "Eileen Gu makes Olympic history with halfpipe gold in Milan Cortina",
+     "url": "https://www.nbcbayarea.com/olympics/2026-milan-cortina/eileen-gu-gold-medal-halfpipe-olympic-history/4040687/",
+     "accessed": "25 December 2026",
+     "year": "2026"
+    },
+    {
+     "who": "CBS News",
+     "title": "U.S.-born skier Eileen Gu defends Olympic ski halfpipe gold at Milano Cortina Games",
+     "url": "https://www.cbsnews.com/news/eileen-gu-olympic-ski-halfpipe-gold-milano-cortina-games/",
+     "accessed": "25 December 2026",
+     "year": "2026",
+     "debate": true
+    },
+    {
+     "who": "United States Olympic & Paralympic Committee",
+     "title": "Rule 41 Guidelines & U.S. Citizenship Requirements",
+     "url": "https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/blt2a25ffb2a2d8f56d/6482613f8b23a5625c05227d/Rule_41_Guidelines_US_Citizenship_Requirements_(plus_exhibits).pdf",
+     "accessed": "25 December 2026",
+     "debate": true
+    }
+   ],
+   "turn2": {
+    "title": "Which Country Would You Choose?",
+    "task": "Imagine that you're a top athlete with two passports, and both countries want you in their Olympic team. Which one do you choose, and why?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Which two countries are they? What connects you to each of them?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Your choice, with two good reasons. What would people in the other country say?"
+     },
+     {
+      "label": "End",
+      "hint": "What would you tell the fans who are disappointed?"
+     }
+    ],
+    "useful": [
+     "I was born in…, but…",
+     "What matters most to me is…",
+     "I can understand people who say…, but…"
+    ]
+   },
+   "debate": {
+    "title": "Should athletes be free to choose their country?",
+    "facts": "Eileen Gu was born in the USA and skis for China, her mother's country. Zoe Atkin, who won the bronze medal in the same halfpipe final, was born in the USA, too. She skis for Great Britain, her father's country. The Olympic rule: you have to be a citizen of the country that you represent. If you have two passports, you may choose, but if you change countries later, you normally have to wait for three years.",
+    "yes": [
+     "It's their career, their body and their hard work.",
+     "Many families belong to more than one country.",
+     "Nobody asks a singer or a scientist to stay in one country."
+    ],
+    "no": [
+     "Fans want to feel that the team really belongs to them.",
+     "One country pays for the training, and another one gets the medal.",
+     "Rich countries could collect the best athletes."
+    ],
+    "ask": [
+     "If you had two passports, which country would you compete for? Why?",
+     "What makes a country “yours”: the place where you were born, your family, the language, or the place where you feel at home?",
+     "Is it fair to change countries if your first country paid for your training?",
+     "Is it easier to answer these questions about sport or about yourself?"
+    ]
+   }
+  },
+  {
+   "id": "lostvoice",
+   "place": "london",
+   "level": "B2",
+   "title": "The Comedian Who Can't Speak",
+   "speaker": "Lee Ridley, the Lost Voice Guy",
+   "kind": "comedy",
+   "year": "2018",
+   "youtube": "xsqInns6LXQ",
+   "seconds": 256,
+   "age": 12,
+   "channel": "Britain's Got Talent",
+   "about": "Lee Ridley is a stand-up comedian from the north-east of England. He can't speak, so he types his jokes and a computer says them for him. Most of the jokes are about his own disability and the questions that people ask him. The British public saw this audition on TV in 2018. A few weeks later, they voted for him to win Britain's Got Talent.",
+   "quiz": {
+    "q": "How does Lee Ridley tell his jokes on stage?",
+    "options": [
+     "A computer says what he has typed.",
+     "His brother reads them out.",
+     "He uses sign language."
+    ]
+   },
+   "words": [
+    {
+     "word": "speechless",
+     "meaning": "unable to speak, often because you're surprised",
+     "es": "sin habla, sin palabras",
+     "ca": "sense paraules"
+    },
+    {
+     "word": "pick up an accent",
+     "meaning": "start to speak with it without trying to",
+     "es": "pegársele a uno un acento",
+     "ca": "encomanar-se un accent"
+    },
+    {
+     "word": "awkward",
+     "meaning": "embarrassing or uncomfortable",
+     "es": "incómodo, violento",
+     "ca": "incòmode, violent"
+    }
+   ],
+   "turn": {
+    "title": "The Question That Everybody Asks Me",
+    "task": "Lee jokes about the things that people always ask him. What do people always ask YOU? (“Is that your real hair?” “Are you two twins?” “Why do you talk so fast?”) Answer it once and for all, like a comedian.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What's the question? Who asks it?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What do you usually say? What would you LIKE to say?"
+     },
+     {
+      "label": "End",
+      "hint": "Your punchline: a short, funny last sentence."
+     }
+    ],
+    "useful": [
+     "If I had a euro for every time somebody asked me that, …",
+     "What I'd really like to say is…",
+     "So, once and for all: …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "ITV News",
+     "title": "Lost Voice Guy wins Britain's Got Talent",
+     "url": "https://www.itv.com/news/2018-06-04/lost-voice-guy-wins-britains-got-talent",
+     "accessed": "25 December 2026",
+     "year": "2018"
+    },
+    {
+     "who": "ITV News",
+     "title": "Who is BGT winner Lost Voice Guy?",
+     "url": "https://www.itv.com/news/2018-06-04/who-is-bgt-winner-lost-voice-guy",
+     "accessed": "25 December 2026",
+     "year": "2018"
+    }
+   ]
+  },
+  {
+   "id": "malala",
+   "place": "newyork",
+   "level": "B2",
+   "title": "One Child, One Teacher, One Book, One Pen",
+   "speaker": "Malala Yousafzai",
+   "kind": "speech",
+   "year": "2013",
+   "youtube": "3rNhZu3ttIU",
+   "start": 874,
+   "end": 1018,
+   "seconds": 144,
+   "part": "the end of the speech",
+   "channel": "United Nations",
+   "about": "Malala Yousafzai was attacked in Pakistan because she said that girls have the right to go to school. She survived, and on July 12, 2013, her 16th birthday, she spoke at the United Nations in New York. These are the last two and a half minutes of her speech. The next year, she won the Nobel Peace Prize.",
+   "quiz": {
+    "q": "What was special about the day of this speech?",
+    "options": [
+     "It was her 16th birthday.",
+     "She won the Nobel Prize.",
+     "It was her first day at school."
+    ]
+   },
+   "words": [
+    {
+     "word": "speak up",
+     "meaning": "say what you think, even when it's difficult",
+     "es": "alzar la voz",
+     "ca": "alçar la veu"
+    },
+    {
+     "word": "empower",
+     "meaning": "give somebody the strength or the right to do something",
+     "es": "empoderar, dar fuerza a",
+     "ca": "empoderar, donar força a"
+    },
+    {
+     "word": "a struggle",
+     "meaning": "a long, difficult fight",
+     "es": "una lucha",
+     "ca": "una lluita"
+    }
+   ],
+   "turn": {
+    "title": "My Minute at the United Nations",
+    "task": "You have the microphone at the United Nations, like Malala, but only for one minute. What's the ONE thing that you'd ask the world to change?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What's the problem? One clear sentence."
+     },
+     {
+      "label": "Middle",
+      "hint": "Who does it hurt? What could we all do?"
+     },
+     {
+      "label": "End",
+      "hint": "Finish with a list of short, strong pieces, as Malala does."
+     }
+    ],
+    "useful": [
+     "We must not forget that…",
+     "It's time to…",
+     "Together, we can…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Malala Fund",
+     "title": "Malala Yousafzai: 16th birthday speech at the United Nations",
+     "url": "https://malala.org/news-and-voices/malala-un-speech",
+     "accessed": "25 December 2026",
+     "year": "2013"
+    },
+    {
+     "who": "The Nobel Prize",
+     "title": "Malala Yousafzai: Biographical",
+     "url": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/biographical/",
+     "accessed": "25 December 2026",
+     "year": "2014"
+    }
+   ]
+  },
+  {
+   "id": "bts",
+   "place": "seoul",
+   "level": "B2",
+   "title": "Speak Yourself",
+   "speaker": "RM of BTS",
+   "kind": "speech",
+   "year": "2018",
+   "youtube": "oTe4f-bBEKg",
+   "seconds": 390,
+   "channel": "UNICEF",
+   "about": "In 2018, RM, the leader of the South Korean group BTS, spoke at the United Nations in New York for UNICEF. He told a very personal story about an ordinary boy from a city near Seoul who began to worry about what other people thought of him. His message to young people everywhere: “Speak yourself.”",
+   "quiz": {
+    "q": "What did the boy in RM's story begin to worry about?",
+    "options": [
+     "what other people thought of him",
+     "his English exams",
+     "being far away from home"
+    ]
+   },
+   "words": [
+    {
+     "word": "ordinary",
+     "meaning": "normal, not special",
+     "es": "corriente, normal",
+     "ca": "corrent, normal"
+    },
+    {
+     "word": "a fault",
+     "meaning": "a weakness in somebody's character",
+     "es": "un defecto",
+     "ca": "un defecte"
+    },
+    {
+     "word": "embrace",
+     "meaning": "accept something gladly (also: hug)",
+     "es": "aceptar, abrazar",
+     "ca": "acceptar, abraçar"
+    }
+   ],
+   "turn": {
+    "title": "My Name Is…",
+    "task": "At the end of his speech, RM asks everybody: “What is your name?” Tell the audience who you are: not your marks or your followers, but the real you. (Your first name is enough!)",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Your first name, and a place that made you who you are."
+     },
+     {
+      "label": "Middle",
+      "hint": "What did you love when you were nine? And now?"
+     },
+     {
+      "label": "End",
+      "hint": "One thing that you want to say to the world."
+     }
+    ],
+    "useful": [
+     "When I was…, I used to…",
+     "These days, …",
+     "If there's one thing that I've learned, it's…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "UNICEF",
+     "title": "“We have learned to love ourselves, so now I urge you to ‘speak yourself’”: remarks by BTS' Kim Nam Jun (RM)",
+     "url": "https://www.unicef.org/press-releases/we-have-learned-love-ourselves-so-now-i-urge-you-speak-yourself",
+     "accessed": "25 December 2026",
+     "year": "2018"
+    }
+   ]
+  },
+  {
+   "id": "pinxiu",
+   "place": "singapore",
+   "level": "B2",
+   "title": "Swim Your Own Race",
+   "speaker": "Yip Pin Xiu",
+   "kind": "interview",
+   "year": "2025",
+   "youtube": "0TF6IyDYIV8",
+   "seconds": 161,
+   "channel": "The Straits Times",
+   "about": "Yip Pin Xiu is a swimmer with seven Paralympic gold medals, more than anybody else from Singapore. She was 16 at her first Paralympic Games. Here she talks about winning by 0.06 of a second, about the things that she can't control, and about staying in your own lane.",
+   "quiz": {
+    "q": "How old was Yip Pin Xiu at her first Paralympic Games?",
+    "options": [
+     "16",
+     "12",
+     "25"
+    ]
+   },
+   "words": [
+    {
+     "word": "relief",
+     "meaning": "the good feeling when a worry is over",
+     "es": "alivio",
+     "ca": "alleujament"
+    },
+    {
+     "word": "let go of something",
+     "meaning": "stop thinking or worrying about it",
+     "es": "soltar algo, dejarlo ir",
+     "ca": "deixar anar alguna cosa"
+    },
+    {
+     "word": "a mindset",
+     "meaning": "a way of thinking",
+     "es": "una mentalidad",
+     "ca": "una mentalitat"
+    }
+   ],
+   "turn": {
+    "title": "Let It Go!",
+    "task": "Yip Pin Xiu has learned not to worry about things that she can't control. What have you stopped worrying about, or what would you like to stop worrying about? Choose something small that you're happy to talk about: your hair, losing a game, being late…",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What did you use to worry about?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What changed? Who or what helped you?"
+     },
+     {
+      "label": "End",
+      "hint": "Your advice for somebody with the same worry."
+     }
+    ],
+    "useful": [
+     "I used to worry about…",
+     "At the end of the day, …",
+     "What helped me was…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "International Paralympic Committee",
+     "title": "Pin Xiu Yip",
+     "url": "https://www.paralympic.org/athletes/pin-xiu-yip",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "SG101, Government of Singapore",
+     "title": "Singapore's first Paralympics gold medal",
+     "url": "https://www.sg101.gov.sg/resources/archives/singapores-first-paralympics-gold-medal/",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "atlantropa",
+   "place": "gibraltar",
+   "level": "B2",
+   "title": "The Man Who Wanted to Empty the Mediterranean",
+   "speaker": "Tom Scott",
+   "kind": "history",
+   "year": "2016",
+   "youtube": "TEdsQmjLMKs",
+   "seconds": 208,
+   "channel": "Tom Scott",
+   "about": "Tom Scott is standing high up on the Rock of Gibraltar, with Africa on the horizon. In the 1920s, a German architect called Herman Sörgel had an enormous idea for this sea: a giant dam that would lower the Mediterranean and join Europe to Africa. He believed in it until he died in 1952. Tom explains why the plan got so much attention, and why it was a terrible idea.",
+   "quiz": {
+    "q": "What did Herman Sörgel want to build?",
+    "options": [
+     "a giant dam across the sea",
+     "a bridge from Spain to Italy",
+     "a city on the bottom of the sea"
+    ]
+   },
+   "words": [
+    {
+     "word": "a dam",
+     "meaning": "a huge wall that holds back water",
+     "es": "una presa",
+     "ca": "una presa"
+    },
+    {
+     "word": "evaporate",
+     "meaning": "turn from a liquid into a gas, like water in the sun",
+     "es": "evaporarse",
+     "ca": "evaporar-se"
+    },
+    {
+     "word": "plunge",
+     "meaning": "fall suddenly and a long way",
+     "es": "caer en picado",
+     "ca": "caure en picat"
+    }
+   ],
+   "turn": {
+    "title": "The Strangest True Thing I Know",
+    "task": "Tom Scott goes to unusual places and explains them to the camera. Do the same! Choose a fact that's strange but true, or a plan that was completely mad, and explain it as if you were standing right there.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "“I'm standing in…” Where are you? What can we see?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What's so strange about it? Give two or three facts."
+     },
+     {
+      "label": "End",
+      "hint": "Why is it worth knowing? Leave your audience with something to think about."
+     }
+    ],
+    "useful": [
+     "You'd never guess, but…",
+     "It turns out that…",
+     "There was just one slight problem: …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Mauch, F., Environment & Society Portal",
+     "title": "Atlantropa: endless energy from the Mediterranean Sea",
+     "url": "https://www.environmentandsociety.org/arcadia/atlantropa-endless-energy-mediterranean-sea",
+     "accessed": "25 December 2026",
+     "year": "2012"
+    },
+    {
+     "who": "University of Houston, The Engines of Our Ingenuity",
+     "title": "Atlantropa",
+     "url": "https://engines.egr.uh.edu/episode/2313",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "wonderful",
+   "place": "cove",
+   "level": "C1",
+   "title": "May You Be Wonderful",
+   "speaker": "Harry Baker",
+   "kind": "poem",
+   "year": "2024",
+   "youtube": "xj6Rr7cUrOM",
+   "seconds": 186,
+   "channel": "Bad Betty Press",
+   "about": "Harry Baker has a degree in maths, writes about hope and dinosaurs, and has been World Poetry Slam Champion. (A poetry slam is a competition: poets perform their own work in three minutes or less, and people from the audience give them points.) In this poem, line after line begins with “May you…”, an old way of wishing somebody well. Listen for the jokes, too: there's one about a centipede.",
+   "quiz": {
+    "q": "What happens at a poetry slam?",
+    "options": [
+     "Poets perform their own work, and people from the audience give points.",
+     "Actors read famous old poems from a book.",
+     "The audience writes one long poem together."
+    ]
+   },
+   "words": [
+    {
+     "word": "nourish",
+     "meaning": "feed something and help it to grow",
+     "es": "nutrir, alimentar",
+     "ca": "nodrir, alimentar"
+    },
+    {
+     "word": "a feat",
+     "meaning": "a great achievement; it sounds exactly like “feet”",
+     "es": "una hazaña, una proeza",
+     "ca": "una gesta, una proesa"
+    },
+    {
+     "word": "a brew",
+     "meaning": "(UK, informal) a cup of tea",
+     "es": "una taza de té",
+     "ca": "una tassa de te"
+    }
+   ],
+   "turn": {
+    "title": "May You…",
+    "task": "Perform a tiny poem of good wishes: for a friend who's moving away, for your little cousin, for yourself in ten years' time. Begin every line with “May you…”.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who is it for? Begin with something small and funny: “May your socks always match.”"
+     },
+     {
+      "label": "Middle",
+      "hint": "Mix silly wishes and serious ones. Put two words together that don't normally meet, like “wickedly kind”."
+     },
+     {
+      "label": "End",
+      "hint": "Slow down. What do you wish them most of all?"
+     }
+    ],
+    "useful": [
+     "May you always…",
+     "May you never…, unless…",
+     "And when…, may you…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Harry Baker (official website)",
+     "title": "About",
+     "url": "https://www.harrybaker.co/about",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "HistoryLink.org",
+     "title": "Slam Poetry: A Brief History from Chicago to Seattle",
+     "url": "https://www.historylink.org/file/3448",
+     "accessed": "25 December 2026"
+    }
+   ],
+   "write": true
+  },
+  {
+   "id": "mirror",
+   "place": "cove",
+   "level": "C2",
+   "title": "The Child in the Mirror",
+   "speaker": "Lucas Jones",
+   "kind": "poem",
+   "year": "2026",
+   "youtube": "1MMPMUSA7FA",
+   "seconds": 107,
+   "channel": "Lucas Jones",
+   "about": "You look in the mirror, and the six-year-old you looks back and asks: “Did the dream come true?” In this poem by Lucas Jones, an actor and poet who lives in London, the first answer is “Yeah, we made it”. But the child sees more than you'd like. Listen right to the end: the next face in that mirror is an old one, and it has a surprising answer.",
+   "quiz": {
+    "q": "Who asks, “Did the dream come true?”",
+    "options": [
+     "the child that you used to be",
+     "a reporter after a big film premiere",
+     "an old friend from school"
+    ]
+   },
+   "words": [
+    {
+     "word": "burnt-out",
+     "meaning": "exhausted, because of too much work or stress (US: burned-out)",
+     "es": "quemado/a, agotado/a",
+     "ca": "cremat/ada, esgotat/ada"
+    },
+    {
+     "word": "a hue",
+     "meaning": "a colour, or a shade of a colour",
+     "es": "un tono, un matiz",
+     "ca": "un to, un matís"
+    },
+    {
+     "word": "weather",
+     "meaning": "get through something difficult, like a ship in a storm",
+     "es": "capear, superar",
+     "ca": "capejar, superar"
+    }
+   ],
+   "turn": {
+    "title": "A Word with the Six-Year-Old Me",
+    "task": "The six-year-old you is standing in the mirror and wants to know everything. You have one minute. Answer honestly, and so that a child can understand it: What did you dream of? What has become of it? What would surprise that child most?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Say hello. What are you wearing at six, and what's your big plan?"
+     },
+     {
+      "label": "Middle",
+      "hint": "The truth: what came true, what didn't, and what turned out better than the plan."
+     },
+     {
+      "label": "End",
+      "hint": "The last word: a promise, a piece of advice, or a question for the child."
+     }
+    ],
+    "useful": [
+     "You're not going to like this, but…",
+     "Nobody could have told us that…",
+     "If there's one thing I'd like you to hold on to, it's…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Penguin",
+     "title": "Lucas Jones",
+     "url": "https://www.penguin.co.uk/authors/318941/lucas-jones",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "hue",
+     "url": "https://dictionary.cambridge.org/dictionary/english/hue",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "OECD",
+     "title": "The State of Global Teenage Career Preparation",
+     "url": "https://www.oecd.org/en/about/news/press-releases/2025/05/the-state-of-global-teenage-career-preparation.html",
+     "accessed": "25 December 2026",
+     "year": "2025",
+     "debate": true
+    }
+   ],
+   "debate": {
+    "title": "Should you hold on to your childhood dream?",
+    "facts": "The OECD asked teenagers of 15 and 16 in more than 80 countries what job they expect to have at about 30. In its member countries, half of the girls and 44% of the boys named one of just ten jobs, and the favourites have hardly changed since the year 2000. So thousands of dreams look alike, and the report says that they have little to do with the jobs that are really needed.",
+    "yes": [
+     "A six-year-old doesn't care about money or about looking silly. Maybe that's the most honest dream you'll ever have.",
+     "Years later, people often regret the things that they never tried.",
+     "A dream can survive in a small form: you can sing without being famous."
+    ],
+    "no": [
+     "Why should a six-year-old decide what an adult does all day?",
+     "New dreams need room, and time.",
+     "Holding on can cost you years, friends and money."
+    ],
+    "ask": [
+     "What did you want to be when you were six? Would that child be proud of you, disappointed or just confused?",
+     "When is it brave to give up, and when is it only easier?",
+     "Can a dream come true and still be a disappointment? Can it fail and still be worth it?",
+     "“What do you want to be when you grow up?” Is that a good question to ask a child? What would be a better one?"
+    ]
+   },
+   "tall": true,
+   "note": "Some other poems on this channel have strong language.",
+   "write": true
+  },
+  {
+   "id": "silentletters",
+   "place": "london",
+   "level": "C1",
+   "title": "Silent Letter Day",
+   "speaker": "Michael McIntyre",
+   "kind": "comedy",
+   "year": "2024",
+   "youtube": "sOUqHr9tcVY",
+   "seconds": 279,
+   "channel": "Michael McIntyre",
+   "about": "Why does “hour” begin with an H that nobody says? London-born comedian Michael McIntyre has had enough of silent letters. He'd like one special day a year when they're all allowed to make a noise: the K in “knife”, the W in “wrapping”, even the P in “receipt”.",
+   "quiz": {
+    "q": "What would people do on Silent Letter Day?",
+    "options": [
+     "say every silent letter out loud",
+     "write letters and not speak",
+     "learn a new alphabet"
+    ]
+   },
+   "words": [
+    {
+     "word": "subtle",
+     "meaning": "not obvious, so not easy to notice",
+     "es": "sutil",
+     "ca": "subtil"
+    },
+    {
+     "word": "sprinkle",
+     "meaning": "drop small pieces of something here and there",
+     "es": "espolvorear, salpicar",
+     "ca": "empolvorar, escampar"
+    },
+    {
+     "word": "object",
+     "meaning": "say that you don't agree",
+     "es": "oponerse, poner objeciones",
+     "ca": "oposar-se, fer objeccions"
+    }
+   ],
+   "turn": {
+    "title": "One Special Day a Year",
+    "task": "Invent a new holiday about something small that annoys you, or that you love. Tell your audience why the world needs it, and how people celebrate it.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What's the problem? Make us nod."
+     },
+     {
+      "label": "Middle",
+      "hint": "What do people say, eat and wear on the day?"
+     },
+     {
+      "label": "End",
+      "hint": "A last line that gets a laugh."
+     }
+    ],
+    "useful": [
+     "Would anybody object if…?",
+     "It's a waste of everybody's time.",
+     "What we need is a day when…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Penguin Books UK",
+     "title": "Michael McIntyre",
+     "url": "https://www.penguin.co.uk/authors/41436/michael-mcintyre",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Michael McIntyre (official website)",
+     "title": "Michael McIntyre",
+     "url": "https://www.michaelmcintyre.co.uk/",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "accents",
+   "place": "newyork",
+   "level": "C1",
+   "title": "Where My Accents Come From",
+   "speaker": "Trevor Noah",
+   "kind": "comedy",
+   "year": "2019",
+   "youtube": "Wtz0WZSNcPA",
+   "seconds": 147,
+   "age": 12,
+   "channel": "The Daily Show",
+   "about": "Trevor Noah grew up in South Africa in a big, mixed family in which everybody had a different accent. During a break on his TV show in New York, he tells the audience how he learned to do so many voices. The answer has a lot to do with his grandmother.",
+   "quiz": {
+    "q": "Where did Trevor Noah learn to do so many accents?",
+    "options": [
+     "at home, in his own family",
+     "at a drama school in New York",
+     "from American television"
+    ]
+   },
+   "words": [
+    {
+     "word": "a hybrid",
+     "meaning": "a mixture of two different things",
+     "es": "un híbrido, una mezcla",
+     "ca": "un híbrid, una barreja"
+    },
+    {
+     "word": "increase",
+     "meaning": "make something bigger or louder",
+     "es": "aumentar, subir",
+     "ca": "augmentar, apujar"
+    },
+    {
+     "word": "your roots",
+     "meaning": "the place and the people that you come from",
+     "es": "tus raíces",
+     "ca": "les teves arrels"
+    }
+   ],
+   "turn": {
+    "title": "The Voices around Me",
+    "task": "How do people talk around you? Tell us about the languages, accents and favorite expressions in your family, your school or your town. (Be kind: an accent is a story, not a mistake.)",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who talks how? Give us one good example."
+     },
+     {
+      "label": "Middle",
+      "hint": "A funny misunderstanding, or something that only your family says."
+     },
+     {
+      "label": "End",
+      "hint": "What does your own voice say about you?"
+     }
+    ],
+    "useful": [
+     "Everyone in my family has…",
+     "Whenever I'm with…, I end up…",
+     "It's just easier to…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "The Daily Show",
+     "title": "Trevor's Accents: Between the Scenes",
+     "url": "https://www.youtube.com/watch?v=Wtz0WZSNcPA",
+     "accessed": "25 December 2026",
+     "year": "2019"
+    },
+    {
+     "who": "Trevor Noah (official website)",
+     "title": "About",
+     "url": "https://www.trevornoah.com/about",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "llanito",
+   "place": "gibraltar",
+   "level": "C1",
+   "title": "Llanito, the Language of the Heart",
+   "speaker": "Rob Watts (RobWords)",
+   "kind": "language",
+   "year": "2024",
+   "youtube": "JLh_H3eGFlM",
+   "end": 263,
+   "seconds": 263,
+   "part": "the first four minutes",
+   "channel": "RobWords",
+   "about": "On the Rock of Gibraltar, people can start a sentence in English and finish it in Spanish without even noticing. They call it Llanito. Rob Watts, who makes videos about words, meets some of its speakers and learns a few of their favourites, like “keki” for “cake”. These are the first four minutes of a longer video.",
+   "quiz": {
+    "q": "What is Llanito?",
+    "options": [
+     "Gibraltar's own mix of Spanish, English and other languages",
+     "a typical dish from Gibraltar",
+     "an old name for the Rock"
+    ]
+   },
+   "words": [
+    {
+     "word": "dangle",
+     "meaning": "hang loosely",
+     "es": "colgar",
+     "ca": "penjar"
+    },
+    {
+     "word": "crammed full of",
+     "meaning": "completely full of",
+     "es": "repleto de",
+     "ca": "ple a vessar de"
+    },
+    {
+     "word": "weirdly",
+     "meaning": "in a strange way",
+     "es": "extrañamente",
+     "ca": "estranyament"
+    }
+   ],
+   "turn": {
+    "title": "One-Minute Language Lesson",
+    "task": "Teach your audience to say ONE useful thing in your language, your dialect or your family's private slang. When will they need it? What must they never say by mistake?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What are you going to teach us? When will we need it?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Say it slowly and explain every part. What do beginners get wrong?"
+     },
+     {
+      "label": "End",
+      "hint": "Test the audience: “So, what do you say if…?”"
+     }
+    ],
+    "useful": [
+     "Repeat after me: …",
+     "Literally, it means…, but…",
+     "Whatever you do, don't say…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Cambridge Language Sciences, University of Cambridge",
+     "title": "Gibraltar Literature Symposium on endangered Llanito language",
+     "url": "https://www.languagesciences.cam.ac.uk/news/cambridge-language-sciences-supports-gibraltar-literature-symposium-endangered-llanito-language",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Llanito language discussed with Professor Laura Wright of Cambridge University",
+     "url": "https://www.gibraltar.gov.gi/press-releases/llanito-language-discussed-with-professor-laura-wright-of-cambridge-university-6752023-9266",
+     "accessed": "25 December 2026",
+     "year": "2023"
+    }
+   ]
+  },
+  {
+   "id": "bobsled",
+   "place": "jamaica",
+   "level": "C1",
+   "title": "What Really Happened in Cool Runnings",
+   "speaker": "Devon Harris",
+   "kind": "interview",
+   "year": "2018",
+   "youtube": "fBxN-Af5bw4",
+   "seconds": 219,
+   "channel": "Inside Edition",
+   "about": "In 1988, Devon Harris from Kingston was in Jamaica's very first Olympic bobsled team, and Hollywood turned their adventure into the film Cool Runnings. Thirty years later, he watches some of the scenes again and tells us what's true and what's pure Hollywood.",
+   "quiz": {
+    "q": "How does Devon Harris know what really happened?",
+    "options": [
+     "He was in the real team in 1988.",
+     "He directed the film.",
+     "His father was the coach."
+    ]
+   },
+   "words": [
+    {
+     "word": "makeshift",
+     "meaning": "made quickly with whatever you have",
+     "es": "improvisado, provisional",
+     "ca": "improvisat, provisional"
+    },
+    {
+     "word": "pointless",
+     "meaning": "without any purpose; useless",
+     "es": "inútil, sin sentido",
+     "ca": "inútil, sense sentit"
+    },
+    {
+     "word": "laughable",
+     "meaning": "so silly that you can't take it seriously",
+     "es": "ridículo, de risa",
+     "ca": "ridícul, de riure"
+    }
+   ],
+   "turn": {
+    "title": "True, or Pure Hollywood?",
+    "task": "Tell a true story from your life, but hide one or two things in it that never happened. Can your audience find them?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who, where, when? Set the scene."
+     },
+     {
+      "label": "Middle",
+      "hint": "What happened? Hide your inventions well!"
+     },
+     {
+      "label": "End",
+      "hint": "Ask the audience what they think. Then tell the truth."
+     }
+    ],
+    "useful": [
+     "Believe it or not, …",
+     "Strange as it sounds, …",
+     "That bit is pure Hollywood."
+    ]
+   },
+   "sources": [
+    {
+     "who": "Devon Harris (official website)",
+     "title": "About Devon Harris",
+     "url": "https://devonharris.com/about-international-motivational-keynote-speaker/",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Olympics.com",
+     "title": "Olympic Cinderellas: Devon Harris and Chris Stokes of the famous Jamaica bobsleigh team on following your dreams",
+     "url": "https://olympics.com/en/news/devon-harris-and-chris-stokes-famous-jamaica-bobsleigh-interview",
+     "accessed": "25 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "place": "london",
+   "level": "C2",
+   "title": "Make That Thing Fall",
+   "speaker": "Lucas Jones",
+   "kind": "poem",
+   "year": "2026",
+   "youtube": "_F52Qs1Xry8",
+   "seconds": 51,
+   "channel": "Lucas Jones",
+   "about": "Lucas Jones, an actor and poet who lives in London, is afraid of his own thoughts. So his therapist points at a wall: if thinking is so powerful, he should make it fall. He laughs. She doesn't. And there he sits, staring at the bricks as hard as he can, like Matilda in Roald Dahl's story… This short poem is about the moment when a very simple idea finally clicks.",
+   "quiz": {
+    "q": "What does the therapist want him to do?",
+    "options": [
+     "make a wall fall just by thinking",
+     "write all his worries on a wall",
+     "read Matilda from beginning to end"
+    ]
+   },
+   "words": [
+    {
+     "word": "on the spot",
+     "meaning": "in a situation where you have to react at once",
+     "es": "en un aprieto",
+     "ca": "en un compromís"
+    },
+    {
+     "word": "it clicks",
+     "meaning": "suddenly, you understand it",
+     "es": "de repente lo entiendes",
+     "ca": "de sobte ho entens"
+    },
+    {
+     "word": "cherish",
+     "meaning": "love something and take good care of it",
+     "es": "apreciar, valorar mucho",
+     "ca": "apreciar, valorar molt"
+    }
+   ],
+   "turn": {
+    "title": "The Disaster That Never Happened",
+    "task": "Tell us about a time when your imagination ran away with you: a message without an answer, a noise in the night, a teacher who said “Can we talk later?”. Build up the disaster, thought by thought, and then let it collapse in one short sentence.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "The tiny thing that started it. Where were you, and what happened?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Let it grow: every thought is a little worse, and a little sillier, than the last one."
+     },
+     {
+      "label": "End",
+      "hint": "Stop. One short sentence: what had really happened."
+     }
+    ],
+    "useful": [
+     "Before I knew it, I had convinced myself that…",
+     "By midnight, it was perfectly obvious that…",
+     "As it turned out, …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Penguin",
+     "title": "Lucas Jones",
+     "url": "https://www.penguin.co.uk/authors/318941/lucas-jones",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "The Roald Dahl Story Company",
+     "title": "Matilda",
+     "url": "https://www.roalddahl.com/stories/matilda/",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "click",
+     "url": "https://dictionary.cambridge.org/dictionary/english/click",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Wilson, T. D., Reinhard, D. A., Westgate, E. C., Gilbert, D. T., Ellerbeck, N., Hahn, C., Brown, C. L. and Shaked, A.",
+     "title": "Just think: The challenges of the disengaged mind",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241/",
+     "accessed": "26 December 2026",
+     "year": "2014",
+     "journal": "Science",
+     "issue": "345(6192), pp. 75–77",
+     "doi": "10.1126/science.1250830",
+     "debate": true
+    },
+    {
+     "who": "Fox, K. C. R., Thompson, E., Andrews-Hanna, J. R. and Christoff, K.",
+     "title": "Is thinking really aversive? A commentary on Wilson et al.'s “Just think: the challenges of the disengaged mind”",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260464/",
+     "accessed": "26 December 2026",
+     "year": "2014",
+     "journal": "Frontiers in Psychology",
+     "issue": "5, 1427",
+     "doi": "10.3389/fpsyg.2014.01427",
+     "debate": true
+    },
+    {
+     "who": "University of Virginia",
+     "title": "Doing Something is Better Than Doing Nothing for Most People, Study Shows",
+     "url": "https://as.virginia.edu/news/doing-something-better-doing-nothing-most-people-study-shows-0",
+     "accessed": "26 December 2026",
+     "year": "2014",
+     "debate": true
+    },
+    {
+     "who": "National Science Foundation (USA)",
+     "title": "Protection of Human Subjects, 45 CFR Part 690",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol3/pdf/CFR-2013-title45-vol3-part690.pdf",
+     "accessed": "26 December 2026",
+     "year": "2013",
+     "debate": true
+    }
+   ],
+   "debate": {
+    "title": "Is overthinking a superpower?",
+    "facts": "Psychologists in the USA left people alone in a bare room for 15 minutes with nothing but their thoughts (Wilson et al., 2014). There was one thing they could do: press a button and give themselves an electric shock. It was mild, but real: they had all tried it before and said that they would pay to avoid it. Still, 12 of the 18 men and 6 of the 24 women pressed the button at least once. One man pressed it 190 times! Is thinking really that unpleasant? Not everybody was convinced: other researchers read the volunteers' own explanations, and 14 of those 18 people had mentioned curiosity (Fox et al., 2014).",
+    "yes": [
+     "If you've already imagined ten disasters, you're ready for the eleventh.",
+     "Novels, inventions and good apologies come from people who couldn't stop thinking.",
+     "Somebody has to think of the things that everybody else forgets."
+    ],
+    "no": [
+     "While you're still thinking, the moment has gone: the joke, the goal, the invitation.",
+     "The more often you repeat a thought, the truer it feels, even if it isn't.",
+     "It's exhausting, and the wall is still standing."
+    ],
+    "ask": [
+     "Has “Don't think about it!” ever helped you? What works better?",
+     "Is a person who never doubts confident, or just not paying attention?",
+     "If you could switch off your thoughts for one hour a day, would you do it? What might you lose?",
+     "In the experiment, 18 people pressed the button and 24 didn't. Which headline is more honest: “People prefer pain to thinking” or “Most people are fine on their own”?",
+     "Is it OK to use electric shocks in an experiment? By the rules for research with public money in the USA, an ethics committee had to approve it first, and every volunteer could stop at any time. Is that enough?"
+    ]
+   },
+   "tall": true,
+   "note": "Some other poems on this channel have strong language.",
+   "write": true
+  },
+  {
+   "id": "ode",
+   "place": "newyork",
+   "level": "C2",
+   "title": "An Ode We Owe",
+   "speaker": "Amanda Gorman",
+   "kind": "poem",
+   "year": "2022",
+   "youtube": "QR4vXQiI76M",
+   "seconds": 262,
+   "channel": "UNICEF",
+   "about": "At 22, Amanda Gorman became the youngest poet ever to read at the inauguration of a US president, although for most of her life she hadn't been able to say the letter R. In 2022, she read this poem at the United Nations in New York. It's about what we owe the planet, and one another.",
+   "quiz": {
+    "q": "What is an ode?",
+    "options": [
+     "a poem that praises, or speaks to, somebody or something",
+     "an amount of money that you have to pay back",
+     "a short, funny play"
+    ]
+   },
+   "words": [
+    {
+     "word": "withstand (past: withstood)",
+     "meaning": "survive something difficult or dangerous",
+     "es": "resistir, soportar",
+     "ca": "resistir, suportar"
+    },
+    {
+     "word": "numbness",
+     "meaning": "the state of feeling nothing",
+     "es": "entumecimiento, insensibilidad",
+     "ca": "entumiment, insensibilitat"
+    },
+    {
+     "word": "heed",
+     "meaning": "listen to a warning or advice and follow it",
+     "es": "hacer caso de, atender",
+     "ca": "fer cas de, atendre"
+    }
+   ],
+   "turn": {
+    "title": "An Ode to Something Ordinary",
+    "task": "Choose something completely ordinary: your bed, your phone charger, Monday mornings. Praise it as if it were the greatest thing on Earth.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Speak to it directly: “Oh, my faithful…”"
+     },
+     {
+      "label": "Middle",
+      "hint": "What would the world be without it? Repeat a sound or a word, like a poet."
+     },
+     {
+      "label": "End",
+      "hint": "End with a promise."
+     }
+    ],
+    "useful": [
+     "To you, who…",
+     "Where would I be without…?",
+     "I owe you…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "CNBC",
+     "title": "How Amanda Gorman used writing to overcome a speech impediment",
+     "url": "https://www.cnbc.com/2021/01/21/how-amanda-gorman-used-writing-to-overcome-speech-impediment-.html",
+     "accessed": "25 December 2026",
+     "year": "2021"
+    },
+    {
+     "who": "United Nations",
+     "title": "SDG Moment to call for stronger commitment to the Sustainable Development Goals",
+     "url": "https://www.un.org/sustainabledevelopment/blog/2022/09/to-urgently-address-worlds-most-pressing-challenges-sdg-moment-to-call-for-stronger-commitment-to-the-sustainable-development-goals/",
+     "accessed": "25 December 2026",
+     "year": "2022"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "ode",
+     "url": "https://dictionary.cambridge.org/dictionary/english/ode",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Library of Congress",
+     "title": "Amanda Gorman Selected as President-Elect Joe Biden's Inaugural Poet",
+     "url": "https://blogs.loc.gov/loc/2021/01/amanda-gorman-selected-as-president-elect-joe-bidens-inaugural-poet/",
+     "accessed": "25 December 2026",
+     "year": "2021"
+    }
+   ],
+   "write": true,
+   "more": {
+    "title": "More about Amanda Gorman",
+    "facts": [
+     "In 2017, when she was still a student, she became the first National Youth Poet Laureate of the United States.",
+     "For most of her life, she couldn't say the letter R. She practiced with “Aaron Burr, Sir”, a song from the musical Hamilton that is full of R's, and tried to keep up with the singer.",
+     "She plays with words that sound alike. Say the title of this poem aloud: “ode”, “owed” and “owe” almost melt into one another.",
+     "In January 2021, at 22, she read “The Hill We Climb” at the inauguration in Washington, D.C."
+    ]
+   }
+  }
+ ],
+ "challenge": [
+  {
+   "q": "In the UK, you watch a play at the theatre. How do Americans spell this word?",
+   "options": [
+    "theater",
+    "theatr",
+    "teater"
+   ],
+   "explain": "UK: theatre. US: theater."
+  },
+  {
+   "q": "In a British theatre, the break in the middle of the show is called the _____.",
+   "options": [
+    "interval",
+    "half-time",
+    "pause button"
+   ],
+   "explain": "UK: interval. US: intermission. (Half-time is for football.)"
+  },
+  {
+   "q": "In an American theater, the break in the middle of the show is called the _____.",
+   "options": [
+    "intermission",
+    "interval",
+    "recess"
+   ],
+   "explain": "US: intermission. UK: interval."
+  },
+  {
+   "q": "Your friend goes on stage in two minutes. What do theatre people say for good luck?",
+   "options": [
+    "Break a leg!",
+    "Break a nail!",
+    "Mind your step!"
+   ],
+   "explain": "“Break a leg!” means “Good luck!” (Many actors think that saying “Good luck” brings bad luck.)"
+  },
+  {
+   "q": "“She brought the house down.” What happened?",
+   "options": [
+    "The audience laughed or clapped a lot.",
+    "The theatre had to close.",
+    "Everybody fell asleep."
+   ],
+   "explain": "To bring the house down = to make the audience laugh or clap very loudly."
+  },
+  {
+   "q": "“I've got butterflies in my stomach.” How do you feel?",
+   "options": [
+    "nervous",
+    "hungry",
+    "in love with nature"
+   ],
+   "explain": "Butterflies in your stomach = the nervous feeling before something important."
+  },
+  {
+   "q": "After the talk, everybody stood up and clapped. The speaker got a standing _____.",
+   "options": [
+    "ovation",
+    "order",
+    "clap"
+   ],
+   "explain": "A standing ovation = the whole audience stands up to clap."
+  },
+  {
+   "q": "What is “stage fright”?",
+   "options": [
+    "the fear that you feel before you perform",
+    "a very scary play",
+    "a loud noise from the stage"
+   ],
+   "explain": "Even famous actors have stage fright. It usually gets better after the first minute."
+  },
+  {
+   "q": "A person who tells jokes on stage, alone, is a _____ comedian.",
+   "options": [
+    "stand-up",
+    "stand-by",
+    "stand-in"
+   ],
+   "explain": "A stand-up comedian tells jokes standing in front of an audience. A stand-in takes another person's place."
+  },
+  {
+   "q": "The clothes that an actor wears on stage are called a _____.",
+   "options": [
+    "costume",
+    "custom",
+    "uniform"
+   ],
+   "explain": "Costume = clothes for a play or a party. A custom = something that people traditionally do."
+  },
+  {
+   "q": "The people who are watching a show are the _____.",
+   "options": [
+    "audience",
+    "assistance",
+    "publicity"
+   ],
+   "explain": "Careful: “assistance” means help, and “publicity” means advertising."
+  },
+  {
+   "q": "The last line of a joke, the one that makes everybody laugh, is the _____.",
+   "options": [
+    "punchline",
+    "deadline",
+    "headline"
+   ],
+   "explain": "Punchline = the funny last line. A deadline = the last day for doing something."
+  },
+  {
+   "q": "The youngest actor stole the show. What does that mean?",
+   "options": [
+    "Everybody liked him or her best.",
+    "He or she took the tickets.",
+    "He or she forgot the words."
+   ],
+   "explain": "To steal the show = to get more attention than everybody else."
+  },
+  {
+   "q": "In a British theatre, the seats on the ground floor are the _____.",
+   "options": [
+    "stalls",
+    "stools",
+    "stables"
+   ],
+   "explain": "UK: stalls. US: orchestra."
+  },
+  {
+   "q": "“I forgot my notes, so I just winged it.” What did the speaker do?",
+   "options": [
+    "spoke without preparing",
+    "flew home early",
+    "read from a book"
+   ],
+   "explain": "To wing it = to do something without preparing for it."
+  },
+  {
+   "q": "“The show must go on!” When do you say this?",
+   "options": [
+    "when there's a problem, but you have to continue",
+    "when the show is too long",
+    "when the show is over"
+   ],
+   "explain": "People say it outside the theatre, too."
+  },
+  {
+   "q": "At the end of the concert, the audience shouted “Encore!” What did they want?",
+   "options": [
+    "one more song",
+    "their money back",
+    "silence"
+   ],
+   "explain": "Encore is a French word: “again”. In English, an encore is an extra song at the end."
+  },
+  {
+   "q": "What is a “dress rehearsal”?",
+   "options": [
+    "the last practice, with costumes and lights",
+    "a shop for theatre clothes",
+    "the first night of a new play"
+   ],
+   "explain": "To rehearse = to practise a play, a concert or a talk before the audience comes."
+  },
+  {
+   "q": "At the end of a play, the actors come back and take a _____.",
+   "options": [
+    "bow",
+    "bough",
+    "bowl"
+   ],
+   "explain": "To take a bow = to bend your body forward to thank the audience. (It rhymes with “now”.)"
+  },
+  {
+   "q": "To “break the ice” at the start of a talk is to _____.",
+   "options": [
+    "say something friendly, so that people relax",
+    "drop your glass of water",
+    "stop speaking suddenly"
+   ],
+   "explain": "A question or a small joke is a good way to break the ice."
+  },
+  {
+   "q": "“Keep it short and sweet!” Your talk should be _____.",
+   "options": [
+    "short and pleasant",
+    "about chocolate",
+    "for small children"
+   ],
+   "explain": "A good one-minute talk is short and sweet."
+  },
+  {
+   "q": "She's in the spotlight at the moment. That means that _____.",
+   "options": [
+    "everybody is paying attention to her",
+    "she's sitting in the sun",
+    "she's in trouble with the police"
+   ],
+   "explain": "A spotlight is the strong lamp that follows a performer on stage."
+  }
+ ],
+ "words": [
+  [
+   "theatre",
+   "theater"
+  ],
+  [
+   "interval",
+   "intermission"
+  ],
+  [
+   "stalls",
+   "orchestra"
+  ],
+  [
+   "dress circle",
+   "mezzanine"
+  ],
+  [
+   "programme",
+   "program"
+  ],
+  [
+   "host",
+   "emcee, host"
+  ],
+  [
+   "the West End (London)",
+   "Broadway (New York)"
+  ],
+  [
+   "to practise",
+   "to practice"
+  ]
+ ]
+}

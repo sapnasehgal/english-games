@@ -112,27 +112,27 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const db = () => Cove.Auth.supabase;
 const LEVELS = ["A2", "B1", "B2", "C1", "C2"];
 const place = (id) => (Cove.PLACES || []).find((p) => p.id === id) || { id, name: id, flag: "" };
-const placeName = (id) => String(id).startsWith("country:") ? place(id.slice(8)).name + " (country stamp)" : place(id).name;
+const placeName = (id) => id === "cove" ? "The Cove Stage: opening show" : String(id).startsWith("country:") ? place(id.slice(8)).name + " (country stamp)" : String(id).startsWith("stage:") ? (id === "stage:cove" ? "The Cove Stage: opening show" : id === "stage:poem" ? "The Cove Stage: own poem" : "The Cove Stage: " + place(id.slice(6)).name) + " (own talk)" : place(id).name;
 const day = (d) => d ? new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
 const when = (d) => d ? new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
 const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {}, waiting: [] };
-const UI = { tab: "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
+const UI = { tab: ({ "#writing": "writing", "#talks": "speaking", "#forms": "consent", "#stories": "stories" })[location.hash] || "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
 // The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
 const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
 function levelChipsHTML() {
@@ -262,9 +262,12 @@ function ageHTML(p) {
   return `${a}${COUNTRY[p.lives_in] ? " · " + COUNTRY[p.lives_in] : ""} ${Cove.Auth.canSignAlone(p) ? '<span class="tag ok" title="Old enough to give permission without a parent">can sign</span>' : '<span class="tag none" title="A parent or guardian gives permission">parent signs</span>'}`;
 }
 const SHARE_TXT = { none: "keep private", students: "🔒 logged-in students", public: "🌍 public + promotion" };
-// The same number as on the student's passport: every level stamp + one country stamp per place (each upgrade is saved as an extra row)
+// The same number as on the student's passport: every level stamp + one country stamp per place (each upgrade is saved as an extra row).
+// "stage:<place>" rows aren't stamps: they are the student's own talks on The Cove Stage (Dec 25)
+const isTalk = (x) => String(x.place_id).startsWith("stage:");
+const stageTalks = (id) => D.stamps.filter((x) => x.user_id === id && isTalk(x)).sort((a, b) => String(a.earned_on).localeCompare(String(b.earned_on)));
 function stampCount(id) {
-  const rows = D.stamps.filter((x) => x.user_id === id), country = rows.filter((x) => String(x.place_id).startsWith("country:"));
+  const rows = D.stamps.filter((x) => x.user_id === id && !isTalk(x)), country = rows.filter((x) => String(x.place_id).startsWith("country:"));
   return rows.length - country.length + new Set(country.map((x) => x.place_id)).size;
 }
 // USA, 12 or younger (update 20): a parent has signed up, and US law asks for a second email before the child uses the account
@@ -441,6 +444,7 @@ function moreHTML(s) {
   }).join("");
   return `<div class="stampgrid">${placesHTML}</div>
     <div class="cardrow" data-cards="${s.id}"></div>
+    ${stageTalks(s.id).length ? `<p style="margin:10px 0 0">🎭 <b>Own talks on The Cove Stage:</b> ${stageTalks(s.id).map((x) => `${x.place_id === "stage:cove" ? "opening show" : x.place_id === "stage:poem" ? "own poem" : esc(place(x.place_id.slice(6)).name)} ${x.level} (${day(x.earned_on + "T12:00")})`).join(" · ")}</p>` : ""}
     ${accessHTML(s.id)}
     ${p ? `<div class="row" style="margin-top:12px"><label for="nick-${s.id}"><b>Nickname</b></label><input id="nick-${s.id}" value="${esc(p.nickname)}" maxlength="16"><button class="btn small" type="button" data-nick="${s.id}">Rename</button><span id="nickmsg-${s.id}"></span></div>
     <p class="muted" style="margin:8px 0 0;font-size:13px">Member since ${day(p.member_since)}${s.email ? " · login: " + esc(s.email) : ""}</p>` : `<p class="muted">No profile yet${s.email ? " · login: " + esc(s.email) : ""}${s.created_at ? " · account made " + day(s.created_at) : ""}.</p>`}`;
@@ -457,7 +461,7 @@ function flash(el, text) { const s = document.createElement("span"); s.className
 const lessonCache = {};
 // Lesson 2+ (Dec 23): the lesson number is saved in Draft 1's notes.lesson
 const lessonNoOf = (kind, r) => { const f = kind === "writing" && r.first_id ? (D.writing.find((x) => x.id === r.first_id) || r) : r; return Number((f.notes || {}).lesson) || 1; };
-const lessonTag = (kind, r) => { const n = lessonNoOf(kind, r); return n > 1 ? ` · Lesson ${n}` : ""; };
+const lessonTag = (kind, r) => { const n = lessonNoOf(kind, r); return n > 1 ? ` · ${Cove.lessonName(n)}` : ""; };
 function lessonFile(kind, placeId, level, n) {
   const key = `${kind}-${placeId}-${level}-${n || 1}`;
   if (!lessonCache[key]) lessonCache[key] = Cove.loadContent(`lessons/content/${placeId}/${kind}-${level.toLowerCase()}${n > 1 ? "-" + n : ""}.json`).catch(() => null);
@@ -491,7 +495,7 @@ function cardHTML(kind, r) {
   const isW = kind === "writing";
   const has = (r.feedback || "").trim();
   return `<details class="card" data-id="${r.id}">
-    <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag(kind, r)}</h3>${whoHTML(r.user_id)}
+    <summary><h3>${!isW && (r.notes || {}).stage ? `🎭 The Cove Stage: ${esc(r.notes.title || "own talk")} · ${r.notes.stage === "poem" ? "own poem" : r.place_id === "cove" ? "opening show" : esc(placeName(r.place_id))} · ${esc(r.level)}` : `${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag(kind, r)}`}</h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${isW ? r.word_count + " words" : Math.floor(r.seconds / 60) + ":" + String(r.seconds % 60).padStart(2, "0") + " min"}</span>
       ${has ? '<span class="tag ok">✓ feedback given</span>' : '<span class="tag wait">needs feedback</span>'}</summary>
     <div class="inside">
@@ -502,6 +506,8 @@ function cardHTML(kind, r) {
         <div class="row"><button class="btn small" type="button" data-save="${r.id}">Save feedback</button><span class="fbmsg">${r.feedback_at ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div></div>
     </div></details>`;
 }
+let stageList = null;
+const stageShows = () => (stageList = stageList || fetch("shared/stage-talks.json").then((x) => x.json()).then((x) => x.shows).catch(() => { stageList = null; return []; }));
 async function openCard(kind, d) {
   const slot = d.querySelector(".pc-slot");
   if (slot && !slot.dataset.loaded) { slot.dataset.loaded = "1"; loadPostcard(slot); }
@@ -509,14 +515,20 @@ async function openCard(kind, d) {
   if (r && kind === "writing" && r.first_id) r = D.writing.find((x) => x.id === r.first_id) || r; // notes are saved with Draft 1
   if (!r || d.dataset.loaded) return;
   d.dataset.loaded = "1";
-  const lesson = await lessonFile(kind, r.place_id, r.level, Number((r.notes || {}).lesson) || 1);
-  const n = r.notes || {};
+  const n = r.notes || {}, onStage = kind === "speaking" && n.stage;   // a talk from The Cove Stage (Dec 26): its topic comes from shared/stage-talks.json
+  const lesson = onStage ? null : await lessonFile(kind, r.place_id, r.level, Number(n.lesson) || 1);
   const items = [];
   if (kind === "writing") {
     if (lesson && lesson.title) items.push(["Task", (lesson.title + "\n" + (lesson.task || "")).replace(/\*/g, "")]);
     (n.think || []).forEach((a, i) => a && items.push([((lesson && lesson.think && lesson.think[i]) || "Idea " + (i + 1)).replace(/\*/g, ""), a]));
     (n.plan || []).forEach((a, i) => a && items.push(["Plan · " + ((lesson && lesson.plan && lesson.plan[i] && lesson.plan[i].label) || "part " + (i + 1)), a]));
     if (n.before || n.after) items.push(["Sentence they improved", `Before: ${n.before || ""}\nAfter: ${n.after || ""}`]);
+  } else if (onStage) {
+    const show = n.stage === "poem" ? null : (await stageShows()).find((x) => x.id === n.stage), topic = show && [show.turn, show.turn2].find((x) => x && x.title === n.title);
+    if (show) items.push(["The show", `${show.title} (${show.speaker})`]);
+    if (topic) items.push(["Task", topic.task]);
+    (n.cards || []).forEach((a, i) => a && items.push(["Cue card · " + (["Start", "Middle", "End"][i] || i + 1), a]));
+    if (n.poem) items.push(["Their poem", n.poem]);
   } else {
     if (lesson && lesson.task) items.push(["Task", String(lesson.task).replace(/\*/g, "")]);
     (n.cards || []).forEach((a, i) => a && items.push(["Cue card · " + ((lesson && lesson.cards && lesson.cards[i] && lesson.cards[i].label) || i + 1), a]));
@@ -788,7 +800,7 @@ function renderStories() {
       <div class="row">${w.wall_status !== "approved" ? `<button class="btn small" type="button" data-wwall="${w.id}" data-v="1">✓ Show on the wall</button>` : ""}${w.wall_status !== "rejected" ? `<button class="btn ghost small" type="button" data-wwall="${w.id}" data-v="0">${w.wall_status === "approved" ? "Take it off the wall" : "Don't show it"}</button>` : ""}</div></div>`;
   const pw = pieceWall.filter((w) => w.wall_status === "pending"), pa = pieceWall.filter((w) => w.wall_status !== "pending");
   $("panel").insertAdjacentHTML("beforeend", `<h2 style="margin-top:28px">📝 Students' own writing on the Story Wall</h2>
-    <p class="muted">Students can share the final copy of their writing too. Check it doesn't show anything personal (a real name, school, address), then show it or not.</p>
+    <p class="muted">Students can share the final copy of their writing, too. Check it doesn't show anything personal (a real name, school, address), then show it or not.</p>
     <h3>Waiting for your OK (${pw.length})</h3>${pw.length ? pw.map(wcard).join("") : '<div class="empty">Nothing waiting.</div>'}
     ${pa.length ? `<details><summary style="cursor:pointer;font-weight:800;color:var(--deep-sea)">Already decided (${pa.length})</summary>${pa.map(wcard).join("")}</details>` : ""}`);
   $("panel").querySelectorAll("[data-wwall]").forEach((b) => b.onclick = async () => {

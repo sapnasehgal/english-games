@@ -3,7 +3,7 @@
   {"type": "order", "says": "I'll go for the soup… on second thought, it's way too hot out. A salad instead.", "want": {"salad": 1}, "tip": "On second thought = I've changed my mind.", "show": ["soup"], "who": "👵"},
   {"type": "order", "says": "Two coffees: one for me and one for my boss, who'll kill me if I forget.", "want": {"coffee": 2}, "tip": "'Kill me' is an exaggeration (hyperbole)!", "who": "🧒"},
   {"type": "order", "says": "I'm torn between the cheesecake and the muffin, so I'll treat myself to one of each.", "want": {"cheesecake": 1, "muffin": 1}, "tip": "Torn between = can't decide. One of each = one cheesecake, one muffin.", "who": "👮‍♀️"},
-  {"type": "order", "says": "No caffeine for me after noon, so tea's out of the question too. Just an orange juice.", "want": {"juice": 1}, "tip": "Out of the question = impossible.", "show": ["coffee", "tea"], "who": "🧑‍🎨"},
+  {"type": "order", "says": "No caffeine for me after noon, so tea's out of the question, too. Just an orange juice.", "want": {"juice": 1}, "tip": "Out of the question = impossible.", "show": ["coffee", "tea"], "who": "🧑‍🎨"},
   {"type": "order", "says": "A couple of hot dogs and, since you're asking, a pickle on the side.", "want": {"hotdog": 2, "pickle": 1}, "tip": "A couple of = two. On the side = separately.", "who": "👨‍🍳"},
   {"type": "order", "says": "My kids are such picky eaters: three plain bagels, nothing on them, and three bananas.", "want": {"bagel": 3, "banana": 3}, "tip": "Picky eaters = children who don't like many foods.", "who": "🕺"},
   {"type": "order", "says": "Let's see… a round of sodas for the four of us.", "want": {"soda": 4}, "tip": "A round = one drink for everyone in the group.", "who": "👩‍🎤"},

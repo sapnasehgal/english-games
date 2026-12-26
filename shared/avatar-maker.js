@@ -1,7 +1,8 @@
 /*
  * The Teaching Cove: avatar maker.
- * Students design their own Cove animal: animal + colour + accessory.
- * Cove.AvatarMaker.draw({ animal, color, accessory }) returns an SVG string.
+ * Students design their own Cove animal: animal + colour + accessory + the cinema souvenirs and stage prizes that they have won.
+ * Cove.AvatarMaker.draw({ animal, color, accessory, souvenirs: ["popcorn", "tophat", …] }) returns an SVG string.
+ * bare: true = only the animal, without its background (it walks onto The Cove Stage).
  * Every animal uses the chosen colour, has the same friendly face style as the
  * Cove characters (shiny eyes, rosy cheeks), and every accessory is placed to
  * fit that animal's head.
@@ -433,28 +434,96 @@
     return out;
   }
 
+  /* Cinema souvenirs (Dec 25, 2026, Dr. Sapna): the prize for tickets at the Cove Cinema, one per level, never a gold one.
+     Which one belongs to which level, and who has won it: Cove.SOUVENIRS + Cove.passport.souvenirs() in shared/passport.js.
+     Prizes from The Cove Stage (for an own talk): microphone, flowers, top hat and curtains: Cove.STAGE_PRIZES + Cove.stage.prizes().
+     Drawn around (0,0) = the middle of the bottom edge; the sunglasses are centred between the eyes; the curtains are the whole background.
+     slot = where it goes: one thing on the left, right, eyes, head and back can be worn together (the top hat takes the place of a cap or crown). */
+  const starPath = (cx, cy, R, r) => "M" + Array.from({ length: 10 }, (_, i) => { const a = (-90 + i * 36) * Math.PI / 180, q = i % 2 ? r : R; return (cx + q * Math.cos(a)).toFixed(1) + " " + (cy + q * Math.sin(a)).toFixed(1); }).join(" L") + "Z";
+  const facets = (cx, cy, R, r) => ["#FFFFFF", "#D9EEF9", "#F2E8F8", "#FFFFFF", "#DDE8F2"].map((c, i) => {   // a diamond star: every point has a light and a dark half
+    const at = (q, deg) => { const a = deg * Math.PI / 180; return (cx + q * Math.cos(a)).toFixed(1) + " " + (cy + q * Math.sin(a)).toFixed(1); }, d = -90 + i * 72;
+    return `<path d="M${cx} ${cy} L${at(r, d - 36)} L${at(R, d)} Z" fill="${c}"/><path d="M${cx} ${cy} L${at(R, d)} L${at(r, d + 36)} Z" fill="#C3D6E6"/>`;
+  }).join("");
+  const SOUVENIRS = {
+    popcorn: { slot: "right", art: `<g fill="#FFF7E0" stroke="#C59A55" stroke-width="2"><circle cx="-14" cy="-38" r="8"/><circle cx="14" cy="-38" r="8"/><circle cy="-45" r="10"/><circle cx="-9" cy="-34" r="7"/><circle cx="9" cy="-34" r="7"/></g>
+      <path d="M-4 -48 q4 -4 8 0 M-17 -40 q3 -3 6 0 M11 -40 q3 -3 6 0" fill="none" stroke="#E3C184" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-21 -33 H21 L16 0 H-16 Z" fill="#FFFDF8"/><path d="M-21 -33 h8.4 L-9.6 0 H-16 Z M-4.2 -33 H4.2 L3.2 0 H-3.2 Z M12.6 -33 H21 L16 0 H9.6 Z" fill="#E2574C"/>
+      <path d="M-21 -33 H21 L16 0 H-16 Z" fill="none" stroke="#A33A30" stroke-width="2.5" stroke-linejoin="round"/>` },
+    drink: { slot: "left", art: `<path d="M4 -40 L9 -60 L20 -64" fill="none" stroke="#C9688F" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -40 L9 -60 L20 -64" fill="none" stroke="#F7A8C6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-16 -38 H16 L12 0 H-12 Z" fill="#7FC8BC" stroke="#2F8577" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-14.7 -26 q5 -5 10 0 t10 0 t9.4 -1 L13 -10 q-5 4 -9 0 t-9 0 t-8.2 1 Z" fill="#FFFDF8"/><rect x="-19" y="-44" width="38" height="8" rx="4" fill="#FFFDF8" stroke="#2F8577" stroke-width="2.5"/>` },
+    sunglasses: { slot: "eyes", art: `<path d="M-40 -4 L-58 -9 M40 -4 L58 -9" stroke="#1D4D8A" stroke-width="5" stroke-linecap="round"/><path d="M-8 -3 q8 -7 16 0" fill="none" stroke="#1D4D8A" stroke-width="5" stroke-linecap="round"/>
+      <path d="${starPath(-25, 1, 25, 13.5)} ${starPath(25, 1, 25, 13.5)}" fill="#1B3558" stroke="#2F6EB5" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M-35 -3 l8 -7 M15 -3 l8 -7" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>` },
+    camera: { slot: "left", art: `<path d="M0 -28 L-16 0 M0 -28 L16 0 M0 -28 V-2" stroke="#4F5B64" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-10" cy="-58" r="10" fill="#EEF1F3" stroke="#69737B" stroke-width="2.5"/><circle cx="9" cy="-60" r="10" fill="#EEF1F3" stroke="#69737B" stroke-width="2.5"/><g fill="#69737B"><circle cx="-10" cy="-58" r="3"/><circle cx="9" cy="-60" r="3"/></g>
+      <path d="M17 -44 L29 -51 V-29 L17 -36 Z" fill="#8D979E" stroke="#4F5B64" stroke-width="2.5" stroke-linejoin="round"/><rect x="-20" y="-52" width="38" height="25" rx="5" fill="#C9D0D5" stroke="#4F5B64" stroke-width="2.5"/>
+      <path d="M-14 -46 h14" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><circle cx="10" cy="-35" r="3.2" fill="#E2574C"/>` },
+    award: { slot: "right", art: `<path d="M-4 -26 L-7 -11 H7 L4 -26 Z" fill="#C3D6E6" stroke="#6F8BA6" stroke-width="2.5" stroke-linejoin="round"/><rect x="-17" y="-12" width="34" height="12" rx="3" fill="#2F6EB5" stroke="#1D4D8A" stroke-width="2.5"/><rect x="-8" y="-8.5" width="16" height="5" rx="1.5" fill="#EAF4FB"/>
+      ${facets(0, -44, 24, 11.5)}<path d="${starPath(0, -44, 24, 11.5)}" fill="none" stroke="#6F8BA6" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M22 -66 v8 M18 -62 h8 M-22 -30 v6 M-25 -27 h6" stroke="#8EB6D6" stroke-width="2" stroke-linecap="round"/>` },
+  };
+  const flower = (x, y, c, d) => `<g transform="translate(${x} ${y})"><g fill="${c}" stroke="${d}" stroke-width="1.6">${[0, 72, 144, 216, 288].map((a) => `<circle cx="${(6 * Math.sin(a * Math.PI / 180)).toFixed(1)}" cy="${(-6 * Math.cos(a * Math.PI / 180)).toFixed(1)}" r="5"/>`).join("")}</g><circle r="4" fill="#FFF7E0" stroke="${d}" stroke-width="1.4"/></g>`;
+  Object.assign(SOUVENIRS, {
+    microphone: { slot: "right", art: `<path d="M0 -4 V-44" stroke="#7E8A93" stroke-width="4.5" stroke-linecap="round"/><path d="M-17 -3 q0 -7 17 -7 q17 0 17 7 q0 4 -17 4 q-17 0 -17 -4Z" fill="#4F5B64" stroke="#36414A" stroke-width="2"/>
+      <g transform="translate(0 -44) rotate(-24)"><path d="M-5 4 H5 L7.5 -16 H-7.5 Z" fill="#2B3A46" stroke="#1B2730" stroke-width="2.2" stroke-linejoin="round"/><rect x="-9.5" y="-20.5" width="19" height="6" rx="2.5" fill="#1BBBE2" stroke="#0E7F9E" stroke-width="2"/>
+      <circle cy="-30" r="12" fill="#DCE3E8" stroke="#69737B" stroke-width="2.4"/><path d="M-10.5 -34 H10.5 M-11.5 -28.5 H11.5 M-5 -40.5 V-19.5 M1 -41.5 V-18.8 M7 -39.5 V-21" stroke="#98A3AB" stroke-width="1.5"/><path d="M-7 -36 q3 -4 7 -4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g>` },
+    flowers: { slot: "left", art: `<path d="M-14 -34 q-12 -4 -13 -14 q11 0 15 9 M15 -34 q12 -4 13 -14 q-11 0 -15 9" fill="#6BBF8A" stroke="#33805A" stroke-width="2" stroke-linejoin="round"/>
+      ${flower(-13, -42, "#F7A8C6", "#C9688F")}${flower(13, -42, "#FFB48A", "#C9703F")}${flower(0, -52, "#fff", "#8FB4C6")}${flower(-6, -34, "#8AD6EC", "#2F8FAF")}${flower(8, -33, "#F58FA8", "#B5466F")}
+      <path d="M-21 -32 Q0 -20 21 -32 L7 0 H-7 Z" fill="#FDFBFF" stroke="#9FB3C2" stroke-width="2.4" stroke-linejoin="round"/><path d="M-12 -26 L-3 -3 M12 -26 L3 -3" stroke="#D5E1EA" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-10 -12 H10" stroke="#C9688F" stroke-width="5"/><path d="M0 -12 q-11 -9 -13 -1 q0 7 13 1 q11 -9 13 -1 q0 7 -13 1Z" fill="#F7A8C6" stroke="#C9688F" stroke-width="1.8" stroke-linejoin="round"/>` },
+    tophat: { slot: "head", art: `<path d="M-27 -4 L-31 -47 Q0 -55 31 -47 L27 -4 Z" fill="#33424E" stroke="#1B2730" stroke-width="3" stroke-linejoin="round"/><ellipse cy="-48" rx="30.5" ry="5" fill="#465967" stroke="#1B2730" stroke-width="2.5"/>
+      <path d="M-28.4 -19 Q0 -10 28.4 -19 L27 -4 Q0 6 -27 -4 Z" fill="#8AD6EC" stroke="#1B2730" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M-46 -5 Q-38 -12 -27 -7 Q0 2 27 -7 Q38 -12 46 -5 Q30 11 0 11 Q-30 11 -46 -5Z" fill="#33424E" stroke="#1B2730" stroke-width="3" stroke-linejoin="round"/><path d="M-21 -40 L-19 -25" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".4"/>` },
+    curtains: { slot: "back", art: "curtains" },
+  });
+  // The student's own stage: spotlight, wooden floor and curtains instead of the sea. The same colours as stage.html (light sky and navy) (w x h, for the avatar and the small picture on the shelf)
+  const curtain = `<path d="M0 0 H47 Q46 62 27 106 Q17 130 0 141 Z" fill="#1F4E79" stroke="#0D2740" stroke-width="2.5"/><path d="M12 0 Q12 70 5 134 M25 0 Q25 64 14 122 M37 0 Q37 56 23 106" fill="none" stroke="#2F659A" stroke-width="3"/><path d="M0 100 Q18 104 30 98" fill="none" stroke="#FFFDF8" stroke-width="5"/>`;
+  const stageScene = (n) => `<defs><radialGradient id="${n}st" cx=".5" cy=".5" r=".72"><stop offset="0" stop-color="#FFFDF8"/><stop offset=".5" stop-color="#D0E7F0"/><stop offset="1" stop-color="#5B95AE"/></radialGradient><clipPath id="${n}cp"><rect width="200" height="180" rx="28"/></clipPath></defs>
+    <g clip-path="url(#${n}cp)"><rect width="200" height="180" fill="url(#${n}st)"/><path d="M84 -10 H116 L172 160 H28 Z" fill="#fff" opacity=".38"/><rect y="148" width="200" height="32" fill="#C49A73"/><path d="M0 148 H200 M0 163 H200 M46 148 L36 163 M100 148 V163 M154 148 L164 163 M66 163 L58 180 M134 163 L142 180" stroke="#9A7350" stroke-width="2"/>
+    <ellipse cx="100" cy="166" rx="66" ry="10" fill="#fff" opacity=".42"/>${curtain}<g transform="matrix(-1 0 0 1 200 0)">${curtain}</g>
+    <path d="M-2 -2 H202 V12 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0 q-12.75 15 -25.5 0Z" fill="#285B8C" stroke="#0D2740" stroke-width="2.5"/></g>`;
+  const known = (id) => (Object.prototype.hasOwnProperty.call(SOUVENIRS, id) ? SOUVENIRS[id] : null);
+  // At most one per place (left, right, eyes, head, back)
+  function chosen(list) {
+    const by = {};
+    [].concat(list || []).forEach((id) => { const s = known(id); if (s && !by[s.slot]) by[s.slot] = s.art; });
+    return by;
+  }
   let uid = 0;
+  // One souvenir alone, for the shelves (cinema, stage, profile page)
+  const ALONE = { eyes: "translate(40 42) scale(.62)", head: "translate(40 61) scale(.82)" };
+  function souvenir(id) {
+    const s = known(id); if (!s) return "";
+    if (s.slot === "back") return `<svg viewBox="0 0 80 80" aria-hidden="true"><g transform="translate(0 4) scale(.4)">${stageScene("av" + (++uid))}</g></svg>`;
+    return `<svg viewBox="0 0 80 80" aria-hidden="true"><g transform="${id === "microphone" ? "translate(47 76) scale(.86)" : ALONE[s.slot] || "translate(" + (id === "camera" ? 36 : 40) + " 75)"}">${s.art}</g></svg>`;
+  }
+
   const ALL_IDS = ANIMALS.concat(TEACHER_ANIMALS).map((a) => a.id);
   function draw(options = {}) {
     const id = ALL_IDS.includes(options.animal) ? options.animal : "turtle";
     const color = /^#[0-9A-Fa-f]{6}$/.test(options.color || "") ? options.color : "#1BBBE2";
     const animal = DRAW[id](color);
     const list = [].concat(options.accessories || [], options.accessory || []).filter((a) => typeof a === "string");
+    const extra = chosen(options.souvenirs), [ex, ey, es] = animal.eyes;
+    const shades = extra.eyes ? `<g transform="translate(${ex} ${ey}) scale(${es})">${extra.eyes}</g>` : "", shadesOnTop = ey < animal.hat[1];   // the crab's eyes are above its hat
     const worn = neckSVG(list, animal) + (animal.front || "") + groundSVG(list) +
-      list.filter((a) => a === "glasses" || a === "goggles").map((a) => accessorySVG(a, animal)).join("") +
-      list.filter((a) => HATS[a]).slice(0, 1).map((a) => accessorySVG(a, animal)).join("");
+      (extra.left ? `<g transform="translate(34 173)">${extra.left}</g>` : "") + (extra.right ? `<g transform="translate(${id === "fish" && [].concat(options.souvenirs).includes("microphone") ? 183 : 166} 173)">${extra.right}</g>` : "") +   // the fish looks to the right: the microphone goes in front of its mouth
+      (shades ? (shadesOnTop ? "" : shades) : list.filter((a) => a === "glasses" || a === "goggles").map((a) => accessorySVG(a, animal)).join("")) +   // sunglasses instead of the goggles
+      (extra.head ? `<g transform="translate(${animal.hat[0]} ${animal.hat[1]}) scale(${Math.min(animal.hat[2], (animal.hat[1] - 1) / 54).toFixed(2)})">${extra.head}</g>`   // a tall hat: smaller where there isn't enough room above the head
+       : list.filter((a) => HATS[a]).slice(0, 1).map((a) => accessorySVG(a, animal)).join("")) + (shadesOnTop ? shades : "");
     const n = "av" + (++uid);
     return `<svg viewBox="0 0 200 180" role="img" aria-label="My Cove animal avatar">
       <defs>
         <radialGradient id="${n}bg" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#F7FDFF"/><stop offset="1" stop-color="#CFEFF7"/></radialGradient>
         <filter id="${n}sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#075384" flood-opacity=".18"/></filter>
       </defs>
-      <rect width="200" height="180" rx="28" fill="url(#${n}bg)"/>
-      <path d="M0 150 Q50 140 100 150 T200 150 V180 H0Z" fill="#A8E3F2" opacity=".5"/>
+      ${options.bare ? "" : extra.back ? stageScene(n) : `<rect width="200" height="180" rx="28" fill="url(#${n}bg)"/>
+      <path d="M0 150 Q50 140 100 150 T200 150 V180 H0Z" fill="#A8E3F2" opacity=".5"/>`}
       <ellipse cx="100" cy="168" rx="60" ry="7" fill="#075384" opacity=".1"/>
       <g filter="url(#${n}sh)">${animal.svg}${worn}</g>
     </svg>`;
   }
 
-  Cove.AvatarMaker = { ANIMALS, TEACHER_ANIMALS, TEACHER_ACCESSORIES, draw, isTeacherAnimal: (id) => TEACHER_ANIMALS.some((a) => a.id === id) };
+  Cove.AvatarMaker = { ANIMALS, TEACHER_ANIMALS, TEACHER_ACCESSORIES, draw, souvenir, souvenirSlot: (id) => (known(id) || {}).slot || null, isTeacherAnimal: (id) => TEACHER_ANIMALS.some((a) => a.id === id) };
 })(typeof window !== "undefined" ? window : globalThis);

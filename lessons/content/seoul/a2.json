@@ -6,7 +6,7 @@
   "accent": "en-US",
   "gender": "female", "audio": "audio/a2-listening.mp3", "voice": "ai", "audioSpeed": 0.9, "accentName": "Korean",
   "speaker": "Jiwoo, a student guide at Gyeongbokgung Palace",
-  "script": "Hello, everyone! My name is Jiwoo, and I'm a university student here in Seoul. Today I'm your guide at Gyeongbokgung Palace. Kings lived here a long time ago. The palace was first built in 1395! Look around you. Can you see the people in beautiful, colorful clothes? That's called hanbok. It's traditional Korean clothing. Here's a good tip: if you wear hanbok, you can visit the palace for free. And some palaces, like Gyeonghuigung, are always free for everyone! In a few minutes, we can watch the changing of the guard at the main gate. The guards wear old uniforms and play drums. And look behind the palace. Those green mountains are part of Seoul too!",
+  "script": "Hello, everyone! My name is Jiwoo, and I'm a university student here in Seoul. Today I'm your guide at Gyeongbokgung Palace. Kings lived here a long time ago. The palace was first built in 1395! Look around you. Can you see the people in beautiful, colorful clothes? That's called hanbok. It's traditional Korean clothing. Here's a good tip: if you wear hanbok, you can visit the palace for free. And some palaces, like Gyeonghuigung, are always free for everyone! In a few minutes, we can watch the changing of the guard at the main gate. The guards wear old uniforms and play drums. And look behind the palace. Those green mountains are part of Seoul, too!",
   "questions": [
    {
     "type": "mcq",

@@ -1,0 +1,116 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "Where I'm From",
+ "poet": {
+  "title": "Meet a poet: Amanda Gorman",
+  "text": [
+   "In February 2021, Amanda Gorman became the first poet in the history of the Super Bowl, one of the biggest sports events in the world. But performing isn't easy for her. She says that she gets terrified!",
+   "So before she goes on stage, she tells herself where she comes from: she's the daughter of Black writers, from a family of freedom fighters. The idea came to her from a song in the movie *Moana* (in Spain: *Vaiana*).",
+   "What can you say about where **you** come from? This kind of poem was the idea of another American writer, George Ella Lyon. Classes have used it from Ecuador to China."
+  ]
+ },
+ "clips": [
+  {
+   "title": "Amanda Gorman reads “An Ode We Owe” (2022)",
+   "youtube": "QR4vXQiI76M",
+   "channel": "UNICEF",
+   "kind": "poem",
+   "task": "You don't need to understand every word. Listen to the music of the words. Which ones does Amanda say louder, or more slowly?"
+  }
+ ],
+ "task": "Write a **poem about where you're from**. That's more than a place on a map: you're also from **objects, food, sounds, people** and the **things that your family always says**. Begin most of your lines with **I'm from…** or **from…**, and use **that** or **who** at least twice (*a door **that** never closes*). Share only what you're happy to share, and don't use full names or addresses.",
+ "words": [
+  60,
+  110
+ ],
+ "model": {
+  "title": "Where I'm From",
+  "parts": [
+   {
+    "label": "Things",
+    "text": "I'm from wet towels and sandy shoes,\nfrom a blue door that never closes properly,\nfrom a bike that was my sister's\nand my cousin's before that.",
+    "note": "Real **objects** say more than big words. We can see this home, and nobody had to say *happy*."
+   },
+   {
+    "label": "Food + sounds",
+    "text": "I'm from tomato on toast on Sunday mornings,\nfrom my neighbor's trumpet\nand the one song that he knows.",
+    "note": "**Taste** and **sound**. A little joke is welcome: he knows only one song!"
+   },
+   {
+    "label": "People + words",
+    "text": "I'm from \"Take a jacket!\" and \"Have you eaten?\"\nfrom a grandpa who can fix anything\nexcept his own glasses.",
+    "note": "What do your people **always say**? Use quotation marks. **Who** and **that** add information in a few words."
+   },
+   {
+    "label": "Ending",
+    "text": "I'm from a town that isn't on many maps,\nso I carry it in my pocket,\nlike a stone from the beach.",
+    "note": "The end makes everything **bigger**. A comparison with *like* gives the reader something to keep."
+   }
+  ]
+ },
+ "useful": [
+  "I'm from…",
+  "from the smell of…",
+  "from the sound of…",
+  "from a … that never…",
+  "from a … who can…",
+  "from \"…!\" and \"…?\"",
+  "from … on Sunday mornings",
+  "I carry it with me, like…"
+ ],
+ "think": [
+  "What objects are in your home or on your street? Which one is old, broken or funny?",
+  "What do you eat on special days? What sounds do you hear?",
+  "What do the people around you always say? What are they good (or bad) at?",
+  "What do you take with you from all this when you go away?"
+ ],
+ "plan": [
+  {
+   "label": "Things",
+   "hint": "Three real objects, with a small detail for each one",
+   "starters": [
+    "I'm from…",
+    "from a … that never…",
+    "from a … that was…"
+   ]
+  },
+  {
+   "label": "Food + sounds",
+   "hint": "What does your home taste and sound like?",
+   "starters": [
+    "I'm from … on Sunday mornings,",
+    "from the smell of…",
+    "from the sound of…"
+   ]
+  },
+  {
+   "label": "People + words",
+   "hint": "Somebody special, and what your people always say",
+   "starters": [
+    "I'm from \"…!\" and \"…?\"",
+    "from a grandma who…",
+    "from people who…"
+   ]
+  },
+  {
+   "label": "Ending",
+   "hint": "What do you carry with you?",
+   "starters": [
+    "I'm from a place that…",
+    "so I carry it…",
+    "like a…"
+   ]
+  }
+ ],
+ "checklist": [
+  "Most of my lines begin with *I'm from* or *from*.",
+  "I used small, real details, not only big words like *love* and *happy*.",
+  "I used **that** or **who** at least twice.",
+  "I put the things that people say in quotation marks (\" \").",
+  "I read my poem aloud and changed one line because of its sound."
+ ],
+ "improve": "Make one detail more exact (for example: *from good food* → *from tomato on toast on Sunday mornings*)."
+}

@@ -1,0 +1,116 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "A Poem for the Occasion",
+ "poet": {
+  "title": "Meet a poet: Amanda Gorman",
+  "text": [
+   "A poem that is written for one particular event is called an *occasional poem*. Amanda Gorman has written for an inauguration (2021), a Super Bowl (2021) and the United Nations in New York (2022).",
+   "When the invitation to the inauguration came, she was ready. For six years, whenever she was working on a poem that would be read in public, she had told herself: “Write the inauguration poem.”",
+   "Look at how hard her title is working in “An Ode We Owe”. An *ode* is a poem of praise. *Owed* sounds exactly the same. And *owe* is waiting right behind it, with the bill."
+  ]
+ },
+ "clips": [
+  {
+   "title": "Amanda Gorman reads “An Ode We Owe” (2022)",
+   "youtube": "QR4vXQiI76M",
+   "channel": "UNICEF",
+   "kind": "poem",
+   "task": "Amanda read this poem at the United Nations, in front of politicians. Which lines would have made them sit up straight, and which ones are there for everybody else?"
+  }
+ ],
+ "task": "Choose an occasion, real or imagined: the last day of a store, the opening of a library, the retirement of a bus driver, the first rain after a dry summer. Write **the poem that should be read aloud there**, once, to the people who have come. Let at least **one pair of words that sound alike** do some real work (*whole / hole, site / sight*), move between **two registers** (grand and everyday), and give your audience **something to do or to keep** at the end.",
+ "words": [
+  110,
+  200
+ ],
+ "model": {
+  "title": "For the Last Day of the Corner Store",
+  "parts": [
+   {
+    "label": "The occasion",
+    "text": "For forty years, the bell above this door\nhas tolled for milk, for matches and for us.\nToday it's told to stop.",
+    "note": "Name the **occasion** at once: the audience is standing in the middle of it. *Tolled* and *told* sound the same, and the second one silences the first."
+   },
+   {
+    "label": "The portrait",
+    "text": "Mr. Okafor knew who was sick before the doctor did:\nthe lemons told him. He knew who was in love\n(two ice creams, one wallet, no hurry).\nHe gave us credit. We have yet to give him his.",
+    "note": "Praise through **evidence**, not adjectives. *Credit* works twice: shopping that you pay for later, and recognition."
+   },
+   {
+    "label": "The turn",
+    "text": "They say this site is worth a fortune.\nWe stand in sight of everything it's worth:\na step worn hollow by ten thousand mornings,\na hole the whole street fell into, and stayed.",
+    "note": "**Site / sight, hole / whole**: the puns carry the argument. The value isn't in the land. Business English meets poetry."
+   },
+   {
+    "label": "The gift",
+    "text": "So let the bell ring once more, and don't mourn\nthe morning. Take a lemon as you leave.\nSomebody near you will be sick one day,\nand you will know.\nThat's what this store was for.",
+    "note": "The audience gets a **job**. The lemon comes back from the second verse, and *mourn / morning* and *store / for* close the poem in sound."
+   }
+  ]
+ },
+ "useful": [
+  "For … years,",
+  "Let it be said that…",
+  "It falls to us to…",
+  "They say… . We say… .",
+  "We have yet to…",
+  "So let…",
+  "Take … as you leave.",
+  "ode / owed · whole / hole · site / sight · sole / soul · tide / tied · mourning / morning"
+ ],
+ "think": [
+  "Which occasion deserves a poem, and will probably never get one?",
+  "Who will be standing there? What do they all know, and what have they never noticed?",
+  "Which two words that sound alike belong to this moment? Make a list before you choose.",
+  "What can the audience take home: an object, a gesture, a sentence, a job?"
+ ],
+ "plan": [
+  {
+   "label": "The occasion",
+   "hint": "Where are we, and why today?",
+   "starters": [
+    "For … years,",
+    "Today,",
+    "We are standing…"
+   ]
+  },
+  {
+   "label": "The portrait",
+   "hint": "Praise somebody or something with evidence",
+   "starters": [
+    "He knew…",
+    "She never once…",
+    "Let it be said that…"
+   ]
+  },
+  {
+   "label": "The turn",
+   "hint": "What do *they* say? What do *we* see? Your words that sound alike",
+   "starters": [
+    "They say…",
+    "We…",
+    "What nobody has counted is…"
+   ]
+  },
+  {
+   "label": "The gift",
+   "hint": "Something that comes back, and something to take home",
+   "starters": [
+    "So let…",
+    "Take … as you leave.",
+    "And when…,"
+   ]
+  }
+ ],
+ "checklist": [
+  "The poem makes sense to somebody who hears it **only once**.",
+  "My pair of words changes the meaning. It isn't just decoration.",
+  "The register moves on purpose: somewhere grand, somewhere down to earth.",
+  "Something from the beginning comes back, changed, at the end.",
+  "I read it aloud, standing up, and marked the places where I breathe."
+ ],
+ "improve": "Find your most abstract line and give it a body (for example: *he was generous* → *he gave us credit*)."
+}

@@ -148,6 +148,16 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "TIME for Kids",
+     "title": "A Young Poet",
+     "url": "https://www.timeforkids.com/a5/young-poet/",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    }
    ]
   },
   "B1": {
@@ -327,6 +337,29 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "TIME for Kids",
+     "title": "A Way With Words: Michelle Obama interviews Amanda Gorman",
+     "url": "https://www.timeforkids.com/a8/a-way-with-words-2/",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "PBS News (Associated Press)",
+     "title": "Amanda Gorman, in a first, brings poetry to Super Bowl",
+     "url": "https://www.pbs.org/newshour/arts/poetry/watch-amanda-gorman-in-a-first-brings-poetry-to-super-bowl",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "George Ella Lyon (official website)",
+     "title": "Where I'm From",
+     "url": "http://www.georgeellalyon.com/where.html",
+     "accessed": "25 December 2026"
+    }
    ]
   },
   "B2": {
@@ -482,6 +515,16 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "Write the World",
+     "title": "Amanda Gorman's Advice to Young Poets",
+     "url": "https://blog.writetheworld.org/amanda-gormans-advice-to-young-poets",
+     "year": "2018",
+     "accessed": "25 December 2026"
+    }
    ]
   },
   "C1": {
@@ -627,6 +670,16 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "CNBC",
+     "title": "Inaugural poet Amanda Gorman used writing to overcome a speech impediment she had as recently as college",
+     "url": "https://www.cnbc.com/2021/01/21/how-amanda-gorman-used-writing-to-overcome-speech-impediment-.html",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    }
    ]
   },
   "C2": {
@@ -838,6 +891,36 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "writing-9": [
+    "original",
+    {
+     "who": "TIME for Kids",
+     "title": "A Way With Words: Michelle Obama interviews Amanda Gorman",
+     "url": "https://www.timeforkids.com/a8/a-way-with-words-2/",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Occasional Poem",
+     "url": "https://poets.org/glossary/occasional-poem",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "PBS News (Associated Press)",
+     "title": "Amanda Gorman, in a first, brings poetry to Super Bowl",
+     "url": "https://www.pbs.org/newshour/arts/poetry/watch-amanda-gorman-in-a-first-brings-poetry-to-super-bowl",
+     "year": "2021",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "United Nations",
+     "title": "SDG Moment to call for stronger commitment to the Sustainable Development Goals",
+     "url": "https://www.un.org/sustainabledevelopment/blog/2022/09/to-urgently-address-worlds-most-pressing-challenges-sdg-moment-to-call-for-stronger-commitment-to-the-sustainable-development-goals/",
+     "year": "2022",
+     "accessed": "25 December 2026"
+    }
    ]
   }
  }

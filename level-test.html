@@ -99,11 +99,11 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script>
 /* The Teaching Cove level test (Dec 18, 2026). Original questions.
    One block of 6 questions per level; 4 or more right = go on to the next level.
@@ -244,7 +244,7 @@ function finish() {
           <button class="btn ghost" type="button" id="againBtn">Try again</button>
         </div>
         <div class="scores">${LEVELS.filter((l) => scores[l] !== undefined).map((l) => `<span>${l}: ${scores[l]}/6</span>`).join("")}</div>
-        <p class="fine">This quick test is a guide, not an official exam. Your teacher can help you choose your level too.</p>
+        <p class="fine">This quick test is a guide, not an official exam. Your teacher can help you choose your level, too.</p>
       </div>
     </div>`;
   if (Cove.sound) Cove.sound.play("win");

@@ -10,7 +10,7 @@
    { "label": "Opinion", "text": "In my country, many students have to get up before seven, and some study at after-school classes until late at night. In my opinion, school should start at least an hour later.", "note": "Give some **background**, then your **clear opinion**." },
    { "label": "Reason 1", "text": "First, teenagers need a lot of sleep. If we have to get up so early, we feel tired all day and it's harder to concentrate in class.", "note": "Explain each reason with a **result** or **example**." },
    { "label": "Reason 2", "text": "Second, students would be safer. In winter, it's still dark when many of us have to leave home.", "note": "A second, different reason." },
-   { "label": "Against", "text": "Some people say parents must start work early, so students should start early too. However, younger children could go to a breakfast club, and older students don't have to travel with their parents.", "note": "Show you understand the **other side**, then **answer** it with *However*." },
+   { "label": "Against", "text": "Some people say parents must start work early, so students should start early, too. However, younger children could go to a breakfast club, and older students don't have to travel with their parents.", "note": "Show you understand the **other side**, then **answer** it with *However*." },
    { "label": "Conclusion", "text": "For these reasons, I believe a later start would make students healthier and happier.", "note": "**Repeat your opinion** in different words." }
   ]
  },

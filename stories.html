@@ -67,12 +67,12 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
 <script src="shared/characters.js?v=20261224a"></script>
-<script src="shared/avatar-maker.js?v=20261216d"></script>
+<script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script src="shared/story-swap.js?v=20261225b"></script>
 <script>
 /* The Story Wall (update 14): finished Story Swap stories that BOTH writers chose to share and Dr. Sapna approved.
@@ -117,7 +117,7 @@ async function load() {
 function draw() {
   const user = Cove.Auth && Cove.Auth.state.user;
   $("note").innerHTML = user
-    ? `✍️ Want your work here? On <a href="my-writing.html">My work</a>, choose “Yes” under a finished Story Swap story (your partner must say yes too) or under the final copy of your own writing.`
+    ? `✍️ Want your work here? On <a href="my-writing.html">My work</a>, choose “Yes” under a finished Story Swap story (your partner must say yes, too) or under the final copy of your own writing.`
     : `🔑 <a href="index.html?login=1&next=stories.html">Log in</a> to see more stories: some writers share their stories with Cove students only.`;
   document.querySelectorAll("[data-show]").forEach((b) => b.setAttribute("aria-selected", b.dataset.show === show));
   if (!loaded) return;
@@ -148,7 +148,7 @@ function drawWriting() {
     return `<article class="story">
       <div class="top"><h3>${flag(s.place_id)} ${esc(p.name)}</h3><span class="tag lv">${esc(s.level)}</span>${user && s.visibility === "students" ? '<span class="tag st">🔒 Cove students only</span>' : ""}</div>
       <div class="by">by <span class="writer w0">${av(s.avatar)}${esc(s.nickname)}</span></div>
-      <div class="text">${s.title ? `<p class="task">📝 ${esc(s.title)}</p>` : ""}<div class="piece-text">${String(s.text || "").split(/\n\s*\n|\n/).filter((x) => x.trim()).map((x) => `<p>${esc(x)}</p>`).join("")}</div></div>
+      <div class="text">${s.title ? `<p class="task">📝 ${esc(s.title)}</p>` : ""}<div class="piece-text">${String(s.text || "").split(Number(s.lesson) === Cove.POEM ? /\n\s*\n/ : /\n\s*\n|\n/).filter((x) => x.trim()).map((x) => `<p>${esc(x.trim()).replace(/\n/g, "<br>")}</p>`).join("")}</div></div>
     </article>`;
   }).join("");
 }

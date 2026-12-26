@@ -1,0 +1,119 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "A Letter Poem",
+ "poet": {
+  "title": "Meet a poet: Amanda Gorman",
+  "text": [
+   "How do you become a poet? When she was twenty, Amanda Gorman told other young writers how she worked. She tried to write for at least fifteen minutes a day, “no matter what might come out”. It could even be the alphabet, she said! While she was writing, she listened to music without words. If there were words in it, she started writing them down.",
+   "Being a great writer, she explained, “isn't necessarily about natural skill, it's about practice and perseverance”.",
+   "So don't wait for a perfect idea. Choose something that you see every day, and start talking to it."
+  ]
+ },
+ "clips": [
+  {
+   "title": "Amanda Gorman reads “An Ode We Owe” (2022)",
+   "youtube": "QR4vXQiI76M",
+   "channel": "UNICEF",
+   "kind": "poem",
+   "task": "Before you press play: what do you think we owe one another? Listen to the first minute. Which words come back again and again?"
+  }
+ ],
+ "task": "Write a **letter poem** to something that can't answer: an object, a day of the week, a feeling, a school subject… Talk to it **as if it were a person**. Tell it **what annoys you**, **something it doesn't know** and **what you want from now on**. Somewhere in the middle, the mood has to **change**. Use **as if** and at least one sentence with **if**.",
+ "words": [
+  80,
+  140
+ ],
+ "model": {
+  "title": "Dear Alarm Clock",
+  "parts": [
+   {
+    "label": "The complaint",
+    "text": "Dear Alarm Clock,\nwe need to talk.\nEvery morning, you scream at me\nas if the house were on fire.",
+    "note": "Speak to it **directly**, with *you*. **As if** + past: the house isn't really on fire."
+   },
+   {
+    "label": "The secret",
+    "text": "You've never once asked\nwhat I was dreaming about.\n(I was flying, by the way.\nI had almost reached the moon.)",
+    "note": "Give the thing **human habits**: it could ask, but it never does. The parentheses are like a **whisper**."
+   },
+   {
+    "label": "The turn",
+    "text": "But last winter, when you were broken,\nI slept through the first snow of the year.\nBy the time I woke up,\nit had turned into rain.",
+    "note": "One small *But*, and the poem turns around. Nobody says *sad*, but we feel it."
+   },
+   {
+    "label": "The deal",
+    "text": "So here's my offer:\nif you learn to whisper,\nI'll stop hitting you.\nYours, half asleep,\nme",
+    "note": "A **promise with if**, and the ending of a letter. The last line is only one word: short lines are strong."
+   }
+  ]
+ },
+ "useful": [
+  "Dear …,",
+  "we need to talk.",
+  "You always…",
+  "You've never once…",
+  "as if you were…",
+  "By the way,",
+  "But last…, when…",
+  "Without you, I'd…",
+  "So here's my offer:",
+  "If you…, I'll…",
+  "Yours,"
+ ],
+ "think": [
+  "What could you write to? List five things, then choose the strangest one.",
+  "If it were a person, what would it be like? What bad habits would it have?",
+  "What does it know about you that nobody else knows?",
+  "When were you glad that it was there, or sorry that it wasn't? What do you want from it now?"
+ ],
+ "plan": [
+  {
+   "label": "The complaint",
+   "hint": "Hello, and what annoys you",
+   "starters": [
+    "Dear …,",
+    "You always…",
+    "as if…"
+   ]
+  },
+  {
+   "label": "The secret",
+   "hint": "Something that it doesn't know, or that only it knows",
+   "starters": [
+    "You've never once…",
+    "By the way,",
+    "Nobody else knows that…"
+   ]
+  },
+  {
+   "label": "The turn",
+   "hint": "The mood changes: a memory, a surprise, a thank-you",
+   "starters": [
+    "But last…, when…",
+    "Without you, I'd…",
+    "I never told you, but…"
+   ]
+  },
+  {
+   "label": "The deal",
+   "hint": "What do you want from now on? How does the letter end?",
+   "starters": [
+    "So here's my offer:",
+    "If you…, I'll…",
+    "Yours, …"
+   ]
+  }
+ ],
+ "checklist": [
+  "I speak to my thing directly, with *you*, from beginning to end.",
+  "I used **as if** and a sentence with **if**.",
+  "The mood changes somewhere in the middle.",
+  "I showed a feeling with a **detail** and didn't name it.",
+  "I chose my line breaks on purpose: where should the reader wait?"
+ ],
+ "improve": "Cut a few words that your poem doesn't need (for example: *I was very, very tired* → *I was half asleep*)."
+}

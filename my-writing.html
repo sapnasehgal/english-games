@@ -81,7 +81,7 @@
         <li><span class="ic">📝</span><span id="cardHow"><b>Cards are for writing.</b> When Dr. Sapna says your writing is your final draft and you send your final copy, you unlock that city's card.</span></li>
         <li><span class="ic">✨</span><span><b>Every card is a surprise:</b> <span class="r c">★ Common</span>, <span class="r r2">★★ Rare</span> or <span class="r l">★★★ Legendary</span>. Tap it to turn it over and find out!</span></li>
         <li><span class="ic">🌍</span><span><b>Collect all 8 cities.</b> You can win more than one card for a city: your rarest card goes in your collection.</span></li>
-        <li><span class="ic">🤝</span><span><b>Compare with your friends.</b> Who has a Legendary card? Open a card and press <b>Share</b> to show your family too.</span></li>
+        <li><span class="ic">🤝</span><span><b>Compare with your friends.</b> Who has a Legendary card? Open a card and press <b>Share</b> to show your family, too.</span></li>
       </ul>
     </div>
     <div id="binder"></div></div>
@@ -92,10 +92,10 @@
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
@@ -189,7 +189,7 @@ function pieceHTML(t, i) {
       </div></div>`;
   }
   return `<details class="piece" ${i === 0 || self || st === "returned" || st === "approved" ? "open" : ""}>
-    <summary><h2>${esc(placeName(r.place_id))} · ${esc(r.level)}${Number((first.notes || {}).lesson) > 1 ? " · Lesson " + Number(first.notes.lesson) : ""}<span class="pill">${draftName(r)}</span></h2>
+    <summary><h2>${esc(placeName(r.place_id))} · ${esc(r.level)}${Number((first.notes || {}).lesson) > 1 ? " · " + Cove.lessonName(Number(first.notes.lesson)) : ""}<span class="pill">${draftName(r)}</span></h2>
       <span class="meta">${day(r.created_at)} · ${r.word_count} words</span>${self ? '<span class="badge new">✏️ Your turn: check it and finish it</span>' : BADGE[st](r)}</summary>
     <div class="inside">${older ? `<p class="meta" style="margin:0 0 6px">Earlier drafts</p>${older}` : ""}${body}</div>
   </details>`;
@@ -352,7 +352,7 @@ async function render() {
     const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
     $("talks").innerHTML = talks.length ? talks.map((t, i) => `
       <details class="piece" ${i === 0 || t.feedback ? "open" : ""}>
-        <summary><h2>${esc(placeName(t.place_id))} · ${esc(t.level)}${Number((t.notes || {}).lesson) > 1 ? " · Lesson " + Number(t.notes.lesson) : ""}</h2>
+        <summary><h2>${(t.notes || {}).stage ? `🎭 The Cove Stage: ${esc(t.notes.title || "my talk")} · ${esc(t.level)}` : `${esc(placeName(t.place_id))} · ${esc(t.level)}${Number((t.notes || {}).lesson) > 1 ? " · Lesson " + Number(t.notes.lesson) : ""}`}</h2>
           <span class="meta">${day(t.created_at)} · ${mmss(t.seconds)}</span>
           ${t.feedback ? '<span class="badge new">💬 Feedback</span>' : '<span class="badge wait">Waiting for feedback</span>'}</summary>
         <div class="inside">
@@ -362,8 +362,8 @@ async function render() {
             : '<div class="fb none">Dr. Sapna hasn\'t listened to this one yet. Check back soon!</div>'}
         </div>
       </details>`).join("")
-      : alone() ? '<div class="empty"><b>Your talks stay on your device</b>In every 🎤 Speaking activity you can record yourself and listen back. Your talks count for your stamps.</div>'
-      : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity and send your talk. It will appear here. (Sending needs a <a href="consent.html">permission form</a>.)</div>';
+      : alone() ? '<div class="empty"><b>Your talks stay on your device</b>In every 🎤 Speaking activity, and on 🎭 <a href="stage.html">The Cove Stage</a>, you can record yourself and listen back. Your talks in the lessons count for your stamps.</div>'
+      : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity, or give your own talk on 🎭 <a href="stage.html">The Cove Stage</a>, and send it. It will appear here. (Sending needs a <a href="consent.html">permission form</a>.)</div>';
   } catch (e) {
     $("talks").innerHTML = '<div class="empty"><b>No talks to show</b>If you sent a talk, check your internet and try again in a moment.</div>';
   } finally { busy = false; }

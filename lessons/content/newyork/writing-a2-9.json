@@ -1,0 +1,102 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "A Place I Love",
+ "poet": {
+  "title": "Meet a poet: Amanda Gorman",
+  "text": [
+   "Amanda Gorman is from Los Angeles. When she was a child, she always wrote in her notebook while other children played. Some sounds in English were very difficult for her, so she read her poems aloud again and again.",
+   "In January 2021, there was a new president in the USA. On his first day, Amanda read a poem in front of him, and more than 33 million people watched it on TV! She was only 22.",
+   "Her advice for young poets? “Poetry is for everyone.”"
+  ]
+ },
+ "clips": [
+  {
+   "title": "Amanda Gorman reads “An Ode We Owe” (2022)",
+   "youtube": "QR4vXQiI76M",
+   "channel": "UNICEF",
+   "kind": "poem",
+   "task": "This poem is difficult, but don't worry about the words. Watch Amanda's hands! What do they do?"
+  }
+ ],
+ "task": "Write a **poem about a place that you love**: a kitchen, a beach, a park, your bed… Use your **senses**: what do you **see, hear, smell, taste** and **feel** there? Use **like** to compare two things (*soft like snow*). Your poem doesn't have to rhyme!",
+ "words": [
+  35,
+  70
+ ],
+ "model": {
+  "title": "My Grandma's Kitchen",
+  "parts": [
+   {
+    "label": "See + hear",
+    "text": "I see yellow plates and a sleepy cat.\nI hear the radio.\nIt sings like an old friend.",
+    "note": "A **new line** for every idea. *I see… I hear…*: poets love **repeating** words."
+   },
+   {
+    "label": "Smell + taste",
+    "text": "I smell oranges and warm bread.\nI taste chocolate.\nShh! It's our secret.",
+    "note": "A poem doesn't explain everything. Whose secret is it? The reader can **guess**."
+   },
+   {
+    "label": "Feel + ending",
+    "text": "I feel flour on my hands,\nsoft like snow.\nIt's a very small kitchen,\nbut it's the biggest place in my world.",
+    "note": "**like** makes a picture: *soft like snow*. The end is a little **surprise**: small, but the biggest!"
+   }
+  ]
+ },
+ "useful": [
+  "I see…",
+  "I hear…",
+  "I smell…",
+  "I taste…",
+  "I feel…",
+  "soft / warm / cold / sweet like…",
+  "It's…, but…",
+  "Here, I'm always…"
+ ],
+ "think": [
+  "What place do you love? Who is there with you?",
+  "Close your eyes. What can you see and hear there?",
+  "What can you smell, taste or touch there?",
+  "How do you feel in this place? Why is it special?"
+ ],
+ "plan": [
+  {
+   "label": "See + hear",
+   "hint": "Two or three short lines: what do you see and hear?",
+   "starters": [
+    "I see…",
+    "I hear…",
+    "It sounds like…"
+   ]
+  },
+  {
+   "label": "Smell + taste",
+   "hint": "What is in the air? What can you eat or drink there?",
+   "starters": [
+    "I smell…",
+    "I taste…",
+    "It's sweet like…"
+   ]
+  },
+  {
+   "label": "Feel + ending",
+   "hint": "Your hands, your heart, and one last line to remember",
+   "starters": [
+    "I feel…",
+    "It's a small place, but…",
+    "Here, I'm always…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I used three or more senses (*see, hear, smell, taste, feel*).",
+  "I used **like** to compare two things.",
+  "I started a **new line** for every idea.",
+  "My last line is special or a little surprising.",
+  "I read my poem **aloud**, slowly, and it sounds good."
+ ],
+ "improve": "Change one easy word (*nice, good, big*) into a picture (for example: *a nice cat* → *a cat like a small gray cloud*)."
+}

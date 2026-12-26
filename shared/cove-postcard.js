@@ -194,7 +194,7 @@
     overlay.innerHTML = `<div class="dialog pc-dialog" role="dialog" aria-modal="true" aria-labelledby="pcTitle">
       ${intro || ""}
       <h2 id="pcTitle">🎨 Colour your postcard</h2>
-      <p style="margin:0 0 6px">Pick a colour, then tap the picture to colour it in. Use the pen to draw your own things too!</p>
+      <p style="margin:0 0 6px">Pick a colour, then tap the picture to colour it in. Use the pen to draw your own things, too!</p>
       <div class="pc-holder">${saved || blankCard(place, level)}</div>
       <div class="pc-colours">${COLOURS.map((c, i) => `<button type="button" data-c="${c}" style="background:${c}" class="${i === 8 ? "on" : ""}" aria-label="Colour ${c}"></button>`).join("")}</div>
       <div class="pc-tools">

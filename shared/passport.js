@@ -36,6 +36,29 @@
     { id: "gibraltar", name: "Gibraltar", country: "Gibraltar", color: "#6E9B63", flag: "🇬🇮", ready: true },
     { id: "jamaica",  name: "Kingston", country: "Jamaica",        flag: "🇯🇲", color: "#1E9E5A", ready: true },
   ];
+  /* CINEMA SOUVENIRS (Dec 25, 2026, Dr. Sapna): YouTube doesn't allow a trailer to be the prize (nobody may have to pay or finish
+     something to watch a video), so the prize for a Cove Cinema ticket is ours: the show, the quiz and, with the FIRST ticket of
+     every level in any city, a souvenir for the student's avatar. The trailers are open to everybody on videos.html.
+     Drawings: SOUVENIRS in shared/avatar-maker.js (same ids). Saved with the avatar: custom.souvenirs = ["popcorn", …] */
+  Cove.SOUVENIRS = [
+    { id: "popcorn", level: "A2", name: "Popcorn", some: "popcorn" },
+    { id: "drink", level: "B1", name: "Fizzy drink", some: "a fizzy drink" },
+    { id: "sunglasses", level: "B2", name: "Star sunglasses", some: "star sunglasses" },
+    { id: "camera", level: "C1", name: "Film camera", some: "a film camera" },
+    { id: "award", level: "C2", name: "Film award", some: "a film award" },
+  ];
+  /* THE COVE STAGE (Dec 25, 2026, Dr. Sapna): short talks, funny or uplifting, for level B1 and up (the shows: shared/stage-talks.json).
+     The same YouTube rules as for the cinema: every talk is open to everybody on videos.html, and nobody gets anything for watching one.
+     A STAGE PASS = a finished Speaking activity (any lesson) at that place and level; "cove" = the opening shows, open to everybody from that level on (B1, B2, C1).
+     The prize for the student's avatar comes with their OWN one-minute talk on the stage: the first one at each level.
+     An own talk is saved like a stamp (place "stage:london", level "B1"), so it syncs through passport_stamps, like the country stamps. */
+  Cove.STAGE_SHOWS = { cove: ["B1", "B2", "C1", "C2"], london: ["B1", "B2", "C1", "C2"], newyork: ["B1", "B2", "C1", "C2"], novascotia: ["B1"], seoul: ["B1", "B2"], singapore: ["B1", "B2"], malta: ["B1"], gibraltar: ["B2", "C1"], jamaica: ["B1", "C1"] };
+  Cove.STAGE_PRIZES = [
+    { id: "microphone", level: "B1", name: "Microphone", some: "a microphone" },
+    { id: "flowers", level: "B2", name: "Flowers", some: "a bunch of flowers" },
+    { id: "tophat", level: "C1", name: "Top hat", some: "a top hat" },
+    { id: "curtains", level: "C2", name: "Your own stage", some: "your own stage" },
+  ];
   // Places that have Grammar and Writing activities (all four levels). Keep this up to date!
   const EXTRA_ACTIVITIES = {
     london: ["grammar", "writing", "speaking"],
@@ -58,8 +81,15 @@
   /* HIDDEN LESSONS (Dec 24, Dr. Sapna): Lesson 3 is built, but opens for students one city at a time.
      Logged-in teachers already see it, with a 👀. To open a city: change its number in LESSON_COUNT to 3. */
   Cove.LESSON_READY = { london: 3, newyork: 3, novascotia: 3, seoul: 3, singapore: 3, malta: 3, gibraltar: 3, jamaica: 3 };
+  /* THE POEM (Dec 25, 2026; Dr. Sapna: "Have kids write a poem?"): one extra writing activity at every level, in New York, where Amanda Gorman read
+     "An Ode We Owe" at the United Nations. It uses the writing page and everything behind it (My work, feedback, card, Story Wall), without a stamp.
+     Inside, it has the lesson number 9: writing-<level>-9.json, sources "writing-9", activity "writing-9", notes.lesson 9. For MEMBERS, like Lesson 3 (Dr. Sapna).
+     The finished poem can be performed on The Cove Stage (open mic: stage.html?poem=<level>). */
+  Cove.POEM = 9;
+  Cove.hasPoem = (id) => id === "newyork";
+  Cove.lessonName = (n) => (n === Cove.POEM ? "Poem" : "Lesson " + n);
   const teacherHere = () => { try { return !!(JSON.parse(localStorage.getItem("cove-profile-cache")) || {}).teacher; } catch (e) { return false; } };
-  Cove.lessonHidden = (id, n) => n > (Cove.LESSON_COUNT[id] || 1);
+  Cove.lessonHidden = (id, n) => n !== Cove.POEM && n > (Cove.LESSON_COUNT[id] || 1);
   // In the free cities, visitors see a 🔒 on the lessons for members (FREE.lessons in cove-auth.js).
   // A free account, or a pass that has ended (update 19), sees it on every lesson that isn't free.
   const notMember = () => { const a = Cove.Auth.state; return !!((a.user || Cove.Auth.cachedProfile()) && !a.isTeacher && a.access && a.access.member === false); };
@@ -70,15 +100,35 @@
     return n > 1 && Cove.isFreePage(link);
   };
   Cove.lessonMark = (id, n) => (Cove.lessonHidden(id, n) ? " 👀" : Cove.lessonLocked(id, n) ? " 🔒" : "");
-  Cove.lessonNote = (id, n) => (Cove.lessonHidden(id, n) ? `Only teachers can see Lesson ${n}. Students can't open it yet.` : Cove.lessonLocked(id, n) ? `Lesson ${n} is for members${notMember() ? "" : ": log in to open it"}.` : "");
+  Cove.lessonNote = (id, n) => (Cove.lessonHidden(id, n) ? `Only teachers can see Lesson ${n}. Students can't open it yet.` : Cove.lessonLocked(id, n) ? `${n === Cove.POEM ? "Writing a poem" : "Lesson " + n} is for members${notMember() ? "" : ": log in to open it"}.` : "");
   Cove.lessonsFor = (id) => Math.max(Cove.LESSON_COUNT[id] || 1, teacherHere() ? Cove.LESSON_READY[id] || 1 : 1);
   Cove.lessonNo = function () {
     const q = new URLSearchParams(global.location ? global.location.search : ""), id = q.get("place");
     const n = parseInt(q.get("lesson"), 10) || 1;
+    if (n === Cove.POEM) return Cove.hasPoem(id) && /\/writing(\.html)?$/.test(global.location.pathname) ? n : 1;
     return n >= 1 && n <= (id ? Cove.lessonsFor(id) : 9) ? n : 1;   // a hidden lesson opens Lesson 1 for students
   };
   Cove.lessonSuffix = (n) => (n > 1 ? "-" + n : "");
   Cove.lessonQuery = (n) => (n > 1 ? "&lesson=" + n : "");
+  // The Cove Stage comes after Speaking (Dec 26, Dr. Sapna: "when are students going to use it?"): 🎫 = the pass is ready, ✓ = own talk given.
+  // Only where this city has a show at this level. The stage needs a login, so visitors see a 🔒.
+  Cove.stageMark = (id, level) => {
+    const s = Cove.stage, a = Cove.Auth, inside = !!(a && (a.state.user || a.cachedProfile()));
+    if (!s.has(id, level)) return null;
+    if (teacherHere() || (a && a.state.isTeacher)) return { state: "teacher", mark: "", note: "Teachers can open every show" };
+    if (!inside) return { state: "login", mark: " 🔒", note: "The Cove Stage is for students with a login" };
+    return s.talk(id, level) ? { state: "done", mark: " ✓", note: "You have given your talk here" }
+      : s.pass(id, level) ? { state: "pass", mark: " 🎫", note: "Your stage pass is ready!" } : { state: "no", mark: "", note: "Finish Speaking, and you get your stage pass" };
+  };
+  // One line for a city card on the map: the show at the student's level, or the nearest one below (visitors and teachers always see a show)
+  Cove.stageRowHTML = (id, level) => {
+    const upTo = LEVELS.slice(0, LEVELS.indexOf(level) + 1).reverse().find((l) => Cove.stage.has(id, l)), lv = upTo || LEVELS.find((l) => Cove.stage.has(id, l)), s = lv && Cove.stageMark(id, lv);
+    if (!s || (!upTo && s.state !== "login" && s.state !== "teacher")) return "";
+    const show = `stage.html?place=${id}&level=${lv}`, link = (href, text) => `<a href="${href}" title="${s.note}">${text}</a>`;
+    return `<div class="acts lesson-n stage-line"><span class="ln">🎭 The Cove Stage${s.mark === " 🔒" ? s.mark : ""}</span>${
+      s.state === "done" ? link(show, `Your ${lv} talk <b class="tick">✓</b>`) : s.state === "pass" ? link(show, `🎫 Your ${lv} stage pass is ready!`)
+      : s.state === "no" ? link(`lessons/speaking.html?place=${id}&level=${lv}`, `Finish 🎤 Speaking ${lv} to get the pass`) : link(show, `The ${lv} show`)}</div>`;
+  };
   // Activity links for the top of a lesson page (relative to lessons/). Speaking only where it exists.
   // With more than one lesson at this place: Lesson 1 / Lesson 2 tabs first.
   Cove.activityLinksHTML = function (id, level, here, n) {
@@ -89,10 +139,13 @@
     const tabs = count > 1 ? Array.from({ length: count }, (_, i) => i + 1).map((k) => k === n
       ? `<a class="here lesson-tab" href="#" style="background:${"#0E8FB3"}"${note(k)}>📘 Lesson ${k}${mark(k)}</a>`
       : `<a class="lesson-tab" href="${Cove.ACTIVITY_PAGES[here] || "index.html"}?place=${id}&level=${level}${Cove.lessonQuery(k)}" style="border:2px solid #0E8FB3"${note(k)}>📘 Lesson ${k}${mark(k)}</a>`).join("")
+      + (Cove.hasPoem(id) ? (n === Cove.POEM ? `<a class="here lesson-tab" href="#" style="background:#0E8FB3"${note(Cove.POEM)}>📜 Poem${mark(Cove.POEM)}</a>` : `<a class="lesson-tab" href="writing.html?place=${id}&level=${level}&lesson=${Cove.POEM}" style="border:2px solid #0E8FB3"${note(Cove.POEM)}>📜 Poem${mark(Cove.POEM)}</a>`) : "")
       + (Cove.lessonHidden(id, n) ? `<span class="only-teachers" style="flex-basis:100%;font-size:14px;font-weight:700">👀 ${Cove.lessonNote(id, n)}</span>` : `<span style="flex-basis:100%;height:0"></span>`) : "";
+    if (n === Cove.POEM) return tabs;   // a poem is only for writing
     return tabs + list.map((k) => k === here
       ? `<a class="here" href="#">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`
-      : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}${Cove.lessonQuery(n)}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("");
+      : `<a href="${Cove.ACTIVITY_PAGES[k]}?place=${id}&level=${level}${Cove.lessonQuery(n)}">${Cove.ACTIVITY_NAMES[k].replace("&", "&amp;")}</a>`).join("")
+      + ((s) => (s ? `<a class="stage-tab" href="../stage.html?place=${id}&level=${level}" title="${s.note}">🎭 The Cove Stage${s.mark}</a>` : ""))(Cove.stageMark(id, level));
   };
   Cove.hasActivity = (id, activity) => activity === "read" || (EXTRA_ACTIVITIES[id] || []).includes(activity);
   Cove.LEVELS = LEVELS;
@@ -101,6 +154,25 @@
   const readActs = () => { try { return JSON.parse(localStorage.getItem(ACT_KEY)) || {}; } catch (e) { return {}; } };
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const normalizeLevel = (level) => LEVELS.includes(String(level || '').toUpperCase()) ? String(level).toUpperCase() : Cove.level.get();
+
+  Cove.stage = {
+    has: (id, level) => (id === "poem" ? LEVELS.includes(level) : (Cove.STAGE_SHOWS[id] || []).includes(level)),   // "poem" = the open mic: the student's own poem
+    pass(id, level) { return this.has(id, level) && (id === "cove" || Object.keys(Cove.passport.done(id, level)).some((k) => /^speaking(-\d)?$/.test(k))); },
+    talk: (id, level) => Cove.passport.get("stage:" + id, level),   // the student's own talk after this show: { date } or null
+    prizes() {
+      const p = read(), top = Math.max(-1, ...Object.keys(Cove.STAGE_SHOWS).concat("poem").flatMap((id) => Object.keys(p["stage:" + id] || {}).map((l) => LEVELS.indexOf(l))));
+      return Cove.STAGE_PRIZES.filter((s) => LEVELS.indexOf(s.level) <= top);
+    },
+    giveTalk(id, level) {   // returns the prizes that are new
+      const before = this.prizes().length, auth = Cove.Auth;
+      if (!this.has(id, level) || (auth && auth.state.isTeacher)) return [];
+      if (!this.talk(id, level)) {
+        Cove.passport.stamp("stage:" + id, level, 100);
+        if (auth && auth.state.user && auth.saveStamp) auth.saveStamp("stage:" + id, level, 100).catch(() => {});
+      }
+      return this.prizes().slice(before);
+    },
+  };
 
   Cove.passport = {
     get(id, level) { const p = read(); return (p[id] && p[id][level]) || null; },
@@ -150,6 +222,12 @@
       const best = recs[recs.length - 1];
       return { date: best.date, top: best.top, levels: best.top === "A2" ? "A2" : "A2–" + best.top, times: recs.length };
     },
+    // Cinema souvenirs: every level for which the student has a country stamp (or an upgrade), in any city
+    souvenirs() {
+      Cove.PLACES.forEach((pl) => this.recordCountry(pl.id));
+      const top = Math.max(-1, ...Cove.PLACES.map((pl) => Math.max(-1, ...this.countryRecords(pl.id).map((r) => LEVELS.indexOf(r.top)))));
+      return Cove.SOUVENIRS.filter((s) => LEVELS.indexOf(s.level) <= top);
+    },
     // Advanced Explorer (Dec 23, Dr. Sapna): the first B2 / C1 / C2 round stamp anywhere gives a new
     // passport cover: B2 Sapphire "Advanced Explorer", C1 Platinum, C2 Diamond (never gold!).
     tier() {
@@ -163,6 +241,11 @@
     missing(id, level) { const d = this.done(id, level); return this.required(id).filter((k) => !d[k]); },
     // Record a finished activity. Grammar and Listen & read need 80%; writing counts when finished.
     complete(id, level, activity, pct) {
+      const hadPass = Cove.stage.pass(id, level), result = this.record(id, level, activity, pct);
+      result.stagePass = !hadPass && Cove.stage.pass(id, level);
+      return result;
+    },
+    record(id, level, activity, pct) {
       const base = String(activity).split("-")[0];
       const passed = base === "writing" || base === "speaking" || pct >= PASS;
       if (base !== activity) {   // Lesson 2+: points and ✓ ticks, no stamp
@@ -190,6 +273,7 @@
       result.missing = this.missing(id, level);
       if (!result.already && !result.missing.length) {
         result.countryBefore = this.countryRecords(id).length;
+        result.souvenirsBefore = this.souvenirs().length;
         result.tierBefore = this.tier();
         const readPct = (this.done(id, level).read || {}).pct || PASS;
         this.stamp(id, level, readPct);
@@ -213,9 +297,12 @@
 
   /* What to show after an activity: the new stamp, or which activities are still needed.
      Links are relative to the lessons/ folder. */
-  Cove.stampStatusHTML = function (place, level, result, targetLevel) {
+  Cove.stampStatusHTML = (place, level, result, targetLevel) => statusHTML(place, level, result, targetLevel) +
+    (result.stagePass && Cove.Auth && Cove.Auth.state.user ? `<div class="stamp-status stage-pass"><p>🎭 Your talk also won you a <b>stage pass</b>: the ${place.name} ${level} show at The Cove Stage is open for you! Play the quiz, then give your own one-minute talk there. It's worth <b>50 points</b>, and your first talk at each level wins you a prize for your avatar.</p><p><a class="btn ghost" href="../stage.html?place=${place.id}&level=${level}">Go to the show</a></p></div>` : "");
+  const statusHTML = function (place, level, result, targetLevel) {
     if (result.lesson) {
       if (!result.passed) return "";
+      if (result.lesson === Cove.POEM) return `<div class="stamp-status"><p><b>📜 Your poem ✓</b></p><p class="note">Poems give you points (your stamps come from Lesson 1). A final copy unlocks a new collector card!</p></div>`;
       const n = result.lesson, done = Cove.passport.done(place.id, level);
       const acts = Cove.passport.required(place.id);
       const left = acts.filter((k) => !done[k + "-" + n]);
@@ -233,10 +320,11 @@
       const tier = Cove.passport.tier();
       const newTier = tier && tier === level && (result.tierBefore || null) !== tier;
       const TIER = Cove.PASSPORT_TIERS[tier] || {};
+      const gifts = Cove.passport.souvenirs().slice(result.souvenirsBefore), tickets = flag ? flag.times - before : 0;   // B1 finished before A2: two steps at once
       return `<div class="stamp-status">${stampBox(Cove.stampSVG(place, level, saved.date), 170)}
         <h2>You earned the ${place.name} ${level} stamp!</h2>
         ${newFlag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: flag.levels, times: flag.times, top: flag.top }), 170)}<h2>${flag.times > 1 ? `Your ${Cove.stampCountry(place)} country stamp is UPGRADED!` : `You earned the ${Cove.stampCountry(place)} country stamp!`}</h2>
-          ${Cove.Auth && Cove.Auth.state.user ? `<p>🎟️ It comes with a new ticket for the <a href="../cinema.html" style="color:var(--deep-sea);font-weight:900">Cove Cinema</a>!</p>` : ""}` : ""}
+          ${Cove.Auth && Cove.Auth.state.user ? `<p>🎟️ It comes with ${tickets > 1 ? tickets + " new tickets" : "a new ticket"} for the <a href="../cinema.html" style="color:var(--deep-sea);font-weight:900">Cove Cinema</a>!</p>${gifts.length ? `<p>🎁 You also won ${gifts.length > 1 ? "souvenirs" : "a souvenir"} for your avatar: <b>${gifts.map((g) => g.some).join(" and ")}</b>! <a href="../profile.html#souvenirs" style="color:var(--deep-sea);font-weight:900">Put ${gifts.length > 1 ? "them" : "it"} on</a></p>` : ""}` : ""}` : ""}
         ${newTier ? `<p class="tier-news" style="margin:8px auto;max-width:460px;padding:10px 14px;border-radius:16px;background:${TIER.bg};color:#fff;font-weight:800">🛂 ${TIER.news}</p>` : ""}
         <p><a class="btn primary" href="../passport.html">See my passport</a></p></div>`;
     }
@@ -290,6 +378,7 @@
   // Shown as "Good practice for: …" so students (and native-speaker children) don't think it IS the exam
   Cove.examLabel = function (placeId, level, activity) {
     const suf = String(activity).includes("-") ? "-" + String(activity).split("-")[1] : "";
+    if (suf === "-" + Cove.POEM) return "";   // no exam asks for a poem
     activity = String(activity).split("-")[0];
     if (suf) placeId = placeId + suf;   // EXAM_WRITING["london-2"] for Lesson 2 writing tasks
     const exam = Cove.EXAMS[level];
@@ -375,8 +464,31 @@
     box.hidden = false;
   };
 
+  /* ---------- The video player (Dec 26): one for Cove Cinema, The Cove Stage, the lessons and videos.html ----------
+     v = { youtube: video id, start, end (seconds) }. Nothing covers the player while it's there (YouTube's rule).
+     When the video is over, over() takes it away. Otherwise YouTube suggests more videos of the same channel, and nobody has checked those for children. */
+  Cove.player = function (v, title, over) {
+    const YT = "https://www.youtube-nocookie.com", f = document.createElement("iframe");
+    f.src = `${YT}/embed/${v.youtube}?autoplay=1&rel=0&modestbranding=1${v.start ? "&start=" + v.start : ""}${v.end ? "&end=" + v.end : ""}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+    f.title = title;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    const stop = () => global.removeEventListener("message", hear);
+    const hear = (e) => {
+      if (!f.isConnected) return stop();
+      if (e.source !== f.contentWindow) return;
+      let d; try { d = JSON.parse(e.data); } catch (x) { return; }
+      const state = d && (d.event === "onStateChange" ? d.info : d.event === "infoDelivery" && d.info ? d.info.playerState : null);
+      if (state === 0) { stop(); if (over) over(); }
+    };
+    global.addEventListener("message", hear);
+    f.addEventListener("load", () => { try { f.contentWindow.postMessage('{"event":"listening","id":"cove","channel":"widget"}', YT); } catch (e) { /* then the player simply stays */ } });
+    return f;
+  };
+
   /* ---------- Trailer clips (Dec 23, Dr. Sapna) ----------
-     Lesson JSON may have "clips": [{ title, youtube (video id), channel, rating, task }].
+     Lesson JSON may have "clips": [{ title, youtube (video id), channel, rating, task, kind }]. kind: none = trailer, "clip" = a scene, "poem" = a poet reads.
      Only OFFICIAL trailers (the studio's own channel), checked: embeddable + age rating.
      Nothing loads from YouTube until the student presses play (privacy-enhanced youtube-nocookie). */
   Cove.showClips = function (clips) {
@@ -388,10 +500,10 @@
     const after = lesson.querySelector(".intro") || lesson.firstElementChild;
     clips.slice().reverse().forEach((c) => {
       if (!/^[\w-]{11}$/.test(c.youtube || "")) return;
-      const isClip = c.kind === "clip", word = isClip ? "clip" : "trailer";   // "kind": "clip" = a scene, not a trailer (Dec 24)
+      const [what, word, from] = { clip: ["a film clip", "clip", "Licensed clip"], poem: ["a poet", "poem", "Official video"] }[c.kind] || ["the trailer", "trailer", "Official trailer"];
       const box = document.createElement("section");
       box.className = "card clip-card";
-      box.innerHTML = `<p class="part-label" style="margin:0 0 4px">🎬 Watch ${isClip ? "a film clip" : "the trailer"}</p>
+      box.innerHTML = `<p class="part-label" style="margin:0 0 4px">🎬 Watch ${what}</p>
         <h2 style="margin:0 0 6px;font-size:20px">${esc(c.title)}</h2>
         ${c.task ? `<p style="margin:0 0 12px">${esc(c.task)}</p>` : ""}
         <div class="clip-frame" style="position:relative;aspect-ratio:16/9;max-width:720px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#075384,#1BBBE2)">
@@ -400,17 +512,12 @@
             <span style="font-weight:900;font-size:17px">Play the ${word}</span>
           </button>
         </div>
-        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">${isClip ? "Licensed clip" : "Official trailer"} from ${esc(c.channel)} on YouTube${c.rating ? ` · ${esc(c.rating)}` : ""}. The video only loads when you press play. <a href="https://www.youtube.com/watch?v=${c.youtube}" target="_blank" rel="noopener" style="color:var(--deep-sea)">Open on YouTube</a></p>`;
-      box.querySelector(".clip-play").addEventListener("click", () => {
-        const f = document.createElement("iframe");
-        f.src = `https://www.youtube-nocookie.com/embed/${c.youtube}?autoplay=1&rel=0&modestbranding=1`;
-        f.title = c.title || (isClip ? "Film clip" : "Trailer");
-        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        f.allowFullscreen = true;
-        f.referrerPolicy = "strict-origin-when-cross-origin";
+        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">${from} from ${esc(c.channel)} on YouTube${c.rating ? ` · ${esc(c.rating)}` : ""}. The video only loads when you press play. <a href="https://www.youtube.com/watch?v=${c.youtube}" target="_blank" rel="noopener" style="color:var(--deep-sea)">Open on YouTube</a></p>`;
+      const frame = box.querySelector(".clip-frame"), button = box.querySelector(".clip-play");
+      button.addEventListener("click", () => {
+        const f = Cove.player(c, c.title || word, () => frame.replaceChildren(button));   // the video is over: back to the play button
         f.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0";
-        const frame = box.querySelector(".clip-frame");
-        frame.innerHTML = ""; frame.appendChild(f);
+        frame.replaceChildren(f);
       });
       after.insertAdjacentElement("afterend", box);
     });

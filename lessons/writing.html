@@ -34,6 +34,7 @@
   .check-item input { width: 20px; height: 20px; margin-top: 2px; flex: 0 0 20px; }
   .final-text { white-space: pre-wrap; padding: 16px; border-radius: 14px; background: #fff; border: 2px solid var(--cove-foam); line-height: 1.7; }
   .toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; transform: translateX(-50%); padding: 12px 18px; border-radius: 14px; background: #9A5A1A; color: #fff; font-weight: 800; box-shadow: var(--shadow); max-width: 90%; text-align: center; }
+  .poet p { margin: 0 0 10px; line-height: 1.6; } .poet p:last-child { margin-bottom: 0; } .poet h2 { margin: 0 0 8px; }
   @media (max-width: 600px) { .model-part { grid-template-columns: 1fr; } .model-label { justify-self: start; } }
 </style>
 </head>
@@ -63,6 +64,7 @@
       <div class="activity-links" id="links"></div>
     </section>
 
+    <section class="card poet" id="poetCard" hidden></section>
     <section class="card" id="taskCard" hidden><div class="task" id="task"></div></section>
     <section class="card part" id="stepCard" hidden></section>
     <section class="card" id="missing" hidden><p class="empty-note">This writing activity is coming soon! Try another place or level.</p></section>
@@ -71,14 +73,15 @@
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
 <script src="../shared/cove-kit.js?v=20261224c"></script>
-<script src="../shared/passport.js?v=20261225a"></script>
+<script src="../shared/passport.js?v=20261225c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20261225b"></script>
+<script src="../shared/cove-auth.js?v=20261225c"></script>
 <script>
 /* Writing activity. Content: content/<place>/writing-<level>.json
    Five steps: 1 Model (see how good writing works) · 2 Think (your own ideas) · 3 Plan
    · 4 Write (paragraph by paragraph, pasting switched off) · 5 Check & improve.
+   A POEM (New York, ?lesson=9, see Cove.POEM in passport.js) uses the same steps, verse by verse, and starts with a text about a poet ("poet" in the JSON).
    Work is saved on this device as the student goes; when finished it is also saved to
    their account (if logged in) so Dr. Sapna can read it. */
 const $ = (id) => document.getElementById(id);
@@ -88,11 +91,12 @@ const params = new URLSearchParams(location.search);
 const placeId = params.get('place') || 'london';
 const LN = Cove.lessonNo(), SUF = Cove.lessonSuffix(LN), LQ = Cove.lessonQuery(LN);   // Lesson 2+ (Dec 23)
 const place = Cove.PLACES.find((p) => p.id === placeId) || Cove.PLACES[0];
+const POEM = LN === Cove.POEM, PART = POEM ? 'verse' : 'paragraph', LINE = POEM ? 'line' : 'sentence';
 let targetLvl = 'C2';   // the student's profile level (for the country flag stamp)
 let level = (params.get('level') || Cove.level.get()).toUpperCase();
 let data = null, step = 1, work = null;
 const STEPS = ['Model', 'Think', 'Plan', 'Write', 'Check'];
-const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#8E74C8', '#D99A1E', '#C95C54'];
+const COLOURS = ['#075384', '#0E8FB3', '#3EAA85', '#3F6FB5', '#8C6A4A', '#5F7A8A'];   // sea colours: no purple, no gold
 const saveKey = () => `cove-writing-${placeId}-${level}${SUF}`;
 const words = (s) => (String(s).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
 
@@ -116,8 +120,8 @@ const MISSING = $('missing').innerHTML;
 function showMissing(e) { const own = Cove.contentProblem(e, ''); $('missing').innerHTML = own ? `<p class="empty-note">${own}</p>` : MISSING; $('missing').hidden = false; }
 async function load() {
   document.title = `Writing · ${place.name} · The Teaching Cove`;
-  $('headTitle').innerHTML = `Writing · ${esc(place.name)}<small>Think, plan, write</small>`;
-  $('placeLabel').textContent = `${place.name} · Writing`;
+  $('headTitle').innerHTML = `${POEM ? 'Write a poem' : 'Writing'} · ${esc(place.name)}<small>Think, plan, write</small>`;
+  $('placeLabel').textContent = `${place.name} · ${POEM ? 'Write a poem' : 'Writing'}`;
   let target = 'C2';
   if (Cove.Auth?.supabase) { await Cove.Auth.refresh(); if (Cove.Auth.state.profile?.level) target = Cove.Auth.state.profile.level; }
   targetLvl = target;
@@ -129,28 +133,32 @@ async function load() {
     history.replaceState(null, '', `?place=${placeId}&level=${level}${LQ}`); load();
   });
   $('links').innerHTML = Cove.activityLinksHTML(placeId, level, 'writing', LN);
-  ['taskCard', 'stepCard', 'missing'].forEach((id) => $(id).hidden = true);
+  ['taskCard', 'stepCard', 'poetCard', 'missing'].forEach((id) => $(id).hidden = true);
   try {
     data = await Cove.loadContent(`lessons/content/${placeId}/writing-${level.toLowerCase()}${SUF}.json`);
     Cove.showSources(placeId, level, 'writing' + SUF);
     Cove.showClips(data.clips);
+    if (data.poet) {
+      $('poetCard').innerHTML = `<h2>📖 ${esc(data.poet.title)}</h2>${data.poet.text.map((t) => `<p>${bold(t)}</p>`).join('')}`;
+      document.querySelector('.intro').after($('poetCard')); $('poetCard').hidden = false;   // before the video
+    }
   } catch (e) {
     $('title').textContent = `${place.name} writing`; $('sub').textContent = level; $('steps').innerHTML = ''; showMissing(e); return;
   }
   work = loadLocal() || freshWork();
   $('title').textContent = data.title;
-  $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${data.words[0]}–${data.words[1]} words`;
+  $('sub').textContent = `${POEM ? '📜 ' : LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${data.words[0]}–${data.words[1]} words`;
   $('task').innerHTML = `<b>Your task:</b> ${bold(data.task)}`;
   $('taskCard').hidden = false;
-  go(work.step || 1);
+  go(work.step || 1, true);
 }
 
-function go(n) {
+function go(n, opening) {
   step = n; work.step = n; saveLocal();
   $('steps').innerHTML = STEPS.map((s, i) => `<li class="${i + 1 < n ? 'done' : i + 1 === n ? 'now' : ''}">${i + 1} ${s}</li>`).join('');
   $('stepCard').hidden = false;
   [renderModel, renderThink, renderPlan, renderWrite, renderCheck][n - 1]();
-  window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });
+  if (!opening || n > 1) window.scrollTo({ top: $('taskCard').offsetTop - 80, behavior: 'smooth' });   // a page that has just opened stays at the top
 }
 const nav = (back, nextLabel) => `<div class="row">${back ? `<button class="btn ghost big" type="button" data-go="${step - 1}">← Back</button>` : ''}<button class="btn primary big" type="button" id="nextStep">${nextLabel}</button></div><p class="muted" id="stepMsg" style="min-height:1.4em"></p>`;
 function bindNav() { $('stepCard').querySelectorAll('[data-go]').forEach((b) => b.onclick = () => go(+b.dataset.go)); }
@@ -159,7 +167,7 @@ function bindNav() { $('stepCard').querySelectorAll('[data-go]').forEach((b) => 
 function renderModel() {
   const m = data.model;
   $('stepCard').innerHTML = `<p class="part-label">Step 1 · Look at a model</p><h2>${esc(m.title)}</h2>
-    <p class="muted">Read this example. Look at the labels: each part of the text has a job. You will write your own, about <b>your</b> ideas.</p>
+    <p class="muted">${POEM ? 'Read this poem aloud. Look at the labels: every verse has a job. Then you will write your own, about <b>your</b> ideas.' : 'Read this example. Look at the labels: each part of the text has a job. You will write your own, about <b>your</b> ideas.'}</p>
     ${m.parts.map((p, i) => `<div class="model-part"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]}">${esc(p.label)}</span><div><p class="model-text">${bold(p.text).replace(/\n/g, '<br>')}</p><p class="model-note">${bold(p.note)}</p></div></div>`).join('')}
     ${data.useful ? `<p class="useful"><b>Useful words:</b> ${data.useful.map(esc).join(' · ')}</p>` : ''}
     ${nav(false, "I've read it: let's think! →")}`;
@@ -185,7 +193,7 @@ function renderThink() {
 /* 3 · Plan */
 function renderPlan() {
   const notes = data.think.map((q, i) => work.think[i] ? `<div style="margin-top:4px"><span style="font-size:13px">${bold(q)}</span><br>• <b style="color:var(--deep-sea)">${esc(work.think[i])}</b></div>` : '').join('');
-  $('stepCard').innerHTML = `<p class="part-label">Step 3 · Plan</p><h2>Plan each paragraph</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step 3 · Plan</p><h2>Plan each ${PART}</h2>
     <p class="muted">Decide what goes in each part before you write. Use your ideas from Step 2.</p>
     <div class="notes-box"><b>💡 Your ideas from Step 2 (Think):</b> here is what you wrote on the last page.${notes}</div>
     ${data.plan.map((p, i) => `<div class="field"><label for="plan${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(p.label)}</span></label><small>${bold(p.hint)}</small><textarea id="plan${i}" rows="2">${esc(work.plan[i] || '')}</textarea></div>`).join('')}
@@ -194,7 +202,7 @@ function renderPlan() {
   data.plan.forEach((p, i) => { const t = $('plan' + i); noPaste(t); t.oninput = () => { work.plan[i] = t.value; saveLocal(); }; });
   $('nextStep').onclick = () => {
     const empty = data.plan.filter((p, i) => words(work.plan[i] || '') < 2).length;
-    if (empty) { $('stepMsg').textContent = `Plan every paragraph first (${empty} still empty). A few words for each is enough.`; Cove.sound.play('try'); return; }
+    if (empty) { $('stepMsg').textContent = `Plan every ${PART} first (${empty} still empty). A few words for each is enough.`; Cove.sound.play('try'); return; }
     Cove.sound.play('tap'); go(4);
   };
 }
@@ -203,8 +211,8 @@ function renderPlan() {
 function totalWords() { return data.plan.reduce((n, p, i) => n + words(work.paras[i] || ''), 0); }
 function renderWrite() {
   const [min, max] = data.words;
-  $('stepCard').innerHTML = `<p class="part-label">Step 4 · Write</p><h2>Write it, paragraph by paragraph</h2>
-    <p class="muted">Use your plan. Tap a sentence starter if you need help to begin. Write in your own words: pasting is switched off.</p>
+  $('stepCard').innerHTML = `<p class="part-label">Step 4 · Write</p><h2>Write it, ${PART} by ${PART}</h2>
+    <p class="muted">Use your plan. Tap a sentence starter if you need help to begin. ${POEM ? 'Press Enter after every line: in a poem, short lines are good. ' : ''}Write in your own words: pasting is switched off.</p>
     ${data.plan.map((p, i) => `<div class="field"><label for="para${i}"><span class="model-label" style="background:${COLOURS[i % COLOURS.length]};display:inline-block;margin-right:6px">${esc(p.label)}</span> <span class="muted" style="font-weight:700">Your plan: ${esc(work.plan[i] || '')}</span></label>
       ${p.starters?.length ? `<div class="starters">${p.starters.map((s) => `<button class="starter" type="button" data-para="${i}">${esc(s)}</button>`).join('')}</div>` : ''}
       <textarea id="para${i}" rows="4" spellcheck="true">${esc(work.paras[i] || '')}</textarea></div>`).join('')}
@@ -228,7 +236,7 @@ function renderWrite() {
   update();
   $('nextStep').onclick = () => {
     const empty = data.plan.filter((p, i) => words(work.paras[i] || '') < 3).length;
-    if (empty) { $('stepMsg').textContent = `Every paragraph needs some writing (${empty} still empty).`; Cove.sound.play('try'); return; }
+    if (empty) { $('stepMsg').textContent = `Every ${PART} needs some writing (${empty} still empty).`; Cove.sound.play('try'); return; }
     if (totalWords() < min) { $('stepMsg').textContent = `Nearly there! Try to write at least ${min} words. Look at your plan for more ideas.`; Cove.sound.play('try'); return; }
     Cove.sound.play('tap'); go(5);
   };
@@ -237,11 +245,11 @@ function renderWrite() {
 /* 5 · Check & improve */
 function fullText() { return data.plan.map((p, i) => (work.paras[i] || '').trim()).filter(Boolean).join('\n\n'); }
 function renderCheck() {
-  $('stepCard').innerHTML = `<p class="part-label">Step 5 · Check &amp; improve</p><h2>Read it again like a teacher</h2>
+  $('stepCard').innerHTML = `<p class="part-label">Step 5 · Check &amp; improve</p><h2>${POEM ? 'Read it aloud, like a poet' : 'Read it again like a teacher'}</h2>
     <div class="final-text">${esc(fullText())}</div>
     <h3 style="color:var(--deep-sea);margin:20px 0 4px">Checklist</h3><p class="muted" style="margin:0">Tick only what is really true. If not, go back and fix it!</p>
     ${data.checklist.map((c, i) => `<label class="check-item"><input type="checkbox" data-i="${i}" ${work.checks[i] ? 'checked' : ''}> <span>${bold(c)}</span></label>`).join('')}
-    <div class="field"><label for="before">Improve one sentence. ${bold(data.improve)}</label><small>Copy one of your sentences here:</small><textarea id="before" rows="2">${esc(work.before)}</textarea></div>
+    <div class="field"><label for="before">Improve one ${LINE}. ${bold(data.improve)}</label><small>Copy one of your ${LINE}s here:</small><textarea id="before" rows="2">${esc(work.before)}</textarea></div>
     <div class="field"><label for="after">Your better version:</label><textarea id="after" rows="2">${esc(work.after)}</textarea></div>
     <div class="field"><label for="reflect">What was the hardest part, and what will you do differently next time?</label><textarea id="reflect" rows="2">${esc(work.reflect)}</textarea></div>
     ${nav(true, work.done ? 'Save again ✓' : 'Finish ✓')}<div id="finishBox"></div>`;
@@ -253,7 +261,7 @@ function renderCheck() {
 }
 
 async function finish() {
-  if (words(work.after) < 3 || words(work.reflect) < 3) { $('stepMsg').textContent = 'Write your better sentence and answer the last question first.'; Cove.sound.play('try'); return; }
+  if (words(work.after) < 3 || words(work.reflect) < 3) { $('stepMsg').textContent = `Write your better ${LINE} and answer the last question first.`; Cove.sound.play('try'); return; }
   const allTicked = data.checklist.every((c, i) => work.checks[i]);
   let pointsHTML = '';
   if (!work.done) {
@@ -263,18 +271,20 @@ async function finish() {
   }
   work.done = true; saveLocal();
   let saved = 'Your writing is saved on this device.';
+  let onStage = false;   // a poem that is saved in the account can be performed at the open mic (the stage opens at B1)
   const alone = Cove.Auth?.state.user && Cove.Auth.state.access?.feedback === false;   // finishes without Dr. Sapna (update 19)
   if (Cove.Auth?.state.user && Cove.Auth.saveWriting) {
     try {
       await Cove.Auth.saveWriting({ place: placeId, level, text: fullText(), word_count: totalWords(), notes: { ...(LN > 1 ? { lesson: LN } : {}), think: work.think, plan: work.plan, checks: work.checks, before: work.before, after: work.after, reflect: work.reflect } });
+      onStage = POEM && Cove.LEVELS.indexOf(targetLvl) >= 1;
       saved = alone ? 'Your writing is saved. <b>One more step wins your card:</b> check it with the list on My work and write your final copy. 🃏' : 'Your writing is saved to your account, so Dr. Sapna can read it. 📬';
     } catch (e) { saved = "Saved on this device. (We couldn't reach your account just now. Try Save again later.)"; }
   }
   Cove.sound.play('win');
   const stampHTML = Cove.stampStatusHTML(place, level, Cove.passport.complete(placeId, level, 'writing' + SUF, 100), targetLvl);
-  $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You thought about your ideas, planned, wrote and improved your work. That's what good writers do.<br>${saved}</div>${stampHTML}${pointsHTML}
+  $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! ${POEM ? 'You wrote a poem! Now read it aloud to somebody: that\'s what poems are for.' : 'You thought about your ideas, planned, wrote and improved your work. That\'s what good writers do.'}<br>${saved}</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="copyBtn">Copy my writing</button><button class="btn ghost" type="button" id="newBtn">Start a new piece</button>
-    <a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}${Cove.Auth?.state.user ? `<a class="btn ${alone ? 'primary' : 'ghost'}" href="../my-writing.html">${alone ? '🔍 Check it and finish it' : '📬 My work &amp; feedback'}</a>` : ''}</div>`;
+    ${POEM ? (onStage ? `<a class="btn ${alone ? 'ghost' : 'primary'}" href="../stage.html?poem=${level}">🎤 Perform it on The Cove Stage</a>` : '') : `<a class="btn ghost" href="grammar.html?place=${placeId}&level=${level}${LQ}">✏️ Grammar</a>${Cove.hasActivity(placeId, 'speaking') ? `<a class="btn ghost" href="speaking.html?place=${placeId}&level=${level}${LQ}">🎤 Speaking</a>` : ''}`}${Cove.Auth?.state.user ? `<a class="btn ${alone ? 'primary' : 'ghost'}" href="../my-writing.html">${alone ? '🔍 Check it and finish it' : '📬 My work &amp; feedback'}</a>` : ''}</div>`;
   $('copyBtn').onclick = async () => { try { await navigator.clipboard.writeText(fullText()); toast('Copied!'); } catch (e) { toast('Select the text above to copy it.'); } };
   $('newBtn').onclick = () => { if (confirm('Start again with an empty page? (Your finished writing is still saved.)')) { work = freshWork(); saveLocal(); go(1); } };
 }

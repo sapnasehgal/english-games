@@ -1,0 +1,115 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 9,
+ "genre": "Poem",
+ "title": "We, the…",
+ "poet": {
+  "title": "Meet a poet: Amanda Gorman",
+  "text": [
+   "*The Hill We Climb. An Ode We Owe. Call Us What We Carry.* Judging by her titles, Amanda Gorman's favorite word is “we”. In her poems, one voice speaks for many.",
+   "That voice took years of training. Until she was about twenty, she couldn't pronounce the letter R. Her training partner was “Aaron Burr, Sir”, a song from the musical *Hamilton* that is, in her words, “just packed with r's”. If she could learn that rap, she told herself, she could learn that letter. In her poem for the inauguration of 2021, the word “rise” comes back again and again."
+  ]
+ },
+ "clips": [
+  {
+   "title": "Amanda Gorman reads “An Ode We Owe” (2022)",
+   "youtube": "QR4vXQiI76M",
+   "channel": "UNICEF",
+   "kind": "poem",
+   "task": "Listen out for “we”. Who is it at the beginning of the poem: the people in the room, a generation, everybody? Does it change?"
+  }
+ ],
+ "task": "Write a **“we” poem**. Lend your voice to a group that you belong to, or know well, and that people rarely notice: the substitutes on the bench, the ones who always arrive early, the kids who translate for their parents. Show **what you know** and **what others don't see**, and end with **what you want**, or what you'll do next. Repeat **we** until it becomes music, and play with **sounds** in at least two lines.",
+ "words": [
+  90,
+  170
+ ],
+ "model": {
+  "title": "We, the People on the Night Bus",
+  "parts": [
+   {
+    "label": "Who we are",
+    "text": "We, the people on the night bus,\ncarry violin cases, sleeping toddlers,\nflowers that nobody bought\nand, tonight, one enormous pumpkin.",
+    "note": "**We** + a name for the group, between commas. Then a **list** of things that you could draw. The surprise comes last."
+   },
+   {
+    "label": "What we know",
+    "text": "We know the city with its makeup off.\nWe know which windows are still awake\nand who waters the trees at three in the morning.",
+    "note": "Beginning several lines in the same way (**anaphora**) gives a poem its beat. Cities don't wear makeup, and windows don't sleep: that's **personification**."
+   },
+   {
+    "label": "What nobody sees",
+    "text": "Nobody writes us speeches, so we speak\nin nods, in saved seats, in a scarf handed back:\nsmall, silent, seriously good manners.",
+    "note": "Read it aloud and listen to the **s**. The sound whispers, just like the bus. (**Alliteration**)"
+   },
+   {
+    "label": "Where we're going",
+    "text": "And when the day people step out\ninto swept streets and the smell of warm bread,\nthey'll call it morning.\nWe call it done.",
+    "note": "The same moment has **two names**. The last line is the shortest one, and it hits the hardest."
+   }
+  ]
+ },
+ "useful": [
+  "We, the …,",
+  "We know…",
+  "We are the ones who…",
+  "Nobody asks us…, so we…",
+  "You may have seen us…",
+  "What you don't see is…",
+  "And when…,",
+  "They call it … . We call it … ."
+ ],
+ "think": [
+  "Which groups do you belong to? Think of unusual ones, too: the left-handed, the last ones to leave the library, the youngest in the family.",
+  "What does this group know that other people don't?",
+  "What do others get wrong about you?",
+  "Which sounds fit your group: soft ones (*s, l, m*), hard ones (*k, t, p*), fast or slow ones?"
+ ],
+ "plan": [
+  {
+   "label": "Who we are",
+   "hint": "Name the group, then show it with a list of details",
+   "starters": [
+    "We, the …,",
+    "We are the ones who…",
+    "You may have seen us…"
+   ]
+  },
+  {
+   "label": "What we know",
+   "hint": "Repeat *We know*, or another beginning of your own",
+   "starters": [
+    "We know…",
+    "We know which…",
+    "and who…"
+   ]
+  },
+  {
+   "label": "What nobody sees",
+   "hint": "Break the pattern, and play with a sound",
+   "starters": [
+    "Nobody…, so we…",
+    "What you don't see is…",
+    "in …, in …, in …"
+   ]
+  },
+  {
+   "label": "Where we're going",
+   "hint": "A last look, a wish or a promise",
+   "starters": [
+    "And when…,",
+    "They'll call it…",
+    "We…"
+   ]
+  }
+ ],
+ "checklist": [
+  "After two lines, the reader knows who *we* are.",
+  "I repeated *we* (or another beginning) on purpose, and I **broke** the pattern at least once.",
+  "I played with sounds in at least two lines.",
+  "My details are so concrete that somebody could draw them.",
+  "My last line changes how we see the group."
+ ],
+ "improve": "Take your most ordinary line and give it a stronger verb (for example: *we go home* → *we drift home*, *we limp home*)."
+}

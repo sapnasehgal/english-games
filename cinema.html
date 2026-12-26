@@ -13,10 +13,10 @@
   /* ---------- The room ---------- */
   .room { position: relative; border-radius: 28px; overflow: hidden; padding: clamp(16px, 3vw, 28px) clamp(12px, 3vw, 28px) 0;
     background: radial-gradient(120% 80% at 50% 0%, #0d5d8f 0%, #0a3f63 55%, #072c47 100%); box-shadow: var(--shadow-lg); z-index: 2; }
-  .marquee { position: relative; margin: 0 auto 16px; max-width: 560px; padding: 12px 18px 10px; text-align: center; border-radius: 18px;
+  .marquee { position: relative; margin: 0 auto 46px; max-width: 560px; padding: 12px 18px 10px; text-align: center; border-radius: 18px;
     background: #FFFDF8; color: var(--deep-sea); box-shadow: 0 0 0 4px #CFE9F3, 0 8px 22px rgba(0,0,0,.25); }
   .marquee::before, .marquee::after { content: ""; position: absolute; left: 10px; right: 10px; height: 8px;
-    background: radial-gradient(circle, #fff 0 2.4px, transparent 3px) 0 0 / 18px 8px repeat-x; filter: drop-shadow(0 0 3px #A8E3F2); }
+    background: radial-gradient(circle, #fff 0 2.4px, transparent 3px) 0 0 / 18px 8px round; filter: drop-shadow(0 0 3px #A8E3F2); }
   .marquee::before { top: -14px; } .marquee::after { bottom: -14px; }
   .marquee h1 { margin: 0; font-family: var(--font-display, inherit); font-size: clamp(28px, 5vw, 42px); letter-spacing: .06em; line-height: 1.05; }
   .marquee .both { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 6px; font-weight: 800; font-size: 14px; color: #3d6a86; }
@@ -41,8 +41,8 @@
     background: repeating-linear-gradient(90deg, #0b4f7c 0 18px, #0e639a 18px 30px, #0a4570 30px 44px);
     box-shadow: inset 0 -30px 40px rgba(0,0,0,.25); transition: transform 1.4s cubic-bezier(.7,0,.3,1); }
   .curtain.l { left: -6px; border-radius: 0 0 40px 0; } .curtain.r { right: -6px; border-radius: 0 0 0 40px; }
-  .stage.open .curtain.l { transform: translateX(-96%); } .stage.open .curtain.r { transform: translateX(96%); }
-  .valance { position: absolute; left: -10px; right: -10px; top: -10px; height: 26px; z-index: 4; border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  .stage.open .curtain.l { transform: translateX(-100%); } .stage.open .curtain.r { transform: translateX(100%); }   /* open = nothing over the video (YouTube's rule) */
+  .valance { position: absolute; left: -10px; right: -10px; top: -26px; height: 26px; z-index: 4; border-radius: 0 0 50% 50% / 0 0 100% 100%;
     background: linear-gradient(#0a3a5e, #0b4f7c); }
   .seats { height: 64px; margin: 18px -28px 0; background:
       radial-gradient(ellipse 30px 26px at 50% 100%, #0e5684 96%, transparent 100%) 0 18px / 70px 46px repeat-x,
@@ -50,7 +50,7 @@
   .room-bar { position: relative; z-index: 5; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
   .room-bar .btn { background: #fff; color: var(--deep-sea); }
   .film-info { color: #E6F7FC; text-align: center; max-width: 720px; margin: 12px auto 0; font-weight: 700; }
-  .film-info small { display: block; color: #A8E3F2; font-weight: 700; margin-top: 4px; font-size: 13px; }
+  .film-info small { display: block; color: #A8E3F2; font-weight: 700; margin-top: 4px; font-size: 13px; } .film-info a { color: #fff; }
 
   /* Lights down */
   .dim { position: fixed; inset: 0; z-index: 1; background: rgba(3, 14, 24, .86); opacity: 0; pointer-events: none; transition: opacity 1.2s; }
@@ -92,6 +92,17 @@
   .toearn .lvls i.got { background: #DDF4EC; color: #1f7a60; }
   .toearn .how { grid-column: 1 / -1; font-size: 13.5px; font-weight: 700; color: #4d7087; }
   @media (max-width: 420px) { .toearn ul { grid-template-columns: minmax(0, 1fr); } }
+  /* Souvenirs for the avatar: the first ticket of every level */
+  .souvenirs-card h2 { margin: 0 0 4px; color: var(--deep-sea); }
+  .souvenirs-card > p { margin: 0 0 14px; color: var(--muted); font-weight: 700; }
+  .souvenirs-card a { color: var(--deep-sea); font-weight: 900; }
+  .shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+  .shelf li { display: grid; justify-items: center; align-content: start; gap: 3px; padding: 12px 6px 10px; border-radius: 16px; background: #F6FBFD; border: 2px dashed #CFE6EF; text-align: center; color: #5b7c91; font-size: 13px; font-weight: 800; line-height: 1.25; }
+  .shelf li svg { width: 100%; max-width: 92px; height: auto; filter: grayscale(1); opacity: .35; }
+  .shelf li b { color: var(--deep-sea); font-size: 15px; }
+  .shelf li.got { background: #fff; border: 2px solid var(--cove-foam); }
+  .shelf li.got svg { filter: none; opacity: 1; }
+  @media (max-width: 620px) { .shelf { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); } }
   .empty-note { padding: 14px 16px; border-radius: 16px; background: #F1FAFD; color: var(--deep-sea); font-weight: 700; margin: 0 0 14px; }
 
   /* ---------- Words + challenge ---------- */
@@ -136,7 +147,7 @@
       <div class="valance"></div>
       <div class="curtain l"></div><div class="curtain r"></div>
       <div class="screen" id="screen">
-        <div class="idle" id="idle"><b>Choose a ticket</b><span>Every country stamp in your passport gives you a cinema ticket. Pick one below to start the show!</span></div>
+        <div class="idle" id="idle"><b>Choose a ticket</b><span>Every country stamp in your passport gives you a ticket. Pick one below to start the show!</span></div>
       </div>
     </div>
     <p class="film-info" id="filmInfo" hidden></p>
@@ -146,16 +157,22 @@
 
   <section class="card challenge" id="challenge">
       <h2>🍿 Trailer challenge</h2>
-      <p style="margin:0;color:var(--muted);font-weight:700">A quick quiz after the trailer: 1 question about the film and 2 about cinema English. Points for every right answer!</p>
-      <div id="chBody"><p class="fb">🎟️ Use a ticket and press play: the quiz starts here.</p></div>
+      <p style="margin:0;color:var(--muted);font-weight:700">Every ticket comes with a quick quiz: 1 question about the film (the answer is in the lines under the screen) and 2 about cinema English. Points for every right answer!</p>
+      <div id="chBody"><p class="fb">🎟️ Use a ticket: the quiz starts here.</p></div>
     </section>
 
   <section class="card tickets-card">
     <h2>🎟️ My tickets</h2>
-    <p id="ticketsIntro">Every country stamp gives you a ticket. Finish the next level in that city to upgrade the stamp and get a new one!</p>
+    <p id="ticketsIntro"></p>
     <div class="empty-note" id="emptyNote" hidden></div>
     <div class="tickets" id="tickets"></div>
     <div class="toearn" id="toEarn" hidden></div>
+  </section>
+
+  <section class="card souvenirs-card" id="souvenirs">
+    <h2>🎁 My souvenirs</h2>
+    <p id="souvenirsIntro"></p>
+    <ul class="shelf" id="shelf"></ul>
   </section>
 
   <div>
@@ -166,16 +183,17 @@
     </section>
   </div>
 
-  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Trailers and clips come from the film and TV companies' own YouTube channels or licensed trailer channels (any exception is named under the screen). Each ticket shows the UK age rating (BBFC), if there is one. Nothing loads from YouTube until you press play.</p>
+  <p style="text-align:center;color:var(--muted);font-size:13px;margin:0">Trailers and clips come from the film and TV companies' own YouTube channels or licensed trailer channels (any exception is named under the screen). Each ticket shows the UK age rating (BBFC), if there is one. Nothing loads from YouTube until you press play.<br>Just want to watch? <a href="videos.html" style="color:var(--deep-sea)">Every trailer is free on the trailer page</a>, with or without a ticket.<br>Would you like to be on stage yourself? Come to 🎭 <a href="stage.html" style="color:var(--deep-sea)">The Cove Stage</a> (from level B1).</p>
 </main>
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225a"></script>
+<script src="shared/passport.js?v=20261225c"></script>
+<script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225b"></script>
+<script src="shared/cove-auth.js?v=20261225c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -189,8 +207,10 @@ $('words').innerHTML = `<tr><th>${flag('london')}UK</th><th>${flag('newyork')}US
 
 // "Rated PG" / "TV series · Rated 12" / "TV series"
 const rated = (f) => [f.tv ? 'TV series' : '', f.rating ? 'Rated ' + f.rating : f.note ? 'Rated ' + f.note : ''].filter(Boolean).join(' · ');
-const WATCHED_KEY = 'cove-cinema-watched';
-const watched = () => { try { return JSON.parse(localStorage.getItem(WATCHED_KEY)) || {}; } catch (e) { return {}; } };
+/* YouTube's rules (Dec 25, Dr. Sapna): a trailer can't be a prize, and nobody may get anything for watching one. So the prize for a ticket
+   is ours: the show, the quiz (it starts with the ticket, not with the play button) and the souvenirs. All trailers are free on videos.html. */
+const USED_KEY = 'cove-cinema-watched';   // tickets that this device has used
+const used = () => { try { return JSON.parse(localStorage.getItem(USED_KEY)) || {}; } catch (e) { return {}; } };
 let data = null, current = null;
 
 // Highest level of each country stamp the student holds (kept forever, upgrades add higher levels)
@@ -222,7 +242,7 @@ function nextTicket(p, films, top, target) {
 function render() {
   if (!data) return;
   const { tops, teacher, target } = stampTops();
-  const seen = watched();
+  const seen = used();
   const byPlace = {};
   data.films.forEach((f) => (byPlace[f.place] = byPlace[f.place] || []).push(f));
   let earned = 0, html = '', more = '';
@@ -234,7 +254,7 @@ function render() {
       earned++;
       html += `<button type="button" class="ticket" data-id="${f.id}" style="--band:${foil[0]};--band2:${foil[1]}" aria-label="Use your ticket: ${esc(f.title)}">
         <span class="main"><span class="where">${flag(p.id)}${esc(p.name)}</span><span class="title">${esc(f.title)}</span>
-        <span class="meta">${esc(f.year)} · ${esc(rated(f))}</span>${seen[f.id] ? '<span class="watched">✓ Watched</span>' : ''}</span>
+        <span class="meta">${esc(f.year)} · ${esc(rated(f))}</span>${seen[f.id] ? '<span class="watched">✓ Used</span>' : ''}</span>
         <span class="stub"><b>ADMIT ONE</b><span class="lv">${f.level}</span></span></button>`;
     });
     // Still to earn: one row per city, with a chip for every level
@@ -248,9 +268,20 @@ function render() {
   $('toEarn').hidden = !more;
   $('toEarn').innerHTML = more ? `<h3>Tickets to earn</h3><ul>${more}</ul>` : '';
   $('emptyNote').hidden = earned > 0 || teacher;
-  $('emptyNote').innerHTML = `You don't have a ticket yet. Earn the A2 stamp in any city and you get its <b>country stamp</b> too: it comes with a cinema ticket! <a href="passport.html" style="color:var(--deep-sea)">See my passport →</a>`;
-  $('ticketsIntro').textContent = teacher ? 'Teacher view: every ticket is open so you can preview the films.' : 'Every country stamp gives you a ticket. Finish the next level in that city to upgrade the stamp and get a new one!';
+  $('emptyNote').innerHTML = `You don't have a ticket yet. Earn the A2 stamp in any city and you get its <b>country stamp</b>, too: it comes with a cinema ticket! <a href="passport.html" style="color:var(--deep-sea)">See my passport →</a>`;
+  $('ticketsIntro').textContent = teacher ? 'Teacher view: every ticket is open so you can try the shows.' : 'Every country stamp gives you a ticket for a show. Finish the next level in that city to upgrade the stamp and get a new one!';
+  renderShelf(teacher);
   document.querySelectorAll('.ticket[data-id]').forEach((t) => t.addEventListener('click', () => useTicket(t)));
+}
+
+// Souvenirs: the first ticket of every level, in any city. They are put on in the avatar maker (profile page)
+function renderShelf(teacher) {
+  const won = teacher ? Cove.SOUVENIRS : Cove.passport.souvenirs(), next = Cove.SOUVENIRS[won.length];
+  $('shelf').innerHTML = Cove.SOUVENIRS.map((s) => { const mine = won.includes(s);
+    return `<li${mine ? ' class="got"' : ''}>${Cove.AvatarMaker.souvenir(s.id)}<b>${esc(s.name)}</b><span>${teacher ? `First ${s.level} ticket` : mine ? `✓ ${s.level}` : `🔒 First ${s.level} ticket`}</span></li>`; }).join('');
+  $('souvenirsIntro').innerHTML = teacher ? 'Teacher view: students win these with their first ticket at each level. They put them on their own animal in the avatar maker, and everybody can see them on the map.'
+    : won.length ? `${next ? 'Your first ticket at each level brings you a new one.' : 'You have them all. Wow!'} <a href="profile.html#souvenirs">Put them on your avatar →</a>`
+    : 'Your first ticket at each level brings you a souvenir for your avatar. The first one is popcorn!';
 }
 
 function useTicket(el) {
@@ -263,29 +294,26 @@ function useTicket(el) {
   setTimeout(() => {
     document.body.classList.add('lights');
     $('stage').classList.remove('open');   // curtains close, then open on the film
-    $('screen').innerHTML = `<button type="button" class="play-big" id="playBig" aria-label="Play the ${f.kind === 'clip' ? 'film clip' : 'trailer'} for ${esc(f.title)}">
-        <span class="disc"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
-        <span class="now">Now showing: ${esc(f.title)}${f.kind === 'clip' ? ' (film clip)' : ''}</span></button>`;
+    poster(f);
     $('filmInfo').hidden = false;
-    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · ${f.tv ? 'TV series' + (f.rating || f.note ? ' rated ' : '') : 'film rated '}${f.rating ? esc(f.rating) + ' (UK)' : esc(f.note || '')} · ${f.unofficial ? `trailer uploaded by ${esc(f.channel)}, a film website (not the film company), on YouTube` : `${f.kind === 'clip' ? 'official clip' : 'trailer'} from ${esc(f.channel)} on YouTube`}</small>`;
-    $('lightsUp').hidden = false; $('goQuiz').hidden = true;
+    $('filmInfo').innerHTML = `${esc(f.about)}<small>${esc(f.title)} (${esc(f.year)}) · ${f.tv ? 'TV series' + (f.rating || f.note ? ' rated ' : '') : 'film rated '}${f.rating ? esc(f.rating) + ' (UK)' : esc(f.note || '')} · ${f.unofficial ? `trailer uploaded by ${esc(f.channel)}, a film website (not the film company), on YouTube` : `${f.kind === 'clip' ? 'official clip' : 'trailer'} from ${esc(f.channel)} on YouTube`}. If it doesn't play here, <a href="https://www.youtube.com/watch?v=${f.youtube}" target="_blank" rel="noopener">open it on YouTube</a>.</small>`;
+    $('lightsUp').hidden = false; $('goQuiz').hidden = false;
+    const u = used(); u[f.id] = Cove.localDate(); localStorage.setItem(USED_KEY, JSON.stringify(u));
+    startChallenge(f);
     document.querySelector('.room').scrollIntoView({ behavior: 'smooth', block: 'start' });
     setTimeout(() => $('stage').classList.add('open'), 1500);
-    $('playBig').addEventListener('click', () => play(f));
     $('playBig').focus({ preventScroll: true });
   }, 650);
 }
+function poster(f, again) {
+  $('screen').innerHTML = `<button type="button" class="play-big" id="playBig" aria-label="${again ? 'Watch again:' : 'Play'} the ${f.kind === 'clip' ? 'film clip' : 'trailer'} for ${esc(f.title)}">
+        <span class="disc"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="#075384"/></svg></span>
+        <span class="now">${again ? '↻ Watch again' : 'Now showing'}: ${esc(f.title)}${f.kind === 'clip' ? ' (film clip)' : ''}</span></button>`;
+  $('playBig').addEventListener('click', () => play(f));
+}
 
 function play(f) {
-  const fr = document.createElement('iframe');
-  fr.src = `https://www.youtube-nocookie.com/embed/${f.youtube}?autoplay=1&rel=0&modestbranding=1`;
-  fr.title = 'Trailer: ' + f.title;
-  fr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-  fr.allowFullscreen = true; fr.referrerPolicy = 'strict-origin-when-cross-origin';
-  $('screen').innerHTML = ''; $('screen').appendChild(fr);
-  const w = watched(); w[f.id] = Cove.localDate(); localStorage.setItem(WATCHED_KEY, JSON.stringify(w));
-  startChallenge(f);
-  $('goQuiz').hidden = false;
+  $('screen').replaceChildren(Cove.player(f, 'Trailer: ' + f.title, () => { if (current === f && $('screen').querySelector('iframe')) poster(f, true); }));
 }
 
 function lightsUp() {
@@ -293,6 +321,7 @@ function lightsUp() {
   $('lightsUp').hidden = true; $('goQuiz').hidden = true;
   $('screen').innerHTML = `<div class="idle"><b>Thanks for coming!</b><span>Choose another ticket, or try the Trailer challenge below.</span></div>`;
   render();
+  if (ch && !document.querySelector('#chBody .right')) ch.score.startClock();   // the time for the speed bonus starts now, not when the lights went down
   setTimeout(showQuiz, 300);
 }
 $('lightsUp').addEventListener('click', lightsUp);
