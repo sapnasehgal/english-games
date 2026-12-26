@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#075384">
-<title>Cove Cinema · The Teaching Cove</title>
+<title>The Cove Cinema · The Teaching Cove</title>
 <link rel="stylesheet" href="shared/brand/brand.css">
 <link rel="stylesheet" href="shared/cove-game.css">
 <style>
@@ -18,7 +18,7 @@
   .marquee::before, .marquee::after { content: ""; position: absolute; left: 10px; right: 10px; height: 8px;
     background: radial-gradient(circle, #fff 0 2.4px, transparent 3px) 0 0 / 18px 8px round; filter: drop-shadow(0 0 3px #A8E3F2); }
   .marquee::before { top: -14px; } .marquee::after { bottom: -14px; }
-  .marquee h1 { margin: 0; font-family: var(--font-display, inherit); font-size: clamp(28px, 5vw, 42px); letter-spacing: .06em; line-height: 1.05; }
+  .marquee h1 { margin: 0; font-family: var(--font-display, inherit); font-size: clamp(26px, 5vw, 40px); letter-spacing: .05em; line-height: 1.05; }
   .marquee .both { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 6px; font-weight: 800; font-size: 14px; color: #3d6a86; }
   .marquee .both span { display: inline-flex; align-items: center; gap: 6px; }
   .marquee .both svg { width: 22px; height: 15px; border-radius: 2px; }
@@ -127,7 +127,7 @@
   <a class="cove-brand" href="index.html" aria-label="Back to The Teaching Cove map">
     <img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove">
     <span class="divider"></span>
-    <span class="game-name">Cove Cinema<small>Use your tickets</small></span>
+    <span class="game-name">The Cove Cinema<small>Use your tickets</small></span>
   </a>
   <div class="cove-actions">
     <button class="btn ghost icon-btn" id="sound" type="button"></button>
@@ -140,8 +140,8 @@
 <main class="wrap">
   <section class="room" aria-label="The cinema">
     <div class="marquee">
-      <h1>COVE CINEMA</h1>
-      <div class="both"><span id="ukFlag"></span><span>UK: <b>cinema</b></span> · <span id="usFlag"></span><span>US: <b>movie theater</b></span></div>
+      <h1>THE COVE CINEMA</h1>
+      <div class="both"><span><span id="ukFlag"></span><span>UK: <b>cinema</b></span></span><span><span id="usFlag"></span><span>US: <b>movie theater</b></span></span></div>
     </div>
     <div class="stage open" id="stage">
       <div class="valance"></div>
@@ -189,11 +189,11 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225c"></script>
+<script src="shared/passport.js?v=20261226b"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225c"></script>
+<script src="shared/cove-auth.js?v=20261226b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

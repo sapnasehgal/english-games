@@ -298,7 +298,7 @@
   /* What to show after an activity: the new stamp, or which activities are still needed.
      Links are relative to the lessons/ folder. */
   Cove.stampStatusHTML = (place, level, result, targetLevel) => statusHTML(place, level, result, targetLevel) +
-    (result.stagePass && Cove.Auth && Cove.Auth.state.user ? `<div class="stamp-status stage-pass"><p>🎭 Your talk also won you a <b>stage pass</b>: the ${place.name} ${level} show at The Cove Stage is open for you! Play the quiz, then give your own one-minute talk there. It's worth <b>50 points</b>, and your first talk at each level wins you a prize for your avatar.</p><p><a class="btn ghost" href="../stage.html?place=${place.id}&level=${level}">Go to the show</a></p></div>` : "");
+    (result.stagePass && Cove.Auth && Cove.Auth.state.user ? `<div class="stamp-status stage-pass"><p>🎭 Your talk also won you a <b>stage pass</b>: the ${place.name} ${level} show is open for you on The Cove Stage! Play the quiz, then step into the spotlight yourself. Your minute on stage is worth <b>50 points</b>, and your first time at each level wins you a prize for your avatar.</p><p><a class="btn ghost" href="../stage.html?place=${place.id}&level=${level}">Go to the show</a></p></div>` : "");
   const statusHTML = function (place, level, result, targetLevel) {
     if (result.lesson) {
       if (!result.passed) return "";
@@ -324,7 +324,7 @@
       return `<div class="stamp-status">${stampBox(Cove.stampSVG(place, level, saved.date), 170)}
         <h2>You earned the ${place.name} ${level} stamp!</h2>
         ${newFlag ? `${stampBox(Cove.flagStampSVG(place, flag.date, { levels: flag.levels, times: flag.times, top: flag.top }), 170)}<h2>${flag.times > 1 ? `Your ${Cove.stampCountry(place)} country stamp is UPGRADED!` : `You earned the ${Cove.stampCountry(place)} country stamp!`}</h2>
-          ${Cove.Auth && Cove.Auth.state.user ? `<p>🎟️ It comes with ${tickets > 1 ? tickets + " new tickets" : "a new ticket"} for the <a href="../cinema.html" style="color:var(--deep-sea);font-weight:900">Cove Cinema</a>!</p>${gifts.length ? `<p>🎁 You also won ${gifts.length > 1 ? "souvenirs" : "a souvenir"} for your avatar: <b>${gifts.map((g) => g.some).join(" and ")}</b>! <a href="../profile.html#souvenirs" style="color:var(--deep-sea);font-weight:900">Put ${gifts.length > 1 ? "them" : "it"} on</a></p>` : ""}` : ""}` : ""}
+          ${Cove.Auth && Cove.Auth.state.user ? `<p>🎟️ It comes with ${tickets > 1 ? tickets + " new tickets" : "a new ticket"} for <a href="../cinema.html" style="color:var(--deep-sea);font-weight:900">The Cove Cinema</a>!</p>${gifts.length ? `<p>🎁 You also won ${gifts.length > 1 ? "souvenirs" : "a souvenir"} for your avatar: <b>${gifts.map((g) => g.some).join(" and ")}</b>! <a href="../profile.html#souvenirs" style="color:var(--deep-sea);font-weight:900">Put ${gifts.length > 1 ? "them" : "it"} on</a></p>` : ""}` : ""}` : ""}
         ${newTier ? `<p class="tier-news" style="margin:8px auto;max-width:460px;padding:10px 14px;border-radius:16px;background:${TIER.bg};color:#fff;font-weight:800">🛂 ${TIER.news}</p>` : ""}
         <p><a class="btn primary" href="../passport.html">See my passport</a></p></div>`;
     }

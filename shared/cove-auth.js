@@ -209,7 +209,7 @@
     if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
     else items.push(["📬", "My work", "my-writing.html"]);
     items.push(["📒", state.isTeacher ? "Vocabulary" : "My vocabulary", "notebook.html"]);
-    items.push(["🎟️", "Cove Cinema", "cinema.html"]);
+    items.push(["🎟️", "The Cove Cinema", "cinema.html"]);
     items.push(["🎭", "The Cove Stage", "stage.html"]);
     items.push(["🌍", "Meet Other Players", "players.html"]);
     const here = location.pathname.replace(/^.*\//, "") || "index.html";
@@ -611,14 +611,14 @@
   // May this student send a recording to Dr. Sapna? One rule for the Speaking lessons and The Cove Stage; the database checks the same (update 19).
   // { ok: true } or { ok: false, html }: one friendly line with the next step. counts = what the talk is good for anyway; back = page to come back to after the form.
   async function sendStatus({ counts, back }) {
-    const no = (html) => ({ ok: false, html }), form = `${/\/lessons\//.test(global.location.pathname) ? "../" : ""}consent.html?back=${encodeURIComponent(back)}`;
-    if (!state.user) return no("🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.");
-    if (state.access && state.access.feedback === false) return no(`🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. ${counts}`);
+    const no = (html, why) => ({ ok: false, html, why, form }), form = `${/\/lessons\//.test(global.location.pathname) ? "../" : ""}consent.html?back=${encodeURIComponent(back)}`;
+    if (!state.user) return no("🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.", "login");
+    if (state.access && state.access.feedback === false) return no(`🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. ${counts}`, "off");
     let c = null;
     try { c = await getSpeakingConsent(); } catch (e) { c = null; }
-    if (!c) { const alone = canSignAlone(); return no(`📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? ". You're old enough to sign it yourself" : " from a parent or guardian"}. ${counts}<div class="row" style="margin-top:8px"><a class="btn primary" href="${form}">${alone ? "📝 Open the form" : "👪 Get a parent"}</a></div>`); }
-    if (c.recordings === false) return no(`📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. ${canSignAlone() ? "You" : "A parent or guardian"} can change this on the <a href="${form}">permission form</a>. ${counts}`);
-    if (!c.approved) return no(`⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. ${counts}`);
+    if (!c) { const alone = canSignAlone(); return no(`📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? ". You're old enough to sign it yourself" : " from a parent or guardian"}. ${counts}<div class="row" style="margin-top:8px"><a class="btn primary" href="${form}">${alone ? "📝 Open the form" : "👪 Get a parent"}</a></div>`, "form"); }
+    if (c.recordings === false) return no(`📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. ${canSignAlone() ? "You" : "A parent or guardian"} can change this on the <a href="${form}">permission form</a>. ${counts}`, "no");
+    if (!c.approved) return no(`⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. ${counts}`, "waiting");
     return { ok: true };
   }
   // Upload a recording into the student's own private folder, then save a row about it

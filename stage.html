@@ -110,7 +110,7 @@
   .useful { margin: 12px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--on-soft); }
   .useful b { color: var(--on); }
   .paper .write { margin: 14px 0 0; }
-  .turn.live :is(h2, .topics, .task, .nerves, #prep, #after), .turn.done :is(h2, .topics, .task, .cues, .useful, .nerves, #controls), .turn.done .say:empty { display: none; }
+  .turn.live :is(h2, .topics, .task, .nerves, #prep, #after, #sendHint), .turn.done :is(h2, .topics, .task, .cues, .useful, .nerves, #controls, #sendHint), .turn.done .say:empty { display: none; }
   .house.on-air :is(.acts, #lightsRow) { display: none; }   /* while the student is talking: only the stage, the cards and the Finish button */
   .turn.live .cue input { border-color: transparent; padding-left: 0; } .turn.live .cue input:placeholder-shown { display: none; }
   .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
@@ -126,7 +126,8 @@
   .take audio { flex: 1; min-width: min(170px, 100%); height: 36px; }
   .take .btn { min-height: 38px; padding: 6px 14px; }
   .send { margin-top: 10px; padding: 12px 14px; border-radius: 14px; background: #F4FBFD; border: 2px solid var(--cove-foam); line-height: 1.5; text-align: left; }
-  .send a:not(.btn) { color: var(--deep-sea); }
+  .send a:not(.btn) { color: var(--deep-sea); } .send[hidden] { display: none; } .send .row { margin-top: 8px; } .send .btn:disabled { opacity: 1; cursor: default; }
+  #sendHint { color: var(--text); }
 
   .crowd { display: block; width: calc(100% + 56px); height: 54px; margin: 14px -28px 0; }
   .crowd g { transform-box: fill-box; }
@@ -243,7 +244,7 @@
     </div>
     <div class="lip"></div>
     <ol class="acts" id="acts" hidden>
-      <li><button type="button" data-act="talk"><small>Act 1</small>The talk</button></li>
+      <li><button type="button" data-act="talk"><small>Act 1</small>The guest star</button></li>
       <li><button type="button" data-act="quiz"><small>Act 2</small>Stage challenge</button></li>
       <li><button type="button" data-act="mine"><small>Act 3</small>Your turn!</button></li>
     </ol>
@@ -261,7 +262,7 @@
   <section class="card passes-card" id="passesCard">
     <h2>🎫 My stage passes</h2>
     <p id="passesIntro"></p>
-    <p class="worth" id="worth"><span>🎭 <b>Stage challenge:</b> up to 95 points</span><span>🎤 <b>Your own talk or poem:</b> 50 points</span><span>🎁 <b>First talk at each level:</b> a prize for your avatar</span></p>
+    <p class="worth" id="worth"><span>🎭 <b>Stage challenge:</b> up to 95 points</span><span>🎤 <b>Your turn in the spotlight:</b> 50 points</span><span>🎁 <b>Your first time at each level:</b> a prize for your avatar</span></p>
     <div class="empty-note" id="emptyNote" hidden></div>
     <div class="passes" id="passes"></div>
     <div class="toearn" id="toEarn" hidden></div>
@@ -285,14 +286,14 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225c"></script>
+<script src="shared/passport.js?v=20261226b"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261225c"></script>
+<script src="shared/cove-auth.js?v=20261226b"></script>
 <script>
-/* THE COVE STAGE (Dec 25, 2026, Dr. Sapna's idea): the same setup as Cove Cinema, for short talks that are funny or uplifting (B1 and up).
+/* THE COVE STAGE (Dec 25, 2026, Dr. Sapna's idea): the same setup as The Cove Cinema, for short talks that are funny or uplifting (B1 and up).
    Stage pass = a finished Speaking activity at that place and level (Cove.stage in shared/passport.js); the opening shows are open to everybody from their level on.
    Act 1 the talk · Act 2 a quiz (programme + stage English) · Act 3 the student's own one-minute talk on the same stage.
    YouTube's rules: nobody has to watch anything to go on, and nobody gets anything for watching. The quiz starts with the pass, and the
@@ -380,8 +381,8 @@ function renderPrizes(T) {
   $('shelf').innerHTML = Cove.STAGE_PRIZES.map((s) => { const mine = won.includes(s);
     return `<li${mine ? ' class="got"' : ''}>${Cove.AvatarMaker.souvenir(s.id)}<b>${esc(s.name)}</b><span>${T ? `First own talk at ${s.level}` : mine ? `✓ ${s.level}` : `🔒 Your first talk at ${s.level}`}</span></li>`; }).join('');
   $('prizesIntro').innerHTML = T ? 'Teacher view: students win these with their own one-minute talk (Act 3), the first one at each level. They put them on their animal in the avatar maker.'
-    : won.length ? `${won.length < Cove.STAGE_PRIZES.length ? 'Your first talk at each level (Act 3) wins you a new one.' : 'You have them all. Bravo!'} <a href="profile.html#prizes">Put them on your avatar →</a>`
-    : 'Give your own one-minute talk on this stage (Act 3). Your first talk at each level wins you a prize for your avatar!';
+    : won.length ? `${won.length < Cove.STAGE_PRIZES.length ? 'Your first time in the spotlight at each level (Act 3) wins you a new one.' : 'You have them all. Bravo!'} <a href="profile.html#prizes">Put them on your avatar →</a>`
+    : 'Step into the spotlight for one minute (Act 3). Your first time at each level wins you a prize for your avatar!';
 }
 
 /* ---------- The show ---------- */
@@ -519,6 +520,7 @@ function openMic() {
   return `<section class="turn"><h2>🎤 Open mic: ${esc(show.title)}</h2><p class="task">This is your poem, and the stage is yours. Read it slowly. Look up at the end of a line, and use your hands!</p>
     <div class="controls" id="controls"><button class="btn white big" type="button" id="prep">⏳ 1 minute to practice</button><button class="btn primary big" type="button" id="start">🎤 Start my poem</button></div>
     <p class="say" id="say" aria-live="polite">${mayRecord() ? micNote() : 'Read it out loud!'}</p>
+    <div class="send" id="sendHint" hidden></div>
     <article class="paper poem${lines > 10 ? ' long' : ''}">${verses.map((v) => `<p>${v.trim().split('\n').map(esc).join('<br>')}</p>`).join('')}</article>
     <div id="after"></div>${TIPS}</section>`;
 }
@@ -534,6 +536,7 @@ function myTurn() {
     <p class="useful"><b>Useful phrases:</b> ${t.useful.map(esc).join(' · ')}</p>
     <div class="controls" id="controls"><button class="btn white big" type="button" id="prep">⏳ 1 minute to prepare</button><button class="btn primary big" type="button" id="start">🎤 Start my talk</button></div>
     <p class="say" id="say" aria-live="polite">${canRecord ? 'Talk for about one minute. ' + micNote() : 'Talk out loud for about one minute.'}</p>
+    <div class="send" id="sendHint" hidden></div>
     <div id="after"></div>
     ${TIPS}</section>`;
 }
@@ -555,6 +558,7 @@ function moment(name) {   // '' = preparing, 'live' = talking, 'done' = after th
   toView($('house'));
 }
 function bindTurn() {
+  sendHint();
   document.querySelectorAll('.cue input').forEach((x, i) => x.addEventListener('input', () => { keyWords[wordKey(i)] = x.value; }));
   document.querySelectorAll('.topics button').forEach((b) => b.addEventListener('click', () => {
     topic = +b.dataset.topic; clearInterval(prepTick); $('under').innerHTML = myTurn(); bindTurn();
@@ -632,15 +636,29 @@ function stopTalk() {
   };
   if (rec && rec.state !== 'inactive') { rec.onstop = end; rec.stop(); } else end();
 }
-const takesHTML = (send) => (takes.length ? `<div class="takes">${takes.map((t, i) => `<div class="take">🎧 ${show.text ? 'Poem' : 'Talk'} ${takes.length - i} · ${mmss(t.seconds)} <audio controls src="${t.url}"></audio>${t.sent ? '<b>✅ Sent</b>' : send && canSend(t) ? `<button class="btn ghost" type="button" data-send="${i}">📮 Send</button>` : ''}</div>`).join('')}</div>` : '');
+const SEND = '📮 Send to Dr. Sapna for feedback';
+const takesHTML = (send) => (takes.length ? `<div class="takes">${takes.map((t, i) => `<div class="take">🎧 ${show.text ? 'Poem' : 'Talk'} ${takes.length - i} · ${mmss(t.seconds)} <audio controls src="${t.url}"></audio>${t.sent ? '<b>✅ Sent</b>' : send && canSend(t) ? `<button class="btn ghost" type="button" data-send="${i}">${SEND}</button>` : ''}</div>`).join('')}</div>` : '');
 /* "Can't we give them the option to practice and record for feedback?" (Dr. Sapna, Dec 25): the student listens back, chooses the best talk and sends it.
    One talk per topic and visit, so that she can really listen to all of them. */
+const backTo = () => 'stage.html?' + (show.text ? 'poem=' + show.level : `place=${show.place}&level=${show.level}`);
+const teacherSend = () => `🧑‍🏫 <b>Teacher view:</b> after a talk, students with an approved permission form see this button next to every recording. What they send arrives on your Teacher page, under 🎤 Talks.<div class="row"><button class="btn ghost" type="button" disabled>${SEND}</button></div>`;
+async function sendHint() {
+  const box = $('sendHint'); if (!box) return;
+  if (teacher()) { box.innerHTML = teacherSend(); box.hidden = false; return; }
+  const may = await Cove.Auth.sendStatus({ counts: '', back: backTo() }), alone = Cove.Auth.canSignAlone();
+  if ($('sendHint') !== box) return;
+  const text = may.ok ? `📮 <b>Would you like feedback?</b> Speak for at least ${min(show)} seconds, and you'll see the button “Send to Dr. Sapna for feedback” next to your recording. Try it as often as you like, and send her your best one.`
+    : may.why === 'form' ? `📮 <b>Would you like feedback from Dr. Sapna?</b> Then you need a permission form first: <a href="${may.form}">${alone ? 'open the form' : 'get a parent or guardian and open the form'}</a>. You can give your talk without it, too.`
+    : may.why === 'waiting' || may.why === 'no' ? may.html : '';   // "off" = a member without feedback: no promise
+  box.innerHTML = text; box.hidden = !text;
+}
 const sent = {}, sentKey = (t) => [show.id, t.topic].join('/');
 const canSend = (t) => t.blob && t.seconds >= min(show) && !sent[sentKey(t)];
 async function offerSend() {
-  const box = $('sendBox'); if (!box || teacher()) return;
+  const box = $('sendBox'); if (!box) return;
+  if (teacher()) { box.innerHTML = teacherSend(); box.hidden = false; return; }
   const what = show.text ? 'poem' : 'talk', here = show;
-  const may = await Cove.Auth.sendStatus({ counts: 'Your points are yours in any case!', back: 'stage.html?' + (show.text ? 'poem=' + show.level : `place=${show.place}&level=${show.level}`) });
+  const may = await Cove.Auth.sendStatus({ counts: 'Your points are yours in any case!', back: backTo() });
   if ($('sendBox') !== box || show !== here) return;   // the student has already gone on
   box.hidden = false;
   if (!may.ok) { box.innerHTML = may.html; return; }

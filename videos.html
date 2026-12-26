@@ -75,7 +75,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove · <a href="privacy.html">Privacy</a></footer>
 
 <script src="shared/cove-kit.js?v=20261224c"></script>
-<script src="shared/passport.js?v=20261225c"></script>
+<script src="shared/passport.js?v=20261226b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -86,7 +86,7 @@ const PRIVATE = 'They play in YouTube\'s privacy mode, and YouTube\'s own rules 
 const SHELVES = {
   trailers: {
     title: 'Film and TV trailers', small: 'trailers',
-    lead: (n) => `All ${n} trailers from the Cove Cinema. Free to watch: no login, no ticket.`,
+    lead: (n) => `All ${n} trailers from The Cove Cinema. Free to watch: no login, no ticket.`,
     note: `The trailers and clips come from the film and TV companies' own YouTube channels or licensed trailer channels (any exception is named under the video). ${PRIVATE} The age ratings are the films' UK ratings (BBFC), if there is one.`,
     groups: {
       all: { title: 'For everybody', small: 'rated U or PG, and two documentaries without a rating', has: (f) => !/12|15|18|14/.test(rating(f)) },
