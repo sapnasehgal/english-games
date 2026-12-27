@@ -674,6 +674,86 @@
    "write": "london"
   },
   {
+   "id": "monkeys",
+   "place": "gibraltar",
+   "level": "B1",
+   "title": "The Professional Pickpockets",
+   "speaker": "the monkeys of Gibraltar",
+   "kind": "TV report",
+   "year": "2017",
+   "youtube": "MLjvYRNbz3U",
+   "seconds": 169,
+   "channel": "CBS Evening News",
+   "about": "Europe's only wild monkeys live on the Rock of Gibraltar, and they know exactly what's in your backpack. Every morning, Dr Eric Shaw and his team bring them fruit and vegetables, so that they don't go into town and help themselves from people's fridges. But monkeys prefer sweets, just like children! Watch what one of them does with the zip of a backpack. (Please never feed them. It's bad for them, and it's against the law.)",
+   "quiz": {
+    "q": "Why does Dr Shaw's team bring food to the monkeys?",
+    "options": [
+     "so that they stay out of people's kitchens",
+     "so that they can work in a circus",
+     "so that they sleep all day"
+    ]
+   },
+   "words": [
+    {
+     "word": "pickpocket",
+     "meaning": "a thief who takes things out of people's pockets or bags",
+     "es": "carterista",
+     "ca": "carterista"
+    },
+    {
+     "word": "cheeky",
+     "meaning": "a little rude, but in a funny way",
+     "es": "descarado, pícaro",
+     "ca": "descarat, murri"
+    },
+    {
+     "word": "turn a blind eye",
+     "meaning": "see something wrong, but do nothing about it",
+     "es": "hacer la vista gorda",
+     "ca": "fer els ulls grossos"
+    }
+   ],
+   "turn": {
+    "title": "Caught in the Act!",
+    "task": "Tell us about an animal (or a little brother, or a friend) that did something very cheeky. Where were you? What did the little thief take, eat or break? And who saw it?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who was it, and where did it happen?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What did he, she or it do? Tell it step by step."
+     },
+     {
+      "label": "End",
+      "hint": "How did it end? Were you angry, or did you laugh?"
+     }
+    ],
+    "useful": [
+     "You won't believe this, but…",
+     "When I turned around, …",
+     "He looked at me as if nothing had happened."
+    ]
+   },
+   "sources": [
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Recent developments in macaque research and management",
+     "url": "https://www.gibraltar.gov.gi/press-releases/recent-developments-in-macaque-research-and-management-3262026-11958",
+     "accessed": "26 December 2026",
+     "year": "2026"
+    },
+    {
+     "who": "HM Government of Gibraltar",
+     "title": "Environment steps up enforcement in the reserve to protect Barbary macaques",
+     "url": "https://www.gibraltar.gov.gi/press-releases/environment-steps-up-enforcement-in-the-reserve-to-protect-barbary-macaques-7822020-6366",
+     "accessed": "26 December 2026",
+     "year": "2020"
+    }
+   ]
+  },
+  {
    "id": "gu",
    "place": "cove",
    "level": "B2",
@@ -1213,6 +1293,266 @@
    ]
   },
   {
+   "id": "stella",
+   "place": "novascotia",
+   "level": "B2",
+   "title": "The Girl Who Tested the River",
+   "speaker": "Stella Bowles",
+   "kind": "short film",
+   "year": "2020",
+   "youtube": "r34N1YSLTaY",
+   "seconds": 92,
+   "channel": "Ontario Science Centre",
+   "about": "When Stella Bowles was 11, her mother told her that she couldn't swim in the river next to their house in Nova Scotia. Stella wanted to know why, so she tested the water for a school science project. It was full of germs from people's toilets! She put up a big sign for everybody to see. In the end, three governments promised 15.7 million dollars to clean up the LaHave River. Here she is at 16, with her message for Earth Day, and with her dog.",
+   "quiz": {
+    "q": "What did Stella do when she wasn't allowed to swim in the river?",
+    "options": [
+     "She tested the water.",
+     "She asked for a swimming pool.",
+     "She moved to another town."
+    ]
+   },
+   "words": [
+    {
+     "word": "prompt somebody to do something",
+     "meaning": "make somebody decide to do something",
+     "es": "impulsar a alguien a hacer algo",
+     "ca": "impulsar algú a fer una cosa"
+    },
+    {
+     "word": "mindful of",
+     "meaning": "careful, and thinking about something",
+     "es": "consciente de",
+     "ca": "conscient de"
+    },
+    {
+     "word": "passionate about",
+     "meaning": "very interested in something that you care about",
+     "es": "apasionado/a por",
+     "ca": "apassionat/ada per"
+    }
+   ],
+   "turn": {
+    "title": "Five Minutes from My Front Door",
+    "task": "Stella started with the river next to her house. Go for a walk in your head: five minutes from your front door, what isn't right? A dirty bench, a dangerous corner, a park without a tree? Choose ONE thing and tell us how you'd fix it.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Take us there. What do we see?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Why does it matter, and what's the first small step?"
+     },
+     {
+      "label": "End",
+      "hint": "Who could help you, and what will it look like in a year?"
+     }
+    ],
+    "useful": [
+     "You've probably walked past it a hundred times.",
+     "The first thing I'd do is…",
+     "One person can't do everything, but…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "CBC News",
+     "title": "Girl's quest to clean up LaHave River nets $15.7M in funding",
+     "url": "https://www.cbc.ca/news/canada/nova-scotia/stella-bowles-lahave-river-clean-up-funding-1.4184663",
+     "accessed": "26 December 2026",
+     "year": "2017"
+    },
+    {
+     "who": "CBC Kids News",
+     "title": "Profile: Stella Bowles, eco-kid",
+     "url": "https://www.cbc.ca/kidsnews/post/profile-stella-bowles-eco-kid",
+     "accessed": "26 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "fisherman",
+   "place": "malta",
+   "level": "B2",
+   "title": "The Fisherman Who Won a Film Award",
+   "speaker": "Jesmark Scicluna",
+   "kind": "interview",
+   "year": "2021",
+   "youtube": "Q-UYD6j4RGQ",
+   "seconds": 149,
+   "channel": "Eden Cinemas",
+   "about": "Jesmark Scicluna is a fisherman from Malta. He had never acted in his life when the director Alex Camilleri chose him for his first big film, Luzzu. The part? A fisherman called Jesmark! They worked through rain, wind and cold, and then the film was invited to Sundance, the famous festival in the USA. One night, the phone rang: Jesmark had won an acting award. He was so sleepy that he didn't understand what the director was telling him.",
+   "quiz": {
+    "q": "What was Jesmark doing when he won the award?",
+    "options": [
+     "He was sleeping.",
+     "He was fishing.",
+     "He was giving a speech."
+    ]
+   },
+   "words": [
+    {
+     "word": "resemble",
+     "meaning": "look like, or be similar to",
+     "es": "parecerse a",
+     "ca": "assemblar-se a"
+    },
+    {
+     "word": "struggle",
+     "meaning": "a long, hard fight with problems",
+     "es": "lucha, dificultad",
+     "ca": "lluita, dificultat"
+    },
+    {
+     "word": "approach somebody",
+     "meaning": "go and talk to somebody because you want to offer or ask something",
+     "es": "dirigirse a alguien",
+     "ca": "adreçar-se a algú"
+    }
+   ],
+   "turn": {
+    "title": "The Film about Me",
+    "task": "The phone rings. A director wants to make a film about an ordinary person: you! And you're going to play yourself. What's it called? What happens in the first scene? And who plays the other people in your life?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "The title, and the first thing that the audience sees."
+     },
+     {
+      "label": "Middle",
+      "hint": "What's the problem in the story? Which real moment has to be in it?"
+     },
+     {
+      "label": "End",
+      "hint": "The last scene… and what do you say when you win the award?"
+     }
+    ],
+    "useful": [
+     "The film opens with…",
+     "The part of my mother is played by…",
+     "I never expected to win, but…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "MaltaToday",
+     "title": "Malta film Luzzu shines at Sundance, as lead actor clinches Dramatic Special Award",
+     "url": "https://www.maltatoday.com.mt/arts/film/107471/malta_film_luzzu_shines_at_sundance_as_lead_actor_clinches_dramatic_special_award",
+     "accessed": "26 December 2026",
+     "year": "2021"
+    },
+    {
+     "who": "Vassar College",
+     "title": "Luzzu, a film by Alex Camilleri '10, Explores Contemporary Dilemmas in Malta",
+     "url": "https://www.vassar.edu/news/luzzu-film-alex-camilleri-10-explores-contemporary-dilemmas-malta",
+     "accessed": "26 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "kisko",
+   "place": "jamaica",
+   "level": "B2",
+   "title": "Kisko Pop! Kisko Pop!",
+   "speaker": "Valerie Bloom",
+   "kind": "poem",
+   "year": "2017",
+   "youtube": "hRiOrRkmZvU",
+   "seconds": 99,
+   "channel": "CLPE",
+   "about": "It's a very hot day in Jamaica, and you're stuck in traffic. Suddenly somebody waves an ice pop right under your nose and calls: “Kisko pop! Kisko pop!” How can you say no? The poet Valerie Bloom grew up in Jamaica, and she has turned that voice into a poem. First she tells you about the ice pops, then she performs the poem in patois, the everyday language of Jamaica. Don't worry if you can't catch every word. Enjoy the rhythm!",
+   "quiz": {
+    "q": "Who buys the ice pops in this story?",
+    "options": [
+     "people who are stuck in traffic",
+     "people who are waiting for a plane",
+     "children in a school kitchen"
+    ]
+   },
+   "words": [
+    {
+     "word": "flavour",
+     "meaning": "the taste of food or drink",
+     "es": "sabor",
+     "ca": "gust, sabor"
+    },
+    {
+     "word": "drool",
+     "meaning": "have water in your mouth because something looks delicious",
+     "es": "babear, hacerse la boca agua",
+     "ca": "bavejar, fer-se la boca aigua"
+    },
+    {
+     "word": "churn",
+     "meaning": "move around in an unpleasant way (your stomach can do that)",
+     "es": "revolverse",
+     "ca": "regirar-se"
+    }
+   ],
+   "turn": {
+    "title": "Buy One, Buy Two!",
+    "task": "Sell something to your audience like the ice pop sellers: a snack, an umbrella, your old bike, your homework! Invent a call that nobody can forget, and repeat it at least three times.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Your call! Then say what you're selling."
+     },
+     {
+      "label": "Middle",
+      "hint": "What does it look, smell or taste like? Why do they need it right now?"
+     },
+     {
+      "label": "End",
+      "hint": "The price, a special offer, and your call again."
+     }
+    ],
+    "useful": [
+     "Come closer, come closer!",
+     "You won't find a better one anywhere!",
+     "Only today: …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "The Children's Poetry Archive",
+     "title": "Valerie Bloom",
+     "url": "https://childrens.poetryarchive.org/poet/valerie-bloom/",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "Kisko Products",
+     "title": "About Kisko Products & Company History",
+     "url": "https://www.kiskofreezies.com/pages/about-us",
+     "accessed": "26 December 2026"
+    }
+   ],
+   "write": "london",
+   "pics": [
+    {
+     "src": "shared/stage/ice-pops.webp",
+     "alt": "Six long, thin ice pops in different colours on a wooden table",
+     "text": "Ice pops like these: frozen juice in a plastic tube. You cut off the end and push the ice up.",
+     "by": "Harrington kyle",
+     "url": "https://commons.wikimedia.org/wiki/File:Fla_Vor_Ice.jpg"
+    },
+    {
+     "src": "shared/stage/sky-juice-seller.webp",
+     "alt": "A street seller with a blue cart and an orange sunshade, and customers around him, in front of a market",
+     "text": "A street seller in Savanna-la-Mar, Jamaica, in 1989. On this cart, it's “sky juice”: crushed ice with sweet syrup.",
+     "by": "De Geo",
+     "url": "https://commons.wikimedia.org/wiki/File:Vendor_of_%22sky_juice%22_at_Savanna-la-Mar,_Jamaica_1989.jpg"
+    }
+   ],
+   "more": {
+    "title": "Why “kisko”?",
+    "facts": [
+     "Kisko is the name of a family company that began in Kingston, Jamaica.",
+     "In 1977, the family started again in Canada, and it still makes ice pops there today."
+    ]
+   }
+  },
+  {
    "id": "wonderful",
    "place": "cove",
    "level": "C1",
@@ -1289,115 +1629,6 @@
      "accessed": "25 December 2026"
     }
    ],
-   "write": "london"
-  },
-  {
-   "id": "mirror",
-   "place": "cove",
-   "level": "C2",
-   "title": "The Child in the Mirror",
-   "speaker": "Lucas Jones",
-   "kind": "poem",
-   "year": "2026",
-   "youtube": "1MMPMUSA7FA",
-   "seconds": 107,
-   "channel": "Lucas Jones",
-   "about": "You look in the mirror, and the six-year-old you looks back and asks: “Did the dream come true?” In this poem by Lucas Jones, an actor and poet who lives in London, the first answer is “Yeah, we made it”. But the child sees more than you'd like. Listen right to the end: the next face in that mirror is an old one, and it has a surprising answer.",
-   "quiz": {
-    "q": "Who asks, “Did the dream come true?”",
-    "options": [
-     "the child that you used to be",
-     "a reporter after a big film premiere",
-     "an old friend from school"
-    ]
-   },
-   "words": [
-    {
-     "word": "burnt-out",
-     "meaning": "exhausted, because of too much work or stress (US: burned-out)",
-     "es": "quemado/a, agotado/a",
-     "ca": "cremat/ada, esgotat/ada"
-    },
-    {
-     "word": "a hue",
-     "meaning": "a colour, or a shade of a colour",
-     "es": "un tono, un matiz",
-     "ca": "un to, un matís"
-    },
-    {
-     "word": "weather",
-     "meaning": "get through something difficult, like a ship in a storm",
-     "es": "capear, superar",
-     "ca": "capejar, superar"
-    }
-   ],
-   "turn": {
-    "title": "A Word with the Six-Year-Old Me",
-    "task": "The six-year-old you is standing in the mirror and wants to know everything. You have one minute. Answer honestly, and so that a child can understand it: What did you dream of? What has become of it? What would surprise that child most?",
-    "cards": [
-     {
-      "label": "Start",
-      "hint": "Say hello. What are you wearing at six, and what's your big plan?"
-     },
-     {
-      "label": "Middle",
-      "hint": "The truth: what came true, what didn't, and what turned out better than the plan."
-     },
-     {
-      "label": "End",
-      "hint": "The last word: a promise, a piece of advice, or a question for the child."
-     }
-    ],
-    "useful": [
-     "You're not going to like this, but…",
-     "Nobody could have told us that…",
-     "If there's one thing I'd like you to hold on to, it's…"
-    ]
-   },
-   "sources": [
-    {
-     "who": "Penguin",
-     "title": "Lucas Jones",
-     "url": "https://www.penguin.co.uk/authors/318941/lucas-jones",
-     "accessed": "25 December 2026"
-    },
-    {
-     "who": "Cambridge Dictionary",
-     "title": "hue",
-     "url": "https://dictionary.cambridge.org/dictionary/english/hue",
-     "accessed": "25 December 2026"
-    },
-    {
-     "who": "OECD",
-     "title": "The State of Global Teenage Career Preparation",
-     "url": "https://www.oecd.org/en/about/news/press-releases/2025/05/the-state-of-global-teenage-career-preparation.html",
-     "accessed": "25 December 2026",
-     "year": "2025",
-     "debate": true
-    }
-   ],
-   "debate": {
-    "title": "Should you hold on to your childhood dream?",
-    "facts": "The OECD asked teenagers of 15 and 16 in more than 80 countries what job they expect to have at about 30. In its member countries, half of the girls and 44% of the boys named one of just ten jobs, and the favourites have hardly changed since the year 2000. So thousands of dreams look alike, and the report says that they have little to do with the jobs that are really needed.",
-    "yes": [
-     "A six-year-old doesn't care about money or about looking silly. Maybe that's the most honest dream you'll ever have.",
-     "Years later, people often regret the things that they never tried.",
-     "A dream can survive in a small form: you can sing without being famous."
-    ],
-    "no": [
-     "Why should a six-year-old decide what an adult does all day?",
-     "New dreams need room, and time.",
-     "Holding on can cost you years, friends and money."
-    ],
-    "ask": [
-     "What did you want to be when you were six? Would that child be proud of you, disappointed or just confused?",
-     "When is it brave to give up, and when is it only easier?",
-     "Can a dream come true and still be a disappointment? Can it fail and still be worth it?",
-     "“What do you want to be when you grow up?” Is that a good question to ask a child? What would be a better one?"
-    ]
-   },
-   "tall": true,
-   "note": "Some other poems on this channel have strong language.",
    "write": "london"
   },
   {
@@ -1718,6 +1949,365 @@
    ]
   },
   {
+   "id": "snobbish",
+   "place": "seoul",
+   "level": "C1",
+   "title": "Thank You, You Snobbish People",
+   "speaker": "Youn Yuh-jung",
+   "kind": "acceptance speech",
+   "year": "2021",
+   "youtube": "waKbUhBuNDM",
+   "seconds": 118,
+   "channel": "BAFTA",
+   "about": "Youn Yuh-jung had been acting in Korea for more than fifty years when she won a British film award for Minari. It's a sad week in Britain, so she begins very politely. Then, with a perfectly straight face, she explains why this prize means so much to her: it comes from the British, “known as very snobbish people”, and even they think that she's a good actor! The presenter burst out laughing. She said later that she'd once spent some time at a college in Cambridge.",
+   "quiz": {
+    "q": "Why does this prize mean so much to her?",
+    "options": [
+     "because even the “snobbish” British like her work",
+     "because it's her very first film",
+     "because it's made of silver"
+    ]
+   },
+   "words": [
+    {
+     "word": "condolences",
+     "meaning": "kind words for somebody when a person has died",
+     "es": "condolencias, pésame",
+     "ca": "condol"
+    },
+    {
+     "word": "snobbish",
+     "meaning": "behaving as if you were better than other people",
+     "es": "esnob",
+     "ca": "esnob"
+    },
+    {
+     "word": "approve of somebody",
+     "meaning": "think that somebody is good or right",
+     "es": "dar el visto bueno a alguien",
+     "ca": "donar el vistiplau a algú"
+    }
+   ],
+   "turn": {
+    "title": "Thank You, You Terrible People!",
+    "task": "You've won a prize from people that you love to tease: your class, your brothers, your football team, everybody in your town. Thank them, and pull their leg a little. The rule: they have to laugh, too!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Which prize is it, and who gave it to you? Begin very politely."
+     },
+     {
+      "label": "Middle",
+      "hint": "What are these people “known” for? Tease them, but only about something harmless."
+     },
+     {
+      "label": "End",
+      "hint": "Turn around and mean it: why does it matter that it comes from them?"
+     }
+    ],
+    "useful": [
+     "Coming from you, that's quite something.",
+     "I say this with love, but…",
+     "Joking aside, …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "The Korea Times",
+     "title": "Youn Yuh-jung draws laughter for playful BAFTA acceptance speech",
+     "url": "https://www.koreatimes.co.kr/entertainment/films/20210412/youn-yuh-jung-draws-laughter-for-playful-bafta-acceptance-speech",
+     "accessed": "26 December 2026",
+     "year": "2021"
+    },
+    {
+     "who": "Variety",
+     "title": "“Minari” Star Yuh-Jung Youn Calls Brits “Snobbish” in Tongue-in-Cheek BAFTA Speech",
+     "url": "https://www.yahoo.com/entertainment/minari-star-yuh-jung-youn-184247818.html",
+     "accessed": "26 December 2026",
+     "year": "2021"
+    }
+   ]
+  },
+  {
+   "id": "schooling",
+   "place": "singapore",
+   "level": "C1",
+   "title": "The Fan Who Beat His Hero",
+   "speaker": "Joseph Schooling",
+   "kind": "sports film",
+   "year": "2018",
+   "youtube": "7UETZx6Lav8",
+   "start": 409,
+   "end": 617,
+   "seconds": 208,
+   "part": "from 6:49 to 10:17",
+   "channel": "Olympic Games",
+   "about": "When Joseph Schooling was 13, he met his hero, the American swimmer Michael Phelps. Eight years later, at the 2016 Olympics in Rio, he was in the pool with him. Schooling won in 50.39 seconds. Phelps shared second place with two other swimmers, all three in exactly the same time. It was the first Olympic gold medal ever for Singapore, and at home, the whole country had stopped to watch: golfers, schools, factories. This part of the film shows the race and the days after it.",
+   "quiz": {
+    "q": "What was so unusual about second place?",
+    "options": [
+     "Three swimmers shared it.",
+     "Nobody got it.",
+     "It went to a fan from the audience."
+    ]
+   },
+   "words": [
+    {
+     "word": "stun",
+     "meaning": "surprise people so much that they can't speak",
+     "es": "dejar atónito",
+     "ca": "deixar atònit"
+    },
+    {
+     "word": "surreal",
+     "meaning": "so strange that it feels like a dream",
+     "es": "surrealista, irreal",
+     "ca": "surrealista, irreal"
+    },
+    {
+     "word": "an emotional roller coaster",
+     "meaning": "a time when your feelings go up and down very fast",
+     "es": "una montaña rusa de emociones",
+     "ca": "una muntanya russa d'emocions"
+    }
+   ],
+   "turn": {
+    "title": "And They're Off!",
+    "task": "Be the sports commentator for something completely ordinary: your dad is parking the car, your sister is getting up for school, two snails are crossing the road. Make it sound like an Olympic final!",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Introduce the athletes and the scene. What's at stake?"
+     },
+     {
+      "label": "Middle",
+      "hint": "The race! Short sentences, higher and higher. What goes wrong?"
+     },
+     {
+      "label": "End",
+      "hint": "The finish: who wins, by how much, and what does it mean for the nation?"
+     }
+    ],
+    "useful": [
+     "And they're off!",
+     "Can she hold on?",
+     "You couldn't have written a better story!"
+    ]
+   },
+   "sources": [
+    {
+     "who": "World Aquatics",
+     "title": "Rio 2016 - Schooling puts Singapore on the Olympic swimming map",
+     "url": "https://www.worldaquatics.com/news/1911031/rio-2016-schooling-puts-singapore-on-the-olympic-swimming-map",
+     "accessed": "26 December 2026",
+     "year": "2016"
+    },
+    {
+     "who": "NBC Sports",
+     "title": "Schooling wins Singapore's 1st swimming gold in 100 butterfly, Phelps 2nd",
+     "url": "https://www.nbcsports.com/olympics/news/joseph-schooling-wins-singapores-1st-swimming-gold-in-100-butterfly-michael-phelps-2nd",
+     "accessed": "26 December 2026",
+     "year": "2016"
+    }
+   ]
+  },
+  {
+   "id": "blueberries",
+   "place": "novascotia",
+   "level": "C1",
+   "title": "A Day in Blueberry Country",
+   "speaker": "Rick Mercer",
+   "kind": "comedy report",
+   "year": "2014",
+   "youtube": "w__blvf6-p4",
+   "seconds": 385,
+   "channel": "MercerReport",
+   "about": "In Nova Scotia, nobody plants the wild blueberries. They grow by themselves, almost on bare rock, and the farmers only encourage them. The Canadian comedian Rick Mercer spends a day with them, from the field to the table: he rakes by hand (and worries about snakes), drives a tractor, freezes in an ice-cold factory and ends up in a kitchen full of pies. Everybody he meets stays perfectly calm. That's half the fun.",
+   "quiz": {
+    "q": "Who plants the wild blueberries?",
+    "options": [
+     "nobody",
+     "Rick Mercer",
+     "the factory"
+    ]
+   },
+   "words": [
+    {
+     "word": "the jury is still out",
+     "meaning": "nobody has decided yet",
+     "es": "aún no está claro",
+     "ca": "encara no està clar"
+    },
+    {
+     "word": "rake",
+     "meaning": "collect leaves or berries with a tool that looks like a big comb",
+     "es": "rastrillar",
+     "ca": "rasclar, rampillar"
+    },
+    {
+     "word": "hands-on",
+     "meaning": "doing things yourself instead of only watching",
+     "es": "práctico, que participa",
+     "ca": "pràctic, que hi participa"
+    }
+   ],
+   "turn": {
+    "title": "One Day in Somebody Else's Job",
+    "task": "Be the reporter! Spend an imaginary day in somebody else's job: baker, zookeeper, your own teacher, the person who tests roller coasters. Report live, and don't be too good at it.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Where are you, and who are you working with today?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What do they ask you to do, and what goes wrong? Give us a bit of the dialogue."
+     },
+     {
+      "label": "End",
+      "hint": "What did you learn, and would they hire you?"
+     }
+    ],
+    "useful": [
+     "I'm told that this is perfectly safe.",
+     "How hard can it be?",
+     "I have a new respect for…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Government of Nova Scotia",
+     "title": "Wild Blueberry Celebrates 15 Years As Province's Choice",
+     "url": "https://news.novascotia.ca/en/2011/02/01/wild-blueberry-celebrates-15-years-provinces-choice",
+     "accessed": "26 December 2026",
+     "year": "2011"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Rick Mercer",
+     "url": "https://thecanadianencyclopedia.ca/en/article/rick-mercer",
+     "accessed": "26 December 2026",
+     "year": "2026"
+    }
+   ],
+   "more": {
+    "title": "Blueberry facts",
+    "facts": [
+     "The wild blueberry has been Nova Scotia's official berry since 1996.",
+     "Rick Mercer comes from the island of Newfoundland, and he has won 18 Gemini Awards, Canada's old TV prizes."
+    ]
+   }
+  },
+  {
+   "id": "mirror",
+   "place": "cove",
+   "level": "C2",
+   "title": "The Child in the Mirror",
+   "speaker": "Lucas Jones",
+   "kind": "poem",
+   "year": "2026",
+   "youtube": "1MMPMUSA7FA",
+   "seconds": 107,
+   "channel": "Lucas Jones",
+   "about": "You look in the mirror, and the six-year-old you looks back and asks: “Did the dream come true?” In this poem by Lucas Jones, an actor and poet who lives in London, the first answer is “Yeah, we made it”. But the child sees more than you'd like. Listen right to the end: the next face in that mirror is an old one, and it has a surprising answer.",
+   "quiz": {
+    "q": "Who asks, “Did the dream come true?”",
+    "options": [
+     "the child that you used to be",
+     "a reporter after a big film premiere",
+     "an old friend from school"
+    ]
+   },
+   "words": [
+    {
+     "word": "burnt-out",
+     "meaning": "exhausted, because of too much work or stress (US: burned-out)",
+     "es": "quemado/a, agotado/a",
+     "ca": "cremat/ada, esgotat/ada"
+    },
+    {
+     "word": "a hue",
+     "meaning": "a colour, or a shade of a colour",
+     "es": "un tono, un matiz",
+     "ca": "un to, un matís"
+    },
+    {
+     "word": "weather",
+     "meaning": "get through something difficult, like a ship in a storm",
+     "es": "capear, superar",
+     "ca": "capejar, superar"
+    }
+   ],
+   "turn": {
+    "title": "A Word with the Six-Year-Old Me",
+    "task": "The six-year-old you is standing in the mirror and wants to know everything. You have one minute. Answer honestly, and so that a child can understand it: What did you dream of? What has become of it? What would surprise that child most?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Say hello. What are you wearing at six, and what's your big plan?"
+     },
+     {
+      "label": "Middle",
+      "hint": "The truth: what came true, what didn't, and what turned out better than the plan."
+     },
+     {
+      "label": "End",
+      "hint": "The last word: a promise, a piece of advice, or a question for the child."
+     }
+    ],
+    "useful": [
+     "You're not going to like this, but…",
+     "Nobody could have told us that…",
+     "If there's one thing I'd like you to hold on to, it's…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Penguin",
+     "title": "Lucas Jones",
+     "url": "https://www.penguin.co.uk/authors/318941/lucas-jones",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "hue",
+     "url": "https://dictionary.cambridge.org/dictionary/english/hue",
+     "accessed": "25 December 2026"
+    },
+    {
+     "who": "OECD",
+     "title": "The State of Global Teenage Career Preparation",
+     "url": "https://www.oecd.org/en/about/news/press-releases/2025/05/the-state-of-global-teenage-career-preparation.html",
+     "accessed": "25 December 2026",
+     "year": "2025",
+     "debate": true
+    }
+   ],
+   "debate": {
+    "title": "Should you hold on to your childhood dream?",
+    "facts": "The OECD asked teenagers of 15 and 16 in more than 80 countries what job they expect to have at about 30. In its member countries, half of the girls and 44% of the boys named one of just ten jobs, and the favourites have hardly changed since the year 2000. So thousands of dreams look alike, and the report says that they have little to do with the jobs that are really needed.",
+    "yes": [
+     "A six-year-old doesn't care about money or about looking silly. Maybe that's the most honest dream you'll ever have.",
+     "Years later, people often regret the things that they never tried.",
+     "A dream can survive in a small form: you can sing without being famous."
+    ],
+    "no": [
+     "Why should a six-year-old decide what an adult does all day?",
+     "New dreams need room, and time.",
+     "Holding on can cost you years, friends and money."
+    ],
+    "ask": [
+     "What did you want to be when you were six? Would that child be proud of you, disappointed or just confused?",
+     "When is it brave to give up, and when is it only easier?",
+     "Can a dream come true and still be a disappointment? Can it fail and still be worth it?",
+     "“What do you want to be when you grow up?” Is that a good question to ask a child? What would be a better one?"
+    ]
+   },
+   "tall": true,
+   "note": "Some other poems on this channel have strong language.",
+   "write": "london"
+  },
+  {
    "id": "wall",
    "place": "london",
    "level": "C2",
@@ -1965,6 +2555,260 @@
      "In January 2021, at 22, she read “The Hill We Climb” at the inauguration in Washington, D.C."
     ]
    }
+  },
+  {
+   "id": "eaves",
+   "place": "seoul",
+   "level": "C2",
+   "title": "Under the Eaves",
+   "speaker": "Han Kang",
+   "kind": "banquet speech",
+   "year": "2024",
+   "youtube": "jrXARFgjTyo",
+   "start": 43,
+   "end": 274,
+   "seconds": 231,
+   "part": "the speech without the introduction",
+   "channel": "Nobel Prize",
+   "about": "One afternoon, when Han Kang was eight, a sudden downpour caught her. Two dozen children huddled under the eaves of a building, and across the street there was another small crowd, like a reflection in a mirror. Nothing else happened. And yet, in that moment, she understood something about other people that she has been writing about ever since. In 2024, she won the Nobel Prize in Literature, and this is the memory that she took to the banquet in Stockholm.",
+   "quiz": {
+    "q": "What was happening when Han Kang had her “moment of wonder”?",
+    "options": [
+     "She was waiting for the rain to stop.",
+     "She was receiving the Nobel Prize.",
+     "She was reading her first novel."
+    ]
+   },
+   "words": [
+    {
+     "word": "eaves",
+     "meaning": "the part of a roof that comes out over the wall",
+     "es": "alero",
+     "ca": "ràfec"
+    },
+    {
+     "word": "huddle",
+     "meaning": "stand very close together because you're cold, wet or afraid",
+     "es": "apiñarse",
+     "ca": "arraulir-se, apinyar-se"
+    },
+    {
+     "word": "in their own right",
+     "meaning": "because of who they are, not because of anybody else",
+     "es": "por derecho propio",
+     "ca": "per dret propi"
+    }
+   ],
+   "turn": {
+    "title": "The Day I Suddenly Understood",
+    "task": "Han Kang only stood in the rain, and she saw the world differently afterward. Tell us about a small moment when something clicked for you: about a friend, a word, your parents, numbers, yourself. The smaller the moment, the better.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Put us there: the place, the weather, one small detail."
+     },
+     {
+      "label": "Middle",
+      "hint": "What did you see or hear, and what did you suddenly understand?"
+     },
+     {
+      "label": "End",
+      "hint": "Has it stayed with you? Leave us with one quiet sentence."
+     }
+    ],
+    "useful": [
+     "Nothing much happened. And yet…",
+     "It dawned on me that…",
+     "I've gone back to that moment again and again."
+    ]
+   },
+   "sources": [
+    {
+     "who": "The Nobel Foundation",
+     "title": "Han Kang: Banquet speech",
+     "url": "https://www.nobelprize.org/prizes/literature/2024/han/speech/",
+     "accessed": "26 December 2026",
+     "year": "2024"
+    },
+    {
+     "who": "The Nobel Foundation",
+     "title": "The Nobel Prize in Literature 2024",
+     "url": "https://www.nobelprize.org/prizes/literature/2024/summary/",
+     "accessed": "26 December 2026",
+     "year": "2024"
+    }
+   ]
+  },
+  {
+   "id": "johnandyoko",
+   "place": "gibraltar",
+   "level": "C2",
+   "title": "The Rock in the Background",
+   "speaker": "John, Yoko and a very fast photographer",
+   "kind": "news report",
+   "year": "2019",
+   "youtube": "OmVDx-3y3XQ",
+   "seconds": 179,
+   "channel": "GBC News",
+   "about": "On 20 March 1969, John Lennon and Yoko Ono landed in Gibraltar, got married in ten minutes and left again. They had already tried a ferry, cruise ships and embassies. Early that morning, a policeman at the airport had rung a friend, a local photographer: two “funny” people had just got off a private plane. He grabbed his camera and raced over. Fifty years later, this report tells the story through his eyes, right up to the one picture that everybody remembers.",
+   "quiz": {
+    "q": "How did the photographer find out that they were there?",
+    "options": [
+     "A policeman rang him.",
+     "He read it in the newspaper.",
+     "John Lennon invited him."
+    ]
+   },
+   "words": [
+    {
+     "word": "low-key",
+     "meaning": "quiet, without wanting attention",
+     "es": "discreto",
+     "ca": "discret"
+    },
+    {
+     "word": "hover around",
+     "meaning": "wait near a place because you hope that something will happen",
+     "es": "rondar",
+     "ca": "rondar"
+    },
+    {
+     "word": "sought-after",
+     "meaning": "wanted by many people, but hard to get",
+     "es": "codiciado",
+     "ca": "cobejat"
+    }
+   ],
+   "turn": {
+    "title": "One Second Before the Click",
+    "task": "Choose one photo: on your wall, on your phone, in your family's album. Don't describe it for long. Tell us what the picture doesn't show: what happened one second before it, or just after.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What does everybody see when they look at it?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What does nobody see? Go back a few seconds, or on a few minutes."
+     },
+     {
+      "label": "End",
+      "hint": "So what is this picture really about?"
+     }
+    ],
+    "useful": [
+     "What you can't see is…",
+     "A second earlier, …",
+     "You'd never guess from the picture that…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "MPR News",
+     "title": "50 years since John Lennon and Yoko Ono married in Gibraltar",
+     "url": "https://www.mprnews.org/story/2019/03/20/50-years-since-john-lennon-and-yoko-ono-got-married",
+     "accessed": "26 December 2026",
+     "year": "2019"
+    },
+    {
+     "who": "The Beatles Bible",
+     "title": "John Lennon marries Yoko Ono",
+     "url": "https://www.beatlesbible.com/1969/03/20/john-lennon-marries-yoko-ono/",
+     "accessed": "26 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "stairs",
+   "place": "novascotia",
+   "level": "C2",
+   "title": "The Man Who Wasn't There",
+   "speaker": "Michael J. Fox",
+   "kind": "acceptance speech",
+   "year": "2024",
+   "youtube": "B7dYWkwNE7g",
+   "seconds": 221,
+   "channel": "TIME",
+   "about": "The Canadian actor Michael J. Fox, the hero of Back to the Future, was only 29 when he found out that he had Parkinson's disease. In this speech, he remembers his father, who never finished high school but knew dozens of poems by heart. One of them is about a man on the stairs who wasn't there. It's called “Antigonish”, after the town in Nova Scotia where people used to tell a ghost story like that. For Fox, it's the perfect picture of an illness that nobody else could see.",
+   "quiz": {
+    "q": "What does the man on the stairs stand for in this speech?",
+    "options": [
+     "his illness",
+     "his father",
+     "a fan of his films"
+    ]
+   },
+   "words": [
+    {
+     "word": "recite",
+     "meaning": "say a poem aloud from memory",
+     "es": "recitar",
+     "ca": "recitar"
+    },
+    {
+     "word": "the School of Hard Knocks",
+     "meaning": "life itself, with all its difficult lessons",
+     "es": "la escuela de la vida",
+     "ca": "l'escola de la vida"
+    },
+    {
+     "word": "invincible",
+     "meaning": "impossible to beat",
+     "es": "invencible",
+     "ca": "invencible"
+    }
+   ],
+   "turn": {
+    "title": "My Man on the Stairs",
+    "task": "Turn something that gets in your way into a character: Monday mornings, stage fright, math, the little voice that says “five more minutes”. What does it look like? What does it say to you? And how do you get past it? (Share only what you're happy to share.)",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "You're minding your own business, and there it is. Describe it."
+     },
+     {
+      "label": "Middle",
+      "hint": "What does it want, what does it whisper, and what have you already tried?"
+     },
+     {
+      "label": "End",
+      "hint": "How do you get past it, or have you learned to live with it?"
+     }
+    ],
+    "useful": [
+     "I was minding my own business when…",
+     "Wishing it away didn't work, so…",
+     "We've come to an understanding, he and I."
+    ]
+   },
+   "sources": [
+    {
+     "who": "TIME",
+     "title": "Michael J. Fox accepts the TIME100 Impact Award",
+     "url": "https://time.com/6968852/michael-j-fox-time100-impact-award-parkinsons/",
+     "accessed": "26 December 2026",
+     "year": "2024"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Michael J. Fox",
+     "url": "https://thecanadianencyclopedia.ca/en/article/michael-j-fox",
+     "accessed": "26 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "Academy of American Poets",
+     "title": "Hughes Mearns: Antigonish [I met a man who wasn't there]",
+     "url": "https://poets.org/poem/antigonish-i-met-man-who-wasnt-there",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "The New York Sun",
+     "title": "Poem of the Day: “Antigonish”",
+     "url": "https://nysun.com/article/poem-of-the-day-antigonish",
+     "accessed": "26 December 2026"
+    }
+   ]
   }
  ],
  "challenge": [

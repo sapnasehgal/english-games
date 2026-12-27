@@ -89,6 +89,7 @@
   .paper .cite { margin: 0 0 12px; padding-left: 12px; border-left: 3px solid var(--line); } .paper .cite p { margin: 5px 0 0; }   /* the sources right under the facts of a debate */
   .paper details summary { cursor: pointer; font-weight: 900; color: var(--deep-sea); }
   .paper .extra { margin: 12px 0 0; padding: 11px 14px; border-radius: 14px; background: var(--paler); }   /* More about… · Debate */
+  .paper .pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 14px 0 0; } .paper .pics figure { margin: 0; } .paper .pics img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 14px; } .paper .pics figcaption { margin-top: 6px; font-size: 15px; line-height: 1.4; } .paper .pics small { display: block; font-size: 12.5px; color: #476471; } .paper .pics a { color: var(--deep-sea); }
   .paper .extra summary { font-size: 16.5px; line-height: 1.35; } .paper .extra[open] summary { margin-bottom: 8px; }
   .paper .extra :is(ul, ol) { margin: 6px 0 0; padding-left: 20px; } .paper .extra li { margin: 5px 0; line-height: 1.45; }
   .sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px; margin: 10px 0 12px; } .sides > div { padding: 10px 14px 12px; border-radius: 12px; background: #fff; } .sides b { color: var(--ink); }
@@ -280,7 +281,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261226e"></script>
+<script src="shared/passport.js?v=20261227a"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
@@ -438,9 +439,10 @@ function programme() {
     <div class="sides"><div><b>Yes, because…</b><ul>${li(s.debate.yes)}</ul></div><div><b>No, because…</b><ul>${li(s.debate.no)}</ul></div></div>
     <p style="margin-bottom:0"><b>Talk about it</b> with your class or your family:</p><ol>${li(s.debate.ask)}</ol>
     <p><b>In class:</b> make two teams, “Yes” and “No”. After five minutes, change sides!</p></details>` : '';
+  const pics = s.pics ? `<div class="pics">${s.pics.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.alt)}" width="960" height="640" loading="lazy"><figcaption>${esc(p.text)} <small>Photo: ${esc(p.by)}, ${link(p.url, 'Wikimedia Commons')}, ${link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')}, cropped</small></figcaption></figure>`).join('')}</div>` : '';
   const write = s.write ? `<p class="write"><a class="btn ghost" href="lessons/writing.html?place=${s.write === true ? 'newyork' : s.write}&amp;level=${s.level}&amp;lesson=${Cove.POEM}">✍️ Write your own poem</a></p>` : '';
   return `<article class="paper"><p class="eyebrow">${PROG(s)} · ${esc(place(s.place).name)} · ${s.level}</p><h2>${esc(s.title)}</h2><p class="by">${esc(s.speaker)} · ${esc(s.kind)}</p>
-    <p id="about">${esc(s.about)}</p>
+    <p id="about">${esc(s.about)}</p>${pics}
     <p style="margin-bottom:0"><b>Good words to know:</b></p><ul class="words3">${s.words.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)} <i>(${Cove.langTag('es')} ${esc(w.es)} · ${Cove.langTag('ca')} ${esc(w.ca)})</i></li>`).join('')}</ul>${more}${debate}${write}
     <p class="credit">Video: ${esc(s.channel)} (${esc(s.year)}) on YouTube${s.part ? ', ' + esc(s.part) : ''}. If it doesn't play here, <a href="https://www.youtube.com/watch?v=${s.youtube}${s.start ? '&amp;t=' + s.start + 's' : ''}" target="_blank" rel="noopener">open it on YouTube</a>. ${s.note ? esc(s.note) + ' ' : ''}We wrote this ${PROG(s)} for The Teaching Cove.</p>
     <details class="credit"><summary>📚 Sources</summary>${s.sources.map(ref).join('')}</details></article>`;
