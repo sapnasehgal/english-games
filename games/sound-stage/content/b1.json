@@ -63,7 +63,21 @@
           ],
           "why": "\"Come back to\" a place, and \"to\" rhymes with \"do\"."
         }
-      ]
+      ],
+      "audio": "audio/b1-home.mp3",
+      "music": "audio/b1-home-music.mp3",
+      "times": [
+        0.18,
+        4.42,
+        8.6,
+        12.78,
+        17.1,
+        21.22,
+        25.46,
+        29.64
+      ],
+      "voice": "ai",
+      "style": "Country folk"
     },
     {
       "title": "Some Day",
@@ -128,7 +142,21 @@
           ],
           "why": "If + present, will + verb: I will be there."
         }
-      ]
+      ],
+      "audio": "audio/b1-some-day.mp3",
+      "music": "audio/b1-some-day-music.mp3",
+      "times": [
+        0.18,
+        4.1,
+        7.96,
+        11.46,
+        16.14,
+        19.82,
+        23.76,
+        26.98
+      ],
+      "voice": "ai",
+      "style": "Piano pop"
     },
     {
       "title": "That Rainy Day",
@@ -193,7 +221,21 @@
           ],
           "why": "\"I\" + present simple: I hope."
         }
-      ]
+      ],
+      "audio": "audio/b1-that-rainy-day.mp3",
+      "music": "audio/b1-that-rainy-day-music.mp3",
+      "times": [
+        0.46,
+        4.06,
+        8.22,
+        11.46,
+        15.64,
+        19.32,
+        23.74,
+        27.26
+      ],
+      "voice": "ai",
+      "style": "Bossa nova (Brazil)"
     },
     {
       "title": "We Used To",
@@ -258,7 +300,21 @@
           ],
           "why": "\"You\" rhymes with \"true\", and the song is talking to a friend."
         }
-      ]
+      ],
+      "audio": "audio/b1-we-used-to.mp3",
+      "music": "audio/b1-we-used-to-music.mp3",
+      "times": [
+        0.16,
+        4.16,
+        8.22,
+        12.12,
+        16.16,
+        19.88,
+        24.36,
+        28.38
+      ],
+      "voice": "ai",
+      "style": "1980s synth pop"
     },
     {
       "title": "Is Anybody There?",
@@ -323,7 +379,21 @@
           ],
           "why": "In a place, but we don't know where: somewhere."
         }
-      ]
+      ],
+      "audio": "audio/b1-is-anybody-there.mp3",
+      "music": "audio/b1-is-anybody-there-music.mp3",
+      "times": [
+        0.22,
+        4.38,
+        8.64,
+        12.86,
+        17.0,
+        21.22,
+        25.46,
+        29.64
+      ],
+      "voice": "ai",
+      "style": "Electro pop"
     },
     {
       "title": "If I Were a Bird",
@@ -388,7 +458,22 @@
           ],
           "why": "If + past simple, would: if you asked me, I'd be happy."
         }
-      ]
+      ],
+      "audio": "audio/b1-if-i-were-a-bird.mp3",
+      "music": "audio/b1-if-i-were-a-bird-music.mp3",
+      "times": [
+        0.16,
+        4.02,
+        7.92,
+        11.56,
+        15.62,
+        19.52,
+        23.38,
+        27.06
+      ],
+      "voice": "ai",
+      "style": "Indie folk",
+      "singer": "sadie"
     },
     {
       "title": "Take It Slow",
@@ -453,7 +538,21 @@
           ],
           "why": "\"To go\" comes next: have to go."
         }
-      ]
+      ],
+      "audio": "audio/b1-take-it-slow.mp3",
+      "music": "audio/b1-take-it-slow-music.mp3",
+      "times": [
+        0.76,
+        4.82,
+        9.46,
+        13.82,
+        17.9,
+        22.5,
+        26.9,
+        31.24
+      ],
+      "voice": "ai",
+      "style": "Lo-fi soul"
     },
     {
       "title": "Made of Sand",
@@ -518,7 +617,22 @@
           ],
           "why": "Past simple. \"Cried\" rhymes with \"tide\"."
         }
-      ]
+      ],
+      "audio": "audio/b1-made-of-sand.mp3",
+      "music": "audio/b1-made-of-sand-music.mp3",
+      "times": [
+        0.08,
+        4.34,
+        8.56,
+        12.72,
+        16.98,
+        21.16,
+        25.36,
+        29.56
+      ],
+      "voice": "ai",
+      "style": "Acoustic folk",
+      "singer": "henry"
     },
     {
       "title": "The Song That You Sang",
@@ -583,7 +697,21 @@
           ],
           "why": "Your laugh → a person whose laugh I know."
         }
-      ]
+      ],
+      "audio": "audio/b1-the-song-that-you-sang.mp3",
+      "music": "audio/b1-the-song-that-you-sang-music.mp3",
+      "times": [
+        0,
+        3.4,
+        7.92,
+        11.48,
+        15.92,
+        19.5,
+        23.86,
+        27.68
+      ],
+      "voice": "ai",
+      "style": "French café music"
     },
     {
       "title": "Good Enough",
@@ -648,7 +776,21 @@
           ],
           "why": "Good enough = it doesn't have to be better."
         }
-      ]
+      ],
+      "audio": "audio/b1-good-enough.mp3",
+      "music": "audio/b1-good-enough-music.mp3",
+      "times": [
+        0.16,
+        3.88,
+        7.56,
+        11.2,
+        15.12,
+        18.54,
+        22.26,
+        26.42
+      ],
+      "voice": "ai",
+      "style": "Pop rock"
     }
   ]
 }

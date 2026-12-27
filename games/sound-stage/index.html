@@ -43,6 +43,8 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
   .chip { padding: 4px 10px; border-radius: 999px; background: #EFE9FA; color: #5B45A0; font-size: 12px; font-weight: 900; }
   .chip.topic { background: #DDF4FA; color: var(--deep-sea); }
+  .chip.style { background: #FBF0E4; color: #6B4A26; }
+  .chip.guest { background: var(--deep-sea); color: #fff; }
   .card h2 { margin: 0 0 10px; color: var(--deep-sea); font-size: clamp(20px, 2.6vw, 26px); font-weight: 900; }
   .lyrics { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
   .lyrics li {
@@ -190,9 +192,9 @@
     <div>
       <h1 id="welcomeTitle">Cove Sound Stage</h1>
       <ul class="how">
-        <li>Samantha is performing in Seoul tonight, but her new songs have missing words!</li>
+        <li>Samantha is performing in Seoul tonight, but the new songs have missing words!</li>
         <li>Choose the word that fits the meaning, the grammar and the rhyme.</li>
-        <li>Finish the song, then hear Samantha sing it, or sing it yourselves!</li>
+        <li>Finish the song, then hear Samantha or a guest star sing it, or sing it yourselves!</li>
       </ul>
       <div class="choose">
         <p class="label" style="margin:0">Level</p>
@@ -348,8 +350,9 @@ function lyricHTML() {
 
 function drawSong() {
   const s = song();
+  drawSinger();
   $('songCard').innerHTML = `
-    <div class="chips"><span class="chip topic">Topic: ${esc(s.topic)}</span><span class="chip">Grammar: ${esc(s.grammar)}</span></div>
+    <div class="chips">${GUESTS[s.singer] ? `<span class="chip guest">🎤 Guest star: ${singerName()}</span>` : ''}<span class="chip topic">Topic: ${esc(s.topic)}</span>${s.style ? `<span class="chip style">🎵 Style: ${esc(s.style)}</span>` : ''}<span class="chip">Grammar: ${esc(s.grammar)}</span></div>
     <h2>“${esc(s.title)}”</h2>
     <ol class="lyrics" id="lyrics">${lyricHTML()}</ol>
     <div class="pick" id="pick"></div>`;
@@ -407,7 +410,8 @@ function answer(btn) {
  * "times" = the second each line starts, and "voice": "ai" = the page says that it's an AI voice), we play that
  * (.preview-tmp/tools/song.py makes and checks them). Otherwise the browser voice sings each
  * line, moving up and down in pitch over the music, and each word lights up as she says it.
- * "Sing it yourself": music only, one line every few seconds, for the class to sing. */
+ * "Sing it yourself": music only. "music" in the song's JSON = the recording without the voice (same speed, same
+ * "times"); without it, the little band plays one line every few seconds. */
 const MELODY = [1.15, 1.35, 1.0, 1.25, 1.2, 1.45, 1.05, 1.3];   // voice pitch for each line
 // A tune that follows Samantha's words: one soft "flute" note per word, using the notes of
 // each line's chord (C – G – Am – F) so it always fits the backing music.
@@ -425,13 +429,23 @@ function tuneNote(line, n) {
 let run = 0, groove = null, recording = null, singVoice = null, utter = null;
 if (Cove.speech && Cove.speech.supported) Cove.speech.voiceFor('en-US', 'female').then((r) => (singVoice = r.voice));
 
+// Who sings? "singer" in the song's JSON = a guest from the Cove friends; without it, Samantha.
+const GUESTS = { finn: 'Finn', sadie: 'Sadie', henry: 'Henry', otto: 'Otto', cody: 'Cody', stella: 'Stella', tess: 'Tess' };
+const singerName = () => GUESTS[song().singer] || 'Samantha';
+function drawSinger() {
+  const who = songs && song() && GUESTS[song().singer] ? song().singer : 'samantha';
+  if ($('singer').dataset.who === who) return;
+  $('singer').dataset.who = who;
+  $('singer').innerHTML = Cove.chars[who === 'cody' ? 'cuthbert' : who]();
+}
+
 function offerPerform(message) {
   const canHear = !!(song().audio || (Cove.speech && Cove.speech.supported));
   const last = songIdx === SONGS_PER_SHOW - 1;
   $('turn').textContent = message ? 'Bravo!' : 'Song complete! Time to perform.';
-  $('pick').innerHTML = `<p class="why ${message ? 'good' : ''}">${message || 'The song is ready. Do you want to hear Samantha sing it, or sing it yourselves?'}</p>
+  $('pick').innerHTML = `<p class="why ${message ? 'good' : ''}">${message || 'The song is ready. Do you want to hear ' + singerName() + ' sing it, or sing it yourselves?'}</p>
     <div class="next-row">
-      ${canHear ? `<button class="btn ${message ? 'ghost' : 'primary'}" id="hear" type="button">🎤 ${message ? 'Hear Samantha again' : 'Hear Samantha sing'}</button>` : ''}
+      ${canHear ? `<button class="btn ${message ? 'ghost' : 'primary'}" id="hear" type="button">🎤 Hear ${singerName()} ${message ? 'again' : 'sing'}</button>` : ''}
       <button class="btn ghost" id="karaoke" type="button">Sing it yourself (music only)</button>
       <button class="btn ${message || mode === 'online' ? 'primary' : 'ghost'}" id="cont" type="button">${last ? 'See your score' : 'Next song'}</button>
     </div>`;   // "Next song" is always there: with the sound off nobody can perform, and the show must go on
@@ -446,7 +460,7 @@ function offerPerform(message) {
   (message || mode === 'online' ? $('cont') : $('hear') || $('karaoke')).focus();
 }
 
-function perform(withVoice) {
+function perform(withVoice, noFile) {   // noFile = the recording could not load: the little band plays
   stopPerform();
   Cove.sound.unlock();
   if (!Cove.sound.on) {
@@ -463,14 +477,15 @@ function perform(withVoice) {
     let c = 0;
     li.innerHTML = text.split(' ').map((w) => { const span = `<span class="w" data-c="${c}" data-e="${c + w.length}">${esc(w)}</span>`; c += w.length + 1; return span; }).join(' ');
   });
-  $('turn').textContent = withVoice ? 'Samantha is singing!' : 'Your turn: sing along!';
+  $('turn').textContent = withVoice ? singerName() + ' is singing!' : 'Your turn: sing along!';
   $('pick').innerHTML = `<p class="label">${withVoice ? 'Listen and follow the words…' + (song().audio && song().voice === 'ai' ? ' <small>· AI voice</small>' : '') : 'Sing each line when it lights up!'}</p>
     <div class="next-row" style="justify-content:flex-start"><button class="btn ghost" id="stopSong" type="button">Stop</button></div>`;
   $('stopSong').addEventListener('click', () => { stopPerform(); offerPerform(); });
   $('singer').classList.add('dance');
   const show = (i) => lines.forEach((li, k) => li.classList.toggle('sing', k === i));
 
-  if (withVoice && song().audio) return playRecording(lines, show, myRun);
+  const file = noFile ? '' : withVoice ? song().audio : song().music;   // the same recording without the voice, so the beat and the lines fit
+  if (file) return playRecording(file, lines, show, myRun, withVoice);
 
   // Backing band: one chord every LINE_SECONDS, softer while Samantha sings.
   mix = withVoice ? 0.55 : 1;
@@ -508,9 +523,9 @@ function perform(withVoice) {
   next();
 }
 
-function playRecording(lines, show, myRun) {
+function playRecording(file, lines, show, myRun, withVoice) {
   const s = song();
-  recording = new Audio(s.audio);
+  recording = new Audio(file);
   recording.ontimeupdate = () => {
     if (myRun !== run) return;
     const t = recording.currentTime;
@@ -518,7 +533,7 @@ function playRecording(lines, show, myRun) {
     show(Math.min(k, lines.length - 1));
   };
   recording.onended = () => { if (myRun === run) finishSong(); };
-  recording.play().catch(() => { if (myRun === run) perform(false); });   // no sound file: music only (but not after "Stop")
+  recording.play().catch(() => { if (myRun === run) perform(false, true); });   // no sound file: the little band plays (but not after "Stop")
 }
 
 function stopPerform() {
@@ -612,7 +627,7 @@ const online = Cove.OnlineRace({
 $('onlineStart').addEventListener('click', () => { Cove.sound.unlock(); Cove.sound.play('tap'); online.open(); });
 Cove.sound.bindButton($('sound'));
 if (Cove.chars) {
-  $('singer').innerHTML = Cove.chars.samantha();
+  drawSinger();
   $('samIntro').innerHTML = Cove.chars.samantha();
 }
 syncButtons();

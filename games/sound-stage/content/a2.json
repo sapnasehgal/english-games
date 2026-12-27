@@ -47,7 +47,21 @@
           ],
           "why": "\"I\" has no -s: I know. (\"No\" sounds the same but means something different!)"
         }
-      ]
+      ],
+      "audio": "audio/a2-my-best-friend.mp3",
+      "music": "audio/a2-my-best-friend-music.mp3",
+      "times": [
+        0.12,
+        4.0,
+        7.92,
+        11.52,
+        15.62,
+        19.46,
+        23.54,
+        26.78
+      ],
+      "voice": "ai",
+      "style": "Acoustic pop"
     },
     {
       "title": "Summer by the Sea",
@@ -96,7 +110,22 @@
           ],
           "why": "I'm + -ing: I'm singing (it's happening now)."
         }
-      ]
+      ],
+      "audio": "audio/a2-summer-by-the-sea.mp3",
+      "music": "audio/a2-summer-by-the-sea-music.mp3",
+      "times": [
+        0.32,
+        3.8,
+        7.3,
+        10.62,
+        14.44,
+        17.72,
+        21.28,
+        24.08
+      ],
+      "voice": "ai",
+      "style": "Surf pop",
+      "singer": "finn"
     },
     {
       "title": "Yesterday at the Market",
@@ -161,7 +190,21 @@
           ],
           "why": "\"A bunch of\" needs a plural, and \"flowers\" rhymes with \"hours\"."
         }
-      ]
+      ],
+      "audio": "audio/a2-yesterday-at-the-market.mp3",
+      "music": "audio/a2-yesterday-at-the-market-music.mp3",
+      "times": [
+        0.34,
+        3.98,
+        7.82,
+        11.4,
+        15.44,
+        18.66,
+        23.02,
+        26.58
+      ],
+      "voice": "ai",
+      "style": "Folk pop"
     },
     {
       "title": "In My Dreams",
@@ -218,7 +261,21 @@
           ],
           "why": "\"But\" shows a contrast: I can't fly in the morning, but I can dream again."
         }
-      ]
+      ],
+      "audio": "audio/a2-in-my-dreams.mp3",
+      "music": "audio/a2-in-my-dreams-music.mp3",
+      "times": [
+        0.18,
+        4.32,
+        9.24,
+        13.26,
+        17.98,
+        21.98,
+        26.34,
+        30.72
+      ],
+      "voice": "ai",
+      "style": "Dream pop"
     },
     {
       "title": "Nobody Like You",
@@ -283,7 +340,21 @@
           ],
           "why": "Nobody like you = you're the only one!"
         }
-      ]
+      ],
+      "audio": "audio/a2-nobody-like-you.mp3",
+      "music": "audio/a2-nobody-like-you-music.mp3",
+      "times": [
+        0.9,
+        4.68,
+        8.14,
+        11.88,
+        15.62,
+        19.4,
+        23.22,
+        26.4
+      ],
+      "voice": "ai",
+      "style": "Doo-wop (1950s)"
     },
     {
       "title": "My Street",
@@ -348,7 +419,21 @@
           ],
           "why": "\"Go\" rhymes with \"no\"."
         }
-      ]
+      ],
+      "audio": "audio/a2-my-street.mp3",
+      "music": "audio/a2-my-street-music.mp3",
+      "times": [
+        0,
+        3.9,
+        7.66,
+        11.66,
+        15.86,
+        19.9,
+        24.0,
+        27.9
+      ],
+      "voice": "ai",
+      "style": "Reggae pop"
     },
     {
       "title": "Better and Better",
@@ -413,7 +498,21 @@
           ],
           "why": "good → better → the best"
         }
-      ]
+      ],
+      "audio": "audio/a2-better-and-better.mp3",
+      "music": "audio/a2-better-and-better-music.mp3",
+      "times": [
+        0.2,
+        3.84,
+        7.54,
+        11.2,
+        15.4,
+        18.9,
+        22.82,
+        26.0
+      ],
+      "voice": "ai",
+      "style": "Soul (1960s)"
     },
     {
       "title": "Going to Fly",
@@ -478,7 +577,22 @@
           ],
           "why": "\"Snow\" rhymes with \"slow\"."
         }
-      ]
+      ],
+      "audio": "audio/a2-going-to-fly.mp3",
+      "music": "audio/a2-going-to-fly-music.mp3",
+      "times": [
+        0.18,
+        4.26,
+        8.42,
+        12.3,
+        16.96,
+        20.8,
+        24.98,
+        29.06
+      ],
+      "voice": "ai",
+      "style": "Folk pop with strings",
+      "singer": "sadie"
     },
     {
       "title": "How Much Is the Moon?",
@@ -543,7 +657,21 @@
           ],
           "why": "\"Name\" rhymes with \"fame\"."
         }
-      ]
+      ],
+      "audio": "audio/a2-how-much-is-the-moon.mp3",
+      "music": "audio/a2-how-much-is-the-moon-music.mp3",
+      "times": [
+        0.16,
+        3.82,
+        7.44,
+        11.28,
+        15.72,
+        19.28,
+        23.16,
+        26.76
+      ],
+      "voice": "ai",
+      "style": "Swing jazz"
     },
     {
       "title": "Kitchen Disco",
@@ -608,7 +736,21 @@
           ],
           "why": "\"Word\" rhymes with \"bird\"."
         }
-      ]
+      ],
+      "audio": "audio/a2-kitchen-disco.mp3",
+      "music": "audio/a2-kitchen-disco-music.mp3",
+      "times": [
+        0.08,
+        4.18,
+        7.64,
+        11.62,
+        16.14,
+        19.6,
+        23.62,
+        27.66
+      ],
+      "voice": "ai",
+      "style": "Disco"
     }
   ]
 }

@@ -71,7 +71,21 @@
           ],
           "why": "Uncountable \"light\" after \"so much\". It rhymes with \"night\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-never-had-i.mp3",
+      "music": "audio/c1-never-had-i-music.mp3",
+      "times": [
+        0.42,
+        4.7,
+        9.0,
+        13.24,
+        17.54,
+        21.8,
+        26.14,
+        30.42
+      ],
+      "voice": "ai",
+      "style": "Dream pop"
     },
     {
       "title": "If I Had Listened",
@@ -144,7 +158,21 @@
           ],
           "why": "Passive: were never heard. It rhymes with \"word\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-if-i-had-listened.mp3",
+      "music": "audio/c1-if-i-had-listened-music.mp3",
+      "times": [
+        1.06,
+        5.54,
+        9.94,
+        14.34,
+        18.5,
+        22.94,
+        27.38,
+        31.84
+      ],
+      "voice": "ai",
+      "style": "Late-night pop"
     },
     {
       "title": "Should Have Known",
@@ -225,7 +253,21 @@
           ],
           "why": "\"Head\" rhymes with \"said\", and echoes are in your head."
         }
-      ]
+      ],
+      "audio": "audio/c1-should-have-known.mp3",
+      "music": "audio/c1-should-have-known-music.mp3",
+      "times": [
+        0.16,
+        3.62,
+        8.02,
+        11.68,
+        15.9,
+        19.86,
+        23.76,
+        27.74
+      ],
+      "voice": "ai",
+      "style": "Dance pop"
     },
     {
       "title": "Two Languages",
@@ -306,7 +348,21 @@
           ],
           "why": "\"You\" rhymes with \"true\", and the singer is speaking to the listener."
         }
-      ]
+      ],
+      "audio": "audio/c1-two-languages.mp3",
+      "music": "audio/c1-two-languages-music.mp3",
+      "times": [
+        0.14,
+        4.04,
+        8.42,
+        12.38,
+        16.68,
+        20.56,
+        24.72,
+        28.88
+      ],
+      "voice": "ai",
+      "style": "World music"
     },
     {
       "title": "Never Have, Never Will",
@@ -371,7 +427,21 @@
           ],
           "why": "I'm not going to (tell lies): keep the \"to\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-never-have-never-will.mp3",
+      "music": "audio/c1-never-have-never-will-music.mp3",
+      "times": [
+        0.18,
+        4.46,
+        8.72,
+        13.02,
+        17.04,
+        21.6,
+        25.9,
+        30.18
+      ],
+      "voice": "ai",
+      "style": "Country pop"
     },
     {
       "title": "What I Remember",
@@ -436,7 +506,21 @@
           ],
           "why": "\"Hair\" rhymes with \"there\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-what-i-remember.mp3",
+      "music": "audio/c1-what-i-remember-music.mp3",
+      "times": [
+        0,
+        3.72,
+        8.3,
+        12.36,
+        17.18,
+        20.9,
+        25.38,
+        29.72
+      ],
+      "voice": "ai",
+      "style": "Soul with an organ"
     },
     {
       "title": "I'd Rather You Didn't",
@@ -501,7 +585,21 @@
           ],
           "why": "I'd rather + past perfect: about the past."
         }
-      ]
+      ],
+      "audio": "audio/c1-i-d-rather-you-didn-t.mp3",
+      "music": "audio/c1-i-d-rather-you-didn-t-music.mp3",
+      "times": [
+        0.04,
+        3.66,
+        7.48,
+        11.04,
+        15.14,
+        18.7,
+        22.8,
+        26.66
+      ],
+      "voice": "ai",
+      "style": "Music hall (old British comedy songs)"
     },
     {
       "title": "Nothing but Blue",
@@ -566,7 +664,21 @@
           ],
           "why": "\"On\" rhymes with \"gone\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-nothing-but-blue.mp3",
+      "music": "audio/c1-nothing-but-blue-music.mp3",
+      "times": [
+        0.12,
+        4.2,
+        8.3,
+        12.34,
+        16.54,
+        20.46,
+        24.6,
+        28.62
+      ],
+      "voice": "ai",
+      "style": "Lounge music"
     },
     {
       "title": "However Long It Takes",
@@ -631,7 +743,21 @@
           ],
           "why": "\"Way\" rhymes with \"today\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-however-long-it-takes.mp3",
+      "music": "audio/c1-however-long-it-takes-music.mp3",
+      "times": [
+        0.14,
+        3.9,
+        7.66,
+        11.42,
+        15.4,
+        18.9,
+        22.42,
+        26.38
+      ],
+      "voice": "ai",
+      "style": "Rock anthem"
     },
     {
       "title": "They Say",
@@ -696,7 +822,22 @@
           ],
           "why": "\"Dark\" rhymes with \"shark\"."
         }
-      ]
+      ],
+      "audio": "audio/c1-they-say.mp3",
+      "music": "audio/c1-they-say-music.mp3",
+      "times": [
+        0,
+        3.84,
+        7.76,
+        11.7,
+        15.62,
+        19.58,
+        23.5,
+        27.48
+      ],
+      "voice": "ai",
+      "style": "Tango (Argentina)",
+      "singer": "cody"
     }
   ]
 }

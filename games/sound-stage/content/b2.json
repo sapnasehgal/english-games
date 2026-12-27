@@ -63,7 +63,21 @@
           ],
           "why": "Third conditional: if I had known, I would have stayed."
         }
-      ]
+      ],
+      "audio": "audio/b2-the-letter.mp3",
+      "music": "audio/b2-the-letter-music.mp3",
+      "times": [
+        0,
+        4.82,
+        8.48,
+        12.56,
+        17.32,
+        21.38,
+        25.58,
+        29.22
+      ],
+      "voice": "ai",
+      "style": "Pop ballad"
     },
     {
       "title": "This Town",
@@ -136,7 +150,21 @@
           ],
           "why": "Passive: they're (are) + past participle: kept."
         }
-      ]
+      ],
+      "audio": "audio/b2-this-town.mp3",
+      "music": "audio/b2-this-town-music.mp3",
+      "times": [
+        0.06,
+        3.98,
+        7.88,
+        11.34,
+        15.68,
+        19.6,
+        23.46,
+        27.38
+      ],
+      "voice": "ai",
+      "style": "Folk rock"
     },
     {
       "title": "I Wish",
@@ -209,7 +237,21 @@
           ],
           "why": "Second conditional: you'd know, I'd (would) never let you go."
         }
-      ]
+      ],
+      "audio": "audio/b2-i-wish.mp3",
+      "music": "audio/b2-i-wish-music.mp3",
+      "times": [
+        0.8,
+        5.12,
+        9.5,
+        13.82,
+        18.26,
+        22.5,
+        26.94,
+        31.34
+      ],
+      "voice": "ai",
+      "style": "Modern soul"
     },
     {
       "title": "She Told Me",
@@ -282,7 +324,21 @@
           ],
           "why": "\"Some day\" means in the future. Here she speaks directly, so it's \"I'll\", not \"she would\"."
         }
-      ]
+      ],
+      "audio": "audio/b2-she-told-me.mp3",
+      "music": "audio/b2-she-told-me-music.mp3",
+      "times": [
+        0.64,
+        4.68,
+        8.78,
+        12.86,
+        16.9,
+        20.98,
+        25.08,
+        28.04
+      ],
+      "voice": "ai",
+      "style": "Latin pop"
     },
     {
       "title": "If Only",
@@ -347,7 +403,21 @@
           ],
           "why": "\"Days\" rhymes with \"stays\"."
         }
-      ]
+      ],
+      "audio": "audio/b2-if-only.mp3",
+      "music": "audio/b2-if-only-music.mp3",
+      "times": [
+        0.22,
+        4.52,
+        8.82,
+        13.04,
+        17.06,
+        21.34,
+        25.86,
+        29.9
+      ],
+      "voice": "ai",
+      "style": "Film-music ballad"
     },
     {
       "title": "It Must Have Been the Moon",
@@ -412,7 +482,22 @@
           ],
           "why": "Must have been + -ing."
         }
-      ]
+      ],
+      "audio": "audio/b2-it-must-have-been-the-moon.mp3",
+      "music": "audio/b2-it-must-have-been-the-moon-music.mp3",
+      "times": [
+        0.4,
+        4.1,
+        8.0,
+        11.58,
+        15.7,
+        19.16,
+        23.5,
+        27.32
+      ],
+      "voice": "ai",
+      "style": "Detective jazz",
+      "singer": "otto"
     },
     {
       "title": "Just Like Me",
@@ -477,7 +562,21 @@
           ],
           "why": "I'd rather + base verb."
         }
-      ]
+      ],
+      "audio": "audio/b2-just-like-me.mp3",
+      "music": "audio/b2-just-like-me-music.mp3",
+      "times": [
+        0.62,
+        4.24,
+        7.86,
+        11.48,
+        14.72,
+        18.3,
+        21.9,
+        25.32
+      ],
+      "voice": "ai",
+      "style": "1960s pop"
     },
     {
       "title": "The Man Who Sold the Weather",
@@ -542,7 +641,21 @@
           ],
           "why": "A person who does something."
         }
-      ]
+      ],
+      "audio": "audio/b2-the-man-who-sold-the-weather.mp3",
+      "music": "audio/b2-the-man-who-sold-the-weather-music.mp3",
+      "times": [
+        0,
+        3.86,
+        7.88,
+        11.86,
+        15.92,
+        19.9,
+        23.92,
+        27.92
+      ],
+      "voice": "ai",
+      "style": "Pop with a small orchestra"
     },
     {
       "title": "By the Time You Read This",
@@ -607,7 +720,21 @@
           ],
           "why": "\"Year\" rhymes with \"here\"."
         }
-      ]
+      ],
+      "audio": "audio/b2-by-the-time-you-read-this.mp3",
+      "music": "audio/b2-by-the-time-you-read-this-music.mp3",
+      "times": [
+        0.1,
+        4.04,
+        8.22,
+        11.92,
+        15.62,
+        19.54,
+        23.54,
+        27.28
+      ],
+      "voice": "ai",
+      "style": "Folk with a banjo"
     },
     {
       "title": "Turn It Up",
@@ -672,7 +799,21 @@
           ],
           "why": "\"More\" rhymes with \"door\"."
         }
-      ]
+      ],
+      "audio": "audio/b2-turn-it-up.mp3",
+      "music": "audio/b2-turn-it-up-music.mp3",
+      "times": [
+        0,
+        3.52,
+        7.1,
+        11.12,
+        14.48,
+        18.02,
+        21.44,
+        25.22
+      ],
+      "voice": "ai",
+      "style": "Pop rock"
     }
   ]
 }

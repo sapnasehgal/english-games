@@ -79,7 +79,21 @@
           ],
           "why": "\"Day\" rhymes with \"away\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-left-on-read.mp3",
+      "music": "audio/c2-left-on-read-music.mp3",
+      "times": [
+        0.14,
+        4.2,
+        8.3,
+        12.36,
+        17.0,
+        20.46,
+        25.08,
+        29.12
+      ],
+      "voice": "ai",
+      "style": "Electro pop"
     },
     {
       "title": "Main Character",
@@ -160,7 +174,22 @@
           ],
           "why": "Play a part = play a role in a story. \"Part\" rhymes with \"start\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-main-character.mp3",
+      "music": "audio/c2-main-character-music.mp3",
+      "times": [
+        0.42,
+        4.46,
+        8.16,
+        12.18,
+        16.38,
+        20.14,
+        24.36,
+        28.14
+      ],
+      "voice": "ai",
+      "style": "Broadway show tune",
+      "singer": "stella"
     },
     {
       "title": "Plot Twist",
@@ -241,7 +270,21 @@
           ],
           "why": "\"Leave\" almost rhymes with \"breathe\". Some stories stay with you."
         }
-      ]
+      ],
+      "audio": "audio/c2-plot-twist.mp3",
+      "music": "audio/c2-plot-twist-music.mp3",
+      "times": [
+        0.2,
+        4.64,
+        8.92,
+        12.86,
+        17.58,
+        21.78,
+        25.72,
+        30.14
+      ],
+      "voice": "ai",
+      "style": "1960s spy film ballad"
     },
     {
       "title": "If It Weren't for You",
@@ -322,7 +365,21 @@
           ],
           "why": "\"Day\" rhymes with \"way\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-if-it-weren-t-for-you.mp3",
+      "music": "audio/c2-if-it-weren-t-for-you-music.mp3",
+      "times": [
+        0.42,
+        4.88,
+        8.86,
+        13.32,
+        17.04,
+        20.7,
+        25.4,
+        29.1
+      ],
+      "voice": "ai",
+      "style": "Soul"
     },
     {
       "title": "Said the Moon",
@@ -387,7 +444,21 @@
           ],
           "why": "\"Unseen\" rhymes with \"been\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-said-the-moon.mp3",
+      "music": "audio/c2-said-the-moon-music.mp3",
+      "times": [
+        0,
+        4.66,
+        8.76,
+        13.48,
+        18.2,
+        22.36,
+        26.82,
+        31.26
+      ],
+      "voice": "ai",
+      "style": "Dream pop"
     },
     {
       "title": "Nobody's Fool",
@@ -452,7 +523,21 @@
           ],
           "why": "\"Stop\" rhymes with \"top\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-nobody-s-fool.mp3",
+      "music": "audio/c2-nobody-s-fool-music.mp3",
+      "times": [
+        0.14,
+        4.06,
+        8.06,
+        11.98,
+        15.5,
+        19.44,
+        22.98,
+        27.26
+      ],
+      "voice": "ai",
+      "style": "Blues"
     },
     {
       "title": "Not That It Matters",
@@ -517,7 +602,21 @@
           ],
           "why": "Were you to…, I'd say that you could. It rhymes with \"would\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-not-that-it-matters.mp3",
+      "music": "audio/c2-not-that-it-matters-music.mp3",
+      "times": [
+        0.14,
+        4.14,
+        7.64,
+        11.7,
+        15.82,
+        19.6,
+        23.88,
+        27.62
+      ],
+      "voice": "ai",
+      "style": "Cabaret jazz"
     },
     {
       "title": "Long May It Rain",
@@ -582,7 +681,21 @@
           ],
           "why": "\"Sail\" rhymes with \"hail\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-long-may-it-rain.mp3",
+      "music": "audio/c2-long-may-it-rain-music.mp3",
+      "times": [
+        0.02,
+        3.82,
+        7.2,
+        11.22,
+        15.0,
+        18.84,
+        22.64,
+        26.68
+      ],
+      "voice": "ai",
+      "style": "Guitar pop"
     },
     {
       "title": "The More I Know",
@@ -647,7 +760,22 @@
           ],
           "why": "\"Correct\" rhymes with \"suspect\"."
         }
-      ]
+      ],
+      "audio": "audio/c2-the-more-i-know.mp3",
+      "music": "audio/c2-the-more-i-know-music.mp3",
+      "times": [
+        0.24,
+        4.3,
+        8.36,
+        12.42,
+        16.52,
+        20.22,
+        24.3,
+        28.66
+      ],
+      "voice": "ai",
+      "style": "1930s swing",
+      "singer": "tess"
     },
     {
       "title": "Would That I Could",
@@ -712,7 +840,21 @@
           ],
           "why": "It's not as if = it isn't true that."
         }
-      ]
+      ],
+      "audio": "audio/c2-would-that-i-could.mp3",
+      "music": "audio/c2-would-that-i-could-music.mp3",
+      "times": [
+        0.16,
+        4.54,
+        8.96,
+        13.22,
+        17.6,
+        21.98,
+        26.36,
+        30.7
+      ],
+      "voice": "ai",
+      "style": "Folk ballad"
     }
   ]
 }
