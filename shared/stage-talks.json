@@ -161,7 +161,8 @@
      "accessed": "25 December 2026",
      "year": "1997"
     }
-   ]
+   ],
+   "star": "Mr Bean"
   },
   {
    "id": "rogers",
@@ -977,7 +978,8 @@
      "accessed": "25 December 2026",
      "year": "2018"
     }
-   ]
+   ],
+   "star": "Lee Ridley"
   },
   {
    "id": "malala",
@@ -1868,7 +1870,8 @@
      "accessed": "25 December 2026",
      "year": "2023"
     }
-   ]
+   ],
+   "star": "Rob Watts"
   },
   {
    "id": "bobsled",
@@ -2197,6 +2200,85 @@
      "Rick Mercer comes from the island of Newfoundland, and he has won 18 Gemini Awards, Canada's old TV prizes."
     ]
    }
+  },
+  {
+   "id": "crowe",
+   "place": "malta",
+   "level": "C1",
+   "title": "Only 21 Pages",
+   "speaker": "Russell Crowe",
+   "kind": "interview",
+   "year": "2016",
+   "youtube": "m3GBU0JVXik",
+   "seconds": 198,
+   "channel": "BBC Radio 1",
+   "about": "The script of a normal film has about 110 pages. When they started shooting Gladiator, they had 21! Russell Crowe remembers how the actors, the director and the writers made up the rest as they went along, sometimes only the night before. For ancient Rome, they went to Malta and built it at an old fort by the sea. He calls it “the dumbest possible way to make a film”. And what happened? It won the Oscar for Best Picture.",
+   "quiz": {
+    "q": "How much of the script did they have when they started?",
+    "options": [
+     "21 pages",
+     "all 110 pages",
+     "only the title"
+    ]
+   },
+   "words": [
+    {
+     "word": "dodge a bullet",
+     "meaning": "escape from something very bad, but only just",
+     "es": "librarse por los pelos",
+     "ca": "salvar-se pels pèls"
+    },
+    {
+     "word": "have (long) legs",
+     "meaning": "stay popular for a very long time (informal)",
+     "es": "tener cuerda para rato",
+     "ca": "tenir corda per a estona"
+    },
+    {
+     "word": "prime time",
+     "meaning": "the hours when most people watch TV",
+     "es": "horario de máxima audiencia",
+     "ca": "hora de màxima audiència"
+    }
+   ],
+   "turn": {
+    "title": "We Made It Up as We Went Along",
+    "task": "Tell us about a time when you had no plan at all: a school play without a script, a cake without a recipe, a city without a map, a birthday party in the rain. How did you save it? Or didn't you?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "What was supposed to happen, and what was missing?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Who had the first crazy idea? Take us through it, step by step."
+     },
+     {
+      "label": "End",
+      "hint": "Disaster or masterpiece? And would you do it like that again?"
+     }
+    ],
+    "useful": [
+     "We didn't have the faintest idea what…",
+     "We were making it up as we went along.",
+     "Against all odds, …"
+    ]
+   },
+   "sources": [
+    {
+     "who": "American Film Institute",
+     "title": "Gladiator (2000)",
+     "url": "https://catalog.afi.com/Film/53896-gladiator",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "The Film Verdict",
+     "title": "Inside Malta: A Visit to Malta Film Studios",
+     "url": "https://thefilmverdict.com/inside-malta-2-a-visit-to-malta-film-studios/",
+     "accessed": "26 December 2026"
+    }
+   ],
+   "note": "He uses one mildly rude word (“crap”)."
   },
   {
    "id": "mirror",
@@ -2716,7 +2798,8 @@
      "url": "https://www.beatlesbible.com/1969/03/20/john-lennon-marries-yoko-ono/",
      "accessed": "26 December 2026"
     }
-   ]
+   ],
+   "star": "John Lennon and Yoko Ono"
   },
   {
    "id": "stairs",
@@ -2809,6 +2892,276 @@
      "accessed": "26 December 2026"
     }
    ]
+  },
+  {
+   "id": "lucy",
+   "place": "singapore",
+   "level": "C2",
+   "title": "No Slang, Please!",
+   "speaker": "Lucille Ball and Desi Arnaz in I Love Lucy",
+   "kind": "comedy",
+   "year": "2025",
+   "youtube": "U4q2N6CMfcM",
+   "seconds": 227,
+   "channel": "I Love Lucy",
+   "about": "New York, 1952. Lucy is expecting a baby, and it must never hear bad English! So she hires a tutor for the whole house: for herself, for her Cuban husband Ricky and even for the neighbours. Mr Livermore takes one look at his new pupils and declares a state of emergency. No more “howdja do”, no more slang, and above all, no more “okay”! What does that have to do with Singapore? Everything. There, people have been having the same argument about Singlish for years.",
+   "quiz": {
+    "q": "What does Mr Livermore want to get rid of?",
+    "options": [
+     "slang",
+     "the baby's toys",
+     "the Spanish language"
+    ]
+   },
+   "words": [
+    {
+     "word": "enunciate",
+     "meaning": "pronounce words very clearly",
+     "es": "articular, vocalizar",
+     "ca": "articular, vocalitzar"
+    },
+    {
+     "word": "dispense with something",
+     "meaning": "do without something that you usually have (formal)",
+     "es": "prescindir de algo",
+     "ca": "prescindir d'una cosa"
+    },
+    {
+     "word": "swell",
+     "meaning": "great, wonderful (old-fashioned, US)",
+     "es": "estupendo, genial (anticuado)",
+     "ca": "estupend, genial (antiquat)"
+    }
+   ],
+   "turn": {
+    "title": "In Defence of a Word",
+    "task": "Choose a word or phrase that parents, teachers or dictionaries don't like: “literally”, “like”, a bit of slang, a word from your dialect. (No swear words!) You're its lawyer. Defend it in one minute.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Introduce the accused. Who wants to get rid of it, and why?"
+     },
+     {
+      "label": "Middle",
+      "hint": "What can this little word do that no “correct” word can do?"
+     },
+     {
+      "label": "End",
+      "hint": "Your closing argument, with the word in it, of course."
+     }
+    ],
+    "useful": [
+     "My client is accused of…",
+     "I put it to you that…",
+     "Take it away, and you lose…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Television Academy Foundation",
+     "title": "The Interviews: I Love Lucy",
+     "url": "https://interviews.televisionacademy.com/shows/i-love-lucy",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "SG101, Government of Singapore",
+     "title": "Singlish and our National Identity",
+     "url": "https://www.sg101.gov.sg/society/case-studies/singlish/",
+     "accessed": "26 December 2026"
+    }
+   ],
+   "star": "Lucy and Ricky from I Love Lucy",
+   "more": {
+    "title": "The same argument in Singapore",
+    "facts": [
+     "In 2000, the government started the Speak Good English Movement.",
+     "In 2010, somebody answered, without giving a name: with the Speak Good Singlish Movement!",
+     "In 2016, the Oxford English Dictionary added 19 new words from Singapore. Mr Livermore wouldn't have approved."
+    ]
+   }
+  },
+  {
+   "id": "queen",
+   "place": "malta",
+   "level": "C2",
+   "title": "Thank You for Making Me Feel So Old",
+   "speaker": "Queen Elizabeth II",
+   "kind": "toast",
+   "year": "2018",
+   "youtube": "8rd1v2OX6vE",
+   "seconds": 95,
+   "channel": "Daily Mail World",
+   "about": "Malta, November 2015: a grand dinner for the leaders of the Commonwealth. Canada's brand-new prime minister, Justin Trudeau, raises his glass to the Queen, who is 89. He has just reminded her that he's the twelfth Canadian prime minister of her reign, and that his father was the fourth. (Here you only hear the solemn end of his toast.) Everybody drinks. Then it's her turn. One dry little sentence is enough: she thanks him for making her feel so old.",
+   "quiz": {
+    "q": "What does the Queen thank Justin Trudeau for?",
+    "options": [
+     "making her feel old",
+     "inviting her to Canada",
+     "keeping his speech short"
+    ]
+   },
+   "words": [
+    {
+     "word": "tireless",
+     "meaning": "working hard without ever stopping",
+     "es": "incansable",
+     "ca": "incansable"
+    },
+    {
+     "word": "selfless",
+     "meaning": "thinking of other people before yourself",
+     "es": "abnegado, desinteresado",
+     "ca": "abnegat, desinteressat"
+    },
+    {
+     "word": "charge your glasses",
+     "meaning": "fill your glasses before a toast (formal)",
+     "es": "llenen sus copas",
+     "ca": "omplin les copes"
+    }
+   ],
+   "turn": {
+    "title": "Raise Your Glasses!",
+    "task": "It's a big day for somebody that you love: your grandmother, your team, your best friend, your cat. Propose a toast! Be warm, be a little solemn, and hide one dry joke in it. The rule: don't laugh before the audience does.",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who are we celebrating, and why today?"
+     },
+     {
+      "label": "Middle",
+      "hint": "One true little story that shows who this person is. Where does the joke go?"
+     },
+     {
+      "label": "End",
+      "hint": "Be serious for one sentence. Then ask everybody to raise their glasses."
+     }
+    ],
+    "useful": [
+     "I'd like to propose a toast to…",
+     "What can you say about somebody who…?",
+     "Please charge your glasses!"
+    ]
+   },
+   "sources": [
+    {
+     "who": "The Royal Family",
+     "title": "A speech by The Queen at the CHOGM Dinner, Malta, 2015",
+     "url": "https://www.royal.uk/queens-toast-chogm-dinner-malta-27-november-2015",
+     "accessed": "26 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "CBC News",
+     "title": "Justin Trudeau's toast to the Queen elicits cheeky royal response",
+     "url": "https://www.cbc.ca/lite/story/1.3340584",
+     "accessed": "26 December 2026",
+     "year": "2015"
+    },
+    {
+     "who": "Heritage Malta",
+     "title": "Villa Guardamangia",
+     "url": "https://heritagemalta.mt/explore/villa-guardamangia/",
+     "accessed": "26 December 2026"
+    }
+   ],
+   "more": {
+    "title": "The Queen and Malta",
+    "facts": [
+     "Between 1949 and 1951, when she was still Princess Elizabeth, she often lived in Malta, because her husband was an officer in the Royal Navy there.",
+     "Their house, Villa Guardamangia, belongs to Malta now. It's being repaired and will open as a museum.",
+     "Justin Trudeau answered on Twitter the same evening: “On the contrary, you are forever young.”"
+    ]
+   }
+  },
+  {
+   "id": "levi",
+   "place": "jamaica",
+   "level": "C2",
+   "title": "Put Some Music in Your Food!",
+   "speaker": "Levi Roots",
+   "kind": "business pitch",
+   "year": "2020",
+   "youtube": "Odx8NV6dX0Q",
+   "start": 0,
+   "end": 181,
+   "seconds": 181,
+   "part": "the first three minutes",
+   "channel": "BBC",
+   "about": "Who takes a guitar to a business meeting? Levi Roots does! The musician from Jamaica cooked his spicy sauce at home in London, with his children's help. In 2007, he walked into the BBC show Dragons' Den and sang to five rich investors, the “dragons”. He wanted 50,000 pounds. The song was perfect. The numbers weren't: his big order wasn't for two and a half million litres, but for two and a half thousand! Three dragons said no. Two said yes, and the sauce sold out.",
+   "quiz": {
+    "q": "What was wrong with Levi's numbers?",
+    "options": [
+     "His order was a thousand times smaller.",
+     "He had forgotten the price of the guitar.",
+     "He asked for too little money."
+    ]
+   },
+   "words": [
+    {
+     "word": "without further ado",
+     "meaning": "now, without any more talking",
+     "es": "sin más preámbulos",
+     "ca": "sense més preàmbuls"
+    },
+    {
+     "word": "serenade",
+     "meaning": "sing to somebody, usually somebody that you love",
+     "es": "dar una serenata a",
+     "ca": "fer una serenata a"
+    },
+    {
+     "word": "credibility",
+     "meaning": "the quality that makes people believe you",
+     "es": "credibilidad",
+     "ca": "credibilitat"
+    }
+   ],
+   "turn": {
+    "title": "For That Reason, I'm Out!",
+    "task": "You're the dragon! Somebody in your family wants your pocket money for a brilliant plan: a lemonade stand in January, a hotel for snails, homework with a guarantee. Take the plan apart, very politely. And then surprise us: are you in, or are you out?",
+    "cards": [
+     {
+      "label": "Start",
+      "hint": "Who's in front of you, and what do they want from you?"
+     },
+     {
+      "label": "Middle",
+      "hint": "Praise something. Then ask the questions that hurt. What doesn't add up?"
+     },
+     {
+      "label": "End",
+      "hint": "Your decision. Make us wait for it!"
+     }
+    ],
+    "useful": [
+     "I like you. I'm not so sure about your numbers.",
+     "It's a gamble, and yet…",
+     "For that reason, I'm…"
+    ]
+   },
+   "sources": [
+    {
+     "who": "Peter Jones",
+     "title": "Levi Roots",
+     "url": "https://www.peterjones.com/portfolio/levi-roots/",
+     "accessed": "26 December 2026"
+    },
+    {
+     "who": "What to Watch",
+     "title": "Levi Roots: “My Dragons' Den pitch was rubbish. I'm scared to look at it”",
+     "url": "https://www.whattowatch.com/news/levi-roots-dragons-den-pitch-rubbish-im-scared-look-382043",
+     "accessed": "26 December 2026"
+    }
+   ],
+   "more": {
+    "title": "And then?",
+    "facts": [
+     "Six weeks after the show, the sauce was on the shelves of a big supermarket.",
+     "Levi Roots says that he's scared to watch his pitch today, because he thinks that he was “quite rubbish”.",
+     "His advice: “Even if you are rubbish, you've got to be you.”"
+    ]
+   }
   }
  ],
  "challenge": [

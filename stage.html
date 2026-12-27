@@ -181,9 +181,10 @@
   .pass .tk-stub { transform-box: fill-box; transform-origin: 0 50%; transition: transform .55s, opacity .55s; } .pass.torn .tk-stub { transform: translate(26px, 60px) rotate(26deg); opacity: 0; }
   .toearn h3 { margin: 24px 0 8px; color: var(--deep-sea); font-size: 19px; }
   .toearn ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; }
-  .toearn li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; padding: 11px 14px; border-radius: 16px; background: var(--box); border: 2px dashed var(--line2); }
+  .toearn li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; align-content: start; padding: 11px 14px; border-radius: 16px; background: var(--box); border: 2px dashed var(--line2); }
   .toearn .place { display: flex; align-items: center; gap: 8px; font-weight: 900; color: var(--deep-sea); } .toearn .place svg { width: 24px; height: 16px; border-radius: 3px; flex: none; }
-  .toearn .lvls { display: flex; gap: 4px; } .toearn .lvls i { font-style: normal; font-size: 12px; font-weight: 900; padding: 3px 7px; border-radius: 8px; background: var(--chip); color: var(--ink3); } .toearn .lvls i.got { background: #DDF4EC; color: #1f7a60; }
+  .toearn .stars { list-style: none; grid-column: 1 / -1; margin: 0; padding: 0; display: block; } .toearn .stars li { display: flex; gap: 9px; align-items: baseline; padding: 3px 0; border: 0; border-radius: 0; background: none; font-size: 15px; font-weight: 800; line-height: 1.3; color: var(--ink); } .toearn .stars li.later { font-weight: 600; color: var(--ink2); }
+  .toearn .stars i { flex: none; min-width: 32px; text-align: center; font-style: normal; font-size: 12px; font-weight: 900; padding: 3px 7px; border-radius: 8px; background: var(--chip); color: var(--ink3); } .toearn .stars i.got { background: #DDF4EC; color: #1f7a60; }
   .toearn .how { grid-column: 1 / -1; font-size: 13.5px; font-weight: 700; color: var(--ink2); } .toearn .how a { color: var(--deep-sea); }
   .empty-note { padding: 14px 16px; border-radius: 16px; background: #F1FAFD; color: var(--deep-sea); font-weight: 700; margin: 0 0 14px; } .empty-note a { color: var(--deep-sea); }
 
@@ -281,7 +282,7 @@
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
 <script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261227a"></script>
+<script src="shared/passport.js?v=20261227b"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
@@ -344,6 +345,7 @@ function hello(text) {
 /* ---------- Tickets ---------- */
 const open = (s) => teacher() || (s.place === 'cove' ? LV.indexOf(targetLevel()) >= LV.indexOf(s.level) : Cove.stage.pass(s.place, s.level));   // the opening shows are for everybody at that level
 const day = (d) => new Date(d + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+const star = (s) => { const n = s.star || s.speaker; return n[0].toUpperCase() + n.slice(1); };   // who is waiting: the short name ("star") where the full one is long
 function render() {
   if (!data) return;
   const T = teacher(), target = targetLevel(), mine = data.shows.filter(open);
@@ -359,8 +361,8 @@ function render() {
     const list = data.shows.filter((s) => s.place === p.id).sort((a, b) => LV.indexOf(a.level) - LV.indexOf(b.level));
     if (list.every(open)) return;
     const next = list.find((s) => !open(s) && LV.indexOf(s.level) <= LV.indexOf(target)), later = list.find((s) => !open(s));
-    more += `<li><span class="place">${flag(p.id)}${esc(p.name)}</span><span class="lvls">${list.map((s) => (open(s) ? `<i class="got">${s.level} ✓</i>` : `<i>${s.level}</i>`)).join('')}</span>
-      <span class="how">${next ? `🔒 Finish <a href="lessons/speaking.html?place=${p.id}&amp;level=${next.level}">🎤 Speaking ${next.level} in ${esc(p.name)}</a> to get this ticket.` : `When you move up to ${later.level}, you can earn this ticket.`}</span></li>`;
+    more += `<li><span class="place">${flag(p.id)}${esc(p.name)}</span><ul class="stars">${list.map((s) => `<li${LV.indexOf(s.level) > LV.indexOf(target) ? ' class="later"' : ''}><i${open(s) ? ' class="got"' : ''}>${s.level}${open(s) ? ' ✓' : ''}</i> ${esc(star(s))}</li>`).join('')}</ul>
+      <span class="how">${next ? `🔒 Finish <a href="lessons/speaking.html?place=${p.id}&amp;level=${next.level}">🎤 Speaking ${next.level} in ${esc(p.name)}</a> to see ${esc(next.star || next.speaker)}.` : `When you move up to ${later.level}, you can earn the next ticket.`}</span></li>`;
   });
   $('toEarn').hidden = !more;
   $('toEarn').innerHTML = more ? `<h3>Tickets to earn</h3><ul>${more}</ul>` : '';

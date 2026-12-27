@@ -55,7 +55,7 @@
      (Until Dec 26 it was a "stage pass", and the code still says pass. Dr. Sapna: "Shouldn't it be a ticket?" Yes: the audience has tickets, a pass is for people who work behind the stage.)
      The prize for the student's avatar comes with their OWN one-minute talk on the stage: the first one at each level.
      An own talk is saved like a stamp (place "stage:london", level "B1"), so it syncs through passport_stamps, like the country stamps. */
-  Cove.STAGE_SHOWS = { cove: ["B1", "B2", "C1", "C2"], london: ["B1", "B2", "C1", "C2"], newyork: ["B1", "B2", "C1", "C2"], novascotia: ["B1", "B2", "C1", "C2"], seoul: ["B1", "B2", "C1", "C2"], singapore: ["B1", "B2", "C1"], malta: ["B1", "B2"], gibraltar: ["B1", "B2", "C1", "C2"], jamaica: ["B1", "B2", "C1"] };
+  Cove.STAGE_SHOWS = { cove: ["B1", "B2", "C1", "C2"], london: ["B1", "B2", "C1", "C2"], newyork: ["B1", "B2", "C1", "C2"], novascotia: ["B1", "B2", "C1", "C2"], seoul: ["B1", "B2", "C1", "C2"], singapore: ["B1", "B2", "C1", "C2"], malta: ["B1", "B2", "C1", "C2"], gibraltar: ["B1", "B2", "C1", "C2"], jamaica: ["B1", "B2", "C1", "C2"] };
   Cove.STAGE_PRIZES = [
     { id: "microphone", level: "B1", name: "Microphone", some: "a microphone" },
     { id: "flowers", level: "B2", name: "Flowers", some: "a bunch of flowers" },
