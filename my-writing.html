@@ -71,7 +71,7 @@
   <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
-  <section class="hero"><h1>My work 📬</h1><p id="heroText">Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!</p><p><a class="nb-link" href="notebook.html">📒 My vocabulary notebook</a></p></section>
+  <section class="hero"><h1>My work 📬</h1><p id="heroText">Your writing and the talks you sent are saved here.</p><p><a class="nb-link" href="notebook.html">📒 My vocabulary notebook</a></p></section>
   <h2 class="sec">📝 My writing</h2>
   <div id="list" class="list"><div class="empty">Loading your writing…</div></div>
   <div id="collection" hidden><h2 class="sec">🃏 My card collection <span id="cardCount" class="meta" style="font-size:16px"></span></h2>
@@ -120,7 +120,7 @@ function pieces(rows) {
     .sort((a, b) => new Date(b[b.length - 1].created_at) - new Date(a[a.length - 1].created_at));
 }
 const BADGE = {
-  submitted: (r) => `<span class="badge wait">⏳ ${draftName(r)} sent · waiting for Dr. Sapna</span>`,
+  submitted: (r) => `<span class="badge wait">⏳ ${draftName(r)} sent! Dr. Sapna is going to correct it</span>`,
   returned: (r) => `<span class="badge new">✏️ Your turn: write Draft ${(r.draft || 1) + 1}</span>`,
   approved: () => '<span class="badge go">🎉 Final draft! Send your final copy</span>',
   final: () => '<span class="badge done">🏁 Finished</span>',
@@ -163,7 +163,7 @@ function pieceHTML(t, i) {
   const older = t.slice(0, -1).map((d) => `<details class="old"><summary>${draftName(d)} · ${day(d.created_at)} · ${d.word_count} words</summary>${correctionsHTML(d)}</details>`).join("");
   let body;
   if (self) body = selfHTML(r, first);
-  else if (st === "submitted") body = `<div class="text">${esc(r.text)}</div><div class="fb none">Dr. Sapna hasn't read this draft yet. Check back soon!</div>`;
+  else if (st === "submitted") body = `<div class="text">${esc(r.text)}</div><div class="fb none">📬 <b>You don't need to do anything now.</b> When your corrections are here, you'll see “Your turn” on this piece.</div>`;
   else if (st === "final" && !POSTCARD_LEVELS.includes(first.level)) {
     const c = CARDS.find((x) => x.id === first.id);
     body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
@@ -190,7 +190,7 @@ function pieceHTML(t, i) {
   }
   return `<details class="piece" ${i === 0 || self || st === "returned" || st === "approved" ? "open" : ""}>
     <summary><h2>${esc(placeName(r.place_id))} · ${esc(r.level)}${Number((first.notes || {}).lesson) > 1 ? " · " + Cove.lessonName(Number(first.notes.lesson)) : ""}<span class="pill">${draftName(r)}</span></h2>
-      <span class="meta">${day(r.created_at)} · ${r.word_count} words</span>${self ? '<span class="badge new">✏️ Your turn: check it and finish it</span>' : BADGE[st](r)}</summary>
+      <span class="meta">${day(r.created_at)} · ${r.word_count} words</span>${self ? '<span class="badge new">✏️ Last step: improve it and win your card</span>' : BADGE[st](r)}</summary>
     <div class="inside">${older ? `<p class="meta" style="margin:0 0 6px">Earlier drafts</p>${older}` : ""}${body}</div>
   </details>`;
 }
@@ -255,7 +255,7 @@ function giveReward(first) {
     if (Cove.Auth.saveLeaderboard) Cove.Auth.saveLeaderboard(first.level, REWARD).catch(() => {});
   }
   if (Cove.confetti) Cove.confetti();
-  const intro = `<div style="font-size:46px;line-height:1">🎉</div><h2 style="margin:4px 0">Final copy sent: well done!</h2>${fresh ? `<span class="pc-points">+${REWARD} bonus points</span>` : ""}<hr style="border:0;border-top:2px dashed var(--cove-foam);margin:10px 0 12px">`;
+  const intro = `<div style="font-size:46px;line-height:1">🏁</div><h2 style="margin:4px 0">Finished! Well done!</h2>${fresh ? `<span class="pc-points">+${REWARD} bonus points</span>` : ""}<hr style="border:0;border-top:2px dashed var(--cove-foam);margin:10px 0 12px">`;
   const c = CARDS.find((x) => x.id === first.id) || Cove.Cards.fromPiece(first, null, (Cove.Auth.state.profile || {}).nickname);
   if (!POSTCARD_LEVELS.includes(first.level)) {
     Cove.Cards.reveal(c, intro.replace('class="pc-points"', 'class="cv-rarity" style="background:#FFD84D;color:#5a4300"'));
@@ -305,7 +305,7 @@ function bindPieces(ps) {
         if (changes() < MIN_CHANGES) { msg.textContent = "Change at least two things. Can you find a stronger word, or a better way to start a sentence?"; Cove.sound.play("try"); return; }
       }
       if (text === r.text.trim() && !final) { msg.textContent = "This is the same as your last draft. Make some changes first!"; return; }
-      e.target.disabled = true; msg.style.color = "var(--muted)"; msg.textContent = "Sending…";
+      e.target.disabled = true; msg.style.color = "var(--muted)"; msg.textContent = self ? "Saving…" : "Sending…";
       try {
         await Cove.Auth.saveWritingDraft({ first: t[0], text, word_count: words(text), draft: (r.draft || 1) + 1, final });
         localStorage.removeItem(key); localStorage.removeItem(tickKey);
@@ -313,7 +313,7 @@ function bindPieces(ps) {
         await render();
         if (final) giveReward(t[0]);
       } catch (err) {
-        e.target.disabled = false; msg.style.color = ""; msg.textContent = "We couldn't send it just now. Your text is saved on this device: please try again in a moment.";
+        e.target.disabled = false; msg.style.color = ""; msg.textContent = `We couldn't ${self ? "save" : "send"} it just now. Your text is saved on this device: please try again in a moment.`;
       }
     };
   });
@@ -329,6 +329,7 @@ async function render() {
     try { SHARE_ALLOWED = await A.story("my_share_allowed"); } catch (e) { SHARE_ALLOWED = null; /* update 15 not run yet */ }
     try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
+    if (!alone()) $("heroText").textContent = "Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!";
     if (alone()) {
       $("heroText").textContent = "Your writing is saved here. Check every piece with the list, make it better and finish it: then you win that city's card!";
       $("cardHow").innerHTML = "<b>Cards are for writing.</b> Check your writing with the list, make it better and send your final copy: that unlocks that city's card.";

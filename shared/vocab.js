@@ -9,6 +9,7 @@
  *   Cove.Vocab.words(level, { all })                -> Promise<[word…]>   the student's words (all = teacher view)
  *   Cove.Vocab.makeQuiz(words, pool)                -> [question…]        up to 10 questions
  *   Cove.Vocab.record(results)                      -> saves a quiz: [{ key, right }]
+ *   Cove.Vocab.forGame({ level, key, count, not, rng, fits }) -> Promise<[{ word, meaning, es, ca, place }]>   lesson words for a game
  *   Cove.Vocab.sync()                               -> Promise<"account" | "device" | "none">
  *
  * Saved as { uid, lessons: { "london|A2|1": date }, words: { "A2|capital": { r, w, s, d } } }
@@ -158,6 +159,32 @@
     list.failed = loaded.filter((x) => !x).length;
     return list;
   }
+  /* ---------- Lesson words for the games (Dec 31, 2026): Henry's Sandcastle Rescue and Tess's Tide Pools ----------
+     First words from the student's own finished lessons; with too few of those, words from the free lessons in London and New York.
+     rng = an online room: only free lessons, in the room's order, so that everybody gets the same words.
+     not = words that are in the game already; fits(w) = the game's own rule (length…); key = for Cove.freshOrder. */
+  const soon = (promise, ms) => Promise.race([promise, new Promise((ok) => setTimeout(() => ok(null), ms))]);
+  async function freeWords(level) {
+    const list = ["london", "newyork"].flatMap((place) => ["", "-2"].map((n) => ({ place, f: "lessons/content/" + place + "/" + level.toLowerCase() + n + ".json" })));
+    return (await Promise.all(list.map(async ({ place, f }) => (await Cove.loadContent(f)).reading.glossary.map((g) => ({ ...g, place }))))).flat();
+  }
+  function usable(list, not, fits) {   // no word twice, and no meaning that gives the word away
+    const used = new Set(not.map((w) => w.toLowerCase()));
+    return list.filter((w) => {
+      const word = w.word.toLowerCase(), stem = word.slice(0, Math.max(4, word.length - 3)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (used.has(word) || new RegExp("\\b" + stem, "i").test(w.meaning) || !fits(w)) return false;
+      used.add(word); return true;
+    });
+  }
+  async function forGame({ level, key, count, not = [], rng = null, fits = () => true }) {
+    if (rng) return Cove.Room.shuffle(usable(await freeWords(level), not, fits), rng).slice(0, count);
+    let own = [];
+    try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!auth().isTeacher }), 2500)) || []).map((w) => ({ ...w, place: w.from[0].place })), not, fits); } catch (e) { /* the free lessons below */ }
+    own = Cove.freshOrder(key, own).slice(0, count);
+    if (own.length === count) return own;
+    try { return own.concat(Cove.freshOrder(key, usable((await soon(freeWords(level), 2500)) || [], not.concat(own.map((w) => w.word)), fits))).slice(0, count); } catch (e) { return own; }   // slow internet: the game starts without them
+  }
+
   const strength = (w) => (w.p ? w.p.s || 0 : 0);
   const status = (w) => (!w.p ? "new" : strength(w) >= KNOWN ? "known" : "learning");
 
@@ -241,5 +268,5 @@
     return Promise.resolve("none");
   }
 
-  Cove.Vocab = { KEY, KNOWN, PASS, QUIZ_SIZE, MIN_WORDS, addLesson, doneLessons, allLessons, words, strength, status, makeQuiz, checkSpelling, record, sync, _test: { example, sentences, merge, close, others, kind, question, canType, CLOSE } };
+  Cove.Vocab = { KEY, KNOWN, PASS, QUIZ_SIZE, MIN_WORDS, addLesson, doneLessons, allLessons, words, forGame, strength, status, makeQuiz, checkSpelling, record, sync, _test: { example, sentences, merge, close, others, kind, question, canType, CLOSE } };
 })(typeof window !== "undefined" ? window : globalThis);

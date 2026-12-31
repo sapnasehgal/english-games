@@ -266,6 +266,7 @@
         <li>Read the clue and guess the word, one letter at a time.</li>
         <li>Each wrong letter sends a wave. Six waves and the castle is gone!</li>
         <li>Save 8 castles. Stuck? Use the Spanish/Catalan hint.</li>
+        <li>🎯 Practice: vocabulary and spelling.</li>
         <li>📒 Half of the words come from the lessons: first from the ones you've finished.</li>
       </ul>
       <div class="choose">
@@ -305,7 +306,7 @@
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js?v=20261226c"></script>
 <script src="../../shared/passport.js?v=20261227b"></script>
-<script src="../../shared/vocab.js?v=20261225a"></script>
+<script src="../../shared/vocab.js?v=20261231a"></script>
 <script src="../../shared/nickname-filter.js"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
@@ -334,32 +335,11 @@ function buildKeyboard() {
   $('keyboard').querySelectorAll('.key').forEach((k) => k.addEventListener('click', () => guess(k.dataset.key)));
 }
 
-/* LESSON WORDS (Dec 31, 2026): four of the eight words come from the lessons of the level (their glossaries). First from the student's own
-   finished lessons (Cove.Vocab); with too few of those, and always online (the same words for everybody), from the free lessons in London and New York. */
+/* LESSON WORDS (Dec 31, 2026): four of the eight words come from the lessons of the level (Cove.Vocab.forGame in shared/vocab.js) */
 const LESSON_WORDS = 4;
 const lessonKey = () => 'sandcastle-lessons-' + level;
-const soon = (promise, ms) => Promise.race([promise, new Promise((ok) => setTimeout(() => ok(null), ms))]);
-function usable(list, not) {   // one word in small letters, not in the game already, and the clue doesn't give it away
-  const known = new Set(not);
-  return list.filter((w) => {
-    const stem = w.word.slice(0, Math.max(4, w.word.length - 3));
-    if (!/^[a-z]{4,13}$/.test(w.word) || known.has(w.word) || new RegExp('\\b' + stem, 'i').test(w.meaning)) return false;
-    known.add(w.word); return true;
-  }).map((w) => ({ word: w.word, clue: w.meaning.charAt(0).toUpperCase() + w.meaning.slice(1), es: w.es, ca: w.ca, lesson: w.place }));
-}
-async function freeLessonWords() {
-  const files = ['london', 'newyork'].flatMap((place) => ['', '-2'].map((n) => ({ place, f: `lessons/content/${place}/${level.toLowerCase()}${n}.json` })));
-  return (await Promise.all(files.map(async ({ place, f }) => (await Cove.loadContent(f)).reading.glossary.map((g) => ({ ...g, place }))))).flat();
-}
-async function lessonWords() {
-  const inGame = bank.map((w) => w.word);
-  if (rng) return shuf(usable(await freeLessonWords(), inGame)).slice(0, LESSON_WORDS);   // online: seeded, so nothing may depend on the student
-  let own = [];
-  try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!Cove.Auth?.state.isTeacher }), 2500)) || []).map((w) => ({ ...w, place: w.from[0].place })), inGame); } catch (e) { /* the free lessons below */ }
-  own = Cove.freshOrder(lessonKey(), own).slice(0, LESSON_WORDS);
-  if (own.length === LESSON_WORDS) return own;
-  try { return own.concat(Cove.freshOrder(lessonKey(), usable((await soon(freeLessonWords(), 2500)) || [], inGame.concat(own.map((w) => w.word))))).slice(0, LESSON_WORDS); } catch (e) { return own; }   // slow internet: the game starts without them
-}
+const lessonWords = async () => (await Cove.Vocab.forGame({ level, key: lessonKey(), count: LESSON_WORDS, not: bank.map((w) => w.word), rng, fits: (w) => /^[a-z]{4,13}$/.test(w.word) }))
+  .map((w) => ({ word: w.word, clue: w.meaning.charAt(0).toUpperCase() + w.meaning.slice(1), es: w.es, ca: w.ca, lesson: w.place }));
 const placeName = (id) => (Cove.PLACES.find((p) => p.id === id) || { name: id }).name;
 
 let gameNo = 0;

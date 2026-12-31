@@ -187,6 +187,8 @@
         <li>Turn over two shells at a time.</li>
         <li>Match each word with its partner.</li>
         <li>Remember where everything is. Tess never forgets!</li>
+        <li>🎯 Practice: verb forms, meanings, British and American words.</li>
+        <li>📒 Three of the 12 pairs come from the lessons: first from the ones you've finished.</li>
       </ul>
       <div class="choose">
         <p class="label" style="margin:0">Level</p>
@@ -225,6 +227,8 @@
 <script src="../../shared/supabase-config.js"></script>
 <script src="../../shared/cove-auth.js?v=20261226c"></script>
 <script src="../../shared/nickname-filter.js"></script>
+<script src="../../shared/passport.js?v=20261227b"></script>
+<script src="../../shared/vocab.js?v=20261231a"></script>
 <script src="../../shared/cove-room.js"></script>
 <script src="../../shared/cove-online.js?v=20261217a"></script>
 <script>
@@ -248,25 +252,38 @@ function syncButtons() {
   document.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
 }
 
-// 12 pairs per game: 4 verbs, 4 meanings and 4 British / American pairs. New ones first (online: the same for everyone).
-const PAIRS_PER_TYPE = 4;
-function pickPairs(bank) {
+// 12 pairs per game: 3 verbs, 3 meanings, 3 British / American pairs and 3 words from the lessons (Dec 31, 2026). New ones first (online: the same for everyone).
+const PAIRS_PER_TYPE = 3, LESSON_PAIRS = 3;
+const lessonKey = () => 'tide-pools-lessons-' + level;
+const safe = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+async function lessonPairs(bank) {
+  const texts = new Set(bank.flatMap((p) => [p.front, p.back]).map((t) => t.toLowerCase()));
+  const list = await Cove.Vocab.forGame({ level, key: lessonKey(), count: LESSON_PAIRS, not: [...texts], rng, fits: (w) => w.word.length <= 17 && w.meaning.length <= 40 && !texts.has(w.meaning.toLowerCase()) });
+  return list.map((w) => ({ type: 'lesson', word: w.word, front: safe(w.word), back: safe(w.meaning), hint: '📒 ' + (Cove.PLACES.find((p) => p.id === w.place) || { name: 'lesson' }).name }));
+}
+function pickPairs(bank, lesson) {   // without lesson words (slow internet): 4 of each type
+  const n = PAIRS_PER_TYPE + Math.ceil((LESSON_PAIRS - lesson.length) / 3);
   return ['verb', 'word', 'variant'].flatMap((type) => {
     const list = bank.filter((p) => p.type === type);
-    return (rng ? shuf(list) : Cove.freshOrder('tide-pools-' + level, list)).slice(0, PAIRS_PER_TYPE);
-  });
+    return (rng ? shuf(list) : Cove.freshOrder('tide-pools-' + level, list)).slice(0, n);
+  }).concat(lesson).slice(-12);
 }
 
 // The open side of a shell. --n = letters in its longest word (see .front .word)
 const faceHTML = (card) => `<span class="face front${card.text.length > (/\s/.test(card.text) ? 9 : 11) ? ' long' : ''}" style="--n:${Math.max(...card.text.split(/[\s-]+/).map((w) => w.length))}" lang="en">${card.art ? `<span class="art">${card.art}</span>` : ''}<span class="word">${card.text}</span><span class="tag">${card.tag}</span></span>`;
 
+let gameNo = 0;
 async function load() {
+  const me = ++gameNo;   // a second click while the words load: only the newest game starts
   locked = true;
   syncButtons();
   board.innerHTML = '';
   try {
-    pairs = pickPairs(await Cove.loadContent(`games/tide-pools/content/${level.toLowerCase()}.json`));
+    const bank = await Cove.loadContent(`games/tide-pools/content/${level.toLowerCase()}.json`), lesson = await lessonPairs(bank);
+    if (me !== gameNo) return;
+    pairs = pickPairs(bank, lesson);
   } catch (error) {
+    if (me !== gameNo) return;
     board.innerHTML = `<div class="panel" style="grid-column:1/-1;text-align:center"><p>${Cove.contentProblem(error, 'The cards could not load. Please open the game from the website (not as a file on your computer).')}</p></div>`;
     return;
   }
@@ -316,7 +333,10 @@ function flip(card) {
   if (openCards.length < 2) return;
 
   locked = true;
-  if (!moves) Cove.markSeen('tide-pools-' + level, pairs);
+  if (!moves) {
+    Cove.markSeen('tide-pools-' + level, pairs.filter((p) => !p.word));
+    Cove.markSeen(lessonKey(), pairs.filter((p) => p.word));
+  }
   moves += 1;
   const [a, b] = openCards;
   const score = scores[active];
