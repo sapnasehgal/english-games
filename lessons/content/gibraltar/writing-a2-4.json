@@ -1,0 +1,82 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "When My Grandmother Was Young",
+ "task": "Write a **short story** about **somebody in your family a long time ago**: a grandparent, an aunt, your mother… **When** was it? **What happened**? Use **ago**, **for** and **from … to …**. Your story can be true or invented.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Forty Loaves of Bread",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Fifty years ago, my grandfather worked in a bakery. He worked from midnight to eight in the morning.",
+    "note": "**Who** was it? **When**? **How long** ago?"
+   },
+   {
+    "label": "What happened",
+    "text": "One night in December, the lights went out. It was completely dark! He made bread with a candle for five hours. In the morning, a woman came in and shouted, \"This isn't bread! It's a shoe!\" He looked at the table. He laughed for ten minutes.",
+    "note": "**What happened?** Use the past simple."
+   },
+   {
+    "label": "End",
+    "text": "That woman came back the next day. Two years later, she was my grandmother.",
+    "note": "How did it **end**?"
+   }
+  ]
+ },
+ "useful": [
+  "… years ago,…",
+  "He / She worked from … to …",
+  "One night in…,",
+  "for five hours",
+  "In the morning,…",
+  "Then…",
+  "Two years later,…"
+ ],
+ "think": [
+  "Who is your story about?",
+  "How long ago was it? Where did this person live or work?",
+  "What happened? What was the problem?",
+  "What was funny, sad or surprising at the end?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Who and when",
+   "starters": [
+    "… years ago, my…",
+    "He / She lived / worked…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "The problem",
+   "starters": [
+    "One day,…",
+    "Suddenly,…",
+    "for … hours"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Something surprising",
+   "starters": [
+    "In the end,…",
+    "… later,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said who the story is about and when it happened.",
+  "I used **ago** at least once.",
+  "I used **for** or **from … to …**.",
+  "My verbs are in the past.",
+  "My story has a good ending."
+ ],
+ "improve": "Add the words that somebody says in your story (for example: *\"This isn't bread! It's a shoe!\"*)."
+}

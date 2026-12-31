@@ -1,0 +1,143 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 4,
+ "title": "The Cat in the Mail Tube",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Vince, who worked in New York post offices for thirty years",
+  "script": "People think I'm making this up, but I'm not. New York really did have a mail subway. I started at the post office in the seventies, and the old guys did love to talk about it. There were steel tubes under the street, and air pushed the cans through, whoosh, thirty miles an hour. You'd drop your letters in one end, and a couple of minutes later, they'd pop out blocks away. The guys who worked the machines had a great name. They called them \"rocketeers.\" Now, everybody asks about the cat. On the opening day, in October 1897, they did send a live cat through the tube. A black one. Don't try that at home! He was dizzy when they opened the can, and he ran, but they caught him, and somebody had a nice basket ready for him. I do feel sorry for that cat. Nobody asked him if he wanted to make history. But I'll tell you something. I've waited three weeks for a birthday card from Queens. So when folks tell me that everything is faster these days, I do wonder.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was special about the system?",
+    "options": [
+     "Air moved the mail under the ground.",
+     "The mail traveled on small trains.",
+     "Cats carried the letters."
+    ],
+    "explain": "\"There were steel tubes under the street, and air pushed the cans through.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did the cat feel when he arrived?",
+    "options": [
+     "dizzy",
+     "hungry",
+     "sleepy"
+    ],
+    "explain": "\"He was dizzy when they opened the can.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The cat got away and was never seen again.",
+    "answer": "false",
+    "explain": "\"He ran, but they caught him.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Vince mention the birthday card?",
+    "options": [
+     "to say that modern mail can be slow",
+     "to explain why he left his job",
+     "to show how much he likes Queens"
+    ],
+    "explain": "\"When folks tell me that everything is faster these days, I do wonder.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Mail at Thirty Miles an Hour",
+  "paragraphs": [
+   "If you had stood on Broadway a hundred years ago and put your ear to the ground, you might have heard your letters going past. Under the street, in steel tubes, New York's mail was flying across the city at about thirty miles an hour.",
+   "The idea was simple. Workers put letters into a metal container, closed the lid, and dropped it into a tube. Compressed air did the rest. The first line in New York opened in October 1897, and the officials did want to impress their guests. The first container carried a Bible, a flag, and some important documents. Another one, according to people who were there, carried a live black cat.",
+   "Did the cat enjoy it? It certainly didn't say so. A postal worker who saw the event, Howard Connelly, wrote about it years later. He couldn't understand how the animal had survived the speed and the sharp turns, but it did survive. It was dizzy for a minute or two, tried to run away, and was quickly put into a basket. It seems that no cat was asked to do the job twice, although there are stories of other unusual passengers. One postal worker had always heard that sandwiches had traveled by tube, too. He thought it was a joke until he met one of the men who had run the machines. It did happen, the man told him. There was a famous sandwich shop near one of the stations.",
+   "The system did work, and it worked brilliantly. When Manhattan's streets were blocked by snow, the mail kept moving. A line even crossed the Brooklyn Bridge, and the men who sent the containers on their way were proudly called \"rocketeers.\" So why don't we have it now? The answer is money. The tubes were expensive to rent and to repair, and the containers could hold only so much. Trucks were cheaper, and they could go anywhere. In 1953, New York switched off the air.",
+   "Most of the tubes were simply left where they were. But don't feel too sad, because the idea isn't dead. Hospitals still send blood samples from floor to floor by tube, and some supermarkets use one to move their cash. Every few years, an engineer suggests shooting people through tubes as well. Maybe that will happen one day. If it does, somebody should ask the cat for advice."
+  ],
+  "glossary": [
+   {
+    "word": "container",
+    "meaning": "a box or can that you put things in",
+    "es": "recipiente",
+    "ca": "recipient"
+   },
+   {
+    "word": "lid",
+    "meaning": "the top part that closes a container",
+    "es": "tapa",
+    "ca": "tapa"
+   },
+   {
+    "word": "compressed",
+    "meaning": "pushed into a smaller space",
+    "es": "comprimido",
+    "ca": "comprimit"
+   },
+   {
+    "word": "dizzy",
+    "meaning": "feeling that everything is turning around",
+    "es": "mareado",
+    "ca": "marejat"
+   },
+   {
+    "word": "cash",
+    "meaning": "money in coins and bills",
+    "es": "dinero en efectivo",
+    "ca": "diners en efectiu"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What moved the containers through the tubes?",
+    "options": [
+     "air",
+     "water",
+     "small engines"
+    ],
+    "explain": "\"Compressed air did the rest.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Howard Connelly was the person who put the cat in the container.",
+    "answer": "ng",
+    "explain": "The text says only that he \"saw the event\" and wrote about it later."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the hot sandwiches?",
+    "options": [
+     "Somebody who worked there said it was true.",
+     "It was only a joke for new workers.",
+     "They destroyed one of the tubes."
+    ],
+    "explain": "\"It did happen, the man told him.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The system stopped every time it snowed.",
+    "answer": "false",
+    "explain": "\"When Manhattan's streets were blocked by snow, the mail kept moving.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did New York close the system?",
+    "options": [
+     "It cost too much.",
+     "It was too dangerous.",
+     "People stopped writing letters."
+    ],
+    "explain": "\"The answer is money.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Similar tubes are still used today.",
+    "answer": "true",
+    "explain": "\"Hospitals still send blood samples from floor to floor by tube.\""
+   }
+  ]
+ }
+}

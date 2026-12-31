@@ -1,0 +1,137 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Within an Inch of Disaster",
+ "topic": "Near misses: all but, as good as, within an inch of, very nearly",
+ "explain": [
+  "**all but** + verb or adjective = almost completely: *The ferry had **all but** sunk. It's **all but** impossible.* Careful: ***all but** two* (+ number or noun) = all except two.",
+  "**as good as** + adjective, participle or noun = practically: *The job's **as good as** finished. He **as good as** admitted it.*",
+  "**within an inch of** + noun or **-ing** = extremely near something bad: *It came **within an inch of killing** them. She was **within an inch of** tears.*",
+  "**be on the verge of / on the point of** + **-ing** = just about to: *I was **on the verge of giving** up.*",
+  "**very nearly / so nearly** are stronger than *almost*; **narrowly** goes with escapes and results: *They **narrowly** avoided a crash. The proposal was **narrowly** defeated.*"
+ ],
+ "examples": [
+  {
+   "en": "The village is **all but** empty in winter.",
+   "note": "= almost completely empty"
+  },
+  {
+   "en": "**All but** one of us laughed.",
+   "note": "= everybody except one"
+  },
+  {
+   "en": "She **as good as** told me to leave.",
+   "note": "she didn't say it directly"
+  },
+  {
+   "en": "We came **within a whisker of** winning.",
+   "note": "= very, very near"
+  }
+ ],
+ "es": "**all but** + adjetivo o verbo = *casi, prácticamente*: *casi imposible* = ***all but** impossible*; pero ***all but** one* = *todos menos uno*. **as good as** = *prácticamente*: *prácticamente terminado* = ***as good as** finished* (no compara nada). **within an inch of** = *a un paso de, por un pelo*, con **-ing**.",
+ "ca": "**all but** + adjectiu o verb = *gairebé, pràcticament*: *gairebé impossible* = ***all but** impossible*; però ***all but** one* = *tots menys un*. **as good as** = *pràcticament*: *pràcticament acabat* = ***as good as** finished* (no compara res). **within an inch of** = *a un pas de, pels pèls*, amb **-ing**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "We came within an inch of ___ the final.",
+   "options": [
+    "losing",
+    "lose",
+    "to lose"
+   ],
+   "explain": "**within an inch of** + **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "The old theatre has ___ disappeared: only the door is left.",
+   "options": [
+    "all but",
+    "nothing but",
+    "anything but"
+   ],
+   "explain": "**all but** disappeared = almost completely disappeared."
+  },
+  {
+   "type": "mcq",
+   "q": "\"Is the car repaired?\" \"As ___ as. It just needs a wash.\"",
+   "options": [
+    "good",
+    "well",
+    "near"
+   ],
+   "explain": "**as good as** (repaired) = practically."
+  },
+  {
+   "type": "gap",
+   "q": "They ___ avoided a collision. (narrow)",
+   "answer": "narrowly",
+   "explain": "**narrowly** avoid / escape / win / lose."
+  },
+  {
+   "type": "gap",
+   "q": "I was on the ___ of giving up when the phone rang. (one word)",
+   "answer": "verge",
+   "accept": [
+    "point",
+    "brink",
+    "edge"
+   ],
+   "explain": "**on the verge of** + **-ing** = about to."
+  },
+  {
+   "type": "gap",
+   "q": "He as good ___ admitted that he'd eaten it. (one word)",
+   "answer": "as",
+   "explain": "**as good as** + verb = practically."
+  },
+  {
+   "type": "fix",
+   "q": "The bomb came within an inch to kill them.",
+   "answer": "The bomb came within an inch of killing them.",
+   "explain": "**within an inch of** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "The bridge is as good than finished.",
+   "answer": "The bridge is as good as finished.",
+   "explain": "**as good as** = practically."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "all",
+    "but",
+    "impossible",
+    "to",
+    "hear",
+    "her"
+   ],
+   "answer": "It was all but impossible to hear her",
+   "accept": [
+    "It was all but impossible to hear her."
+   ],
+   "explain": "**all but** impossible = almost impossible."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "very",
+    "nearly",
+    "missed",
+    "the",
+    "last",
+    "ferry",
+    "home"
+   ],
+   "answer": "We very nearly missed the last ferry home",
+   "accept": [
+    "We very nearly missed the last ferry home."
+   ],
+   "explain": "**very nearly** comes before the verb."
+  }
+ ]
+}

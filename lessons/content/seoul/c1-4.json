@@ -1,0 +1,149 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Art of Reading the Room",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Eunji, who works at a wedding hall",
+  "script": "A wedding in Seoul can be over in forty minutes, and there's another one waiting outside, so in my job you need quick eyes. Officially, I'm in charge of flowers. Unofficially, I'm in charge of faces. Last Saturday, for example, the groom's mother told me that everything was fine. She said it twice. Now, when somebody says \"fine\" twice, it isn't exactly fine, is it? So I looked where she wasn't looking. There was an empty chair in the front row. I moved it. That's all. I didn't ask, she didn't explain, but ten minutes later, somebody put a piece of cake in my hand. My American colleague thinks that this is a bit on the spooky side. \"Why don't you just ask people?\" she says. And sometimes she's right! Last year, I noticed that a bride had been crying, and I read the room beautifully. I sent her father away, I brought her water, I stood in front of the door like a sort of bodyguard. It was hay fever. She was allergic to the flowers. My flowers! So these days I do both. I look first, and then I ask, but only one question, and only quietly. It's faster than being wrong for half an hour.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Eunji know that something was wrong with the groom's mother?",
+    "options": [
+     "She repeated that everything was fine.",
+     "She was looking at an empty chair.",
+     "She refused to eat any cake."
+    ],
+    "explain": "\"When somebody says \"fine\" twice, it isn't exactly fine\". The empty chair was where the mother wasn't looking."
+   },
+   {
+    "type": "tfng",
+    "q": "The groom's mother told Eunji who should have been sitting in the chair.",
+    "answer": "false",
+    "explain": "\"I didn't ask, she didn't explain\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What went wrong with the bride last year?",
+    "options": [
+     "Eunji read too much into her tears.",
+     "Eunji had ordered the wrong flowers.",
+     "Eunji forgot to stand by the door."
+    ],
+    "explain": "She \"read the room beautifully\", but it was only hay fever."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Eunji do now?",
+    "options": [
+     "She watches, then asks once.",
+     "She asks people directly from the start.",
+     "She leaves such problems to her colleague."
+    ],
+    "explain": "\"I look first, and then I ask, but only one question\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Art of Reading the Room",
+  "paragraphs": [
+   "You're at a friend's place. It's half past ten, the conversation is lovely, and your host has just said, for the second time, how early everybody has to get up these days. She isn't exactly throwing you out. She's smiling. But if you reach for the last piece of cake now, a Korean might say that you have no *nunchi*.",
+   "The word means something like \"eye measure.\" It's the ability to look at a room and work out, without being told, who's tired, who's angry, who's the boss and what had better not be mentioned. Children pick it up from their parents and teachers, more or less as they pick up grammar, and like grammar, it's mostly noticed when somebody gets it wrong. The Korean language has a whole toolbox for it. You can have nunchi or lack it, you can catch it, and you can even give it to somebody: that is, you can look at them in a certain way until they realize, all by themselves, that it's time to go home.",
+   "Interestingly, people who are good at this aren't usually said to have a lot of nunchi. They're said to have quick nunchi. Speed matters, because the room keeps changing. What was true when you came in may be a bit out of date by the time the coffee arrives. So you don't walk in and perform. You come in, you're quiet for a minute or so, and you look around. It's rather like listening to an orchestra before you join in, instead of arriving with a trumpet.",
+   "It sounds charming, and it often is. Somebody takes your heavy bag before you've had to ask. A quarrel is over before it has begun. But not everybody is enthusiastic. If nobody says what's wrong, then those who can't guess are left out, and they may include foreigners, shy people and anybody whose brain works in a different sort of way. Besides, a room can be read too well. One Korean columnist describes how students who disagree about politics soften their opinions, since they'll have to sit next to each other again tomorrow. That keeps the peace. Whether it's good for the discussion is another matter.",
+   "It would be wrong, though, to think that this is a purely Korean affair. The same columnist insists that there's nothing secret about it: people do this everywhere, only not always with a name for it. Your grandmother knew what kind of day you'd had from the way you closed the door. What Korean offers is a word, and words are useful. Once you've got one, you begin to see the thing itself. Tonight, perhaps, when somebody says that it's lateish and that they're \"a little bit tired,\" you'll put down the cake, find your coat and be remembered, for years, as a wonderful guest."
+  ],
+  "glossary": [
+   {
+    "word": "host",
+    "meaning": "the person who has invited you",
+    "es": "anfitriona",
+    "ca": "amfitriona"
+   },
+   {
+    "word": "pick it up",
+    "meaning": "learn it without lessons",
+    "es": "lo aprenden (sin darse cuenta)",
+    "ca": "ho aprenen (sense adonar-se'n)"
+   },
+   {
+    "word": "quarrel",
+    "meaning": "an angry argument",
+    "es": "pelea, discusión",
+    "ca": "baralla, discussió"
+   },
+   {
+    "word": "soften",
+    "meaning": "make less strong",
+    "es": "suavizan",
+    "ca": "suavitzen"
+   },
+   {
+    "word": "columnist",
+    "meaning": "somebody who writes regularly for a newspaper",
+    "es": "columnista",
+    "ca": "columnista"
+   },
+   {
+    "word": "purely",
+    "meaning": "only, completely",
+    "es": "puramente",
+    "ca": "purament"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the scene at the beginning show?",
+    "options": [
+     "People may say something without saying it.",
+     "Koreans prefer to go to bed early.",
+     "Guests shouldn't eat too much cake."
+    ],
+    "explain": "The host talks about getting up early, and means that it's time to leave."
+   },
+   {
+    "type": "mcq",
+    "q": "Why is nunchi compared with grammar?",
+    "options": [
+     "It is picked up without lessons.",
+     "It has rules that can be written down.",
+     "It is taught at school, but few people enjoy it."
+    ],
+    "explain": "Children \"pick it up from their parents and teachers\", and it's \"mostly noticed when somebody gets it wrong\"."
+   },
+   {
+    "type": "tfng",
+    "q": "According to the text, the important thing is to be fast.",
+    "answer": "true",
+    "explain": "\"Speed matters, because the room keeps changing.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The columnist wants his students to argue more openly.",
+    "answer": "ng",
+    "explain": "We read what happens in the classroom. It isn't said what the columnist wants."
+   },
+   {
+    "type": "tfng",
+    "q": "The writer believes that only Koreans can read a room.",
+    "answer": "false",
+    "explain": "\"People do this everywhere, only not always with a name for it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Which disadvantage does the writer mention?",
+    "options": [
+     "Some people are shut out because nobody explains.",
+     "Guests feel that they are being watched.",
+     "It takes too much time in daily life."
+    ],
+    "explain": "\"Those who can't guess are left out\"."
+   }
+  ]
+ }
+}

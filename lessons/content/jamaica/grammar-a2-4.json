@@ -1,0 +1,134 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 4,
+ "title": "He's Got Two Long Feathers",
+ "topic": "have got and has got",
+ "explain": [
+  "Use **have got / has got** to talk about the things that people have and what they look like: ***I've got** a bike. **She's got** brown eyes.*",
+  "Use **has got** (*'s got*) with **he, she, it**: *The bird **has got** a red beak.*",
+  "Negative: **haven't got / hasn't got**: *He **hasn't got** a coat.*",
+  "Questions: ***Have** you **got** a pen? – Yes, I **have**. / No, I **haven't**.* Don't use *do*!",
+  "It means the same as **have**, which is normal in American English: *I've got a cat = I have a cat.* For the past, use **had**: *They **had** tall hats.*"
+ ],
+ "examples": [
+  {
+   "en": "**She's got** two brothers.",
+   "note": "'s = has"
+  },
+  {
+   "en": "**Have** you **got** any questions?",
+   "note": "no do in the question"
+  },
+  {
+   "en": "We **haven't got** a garden.",
+   "note": "negative"
+  },
+  {
+   "en": "**It's got** long ears and a short tail.",
+   "note": "what an animal looks like"
+  }
+ ],
+ "es": "*have got* = *tener*: *Tengo un gato* = ***I've got** a cat*. Pregunta: *¿Tienes hermanos?* = ***Have** you **got** any brothers or sisters?* La edad va con *be*: ***I'm** twelve* (no *I've got twelve years*).",
+ "ca": "*have got* = *tenir*: *Tinc un gat* = ***I've got** a cat*. Pregunta: *Tens germans?* = ***Have** you **got** any brothers or sisters?* L'edat va amb *be*: ***I'm** twelve* (no *I've got twelve years*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My sister ___ long red hair.",
+   "options": [
+    "has got",
+    "have got",
+    "is got"
+   ],
+   "explain": "*she* → **has got**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you got a dog?",
+   "options": [
+    "Have",
+    "Do",
+    "Are"
+   ],
+   "explain": "Question: **Have** you **got**…?"
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ a car. They always take the bus.",
+   "options": [
+    "haven't got",
+    "hasn't got",
+    "don't got"
+   ],
+   "explain": "*they*, negative: **haven't got**."
+  },
+  {
+   "type": "gap",
+   "q": "This bird has ___ a very long tail.",
+   "answer": "got",
+   "explain": "**has got**."
+  },
+  {
+   "type": "gap",
+   "q": "Has your brother got a bike? – No, he ___.",
+   "answer": "hasn't",
+   "explain": "Short answer: No, he **hasn't**."
+  },
+  {
+   "type": "gap",
+   "q": "Look at that cat! It's ___ one blue eye and one green eye.",
+   "answer": "got",
+   "explain": "**It's got** = it has got."
+  },
+  {
+   "type": "fix",
+   "q": "She have got three cats.",
+   "answer": "She has got three cats.",
+   "accept": [
+    "She's got three cats."
+   ],
+   "explain": "*she* → **has got**."
+  },
+  {
+   "type": "fix",
+   "q": "Do you have got a pen?",
+   "answer": "Have you got a pen?",
+   "accept": [
+    "Do you have a pen?"
+   ],
+   "explain": "Don't use *do* with **have got**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "hasn't",
+    "got",
+    "time",
+    "for",
+    "you"
+   ],
+   "answer": "He hasn't got time for you",
+   "accept": [
+    "He hasn't got time for you."
+   ],
+   "explain": "Subject + **hasn't got**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "colour",
+    "eyes",
+    "has",
+    "she",
+    "got"
+   ],
+   "answer": "What colour eyes has she got",
+   "accept": [
+    "What colour eyes has she got?"
+   ],
+   "explain": "Question word + **has** + subject + **got**."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 4,
+ "title": "A Flyer in a School Bag",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Shelly-Ann, who coaches a girls' football team in Kingston",
+  "script": "People ask me what we need, and they expect me to say money. Well, yes. Boots would be nice, too. But what I really need is a bus. We play on Saturdays, the match is at nine, and half of my girls live on the other side of the city. What used to happen is that they simply didn't come, and I thought that they weren't serious. How wrong I was! One of them told me that she had been getting up at four to wash her uniform, because she only had one. What I did next was ring every parent with a car. Now we have the Saturday Convoy: three old cars, one taxi, and somebody's uncle with a bread van. The girls smell of toast, and they're unbeatable. You know, I was twenty when the Reggae Girlz got to the World Cup. What I remember isn't the score. It's my father shouting at the television, \"That's a girl from here!\" What I want is for every one of my players to hear somebody shout that.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Shelly-Ann say that she needs most?",
+    "options": [
+     "transport",
+     "money",
+     "boots"
+    ],
+    "explain": "\"But what I really need is a bus.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did some girls miss the matches?",
+    "options": [
+     "They had no way to get there.",
+     "They weren't interested.",
+     "Their parents didn't allow it."
+    ],
+    "explain": "\"Half of my girls live on the other side of the city.\" She needed a way to bring them."
+   },
+   {
+    "type": "tfng",
+    "q": "One player used to get up very early to wash her uniform.",
+    "answer": "true",
+    "explain": "\"She had been getting up at four to wash her uniform, because she only had one.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does she remember about the World Cup?",
+    "options": [
+     "how proud her father was",
+     "the score of the first match",
+     "the name of a player"
+    ],
+    "explain": "\"It's my father shouting at the television, \"That's a girl from here!\"\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Flyer That Saved a Team",
+  "paragraphs": [
+   "What do you do with the papers that your children bring home from school? Most parents put them on the fridge and forget them. In early 2014, Cedella Marley looked at a flyer that her youngest son had got from his football coach. It asked for help for a team that she had hardly heard of: the Jamaican women's national team.",
+   "What she discovered made her angry. Jamaica had women who could play, but the funding had been cut, and the team had more or less stopped existing. It didn't even have a place in the world ranking. \"Why?\" she asked, and nobody gave her an answer that she liked.",
+   "Cedella is a singer, a businesswoman and the eldest daughter of Bob Marley, who loved football almost as much as music. What she did was use everything she had. She recorded a song, \"Strike Hard\", with her brothers. She started a crowdfunding campaign, rang people who found it difficult to say no, and brought money and attention to the team. What she couldn't do was play for them. The Reggae Girlz failed to qualify for the 2015 World Cup, and the easiest thing would have been to stop there.",
+   "She didn't, and neither did they. The coach, Hue Menzies, worked without a salary. Then, in October 2018, came the match that decided everything. Against Panama, it was 2–2 after extra time, so it went to penalties. Cedella couldn't bear to watch, and her children had to tell her what was happening. When Dominique Bond-Flasza scored the last one, Jamaica became the first Caribbean country to reach a Women's World Cup.",
+   "In France, in 2019, they lost all three of their matches. What people remember, though, is that they were there. Four years later, they went back and reached the last sixteen, while some of the giants of women's football, such as Brazil, were already on their way home. It's tempting to say that a song or a famous name saved the team. But what really changed its story was smaller than that. Somebody read a piece of paper to the end."
+  ],
+  "glossary": [
+   {
+    "word": "flyer",
+    "meaning": "a sheet of paper with information or an advertisement",
+    "es": "folleto, octavilla",
+    "ca": "fullet, octaveta"
+   },
+   {
+    "word": "funding",
+    "meaning": "money for a particular purpose",
+    "es": "financiación",
+    "ca": "finançament"
+   },
+   {
+    "word": "crowdfunding",
+    "meaning": "collecting small amounts of money from many people, usually online",
+    "es": "micromecenazgo",
+    "ca": "micromecenatge"
+   },
+   {
+    "word": "qualify",
+    "meaning": "win the right to take part in a competition",
+    "es": "clasificarse",
+    "ca": "classificar-se"
+   },
+   {
+    "word": "tempting",
+    "meaning": "attractive, although it may not be right",
+    "es": "tentador",
+    "ca": "temptador"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the situation of the team in early 2014?",
+    "options": [
+     "It hardly existed any more.",
+     "It had just won an important match.",
+     "It was looking for a new coach."
+    ],
+    "explain": "\"The funding had been cut, and the team had more or less stopped existing.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Cedella Marley's help took the team to the 2015 World Cup.",
+    "answer": "false",
+    "explain": "\"The Reggae Girlz failed to qualify for the 2015 World Cup.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Hue Menzies was paid for his work as a coach.",
+    "answer": "false",
+    "explain": "\"The coach, Hue Menzies, worked without a salary.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Cedella Marley had played football as a child.",
+    "answer": "ng",
+    "explain": "The text says that her father loved football, but nothing about her own childhood."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did her children tell her about the penalties?",
+    "options": [
+     "She was too nervous to look.",
+     "She was in another country.",
+     "She was recording a song."
+    ],
+    "explain": "\"Cedella couldn't bear to watch.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What, in the writer's opinion, made the difference?",
+    "options": [
+     "One person paid attention to something small.",
+     "A famous name opened every door.",
+     "The song became a hit."
+    ],
+    "explain": "\"Somebody read a piece of paper to the end.\""
+   }
+  ]
+ }
+}

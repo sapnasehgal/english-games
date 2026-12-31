@@ -1,0 +1,150 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 4,
+ "title": "The Actor Who Played a General",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Odette, a professional lookalike",
+  "script": "I'm not going to tell you whom I look like. You'll see it in a second, everyone does, there's a little pause and then the eyebrows go up. She's a singer, she's very famous, and I'm a dental nurse from Luton. I do about thirty evenings a year. Weddings, car showrooms, once a funeral, and that was a misunderstanding. The rules are quite strict. I never sign her name, I never sing, and if somebody asks me straight out, I tell the truth. I'm supposed to pass for her across a room, not across a table. The odd thing is what it does to people. They stand up straighter. They tell me things. A man in a car showroom told me that he was going to leave his job, and I thought, \"I clean teeth, love. Why me?\" And it does something to me, too, I have to admit. For three hours, whatever I say is interesting. Then I take off the wig in the ladies', and I queue for the bus, and nobody moves up. My husband always asks the same question when I come in: \"Who are you tonight?\" And I say, \"I'm whoever's putting the kettle on.\" It's a joke, but only just. You'd be surprised how long it takes to come back.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Odette mean by \"across a room, not across a table\"?",
+    "options": [
+     "People may be fooled from a distance, but not in conversation.",
+     "She works only at very large events.",
+     "She isn't allowed to eat with the guests."
+    ],
+    "explain": "\"If somebody asks me straight out, I tell the truth.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The famous singer knows about Odette's work.",
+    "answer": "ng",
+    "explain": "Odette doesn't mention any contact with the singer."
+   },
+   {
+    "type": "mcq",
+    "q": "What strikes her about the people she meets?",
+    "options": [
+     "They treat her words as important.",
+     "They usually see through her at once.",
+     "They are disappointed when she won't sing."
+    ],
+    "explain": "\"They tell me things\", and \"whatever I say is interesting\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What is difficult for Odette?",
+    "options": [
+     "becoming an ordinary person again",
+     "remembering the rules of the job",
+     "explaining the job to her husband"
+    ],
+    "explain": "\"You'd be surprised how long it takes to come back.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Actor Who Played a General",
+  "paragraphs": [
+   "On the morning of 27 May 1944, a crowd of officers stood on the airfield at Gibraltar, polished to the last button. A plane circled the Rock, took its time and landed. Out came a small, straight man in a black beret, who saluted in all directions, asked a question or two without waiting for the answers, and was driven off to have breakfast with the governor. Everybody recognised him. General Montgomery was the most famous soldier in the British army.",
+   "Montgomery himself was in England, and presumably having breakfast there. The man in the car was Lieutenant M. E. Clifton James of the Royal Army Pay Corps, a department that deals with wages. In civilian life he was an actor, though not one of whom many people had heard. His one great part had come to him by accident, when somebody noticed how remarkably like the general he looked. Shortly afterwards, he had received a telephone call from a film star in uniform, who invited him to an interview under the guise of making army films. It turned out to be a slightly larger production.",
+   "The Allies were about to land in France. The Germans knew that they were coming, but not where or when, and it was widely assumed that nothing would start without Montgomery. If he were seen in the Mediterranean at the end of May, then surely the invasion couldn't be near, or it would take place somewhere else. So for some weeks, James was sent to study his model at close quarters. He learned the walk, the wave and the sharp little questions. He was told what the general ate for breakfast. He was also told that the general neither smoked nor drank, and that he, James, had therefore just given up both.",
+   "There remained one problem. James had lost a finger in the First World War, and Montgomery, who was forever waving, was known to have ten. A false one was made out of cotton wool and sticking plaster. The future of Europe, one might say with only a little exaggeration, was going to be waved at by a bandage.",
+   "He was, by his own account, sick with fear. Left alone for a moment in the governor's house, he could have screamed. Then somebody came in with a tray, and the general turned round. In the garden, the governor, who was in on the secret, walked up and down with him in full view of a number of people who supposedly had no interest in the conversation. Before long, the visit had been reported to Berlin. Whether it made any difference is another matter. There were so many false reports in the air by then that one more may simply have been added to the pile.",
+   "And afterwards? After one more stop, in Algiers, the uniform was folded and put away, together with the finger. A tired man in a lieutenant's jacket was led out by the back door and flown home, sworn to silence, to his desk and other people's wages. After the war, he looked for work on the stage, and discovered that he had given too good a performance. Nobody wanted James. They only wanted the general. So he wrote a book, *I Was Monty's Double*, and in 1958 it was made into a film with two leading roles: the famous commander, and the unknown actor who poses as him. James was offered both. It isn't given to many people to play themselves, let alone to be the second-best-known person in the part."
+  ],
+  "glossary": [
+   {
+    "word": "saluted",
+    "meaning": "raised a hand to the head, as soldiers do",
+    "es": "saludó (militarmente)",
+    "ca": "va saludar (militarment)"
+   },
+   {
+    "word": "wages",
+    "meaning": "money that people are paid for their work",
+    "es": "sueldos",
+    "ca": "sous"
+   },
+   {
+    "word": "presumably",
+    "meaning": "probably, as you'd expect",
+    "es": "presumiblemente",
+    "ca": "presumiblement"
+   },
+   {
+    "word": "bandage",
+    "meaning": "a piece of cloth that covers an injury",
+    "es": "venda",
+    "ca": "bena"
+   },
+   {
+    "word": "pile",
+    "meaning": "many things on top of one another",
+    "es": "montón",
+    "ca": "pila"
+   },
+   {
+    "word": "sworn to silence",
+    "meaning": "having promised to tell nobody",
+    "es": "obligado a guardar silencio",
+    "ca": "obligat a guardar silenci"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the purpose of the visit to Gibraltar?",
+    "options": [
+     "to make the enemy draw the wrong conclusion",
+     "to raise the spirits of the soldiers",
+     "to test the defences of the Rock"
+    ],
+    "explain": "If Montgomery was in the Mediterranean, \"then surely the invasion couldn't be near\"."
+   },
+   {
+    "type": "tfng",
+    "q": "James was told the truth when he was first contacted.",
+    "answer": "false",
+    "explain": "He was invited \"under the guise of making army films\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the scene with the tray show?",
+    "options": [
+     "He was calm as soon as he had an audience.",
+     "He was hungry after the long flight.",
+     "He had forgotten how the general ate."
+    ],
+    "explain": "Alone, \"he could have screamed\". With somebody in the room, \"the general turned round\"."
+   },
+   {
+    "type": "tfng",
+    "q": "It is certain that the trick changed the course of the war.",
+    "answer": "false",
+    "explain": "\"Whether it made any difference is another matter.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Montgomery enjoyed the film about his double.",
+    "answer": "ng",
+    "explain": "The text tells us nothing about his opinion."
+   },
+   {
+    "type": "mcq",
+    "q": "What was the unhappy side of his success?",
+    "options": [
+     "People saw only the general in him.",
+     "People thought that he had been a spy.",
+     "People didn't believe his story."
+    ],
+    "explain": "\"Nobody wanted James. They only wanted the general.\""
+   }
+  ]
+ }
+}

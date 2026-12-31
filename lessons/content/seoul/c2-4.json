@@ -1,0 +1,150 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 4,
+ "title": "26 Korean Words Walk into a Dictionary",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Taeyang, who names new products",
+  "script": "I make up words for a living. Ice creams, apps, once a mop. Everybody thinks you sit there with a coffee and wait for inspiration, and really you sit there with a list of four hundred terrible names and cross them out. My favorite failure was a pillow for the subway. We had a brilliant word for it. Half \"commute,\" half \"snooze\": the Snoomute. I loved it. I'd have married it. We tested it on thirty people, and twenty-eight of them asked what it was supposed to do to the pillow. Now compare that with my niece. She's five. One evening she'd put her shoes on the wrong feet, and she looked down and announced that she had been \"unfooted.\" The whole family says it now. If you get off at the wrong station, you're unfooted. If the oven dies on Christmas Eve, everybody's unfooted. My boss used it in a meeting last month, and he's never even met her! So why does hers live and mine die? I think I've finally got it. I was trying to sell something, and she was trying to say something. A word needs a hole to fall into. You can print it on ten million pillows, but if nobody was missing it, it's just a noise with a logo.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was wrong with \"Snoomute\"?",
+    "options": [
+     "People couldn't tell what it meant.",
+     "Another company had already used it.",
+     "It sounded rude in English."
+    ],
+    "explain": "\"Twenty-eight of them asked what it was supposed to do to the pillow.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When does Taeyang's family use \"unfooted\"?",
+    "options": [
+     "when things don't go as they should",
+     "when somebody loses their shoes",
+     "when a child invents something"
+    ],
+    "explain": "The wrong station, the broken oven: something has gone wrong."
+   },
+   {
+    "type": "tfng",
+    "q": "Taeyang's boss knows where the word \"unfooted\" comes from.",
+    "answer": "ng",
+    "explain": "He has \"never even met her\", but nobody says whether he knows the story."
+   },
+   {
+    "type": "mcq",
+    "q": "What is Taeyang's theory about new words?",
+    "options": [
+     "They survive if people need them.",
+     "They survive if they are printed often enough.",
+     "They survive if they come from children."
+    ],
+    "explain": "\"A word needs a hole to fall into.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "26 Korean Words Walk into a Dictionary",
+  "paragraphs": [
+   "In September 2021, the *Oxford English Dictionary* opened its door, and twenty-six Korean words walked in. Until then, visitors from Korea had arrived one at a time. *Kimchi*, which had been turning up in English books since 1888, had to wait until 1976 to be let in. Now there was suddenly a crowd in the hall, and half of it smelled of barbecue. There was *bulgogi*, *galbi* and *samgyeopsal*. There was *mukbang*, a video of somebody eating an enormous amount of food while talking to the camera. And there was *daebak*, an expression of delight, which, given the circumstances, seems fair.",
+   "People who worry about the English language, and there are always people who worry about the English language, asked what these words were doing there. It's a reasonable question, and the answer is simple: they were there already. A dictionary doesn't invite words. It's more like a very patient neighbor who stands behind the curtain, writes down who comes home with whom, and only after years of evidence says, \"I believe they live here.\"",
+   "Some of the newcomers were not, in fact, new to English at all. Take *skinship*. It looks like a typing error, and it means closeness through touch: holding hands, or a parent's arm around a child. It was put together from *skin* and *kinship*, first in Japan and then in Korea, and it was sent home decades later with a new coat and an accent. Or take *fighting!* In Seoul, nobody who shouts this at you before an exam wishes you a black eye. It means \"Go for it, you can do it!\" Every part of it is English, and no English person would have understood it.",
+   "The prize, however, goes to *chimaek*. It's fried chicken with beer, and here is how it was made. Korean borrowed the English word *chicken*, turned it into *chikin* and, in the process, fried it: the word can't be used for the bird. Then it cut off the first syllable and glued it to the first syllable of *maekju*, which is beer. The result became famous all over Asia thanks to a television series whose heroine couldn't live without it, and it finally landed in the *Oxford English Dictionary*. An English chicken went abroad, was fried, had a drink and came back as a celebrity.",
+   "Even the spelling has a story. The dictionary didn't choose the form that's closest to the Korean, which would be *meokbang*. It chose *mukbang*, because that's what millions of English speakers had been typing under the videos. Nobody had asked them to vote. They'd voted anyway.",
+   "And that is what's really new about this list. For a long time, English was something that was made in a few places and delivered to all the others. Many of these words were first used in English by newspapers in Asia, written by and for people whose mother tongue wasn't English, and who needed a word that afternoon. They didn't ask for permission. They reached into the nearest language, took whatever fitted, glued it to something else if necessary, and carried on with their sentence. If you've ever done the same, and felt slightly guilty about it, you may stop now. You weren't making a mistake. You were early."
+  ],
+  "glossary": [
+   {
+    "word": "delight",
+    "meaning": "great pleasure",
+    "es": "alegría, placer",
+    "ca": "alegria, plaer"
+   },
+   {
+    "word": "evidence",
+    "meaning": "facts that show that something is true",
+    "es": "pruebas",
+    "ca": "proves"
+   },
+   {
+    "word": "kinship",
+    "meaning": "a family relationship",
+    "es": "parentesco",
+    "ca": "parentiu"
+   },
+   {
+    "word": "syllable",
+    "meaning": "a part of a word with one vowel sound",
+    "es": "sílaba",
+    "ca": "síl·laba"
+   },
+   {
+    "word": "glued",
+    "meaning": "stuck together, as with glue",
+    "es": "pegó",
+    "ca": "va enganxar"
+   },
+   {
+    "word": "heroine",
+    "meaning": "the main female character",
+    "es": "protagonista, heroína",
+    "ca": "protagonista, heroïna"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer compare the dictionary to a neighbor behind a curtain?",
+    "options": [
+     "It observes before it records.",
+     "It likes to spread gossip about words.",
+     "It would prefer to keep strangers out."
+    ],
+    "explain": "Only \"after years of evidence\" does it say, \"I believe they live here.\""
+   },
+   {
+    "type": "tfng",
+    "q": "\"Kimchi\" was the first Korean word ever used in English.",
+    "answer": "ng",
+    "explain": "We only learn when it began to appear and when it entered the dictionary."
+   },
+   {
+    "type": "mcq",
+    "q": "What do \"skinship\" and \"fighting!\" have in common?",
+    "options": [
+     "English parts were given a new meaning in Asia.",
+     "Both words describe friendship between children.",
+     "Both were first used in television series."
+    ],
+    "explain": "They have English parts, but \"no English person would have understood\" the result."
+   },
+   {
+    "type": "tfng",
+    "q": "In Korean, \"chikin\" can also mean a living bird.",
+    "answer": "false",
+    "explain": "\"The word can't be used for the bird.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The dictionary spelled \"mukbang\" in the way that English speakers were already using.",
+    "answer": "true",
+    "explain": "It's what they \"had been typing under the videos\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"You were early\"?",
+    "options": [
+     "Today's mistake may be tomorrow's English.",
+     "Learners often start to speak too soon.",
+     "Good learners look words up at once."
+    ],
+    "explain": "Many words on the list were first used in English by people \"whose mother tongue wasn't English\"."
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Celebration That I'll Never Forget",
+ "task": "Talk about **a party, a wedding, a birthday or another celebration** that you'll never forget. Say **what it was**, **what went wrong or surprised you, and why**, and **what makes a good celebration**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Gareth",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Happy Birthday in the Lift",
+  "parts": [
+   {
+    "label": "The occasion",
+    "text": "My grandmother's eightieth birthday was supposed to be very elegant. It was in a restaurant on the ninth floor, with white tablecloths, and we had all been told to wear proper shoes.",
+    "note": "**What** was it? What was supposed to happen?"
+   },
+   {
+    "label": "What went wrong",
+    "text": "Seven of us took the lift, including my grandmother and the cake. Due to a power cut, it stopped between the fifth and the sixth floor. We were in there for an hour and ten minutes. Since we had the cake, we ate it. As nobody had a knife, we used my uncle's bank card. My grandmother told us how she'd met my grandfather, and it wasn't the story that we'd always been told.",
+    "note": "What **surprised** you or went wrong? **Why**?"
+   },
+   {
+    "label": "What makes it good",
+    "text": "When the doors opened, sixty people were waiting for us, and we didn't want to get out. I've forgotten the restaurant and the speeches. So I think that a good celebration needs a small room, good people and nobody looking at the time. The power cut is optional. Thank you.",
+    "note": "What makes a celebration **good**, in your opinion?"
+   }
+  ]
+ },
+ "useful": [
+  "It was supposed to be…",
+  "Due to…,",
+  "Since we had…,",
+  "As nobody…,",
+  "because of…",
+  "It turned out that…",
+  "What I remember best is…",
+  "A good celebration needs…"
+ ],
+ "think": [
+  "Which celebration will you talk about?",
+  "What was supposed to happen? What really happened?",
+  "Why did it go wrong, or why was it special?",
+  "What makes a celebration good?"
+ ],
+ "cards": [
+  {
+   "label": "The occasion",
+   "hint": "What? Where? The plan?"
+  },
+  {
+   "label": "What went wrong",
+   "hint": "due to / since / as"
+  },
+  {
+   "label": "What makes it good",
+   "hint": "My opinion"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained what happened and why.",
+  "I used at least two of these: **because of, due to, as, since, so as not to**.",
+  "I gave my opinion about good celebrations.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you prefer a big wedding or a very small one? Why?",
+  "Why do famous people sometimes keep their weddings secret?",
+  "What happens at a wedding in your country? What often goes wrong?",
+  "Is a day better when everything goes according to plan?"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Fifty Years Ago",
+ "topic": "time words: ago, for, from … to …, in",
+ "explain": [
+  "Use **ago** with the past simple. It means *before now*, and it comes **after** the time: *I moved here **three years ago**.*",
+  "Use **for** to say how long: *We lived there **for eleven years**.*",
+  "Use **from … to …** for the start and the end: *He slept **from nine to three**. I lived there **from 1968 to 1979**.*",
+  "Use **in** for years, months and seasons, **on** for dates and days, **at** for times: ***in** 1841, **in** winter, **on** 1 August, **at** midnight.*",
+  "To ask, use **When** or **How long ago**: *How long **ago** did you move? – Two weeks **ago**.*"
+ ],
+ "examples": [
+  {
+   "en": "My grandma was born **eighty years ago**.",
+   "note": "time + ago"
+  },
+  {
+   "en": "It rained **for three days**.",
+   "note": "how long"
+  },
+  {
+   "en": "The shop is open **from** nine **to** five.",
+   "note": "start and end"
+  },
+  {
+   "en": "The party is **on** 5 May **at** four o'clock.",
+   "note": "on + date, at + time"
+  }
+ ],
+ "es": "*hace tres años* = *three years **ago*** (el tiempo va antes de *ago*). *durante once años* = ***for** eleven years*. *de nueve a tres* = ***from** nine **to** three*. *en 1994* = ***in** 1994*, pero *el 1 de agosto* = ***on** 1 August*.",
+ "ca": "*fa tres anys* = *three years **ago*** (el temps va abans de *ago*). *durant onze anys* = ***for** eleven years*. *de nou a tres* = ***from** nine **to** three*. *el 1994* = ***in** 1994*, però *l'1 d'agost* = ***on** 1 August*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I started school five years ___.",
+   "options": [
+    "ago",
+    "before",
+    "for"
+   ],
+   "explain": "Time + **ago**."
+  },
+  {
+   "type": "mcq",
+   "q": "We waited ___ two hours.",
+   "options": [
+    "for",
+    "ago",
+    "from"
+   ],
+   "explain": "How long: **for** two hours."
+  },
+  {
+   "type": "mcq",
+   "q": "The museum is open ___ ten to six.",
+   "options": [
+    "from",
+    "for",
+    "in"
+   ],
+   "explain": "**from** … **to** …"
+  },
+  {
+   "type": "gap",
+   "q": "My brother was born ___ 2019.",
+   "answer": "in",
+   "explain": "Year: **in**."
+  },
+  {
+   "type": "gap",
+   "q": "The light first shone ___ 1 August 1841.",
+   "answer": "on",
+   "explain": "Date: **on**."
+  },
+  {
+   "type": "gap",
+   "q": "My dad works from Monday ___ Friday.",
+   "answer": "to",
+   "accept": [
+    "until",
+    "till"
+   ],
+   "explain": "**from** … **to** …"
+  },
+  {
+   "type": "fix",
+   "q": "I saw her ago two days.",
+   "answer": "I saw her two days ago.",
+   "explain": "**ago** comes after the time."
+  },
+  {
+   "type": "fix",
+   "q": "He lived there during ten years.",
+   "answer": "He lived there for ten years.",
+   "explain": "To say how long, use **for**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "moved",
+    "out",
+    "about",
+    "thirty",
+    "years",
+    "ago"
+   ],
+   "answer": "They moved out about thirty years ago",
+   "accept": [
+    "They moved out about thirty years ago."
+   ],
+   "explain": "Time + **ago** at the end."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "ago",
+    "did",
+    "you",
+    "start",
+    "school"
+   ],
+   "answer": "How long ago did you start school",
+   "accept": [
+    "How long ago did you start school?"
+   ],
+   "explain": "**How long ago did** + subject + verb."
+  }
+ ]
+}

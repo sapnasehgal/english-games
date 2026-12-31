@@ -1,0 +1,149 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 4,
+ "title": "The Competition for Doing Nothing",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Morgan, a radio reporter who took part in a very quiet competition",
+  "script": "I've run a marathon. I've interviewed a man while he was fighting a crocodile. So I thought, how hard can it be to sit on a mat for ninety minutes? It was the hardest thing I've ever done. This is Seoul's Space-Out Competition, and the rules are simple: no phone, no talking, no laughing, and no falling asleep. There's no point in cheating, because every fifteen minutes somebody checks your heart. If it's calm and steady, you're doing well. Mine sounded like a drum solo. The first ten minutes were lovely. Then a fly landed on my nose. I couldn't help thinking about it. Then I couldn't help thinking about not thinking about it. The man next to me was dressed as a watermelon, and he was magnificent. Nothing moved, not even his eyes. I was out after thirty-eight minutes, because I laughed. But it was worth traveling all that way, honestly. I hadn't been bored for years. I'd forgotten how interesting it is.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did Morgan think before the competition?",
+    "options": [
+     "It would be easy.",
+     "It would be dangerous.",
+     "It would be boring to watch."
+    ],
+    "explain": "\"How hard can it be to sit on a mat for ninety minutes?\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the judges check her heart?",
+    "options": [
+     "to see how calm she was",
+     "to see if she was healthy",
+     "to wake her up"
+    ],
+    "explain": "\"If it's calm and steady, you're doing well.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The man in the watermelon costume won the competition.",
+    "answer": "ng",
+    "explain": "Morgan says that he \"was magnificent\", but she doesn't say who won."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Morgan say about being bored?",
+    "options": [
+     "It was more interesting than she remembered.",
+     "It was the worst part of the trip.",
+     "It made her want to run again."
+    ],
+    "explain": "\"I hadn't been bored for years. I'd forgotten how interesting it is.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "And the Winner Is… Doing Nothing",
+  "paragraphs": [
+   "On a spring day in Seoul, a crowd gathers around a group of people on yoga mats. There is a firefighter in uniform, somebody in a sauna outfit, and a person dressed as a watermelon. A whistle blows, and then, for an hour and a half, nothing happens. Nothing at all. The crowd is fascinated.",
+   "The Space-Out Competition was started in 2014 by an artist who goes by the name of Woopsyang. She had burned out. She went to her studio every day, but it was no use trying to paint, and she felt guilty about doing nothing. Then she looked around and noticed something odd. Everybody was working hard, and nobody dared to stop, because nobody else was stopping. What if people did nothing together? Then no one would have to feel guilty.",
+   "It sounds like a joke, but there are strict rules. You can't check your phone, chat, laugh, sing, or fall asleep. If you do, you're out. If you need something, there's no point in calling for help. You hold up a colored card, and somebody brings you water or even gives you a short massage. In 2024, the first person was sent off after only thirty-five minutes.",
+   "Choosing a winner is harder than it looks, since everybody is doing the same thing: nothing. So there are two scores. The audience votes for the people who are spacing out most beautifully. Then the judges look at the ten favorites and compare their heart rates, which are measured every fifteen minutes. The steadier the heart, the better the chance. The champion takes home a trophy that looks like Rodin's famous statue *The Thinker*, wearing a traditional Korean hat.",
+   "Is it worth turning rest into a contest? You can't help smiling at the idea. People who are tired of competing travel across the country to compete. But perhaps that's the clever part. Tell busy people to relax, and they'll say that they haven't got time. Tell them that there's a trophy, and they'll be there at nine. By the end of the afternoon, dozens of people have sat still in the middle of one of the busiest cities on earth. And for once, nobody has asked them what they've achieved."
+  ],
+  "glossary": [
+   {
+    "word": "fascinated",
+    "meaning": "extremely interested",
+    "es": "fascinada",
+    "ca": "fascinada"
+   },
+   {
+    "word": "burned out",
+    "meaning": "become exhausted from working too much",
+    "es": "agotado por el trabajo",
+    "ca": "esgotat per la feina"
+   },
+   {
+    "word": "guilty",
+    "meaning": "feeling bad because you think that you've done something wrong",
+    "es": "culpable",
+    "ca": "culpable"
+   },
+   {
+    "word": "dared",
+    "meaning": "was brave enough to do something",
+    "es": "se atrevía",
+    "ca": "gosava"
+   },
+   {
+    "word": "steadier",
+    "meaning": "more regular, changing less",
+    "es": "más estable",
+    "ca": "més estable"
+   },
+   {
+    "word": "trophy",
+    "meaning": "a prize, often a cup or a statue",
+    "es": "trofeo",
+    "ca": "trofeu"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Woopsyang start the competition?",
+    "options": [
+     "She wanted people to rest without feeling guilty.",
+     "She needed ideas for her paintings.",
+     "She wanted to be famous."
+    ],
+    "explain": "\"What if people did nothing together? Then no one would have to feel guilty.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Participants may ask for water during the competition.",
+    "answer": "true",
+    "explain": "\"You hold up a colored card, and somebody brings you water.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who chooses the ten favorites?",
+    "options": [
+     "the audience",
+     "the judges",
+     "the artist"
+    ],
+    "explain": "\"The audience votes\", and then \"the judges look at the ten favorites\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Every champion receives money as well as a trophy.",
+    "answer": "ng",
+    "explain": "The text mentions only the trophy."
+   },
+   {
+    "type": "tfng",
+    "q": "A heart rate that goes up and down is an advantage.",
+    "answer": "false",
+    "explain": "\"The steadier the heart, the better the chance.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer find funny about the idea?",
+    "options": [
+     "People compete in order to escape from competition.",
+     "People pay a lot of money to sit still.",
+     "People fall asleep before the start."
+    ],
+    "explain": "\"People who are tired of competing travel across the country to compete.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 4,
+ "title": "The Rent Was a Falcon",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Bianca, who tells the story of the falcon to tourists in Valletta",
+  "script": "Gather round, everybody, and watch out for the pigeon. No, that isn't our falcon, although he'd like you to think so. Now, imagine that you're a knight. You've lost your home, and you've been sailing around for years with all your furniture. Then an emperor says, \"I've got three islands that you could have.\" Wonderful! What's the price? \"One falcon a year.\" One bird? Where do I sign? Well, read the small print. He'll give you Malta on condition that you also take Tripoli, a city in North Africa surrounded by enemies. It's a bit like being offered a free house, provided that you look after the neighbour's crocodile. And here's the part that I love. Everybody has heard of the one falcon. But a Maltese historian looked at the old letters, and they say six! Six falcons, every year. So the most famous rent in history might be wrong, even if every guidebook repeats it. Even if I repeat it myself, twice a day.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Bianca joke about at the beginning?",
+    "options": [
+     "a pigeon that isn't a falcon",
+     "a tourist who is late",
+     "a knight who has lost his way"
+    ],
+    "explain": "\"No, that isn't our falcon, although he'd like you to think so.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she mention a crocodile?",
+    "options": [
+     "to explain that the offer had a dangerous part",
+     "to describe an animal in Tripoli",
+     "to say what the emperor kept as a pet"
+    ],
+    "explain": "It's like \"a free house, provided that you look after the neighbour's crocodile\": Tripoli was the crocodile."
+   },
+   {
+    "type": "tfng",
+    "q": "The knights were happy with the condition about Tripoli.",
+    "answer": "ng",
+    "explain": "Bianca describes the condition, but she doesn't say how the knights felt about it."
+   },
+   {
+    "type": "mcq",
+    "q": "What does she say about the number of falcons?",
+    "options": [
+     "The popular story may be mistaken.",
+     "Nobody has ever studied it.",
+     "It changed every year."
+    ],
+    "explain": "\"So the most famous rent in history might be wrong.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Cheapest Rent in History?",
+  "paragraphs": [
+   "What would you pay for an island with a warm climate and a view of the sea on every side? In 1530, the Knights of St John got Malta, its sister island Gozo and a city in Africa. The Emperor Charles V, who owned all three, asked for very little in return: every year, the knights had to send a falcon to his viceroy, the man who ruled Sicily for him. It sounds like the best deal in history. The knights weren't so sure.",
+   "They had been homeless for more than seven years. In 1522, an Ottoman army had driven them from the island of Rhodes, and since then they had been moving from one port to another. When the emperor offered them Malta, they didn't pack their bags. They sent eight men to look at it first. The report was not encouraging. It described a dry, rocky island with little water, hardly any trees and few people. Even if you love stones, it's hard to fall in love with that.",
+   "There was also a catch. The knights could have the islands on condition that they defended Tripoli as well, a city on the African coast that was almost impossible to hold. They argued about it for years. In the end, they had nowhere else to go, so they accepted, and in 1551, they lost Tripoli, just as they had feared.",
+   "And the falcon? As long as the knights ruled Malta, it was delivered every autumn, around the feast of All Saints. It was never about the money, of course. A falcon was a gift between princes, and it carried a message: this island still belongs to somebody else, even if we live here.",
+   "Yet the falcon has kept one last secret. According to a Maltese historian, letters from the 18th century speak of not one bird, but six. The \"one falcon\" that we all know may come from a book that was printed in 1858. The knights are long gone, but the bird has become more famous than any of them. Whether there was one or six, no landlord has ever been paid with a better story."
+  ],
+  "glossary": [
+   {
+    "word": "homeless",
+    "meaning": "without a home",
+    "es": "sin hogar",
+    "ca": "sense llar"
+   },
+   {
+    "word": "encouraging",
+    "meaning": "giving you hope",
+    "es": "alentador",
+    "ca": "encoratjador"
+   },
+   {
+    "word": "catch",
+    "meaning": "a hidden problem or disadvantage",
+    "es": "trampa, inconveniente oculto",
+    "ca": "trampa, inconvenient amagat"
+   },
+   {
+    "word": "ruled",
+    "meaning": "had power over a country",
+    "es": "gobernaron",
+    "ca": "van governar"
+   },
+   {
+    "word": "feast",
+    "meaning": "a religious day of celebration",
+    "es": "festividad",
+    "ca": "festivitat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the knights do when they were offered Malta?",
+    "options": [
+     "They sent people to inspect it.",
+     "They moved there at once.",
+     "They refused politely."
+    ],
+    "explain": "\"They sent eight men to look at it first.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The report said that Malta had plenty of water.",
+    "answer": "false",
+    "explain": "It described \"a dry, rocky island with little water\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was \"the catch\"?",
+    "options": [
+     "They had to defend another place, too.",
+     "The falcon was very hard to find.",
+     "The rent went up every year."
+    ],
+    "explain": "\"The knights could have the islands on condition that they defended Tripoli as well.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The knights lost Tripoli in the end.",
+    "answer": "true",
+    "explain": "\"In 1551, they lost Tripoli, just as they had feared.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The falcons were trained for a whole year before they were sent.",
+    "answer": "ng",
+    "explain": "The text says nothing about training the falcons."
+   },
+   {
+    "type": "mcq",
+    "q": "What did the falcon mean, according to the writer?",
+    "options": [
+     "The island still belonged to the emperor.",
+     "The knights were rich.",
+     "The emperor loved hunting."
+    ],
+    "explain": "\"This island still belongs to somebody else, even if we live here.\""
+   }
+  ]
+ }
+}

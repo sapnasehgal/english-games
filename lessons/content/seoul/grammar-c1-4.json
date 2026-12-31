@@ -1,0 +1,135 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 4,
+ "title": "A Bit on the Late Side",
+ "topic": "Being vague on purpose: sort of, a bit on the … side, not exactly, -ish",
+ "explain": [
+  "**-ish** after adjectives, numbers and times = more or less: *It's **lateish**. He's **fortyish**. Come at **eightish**.* It's informal.",
+  "**sort of / kind of** make a word less exact: *like a **sort of** bodyguard; I **kind of** agree.* As an answer: *\"Did you like it?\" \"**Sort of**.\"*",
+  "**a bit on the + adjective + side** = rather too much of it: *The soup is **a bit on the salty side**.* It's a polite way to criticize.",
+  "**not exactly** says no softly, or with a smile: *She's **not exactly** throwing you out. He's **not exactly** a genius.* (= he isn't very clever)",
+  "**something like, more or less, or so** make numbers and meanings approximate: *It means **something like** \"eye measure.\" For **a minute or so**.* **or so** comes after the number."
+ ],
+ "examples": [
+  {
+   "en": "The room was **smallish**, but nice.",
+   "note": "= rather small"
+  },
+  {
+   "en": "Your essay is **a bit on the short side**.",
+   "note": "= too short, said politely"
+  },
+  {
+   "en": "\"Are you tired?\" \"**Sort of**.\"",
+   "note": "= yes and no"
+  },
+  {
+   "en": "It'll take **an hour or so**.",
+   "note": "= about an hour"
+  }
+ ],
+ "es": "El inglés es vago por educación: **a bit on the salty side** = *un pelín salado*; **not exactly** = *no es que sea precisamente…*; **eightish** = *a eso de las ocho*; **sort of** = *más o menos, una especie de*. Cuidado: **or so** va detrás: *una hora más o menos* = *an hour **or so***.",
+ "ca": "L'anglès és vague per educació: **a bit on the salty side** = *una mica massa salat*; **not exactly** = *no és que sigui precisament…*; **eightish** = *cap a les vuit*; **sort of** = *més o menys, una mena de*. Compte: **or so** va darrere: *una hora més o menys* = *an hour **or so***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The dress is lovely, but it's a bit on the ___ side.",
+   "options": [
+    "long",
+    "longer",
+    "length"
+   ],
+   "explain": "**a bit on the** + adjective + **side**."
+  },
+  {
+   "type": "mcq",
+   "q": "He isn't ___ a good cook: he once burned a salad.",
+   "options": [
+    "exactly",
+    "sort of",
+    "more or less"
+   ],
+   "explain": "**not exactly** = not at all, said with a smile."
+  },
+  {
+   "type": "mcq",
+   "q": "Let's meet at ___.",
+   "options": [
+    "sevenish",
+    "seven or so o'clock-ish",
+    "sort of sevenly"
+   ],
+   "explain": "Time + **-ish** = at about seven."
+  },
+  {
+   "type": "gap",
+   "q": "We waited for twenty minutes or ___. (one word)",
+   "answer": "so",
+   "explain": "number + **or so** = about."
+  },
+  {
+   "type": "gap",
+   "q": "It was a ___ of museum, with a bed in it. (one word)",
+   "answer": "sort",
+   "accept": [
+    "kind"
+   ],
+   "explain": "a **sort of** museum = not exactly a museum."
+  },
+  {
+   "type": "gap",
+   "q": "She has ___ hair: not red, but almost. (red)",
+   "answer": "reddish",
+   "explain": "adjective + **-ish**: red → **reddish** (double d)."
+  },
+  {
+   "type": "fix",
+   "q": "Your coffee is a bit in the strong side.",
+   "answer": "Your coffee is a bit on the strong side.",
+   "explain": "a bit **on the** … **side**."
+  },
+  {
+   "type": "fix",
+   "q": "The trip takes or so two hours.",
+   "answer": "The trip takes two hours or so.",
+   "explain": "**or so** comes after the number."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "soup",
+    "is",
+    "a",
+    "bit",
+    "on",
+    "the",
+    "salty",
+    "side"
+   ],
+   "answer": "The soup is a bit on the salty side",
+   "accept": [
+    "The soup is a bit on the salty side."
+   ],
+   "explain": "A polite way to say that it's too salty."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "wasn't",
+    "exactly",
+    "pleased",
+    "to",
+    "see",
+    "us"
+   ],
+   "answer": "He wasn't exactly pleased to see us",
+   "accept": [
+    "He wasn't exactly pleased to see us."
+   ],
+   "explain": "**not exactly pleased** = rather annoyed."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 4,
+ "title": "What Was It Doing?",
+ "topic": "past continuous: was / were + -ing",
+ "explain": [
+  "Use the **past continuous** for something in progress at a moment in the past: *At eight o'clock, it **was eating**.*",
+  "Make it with **was / were + verb + -ing**: *I **was writing**. They **were running**.*",
+  "Negative: **wasn't / weren't + -ing**. Question: ***Were** you **sleeping**? What **was** it **doing**?*",
+  "Long action + short action: *I **was writing** when a dog **came**.* The short action is in the past simple.",
+  "Spelling: *run → **running**, sit → **sitting**, write → writing, have → having*."
+ ],
+ "examples": [
+  {
+   "en": "At seven o'clock, I **was having** breakfast.",
+   "note": "an action in progress at that moment"
+  },
+  {
+   "en": "They **weren't listening** to the teacher.",
+   "note": "were + not + -ing"
+  },
+  {
+   "en": "**Was** it **raining** when you got up? Yes, it **was**.",
+   "note": "a question and a short answer"
+  },
+  {
+   "en": "She **was reading** when the phone **rang**.",
+   "note": "a long action + a short action"
+  }
+ ],
+ "es": "**was / were + -ing** = *estaba / estaban + -ndo*: *It **was eating*** = *Estaba comiendo*. No olvides **was** o **were**: *They **were** running* (no *They running*).",
+ "ca": "**was / were + -ing** = *estava / estaven + -nt*: *It **was eating*** = *Estava menjant*. No oblidis **was** o **were**: *They **were** running* (no *They running*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The squirrels ___ in the trees.",
+   "options": [
+    "were playing",
+    "was playing",
+    "were play"
+   ],
+   "explain": "*They* + **were** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "What ___ at nine o'clock last night?",
+   "options": [
+    "were you doing",
+    "you were doing",
+    "did you doing"
+   ],
+   "explain": "Question: **were** + subject + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I was taking a shower when the doorbell ___.",
+   "options": [
+    "rang",
+    "was ringing",
+    "ring"
+   ],
+   "explain": "A short action in the middle: past simple."
+  },
+  {
+   "type": "gap",
+   "q": "It ___ snowing when we left the house.",
+   "answer": "was",
+   "accept": [
+    "wasn't",
+    "was not"
+   ],
+   "explain": "*It* + **was** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "My cats were ___ on my bed when I came home. (sit)",
+   "answer": "sitting",
+   "explain": "sit → **sitting**, with double *t*."
+  },
+  {
+   "type": "gap",
+   "q": "Were you sleeping? No, I ___.",
+   "answer": "wasn't",
+   "accept": [
+    "was not"
+   ],
+   "explain": "Short answer: No, I **wasn't**."
+  },
+  {
+   "type": "fix",
+   "q": "They was talking about you.",
+   "answer": "They were talking about you.",
+   "explain": "*They* + **were**."
+  },
+  {
+   "type": "fix",
+   "q": "I doing my homework at six o'clock.",
+   "answer": "I was doing my homework at six o'clock.",
+   "explain": "Don't forget **was**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "was",
+    "the",
+    "squirrel",
+    "doing",
+    "on",
+    "the",
+    "bench"
+   ],
+   "answer": "What was the squirrel doing on the bench",
+   "accept": [
+    "What was the squirrel doing on the bench?"
+   ],
+   "explain": "**What** + **was** + subject + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "watching",
+    "a",
+    "movie",
+    "when",
+    "he",
+    "called"
+   ],
+   "answer": "We were watching a movie when he called",
+   "accept": [
+    "We were watching a movie when he called."
+   ],
+   "explain": "Long action (**were watching**) + short action (**called**)."
+  }
+ ]
+}

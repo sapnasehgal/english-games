@@ -1,0 +1,137 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 4,
+ "title": "What They Needed Was a Chance",
+ "topic": "what-clefts: What I need is…, What she did was…",
+ "explain": [
+  "To give an idea more **emphasis**, start with **What** + subject + verb + **is / was**: *They needed a chance.* → ***What they needed was** a chance.*",
+  "The important information comes **at the end**, and your listener waits for it: *What I love about her is **her laugh**.*",
+  "For an **action**, use **What** + subject + **do / did** + **is / was** + verb: *She called everybody.* → ***What she did was call** everybody.*",
+  "You can put a whole sentence after **is / was**: *What I don't understand is **why he left**. What surprised me was **that nobody laughed**.*",
+  "The verb is singular (**is / was**), even in long sentences. Don't use *that* instead of **What**: *What I want…* (not *That I want…*)"
+ ],
+ "examples": [
+  {
+   "en": "**What I need is** a holiday.",
+   "note": "more emphasis than: I need a holiday"
+  },
+  {
+   "en": "**What he did was** hide the letter.",
+   "note": "an action: What + did + was + verb"
+  },
+  {
+   "en": "**What annoys me is** the noise.",
+   "note": "What can be the subject"
+  },
+  {
+   "en": "**What I remember is that** we laughed a lot.",
+   "note": "a whole sentence after is"
+  }
+ ],
+ "es": "*Lo que necesito es un descanso* = ***What** I need is a break* (no *That I need* ni *The what*). *Lo que hizo fue llamar* = *What she did was **call*** (sin *to* o con *to*, pero nunca *calling*).",
+ "ca": "*El que necessito és un descans* = ***What** I need is a break* (no *That I need*). *El que va fer va ser trucar* = *What she did was **call*** (sense *to* o amb *to*, però mai *calling*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ I like about this team is that they never give up.",
+   "options": [
+    "What",
+    "That",
+    "Which"
+   ],
+   "explain": "**What** I like … is…"
+  },
+  {
+   "type": "mcq",
+   "q": "What she did was ___ the coach.",
+   "options": [
+    "ring",
+    "rang",
+    "ringing"
+   ],
+   "explain": "**What** + subject + **did was** + base verb."
+  },
+  {
+   "type": "mcq",
+   "q": "What I don't understand ___ why nobody helped.",
+   "options": [
+    "is",
+    "are",
+    "it is"
+   ],
+   "explain": "The verb after a **What** clause is **is** or **was**."
+  },
+  {
+   "type": "gap",
+   "q": "___ surprised me most was the noise.",
+   "answer": "What",
+   "explain": "**What** + verb … **was**."
+  },
+  {
+   "type": "gap",
+   "q": "What they really needed ___ a bus. (past)",
+   "answer": "was",
+   "explain": "In the past: **was**."
+  },
+  {
+   "type": "gap",
+   "q": "What I ___ was close the door and wait.",
+   "answer": "did",
+   "explain": "**What I did was** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "That I want is a glass of water.",
+   "answer": "What I want is a glass of water.",
+   "accept": [
+    "All that I want is a glass of water."
+   ],
+   "explain": "*Lo que* at the beginning = **What**."
+  },
+  {
+   "type": "fix",
+   "q": "What he did was wrote a letter.",
+   "answer": "What he did was write a letter.",
+   "accept": [
+    "What he did was to write a letter."
+   ],
+   "explain": "After **did was**, use the base verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "I",
+    "love",
+    "is",
+    "the",
+    "smell",
+    "of",
+    "rain"
+   ],
+   "answer": "What I love is the smell of rain",
+   "accept": [
+    "What I love is the smell of rain."
+   ],
+   "explain": "**What I love is** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "we",
+    "need",
+    "is",
+    "a",
+    "better",
+    "plan"
+   ],
+   "answer": "What we need is a better plan",
+   "accept": [
+    "What we need is a better plan."
+   ],
+   "explain": "**What we need is** + noun."
+  }
+ ]
+}

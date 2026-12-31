@@ -1,0 +1,133 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Far Be It from Me",
+ "topic": "Ways of saying no: I'd rather not, I'm afraid, far be it from me to",
+ "explain": [
+  "**I'd rather not / I'd prefer not to**: after *rather*, the bare verb; after *prefer*, **to** + verb: *I'd **rather not say**. I'd **prefer not to say**.* You can stop after *not* and after *not to*.",
+  "**I'm afraid (that)…** and **I regret to say that…** make bad news softer: *I'm afraid I can't. **I'm afraid not.***",
+  "**Far be it from me to** + verb, **but…** pretends to be modest before a criticism: ***Far be it from me to** complain, **but** the soup is alive.*",
+  "**Much as I'd love to,…** and **As tempting as that sounds,…** say something nice first: ***Much as I'd love to** help, I have a train to catch.*",
+  "**I'm not in a position to… / I'll have to pass on… / I couldn't possibly…** put the reason outside you. Beware: *I couldn't possibly!* can also mean *Yes, please, but ask me again.*"
+ ],
+ "examples": [
+  {
+   "en": "\"Can you lend me your car?\" \"**I'd rather not**.\"",
+   "note": "short, polite, no reason given"
+  },
+  {
+   "en": "**Far be it from me to** give advice, but take an umbrella.",
+   "note": "and then you give advice"
+  },
+  {
+   "en": "**Much as I'd love to** stay, I really must go.",
+   "note": "= although I'd love to stay"
+  },
+  {
+   "en": "I'll **have to pass on** the karaoke.",
+   "note": "= no, thank you, informal"
+  }
+ ],
+ "es": "*Preferiría no hacerlo* = *I'd **rather not*** o *I'd **prefer not to***: con *rather*, sin *to*; con *prefer*, con *to*. **I'm afraid not** = *me temo que no*. **Far be it from me to…** = *líbreme Dios de…, no es mi intención…*: es una forma fija, con *be*. **Much as I'd love to** = *por mucho que me gustaría*.",
+ "ca": "*M'estimaria més no fer-ho* = *I'd **rather not*** o *I'd **prefer not to***: amb *rather*, sense *to*; amb *prefer*, amb *to*. **I'm afraid not** = *em temo que no*. **Far be it from me to…** = *Déu me'n guard de…, no és la meva intenció…*: és una forma fixa, amb *be*. **Much as I'd love to** = *per molt que m'agradaria*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'd rather ___ about it, if you don't mind.",
+   "options": [
+    "not talk",
+    "not to talk",
+    "don't talk"
+   ],
+   "explain": "**I'd rather not** + bare verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Far be it from me ___, but your shoes don't match.",
+   "options": [
+    "to criticize",
+    "criticizing",
+    "that I criticize"
+   ],
+   "explain": "**Far be it from me to** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "___ I'd love to come, I promised to babysit.",
+   "options": [
+    "Much as",
+    "Much though that",
+    "As much"
+   ],
+   "explain": "**Much as** I'd love to = although I'd love to."
+  },
+  {
+   "type": "gap",
+   "q": "\"Could you work on Sunday?\" \"I'd prefer not ___.\" (one word)",
+   "answer": "to",
+   "explain": "After *prefer not*, **to** stands for the whole verb."
+  },
+  {
+   "type": "gap",
+   "q": "\"Is there any cake left?\" \"I'm ___ not.\" (one word)",
+   "answer": "afraid",
+   "explain": "**I'm afraid not** = unfortunately, no."
+  },
+  {
+   "type": "gap",
+   "q": "I'm not in a ___ to promise anything. (one word)",
+   "answer": "position",
+   "explain": "**I'm not in a position to** = I can't, because of my situation."
+  },
+  {
+   "type": "fix",
+   "q": "I would rather to stay at home tonight.",
+   "answer": "I would rather stay at home tonight.",
+   "explain": "**rather** + bare verb, without *to*."
+  },
+  {
+   "type": "fix",
+   "q": "Far is it from me to interfere, but the kitchen is on fire.",
+   "answer": "Far be it from me to interfere, but the kitchen is on fire.",
+   "explain": "The fixed phrase is **Far be it from me**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Much",
+    "as",
+    "I'd",
+    "like",
+    "to",
+    "help,",
+    "I",
+    "really",
+    "can't"
+   ],
+   "answer": "Much as I'd like to help, I really can't",
+   "accept": [
+    "Much as I'd like to help, I really can't."
+   ],
+   "explain": "**Much as** + subject + verb = although… very much."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I'd",
+    "rather",
+    "you",
+    "didn't",
+    "mention",
+    "this",
+    "to",
+    "anyone"
+   ],
+   "answer": "I'd rather you didn't mention this to anyone",
+   "accept": [
+    "I'd rather you didn't mention this to anyone."
+   ],
+   "explain": "**I'd rather you** + past tense, for something that somebody else shouldn't do."
+  }
+ ]
+}

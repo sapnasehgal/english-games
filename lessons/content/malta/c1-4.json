@@ -1,0 +1,150 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Hospital with Silver Plates",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Grazia, a cook in a hospital kitchen",
+  "script": "I used to work in a restaurant with a star. Forty covers a night, tiny plates, a sauce that took two days. Then I moved to the hospital, and my friends sent me messages as if somebody had died. Well, let me tell you something. In the restaurant, people came in happy, and I made them a bit happier. Big deal. Here, I've got two hundred and ten people who didn't choose to come, half of whom can't taste anything, and for most of them, my soup is the only thing in the whole day that isn't a needle. It's not so much cooking as sending a letter. So I started to write one. Every tray gets a card with the name of the person on it, rather than the number of the bed. That's all. It took a year to get permission! The manager said that it wouldn't change anything. And he was right in a way, because the soup's the same soup. But the plates come back empty. The other day, there was something written on the back of one of the cards, very shaky, in pencil. It said, \"Too much pepper. Thank you for asking.\" I hadn't asked! But I suppose the card had. It's on my fridge now, next to the star.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Carmen's friends react to her new job?",
+    "options": [
+     "They felt sorry for her.",
+     "They admired her courage.",
+     "They wanted to join her."
+    ],
+    "explain": "They sent messages \"as if somebody had died\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What did Carmen change?",
+    "options": [
+     "The trays now carry people's names.",
+     "The soup is made from a new recipe.",
+     "The patients can choose their meals."
+    ],
+    "explain": "\"A card with the name of the person on it, rather than the number of the bed.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The hospital gave her permission at once.",
+    "answer": "false",
+    "explain": "\"It took a year to get permission!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"I suppose the card had\" mean?",
+    "options": [
+     "The card had shown that somebody cared.",
+     "There was a question printed on the card.",
+     "Somebody else had written on the card."
+    ],
+    "explain": "The name on the card worked like a question: it had \"asked\" the patient."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Hospital with Silver Plates",
+  "paragraphs": [
+   "If you had fallen ill in Europe four hundred years ago, the best advice would probably have been to stay away from hospitals. In many of them, two or three patients shared a bed, and people went there not so much to be cured as to have a roof over their heads while they died. If you happened to fall ill in Malta, however, somebody would have taken you to a long white building above the Grand Harbour, put you into a bed of your own, and brought you your dinner. On silver.",
+   "The Sacra Infermeria, or Holy Infirmary, was built in the 1570s by the Knights of St John. Today we think of them as men with swords, but they had begun as nurses, and they had never quite forgotten it. Their hospital had about five hundred beds, and room for several hundred more in an emergency. The great ward was some 155 metres long. A visitor in 1675 noted that twelve men could easily walk side by side down the middle of it, and that the sick were \"served all in silver plate\".",
+   "Why silver? It impressed the visitors. But there seems to have been more to it than showing off. Silver is easy to clean, as opposed to wood, in which dirt collects, and some historians believe that the knights had noticed the difference. They also changed the sheets often. Nobody at that time had ever heard of bacteria. They were right for reasons that they couldn't have explained.",
+   "Even more surprising than the plates, perhaps, were the hands that carried them. The food was served by the knights themselves, sons of the richest families in Europe, each of whom was on duty one day a week. In their language, the patients were \"our lords the sick\", and the lords were better fed than the servants. Imagine a young nobleman at the bedside of a sailor, with a bowl of soup in his hands, being told that it's cold.",
+   "It would be a pity to stop there, and dishonest, too. Not everybody was treated as a lord. Slaves and rowers from the galleys lay in a ward under the great hall. And no institution stays good simply because it once was. When an English expert on hospitals and prisons came to inspect the place in 1786, he found dark, dirty rooms and careless servants. Only some of the patients were still being given silver, and the rest ate from cheaper metal. What shocked him most was that the Grand Master's horses had fresher water and cleaner stables.",
+   "The building survived it all, as well as the bombs of a later war, and today it's a conference centre. If you ever sit there, half asleep, in front of somebody's forty-seventh slide, you could do worse than think about that bowl of soup. A good hospital, the knights believed, was a matter of who serves whom, rather than of who pays. They managed it for longer than most. And they managed it not so much with silver as with a list that said whose turn it was on Tuesday."
+  ],
+  "glossary": [
+   {
+    "word": "ward",
+    "meaning": "a large room with beds in a hospital",
+    "es": "sala (de hospital)",
+    "ca": "sala (d'hospital)"
+   },
+   {
+    "word": "showing off",
+    "meaning": "trying to impress people",
+    "es": "presumir",
+    "ca": "presumir"
+   },
+   {
+    "word": "nobleman",
+    "meaning": "a man from a family of high rank",
+    "es": "noble",
+    "ca": "noble"
+   },
+   {
+    "word": "bedside",
+    "meaning": "the place next to a bed",
+    "es": "junto a la cama",
+    "ca": "vora el llit"
+   },
+   {
+    "word": "rowers",
+    "meaning": "people who move a boat with oars",
+    "es": "remeros",
+    "ca": "remers"
+   },
+   {
+    "word": "careless",
+    "meaning": "not paying enough attention",
+    "es": "descuidados",
+    "ca": "descurats"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was unusual about the hospital in Malta?",
+    "options": [
+     "Each patient had a separate bed.",
+     "Patients could stay as long as they liked.",
+     "Only rich patients were accepted."
+    ],
+    "explain": "Elsewhere, \"two or three patients shared a bed\"; in Malta you'd have had \"a bed of your own\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the silver?",
+    "options": [
+     "It was cleaner, but nobody knew why.",
+     "It was used only when visitors came.",
+     "It was a gift from the richest patients."
+    ],
+    "explain": "They \"were right for reasons that they couldn't have explained\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The knights had to serve the patients every day.",
+    "answer": "false",
+    "explain": "Each of them \"was on duty one day a week\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The knights complained about this duty.",
+    "answer": "ng",
+    "explain": "The writer asks us to \"Imagine a young nobleman\", but reports no complaints."
+   },
+   {
+    "type": "tfng",
+    "q": "By 1786, the hospital was in a much worse state.",
+    "answer": "true",
+    "explain": "The visitor \"found dark, dirty rooms and careless servants\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by the last sentence?",
+    "options": [
+     "Good care depends on people who do their part regularly.",
+     "Hospitals need more money than they usually get.",
+     "Silver plates were less useful than people believed."
+    ],
+    "explain": "The \"list that said whose turn it was on Tuesday\" mattered more than the silver."
+   }
+  ]
+ }
+}

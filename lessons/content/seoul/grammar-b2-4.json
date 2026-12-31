@@ -1,0 +1,137 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 4,
+ "title": "It's No Use Trying",
+ "topic": "expressions with -ing: there's no point in, it's no use, it's worth, can't help",
+ "explain": [
+  "**There's no point (in) + -ing** = it won't change anything: *There's **no point in arguing**. He won't listen.*",
+  "**It's no use / It's no good + -ing** = it won't work: *It's **no use calling**. She's asleep.*",
+  "**It's worth + -ing** = it's a good idea, you'll be glad: *The museum **is worth visiting**.* Negative: *It isn't worth **worrying** about.*",
+  "**can't help + -ing** = I can't stop myself: *I **couldn't help laughing**.*",
+  "More like these: **have trouble / have fun / spend time + -ing**: *I **had trouble sitting** still. She **spends hours doing** nothing.* (no *to*)"
+ ],
+ "examples": [
+  {
+   "en": "**There's no point in** **waiting**. The bus has gone.",
+   "note": "= waiting won't help"
+  },
+  {
+   "en": "**It's worth getting up** early to see the sunrise.",
+   "note": "= you'll be glad that you did it"
+  },
+  {
+   "en": "I **can't help thinking** that we've met before.",
+   "note": "= I can't stop myself"
+  },
+  {
+   "en": "**It's no use crying** over spilled milk.",
+   "note": "a common saying: it has happened, so move on"
+  }
+ ],
+ "es": "*No sirve de nada llorar* = *It's **no use crying***. *Vale la pena verlo* = *It's **worth seeing*** (no *worth to see*). *No puedo evitar reírme* = *I can't **help laughing*** (no *can't avoid to laugh*).",
+ "ca": "*No serveix de res plorar* = *It's **no use crying***. *Val la pena veure-ho* = *It's **worth seeing*** (no *worth to see*). *No puc evitar riure* = *I can't **help laughing*** (no *can't avoid to laugh*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "There's no point ___ now. The store closes in two minutes.",
+   "options": [
+    "in going",
+    "to go",
+    "on going"
+   ],
+   "explain": "**There's no point in** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "That movie is really worth ___.",
+   "options": [
+    "watching",
+    "to watch",
+    "watch"
+   ],
+   "explain": "**worth** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I couldn't help ___ what they were saying.",
+   "options": [
+    "hearing",
+    "to hear",
+    "hear"
+   ],
+   "explain": "**can't / couldn't help** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "It's no ___ asking him. He never answers his messages.",
+   "answer": "use",
+   "accept": [
+    "good"
+   ],
+   "explain": "**It's no use** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "We had a lot of trouble ___ your house. (find)",
+   "answer": "finding",
+   "explain": "**have trouble** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "Is it ___ paying more for a better seat?",
+   "answer": "worth",
+   "explain": "**Is it worth** + -ing?"
+  },
+  {
+   "type": "fix",
+   "q": "It isn't worth to repair this phone.",
+   "answer": "It isn't worth repairing this phone.",
+   "accept": [
+    "It's not worth repairing this phone.",
+    "This phone isn't worth repairing."
+   ],
+   "explain": "**worth** + -ing."
+  },
+  {
+   "type": "fix",
+   "q": "I can't help to worry about the exam.",
+   "answer": "I can't help worrying about the exam.",
+   "explain": "**can't help** + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "There's",
+    "no",
+    "point",
+    "in",
+    "worrying",
+    "about",
+    "it"
+   ],
+   "answer": "There's no point in worrying about it",
+   "accept": [
+    "There's no point in worrying about it."
+   ],
+   "explain": "**There's no point in** + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "couldn't",
+    "help",
+    "smiling",
+    "at",
+    "the",
+    "idea"
+   ],
+   "answer": "I couldn't help smiling at the idea",
+   "accept": [
+    "I couldn't help smiling at the idea."
+   ],
+   "explain": "**couldn't help** + -ing."
+  }
+ ]
+}

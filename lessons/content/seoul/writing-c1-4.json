@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "The Unwritten Signals",
+ "task": "A website for young people who are moving to a new country is collecting **articles** with the title **What Nobody Will Tell You**. Write about **the unwritten signals in your family, your class or your town**: the things that people do or say **when they mean something else**. Explain **at least three signals** with short scenes, tell newcomers **how to react**, and add **one warning**: when is it better just to ask?",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "How to Leave My Aunt's House",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "On paper, visiting my Aunt Pilar is simple: you ring the bell, you eat, and you go home. In practice, newcomers have been known to stay until midnight, because nobody had told them about the signals.",
+    "note": "Say **where** these signals are used and why outsiders miss them."
+   },
+   {
+    "label": "Three signals",
+    "text": "Let's begin with the slippers. If she brings you a pair, you're staying for dinner, and any plans that you may have had are now sort of historical. Next, there's the word \"well.\" One \"well\" means nothing. Two of them, with a little slap on the knee, mean that the evening is drawing to a close. The third signal is the strongest and the least obvious. Around elevenish, my uncle gets up and checks whether it's raining. He isn't exactly interested in the weather.",
+    "note": "Describe **at least three signals**. A tiny scene for each is better than an explanation."
+   },
+   {
+    "label": "How to react",
+    "text": "So what should you do? With the slippers, resistance is useless: put them on and ask whether you can help. After the second \"well,\" say something along the lines of \"Goodness, is that the time?\" and stand up. You will then be told to sit down again. Don't. It's a sort of dance, and everybody knows the steps: they say, \"So soon?\", you say, \"Early start tomorrow,\" and at the door you're given a bag of tomatoes.",
+    "note": "Give **practical instructions**. What do you say? What do you *not* do?"
+   },
+   {
+    "label": "One warning",
+    "text": "A word of caution, however. Signals are for small things: cake, coats, the last bus. If somebody at that table looks a bit on the sad side, don't stand there reading the room like a detective. My cousin did that for a whole winter. In the end, my grandmother simply asked, \"What's the matter?\" It took her three words, and it worked better than all our eyes together.",
+    "note": "When is it better to **just ask**? End with a short example."
+   }
+  ]
+ },
+ "useful": [
+  "On paper,… is simple. In practice,…",
+  "Newcomers have been known to…",
+  "He isn't exactly interested in…",
+  "Around elevenish,…",
+  "…means that the evening is drawing to a close",
+  "say something along the lines of…",
+  "It's a sort of dance.",
+  "A word of caution, however.",
+  "a bit on the sad side"
+ ],
+ "think": [
+  "What do people in your family say when they'd like guests to leave?",
+  "Which signal did you understand only when you were older?",
+  "What does a newcomer always get wrong?",
+  "When did somebody guess your feelings and get them completely wrong?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Where? Who misses them?",
+   "starters": [
+    "On paper,…",
+    "In practice,…"
+   ]
+  },
+  {
+   "label": "Three signals",
+   "hint": "Short scenes",
+   "starters": [
+    "If she…, it means…",
+    "The third signal…"
+   ]
+  },
+  {
+   "label": "How to react",
+   "hint": "What to say and do",
+   "starters": [
+    "So what should you do?",
+    "Say something along the lines of…"
+   ]
+  },
+  {
+   "label": "One warning",
+   "hint": "When to ask",
+   "starters": [
+    "A word of caution, however.",
+    "In the end,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "Every signal has a small scene, not just an explanation.",
+  "I told newcomers exactly what to say or do.",
+  "I used at least three vague phrases (*sort of*, *-ish*, *not exactly*, *on the… side*).",
+  "I said when it's better to ask directly.",
+  "I made fun of the situation, not of the people."
+ ],
+ "improve": "Read your article as somebody who has just arrived from another planet. Which sentence still needs an explanation?"
+}

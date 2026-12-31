@@ -1,0 +1,79 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Do You Believe Eyewitnesses?",
+ "task": "Give a mini talk about **memory and eyewitnesses**. Tell us about **a moment that two people remember in different ways** (perhaps you and somebody in your family), explain **why honest people can be wrong**, and say **what we should do about it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Desmond",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Yellow Canoe",
+  "parts": [
+   {
+    "label": "Two memories",
+    "text": "My sister and I once sank a canoe. We agree about that. We also agree that it was July, that it was my fault and that our dad laughed. But I remember a yellow canoe, and my sister says that it was green. She isn't in the least unsure about it. She can see it. And so can I.",
+    "note": "Tell us about **one moment, remembered twice**."
+   },
+   {
+    "label": "Why we get it wrong",
+    "text": "Now, neither of us is lying. We used to think that memory was a kind of camera, but it's by no means that. It's more like telling a story. Each time you tell it, you tidy it up a bit, and the next time, what you remember is the tidy version. Psychologists have shown that people can even remember things that never happened, if somebody they trust keeps mentioning them. So a person can be completely honest, completely certain and completely wrong. That's what scares me about courtrooms.",
+    "note": "Explain **why honest people make mistakes**. A comparison helps."
+   },
+   {
+    "label": "What we should do",
+    "text": "So should we stop believing witnesses? No. Without them, we'd know nothing whatsoever about most of what has ever happened. But we can do two simple things. Write it down on the same day, before you talk to anybody else. And ask, \"What did you see?\", not \"Did you see the green canoe?\" Last summer, by the way, we found a photo. My dad, laughing, up to his knees in the lake. And behind him there's the canoe. It's red.",
+    "note": "Give **practical advice**. Have you got a surprise for the end?"
+   }
+  ]
+ },
+ "useful": [
+  "We agree about that.",
+  "She isn't in the least unsure about it.",
+  "Neither of us is lying.",
+  "It's by no means a camera.",
+  "It's more like…",
+  "Each time you tell it,…",
+  "completely honest, completely certain and completely wrong",
+  "So should we stop believing…? No.",
+  "Write it down before…"
+ ],
+ "think": [
+  "Which event do you and somebody else remember differently? What exactly is different?",
+  "Why would an honest person be so sure and still be wrong?",
+  "What helps you to remember something correctly?",
+  "When does it really matter whose memory is right?"
+ ],
+ "cards": [
+  {
+   "label": "Two memories",
+   "hint": "One moment, twice"
+  },
+  {
+   "label": "Why we get it wrong",
+   "hint": "Honest but wrong"
+  },
+  {
+   "label": "What we should do",
+   "hint": "Two simple rules"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I gave a clear example of two different memories.",
+  "I explained why honest people make mistakes.",
+  "I gave practical advice.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you rather have a perfect memory or a normal one?",
+  "Are photos and videos always better than witnesses?",
+  "What is your earliest memory? How do you know that it's really yours?",
+  "Do you think that there will ever be an answer to what happened at Shag Harbour?"
+ ]
+}

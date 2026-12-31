@@ -81,9 +81,9 @@
      sources.json keys "read-2", "grammar-2"…; progress = activity "read-2" etc. Lesson 2+ gives
      points, ✓ ticks and a writing card, but NO stamp. Add a place here once ALL its levels are built. */
   Cove.LESSON_COUNT = { london: 2, newyork: 2, novascotia: 2, seoul: 2, singapore: 2, malta: 2, gibraltar: 2, jamaica: 2 };
-  /* HIDDEN LESSONS (Dec 24, Dr. Sapna): Lesson 3 is built, but opens for students one city at a time.
+  /* HIDDEN LESSONS (Dec 24, Dr. Sapna; Lesson 4: Dec 31): Lessons 3 and 4 are built, but open for students one city at a time.
      Logged-in teachers already see it, with a 👀. To open a city: change its number in LESSON_COUNT to 3. */
-  Cove.LESSON_READY = { london: 3, newyork: 3, novascotia: 3, seoul: 3, singapore: 3, malta: 3, gibraltar: 3, jamaica: 3 };
+  Cove.LESSON_READY = { london: 4, newyork: 4, novascotia: 4, seoul: 4, singapore: 4, malta: 4, gibraltar: 4, jamaica: 4 };
   /* THE POEM (Dec 25, 2026; Dr. Sapna: "Have kids write a poem?"): one extra writing activity at every level, in New York, where Amanda Gorman read
      "An Ode We Owe" at the United Nations, and in London (Dec 26), a guided one with the step "Sound": rhythm, rhyme and other effects. It uses the writing page and everything behind it (My work, feedback, card, Story Wall), without a stamp.
      Inside, it has the lesson number 9: writing-<level>-9.json, sources "writing-9", activity "writing-9", notes.lesson 9. For MEMBERS, like Lesson 3 (Dr. Sapna).
@@ -378,6 +378,15 @@
     "gibraltar-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (article)" },
     "jamaica-3": { A2: "Writing Part 6 (email)", B1: "Writing Part 1 (email)", C2: "Writing Part 2 (article)" },
     "jamaica-2": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (report)", C1: "Writing Part 2 (proposal)", C2: "Writing Part 2 (article)" },
+    // Lesson 4 (Dec 31). No label where the exam has no such task (B2 story, C1 article or guide, C2 email, story, diary, speech or memoir)
+    "london-4": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", C2: "Writing Part 2 (letter)" },
+    "newyork-4": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (review)", C1: "Writing Part 2 (report)" },
+    "novascotia-4": { A2: "Writing Part 6 (email)", B1: "Writing Part 1 (email)", B2: "Writing Part 2 (letter)", C1: "Writing Part 2 (report)", C2: "Writing Part 2 (letter)" },
+    "seoul-4": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C2: "Writing Part 2 (letter)" },
+    "singapore-4": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (article)", B2: "Writing Part 1 (essay)", C1: "Writing Part 2 (report)" },
+    "malta-4": { A2: "Writing Part 7 (story)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (letter)", C1: "Writing Part 2 (proposal)" },
+    "gibraltar-4": { A2: "Writing Part 7 (story)", B1: "Writing Part 1 (email)", C1: "Writing Part 2 (letter)" },
+    "jamaica-4": { A2: "Writing Part 6 (email)", B1: "Writing Part 2 (story)", B2: "Writing Part 2 (article)" },
     seoul: { B1: "Writing Part 2 (article)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     singapore: { B1: "Writing Part 1 (email)", B2: "Writing Part 2 (article)", C1: "Writing Part 1 (essay)" },
     malta: { B2: "Writing Part 1 (essay)", C1: "Writing Part 1 (essay)" },

@@ -1,0 +1,137 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 4,
+ "title": "Thank Them for Coming",
+ "topic": "verb + (person) + preposition + -ing",
+ "explain": [
+  "After a **preposition** (*for, on, in, of, at, from…*), use the **-ing** form: *They insisted **on saying** thank you.*",
+  "**Verb + person + preposition + -ing:** *thank somebody **for helping**, forgive somebody **for forgetting**, accuse somebody **of lying**, congratulate somebody **on winning***.",
+  "**Verb + preposition + -ing:** *insist **on**, succeed **in**, apologize **for**, dream **of**, object **to**, look forward **to***.",
+  "Careful with **to**: in *object to* and *look forward to*, it's a preposition, so use **-ing**: *I'm looking forward **to meeting** you.*",
+  "Put **not** before the **-ing** form: *She apologized **for not calling**.*"
+ ],
+ "examples": [
+  {
+   "en": "Thank you **for waiting**.",
+   "note": "thank + person + for + -ing"
+  },
+  {
+   "en": "They **succeeded in finding** the perfect tree.",
+   "note": "succeed in + -ing (not succeed to find)"
+  },
+  {
+   "en": "He **apologized for not coming**.",
+   "note": "not + -ing"
+  },
+  {
+   "en": "I'm **looking forward to seeing** you.",
+   "note": "to is a preposition here"
+  }
+ ],
+ "es": "Después de preposición, siempre **-ing**, nunca infinitivo: *Gracias por ayudar* = *Thank you for **helping***. *Insistió en pagar* = *She insisted on **paying***. *Conseguir hacer* = *succeed **in doing*** (no *succeed to do*).",
+ "ca": "Després de preposició, sempre **-ing**, mai infinitiu: *Gràcies per ajudar* = *Thank you for **helping***. *Va insistir a pagar* = *She insisted on **paying***. *Aconseguir fer* = *succeed **in doing*** (no *succeed to do*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My uncle insisted ___ for everybody's dinner.",
+   "options": [
+    "on paying",
+    "to pay",
+    "in paying"
+   ],
+   "explain": "**insist on** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They finally succeeded ___ the old car.",
+   "options": [
+    "in starting",
+    "to start",
+    "on starting"
+   ],
+   "explain": "**succeed in** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm really looking forward to ___ you in person.",
+   "options": [
+    "meeting",
+    "meet",
+    "be meeting"
+   ],
+   "explain": "Here, **to** is a preposition: + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "Thank you for ___ me with my bags. (help)",
+   "answer": "helping",
+   "explain": "**thank** somebody **for** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "She apologized ___ breaking the window.",
+   "answer": "for",
+   "explain": "**apologize for** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "They congratulated him ___ winning first prize.",
+   "answer": "on",
+   "explain": "**congratulate** somebody **on** + -ing."
+  },
+  {
+   "type": "fix",
+   "q": "He apologized for don't come to the party.",
+   "answer": "He apologized for not coming to the party.",
+   "accept": [
+    "He apologised for not coming to the party."
+   ],
+   "explain": "**for not** + -ing."
+  },
+  {
+   "type": "fix",
+   "q": "I dream to live near the ocean.",
+   "answer": "I dream of living near the ocean.",
+   "accept": [
+    "I dream about living near the ocean."
+   ],
+   "explain": "**dream of** + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "We",
+    "thanked",
+    "them",
+    "for",
+    "sending",
+    "the",
+    "train"
+   ],
+   "answer": "We thanked them for sending the train",
+   "accept": [
+    "We thanked them for sending the train."
+   ],
+   "explain": "**thank** + person + **for** + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Some",
+    "people",
+    "object",
+    "to",
+    "cutting",
+    "down",
+    "the",
+    "trees"
+   ],
+   "answer": "Some people object to cutting down the trees",
+   "accept": [
+    "Some people object to cutting down the trees."
+   ],
+   "explain": "**object to** + -ing."
+  }
+ ]
+}

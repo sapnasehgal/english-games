@@ -1,0 +1,79 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "Could You Travel Alone for Three Years?",
+ "task": "Discuss the question **\"Could you travel alone for three years?\"** Talk about **what you'd miss, and what you wouldn't**, explain **the difference between being alone and being lonely**, and decide **whether you'd go** (and on what conditions). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Fiona",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Eleven Days in a Lighthouse",
+  "parts": [
+   {
+    "label": "What I'd miss",
+    "text": "I once spent eleven days alone in a lighthouse. It was a summer job: count the birds, clean the glass. I'd packed fourteen books, and I'd told everybody how much I was looking forward to the silence. The silence lasted until Tuesday afternoon. What I missed wasn't conversation. It was being interrupted! Nobody asked what I was reading. Nobody took the last cookie. I'd never realized how much of my day consists of other people getting in the way.",
+    "note": "What **would you really miss**? Look for something unexpected."
+   },
+   {
+    "label": "Alone or lonely",
+    "text": "But was I lonely? Not in the way I'd expected. I think that alone is a fact, and lonely is a feeling, and they don't always travel together. I've been lonelier at parties. When you're the only person for miles, nobody's leaving you out. On day six, I caught myself describing a seal to somebody who wasn't there, choosing the words, making it funnier. And I understood something about people who write books on boats. They aren't really alone. They're talking to whoever's going to read it. They write their way back to us, so to speak.",
+    "note": "Explain **the difference**. Use an example from your own life."
+   },
+   {
+    "label": "Would I go?",
+    "text": "So, three years? Around the world? My honest answer is no, and it isn't because of the storms. It's because of the good days. Imagine that you see the green light at sunset, which hardly anybody ever sees, and you turn around, and there's a kettle. I'd go for three months, on two conditions. I'd want a pen, and I'd want a date on the calendar with somebody waiting on the dock. Because I noticed something on day eleven. When the boat came for me, I talked for four hours without breathing. The man just nodded and steered. And then he said, \"My wife does the lighthouse in August. I sleep the whole of September.\"",
+    "note": "**Decide**, and name your conditions. What tips the balance?"
+   }
+  ]
+ },
+ "useful": [
+  "What I missed wasn't… It was…",
+  "I'd never realized how much of my day consists of…",
+  "Not in the way I'd expected.",
+  "Alone is a fact, and lonely is a feeling.",
+  "I caught myself …ing",
+  "…, so to speak",
+  "My honest answer is…, and it isn't because of…",
+  "I'd go for…, on two conditions.",
+  "Imagine that you…"
+ ],
+ "think": [
+  "What's the longest time that you've ever been alone? What did you do on the last day?",
+  "When have you felt lonely in a crowd?",
+  "Which person, object or habit would you need to stay yourself?",
+  "Is there anything that people can learn only on their own?"
+ ],
+ "cards": [
+  {
+   "label": "What I'd miss",
+   "hint": "Something unexpected"
+  },
+  {
+   "label": "Alone or lonely",
+   "hint": "The difference"
+  },
+  {
+   "label": "Would I go?",
+   "hint": "My decision + conditions"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I named something surprising that I'd miss.",
+  "I explained the difference between *alone* and *lonely*.",
+  "I made a decision and gave my conditions.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Can you still travel alone if you have a phone in your pocket?",
+  "Why do we admire people who do dangerous things that nobody needs?",
+  "Would you rather sail with the wrong person or with nobody?",
+  "Which animal would be the best companion on a long journey? And the worst?"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 4,
+ "title": "It Ate Its Way Through",
+ "topic": "Verb + your way: eat your way through, talk your way into, fight your way out of",
+ "explain": [
+  "**verb + my / your / its way + through, into, out of, across, to** = move or get somewhere by doing this: *It **chewed its way through** the rope. He **talked his way onto** the boat.*",
+  "**The verb tells us how**, the little word tells us where: *fight, push, elbow, squeeze* your way (effort); *feel, pick, thread* your way (care); *laugh, sing, cry* your way (what you did at the same time).",
+  "**It also works for things that aren't places**: *She **read her way through** the library. He **bluffed his way through** the interview.*",
+  "**With another person**, use *into* or *out of* + **-ing**: *They **talked him into** taking a goat. I **laughed her out of** her bad mood.*",
+  "**Don't forget the possessive**, and make it agree: *We fought **our** way out.* Not *We fought the way out*. **Never use the passive** here."
+ ],
+ "examples": [
+  {
+   "en": "I **elbowed my way** to the front.",
+   "note": "pushing with my elbows"
+  },
+  {
+   "en": "She **charmed her way** into the party.",
+   "note": "she got in by being charming"
+  },
+  {
+   "en": "He **mumbled his way through** the speech.",
+   "note": "how he got to the end of it"
+  },
+  {
+   "en": "They **talked me out of** buying it.",
+   "note": "with a person: out of + -ing"
+  }
+ ],
+ "es": "El español pone el movimiento en el verbo (*se abrió paso a codazos*), y el inglés pone **la manera** en el verbo: *He **elbowed his way** through.* Ejemplos: *consiguió entrar a base de labia* = *he **talked his way in***; *me convencieron para que lo comprara* = *they **talked me into** buying it*.",
+ "ca": "El català posa el moviment en el verb (*es va obrir pas a cops de colze*), i l'anglès posa **la manera** en el verb: *He **elbowed his way** through.* Exemples: *va aconseguir entrar a base de xerrar* = *he **talked his way in***; *em van convèncer perquè el comprés* = *they **talked me into** buying it*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The mice had chewed ___ through the sack.",
+   "options": [
+    "their way",
+    "the way",
+    "way"
+   ],
+   "explain": "verb + possessive + **way**."
+  },
+  {
+   "type": "mcq",
+   "q": "He knew nothing about boats, but he ___ his way through the interview.",
+   "options": [
+    "bluffed",
+    "went",
+    "arrived"
+   ],
+   "explain": "The verb tells us how: he pretended to know."
+  },
+  {
+   "type": "mcq",
+   "q": "My sister talked me into ___ a goat.",
+   "options": [
+    "buying",
+    "buy",
+    "to buy"
+   ],
+   "explain": "**talk somebody into** + **-ing**."
+  },
+  {
+   "type": "gap",
+   "q": "We squeezed ___ way through the crowd to the exit. (one word)",
+   "answer": "our",
+   "explain": "The possessive agrees with the subject: *we, **our***."
+  },
+  {
+   "type": "gap",
+   "q": "She smiled her way ___ of trouble. (one word)",
+   "answer": "out",
+   "explain": "**out of** trouble: she got away from it."
+  },
+  {
+   "type": "gap",
+   "q": "They tried to talk him out of ___ alone. (sail)",
+   "answer": "sailing",
+   "explain": "**talk somebody out of** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "The goat ate his way across the rope.",
+   "answer": "The goat ate his way through the rope.",
+   "accept": [
+    "The goat ate its way through the rope."
+   ],
+   "explain": "**through**: from one side to the other, inside something."
+  },
+  {
+   "type": "fix",
+   "q": "I was felt my way along the dark corridor.",
+   "answer": "I felt my way along the dark corridor.",
+   "explain": "This pattern is never passive."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "laughed",
+    "his",
+    "way",
+    "through",
+    "the",
+    "whole",
+    "book"
+   ],
+   "answer": "He laughed his way through the whole book",
+   "accept": [
+    "He laughed his way through the whole book."
+   ],
+   "explain": "He laughed all the time while he was reading it."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "could",
+    "talk",
+    "her",
+    "out",
+    "of",
+    "leaving",
+    "that",
+    "night"
+   ],
+   "answer": "Nobody could talk her out of leaving that night",
+   "accept": [
+    "Nobody could talk her out of leaving that night."
+   ],
+   "explain": "**talk somebody out of** + **-ing**."
+  }
+ ]
+}

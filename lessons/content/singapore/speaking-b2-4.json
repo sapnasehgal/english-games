@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Place That Shouldn't Change",
+ "task": "Give a short talk about **a place that should stay exactly as it is**: a street, a shop, a tree, a café, a bench… Say **what it's like**, **what people do there**, and **why nobody should change it, no matter what**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Nadia",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Shop That Sells Everything",
+  "parts": [
+   {
+    "label": "The place",
+    "text": "At the corner of our street, there's a shop about the size of a lift. The sign says \"Books\", but that hasn't been true since before I was born. Whatever you need, Mr Osman has it: string, light bulbs, one single birthday candle. He never knows the price. He looks at you, and then he decides.",
+    "note": "**Where** is it? What's special about it?"
+   },
+   {
+    "label": "What happens there",
+    "text": "But people don't really go there to buy things. My neighbour goes in for matches every day, and she doesn't smoke. There's a chair next to the till, and whoever sits in it has to tell a story. No matter how bad your day was, it sounds funnier in that chair.",
+    "note": "What do **people** do there? Give an example."
+   },
+   {
+    "label": "Why it should stay",
+    "text": "Last year, somebody offered him a lot of money for the place. They wanted to open a phone shop. He said, \"But where would the chair go?\" I hope he never sells, however old and dusty it gets. You can buy string anywhere. You can't buy that chair. Thank you.",
+    "note": "**Why** should it stay? What would be lost?"
+   }
+  ]
+ },
+ "useful": [
+  "At the corner of…, there's…",
+  "Whatever you need,…",
+  "Whenever I go there,…",
+  "Whoever … has to…",
+  "No matter how…,",
+  "If it closed,…",
+  "You can … anywhere, but…",
+  "I hope it never…"
+ ],
+ "think": [
+  "Which place will you talk about?",
+  "What do you see, hear and smell there?",
+  "Who goes there, and why?",
+  "What would people lose if it changed?"
+ ],
+ "cards": [
+  {
+   "label": "The place",
+   "hint": "Where? See, hear, smell"
+  },
+  {
+   "label": "What happens there",
+   "hint": "People + example"
+  },
+  {
+   "label": "Why it should stay",
+   "hint": "No matter what…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described the place with details.",
+  "I used **no matter…**, **whatever**, **whoever**, **however** or **whenever**.",
+  "I explained what would be lost.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you rather live in the village or on the eighteenth floor? Why?",
+  "Do you know your neighbours? Does it matter?",
+  "Who should decide what happens to an old neighbourhood?",
+  "Can you save a way of life by saving the houses?"
+ ]
+}

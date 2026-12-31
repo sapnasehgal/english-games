@@ -1,0 +1,154 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 4,
+ "title": "The Worst Prank in London",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Barnaby, who runs a flower shop",
+  "script": "I've got nothing against a joke. I'm a florist, for heaven's sake: half of what I sell is men saying sorry. But let me tell you about the first of April, two years ago. The phone rings at six, and a very well-spoken gentleman orders forty lilies for a Mr C. Lion, to be delivered that morning, and he gives me the address. I'm half asleep. I don't question it, let alone write it down and look at it. So at ten o'clock I'm standing at the entrance to the zoo with forty lilies, asking for Mr C. Lion. The girl at the desk didn't even look up. \"You're the third today,\" she said. \"We've had a pizza for Mr G. Raff.\" Well, I laughed. What else can you do? But then I did the sums: forty lilies, the van, two hours, not to mention the real customers who'd found the shop closed. A hundred and sixty pounds, for a joke that he'd found in a book. And here's what I still can't get over. He never knew whether it had worked! He can't have seen my face. He told a joke and left before the end. I gave the flowers to the girl at the desk, by the way. She cried. It turned out that it was her birthday, and nobody had remembered. So I owe that man something, but I'm blowed if I know what.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Barnaby fall for the prank?",
+    "options": [
+     "He was too sleepy to notice the pun.",
+     "He knew somebody with that name.",
+     "The caller paid for the flowers at once."
+    ],
+    "explain": "\"I'm half asleep. I don't question it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Other shops had been tricked by the same caller.",
+    "answer": "ng",
+    "explain": "The girl says \"You're the third today\", but nobody knows who made the other calls."
+   },
+   {
+    "type": "mcq",
+    "q": "What puzzles Barnaby most?",
+    "options": [
+     "that the prankster didn't stay to see the result",
+     "that the prankster had such good manners",
+     "that the zoo hadn't warned him"
+    ],
+    "explain": "\"He never knew whether it had worked!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does he mean by \"I owe that man something\"?",
+    "options": [
+     "The prank did some good.",
+     "He would like to take his revenge.",
+     "He still has to pay for the flowers."
+    ],
+    "explain": "The lilies made the girl cry on a birthday that \"nobody had remembered\"."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Worst Prank in London",
+  "paragraphs": [
+   "One morning late in November 1810, somebody knocked at number 54, Berners Street, a handsome house in a respectable part of London. It was a chimney sweep, and he had been sent for. The maid said that there must be some mistake. She was still explaining this when a second sweep arrived, and then a third. Behind them, a cart was turning into the street, and behind the cart there was another.",
+   "By lunchtime, there was no longer any room to turn a wheelbarrow, let alone a cart. The newspapers did their best to list what had been delivered to the lady of the house, a wealthy Mrs Tottenham, who had ordered none of it:",
+   "> Waggons laden with coals from the Paddington wharfs, upholsterers' goods in cart-loads, organs, pianofortes, linen, jewellery, and every other description of furniture.[1]",
+   "And those were only the things. The people were worse. Doctors came to cure her, lawyers to advise her and estate agents to sell the house, to say nothing of the crowd that had gathered simply to enjoy the view. In the middle of the day, a very grand carriage forced its way through. In it sat the Lord Mayor of London. He, too, had received a letter: Mrs Tottenham was too ill to leave her room, and would he be so good as to call on her? It took him a moment to look at the coal, the pianos and the doctors, and to order his coachman to drive home. In the end, the police closed both ends of the street, but it was dark before the last visitor gave up.",
+   "Behind it all were letters: hundreds of them, according to some, and thousands, according to others, all in the name of a woman who hadn't written a single one. They were small masterpieces of tone. \"Mrs. Tottenham requests that a post chaise and four, may be at her house at two to-morrow,\" said one, and what coachman would argue with that? The prank worked because the city worked. Every tradesman had done exactly what he was supposed to do, politely and on time.",
+   "Who was the author? A reward was offered, in vain. Suspicion fell on Theodore Hook, a writer of twenty-two who was known all over London for his wit, not to mention his debts. He was never charged. Years later, one of the characters in his novels boasts about the whole affair in the first person, which is either a confession or an excellent advertisement. The best-loved details, that he had bet a friend one guinea that he could make any house in London famous within a week, and that he sat in a window across the street and watched, were told only much later. They may be true. They're certainly what we would like to be true, because a prank needs somebody at the window. Otherwise it's just bad administration.",
+   "It is a wonderful story, and I've told it at dinner parties for years. Not once has anybody asked about the maid. Think of her, though: she opened that door at least a hundred times and apologised to every single person on the step, for something that she hadn't done, while half of London laughed. Think of the baker's boy, who had to take the cakes back and explain. Hook, if it was Hook, had nothing against them. He wouldn't have known their names, much less their wages. Perhaps that is the real test of a practical joke: not whether it's clever, and this one was brilliant, but whether you could bear to tell it from the doorstep."
+  ],
+  "footnotes": [
+   "[1] From the Annual Register for 1810, a yearly book of the most important news. \"Waggons\" is the old British spelling of \"wagons\", and wharfs are places where ships are unloaded."
+  ],
+  "glossary": [
+   {
+    "word": "respectable",
+    "meaning": "considered good and decent",
+    "es": "respetable",
+    "ca": "respectable"
+   },
+   {
+    "word": "wheelbarrow",
+    "meaning": "a small cart with one wheel that you push",
+    "es": "carretilla",
+    "ca": "carretó"
+   },
+   {
+    "word": "in vain",
+    "meaning": "without success",
+    "es": "en vano",
+    "ca": "en va"
+   },
+   {
+    "word": "wit",
+    "meaning": "clever humour",
+    "es": "ingenio",
+    "ca": "enginy"
+   },
+   {
+    "word": "boasts",
+    "meaning": "talks proudly about what he has done",
+    "es": "presume, se jacta",
+    "ca": "presumeix, es vanta"
+   },
+   {
+    "word": "guinea",
+    "meaning": "an old British coin, worth a little more than a pound",
+    "es": "guinea (moneda antigua)",
+    "ca": "guinea (moneda antiga)"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer admire about the letters?",
+    "options": [
+     "They sounded just like a real lady.",
+     "They were full of hidden jokes.",
+     "They were almost impossible to read."
+    ],
+    "explain": "\"They were small masterpieces of tone.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"The prank worked because the city worked\"?",
+    "options": [
+     "It depended on people who did their jobs reliably.",
+     "It could only happen on a working day.",
+     "It showed how badly London was organised."
+    ],
+    "explain": "\"Every tradesman had done exactly what he was supposed to do, politely and on time.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Theodore Hook was punished for the hoax.",
+    "answer": "false",
+    "explain": "\"He was never charged.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The story about the bet was reported in the newspapers of 1810.",
+    "answer": "false",
+    "explain": "These details \"were told only much later\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Mrs Tottenham moved out of the house soon afterwards.",
+    "answer": "ng",
+    "explain": "The text doesn't tell us what became of her."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention the maid and the baker's boy?",
+    "options": [
+     "to show who had to pay for the joke",
+     "to prove that the story has been exaggerated",
+     "to show how servants were treated at the time"
+    ],
+    "explain": "The real test is \"whether you could bear to tell it from the doorstep\"."
+   }
+  ]
+ }
+}

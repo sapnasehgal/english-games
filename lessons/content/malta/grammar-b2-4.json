@@ -1,0 +1,136 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 4,
+ "title": "On One Condition",
+ "topic": "provided that, as long as, on condition that, even if",
+ "explain": [
+  "**provided (that), as long as** and **on condition that** mean *only if*: *You can borrow it **provided that** you bring it back.*",
+  "**on condition that** is the most formal, and **as long as** is the most common when we speak: *You can stay **as long as** you're quiet.*",
+  "**even if** = it makes no difference whether this is true: *I'll go **even if** it rains.* (Maybe it will rain, maybe not.)",
+  "**even though** = it's a fact: *I went **even though** it was raining.* (It was really raining.)",
+  "After all of them, use the **present** for the future: *You can come provided that you **wear** a helmet.* (not *will wear*)"
+ ],
+ "examples": [
+  {
+   "en": "You can have a dog **on condition that** you walk it.",
+   "note": "= only if (formal)"
+  },
+  {
+   "en": "I'll tell you **as long as** you don't laugh.",
+   "note": "= only if (everyday English)"
+  },
+  {
+   "en": "**Even if** we run, we'll miss the train.",
+   "note": "running won't change anything"
+  },
+  {
+   "en": "She came **even though** she was ill.",
+   "note": "a fact: she was ill"
+  }
+ ],
+ "es": "*siempre que / a condición de que* = *provided that, as long as, on condition that*. *Aunque llueva* (no se sabe) = *even **if** it rains*. *Aunque llovía* (es un hecho) = *even **though** it was raining*. Sin *will* después.",
+ "ca": "*sempre que / amb la condició que* = *provided that, as long as, on condition that*. *Encara que plogui* (no se sap) = *even **if** it rains*. *Encara que plovia* (és un fet) = *even **though** it was raining*. Sense *will* després.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "You can use my laptop ___ you don't change anything.",
+   "options": [
+    "provided that",
+    "even if",
+    "even though"
+   ],
+   "explain": "= only if: **provided that**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'll finish this puzzle ___ it takes me all night!",
+   "options": [
+    "even if",
+    "as long as",
+    "on condition that"
+   ],
+   "explain": "It makes no difference how long it takes: **even if**."
+  },
+  {
+   "type": "mcq",
+   "q": "He went to work ___ he had a cold.",
+   "options": [
+    "even though",
+    "even if",
+    "provided that"
+   ],
+   "explain": "It's a fact, he had a cold: **even though**."
+  },
+  {
+   "type": "gap",
+   "q": "They let us in on ___ that we took off our shoes.",
+   "answer": "condition",
+   "explain": "**on condition that**."
+  },
+  {
+   "type": "gap",
+   "q": "You can keep the cat as ___ as you feed it.",
+   "answer": "long",
+   "explain": "**as long as** = only if."
+  },
+  {
+   "type": "gap",
+   "q": "___ if you say sorry a hundred times, I'm still angry.",
+   "answer": "Even",
+   "explain": "**Even if** = it makes no difference."
+  },
+  {
+   "type": "fix",
+   "q": "You can go provided that you will be back by ten.",
+   "answer": "You can go provided that you are back by ten.",
+   "accept": [
+    "You can go provided that you're back by ten.",
+    "You can go provided you are back by ten."
+   ],
+   "explain": "After **provided that**, use the present."
+  },
+  {
+   "type": "fix",
+   "q": "Even it rains, we'll have the picnic.",
+   "answer": "Even if it rains, we'll have the picnic.",
+   "explain": "You need **if**: **even if**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I'll",
+    "help",
+    "you",
+    "as",
+    "long",
+    "as",
+    "you",
+    "listen"
+   ],
+   "answer": "I'll help you as long as you listen",
+   "accept": [
+    "I'll help you as long as you listen."
+   ],
+   "explain": "**as long as** + subject + verb in the present."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Even",
+    "if",
+    "it's",
+    "free,",
+    "I",
+    "don't",
+    "want",
+    "it"
+   ],
+   "answer": "Even if it's free, I don't want it",
+   "accept": [
+    "Even if it's free, I don't want it."
+   ],
+   "explain": "**Even if** + subject + verb."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Squirrel in My Bag",
+ "task": "One day, you open your bag, and there's **an animal** in it! Write a short **story**. Where were you? **What were you doing** when you opened the bag? **What was the animal doing?** What happened then? Use the **past continuous** and the **past simple**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Nuts in My Homework",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "It was Tuesday morning, and I was sitting in the math class. The teacher was writing on the board. Everybody was very quiet.",
+    "note": "**Where** were you? **What was happening?** Use *was / were + -ing*."
+   },
+   {
+    "label": "What happened",
+    "text": "I opened my bag to get my pen, and I saw two black eyes! A small squirrel was sitting on my homework. It was eating my sandwich. I shouted, and the squirrel jumped onto the teacher's desk!",
+    "note": "**What did you see?** What was the animal **doing**?"
+   },
+   {
+    "label": "End",
+    "text": "The teacher looked at it and smiled. \"Good morning,\" she said. \"You're late.\"",
+    "note": "Finish with **a surprise** or something that somebody says."
+   }
+  ]
+ },
+ "useful": [
+  "It was Tuesday morning, and…",
+  "I was sitting in…",
+  "Everybody was…",
+  "I opened my bag, and…",
+  "It was eating / sleeping on…",
+  "Suddenly,",
+  "It jumped onto…",
+  "\"…,\" said the teacher."
+ ],
+ "think": [
+  "Where were you? What were the other people doing?",
+  "What animal was in your bag?",
+  "What was it doing when you saw it?",
+  "How does the story end?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Where you were and what was happening",
+   "starters": [
+    "It was … morning, and I was…",
+    "Everybody was…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "You opened the bag…",
+   "starters": [
+    "I opened my bag to…",
+    "A small … was …ing…",
+    "Suddenly,…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "A funny last sentence",
+   "starters": [
+    "In the end,…",
+    "\"…,\" she said."
+   ]
+  }
+ ],
+ "checklist": [
+  "I said where I was.",
+  "I used **was / were + -ing** at least three times.",
+  "I used the past simple for short actions (for example: *opened, saw, jumped*).",
+  "I said what the animal was doing.",
+  "My story has a funny or surprising end."
+ ],
+ "improve": "Add a sound or a color (for example: *I heard a small noise: crunch, crunch, crunch.*)."
+}

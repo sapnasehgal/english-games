@@ -1,0 +1,79 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "Is It Rude to Say No?",
+ "task": "Discuss the question **\"Is it rude to say no?\"** Tell us about **a time when you said yes and shouldn't have**, compare **how people say no in your family, language or country**, and explain **what you think a good no sounds like**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Theo",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "My Year as a Tuba Player",
+  "parts": [
+   {
+    "label": "The wrong yes",
+    "text": "I played the tuba for a year because I couldn't say no. A neighbor of ours in Queens, a lovely man, was moving to Florida. He looked at me and he said, \"You'd like this, wouldn't you?\" I was eleven. I was smaller than the tuba. And I heard somebody say, \"Wow, thank you,\" and it was me.",
+    "note": "Tell us about **a yes that you regretted**. Make it short and painful."
+   },
+   {
+    "label": "How people say no",
+    "text": "Now, was I being polite? I thought so. In my mother's family, nobody ever says no. If you invite my aunt and she can't come, she says, \"We'll see,\" and everybody understands that we won't. My father's family is the opposite. You ask my uncle for a favor, and he says, \"Nope,\" and passes you the potatoes, and nobody's hurt. And I used to think that one side was rude and the other was kind. But really, both of them are perfectly clear, as long as you know the code. The trouble starts at weddings, when they sit at the same table.",
+    "note": "**Compare two ways** of saying no. Who understands whom?"
+   },
+   {
+    "label": "A good no",
+    "text": "So what's a good no? I think that it needs two things. It has to be quick, because the worst thing you can do to somebody is a slow maybe. And it has to be about the tuba and not about the person. \"I'd rather not, but I love that you thought of me.\" That's twelve words, and it would've saved an entire building from a year of \"When the Saints Go Marching In.\" I finally told my neighbor the truth, by the way. I wrote him a letter. He wrote back: \"Thank goodness. I never wanted it either.\" It turned out that he'd gotten it from a man on the fourth floor. So is it rude to say no? I'd say it's rude not to. Somewhere out there, a tuba is still being passed from one polite person to the next.",
+    "note": "Give **a recipe** for a good no, and answer the question."
+   }
+  ]
+ },
+ "useful": [
+  "I couldn't say no.",
+  "And I heard somebody say…, and it was me.",
+  "Now, was I being polite?",
+  "…as long as you know the code",
+  "The trouble starts when…",
+  "The worst thing you can do to somebody is…",
+  "I'd rather not, but…",
+  "It turned out that…",
+  "So is it rude to say no? I'd say that…"
+ ],
+ "think": [
+  "When did you last say yes although you wanted to say no? What did it cost you?",
+  "How would people in your family refuse an invitation? What do they really say?",
+  "Is it easier to say no to a friend or to a stranger?",
+  "Which no are you glad that you received?"
+ ],
+ "cards": [
+  {
+   "label": "The wrong yes",
+   "hint": "My story"
+  },
+  {
+   "label": "How people say no",
+   "hint": "Two ways, compared"
+  },
+  {
+   "label": "A good no",
+   "hint": "Recipe + answer"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I told a story about a yes that I regretted.",
+  "I compared two different ways of saying no.",
+  "I answered the question clearly at the end.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is a white lie better than an honest no?",
+  "Do people in some jobs have to be better at saying no than others?",
+  "Should children be taught how to refuse? How?",
+  "Bartleby gives no reasons. Do we owe people an explanation?"
+ ]
+}

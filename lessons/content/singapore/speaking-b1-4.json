@@ -1,0 +1,78 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "An Object with a Story",
+ "task": "Talk about **an old or special object** in your home: a toy, a lamp, a pan, a jumper… **Describe it** (size, age, shape, colour, material), say **what it's used for** and **tell its story**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Freya",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Ugliest Teapot in the World",
+  "parts": [
+   {
+    "label": "What it looks like",
+    "text": "In our kitchen, there's an ugly old green teapot. It's made of metal, it's covered in scratches, and it has the shape of a fat chicken. The tea comes out of its mouth.",
+    "note": "**Describe** it: size, age, shape, colour, material."
+   },
+   {
+    "label": "What it's used for",
+    "text": "We never use it for making tea, because it tastes of coins. It's used for keeping secrets. If you want to tell somebody in our family something difficult, you write it on a piece of paper and put it in the chicken.",
+    "note": "**What is it used for?** Is that normal?"
+   },
+   {
+    "label": "Its story",
+    "text": "My grandfather won it at a fair in 1968, and he wanted to throw it away. My grandmother said, \"If the chicken goes, I go.\" So it stayed! Last week, I found a note inside. It said, \"Who ate my chocolate?\" I'm not going to answer. Thank you.",
+    "note": "Where does it **come from**? Tell a story about it."
+   }
+  ]
+ },
+ "useful": [
+  "In our kitchen, there's a…",
+  "It's made of…",
+  "It's covered in…",
+  "It's the size of…",
+  "It's used for…",
+  "We've had it since…",
+  "My … won / bought / found it…",
+  "I'll never throw it away because…"
+ ],
+ "think": [
+  "Which object will you talk about?",
+  "What does it look like? What is it made of?",
+  "What is it used for?",
+  "Where does it come from? What story can you tell?"
+ ],
+ "cards": [
+  {
+   "label": "What it looks like",
+   "hint": "Size, age, colour, material"
+  },
+  {
+   "label": "What it's used for",
+   "hint": "used for …ing"
+  },
+  {
+   "label": "Its story",
+   "hint": "Who? When? Why?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I described the object with several adjectives in the right order.",
+  "I used **made of** or **used for**.",
+  "I told the story of the object.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What was your favourite playground when you were little? What was it like?",
+  "Should old playgrounds be saved, or are new ones better?",
+  "Are playgrounds today too safe?",
+  "Which animal should your town choose for a playground?"
+ ]
+}

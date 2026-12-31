@@ -1,0 +1,132 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 4,
+ "title": "A Big Orange Dragon",
+ "topic": "the order of adjectives; made of, covered in, used for",
+ "explain": [
+  "When you use two or three adjectives, the usual order is: **opinion → size → age → shape → colour → material** + noun.",
+  "**Opinion** comes first: *a **lovely** old bench, a **horrible** green jumper.*",
+  "**Material** comes last, next to the noun: *a big orange **plastic** slide, long brown **woollen** socks.*",
+  "Say what things are like with **made of** and **covered in**: *The rings are **made of** metal. The head is **covered in** tiles.*",
+  "Say why we need something with **used for + -ing**: *Concrete is **used for building** houses.*"
+ ],
+ "examples": [
+  {
+   "en": "a **big orange** dragon",
+   "note": "size → colour"
+  },
+  {
+   "en": "a **beautiful little wooden** box",
+   "note": "opinion → size → material"
+  },
+  {
+   "en": "a table **made of** glass",
+   "note": "material, after the noun"
+  },
+  {
+   "en": "It's **used for cutting** paper.",
+   "note": "used for + -ing"
+  }
+ ],
+ "es": "En inglés, los adjetivos van **antes** del nombre y sin plural: *un dragón grande y naranja* = *a **big orange** dragon* (no *a dragon big and orange*). *Hecho de* = **made of**; *cubierto de* = **covered in**; *sirve para cortar* = *it's **used for cutting***.",
+ "ca": "En anglès, els adjectius van **abans** del nom i sense plural: *un drac gran i taronja* = *a **big orange** dragon* (no *a dragon big and orange*). *Fet de* = **made of**; *cobert de* = **covered in**; *serveix per tallar* = *it's **used for cutting***.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "She was wearing a ___ hat.",
+   "options": [
+    "lovely old green",
+    "green lovely old",
+    "old green lovely"
+   ],
+   "explain": "Opinion → age → colour."
+  },
+  {
+   "type": "mcq",
+   "q": "Look at that ___ table!",
+   "options": [
+    "small round wooden",
+    "wooden small round",
+    "round wooden small"
+   ],
+   "explain": "Size → shape → material."
+  },
+  {
+   "type": "mcq",
+   "q": "The dragon's head is covered ___ tiles.",
+   "options": [
+    "in",
+    "of",
+    "by the"
+   ],
+   "explain": "**covered in** (or *with*)."
+  },
+  {
+   "type": "gap",
+   "q": "This chair is made ___ old bicycle parts.",
+   "answer": "of",
+   "accept": [
+    "from"
+   ],
+   "explain": "**made of** + material."
+  },
+  {
+   "type": "gap",
+   "q": "This tool is used for ___ bread. (cut)",
+   "answer": "cutting",
+   "explain": "**used for** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "What is this round metal thing used ___?",
+   "answer": "for",
+   "explain": "**What is it used for?**"
+  },
+  {
+   "type": "fix",
+   "q": "He bought a red big car.",
+   "answer": "He bought a big red car.",
+   "explain": "Size → colour."
+  },
+  {
+   "type": "fix",
+   "q": "We saw three dragons greens.",
+   "answer": "We saw three green dragons.",
+   "explain": "The adjective comes before the noun and has no plural."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It's",
+    "a",
+    "beautiful",
+    "old",
+    "wooden",
+    "bench"
+   ],
+   "answer": "It's a beautiful old wooden bench",
+   "accept": [
+    "It's a beautiful old wooden bench."
+   ],
+   "explain": "Opinion → age → material."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "is",
+    "this",
+    "little",
+    "key",
+    "used",
+    "for"
+   ],
+   "answer": "What is this little key used for",
+   "accept": [
+    "What is this little key used for?"
+   ],
+   "explain": "**What is** + thing + **used for?**"
+  }
+ ]
+}

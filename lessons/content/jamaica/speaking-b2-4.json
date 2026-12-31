@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "What My Team Really Needs",
+ "task": "Talk about **a team, club or group** that you know (sport, music, theatre, a class, even your family). Say **what kind of group it is**, **what it's good and bad at**, and **what it really needs**. Use sentences with *What…* Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Delroy",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Worst Orchestra in Town",
+  "parts": [
+   {
+    "label": "The group",
+    "text": "I play in an orchestra with eleven people, and four of them play the triangle. What happened is that our music teacher promised that nobody would be left out. What she forgot was to count.",
+    "note": "**What group** is it? Who is in it?"
+   },
+   {
+    "label": "Good and bad",
+    "text": "What we're good at is starting. We all start together, and it's beautiful for about nine seconds. What we're bad at is everything after that. At the spring concert, the violins finished a whole page before the trumpets. The audience stood up and clapped, mostly because it was over.",
+    "note": "What is it **good** at? What is it **bad** at?"
+   },
+   {
+    "label": "What it needs",
+    "text": "People say that we need more practice. I don't agree. What we need is to listen to each other. Last week, the lights went out, and we had to play in the dark. For the first time, nobody looked at the notes, and we finished together. So what I'm asking for, please, is a very dark concert hall. Thank you.",
+    "note": "What does it **really need**? Why?"
+   }
+  ]
+ },
+ "useful": [
+  "What we're good at is…",
+  "What we're bad at is…",
+  "What happened was that…",
+  "What people don't see is…",
+  "What we really need is…",
+  "What I like about it is…",
+  "For the first time,…",
+  "Thank you for listening."
+ ],
+ "think": [
+  "Which group will you talk about?",
+  "What is it good at? Give an example.",
+  "What goes wrong? Give a funny example.",
+  "What does it really need: time, people, trust, a bus?"
+ ],
+ "cards": [
+  {
+   "label": "The group",
+   "hint": "Who? What?"
+  },
+  {
+   "label": "Good and bad",
+   "hint": "One example each"
+  },
+  {
+   "label": "What it needs",
+   "hint": "What we need is…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I gave examples of what the group is good and bad at.",
+  "I used at least two sentences with **What … is / was …**.",
+  "I explained what the group really needs and why.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do women's teams get enough attention in your country?",
+  "What makes a good coach?",
+  "Should famous people help teams with money? Are there any problems with that?",
+  "Would you give up your free time to work for a team without being paid?"
+ ]
+}

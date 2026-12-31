@@ -1,0 +1,97 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "My Unusual Offer",
+ "task": "Somebody has something that you would love to **use, borrow or live in**: a tree house, a boat, an empty shop, a grandmother's piano… Write a **letter** to the owner. Explain **what you want and why**, offer **an unusual kind of \"rent\"** (not money!), and suggest **at least two conditions** for each side.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Twelve Cakes a Year",
+  "parts": [
+   {
+    "label": "The request",
+    "text": "Dear Mrs Camilleri, We've never spoken, but I walk past your garden every day. There is a small stone house behind the lemon trees, with a blue door that nobody opens any more. I'm writing to ask whether I could use it.",
+    "note": "Who are you, and **what** would you like?"
+   },
+   {
+    "label": "The reason",
+    "text": "I play the trumpet, and I'm getting better, even if my neighbours don't agree. At home, I'm only allowed to practise for ten minutes a day, provided that nobody is ill, asleep or on the phone. In your little house, I could play for an hour without making anybody cry.",
+    "note": "**Why** do you want it? Make the owner care."
+   },
+   {
+    "label": "The offer",
+    "text": "I haven't got any money, so I'd like to suggest a different kind of rent. On the first Sunday of every month, I would bring you a cake. My grandfather was a baker, and I've got his notebook. I would also sweep the path and pick the lemons that you can't reach.",
+    "note": "What **unusual rent** do you offer?"
+   },
+   {
+    "label": "The conditions",
+    "text": "Of course, I'd only play in the afternoon, and I'd leave on condition that you gave me a week to say goodbye to the lemon trees. In return, I'd ask for only one thing: that you come to the window from time to time and tell me honestly how it sounds. Yours sincerely, Nathan Borg",
+    "note": "Suggest **conditions for both sides** and finish politely."
+   }
+  ]
+ },
+ "useful": [
+  "I'm writing to ask whether I could…",
+  "Even if…,",
+  "I haven't got any money, so…",
+  "I'd like to suggest…",
+  "provided that…",
+  "on condition that…",
+  "as long as…",
+  "In return,…",
+  "Yours sincerely,"
+ ],
+ "think": [
+  "What would you like to use or borrow? Whose is it?",
+  "Why do you need it? What would you do there?",
+  "What could you give instead of money?",
+  "Which conditions would be fair for both of you?"
+ ],
+ "plan": [
+  {
+   "label": "The request",
+   "hint": "Who + what",
+   "starters": [
+    "We've never spoken, but…",
+    "I'm writing to ask whether…"
+   ]
+  },
+  {
+   "label": "The reason",
+   "hint": "Why you need it",
+   "starters": [
+    "At home,…",
+    "Even if…"
+   ]
+  },
+  {
+   "label": "The offer",
+   "hint": "Your unusual rent",
+   "starters": [
+    "I'd like to suggest…",
+    "Every month, I would…"
+   ]
+  },
+  {
+   "label": "The conditions",
+   "hint": "For both sides + goodbye",
+   "starters": [
+    "…on condition that…",
+    "In return,…",
+    "Yours sincerely,"
+   ]
+  }
+ ],
+ "checklist": [
+  "The owner understands exactly what I want.",
+  "My \"rent\" is unusual, but possible.",
+  "I used at least two of these: **provided that, as long as, on condition that, even if**.",
+  "The conditions are fair for both sides.",
+  "My letter is polite, and it begins and ends correctly."
+ ],
+ "improve": "Find the place where you explain **why**. Add one detail that makes the owner smile or feel something."
+}

@@ -1,0 +1,143 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 4,
+ "title": "Married in Ten Minutes",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Lorna, who runs a small flower shop in Gibraltar",
+  "script": "You'd be amazed at who comes through that door. Since we're close to the registry office, we get all the brides who have forgotten something. Usually, it's the flowers. Once, it was the groom. He'd gone to look at the monkeys, and because of a very friendly one, he turned up without his glasses. He got through the wedding all right, but he shook hands with a coat stand. Then there was a couple from Norway, both about seventy. They hadn't told their children, so as not to cause any fuss. They needed two witnesses, and as they didn't know a soul here, they asked me and the man who was delivering the roses. We stood there in our aprons, and I cried so much that he had to hold my pen. They still send me a card every year. Due to the rain, the photos are all of umbrellas. She says that they're the best wedding pictures she's ever seen.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Lorna see so many brides?",
+    "options": [
+     "Her shop is near the registry office.",
+     "She takes wedding photos.",
+     "She used to work at the registry office."
+    ],
+    "explain": "\"Since we're close to the registry office, we get all the brides who have forgotten something.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened to the groom?",
+    "options": [
+     "He lost his glasses because of a monkey.",
+     "He got lost on the Rock.",
+     "He changed his mind."
+    ],
+    "explain": "\"Because of a very friendly one, he turned up without his glasses.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the Norwegian couple keep their wedding a secret?",
+    "options": [
+     "They wanted to avoid a fuss.",
+     "Their children were against it.",
+     "They were in a hurry."
+    ],
+    "explain": "\"They hadn't told their children, so as not to cause any fuss.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The man with the roses was a friend of the couple.",
+    "answer": "false",
+    "explain": "They \"didn't know a soul here\", so they asked him and Lorna."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Quiet, British and Friendly",
+  "paragraphs": [
+   "Early on 20 March 1969, a small plane landed in Gibraltar. Out of it climbed a man with a beard and a woman in a big white hat, both dressed in white from head to toe. An hour or so later, they were back in the air. In between, they had got married. Most people need longer than that to choose a cake.",
+   "The couple were John Lennon, one of the most famous musicians on the planet, and the artist Yoko Ono, and Gibraltar hadn't been their first idea. They had hoped to marry on a ferry, but it wasn't possible. Paris didn't work either, as they hadn't lived in France long enough. Then a friend at the Beatles' office made a few phone calls and discovered that they could marry in Gibraltar at once, since John was British. The registrar, Cecil Wheeler, opened his book, and the ceremony was over in about ten minutes. John later explained the choice in his own way: the place was quiet, British and friendly.",
+   "So as not to be surrounded by reporters, they had told almost nobody. It didn't stay quiet for long. Two months later, the Beatles sang about the whole adventure in *The Ballad of John and Yoko*, and since the song names Gibraltar, millions of people heard of the Rock for the first time.",
+   "They weren't the only stars to say \"I do\" there. Sean Connery, the first James Bond of the cinema, married in Gibraltar twice, in 1962 and in 1975, each time as quietly as a secret agent. Today, thousands of couples follow them, partly because of the romantic story and partly due to something much less romantic: the paperwork is simple.",
+   "One thing has changed, though. A couple can no longer fly in, marry and be gone within the hour. Under today's rules, they have to spend at least one night in Gibraltar, either before the wedding or after it. It seems a fair price. After all, if you're going to promise somebody the rest of your life, you can probably find time for breakfast."
+  ],
+  "glossary": [
+   {
+    "word": "registrar",
+    "meaning": "an official who writes down births and marriages, and can marry people",
+    "es": "funcionario del registro civil",
+    "ca": "funcionari del registre civil"
+   },
+   {
+    "word": "ceremony",
+    "meaning": "a formal event, such as a wedding",
+    "es": "ceremonia",
+    "ca": "cerimònia"
+   },
+   {
+    "word": "surrounded",
+    "meaning": "with people or things on every side",
+    "es": "rodeados",
+    "ca": "envoltats"
+   },
+   {
+    "word": "ballad",
+    "meaning": "a song that tells a story",
+    "es": "balada",
+    "ca": "balada"
+   },
+   {
+    "word": "paperwork",
+    "meaning": "the forms and documents that you need for something",
+    "es": "papeleo",
+    "ca": "paperassa"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why couldn't they marry in Paris?",
+    "options": [
+     "They hadn't lived in France long enough.",
+     "The reporters had found them.",
+     "The office was closed."
+    ],
+    "explain": "\"Paris didn't work either, as they hadn't lived in France long enough.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was Gibraltar possible?",
+    "options": [
+     "John was British.",
+     "Yoko knew the registrar.",
+     "They owned a house there."
+    ],
+    "explain": "\"They could marry in Gibraltar at once, since John was British.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The registrar was a fan of the Beatles.",
+    "answer": "ng",
+    "explain": "The text gives his name, but it doesn't say whether he liked their music."
+   },
+   {
+    "type": "tfng",
+    "q": "The Beatles made a song about the wedding.",
+    "answer": "true",
+    "explain": "\"The Beatles sang about the whole adventure in The Ballad of John and Yoko.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Couples today can marry and leave Gibraltar within an hour.",
+    "answer": "false",
+    "explain": "\"They have to spend at least one night in Gibraltar.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the rule about staying a night?",
+    "options": [
+     "It's reasonable.",
+     "It's old-fashioned.",
+     "It's bad for tourism."
+    ],
+    "explain": "\"It seems a fair price.\""
+   }
+  ]
+ }
+}

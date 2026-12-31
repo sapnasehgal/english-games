@@ -1,0 +1,158 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Mrs Seacole Does It Her Way",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Georgette, who helps people write their memoirs",
+  "script": "Everybody who comes to my class says the same thing on the first evening: \"My life's been very ordinary.\" And I say, \"Lovely. Tell me about your worst haircut.\" You see, people think that a memoir is a list. I was born, I went to school, I was promoted. Well, would you listen to that at a party? What I teach them is to turn round and look at the reader. Just now and again. A little \"you may laugh\" or \"I'm getting to that\". There was a retired bus driver, Winston, a very quiet man, and for five weeks he wrote about engines. I couldn't get him to look up. And then one evening he read out: \"In 1974, I drove eleven miles in the wrong direction. I'd rather you didn't tell anybody.\" And the whole room leaned forward! Because now we were in it with him, you know? He'd told us a secret, so we were friends. That's all it is, really. It isn't about being clever, and dare I say it, it isn't even about being honest. You can be terribly modest on paper and let everybody see that you're the hero. Winston finished his book, by the way. A hundred and forty pages. There's hardly an engine in it. The passengers did complain about the eleven miles, he says. But only two of them got off.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Georgette ask about people's worst haircut?",
+    "options": [
+     "to get them away from the important dates",
+     "to find out who is really interesting",
+     "to make them feel embarrassed"
+    ],
+    "explain": "People think that a memoir \"is a list\". She wants a story."
+   },
+   {
+    "type": "mcq",
+    "q": "What changed when Winston read out his sentence?",
+    "options": [
+     "They felt that he trusted them.",
+     "They finally understood how engines work.",
+     "They began to doubt his story."
+    ],
+    "explain": "\"He'd told us a secret, so we were friends.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Winston's book has been published.",
+    "answer": "ng",
+    "explain": "He \"finished his book\", but we don't hear about a publisher."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Georgette say about modesty in a memoir?",
+    "options": [
+     "It can be a way of showing yourself in a good light.",
+     "It is the most important quality of a writer.",
+     "It usually bores the reader."
+    ],
+    "explain": "\"You can be terribly modest on paper and let everybody see that you're the hero.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Mrs Seacole Does It Her Way",
+  "paragraphs": [
+   "How do you begin the story of your life? Most people start with a date. Mary Seacole, who was born in Kingston, Jamaica, started with a wink.",
+   "> As a female, and a widow, I may be well excused giving the precise date of this important event. But I do not mind confessing that the century and myself were both young together, and that we have grown side by side into age and consequence.[1]",
+   "Look at what has happened there. She has declined to tell us her age, and by the end of the sentence, we feel that she has done us a favour. *Wonderful Adventures of Mrs. Seacole in Many Lands* came out in London in 1857, and it's written, from the first page to the last, by somebody who knows that you're sitting opposite. Her friends, she reports, have called her a female Ulysses. She believes that they meant it kindly, but \"from my experience of the Greeks, I do not consider it a very flattering one.\"",
+   "She had things to tell, too. She was the daughter of a Scottish soldier and a Jamaican woman who kept a boarding house and was known as a healer. She had nursed people through cholera and yellow fever. When Britain went to war with Russia in the Crimea, and the newspapers were full of sick soldiers without anybody to care for them, she took a ship to London and offered her services. Nobody wanted them. This is how she describes it:",
+   "> So I made long and unwearied application at the War Office, in blissful ignorance of the labour and time I was throwing away. I have reason to believe that I considerably interfered with the repose of sundry messengers, and disturbed, to an alarming degree, the official gravity of some nice gentlemanly young fellows, who were working out their salaries in an easy, off-hand way.",
+   "Who's being laughed at here? She pretends that it's herself, the silly woman who disturbed the gentlemen. But by the time we've reached \"easy, off-hand\", there's nothing left of the gentlemen but their hats. It's done with perfect politeness, and there isn't a word in it that anybody could complain about. False modesty, in the right hands, is a very sharp knife.",
+   "And then, for one paragraph, she puts the knife down. She has been turned away once more, by ladies this time, and she's standing in a London street on a winter evening, in tears.",
+   "> Was it possible that American prejudices against colour had some root here? Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs?[2]",
+   "Two questions, and no answer. She doesn't accuse anybody. She turns to the reader, who in 1857 was very probably white, comfortable and English, and lets the silence do the work. You may think what you like, she seems to say. But you'll have to think it.",
+   "The next morning, she's back to her old self: \"Let what might happen, to the Crimea I would go.\" She paid for the voyage out of her own pocket, had cards printed for a \"British Hotel\" before there was a single wall of it, and built it out of driftwood and old iron near the front. There, she sold hot meals to those who could pay, nursed those who couldn't, and rode out to the wounded with bandages in her bag. Soldiers called her Mother Seacole. The book, which she wrote because the end of the war had left her penniless, was a success. She'd have been delighted to hear that you were still reading it, dear reader, and not in the least surprised."
+  ],
+  "footnotes": [
+   "[1] Quotations from Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (1857). \"Consequence\" here means importance, and \"sundry\" means various.",
+   "[2] \"Duskier\" is an old word for \"darker\". \"American prejudices\" refers to the racism that she had met among travellers from the United States, where slavery was still legal in many states."
+  ],
+  "glossary": [
+   {
+    "word": "wink",
+    "meaning": "closing one eye as a friendly signal",
+    "es": "guiño",
+    "ca": "picada d'ull"
+   },
+   {
+    "word": "healer",
+    "meaning": "somebody who cures people without being a doctor",
+    "es": "curandera",
+    "ca": "remeiera"
+   },
+   {
+    "word": "blissful ignorance",
+    "meaning": "being happy because you don't know something",
+    "es": "feliz ignorancia",
+    "ca": "feliç ignorància"
+   },
+   {
+    "word": "modesty",
+    "meaning": "not talking proudly about yourself",
+    "es": "modestia",
+    "ca": "modèstia"
+   },
+   {
+    "word": "shrink from",
+    "meaning": "avoid something, because it's unpleasant to you",
+    "es": "rehuir",
+    "ca": "defugir"
+   },
+   {
+    "word": "penniless",
+    "meaning": "without any money",
+    "es": "sin un céntimo",
+    "ca": "sense ni un cèntim"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer admire in the first quotation?",
+    "options": [
+     "the charm with which she refuses to give her age",
+     "the exact description of Kingston",
+     "the courage to publish a book as a widow"
+    ],
+    "explain": "She has \"declined to tell us her age\", and we feel \"that she has done us a favour\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"a very sharp knife\"?",
+    "options": [
+     "Her modesty makes others look silly.",
+     "Her language was too rude for her time.",
+     "She hurt herself more than the others."
+    ],
+    "explain": "She \"pretends that it's herself\" who's silly, but in the end the gentlemen are laughed at."
+   },
+   {
+    "type": "tfng",
+    "q": "Mary Seacole openly accused the ladies of racism.",
+    "answer": "false",
+    "explain": "\"She doesn't accuse anybody.\" She asks two questions."
+   },
+   {
+    "type": "tfng",
+    "q": "The War Office paid for her journey to the Crimea.",
+    "answer": "false",
+    "explain": "\"She paid for the voyage out of her own pocket\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Mary Seacole wrote a second book about her later life.",
+    "answer": "ng",
+    "explain": "The text speaks only of the book from 1857."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer say \"dear reader\" at the end?",
+    "options": [
+     "to borrow Mrs Seacole's own way of writing",
+     "to thank people for reading to the end",
+     "to show how old-fashioned the book is"
+    ],
+    "explain": "The whole text is about the way in which she turns to the reader, and here the writer does the same."
+   }
+  ]
+ }
+}

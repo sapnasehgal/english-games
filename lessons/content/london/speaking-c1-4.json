@@ -1,0 +1,79 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Voice I'll Never Forget",
+ "task": "Tell us about **a voice that you'll never forget**: a person in your family, a teacher, a singer, a neighbour, or somebody on the radio. **Describe the voice** so well that we can almost hear it, tell us **what it used to say**, and explain **why it stayed with you**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Bertram",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Third Floor, Haberdashery",
+  "parts": [
+   {
+    "label": "The voice",
+    "text": "The voice that I'll never forget belonged to a man called Mr Pettifer, and I only ever saw the back of his head. When I was small, there was a department store in our town with an old-fashioned lift, and Mr Pettifer sat in it on a stool and pulled the handle. He had a voice like warm gravel. Deep, slow, a tiny bit out of breath, although he'd been sitting down since 1961.",
+    "note": "Whose voice? **What does it sound like?** Compare it to something."
+   },
+   {
+    "label": "What it said",
+    "text": "And what he did with it was magic, because all he ever said was what was on each floor. But he announced it as if he were introducing a king. \"Second floor: ladies' shoes, gentlemen's hats, and… the unexpected.\" I'd run out to look for the unexpected, only to find more hats. The next time, I asked him about it. He didn't turn round. He just said, \"You were looking too quickly, sir.\" I was six. Nobody had ever called me sir.",
+    "note": "**The words**, and a moment when you heard them."
+   },
+   {
+    "label": "Why it stayed",
+    "text": "They closed the store when I was twelve, and the lift went away, never to return. I don't have a recording. Nobody was so clever as to think of it. But I've noticed that whenever I'm bored, somewhere in the back of my head there's a bell, and a door opens, and somebody says, very slowly, \"And… the unexpected.\" So I look again, a bit less quickly. And do you know what? He was right. It's usually there, just behind the hats.",
+    "note": "**Why** can you still hear it? What does it do for you today?"
+   }
+  ]
+ },
+ "useful": [
+  "The voice that I'll never forget belongs to…",
+  "It's a voice like…",
+  "…a tiny bit out of breath",
+  "All… ever said was…",
+  "…, only to find…",
+  "He said it as if…",
+  "I don't have a recording, but…",
+  "Somewhere in the back of my head,…",
+  "And do you know what?"
+ ],
+ "think": [
+  "Whose voice could you recognise with your eyes closed?",
+  "Is it deep or high, smooth or rough, fast or slow? What could you compare it to?",
+  "Which sentence did it say again and again?",
+  "When do you hear it today, although nobody is speaking?"
+ ],
+ "cards": [
+  {
+   "label": "The voice",
+   "hint": "Whose? Like what?"
+  },
+  {
+   "label": "What it said",
+   "hint": "The words + a moment"
+  },
+  {
+   "label": "Why it stayed",
+   "hint": "What it does today"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I compared the voice to something, so that people could imagine it.",
+  "I quoted the words, and I tried to say them in that voice.",
+  "I said why I still remember it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is a voice more personal than a photo? Why?",
+  "Should computers be allowed to copy the voice of somebody who has died?",
+  "Which announcement in your town would you like to record yourself? What would you change?",
+  "Do you like your own voice in a recording? Why do so many people hate theirs?"
+ ]
+}

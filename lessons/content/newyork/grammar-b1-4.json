@@ -1,0 +1,137 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 4,
+ "title": "What For?",
+ "topic": "to, in order to, so that",
+ "explain": [
+  "To say **why** you do something, use **to + verb**: *I went home **to sleep**.* Never *for to sleep* or *for sleep*.",
+  "**in order to + verb** means the same, but it's more formal: *We count them **in order to keep** them safe.*",
+  "Use **so that + subject + can / will**: *They turn off the lights **so that** the birds **can leave**.* You need it when the second part has a **different subject**.",
+  "In the past, use **could / would** after *so that*: *I lay down **so that** I **could** see the sky.*",
+  "Negative: **in order not to** or **so that … don't / can't / won't**: *I was quiet **in order not to** wake the baby.* (not *to not*)"
+ ],
+ "examples": [
+  {
+   "en": "She closed the window **to keep** the room warm.",
+   "note": "to + verb"
+  },
+  {
+   "en": "We left early **in order not to miss** the bus.",
+   "note": "in order not to + verb"
+  },
+  {
+   "en": "I'll write it down **so that you don't forget**.",
+   "note": "so that + a different subject"
+  },
+  {
+   "en": "He whispered **so that** nobody **could** hear him.",
+   "note": "the past: so that + could"
+  }
+ ],
+ "es": "*Para dormir* = ***to sleep*** (no *for sleep* ni *for to sleep*). *Para que los pájaros puedan salir* = ***so that** the birds can leave* (no *for that*). *Para no perder* = ***in order not to** miss*.",
+ "ca": "*Per dormir* = ***to sleep*** (no *for sleep* ni *for to sleep*). *Perquè els ocells puguin sortir* = ***so that** the birds can leave* (no *for that*). *Per no perdre* = ***in order not to** miss*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I'm calling ___ you a question.",
+   "options": [
+    "to ask",
+    "for ask",
+    "for to ask"
+   ],
+   "explain": "**to** + verb says why."
+  },
+  {
+   "type": "mcq",
+   "q": "Speak slowly ___ everybody can understand you.",
+   "options": [
+    "so that",
+    "in order to",
+    "for"
+   ],
+   "explain": "Subject (*everybody*) + verb: **so that**."
+  },
+  {
+   "type": "mcq",
+   "q": "We put the cake in the fridge so that it ___ melt.",
+   "options": [
+    "wouldn't",
+    "not",
+    "to not"
+   ],
+   "explain": "The past: **so that** + subject + **wouldn't / couldn't**."
+  },
+  {
+   "type": "gap",
+   "q": "She turned off the TV in ___ to concentrate.",
+   "answer": "order",
+   "explain": "**in order to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "I'll leave the door open so ___ the cat can come in.",
+   "answer": "that",
+   "explain": "**so that** + subject + can."
+  },
+  {
+   "type": "gap",
+   "q": "He took off his shoes in order ___ to make a noise.",
+   "answer": "not",
+   "explain": "Negative: **in order not to**."
+  },
+  {
+   "type": "fix",
+   "q": "I went to the store for buy some milk.",
+   "answer": "I went to the store to buy some milk.",
+   "explain": "**to** + verb, not *for* + verb."
+  },
+  {
+   "type": "fix",
+   "q": "My parents work hard for that we can go to college.",
+   "answer": "My parents work hard so that we can go to college.",
+   "accept": [
+    "My parents work hard so we can go to college."
+   ],
+   "explain": "**so that** + subject + can."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "switched",
+    "off",
+    "the",
+    "lights",
+    "to",
+    "help",
+    "the",
+    "birds"
+   ],
+   "answer": "They switched off the lights to help the birds",
+   "accept": [
+    "They switched off the lights to help the birds."
+   ],
+   "explain": "**to** + verb = the reason."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "wrote",
+    "it",
+    "down",
+    "so",
+    "that",
+    "I",
+    "wouldn't",
+    "forget"
+   ],
+   "answer": "I wrote it down so that I wouldn't forget",
+   "accept": [
+    "I wrote it down so that I wouldn't forget."
+   ],
+   "explain": "**so that** + subject + **wouldn't**."
+  }
+ ]
+}

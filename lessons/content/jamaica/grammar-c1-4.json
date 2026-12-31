@@ -1,0 +1,144 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 4,
+ "title": "When Ripe, Unless Cooked",
+ "topic": "Short clauses for instructions: once open, if eaten raw, when ripe, unless cooked",
+ "explain": [
+  "**when, while, once, if, unless, until, though** + adjective or participle: leave out *it is* / *they are*: ***When ripe**, it opens by itself.* (= when **it is** ripe)",
+  "**Past participle for the passive**: ***If eaten** too early, it's dangerous. Store in the fridge **once opened**.*",
+  "**-ing for the active**: *They tell you this **while opening** the tin. **When cooking** for guests, wash your hands.* After *before* and *after*, only **-ing**: ***before serving***.",
+  "**Both parts need the same subject**: ***When ripe**, **the fruit** opens.* Not *When ripe, you can eat the fruit*: that would mean that **you** are ripe!",
+  "**if necessary, if possible, where possible, if in doubt** are fixed: ***If in doubt**, throw it away.*"
+ ],
+ "examples": [
+  {
+   "en": "**Once cooked**, it keeps for two days.",
+   "note": "= once it has been cooked"
+  },
+  {
+   "en": "Serve **while still warm**.",
+   "note": "= while it is still warm"
+  },
+  {
+   "en": "Do not open **unless told to** do so.",
+   "note": "= unless you are told to"
+  },
+  {
+   "en": "**Though small**, the kitchen is practical.",
+   "note": "= though it is small"
+  }
+ ],
+ "es": "En instrucciones, el inglés se come el sujeto y el verbo *be*: *una vez abierto* = ***once opened***; *si se come crudo* = ***if eaten** raw*; *en caso de duda* = ***if in doubt***. Cuidado con el sujeto: *When ripe, you can eat it* significa que **tú** estás maduro.",
+ "ca": "En les instruccions, l'anglès es menja el subjecte i el verb *be*: *un cop obert* = ***once opened***; *si es menja cru* = ***if eaten** raw*; *en cas de dubte* = ***if in doubt***. Compte amb el subjecte: *When ripe, you can eat it* vol dir que **tu** ets madur.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "If ___ in the fridge, the sauce keeps for a week.",
+   "options": [
+    "kept",
+    "keeping",
+    "it kept"
+   ],
+   "explain": "= if **it is** kept: past participle for the passive."
+  },
+  {
+   "type": "mcq",
+   "q": "Always wash your hands before ___ food.",
+   "options": [
+    "touching",
+    "touched",
+    "you touching"
+   ],
+   "explain": "After **before**: **-ing**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ possible, buy fish on the day when you need it.",
+   "options": [
+    "Where",
+    "Unless",
+    "While"
+   ],
+   "explain": "**where possible** = if you can."
+  },
+  {
+   "type": "gap",
+   "q": "Do not eat the fruit ___ fully ripe. (one word)",
+   "answer": "unless",
+   "accept": [
+    "until"
+   ],
+   "explain": "**unless** fully ripe = if it isn't fully ripe."
+  },
+  {
+   "type": "gap",
+   "q": "Once ___, the bottle must be kept in a cool place. (open)",
+   "answer": "opened",
+   "explain": "= once **it has been opened**."
+  },
+  {
+   "type": "gap",
+   "q": "If in ___, ask somebody who knows. (one word)",
+   "answer": "doubt",
+   "explain": "**if in doubt** is a fixed phrase."
+  },
+  {
+   "type": "fix",
+   "q": "Although it tired, the cook was happy.",
+   "answer": "Although tired, the cook was happy.",
+   "accept": [
+    "Although he was tired, the cook was happy.",
+    "Although she was tired, the cook was happy."
+   ],
+   "explain": "Leave out the subject and *was* together: **although tired**."
+  },
+  {
+   "type": "fix",
+   "q": "Serve the soup while is still hot.",
+   "answer": "Serve the soup while still hot.",
+   "accept": [
+    "Serve the soup while it is still hot.",
+    "Serve the soup while it's still hot."
+   ],
+   "explain": "Leave out *it is*, not just *it*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Once",
+    "open,",
+    "the",
+    "fruit",
+    "is",
+    "perfectly",
+    "safe",
+    "to",
+    "eat"
+   ],
+   "answer": "Once open, the fruit is perfectly safe to eat",
+   "accept": [
+    "Once open, the fruit is perfectly safe to eat."
+   ],
+   "explain": "**Once open** = once it is open."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Never",
+    "pick",
+    "them",
+    "unless",
+    "told",
+    "to",
+    "do",
+    "so"
+   ],
+   "answer": "Never pick them unless told to do so",
+   "accept": [
+    "Never pick them unless told to do so."
+   ],
+   "explain": "**unless told to** = unless you are told to."
+  }
+ ]
+}

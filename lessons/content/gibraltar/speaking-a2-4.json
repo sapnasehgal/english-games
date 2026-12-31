@@ -1,0 +1,77 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "When I Was Little",
+ "task": "Talk about **your life when you were little**. Say **where you lived and for how long**, **something funny that happened** (how many years ago?), and **what is different now**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Hamish",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Goldfish in the Teacup",
+  "parts": [
+   {
+    "label": "Where I lived",
+    "text": "I lived above a restaurant for six years. My room smelled of onions from morning to night, and I loved it.",
+    "note": "**Where** did you live? **For how long**?"
+   },
+   {
+    "label": "Something funny",
+    "text": "About eight years ago, we had a goldfish called Boris. One day, I cleaned his bowl, and I put Boris in a teacup. Then my uncle came into the kitchen. He was very thirsty. Don't worry! Boris was fine. My uncle never drank tea again.",
+    "note": "What **happened**? **How long ago**?"
+   },
+   {
+    "label": "Now",
+    "text": "Now we live in a house with a garden, and we have a dog. He doesn't fit in a teacup! Thank you for listening.",
+    "note": "What is **different** now?"
+   }
+  ]
+ },
+ "useful": [
+  "When I was little,…",
+  "I lived in … for … years.",
+  "About … years ago,…",
+  "One day,…",
+  "from morning to night",
+  "Now I…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "Where did you live when you were little?",
+  "What did you do every day?",
+  "What funny thing happened? How long ago was it?",
+  "What is different now?"
+ ],
+ "cards": [
+  {
+   "label": "Where I lived",
+   "hint": "Where? For how long?"
+  },
+  {
+   "label": "Something funny",
+   "hint": "… years ago"
+  },
+  {
+   "label": "Now",
+   "hint": "What's different?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **ago**.",
+  "I used **for** or **from … to …**.",
+  "I said what is different now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you like to live in a lighthouse? Why, or why not?",
+  "What did your grandparents do for work?",
+  "How long ago did you start to learn English?",
+  "Would you like to work at night? Why, or why not?"
+ ]
+}

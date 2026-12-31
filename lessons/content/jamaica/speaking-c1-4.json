@@ -1,0 +1,79 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Strangest Food I Love",
+ "task": "Give a mini talk about **a food that you love and other people find strange** (or a strange combination that only your family eats). **Describe it** so that we can smell it, tell us **where your love for it comes from**, and try to **convince us to taste it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Yvonne",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Bun and Cheese",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "I'm going to ask you to imagine a slice of dark fruit cake, sticky, full of raisins and spices. Have you got it? Good. Now put a thick slice of orange cheese on it. From a tin. I can see your faces. That, ladies and gentlemen, is bun and cheese, and in Jamaica, there's no Easter without it.",
+    "note": "**Describe it** with all the senses. Enjoy the faces of your audience."
+   },
+   {
+    "label": "Why I love it",
+    "text": "I grew up in Birmingham, where nobody had ever heard of it. My gran sent for the bun every year, and once unwrapped, it filled the whole house. In Year Three, I took some to school. A boy called Darren looked into my lunch box and said, \"Your cake's got cheese on it,\" as if there'd been an accident. I didn't take it again. For about ten years, I ate it only at home, with the curtains closed, so to speak.",
+    "note": "Tell us **a memory**, sweet or bitter or both."
+   },
+   {
+    "label": "Why you should try it",
+    "text": "Then, at university, I was homesick, and I made one in the kitchen that I shared with eleven people. One after the other, they came in. \"What's that?\" \"Try it.\" If eaten slowly, you see, it makes perfect sense. It's sweet, then salty, then sweet again, like a conversation between two people who disagree and still get married. By Easter, there was a queue. I've thought about Darren since. He'd simply never been offered any. So here's my advice. When faced with something strange, don't say what it looks like. Say, \"May I?\"",
+    "note": "**Convince us!** Compare it, answer the doubts, invite us."
+   }
+  ]
+ },
+ "useful": [
+  "I'm going to ask you to imagine…",
+  "I can see your faces.",
+  "There's no Easter without it.",
+  "Once unwrapped, it filled…",
+  "…, as if there'd been an accident",
+  "If eaten slowly, it makes perfect sense.",
+  "It's sweet, then salty, then…",
+  "like a conversation between…",
+  "When faced with something strange,…"
+ ],
+ "think": [
+  "Which food do you love that makes other people pull a face?",
+  "What does it smell, sound and feel like?",
+  "Who gave it to you for the first time?",
+  "What would you say to somebody who refuses even to try it?"
+ ],
+ "cards": [
+  {
+   "label": "What it is",
+   "hint": "Smell, colour, taste"
+  },
+  {
+   "label": "Why I love it",
+   "hint": "A memory"
+  },
+  {
+   "label": "Why you should try it",
+   "hint": "Convince us!"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described the food with at least three senses.",
+  "I told a memory that belongs to it.",
+  "I tried to convince my listeners.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Who decides what's \"normal\" food and what's \"strange\"?",
+  "Would you eat something dangerous if an expert had prepared it?",
+  "Which dish from your country should every visitor try, and which one would you hide from them?",
+  "Is it rude to refuse food that somebody has cooked for you?"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "What Do You Do When They Say No?",
+ "task": "Discuss the question **\"What do you do when they say no?\"** Tell us about **a no that you received** (a team, a job, a friend, a competition), discuss **when it's right to go on trying and when it's wiser to stop**, and say **how you'd find another way**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Orville",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Choir That Didn't Want Me",
+  "parts": [
+   {
+    "label": "The no",
+    "text": "The choir turned me down four times. Four! The first time, they said that they had enough tenors. The second time, they said that they were looking for a different kind of voice. The third time, the conductor put his hand on my shoulder, and I understood that the kind of voice that they were looking for was a good one.",
+    "note": "**What did you want**, and who said no? How did it feel?"
+   },
+   {
+    "label": "Go on or stop?",
+    "text": "Now, people love to tell you never to give up. It's on mugs. But I'm not sure that it's good advice. If it's because of what you can't do yet, then it's a \"not yet\", and you go home and practise. If it's because of who you are, then it says nothing about you at all, and you're quite right to keep knocking. But there's a third kind, and nobody puts that one on a mug. Sometimes they're right. I'd listened to a recording of myself by then. It takes some courage to go on, but it takes rather more to hear a no and think, \"Yes, fair enough.\"",
+    "note": "**Different kinds of no** need different answers. Give an example of each."
+   },
+   {
+    "label": "Another way",
+    "text": "So did I stop? Well, that depends on what you think I wanted. I'd told everybody that I wanted to sing. But when I sat down and was honest with myself, what I'd really wanted was Thursday evenings: the noise, the bad jokes, all those people breathing in at the same time. And you don't need a voice for that. I rang the conductor for the fourth time. I said, \"I'm not going to sing. Who turns the pages?\" That was nine years ago. I turn the pages, I make the tea, and I'm told that I'm the only member who's never been off key. So when they say no, ask yourself what the question was. You may have been knocking at the right house, but at the wrong door.",
+    "note": "**What did you really want?** Is there another door? End with your advice."
+   }
+  ]
+ },
+ "useful": [
+  "…turned me down…",
+  "People love to tell you never to give up.",
+  "I'm not sure that it's good advice.",
+  "Then it's a \"not yet\", and…",
+  "…says nothing about you at all",
+  "But there's a third kind,…",
+  "Yes, fair enough.",
+  "What I'd really wanted was…",
+  "Ask yourself what the question was."
+ ],
+ "think": [
+  "Which no do you still remember? Was it fair?",
+  "How can you tell whether a no means \"not yet\" or \"never\"?",
+  "When did somebody you know give up, and was it the right decision?",
+  "What did you really want behind the thing that you asked for?"
+ ],
+ "cards": [
+  {
+   "label": "The no",
+   "hint": "What I wanted + who refused"
+  },
+  {
+   "label": "Go on or stop?",
+   "hint": "Different kinds of no"
+  },
+  {
+   "label": "Another way",
+   "hint": "What did I really want?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I told a story about a real no.",
+  "I explained when to go on and when to stop.",
+  "I suggested another way.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Mary Seacole used humour to talk about an injustice. Is that stronger than anger, or weaker?",
+  "Should people always be told the real reason for a no?",
+  "Which famous person had to hear no many times before anybody said yes?",
+  "Is it easier to accept a no from a person or from a machine?"
+ ]
+}

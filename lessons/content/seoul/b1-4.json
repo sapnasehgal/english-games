@@ -1,0 +1,147 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 4,
+ "title": "The Owl Bus",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Danny, an American student in Seoul, who is calling a friend at night",
+  "script": "Hey, it's me. Did I wake you up? Sorry! I'm at a bus stop. Yes, I know it's two in the morning. I've been studying with some friends since six o'clock, and I forgot about the time. The subway has been closed for two hours. I've been waiting for a taxi for about twenty minutes, but every one has been full. Anyway, there's an old lady here. She's been cleaning offices all evening, and now she's going home. She told me about this bus with an owl on it. She says she's been taking it for years, and she knows all the drivers. She even knows when their birthdays are! And listen to this: the city found out where the bus should go by looking at phone calls. Smart, right? Oh, here it comes! Wow, there really is an owl on it. She's giving me half of her orange. I've lived here for five months, and this is my favorite night so far. OK, go back to sleep!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is Danny at a bus stop so late?",
+    "options": [
+     "He didn't look at the time.",
+     "He works at night.",
+     "He missed his plane."
+    ],
+    "explain": "\"I've been studying with some friends since six o'clock, and I forgot about the time.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why didn't he take a taxi?",
+    "options": [
+     "There wasn't a free one.",
+     "It was too expensive.",
+     "He doesn't like taxis."
+    ],
+    "explain": "\"Every one has been full.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the old lady know?",
+    "options": [
+     "the drivers' birthdays",
+     "Danny's friends",
+     "a shortcut home"
+    ],
+    "explain": "\"She even knows when their birthdays are!\""
+   },
+   {
+    "type": "tf",
+    "q": "Danny is having a terrible night.",
+    "answer": "false",
+    "explain": "\"This is my favorite night so far.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Where Is Everybody at 2 a.m.?",
+  "paragraphs": [
+   "It's two o'clock in the morning in Seoul. The subway has been closed since around midnight, but the city isn't asleep. Cooks are locking their restaurants, students are leaving the library, and cleaners are finishing work. How do they get home?",
+   "For a long time, the answer was \"by taxi, if you're lucky.\" Taxis cost more at night, and some drivers didn't want to go to neighborhoods far from the center. The city wanted to start a night bus. But where should it go? Buses in the daytime couldn't answer that question, because people go to different places at night.",
+   "Then somebody had a clever idea. Almost everybody in Seoul has a cell phone. So the city looked at more than three billion phone calls and text messages that people had made late at night. It didn't want to know what they were saying. It only wanted to know where they were. It put this information on a map, added data from five million taxi rides, and suddenly the night had a shape. Everybody could see which streets were busy at three in the morning.",
+   "In 2013, the city tried out two routes. People loved them, and a few months later, there were nine. The bus got a cute owl as its symbol, because owls are awake at night, too. Since then, thousands of people have used it every night, and they've been saving a lot of money. One study says that women have also been going out more at night since the buses started.",
+   "The Owl Bus isn't fast, and it isn't fancy. But if you've been working for ten hours and it's raining, there's nothing more beautiful than two big yellow eyes coming down the street."
+  ],
+  "glossary": [
+   {
+    "word": "billion",
+    "meaning": "1,000,000,000",
+    "es": "mil millones",
+    "ca": "mil milions"
+   },
+   {
+    "word": "data",
+    "meaning": "information, often in numbers",
+    "es": "datos",
+    "ca": "dades"
+   },
+   {
+    "word": "routes",
+    "meaning": "the ways that a bus takes from one place to another",
+    "es": "rutas, líneas",
+    "ca": "rutes, línies"
+   },
+   {
+    "word": "symbol",
+    "meaning": "a picture that means something",
+    "es": "símbolo",
+    "ca": "símbol"
+   },
+   {
+    "word": "fancy",
+    "meaning": "special and expensive",
+    "es": "elegante, de lujo",
+    "ca": "elegant, de luxe"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the problem with taxis?",
+    "options": [
+     "They were expensive and didn't go everywhere.",
+     "They were too slow at night.",
+     "They stopped at midnight."
+    ],
+    "explain": "\"Taxis cost more at night, and some drivers didn't want to go to neighborhoods far from the center.\""
+   },
+   {
+    "type": "tf",
+    "q": "The city used the bus lines of the day to plan the night bus.",
+    "answer": "false",
+    "explain": "\"Buses in the daytime couldn't answer that question.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the city want to learn from the phone calls?",
+    "options": [
+     "where people were",
+     "what people said",
+     "who was calling"
+    ],
+    "explain": "\"It only wanted to know where they were.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How many routes were there a few months after the test?",
+    "options": [
+     "nine",
+     "two",
+     "five"
+    ],
+    "explain": "\"People loved them, and a few months later, there were nine.\""
+   },
+   {
+    "type": "tf",
+    "q": "The owl was chosen because owls are awake at night.",
+    "answer": "true",
+    "explain": "\"The bus got a cute owl as its symbol, because owls are awake at night, too.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What are the \"two big yellow eyes\" at the end?",
+    "options": [
+     "the lights of the bus",
+     "the moon and a star",
+     "a real owl"
+    ],
+    "explain": "The bus comes \"down the street\" at night, so its front lights look like an owl's eyes."
+   }
+  ]
+ }
+}

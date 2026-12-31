@@ -1,0 +1,150 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Voice at Embankment Station",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Rosalind, who records announcements",
+  "script": "People always ask me whether I'm famous. I say, \"No, but I've told you to stand back from the doors about nine thousand times.\" I'm the voice in a chain of car parks, two shopping centres and a lift. You do it in a cupboard full of blankets, one word at a time, so that the computer can glue them together later. The secret is to sound calm but not bored, and friendly but not so friendly as to make anybody suspicious. I was in that lift once, on my way to the dentist, and I heard myself say, \"Doors closing.\" A little boy looked at the ceiling and answered, \"Thank you!\" I nearly said, \"You're welcome.\" The strangest thing happened last winter, though. I'd lost my voice completely. Three weeks, not a sound. I went into the car park to pay, only to be told, in my own voice, very politely, that my ticket wasn't valid. I couldn't even argue! And then I thought: one day I'll be old, or gone, and she'll still be here, that woman in the machine, thirty-four years old for ever, wishing people a pleasant journey. My daughter says it's creepy. Do you know, I don't think so. I rather hope that she'll drop in from time to time and pay for her parking.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "According to Rosalind, what is the difficult part of the job?",
+    "options": [
+     "finding exactly the right tone",
+     "remembering long sentences",
+     "working in a noisy place"
+    ],
+    "explain": "The secret is \"to sound calm but not bored\", and friendly, but not too friendly."
+   },
+   {
+    "type": "tfng",
+    "q": "The little boy in the lift recognised Rosalind.",
+    "answer": "false",
+    "explain": "He \"looked at the ceiling and answered\". He had no idea that the voice was standing next to him."
+   },
+   {
+    "type": "mcq",
+    "q": "Why couldn't Rosalind argue with the machine?",
+    "options": [
+     "She had no voice at the time.",
+     "Nobody was working in the car park.",
+     "She knew that the machine was right."
+    ],
+    "explain": "\"I'd lost my voice completely. Three weeks, not a sound.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does she feel about her voice living on without her?",
+    "options": [
+     "She finds the idea rather comforting.",
+     "She agrees with her daughter.",
+     "She would like to record it again."
+    ],
+    "explain": "\"My daughter says it's creepy. Do you know, I don't think so.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Voice at Embankment Station",
+  "paragraphs": [
+   "Most people go to an Underground station only to leave it again as fast as they can. Dr Margaret McCollum was an exception. She would sit on the northbound Northern Line platform at Embankment, let a train go and wait for the next one. She wasn't going anywhere. She was waiting for three words, spoken in a deep and rather theatrical voice: \"Mind the gap.\"",
+   "The voice belonged to her husband. Oswald Laurence was an actor who had trained at one of London's best drama schools. Some time around 1970, he recorded the warning that stops passengers from putting a foot between the train and the platform. It must have taken him a few minutes. Years later, when he had given up acting and was working for a travel company, he met Margaret on a tour to Morocco. She was a doctor, he had a great zest for life, and from then on they were together.",
+   "By that time, his voice was already on its way out. Station by station, London was replacing the old recordings with new ones, until Oswald could be heard on a single platform. But there he was, every few minutes, all day long. When he died, his widow found that she had been left something that hardly anybody has: a place where she could go and hear him. If she missed him, she sat down and waited for a train.",
+   "Then, on 1 November 2012, she arrived at Embankment only to find that he wasn't there. Somebody else was minding the gap. She asked what had happened and was told, politely, that there was a new digital system, and that the old voice wouldn't work with it. It was nobody's fault. Machines are replaced every day, never to be missed by anyone.",
+   "Except that this time, somebody had listened to her. The story went from one office to the next, and in each of them, there was apparently a person who was willing to spend a little time on something that wasn't in the plan. Members of staff went through the archives and tracked down the recording. They were kind enough to put it on a CD, so that she could keep it at home. And then they did something that no computer would ever have suggested: they brought him back. One station, one platform, one voice.",
+   "It isn't an efficient solution. A visitor who changes trains at Embankment may notice that the announcement sounds different there, a little older and a little grander, and wonder why nobody has repaired it. Nothing is broken. A very large organisation, which carries millions of people every day, has decided to be a little inconsistent for the sake of one. So if you happen to be standing there, don't be in such a hurry as to miss it. Let one train go. It's only three words, but he does say them beautifully."
+  ],
+  "glossary": [
+   {
+    "word": "northbound",
+    "meaning": "going towards the north",
+    "es": "en dirección norte",
+    "ca": "en direcció nord"
+   },
+   {
+    "word": "theatrical",
+    "meaning": "like an actor on a stage",
+    "es": "teatral",
+    "ca": "teatral"
+   },
+   {
+    "word": "zest",
+    "meaning": "great energy and enjoyment",
+    "es": "entusiasmo, ganas",
+    "ca": "entusiasme, ganes"
+   },
+   {
+    "word": "widow",
+    "meaning": "a woman whose husband has died",
+    "es": "viuda",
+    "ca": "vídua"
+   },
+   {
+    "word": "tracked down",
+    "meaning": "found after a long search",
+    "es": "localizaron",
+    "ca": "van localitzar"
+   },
+   {
+    "word": "inconsistent",
+    "meaning": "not the same everywhere",
+    "es": "incoherente, desigual",
+    "ca": "incoherent, desigual"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Dr McCollum let trains go without getting on?",
+    "options": [
+     "She was there for the announcement.",
+     "She wanted to avoid the crowds.",
+     "She was too sad to travel."
+    ],
+    "explain": "She was \"waiting for three words\", spoken by her husband."
+   },
+   {
+    "type": "tfng",
+    "q": "Oswald Laurence was still working as an actor when he met Margaret.",
+    "answer": "false",
+    "explain": "By then, \"he had given up acting and was working for a travel company\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Oswald Laurence was paid well for the recording.",
+    "answer": "ng",
+    "explain": "We read that it \"must have taken him a few minutes\", but nothing about money."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer suggest about the people who worked in the offices?",
+    "options": [
+     "They did more than their jobs required.",
+     "They were slow to understand the problem.",
+     "They were afraid of bad publicity."
+    ],
+    "explain": "Each of them \"was willing to spend a little time on something that wasn't in the plan\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Today, the old recording is used all along the Northern Line.",
+    "answer": "false",
+    "explain": "It came back to \"One station, one platform\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the solution?",
+    "options": [
+     "It makes little sense technically, but it's right.",
+     "It is charming, but it should be repaired one day.",
+     "It proves that old recordings are better than new ones."
+    ],
+    "explain": "\"It isn't an efficient solution\", but the organisation \"has decided to be a little inconsistent for the sake of one\"."
+   }
+  ]
+ }
+}

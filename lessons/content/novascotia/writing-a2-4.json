@@ -1,0 +1,83 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "What Should I Pack?",
+ "task": "A friend from another country wants to visit **your town**, but doesn't know **when** to come. Choose **two months** and write an **email**. For each month, say **what the weather is like**, **what to wear** and **what you will do together**. Use **if** and **when**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "January or July?",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Sam, I'm so happy that you want to visit me! But when? Here's some help.",
+    "note": "Say **hello** and say why you are writing."
+   },
+   {
+    "label": "Two months",
+    "text": "In January, it's very cold here, and it often snows. If you come in January, bring big boots! We'll go skating on the lake. In July, it's warm. If you come in July, you'll only need a T-shirt and a swimsuit. When it's hot, we eat ice cream for dinner!",
+    "note": "Weather, clothes and plans for **two months**. Use *If you come in…, we'll…*"
+   },
+   {
+    "label": "End",
+    "text": "If you like snow, come in January. If you don't, come in July! Write soon, Emily",
+    "note": "**Help** your friend to choose, and say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "I'm so happy that…",
+  "In January, it's…",
+  "It often rains / snows.",
+  "If you come in…, bring…",
+  "If you come in…, we'll…",
+  "When it's hot / cold, we…",
+  "You'll need…",
+  "Write soon,"
+ ],
+ "think": [
+  "Which two months do you want to write about?",
+  "What is the weather like in each month?",
+  "What clothes does your friend need?",
+  "What will you do together?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + why you are writing",
+   "starters": [
+    "Hi …,",
+    "I'm so happy that…"
+   ]
+  },
+  {
+   "label": "Two months",
+   "hint": "Weather, clothes, plans",
+   "starters": [
+    "In …, it's…",
+    "If you come in…, bring…",
+    "We'll go…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Help your friend to choose",
+   "starters": [
+    "If you like…, come in…",
+    "Write soon,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I wrote about two months.",
+  "I said what to wear.",
+  "I used **if** at least twice.",
+  "I didn't use *will* after **if**.",
+  "I said hello and goodbye."
+ ],
+ "improve": "Add something that people in your town only do in one month (for example: *When it's hot, we eat ice cream for dinner!*)."
+}

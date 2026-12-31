@@ -1,0 +1,137 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 4,
+ "title": "It Can't Be Aliens!",
+ "topic": "must, might, could and can't for guessing about now",
+ "explain": [
+  "Use **must** when you are almost sure that something is true: *The lights are on. They **must** be at home.*",
+  "Use **can't** when you are almost sure that something is **not** true: *She's only ten. She **can't** be the teacher!* (not *mustn't*)",
+  "Use **might** or **could** when something is possible, but you aren't sure: *It **might** be a cat. It **could** be a fox.*",
+  "After these verbs, use the base verb without *to*: *It **must be** old. They **might live** here.*",
+  "Give a reason. Your guess will sound much better: *It can't be a tractor track, **because the rock is too hard**.*"
+ ],
+ "examples": [
+  {
+   "en": "You've walked twenty kilometres! You **must be** tired.",
+   "note": "I'm almost sure"
+  },
+  {
+   "en": "That **can't be** right. Let's count again.",
+   "note": "I'm almost sure that it isn't"
+  },
+  {
+   "en": "He **might be** on the bus.",
+   "note": "it's possible"
+  },
+  {
+   "en": "It **could be** a letter from Grandma.",
+   "note": "it's possible"
+  }
+ ],
+ "es": "*Debe de estar en casa* = *He **must be** at home*. *No puede ser verdad* = *It **can't be** true* (no *mustn't*). *Puede que sea un gato* = *It **might / could be** a cat*. Sin *to* después.",
+ "ca": "*Deu ser a casa* = *He **must be** at home*. *No pot ser veritat* = *It **can't be** true* (no *mustn't*). *Potser és un gat* = *It **might / could be** a cat*. Sense *to* després.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "He's wearing a T-shirt in the snow! He ___ be cold.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't"
+   ],
+   "explain": "I'm almost sure that he's cold: **must**."
+  },
+  {
+   "type": "mcq",
+   "q": "That ___ be Anna. She's on holiday in Peru.",
+   "options": [
+    "can't",
+    "must",
+    "might"
+   ],
+   "explain": "It's impossible: **can't**."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm not sure where Tom is. He ___ be in the library.",
+   "options": [
+    "might",
+    "must",
+    "can't"
+   ],
+   "explain": "*I'm not sure*, so it's only possible: **might**."
+  },
+  {
+   "type": "gap",
+   "q": "This bill says 900 euros for two coffees. It ___ be right!",
+   "answer": "can't",
+   "accept": [
+    "cannot",
+    "couldn't"
+   ],
+   "explain": "It's impossible: **can't**."
+  },
+  {
+   "type": "gap",
+   "q": "Listen! There's somebody at the door. It must ___ the postman.",
+   "answer": "be",
+   "explain": "**must** + base verb."
+  },
+  {
+   "type": "gap",
+   "q": "Everybody is laughing. The film ___ be very funny.",
+   "answer": "must",
+   "explain": "There's a clear reason, so I'm almost sure: **must**."
+  },
+  {
+   "type": "fix",
+   "q": "It mustn't be true! I don't believe it.",
+   "answer": "It can't be true! I don't believe it.",
+   "explain": "The opposite of **must** (for guesses) is **can't**."
+  },
+  {
+   "type": "fix",
+   "q": "She might to be at school.",
+   "answer": "She might be at school.",
+   "explain": "After **might**, don't use *to*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "could",
+    "be",
+    "the",
+    "oldest",
+    "road",
+    "on",
+    "the",
+    "island"
+   ],
+   "answer": "It could be the oldest road on the island",
+   "accept": [
+    "It could be the oldest road on the island."
+   ],
+   "explain": "**could be** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "must",
+    "be",
+    "very",
+    "tired",
+    "after",
+    "the",
+    "walk"
+   ],
+   "answer": "They must be very tired after the walk",
+   "accept": [
+    "They must be very tired after the walk."
+   ],
+   "explain": "**must be** + adjective."
+  }
+ ]
+}

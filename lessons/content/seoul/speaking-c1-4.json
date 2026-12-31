@@ -1,0 +1,79 @@
+{
+ "place": "seoul",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Moment I Should Have Noticed",
+ "task": "Give a mini talk about **a moment when you didn't notice something that everybody else could see** (or when you noticed, but too late). Tell us **what happened**, **which signs you missed** and **what you do differently now**. It can be funny or serious. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Junho",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Surprise Party",
+  "parts": [
+   {
+    "label": "What happened",
+    "text": "Last spring, my friends planned a surprise party, and I ruined it. The strange thing is that it wasn't my party. It was for my sister, everybody in the building knew about it, and somehow, they'd all thought that somebody else had told me.",
+    "note": "Start with **the situation**. Who was there, and what didn't you know?"
+   },
+   {
+    "label": "The signs I missed",
+    "text": "Looking back, the signs were not exactly subtle. My mother had bought nine kilos of beef. My best friend asked me, a bit on the casual side, what time my sister got home from work. And when I walked into the kitchen on Friday, six people stopped talking and started washing the same plate. I said, \"Wow, you all really like that plate.\" Then I called my sister and told her that everybody was at our place, acting kind of weird, and that she'd better come home and see.",
+    "note": "List **the signs**, from small to enormous. Let the audience notice before you do."
+   },
+   {
+    "label": "What I do now",
+    "text": "She came home early. They were still blowing up balloons. She laughed so hard that she had to sit down, so it ended well-ish. But I learned something about myself. I'd always thought that I was the relaxed one, the guy who doesn't worry about what people are thinking. In fact, I just wasn't looking. So now, when a room goes quiet, I count to five before I say anything. And if I still don't get it, I pick the kindest face and ask, \"What am I missing?\" It turns out that people love to be asked. It means that you've noticed that there's something to notice.",
+    "note": "What **changed**? Give one small rule that you follow today."
+   }
+  ]
+ },
+ "useful": [
+  "The strange thing is that…",
+  "Looking back, the signs were not exactly subtle.",
+  "…, a bit on the casual side,…",
+  "Six people stopped talking.",
+  "It ended well-ish.",
+  "I'd always thought that I was…",
+  "In fact, I just wasn't looking.",
+  "What am I missing?",
+  "It turns out that…"
+ ],
+ "think": [
+  "When did everybody except you understand what was going on?",
+  "Which three signs were there, if you think about it now?",
+  "Who told you in the end, and how did you feel?",
+  "Which small rule could help other people?"
+ ],
+ "cards": [
+  {
+   "label": "What happened",
+   "hint": "Who? What didn't I know?"
+  },
+  {
+   "label": "The signs I missed",
+   "hint": "Small to enormous"
+  },
+  {
+   "label": "What I do now",
+   "hint": "One small rule"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I gave at least three signs that I had missed.",
+  "The audience could guess what was going on before I told them.",
+  "I said what I do differently now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it better to say what you mean, or to hint at it?",
+  "Can you read a room in a video call or in a group chat? What do you look at?",
+  "Do you know a word in your language that has no exact translation in English?",
+  "Is it possible to notice too much?"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Memoir",
+ "title": "The First Page of My Own Adventures",
+ "task": "Write **the first page of your own memoirs**, *Wonderful Adventures of…* (your name) *in Many Places*. The places may be a kitchen, a bus and a swimming pool. Introduce yourself **without a single date or list**, tell **one small adventure** as if it were a great one, and **keep talking to the reader**: ask questions, whisper, apologise, boast modestly. At the end of the page, they must want to **turn it over**.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Wonderful Adventures of Miss Ortiz in Several Kitchens",
+  "parts": [
+   {
+    "label": "Who I am",
+    "text": "I was born in a town that you won't have heard of, in a year that is nobody's business, during a power cut. My mother maintains that I was no trouble. My aunt, who was holding the torch, takes a different view. I've been told that I have my grandfather's chin and his patience, and those who knew him will tell you that he had a very fine chin.",
+    "note": "**No dates, no lists.** Tease the reader a little."
+   },
+   {
+    "label": "Where it began",
+    "text": "You'll be expecting a childhood. There was one, and I shan't detain you with it. All you need to know is that by the age of nine, I had been asked to leave two recorder groups and a ballet class, and that I had concluded, not unreasonably, that the world was waiting for me in some other department. It turned out to be soup.",
+    "note": "Skip the boring part, and **say that you're skipping it**."
+   },
+   {
+    "label": "The adventure",
+    "text": "Have you ever cooked for eighty people? Neither had I. It was the village festival, the cook had run away with (dare I say it) the drummer, and somebody asked whether anyone could handle a pot. I have reason to believe that I raised my hand to scratch my ear. Ten minutes later, I was standing on a beer crate in front of a cauldron in which one could have bathed a pony. What does one do with forty kilos of chickpeas? I'll be frank with you: one sings to them. Needless to say, I had forgotten the salt. I discovered this at the same moment as the mayor.",
+    "note": "**One small event**, told on a grand scale. Ask, answer, whisper."
+   },
+   {
+    "label": "The last line",
+    "text": "It isn't for me to say whether that soup was good. I will only mention that eighty people asked what was in it, that the honest answer was \"nothing\", and that a very tall lady in a green coat, whom nobody seemed to know, ate three bowls, put down her spoon, looked me up and down and said, \"You'd better come with me.\" But you're tired, and it's late. I'd rather you didn't turn the page until tomorrow.",
+    "note": "Open **a door** and don't go through it. Not yet."
+   }
+  ]
+ },
+ "useful": [
+  "…in a year that is nobody's business",
+  "My mother maintains that… My aunt takes a different view.",
+  "You'll be expecting…",
+  "I shan't detain you with it.",
+  "Have you ever…? Neither had I.",
+  "…, dare I say it,…",
+  "I have reason to believe that…",
+  "I'll be frank with you:…",
+  "It isn't for me to say whether…"
+ ],
+ "think": [
+  "Which three words would your family use about you, and which would you use?",
+  "Which small event could you tell as if it were a great adventure?",
+  "When will you speak directly to the reader? What will you \"confess\"?",
+  "Which door will you leave open at the end?"
+ ],
+ "plan": [
+  {
+   "label": "Who I am",
+   "hint": "No dates!",
+   "starters": [
+    "I was born in…",
+    "I've been told that…"
+   ]
+  },
+  {
+   "label": "Where it began",
+   "hint": "Skip the boring part",
+   "starters": [
+    "You'll be expecting…",
+    "All you need to know is…"
+   ]
+  },
+  {
+   "label": "The adventure",
+   "hint": "Small event, grand scale",
+   "starters": [
+    "Have you ever…?",
+    "I'll be frank with you:…"
+   ]
+  },
+  {
+   "label": "The last line",
+   "hint": "An open door",
+   "starters": [
+    "It isn't for me to say…",
+    "I'd rather you didn't…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I spoke to the reader at least four times.",
+  "I asked questions, and I answered some of them and left others open.",
+  "I was falsely modest at least once, and the reader can see through it.",
+  "The adventure is small, and I told it as a great one.",
+  "The last sentence makes people want to turn the page."
+ ],
+ "improve": "Read it aloud to somebody. Watch their face, not the paper: where do they smile, and where do they look away? Cut the places where they look away."
+}

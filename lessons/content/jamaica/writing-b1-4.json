@@ -1,0 +1,95 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Small One Wins",
+ "task": "Write a **trickster story**: a **small, clever** character plays a trick on somebody **big, strong or greedy**. Use animals, people or things. **What does the small one want? What is the trick? Does it work?** Use the **past perfect** at least three times (*had eaten, had never seen…*).",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Mouse and the Birthday Cake",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Cat was having a birthday, and she had baked an enormous cake. She hadn't invited anybody, because she didn't want to share it.",
+    "note": "**Who** are the big one and the small one? What does the small one **want**?"
+   },
+   {
+    "label": "The trick",
+    "text": "Mouse had smelled the cake from the other end of the street. She put on her glasses, took a notebook and rang the bell. \"Good afternoon,\" she said. \"I'm from the Cake Office. Has anybody tested this cake?\" Cat had never heard of the Cake Office. She turned pale.",
+    "note": "What is the **trick**?"
+   },
+   {
+    "label": "What happened",
+    "text": "Mouse tried a piece from the left. Then she tried one from the right. \"Hmm,\" she said. \"I'm not sure yet.\" When Cat finally looked at the plate, there was only one candle left. Mouse had tested everything else.",
+    "note": "Does the trick **work**?"
+   },
+   {
+    "label": "The end",
+    "text": "\"Your cake is perfectly safe,\" said Mouse at the door. \"Congratulations.\" The next year, Cat invited eleven friends. She had learned something: a cake is safer with a lot of guests.",
+    "note": "How does it **end**? Did anybody **learn** something?"
+   }
+  ]
+ },
+ "useful": [
+  "Once there was a…",
+  "… had never heard of…",
+  "He / She was so … that…",
+  "\"Good afternoon,\" said…",
+  "When … looked,…",
+  "It was too late.",
+  "… had already…",
+  "From that day on,…"
+ ],
+ "think": [
+  "Who is small and clever? Who is big, strong or greedy?",
+  "What does the small one want?",
+  "What is the trick? Why does the big one believe it?",
+  "Does the trick work? What does somebody learn?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "The characters + what they want",
+   "starters": [
+    "Once there was…",
+    "… had…"
+   ]
+  },
+  {
+   "label": "The trick",
+   "hint": "A clever lie or plan",
+   "starters": [
+    "\"Good afternoon,\" said…",
+    "… had never…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "It works (or not!)",
+   "starters": [
+    "When … looked,…",
+    "… had already…"
+   ]
+  },
+  {
+   "label": "The end",
+   "hint": "What somebody learned",
+   "starters": [
+    "From that day on,…",
+    "… had learned that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My story has a small, clever character and a bigger one.",
+  "The reader understands the trick.",
+  "I used the past perfect at least three times, for things that had happened **before**.",
+  "I used direct speech (\"…\") at least once.",
+  "The ending is funny or surprising."
+ ],
+ "improve": "Give the trick a detail that makes it easy to believe (for example: *She put on her glasses and took a notebook*)."
+}

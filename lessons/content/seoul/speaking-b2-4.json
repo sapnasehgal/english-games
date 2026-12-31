@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Best Way to Do Nothing",
+ "task": "How do **you** switch off? Give a talk about **the best way to do nothing**. Say **what you do (or don't do)**, **why it's difficult**, and **why it's worth it**. If you never do nothing, tell us why! Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Theo",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Professor of Lying on the Floor",
+  "parts": [
+   {
+    "label": "My method",
+    "text": "Some people meditate. I lie on the kitchen floor. I discovered it by accident, when I dropped a spoon and couldn't be bothered to get up again. You see the bottom of the table. Somebody wrote \"Milan, 1987\" there. I'd eaten at that table for fifteen years, and I'd never known.",
+    "note": "**What** do you do? Describe it so that we can see it."
+   },
+   {
+    "label": "Why it's hard",
+    "text": "The hard part is other people. My mom can't help asking if I'm sick. The dog thinks that it's a game. And after about four minutes, my brain says, \"It's no use lying here. You've got homework.\" That's the moment when most people give up.",
+    "note": "What makes it **difficult**?"
+   },
+   {
+    "label": "Why it's worth it",
+    "text": "But if you get past minute four, something nice happens. You stop having trouble, and you start having ideas. This whole talk was born on that floor. So next time you're stressed, there's no point in buying a special app. Just drop a spoon. Thank you.",
+    "note": "Why is it **worth** doing?"
+   }
+  ]
+ },
+ "useful": [
+  "Some people…, but I…",
+  "I discovered it by accident.",
+  "The hard part is…",
+  "I can't help thinking about…",
+  "It's no use…",
+  "There's no point in…",
+  "It's worth trying because…",
+  "Next time you're stressed,…"
+ ],
+ "think": [
+  "What do you do when you do nothing? Where are you?",
+  "What makes it hard to do nothing?",
+  "How do you feel afterwards?",
+  "Is it worth making time for it? Why?"
+ ],
+ "cards": [
+  {
+   "label": "My method",
+   "hint": "Where? How? A detail"
+  },
+  {
+   "label": "Why it's hard",
+   "hint": "People, phone, thoughts"
+  },
+  {
+   "label": "Why it's worth it",
+   "hint": "What happens then?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described my method clearly.",
+  "I used **worth**, **no point in**, **no use** or **can't help** + **-ing**.",
+  "I explained why it's difficult and why it's worth it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Could you do nothing for ninety minutes? What would go wrong first?",
+  "Do people in your country feel guilty when they rest?",
+  "Is being bored good for you?",
+  "Is it strange to turn everything into a competition?"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 4,
+ "title": "I've Been Waiting for an Hour!",
+ "topic": "present perfect continuous with for and since",
+ "explain": [
+  "Use **have / has been + -ing** for an activity that **started in the past and is still going on**: ***I've been waiting** for an hour.* (I'm still waiting!)",
+  "**for** + how long: *for ten minutes, for years*. **since** + when it started: *since six o'clock, since Monday, since I was ten*.",
+  "To ask, use **How long**: *How long **have you been learning** English?*",
+  "It can also explain a result that you see now: *You're wet! **Have** you **been swimming**?*",
+  "With **state verbs** (*know, be, have, like, want*), use the simple form: ***I've known** her for years.* (not *I've been knowing*)"
+ ],
+ "examples": [
+  {
+   "en": "**She's been studying** since lunch.",
+   "note": "since + the moment when it started"
+  },
+  {
+   "en": "**They've been playing** for three hours.",
+   "note": "for + how long"
+  },
+  {
+   "en": "**How long have** you **been living** here?",
+   "note": "a question about the time until now"
+  },
+  {
+   "en": "**I've had** this bike for years.",
+   "note": "have is a state verb: simple form"
+  }
+ ],
+ "es": "*Llevo una hora esperando* = ***I've been waiting for** an hour* (no *I wait since an hour* ni *I'm waiting since an hour*). *Desde las seis* = **since** six o'clock.",
+ "ca": "*Fa una hora que espero* = ***I've been waiting for** an hour* (no *I wait since an hour* ni *I'm waiting since an hour*). *Des de les sis* = **since** six o'clock.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I've been learning Korean ___ two years.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "explain": "**for** + how long."
+  },
+  {
+   "type": "mcq",
+   "q": "It ___ since this morning. Look at the garden!",
+   "options": [
+    "has been raining",
+    "is raining",
+    "rains"
+   ],
+   "explain": "It started this morning, and it's still raining: **has been** + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "How long ___ here?",
+   "options": [
+    "have you been sitting",
+    "are you sitting",
+    "do you sit"
+   ],
+   "explain": "**How long** + have you been + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "He's been driving ___ five o'clock this morning.",
+   "answer": "since",
+   "explain": "**since** + the moment when it started."
+  },
+  {
+   "type": "gap",
+   "q": "We've ___ waiting for this bus for half an hour!",
+   "answer": "been",
+   "explain": "**have been** + -ing."
+  },
+  {
+   "type": "gap",
+   "q": "I've ___ my best friend since kindergarten. (know)",
+   "answer": "known",
+   "explain": "*know* is a state verb: **I've known**."
+  },
+  {
+   "type": "fix",
+   "q": "I'm waiting for you since an hour!",
+   "answer": "I've been waiting for you for an hour!",
+   "accept": [
+    "I have been waiting for you for an hour!"
+   ],
+   "explain": "**have been** + -ing + **for** + how long."
+  },
+  {
+   "type": "fix",
+   "q": "She has been playing the piano since ten years.",
+   "answer": "She has been playing the piano for ten years.",
+   "accept": [
+    "She's been playing the piano for ten years."
+   ],
+   "explain": "*Ten years* = how long, so use **for**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "have",
+    "you",
+    "been",
+    "working",
+    "here"
+   ],
+   "answer": "How long have you been working here",
+   "accept": [
+    "How long have you been working here?"
+   ],
+   "explain": "**How long** + have + subject + **been** + -ing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They've",
+    "been",
+    "taking",
+    "this",
+    "bus",
+    "for",
+    "years"
+   ],
+   "answer": "They've been taking this bus for years",
+   "accept": [
+    "They've been taking this bus for years."
+   ],
+   "explain": "**have been** + -ing + **for**."
+  }
+ ]
+}

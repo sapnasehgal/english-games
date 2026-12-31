@@ -1,0 +1,77 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Quiet Place",
+ "task": "Talk about **a quiet place that you like**: a park, a library, a beach in winter, your bed… Say **where it is and how far it is**, **how often you go**, and **what you do there**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Aidan",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Roof with the Tomatoes",
+  "parts": [
+   {
+    "label": "Where it is",
+    "text": "My quiet place is the roof of our building. How far is it? Only sixty steps from my bed! Our neighbour has a garden there with tomatoes and one very small lemon tree.",
+    "note": "**Where** is it? **How far** is it?"
+   },
+   {
+    "label": "How often I go",
+    "text": "I go there two or three times a week, after school. I usually stay for half an hour.",
+    "note": "**How often** do you go? **How long** do you stay?"
+   },
+   {
+    "label": "What I do",
+    "text": "I read, or I look at the clouds. Sometimes I say hello to the tomatoes. It's quiet, and nobody asks me about homework. How many people know about it? Only you! Thank you for listening.",
+    "note": "What do you **do** there? Why do you like it?"
+   }
+  ]
+ },
+ "useful": [
+  "My quiet place is…",
+  "It's … minutes from my house.",
+  "It isn't far.",
+  "I go there … times a week.",
+  "I usually stay for…",
+  "I like it because…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "What is your quiet place?",
+  "How far is it from your home?",
+  "How often do you go there? How long do you stay?",
+  "What do you do there?"
+ ],
+ "cards": [
+  {
+   "label": "Where it is",
+   "hint": "Where? How far?"
+  },
+  {
+   "label": "How often I go",
+   "hint": "How often? How long?"
+  },
+  {
+   "label": "What I do",
+   "hint": "Read? Think? Sleep?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said where the place is and how far it is.",
+  "I said how often I go there.",
+  "I said why I like it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you like to live on an island with only a few people? Why, or why not?",
+  "How often do you ride a bicycle?",
+  "How long does it take you to get to school?",
+  "Is your town noisy or quiet?"
+ ]
+}

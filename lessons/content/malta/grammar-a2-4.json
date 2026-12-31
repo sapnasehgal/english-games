@@ -1,0 +1,134 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Have You Ever…?",
+ "topic": "present perfect for experiences: ever and never",
+ "explain": [
+  "Use **have / has + past participle** to talk about experiences: ***I've tried** snails. She **has been** to Malta.*",
+  "Use **ever** in questions. It means *at any time in your life*: *Have you **ever** seen a whale?*",
+  "Use **never** to say *at no time*: *I've **never** seen a whale.* Don't add *not*!",
+  "Short answers: *Have you ever eaten octopus? – Yes, I **have**. / No, I **haven't**.*",
+  "If you say **when**, use the past simple: *I've been to Gozo. I **went** there **last summer**.*"
+ ],
+ "examples": [
+  {
+   "en": "**Have** you **ever ridden** a horse?",
+   "note": "at any time in your life"
+  },
+  {
+   "en": "He's **never eaten** cheese.",
+   "note": "at no time"
+  },
+  {
+   "en": "**We've been** to London twice.",
+   "note": "an experience, no date"
+  },
+  {
+   "en": "I **saw** a dolphin **in 2024**.",
+   "note": "we say when: past simple"
+  }
+ ],
+ "es": "*¿Alguna vez has probado…?* = *Have you **ever** tried…?* · *Nunca he visto…* = *I've **never** seen…* (sin *not*). Si dices cuándo, usa el pasado simple: *Fui el año pasado* = *I **went** last year*.",
+ "ca": "*Has tastat mai…?* = *Have you **ever** tried…?* · *No he vist mai…* = *I've **never** seen…* (sense *not*). Si dius quan, fes servir el passat simple: *Hi vaig anar l'any passat* = *I **went** last year*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Have you ever ___ in the sea at night?",
+   "options": [
+    "swum",
+    "swam",
+    "swim"
+   ],
+   "explain": "**have** + past participle: *swim, swam, **swum***."
+  },
+  {
+   "type": "mcq",
+   "q": "I've ___ been on a plane, but I'd love to!",
+   "options": [
+    "never",
+    "ever",
+    "not"
+   ],
+   "explain": "= at no time in my life: **never**."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ to Gozo last July.",
+   "options": [
+    "went",
+    "have been",
+    "have gone"
+   ],
+   "explain": "*Last July* says when, so use the past simple."
+  },
+  {
+   "type": "gap",
+   "q": "Have you ___ met a famous person?",
+   "answer": "ever",
+   "explain": "In questions: **ever**."
+  },
+  {
+   "type": "gap",
+   "q": "She has never ___ octopus. (eat)",
+   "answer": "eaten",
+   "explain": "*eat, ate, **eaten***."
+  },
+  {
+   "type": "gap",
+   "q": "Have you ever made bread? – Yes, I ___.",
+   "answer": "have",
+   "explain": "Short answer: Yes, I **have**."
+  },
+  {
+   "type": "fix",
+   "q": "I haven't never seen snow.",
+   "answer": "I have never seen snow.",
+   "accept": [
+    "I've never seen snow.",
+    "I haven't ever seen snow."
+   ],
+   "explain": "**never** is already negative, so don't add *not*."
+  },
+  {
+   "type": "fix",
+   "q": "Did you ever been to Malta?",
+   "answer": "Have you ever been to Malta?",
+   "explain": "**Have** you **ever** + past participle."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "slept",
+    "in",
+    "a",
+    "tent"
+   ],
+   "answer": "Have you ever slept in a tent",
+   "accept": [
+    "Have you ever slept in a tent?"
+   ],
+   "explain": "**Have** + subject + **ever** + past participle."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "sister",
+    "has",
+    "never",
+    "lost",
+    "a",
+    "game"
+   ],
+   "answer": "My sister has never lost a game",
+   "accept": [
+    "My sister has never lost a game."
+   ],
+   "explain": "**has never** + past participle."
+  }
+ ]
+}

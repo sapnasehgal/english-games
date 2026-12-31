@@ -1,0 +1,77 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Have You Ever…?",
+ "task": "Tell us about **three things**: one thing that **you have done**, one thing that **you have never done**, and one thing that **you want to try**. Say **when** you did the first one and **what it was like**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Leo",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Yes, Never, One Day",
+  "parts": [
+   {
+    "label": "I have…",
+    "text": "Have you ever slept on a boat? I have! We slept on my aunt's boat last August. It was fun, but the boat moved all night, and I fell out of bed twice.",
+    "note": "What **have** you done? **When** was it? What was it like?"
+   },
+   {
+    "label": "I've never…",
+    "text": "I've never eaten an olive. My whole family loves olives, and I've never tried one. They look at me like little green eyes!",
+    "note": "What have you **never** done? Why not?"
+   },
+   {
+    "label": "One day…",
+    "text": "One day, I want to ride a camel. My grandma has done it, and she's seventy-eight. She said, \"Hold on, and don't look down.\" Thank you for listening.",
+    "note": "What do you **want to try**?"
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever…? I have!",
+  "I did it last…",
+  "It was fun, but…",
+  "I've never…, because…",
+  "My … has done it.",
+  "One day, I want to…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "What have you done that is fun or unusual?",
+  "When did you do it? What was it like?",
+  "What have you never done?",
+  "What do you want to try one day?"
+ ],
+ "cards": [
+  {
+   "label": "I have…",
+   "hint": "What? When? How was it?"
+  },
+  {
+   "label": "I've never…",
+   "hint": "What? Why not?"
+  },
+  {
+   "label": "One day…",
+   "hint": "I want to…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **have** + past participle.",
+  "I used **never**.",
+  "I used the past simple to say when I did it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Have you ever helped your parents or grandparents at work? What did you do?",
+  "What food have you never tried?",
+  "Have you ever visited an island? What was it like?",
+  "What have you made with your hands?"
+ ]
+}

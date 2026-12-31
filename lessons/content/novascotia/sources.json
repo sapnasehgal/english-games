@@ -157,6 +157,48 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "read-4": [
+    {
+     "who": "Province of Nova Scotia",
+     "title": "All Eyes on Shubenacadie Sam for Annual Prediction",
+     "url": "https://news.novascotia.ca/en/2026/01/27/all-eyes-shubenacadie-sam-annual-prediction",
+     "year": "2026",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "CBC News",
+     "title": "Shubenacadie Sam predicts 6 more weeks of winter",
+     "url": "https://www.cbc.ca/lite/story/1.7448400",
+     "year": "2025",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Province of Nova Scotia",
+     "title": "Shubenacadie Wildlife Park",
+     "url": "https://www.wildlifepark.novascotia.ca/",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Conditionals",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: If or when?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/if-or-when",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
+    "original"
    ]
   },
   "B1": {
@@ -333,6 +375,48 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "Nova Scotia Duck Tolling Retriever",
+     "url": "https://thecanadianencyclopedia.ca/en/article/nova-duck-tolling-retriever",
+     "year": "2021",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Nova Scotia Legislature",
+     "title": "Bill 14: Provincial Dog Act",
+     "url": "https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-56-session-3/bill-14",
+     "year": "1995",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "American Kennel Club",
+     "title": "Nova Scotia Duck Tolling Retriever History",
+     "url": "https://www.akc.org/expert-advice/dog-breeds/nova-scotia-duck-tolling-retriever-history/",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Reported speech: indirect speech",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: If or whether?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/if-or-whether",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   },
@@ -514,6 +598,47 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "Province of Nova Scotia",
+     "title": "Tree for Boston: About the Tradition",
+     "url": "https://novascotia.ca/treeforboston/history.asp",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Province of Nova Scotia",
+     "title": "Boston Tree Cutting Ceremony",
+     "url": "https://news.novascotia.ca/en/2008/11/17/boston-tree-cutting-ceremony",
+     "year": "2008",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "New England (Yankee Magazine)",
+     "title": "The Boston Christmas Tree Tradition",
+     "url": "https://newengland.com/travel/massachusetts/how-boston-got-its-christmas-tree/",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-and-particles",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Look forward to",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/look-forward-to",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   },
@@ -744,6 +869,67 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "read-4": [
+    {
+     "who": "Library and Archives Canada",
+     "title": "1967 Shag Harbour UFO sighting and related research",
+     "url": "https://recherche-research.bac-lac.gc.ca/eng/public/list/43130",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "The Canadian Encyclopedia",
+     "title": "UFOs in Canada",
+     "url": "https://thecanadianencyclopedia.ca/en/article/ufos-in-canada",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Global News",
+     "title": "Canada's best-documented UFO sighting still intrigues, 50 years on",
+     "url": "https://globalnews.ca/news/3761270/canadas-best-documented-ufo-sighting-still-intrigues-50-years-on/",
+     "year": "2017",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Radio Canada International",
+     "title": "Canada history: Oct 4 1967: the enduring Shag Harbour mystery",
+     "url": "https://www.rcinet.ca/en/2017/10/04/canada-history-oct-4-1967-the-enduring-shag-harbour-mystery/",
+     "year": "2017",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Negation: emphasising",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/negation-emphasising",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Inversion",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: At all",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/at-all",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
+    "original",
+    {
+     "who": "Elizabeth F. Loftus and Hunter G. Hoffman, University of Washington",
+     "title": "Misinformation and memory: the creation of new memories",
+     "url": "https://staff.washington.edu/eloftus/Articles/hoff.htm",
+     "year": "1989",
+     "accessed": "31 December 2026"
+    }
    ]
   },
   "C2": {
@@ -949,6 +1135,48 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    "excerpt",
+    {
+     "who": "Project Gutenberg",
+     "title": "Joshua Slocum, Sailing Alone Around the World",
+     "url": "https://www.gutenberg.org/ebooks/6317",
+     "year": "1900",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Dictionary of Canadian Biography",
+     "title": "Slocum, Joshua",
+     "url": "https://www.biographi.ca/en/bio/slocum_joshua_13E.html",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Verbs: multi-word verbs",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs-and-multi-word-verbs",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Possession",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/possession-john-s-car-a-friend-of-mine",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Prepositions and particles",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-and-particles",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   }

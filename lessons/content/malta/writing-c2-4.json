@@ -1,0 +1,96 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Disaster That Never Happened",
+ "task": "Write a **short story about a disaster that never happened**. Something terrible, embarrassing or ridiculous is about to take place (a wedding, a journey, an exam, a birthday cake on a high shelf), **everything points towards it**, and then, **at the last moment, it doesn't**. Make your readers **feel how near it was**, and leave open **why it went well**: luck, a miracle, somebody's quiet help?",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "The Second-Best Hat",
+  "parts": [
+   {
+    "label": "Everything is ready",
+    "text": "On the morning of her daughter's wedding, Assunta Borg put the ring into the only place in the house where nobody would look for it: the band of her second-best hat. It was, she thought, a brilliant idea. By ten o'clock, she had forgotten it.",
+    "note": "Plant **the small mistake** in the first lines. The reader knows, but the characters don't."
+   },
+   {
+    "label": "It gets worse",
+    "text": "By eleven, she'd remembered the ring, but not the place. They turned out drawers. They sieved the flour. Her brother-in-law, who as good as admitted that he'd always been against the marriage, lay under the sofa and sighed. At twenty past, somebody asked what had become of the second-best hat, and Assunta's face went the colour of candle wax. She had given it to the ragman, together with four curtains, at nine.",
+    "note": "**Raise the stakes** step by step. Give us the times: they tick."
+   },
+   {
+    "label": "Within an inch",
+    "text": "The ragman's cart was already on the quay. The ferry had one rope left on the bollard. Assunta, who hadn't run since 1971, ran. She saw the cart roll on board, she saw the hat, right at the top, with its blue band, and she was still forty metres away when the wind got up. It was only a small gust. It lifted the hat, as you might lift a cup, carried it over the rail and the ropes and the water, and set it down on the quay. Then it dropped. There wasn't another breath of wind all day. People remarked on it.",
+    "note": "Slow down. This is **the moment**: short sentences, exact details."
+   },
+   {
+    "label": "Nobody knows",
+    "text": "She arrived at the church with the hat on, slightly out of breath, and said that there had been some traffic. The couple have been married for thirty years. Nobody was ever told, except the priest, who thought that it was a miracle, and her sister, who thought that it was the weather. Assunta herself has no opinion. But every year, on that day, she takes the second-best hat down to the quay, and holds it out for a moment, in case somebody would like it back.",
+    "note": "End quietly. **Don't explain** it. A gesture is enough."
+   }
+  ]
+ },
+ "useful": [
+  "By ten o'clock, she had…",
+  "They turned out drawers.",
+  "…, who as good as admitted that…",
+  "At twenty past,…",
+  "…had one rope left on…",
+  "She was still forty metres away when…",
+  "It was only a small gust.",
+  "People remarked on it.",
+  "…has no opinion. But every year,…"
+ ],
+ "think": [
+  "Which tiny mistake could lead to a catastrophe?",
+  "Who knows about it, and who mustn't find out?",
+  "What's the very last moment at which it could still be prevented?",
+  "Who or what saves the day? How can you hint at it without explaining it?"
+ ],
+ "plan": [
+  {
+   "label": "Everything is ready",
+   "hint": "The small mistake",
+   "starters": [
+    "On the morning of…,",
+    "It was, she thought,…"
+   ]
+  },
+  {
+   "label": "It gets worse",
+   "hint": "Times that tick",
+   "starters": [
+    "By eleven,…",
+    "At twenty past,…"
+   ]
+  },
+  {
+   "label": "Within an inch",
+   "hint": "Slow down",
+   "starters": [
+    "…was already…",
+    "She was still… away when…"
+   ]
+  },
+  {
+   "label": "Nobody knows",
+   "hint": "Don't explain",
+   "starters": [
+    "Nobody was ever told, except…",
+    "But every year,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My reader knows more than my characters do.",
+  "The danger grows step by step, and I gave the times.",
+  "At the most exciting moment, my sentences are short and exact.",
+  "I used at least one near-miss phrase (*all but*, *as good as*, *within an inch of*, *very nearly*).",
+  "I left it open why the disaster didn't happen."
+ ],
+ "improve": "Look at your last paragraph. If one sentence explains the story, take it out, and let a small gesture do the work."
+}

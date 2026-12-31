@@ -1,0 +1,78 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Scary, but Worth It",
+ "task": "Talk about **something that you were afraid of, but you did it** (or something that you'd like to be brave enough to do). Say **what it was**, **what happened**, and **how you feel about it now**. Use a question tag to talk to your listeners (*You know that feeling, don't you?*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Penny",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Ten-Metre Board",
+  "parts": [
+   {
+    "label": "The scary thing",
+    "text": "You've all been to a swimming pool, haven't you? Then you know that tower at the back, the really high one. Last summer, I decided to jump from the top.",
+    "note": "**What** were you afraid of? Talk to your listeners."
+   },
+   {
+    "label": "What happened",
+    "text": "From the ground, ten metres isn't much, is it? From the top, the pool is the size of a stamp. I turned round to go back, but there was a queue on the ladder, with a very old lady in a flowery swimming cap. She said, \"After you, dear.\" So I jumped.",
+    "note": "Tell the **story**."
+   },
+   {
+    "label": "How I feel now",
+    "text": "I screamed all the way down, and then I climbed up again. The old lady had already jumped twice! I'm still afraid of heights, but now I know that you can be afraid and jump at the same time. That's what being brave means, isn't it? Thank you.",
+    "note": "How do you **feel now**? What did you learn?"
+   }
+  ]
+ },
+ "useful": [
+  "You've all been to…, haven't you?",
+  "I've always been afraid of…",
+  "I decided to…",
+  "It isn't…, is it?",
+  "My knees were shaking.",
+  "In the end, I…",
+  "That's what … means, isn't it?",
+  "Thank you for listening."
+ ],
+ "think": [
+  "What are or were you afraid of?",
+  "What happened? Who was with you?",
+  "What did you feel before, during and after?",
+  "What did you learn?"
+ ],
+ "cards": [
+  {
+   "label": "The scary thing",
+   "hint": "What? Why?"
+  },
+  {
+   "label": "What happened",
+   "hint": "Tell the story"
+  },
+  {
+   "label": "How I feel now",
+   "hint": "What did I learn?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I told the story in the right order.",
+  "I used at least one question tag.",
+  "I said how I feel about it now.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you walk on a glass floor? Why, or why not?",
+  "Why do people enjoy being scared?",
+  "Is it OK to dare your friends to do something?",
+  "Who is the bravest person you know?"
+ ]
+}

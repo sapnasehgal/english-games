@@ -1,0 +1,96 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "A Small Act of Kindness",
+ "task": "The website *Good News Only* is asking its readers for **articles** about **small acts of kindness by people who didn't have to do anything**. Describe **one that you saw, received or heard about in your family**. What was the problem? Who helped, and how? Why did it matter so much, although it was small? Finish with a thought that readers can take away with them.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "The Man Who Moved the Bus Stop",
+  "parts": [
+   {
+    "label": "The scene",
+    "text": "Outside my grandmother's building, there's a bus stop with no bench, no roof and, on windy days, very little hope. For years she stood there every Tuesday with her stick in one hand and her shopping in the other, waiting for the number 14.",
+    "note": "Show the reader **the place and the person** before anything happens."
+   },
+   {
+    "label": "The problem",
+    "text": "Last January, she slipped on the ice there. Nothing was broken except a dozen eggs, but she stopped going out. \"It's too cold to wait,\" she said, and we all knew that this wasn't about the cold. I wrote to the bus company to ask for a bench, only to receive an automatic answer that thanked me for my interest in public transport.",
+    "note": "What **went wrong**? Use *only to* for the disappointment."
+   },
+   {
+    "label": "The kindness",
+    "text": "Then one Tuesday, the driver of the number 14 did something that's in no rule book. He had noticed that the lady with the stick was missing, and he'd been so curious as to ask the baker about her. From then on, he let the bus roll forward another twelve metres, until its door was exactly in front of hers, and gave the bell two short rings. Two rings meant: \"I'm here, take your time.\" Nobody on the bus ever complained. By March, some of the passengers were waving.",
+    "note": "What did somebody **do, exactly**? Small details are better than big adjectives."
+   },
+   {
+    "label": "Why it matters",
+    "text": "Twelve metres is nothing. It cost him perhaps forty seconds a week. But it told an old woman that somebody had noticed the gap where she used to stand, and that's a rare thing in a city. She has never been so forward as to ask his name. She knits, though, and it can't be a coincidence that the driver of the number 14 now has the warmest scarf in the company.",
+    "note": "Why was it **bigger than it looked**? End with a picture, not with a lesson."
+   }
+  ]
+ },
+ "useful": [
+  "…, only to receive an automatic answer",
+  "…did something that's in no rule book",
+  "He had been so curious as to ask…",
+  "From then on,…",
+  "Twelve metres is nothing. But…",
+  "It told her that…",
+  "She was kind enough to…",
+  "That's a rare thing in…",
+  "It can't be a coincidence that…"
+ ],
+ "think": [
+  "Who once did something for you, or for your family, that wasn't their job?",
+  "What would have happened if nobody had noticed?",
+  "Which small detail can you still see or hear?",
+  "Did the person ever find out how much it meant?"
+ ],
+ "plan": [
+  {
+   "label": "The scene",
+   "hint": "Where + who",
+   "starters": [
+    "Outside…, there's…",
+    "For years,…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "What went wrong",
+   "starters": [
+    "Last…,",
+    "I…, only to…"
+   ]
+  },
+  {
+   "label": "The kindness",
+   "hint": "What somebody did",
+   "starters": [
+    "Then one day,…",
+    "From then on,…"
+   ]
+  },
+  {
+   "label": "Why it matters",
+   "hint": "Bigger than it looked",
+   "starters": [
+    "It cost… perhaps…",
+    "But it told…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader can see the place and the person.",
+  "The act of kindness is small and concrete.",
+  "I used *only to…*, *so … as to…* or *kind enough to…* at least once.",
+  "I explained why it mattered without preaching.",
+  "My last sentence is a picture that people will remember."
+ ],
+ "improve": "Find two adjectives such as *kind*, *nice* or *amazing* in your text. Cross them out and write down what the person did instead."
+}

@@ -1,0 +1,138 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Admittedly, It Sounds Mad",
+ "topic": "Dealing with objections: admittedly, granted, that said",
+ "explain": [
+  "**Admittedly / Granted** introduce a point against you, which you accept: ***Admittedly**, it sounds mad. **Granted**, they aren't perfect.* **Granted that** + clause works, too.",
+  "**That said / Having said that / Even so / Still** turn back to your own view: ***That said**, the numbers are hard to argue with.* They begin a new sentence, usually with a comma.",
+  "**The two-step**: first give a little, then take more: *It's expensive, **admittedly**, **but** it works. **True**, it's old. **Even so**, I love it.*",
+  "**… though / … however** can hide in the middle or at the end: *It isn't a miracle, **though**. It's no use being right, **however**, if nobody knows.*",
+  "**may well … but** is the elegant version: *A good solution **may well** sound absurd, **but** it has to be explained.* Don't combine *although* and *but* in one sentence."
+ ],
+ "examples": [
+  {
+   "en": "**Granted**, it isn't cheap. **Even so**, it's worth it.",
+   "note": "accept, then turn"
+  },
+  {
+   "en": "It was, **admittedly**, my fault.",
+   "note": "in the middle, between commas"
+  },
+  {
+   "en": "I don't like opera. **That said**, I cried.",
+   "note": "= in spite of what I've just said"
+  },
+  {
+   "en": "He **may well** be right, **but** he's rude.",
+   "note": "= it's quite possible that he's right"
+  }
+ ],
+ "es": "**Admittedly / Granted** = *es cierto que, lo reconozco*. **That said / Having said that** = *dicho esto, ahora bien*. **Even so** = *aun así*. **may well** = *es muy posible que*. ¡Cuidado!: *Aunque es caro, **pero** funciona* tampoco existe en inglés: *Although* **o** *but*, nunca los dos.",
+ "ca": "**Admittedly / Granted** = *és cert que, ho reconec*. **That said / Having said that** = *dit això, ara bé*. **Even so** = *tot i així*. **may well** = *és molt possible que*. Compte: *Encara que és car, **però** funciona* tampoc no existeix en anglès: *Although* **o** *but*, mai tots dos.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___, the plan is expensive. Even so, we should try it.",
+   "options": [
+    "Admittedly",
+    "That said",
+    "However much"
+   ],
+   "explain": "**Admittedly** accepts the point against you."
+  },
+  {
+   "type": "mcq",
+   "q": "The film was far too long. ___, I'd see it again.",
+   "options": [
+    "That said",
+    "Granted that",
+    "Admittedly that"
+   ],
+   "explain": "**That said** turns back to the other side."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ be right, but I'd like to see the numbers.",
+   "options": [
+    "may well",
+    "well may to",
+    "is well"
+   ],
+   "explain": "**may well** + bare verb = it's quite possible."
+  },
+  {
+   "type": "gap",
+   "q": "It isn't perfect. Having ___ that, it's the best we've got. (say)",
+   "answer": "said",
+   "explain": "**Having said that** = that said."
+  },
+  {
+   "type": "gap",
+   "q": "I know that it's raining. ___ so, I'm going for a walk. (one word)",
+   "answer": "Even",
+   "explain": "**Even so** = in spite of that."
+  },
+  {
+   "type": "gap",
+   "q": "It's a risk. It's a small one, ___. (one word, at the end)",
+   "answer": "though",
+   "explain": "**though** at the end = but."
+  },
+  {
+   "type": "fix",
+   "q": "Although it sounds absurd, but it works.",
+   "answer": "Although it sounds absurd, it works.",
+   "accept": [
+    "It sounds absurd, but it works."
+   ],
+   "explain": "*although* or *but*, never both."
+  },
+  {
+   "type": "fix",
+   "q": "Granted for that he's young, he's very careful.",
+   "answer": "Granted that he's young, he's very careful.",
+   "accept": [
+    "Granted, he's young, but he's very careful.",
+    "Granted, he's young. He's very careful."
+   ],
+   "explain": "**Granted that** + clause."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "may",
+    "well",
+    "sound",
+    "absurd,",
+    "but",
+    "it",
+    "works"
+   ],
+   "answer": "It may well sound absurd, but it works",
+   "accept": [
+    "It may well sound absurd, but it works."
+   ],
+   "explain": "**may well** … **but**: the elegant way to accept an objection."
+  },
+  {
+   "type": "order",
+   "words": [
+    "That",
+    "said,",
+    "nobody",
+    "has",
+    "a",
+    "better",
+    "idea"
+   ],
+   "answer": "That said, nobody has a better idea",
+   "accept": [
+    "That said, nobody has a better idea."
+   ],
+   "explain": "**That said** + comma + your own view."
+  }
+ ]
+}

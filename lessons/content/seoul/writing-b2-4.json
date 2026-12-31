@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "The Competition My School Needs",
+ "task": "Your school magazine is asking for **articles** about **\"a competition that our school really needs\"**. Not another math contest! Invent **an unusual competition**: the slowest bike race, the best excuse, the kindest student… Explain **the idea**, **the rules**, **why it's worth doing** and **how to win**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "May the Best Apology Win",
+  "parts": [
+   {
+    "label": "The idea",
+    "text": "We have a spelling contest, a science contest, and a contest for the best paper airplane. What we don't have is a contest for something that we actually need every day. I'd like to suggest the first Saying Sorry Championship.",
+    "note": "Start with a **surprise**, then name your competition."
+   },
+   {
+    "label": "The rules",
+    "text": "The rules are simple. Each player gets a card with a terrible situation: \"You sat on your uncle's guitar\", \"You told your friend's secret to the whole bus\". You have one minute to apologize to a partner. There's no point in making excuses, because the word \"but\" costs you ten points. It's no use crying, either, unless it's real.",
+    "note": "Explain **how it works**. Use *There's no point in…* or *It's no use…*"
+   },
+   {
+    "label": "Why it's worth doing",
+    "text": "Why is it worth trying? Because most of us are bad at it. We look at our shoes and whisper \"sorry\", and nothing gets better. When I practiced with my sister, we couldn't help laughing, and then we ended up talking about something that had really happened. That has never occurred in a spelling contest.",
+    "note": "Convince your readers. Give an **example**."
+   },
+   {
+    "label": "How to win",
+    "text": "The jury is a group of first graders, since nobody can fool them. The winner gets a trophy in the shape of an ear. If you've got a better idea, I'm sorry. See? I've already started training.",
+    "note": "Say how people can **win**, and finish with a **smile**."
+   }
+  ]
+ },
+ "useful": [
+  "What we don't have is…",
+  "I'd like to suggest…",
+  "The rules are simple.",
+  "There's no point in…",
+  "It's no use…",
+  "It's worth trying because…",
+  "You can't help…",
+  "The winner gets…"
+ ],
+ "think": [
+  "What does your school do too often? What does it never do?",
+  "What would your competition be called? What are the rules?",
+  "Why would it be good for people, not only fun?",
+  "Who are the judges? What does the winner get?"
+ ],
+ "plan": [
+  {
+   "label": "The idea",
+   "hint": "Surprise + name",
+   "starters": [
+    "We have…, but we don't have…",
+    "I'd like to suggest…"
+   ]
+  },
+  {
+   "label": "The rules",
+   "hint": "How it works",
+   "starters": [
+    "The rules are simple.",
+    "There's no point in…"
+   ]
+  },
+  {
+   "label": "Why it's worth doing",
+   "hint": "Reasons + example",
+   "starters": [
+    "It's worth…",
+    "When I tried it,…",
+    "You can't help…"
+   ]
+  },
+  {
+   "label": "How to win",
+   "hint": "Judges, prize, last line",
+   "starters": [
+    "The jury is…",
+    "The winner gets…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader understands the rules of my competition.",
+  "I explained why it's worth doing.",
+  "I used at least three expressions with **-ing** (*no point in, no use, worth, can't help…*).",
+  "The style is friendly and fun, right for a school magazine.",
+  "The ending makes the reader smile or think."
+ ],
+ "improve": "Read your article aloud. Is there a sentence that is only information? Add a small, funny example to it."
+}

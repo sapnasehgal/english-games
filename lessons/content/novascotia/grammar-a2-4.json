@@ -1,0 +1,136 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 4,
+ "title": "If It Rains, …",
+ "topic": "if and when: present + present, present + will",
+ "explain": [
+  "For things that are **always true**, use **if + present, present**: *If it's sunny, you **see** your shadow.*",
+  "For something that is **possible in the future**, use **if + present, will + verb**: *If it rains tomorrow, **we'll stay** at home.*",
+  "After **if**, don't use *will*: *If it **snows**…* (not *If it will snow*).",
+  "Use **when** if you are sure: ***When** spring comes, she wakes up.* Spring always comes!",
+  "You can change the order. Then you don't need a comma: *We'll stay at home **if it rains**.*"
+ ],
+ "examples": [
+  {
+   "en": "If you **heat** ice, it **turns** into water.",
+   "note": "always true: present + present"
+  },
+  {
+   "en": "If **you're** cold, **I'll give** you my hat.",
+   "note": "possible: present + will"
+  },
+  {
+   "en": "**When** I get home, I'll call you.",
+   "note": "I'm sure that I'll get home"
+  },
+  {
+   "en": "What **will** you **do** if it snows?",
+   "note": "a question about the future"
+  }
+ ],
+ "es": "Después de **if** no se usa *will*: *Si llueve mañana, nos quedaremos en casa* = *If it **rains** tomorrow, we'll stay at home*. *Cuando llegue a casa* = *When I **get** home*.",
+ "ca": "Després de **if** no es fa servir *will*: *Si demà plou, ens quedarem a casa* = *If it **rains** tomorrow, we'll stay at home*. *Quan arribi a casa* = *When I **get** home*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "If it ___ tomorrow, we'll go to the beach.",
+   "options": [
+    "is sunny",
+    "will be sunny",
+    "was sunny"
+   ],
+   "explain": "After **if**, use the present."
+  },
+  {
+   "type": "mcq",
+   "q": "If you're hungry, I ___ you a sandwich.",
+   "options": [
+    "'ll make",
+    "made",
+    "making"
+   ],
+   "explain": "Possible in the future: **will** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "___ I get up, I always drink a glass of water.",
+   "options": [
+    "When",
+    "Because",
+    "But"
+   ],
+   "explain": "It happens every day, so use **when**."
+  },
+  {
+   "type": "gap",
+   "q": "If she ___ her shadow, winter will be long. (see)",
+   "answer": "sees",
+   "explain": "After **if**: present simple, *she **sees***."
+  },
+  {
+   "type": "gap",
+   "q": "If you don't put on a coat, you ___ be cold.",
+   "answer": "will",
+   "accept": [
+    "'ll"
+   ],
+   "explain": "**if** + present, **will** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "Plants die ___ you don't give them water.",
+   "answer": "if",
+   "accept": [
+    "when"
+   ],
+   "explain": "Always true: present + **if** + present."
+  },
+  {
+   "type": "fix",
+   "q": "If it will rain, we'll take the bus.",
+   "answer": "If it rains, we'll take the bus.",
+   "explain": "After **if**, don't use *will*."
+  },
+  {
+   "type": "fix",
+   "q": "When I will get home, I'll text you.",
+   "answer": "When I get home, I'll text you.",
+   "explain": "After **when** (for the future), use the present."
+  },
+  {
+   "type": "order",
+   "words": [
+    "If",
+    "it",
+    "snows,",
+    "we'll",
+    "build",
+    "a",
+    "snowman"
+   ],
+   "answer": "If it snows, we'll build a snowman",
+   "accept": [
+    "If it snows, we'll build a snowman."
+   ],
+   "explain": "**If** + present, **will** + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "will",
+    "you",
+    "do",
+    "if",
+    "you're",
+    "late"
+   ],
+   "answer": "What will you do if you're late",
+   "accept": [
+    "What will you do if you're late?"
+   ],
+   "explain": "**What will** + subject + verb + **if** + present."
+  }
+ ]
+}

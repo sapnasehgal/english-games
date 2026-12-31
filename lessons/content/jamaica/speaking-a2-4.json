@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Guess My Animal!",
+ "task": "Describe **an animal**, but **don't say its name** until the end! Say **what it looks like** (*It's got…*), **what it does**, and give **one last clue**. Can your listeners guess it? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Zara",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Who Am I?",
+  "parts": [
+   {
+    "label": "What it looks like",
+    "text": "Hello, everybody! My animal is big. It's got four legs, a long tail and a very small brain. It's got black and white clothes, but it hasn't got a wardrobe.",
+    "note": "What **has** it **got**? What **hasn't** it got?"
+   },
+   {
+    "label": "What it does",
+    "text": "It lives in Africa, and it eats grass all day. It's fast, because it's got hungry neighbours. It never goes out without its friends.",
+    "note": "**Where** does it live? What does it eat and do?"
+   },
+   {
+    "label": "The last clue",
+    "text": "Here's my last clue: people in towns walk on it when they cross the street! Have you got an answer? Yes, it's a zebra! Thank you for listening.",
+    "note": "Give **one last clue**, and then the answer."
+   }
+  ]
+ },
+ "useful": [
+  "My animal is big / small.",
+  "It's got…",
+  "It hasn't got…",
+  "It lives in…",
+  "It eats…",
+  "Here's my last clue:…",
+  "Have you got an answer?",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "Which animal do you want to describe?",
+  "What has it got? What hasn't it got?",
+  "Where does it live, and what does it do?",
+  "What is a good last clue?"
+ ],
+ "cards": [
+  {
+   "label": "What it looks like",
+   "hint": "It's got… It hasn't got…"
+  },
+  {
+   "label": "What it does",
+   "hint": "Where? Eats? Does?"
+  },
+  {
+   "label": "The last clue",
+   "hint": "Something funny"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **it's got** and **it hasn't got**.",
+  "I said where it lives or what it eats.",
+  "I didn't say its name before the end.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What is the national animal or bird of your country?",
+  "Which animals have you got near your home?",
+  "What's the most beautiful animal in the world? Why?",
+  "Would you like to have wings? What would you do?"
+ ]
+}

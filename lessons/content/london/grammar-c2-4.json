@@ -1,0 +1,135 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Not to Mention the Pianos",
+ "topic": "Adding more: not to mention, to say nothing of, let alone, much less",
+ "explain": [
+  "**not to mention / to say nothing of** + noun add something even stronger: *Coal, cakes and pianos arrived, **not to mention** the Lord Mayor.*",
+  "**let alone / much less** come after a **negative** idea and add something even less likely: *There was no room for a wheelbarrow, **let alone** a cart.* The easier thing comes first, the harder one second.",
+  "**The same form on both sides**: *I don't question it, **let alone write** it down. He can't boil an egg, **much less cook** for ten.*",
+  "**as well as, on top of** and **quite apart from** are neutral: *Quite apart from the cost, there's the noise.*",
+  "**Typical slips**: *let alone* after a positive sentence (say *He speaks French, **not to mention** Spanish*), and *not to mention* with *about* (never!)."
+ ],
+ "examples": [
+  {
+   "en": "She has three dogs, two cats and a parrot, **not to mention** the children.",
+   "note": "after a positive list"
+  },
+  {
+   "en": "I wouldn't lend him my pen, **let alone** my bike.",
+   "note": "pen = easier, bike = harder"
+  },
+  {
+   "en": "The food was cold, **to say nothing of** the soup.",
+   "note": "ironic: the soup was even worse"
+  },
+  {
+   "en": "I've never met her, **much less** insulted her.",
+   "note": "met = easier, insulted = harder"
+  }
+ ],
+ "es": "**let alone / much less** = *y mucho menos, ni mucho menos*, siempre después de una negación: *No sabe freír un huevo, **y mucho menos** cocinar para diez.* **not to mention / to say nothing of** = *por no hablar de*, después de una lista: *por no hablar del ruido* = *not to mention **the noise*** (¡sin *about*!).",
+ "ca": "**let alone / much less** = *i encara menys, i molt menys*, sempre després d'una negació: *No sap fregir un ou, **i molt menys** cuinar per a deu.* **not to mention / to say nothing of** = *per no parlar de*, després d'una llista: *per no parlar del soroll* = *not to mention **the noise*** (sense *about*!).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I can't afford the ticket, ___ the hotel.",
+   "options": [
+    "let alone",
+    "not to mention about",
+    "as well"
+   ],
+   "explain": "After a negative: **let alone** + the harder thing."
+  },
+  {
+   "type": "mcq",
+   "q": "He speaks four languages, ___ a bit of Latin.",
+   "options": [
+    "not to mention",
+    "much less",
+    "let alone"
+   ],
+   "explain": "The sentence is positive, so *let alone* and *much less* don't work."
+  },
+  {
+   "type": "mcq",
+   "q": "She has never seen a cow, let alone ___ one.",
+   "options": [
+    "milked",
+    "to milk",
+    "milking"
+   ],
+   "explain": "The same form on both sides: *has never **seen** …, let alone **milked** one*."
+  },
+  {
+   "type": "gap",
+   "q": "It was expensive and slow, to say ___ of the smell. (one word)",
+   "answer": "nothing",
+   "explain": "**to say nothing of** = not to mention."
+  },
+  {
+   "type": "gap",
+   "q": "He won't talk to me, much ___ apologise. (one word)",
+   "answer": "less",
+   "explain": "**much less** = let alone, after a negative."
+  },
+  {
+   "type": "gap",
+   "q": "Quite ___ from the danger, it's against the law. (one word)",
+   "answer": "apart",
+   "explain": "**quite apart from** = in addition to."
+  },
+  {
+   "type": "fix",
+   "q": "There was mud everywhere, not to mention about the frogs.",
+   "answer": "There was mud everywhere, not to mention the frogs.",
+   "explain": "*mention* never takes *about*."
+  },
+  {
+   "type": "fix",
+   "q": "I couldn't lift a piano, let alone a chair.",
+   "answer": "I couldn't lift a chair, let alone a piano.",
+   "explain": "The easier thing comes first, the harder one after **let alone**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "can't",
+    "even",
+    "boil",
+    "water,",
+    "let",
+    "alone",
+    "cook",
+    "dinner"
+   ],
+   "answer": "He can't even boil water, let alone cook dinner",
+   "accept": [
+    "He can't even boil water, let alone cook dinner."
+   ],
+   "explain": "**let alone** + the same form (*boil* / *cook*)."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I've",
+    "never",
+    "even",
+    "met",
+    "the",
+    "man,",
+    "much",
+    "less",
+    "insulted",
+    "him"
+   ],
+   "answer": "I've never even met the man, much less insulted him",
+   "accept": [
+    "I've never even met the man, much less insulted him."
+   ],
+   "explain": "**much less** comes before the harder thing, in the same form: *met* / *insulted*."
+  }
+ ]
+}

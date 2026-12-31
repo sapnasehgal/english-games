@@ -1,0 +1,79 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "Could You Pretend to Be Somebody Else?",
+ "task": "Discuss the question **\"Could you pretend to be somebody else for a day?\"** Tell us about **a time when you played a part** (on stage, at a party, on your first day somewhere), discuss **when pretending is harmless and when it isn't**, and say **whether we ever stop doing it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Lambert",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Three Weeks as a Confident Person",
+  "parts": [
+   {
+    "label": "My part",
+    "text": "I once posed as a confident person for three weeks. I'd got a job as a tour guide, I'm painfully shy, and on the first morning I decided that I couldn't do it, but that I knew somebody who could. So I invented him. He was called Lambert, like me, but he stood differently. He had his hands behind his back, and he said, \"Splendid!\"",
+    "note": "**Which part** did you play, and what made it different from you?"
+   },
+   {
+    "label": "Harmless or not?",
+    "text": "Now, was that dishonest? Nobody was cheated. They'd paid for a tour, and they got a better one. So I'd say that it depends on who's paying for the costume. If I put on an act to be braver or kinder than I feel, that's practice. If somebody poses as a doctor or a policeman, or as your grandson on the telephone, because he wants something from you, it's theft with a costume on. And there's a grey area in between, and most of us live there. The photo that took forty attempts. The \"I'm fine.\" I don't think that those are crimes. But I do think that they get heavy if you carry them about all day.",
+    "note": "Draw **a line**, with examples on both sides. Is there a grey area?"
+   },
+   {
+    "label": "Do we ever stop?",
+    "text": "So do we ever stop? I'm not sure that there's a real me sitting underneath, waiting for everybody to go home. In the third week, a lady at the back asked me something that I didn't know, and without thinking, I said, \"Splendid! No idea. Shall we find out?\" And I noticed that my hands were behind my back, and that nobody had put them there. That was fourteen years ago. I'm still shy. But he comes when I call him, and on good days, I couldn't tell you which of us is talking. I'd recommend it, on one condition. Choose somebody whom you wouldn't mind turning into.",
+    "note": "**Answer the question**, and give one piece of advice."
+   }
+  ]
+ },
+ "useful": [
+  "I once posed as…",
+  "I knew somebody who could.",
+  "Now, was that dishonest?",
+  "I'd say that it depends on…",
+  "If I put on an act to…, that's practice.",
+  "And there's a grey area in between.",
+  "I'm not sure that there's a real me…",
+  "I'd recommend it, on one condition.",
+  "I couldn't tell you which of us…"
+ ],
+ "think": [
+  "In which situations do you behave quite differently from the way you are at home?",
+  "Which part would you love to play for a day? Which one would you refuse?",
+  "When does pretending hurt other people?",
+  "Has a part that you played ever become a part of you?"
+ ],
+ "cards": [
+  {
+   "label": "My part",
+   "hint": "Who? How was he/she different?"
+  },
+  {
+   "label": "Harmless or not?",
+   "hint": "My line + the grey area"
+  },
+  {
+   "label": "Do we ever stop?",
+   "hint": "My answer + advice"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I told a story about a part that I had played.",
+  "I explained when pretending is harmless and when it isn't.",
+  "I answered the question at the end.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it fair to trick an enemy, if it saves lives?",
+  "Are actors better liars than other people?",
+  "Would you like to be mistaken for somebody famous? What would you do with the attention?",
+  "Should people be allowed to use a different name and face on the internet?"
+ ]
+}

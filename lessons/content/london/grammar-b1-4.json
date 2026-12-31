@@ -1,0 +1,135 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Give It to Me!",
+ "topic": "verbs with two objects: give somebody something, give something to somebody",
+ "explain": [
+  "Many verbs can have two objects. The **person** often goes first, without *to*: *She **gave me** a plaster.*",
+  "Or put the **thing** first, and then use **to** + person: *She **gave a plaster to me**.*",
+  "Other verbs like *give*: **send, show, lend, tell, offer, pay, teach**. But with **buy, make, cook, get, find**, use **for**: *I **made** a cake **for** my dad.*",
+  "If the thing is **it** or **them**, put it first: *Give **it to me**.* (not *Give me it* in careful English)",
+  "Be careful: **explain, say, describe** and **suggest** always need **to** before the person: *He **explained** the rules **to us**.* (never *explained us the rules*)"
+ ],
+ "examples": [
+  {
+   "en": "He **gave the hospital** his best story.",
+   "note": "verb + person + thing"
+  },
+  {
+   "en": "He **gave his best story to the hospital**.",
+   "note": "verb + thing + to + person"
+  },
+  {
+   "en": "My aunt **bought a bike for me**.",
+   "note": "buy, make, cook, get: for + person"
+  },
+  {
+   "en": "Can you **explain** this word **to me**?",
+   "note": "explain + thing + to + person"
+  }
+ ],
+ "es": "*Me dio un libro* = *He **gave me** a book* o *He gave a book **to me***. Con *explain* y *say*: *Me explicó el problema* = *He **explained** the problem **to me*** (no *explained me*). *Le hice una tarta* = *I made a cake **for** her*.",
+ "ca": "*Em va donar un llibre* = *He **gave me** a book* o *He gave a book **to me***. Amb *explain* i *say*: *Em va explicar el problema* = *He **explained** the problem **to me*** (no *explained me*). *Li vaig fer un pastís* = *I made a cake **for** her*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My grandma ___ an old ring last summer.",
+   "options": [
+    "gave me",
+    "gave to me",
+    "gave for me"
+   ],
+   "explain": "Person first = no *to*: **gave me** an old ring."
+  },
+  {
+   "type": "mcq",
+   "q": "I made some soup ___ my neighbour.",
+   "options": [
+    "for",
+    "to",
+    "at"
+   ],
+   "explain": "*make* something **for** somebody."
+  },
+  {
+   "type": "mcq",
+   "q": "Could you ___ the problem to us again?",
+   "options": [
+    "explain",
+    "tell",
+    "show us"
+   ],
+   "explain": "**explain** something **to** somebody."
+  },
+  {
+   "type": "gap",
+   "q": "She sent a postcard ___ all her friends.",
+   "answer": "to",
+   "explain": "**send** something **to** somebody."
+  },
+  {
+   "type": "gap",
+   "q": "That's my phone! Give ___ to me, please. (the phone)",
+   "answer": "it",
+   "explain": "Put **it** before **to** + person."
+  },
+  {
+   "type": "gap",
+   "q": "Dad bought new shoes ___ my little brother.",
+   "answer": "for",
+   "explain": "**buy** something **for** somebody."
+  },
+  {
+   "type": "fix",
+   "q": "He explained me the rules.",
+   "answer": "He explained the rules to me.",
+   "explain": "**explain** + thing + **to** + person."
+  },
+  {
+   "type": "fix",
+   "q": "She gave to her sister a present.",
+   "answer": "She gave her sister a present.",
+   "accept": [
+    "She gave a present to her sister."
+   ],
+   "explain": "Person first = no *to*. Thing first = *to* + person."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "uncle",
+    "taught",
+    "me",
+    "a",
+    "very",
+    "old",
+    "song"
+   ],
+   "answer": "My uncle taught me a very old song",
+   "accept": [
+    "My uncle taught me a very old song."
+   ],
+   "explain": "**taught** + person + thing."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "lend",
+    "your",
+    "umbrella",
+    "to",
+    "my",
+    "friend"
+   ],
+   "answer": "Can you lend your umbrella to my friend",
+   "accept": [
+    "Can you lend your umbrella to my friend?"
+   ],
+   "explain": "**lend** + thing + **to** + person."
+  }
+ ]
+}

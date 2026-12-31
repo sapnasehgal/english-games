@@ -1,0 +1,96 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "The Goat Tells His Side",
+ "task": "Every story about an animal is told by a human being. That isn't fair. Choose **an animal that is accused of something** (Slocum's goat, a cat on the piano, the dog that ate the homework, the seagull that took the sandwich), and write **the animal's letter to a newspaper**. The animal **tells the same events in a completely different light**, defends itself with dignity, and **asks for something**. Give it a **voice**: proud, offended, philosophical, whatever fits.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Sir, I Was Hungry",
+  "parts": [
+   {
+    "label": "The opening",
+    "text": "Dear Editor, My attention has been drawn to a book in which I am called a pirate. I am a goat. I have lived quietly on Ascension Island for some years now, and I would have let the matter rest, had a visitor not read the relevant page aloud to me, twice, while laughing.",
+    "note": "**Why is the animal writing now?** Set the tone in the first two sentences."
+   },
+   {
+    "label": "My side of it",
+    "text": "Allow me to describe my situation. Nobody asked whether I wished to go to sea. I was handed over like a parcel and tied to a pump with a rope made of grass. I repeat: grass. If you tied Captain Slocum to a mast with a sausage, I wonder how long he would admire the view. I chewed my way through my dinner, therefore, and found myself, to my surprise, at liberty.",
+    "note": "Go back to the beginning. Explain the \"crime\" so that it sounds **perfectly logical**."
+   },
+   {
+    "label": "The evidence",
+    "text": "Then there's the famous map. I had by then been at sea for days without a single green leaf, and in the cabin there lay a large sheet of paper on which somebody had painted islands. Green ones. I don't claim that it was good. The Bahamas were dry, and Cuba was mostly glue. As for the hat, it was straw. A hat made of straw is a salad with a ribbon around it, and any court with a goat in it would agree.",
+    "note": "Take each accusation, one by one, and **turn it around**."
+   },
+   {
+    "label": "What I ask for",
+    "text": "I understand that the captain later ran away from a lighthouse and blamed me for it. I bear him no grudge. It can't be easy to talk to nobody for three years, and I flatter myself that I gave him his best chapter. I ask only for a small correction in future editions. Where it says \"the worst pirate,\" kindly print \"the only passenger.\" And if there should be any copies left over, I'd be glad to receive a few. I hear that the paper is excellent. Yours faithfully, The Goat",
+    "note": "Be **generous**, then ask for something. Finish in character."
+   }
+  ]
+ },
+ "useful": [
+  "My attention has been drawn to…",
+  "I would have let the matter rest, had…",
+  "Allow me to describe my situation.",
+  "Nobody asked whether I wished to…",
+  "I repeat:…",
+  "I chewed my way through…, therefore,…",
+  "I don't claim that…",
+  "I bear him no grudge.",
+  "I flatter myself that…"
+ ],
+ "think": [
+  "Which animal is it, and what is it accused of?",
+  "How does the same scene look from half a metre above the ground?",
+  "What does the animal misunderstand, or understand better than we do?",
+  "Which tone suits it: a lord, a lawyer, a poet, a tired mother?"
+ ],
+ "plan": [
+  {
+   "label": "The opening",
+   "hint": "Why now?",
+   "starters": [
+    "My attention has been drawn to…",
+    "I am a…"
+   ]
+  },
+  {
+   "label": "My side of it",
+   "hint": "It was logical",
+   "starters": [
+    "Allow me to describe…",
+    "Nobody asked whether…"
+   ]
+  },
+  {
+   "label": "The evidence",
+   "hint": "One accusation at a time",
+   "starters": [
+    "Then there's the famous…",
+    "As for the…,"
+   ]
+  },
+  {
+   "label": "What I ask for",
+   "hint": "Generous + a request",
+   "starters": [
+    "I bear… no grudge.",
+    "I ask only for…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The animal has one clear voice from the first line to the last.",
+  "Every \"crime\" sounds logical from the animal's point of view.",
+  "I used at least one *… its way through / into / out of…*.",
+  "The reader can recognize the original story behind the letter.",
+  "The last sentence stays in character."
+ ],
+ "improve": "Find a sentence that a human being could have written. Rewrite it so that only this animal could have written it (what does it smell, hear, want?)."
+}

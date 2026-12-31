@@ -1,0 +1,147 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Who Made the Tracks?",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Karl, who is lost in a field with his sister",
+  "script": "Lucy, stop, I think we're on the wrong path. No, I haven't got a map. I've got half a sandwich. Hey, look at the ground! There are two long lines in the rock, side by side. They go all the way down the hill. They can't be from a tractor, because the rock is really hard. Aliens? It can't be aliens, Lucy. They fly. They don't need a road! I think it must be something very old. Mum told us about this. They're called cart ruts, and there are hundreds of them in Malta. Nobody's completely sure who made them. Somebody might have used them to carry stone. Or cheese! OK, probably not cheese. Shall we follow them? They must go somewhere. Although, wait. Now there's a second pair, and it's crossing the first one. And a third! It looks like a railway station. Right, let's sit down, finish the sandwich and call Mum.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What has Karl got with him?",
+    "options": [
+     "some food",
+     "a map",
+     "a torch"
+    ],
+    "explain": "\"No, I haven't got a map. I've got half a sandwich.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why doesn't he think that a tractor made the lines?",
+    "options": [
+     "The rock is too hard.",
+     "The lines are too short.",
+     "The hill is too steep."
+    ],
+    "explain": "\"They can't be from a tractor, because the rock is really hard.\""
+   },
+   {
+    "type": "tf",
+    "q": "Karl believes that aliens made the lines.",
+    "answer": "false",
+    "explain": "\"It can't be aliens, Lucy.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do Karl and Lucy do at the end?",
+    "options": [
+     "They stop and ask for help.",
+     "They follow the first line.",
+     "They go to a railway station."
+    ],
+    "explain": "\"Let's sit down, finish the sandwich and call Mum.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Railway That Never Was",
+  "paragraphs": [
+   "If you walk across the fields of Malta, you might find something strange under your feet: two deep lines in the rock, always side by side, like the rails of a train. They climb hills, turn corners and cross each other. At one place, there are so many that it has the nickname Clapham Junction, after a very busy railway station in London.",
+   "People call them cart ruts. A cart is a simple vehicle with two wheels, and a rut is a deep line that wheels leave in the ground. So the answer must be easy, mustn't it? Somebody drove a cart here, again and again, until the rock was gone. But who? When? And what was in the cart?",
+   "For a long time, many people believed that the ruts were prehistoric. Malta has temples that are more than five thousand years old, so the idea was attractive. In 2026, Joel Grima, a researcher at the University of Malta, published a new study. With the help of drones and 3D models, he had counted 2,628 tracks in 228 places. That's more than thirty miles! He compared them with the things that archaeologists had found nearby. His result: most of the tracks can't be as old as the temples. They were probably used later, between about 700 BC and AD 870.",
+   "What did the carts carry? Many tracks are close to old quarries, where people cut stone, so it could be stone. Others are near farms and harbours. They might be the roads of a whole country at work.",
+   "Is the mystery over? Not quite. Nobody can give a date for every single track, and a few of them might be older. That's the nice thing about archaeology. You find an answer, and it's holding hands with three new questions."
+  ],
+  "glossary": [
+   {
+    "word": "wheels",
+    "meaning": "round things under a car or bicycle that turn",
+    "es": "ruedas",
+    "ca": "rodes"
+   },
+   {
+    "word": "prehistoric",
+    "meaning": "from the time before people could write",
+    "es": "prehistórico",
+    "ca": "prehistòric"
+   },
+   {
+    "word": "temples",
+    "meaning": "buildings where people went to meet their gods",
+    "es": "templos",
+    "ca": "temples"
+   },
+   {
+    "word": "drones",
+    "meaning": "small flying machines without a pilot",
+    "es": "drones",
+    "ca": "drons"
+   },
+   {
+    "word": "quarries",
+    "meaning": "places where stone is cut out of the ground",
+    "es": "canteras",
+    "ca": "pedreres"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is one place called Clapham Junction?",
+    "options": [
+     "It has a lot of tracks that cross.",
+     "An old train stops there.",
+     "People from London found it."
+    ],
+    "explain": "\"There are so many that it has the nickname Clapham Junction, after a very busy railway station in London.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did people think that the tracks were prehistoric?",
+    "options": [
+     "There are very old temples in Malta.",
+     "Old books said so.",
+     "They looked like a drawing."
+    ],
+    "explain": "\"Malta has temples that are more than five thousand years old, so the idea was attractive.\""
+   },
+   {
+    "type": "tf",
+    "q": "Joel Grima used modern technology in his study.",
+    "answer": "true",
+    "explain": "\"With the help of drones and 3D models\""
+   },
+   {
+    "type": "tf",
+    "q": "His study says that most tracks are as old as the temples.",
+    "answer": "false",
+    "explain": "\"Most of the tracks can't be as old as the temples.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why could the carts have carried stone?",
+    "options": [
+     "Many tracks are near quarries.",
+     "Stones were found in a cart.",
+     "The tracks go to the temples."
+    ],
+    "explain": "\"Many tracks are close to old quarries, where people cut stone, so it could be stone.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer say about archaeology?",
+    "options": [
+     "Every answer brings new questions.",
+     "It is too difficult.",
+     "It always gives exact dates."
+    ],
+    "explain": "\"You find an answer, and it's holding hands with three new questions.\""
+   }
+  ]
+ }
+}

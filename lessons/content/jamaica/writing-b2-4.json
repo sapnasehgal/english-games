@@ -1,0 +1,95 @@
+{
+ "place": "jamaica",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "The Person Behind the Team",
+ "task": "Behind every team, school play or concert, there is **somebody whom nobody sees**: the person who washes the shirts, drives the bus, turns on the lights… Write an **article** for your school's website about **one of these people** (real or invented). **What do they do, why does it matter**, and **what would happen without them**?",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "The Man Who Knows Where the Ball Is",
+  "parts": [
+   {
+    "label": "Meet the person",
+    "text": "If you've ever watched our volleyball team, you know the captain, the coach and the girl with the terrifying serve. What you probably don't know is the name of the man on the plastic chair next to the door. It's Mr Quinn.",
+    "note": "Introduce the person in an **interesting** way."
+   },
+   {
+    "label": "What they do",
+    "text": "What he does is everything else. He opens the gym at six, pumps up the balls and sticks numbers back on shirts. He knows who can't eat nuts and who cries after losing. When our bus broke down last March, he sang until the next one came. It took two hours, and he knows only three songs.",
+    "note": "**What do they do**? Use real, small details."
+   },
+   {
+    "label": "Why it matters",
+    "text": "I asked him why he does it, since his own children left the school years ago. \"What I like is the noise,\" he said. \"My flat is very quiet.\" Then he asked me to move, because I was standing on a net.",
+    "note": "**Why** do they do it? Include a **quotation**."
+   },
+   {
+    "label": "Without them",
+    "text": "Without Mr Quinn, we'd still have a team. We'd just have no balls, no numbers and no songs. So the next time we win, look at the door. What he needs isn't a medal. It's somebody who says, \"Good morning, Mr Quinn,\" and means it.",
+    "note": "What would happen **without** them? What should readers do?"
+   }
+  ]
+ },
+ "useful": [
+  "What you probably don't know is…",
+  "What he / she does is…",
+  "Behind every…, there's…",
+  "I asked him / her why…",
+  "\"What I like is…,\" she said.",
+  "Without her,…",
+  "The next time you…,",
+  "What he needs is…"
+ ],
+ "think": [
+  "Who works behind the scenes at your school, club or in your street?",
+  "What exactly do they do? When? What small details can you describe?",
+  "Why do they do it? What would they say?",
+  "What would go wrong without them?"
+ ],
+ "plan": [
+  {
+   "label": "Meet the person",
+   "hint": "An interesting start",
+   "starters": [
+    "If you've ever…, you know…",
+    "What you probably don't know is…"
+   ]
+  },
+  {
+   "label": "What they do",
+   "hint": "Small, real details",
+   "starters": [
+    "What he / she does is…",
+    "When…,"
+   ]
+  },
+  {
+   "label": "Why it matters",
+   "hint": "Reason + quotation",
+   "starters": [
+    "I asked … why…",
+    "\"What I like is…\""
+   ]
+  },
+  {
+   "label": "Without them",
+   "hint": "What would be missing? What should we do?",
+   "starters": [
+    "Without…,",
+    "The next time…,"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article has a title and starts in an interesting way.",
+  "I described the person with small, real details.",
+  "I included something that they said.",
+  "I used at least two sentences with **What … is / was …**.",
+  "The ending tells readers what they can do."
+ ],
+ "improve": "Find the sentence with the most important information and rewrite it with **What…** at the beginning. Is it stronger?"
+}

@@ -1,0 +1,136 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 4,
+ "title": "He Had Heard Every Word",
+ "topic": "past perfect: had + past participle",
+ "explain": [
+  "Use the **past perfect** (**had** + past participle) for something that happened **before** another moment in the past: *Tiger was angry. Anansi **had eaten** all the mangoes.*",
+  "Use the past simple for the main story and the past perfect to **look back**: *When I arrived, the bus **had left**.* (First the bus left, then I arrived.)",
+  "Compare: *When I arrived, she **left**.* (I arrived, and then she left.)",
+  "It's the same for everybody: *I had, she had, they had*. Short form: ***'d***. Negative: ***hadn't***.",
+  "You often see it after **when, because, before, after, already, never, by the time**: *He was tired **because** he **hadn't slept**.*"
+ ],
+ "examples": [
+  {
+   "en": "I couldn't get in because I **had lost** my key.",
+   "note": "first I lost it, then I couldn't get in"
+  },
+  {
+   "en": "When we got there, the film **had already started**.",
+   "note": "it started before we got there"
+  },
+  {
+   "en": "She was nervous. **She'd never flown** before.",
+   "note": "'d = had"
+  },
+  {
+   "en": "**Had** you **met** him before the party?",
+   "note": "a question"
+  }
+ ],
+ "es": "Es como el pluscuamperfecto: *había comido* = *had eaten*. *Cuando llegué, el autobús ya se había ido* = *When I arrived, the bus **had** already **left***. El auxiliar es siempre **had**, para todas las personas.",
+ "ca": "És com el plusquamperfet: *havia menjat* = *had eaten*. *Quan vaig arribar, l'autobús ja havia marxat* = *When I arrived, the bus **had** already **left***. L'auxiliar és sempre **had**, per a totes les persones.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I was hungry because I ___ breakfast.",
+   "options": [
+    "hadn't had",
+    "haven't had",
+    "don't have"
+   ],
+   "explain": "Before that moment in the past: **hadn't** + past participle."
+  },
+  {
+   "type": "mcq",
+   "q": "When she opened the box, it was empty. Somebody ___ the cake!",
+   "options": [
+    "had eaten",
+    "has eaten",
+    "eats"
+   ],
+   "explain": "It happened before she opened the box: **had eaten**."
+  },
+  {
+   "type": "mcq",
+   "q": "By the time we arrived, everybody ___ home.",
+   "options": [
+    "had gone",
+    "has gone",
+    "goes"
+   ],
+   "explain": "Before we arrived: **had gone**."
+  },
+  {
+   "type": "gap",
+   "q": "I knew the story because my aunt had ___ it to me. (tell)",
+   "answer": "told",
+   "explain": "*tell, told, **told***."
+  },
+  {
+   "type": "gap",
+   "q": "He ___ never seen the sea before that day.",
+   "answer": "had",
+   "accept": [
+    "'d"
+   ],
+   "explain": "**had never** + past participle."
+  },
+  {
+   "type": "gap",
+   "q": "The ground was wet. It had ___ in the night. (rain)",
+   "answer": "rained",
+   "explain": "**had** + past participle."
+  },
+  {
+   "type": "fix",
+   "q": "When I got home, my brother has already eaten my pizza.",
+   "answer": "When I got home, my brother had already eaten my pizza.",
+   "explain": "Before a moment in the past, use **had**."
+  },
+  {
+   "type": "fix",
+   "q": "She was sad because she had lose her hat.",
+   "answer": "She was sad because she had lost her hat.",
+   "accept": [
+    "She was sad because she'd lost her hat."
+   ],
+   "explain": "**had** + past participle: *lose, lost, **lost***."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "train",
+    "had",
+    "left",
+    "before",
+    "we",
+    "arrived"
+   ],
+   "answer": "The train had left before we arrived",
+   "accept": [
+    "The train had left before we arrived."
+   ],
+   "explain": "First the train left: **had left**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "was",
+    "tired",
+    "because",
+    "he",
+    "hadn't",
+    "slept"
+   ],
+   "answer": "He was tired because he hadn't slept",
+   "accept": [
+    "He was tired because he hadn't slept."
+   ],
+   "explain": "**because** + subject + **hadn't** + past participle."
+  }
+ ]
+}

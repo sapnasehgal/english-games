@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "An Old Idea We Should Bring Back",
+ "task": "Which **old idea, object or habit** should come back? Letters, milk in glass bottles, no phones at dinner, night trains… Say **what it was**, **why it did work** and **what we'd need to change** today. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Marisol",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Chairs on the Sidewalk",
+  "parts": [
+   {
+    "label": "The old idea",
+    "text": "I'd like to bring back the chairs. When my mom was little, people on our block carried their kitchen chairs outside on summer evenings, and they just sat there. No plan, no music, no tickets. Somebody brought lemonade. That was the whole idea.",
+    "note": "**What** was it? Paint a picture for your listeners."
+   },
+   {
+    "label": "Why it worked",
+    "text": "It sounds boring, but it did work. Everybody knew everybody. If a kid fell off a bike, there were nine grandmothers there in five seconds. These days, I know my neighbors' dogs, but I don't know my neighbors.",
+    "note": "**Why** was it a good idea? Use *did* or *do* to make a point."
+   },
+   {
+    "label": "How to do it today",
+    "text": "Of course, we'd have to change a few things. There are more cars now, and people do work late. So I'd start small: one block, one Friday a month, bring your own chair. And phones stay inside. I tried it in June. Three people came. In July, there were fourteen, and a dog. I do think it's worth it. Thank you.",
+    "note": "What would we need to **change** today?"
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to bring back…",
+  "When my mom / grandpa was little,…",
+  "It sounds boring, but it did…",
+  "These days,…",
+  "Of course, we'd have to…",
+  "I'd start small:",
+  "I do think that…",
+  "It's worth it because…"
+ ],
+ "think": [
+  "Which old idea do you want to bring back? How do you know about it?",
+  "What was good about it?",
+  "Why did people stop doing it?",
+  "What would you change today? How would you start?"
+ ],
+ "cards": [
+  {
+   "label": "The old idea",
+   "hint": "What was it? Who did it?"
+  },
+  {
+   "label": "Why it worked",
+   "hint": "It did…, but…"
+  },
+  {
+   "label": "How to do it today",
+   "hint": "1 change, 1 first step"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I described the old idea clearly.",
+  "I used **do / does / did** for emphasis at least once.",
+  "I said what we'd need to change today.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is faster always better? Think of food, travel and messages.",
+  "Which thing that you use every day will look silly in fifty years?",
+  "Was it wrong to send a cat through the tube?",
+  "What did older people do better? What do we do better now?"
+ ]
+}

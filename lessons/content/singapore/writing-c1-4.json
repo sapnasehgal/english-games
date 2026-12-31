@@ -1,0 +1,95 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Report",
+ "title": "What Went Wrong, and How to Do It Better",
+ "task": "**An event at your school or in your town was a disaster**: a sale, a concert, a sports day, a cake competition. (Real or invented.) The organisers want to try again next year and have asked you for a **report**. Describe **what was planned**, **what actually happened**, explain **the causes** without blaming single persons, and make **three practical recommendations**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Report on the Free Pancake Morning",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "The purpose of this report is to explain why the Free Pancake Morning on 12 February had to be stopped after twenty-five minutes, and to recommend how a similar event could be organised in future.",
+    "note": "State **the purpose** in one or two sentences."
+   },
+   {
+    "label": "What happened",
+    "text": "The student council had expected about eighty people. The posters, however, said \"Free pancakes for all\", and a photograph of one of them was shared online the evening before. By 7.30, there were some six hundred people in front of the canteen. Such was the pressure on the only entrance that nobody could leave with a plate, and those inside began to eat standing up. At 7.55, the smoke alarm went off. It was at this point that the fire brigade joined the queue.",
+    "note": "Give the facts **in order**, with numbers. Contrast plan and reality."
+   },
+   {
+    "label": "Causes",
+    "text": "Three factors were responsible. Firstly, nobody had set a limit, either on the poster or at the door. Secondly, there was one queue for pancakes, syrup, payment for drinks and the toilets. Finally, two volunteers were cooking for everybody. They worked extremely hard, so much so that one of them has since asked never to see an egg again. It should be stressed that the visitors were friendly throughout. The problem lay in the arrangement, not in the people.",
+    "note": "Explain **why**. Look at the system, not at the guilty."
+   },
+   {
+    "label": "Recommendations",
+    "text": "In view of the above, I would recommend the following. First, free tickets should be given out in advance, for four different times. Second, there should be separate doors for coming in and going out. Third, the posters should say exactly how many pancakes there are. If these steps are taken, I see no reason why the event should not be repeated. It is, after all, not every day that a school has to be protected from its own popularity.",
+    "note": "Make **three recommendations** that answer the three causes."
+   }
+  ]
+ },
+ "useful": [
+  "The purpose of this report is to…",
+  "…had expected about… In fact,…",
+  "Such was the pressure on… that…",
+  "It was at this point that…",
+  "Three factors were responsible.",
+  "It should be stressed that…",
+  "The problem lay in…, not in…",
+  "In view of the above, I would recommend…",
+  "I see no reason why…"
+ ],
+ "think": [
+  "What was the plan, and how many people were expected?",
+  "At what moment did it start to go wrong?",
+  "What were the two or three causes behind it?",
+  "Which small change would make the biggest difference?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Purpose",
+   "starters": [
+    "The purpose of this report is to…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "Plan and reality",
+   "starters": [
+    "…had expected…",
+    "Such was… that…"
+   ]
+  },
+  {
+   "label": "Causes",
+   "hint": "The system",
+   "starters": [
+    "Three factors were responsible.",
+    "The problem lay in…"
+   ]
+  },
+  {
+   "label": "Recommendations",
+   "hint": "One for each cause",
+   "starters": [
+    "I would recommend…",
+    "If these steps are taken,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My introduction says what the report is for.",
+  "I gave numbers and times.",
+  "I used *such was…*, *so much so that* or *to such an extent that* at least once.",
+  "Every recommendation answers one of the causes.",
+  "The tone is neutral, even where the facts are funny."
+ ],
+ "improve": "Check your recommendations. Could somebody start on them tomorrow morning? Replace words such as *better* or *more* with numbers."
+}

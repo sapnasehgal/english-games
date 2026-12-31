@@ -1,0 +1,95 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Strange Thing in the Garden",
+ "task": "Write a **story** that begins with this sentence: ***I couldn't believe what I saw in the garden.*** What was it? What did people **think** it was (*It must be… It can't be… It might be…*)? How did the characters find out the **truth**? Give your story a **surprising end**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Perfect Circle",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "I couldn't believe what I saw in the garden. In the middle of the grass, there was a perfect brown circle, two metres wide. It hadn't been there the day before.",
+    "note": "**What** did you see? Describe it."
+   },
+   {
+    "label": "The guesses",
+    "text": "\"It must be a UFO,\" said my little brother, and he put on his bicycle helmet. \"It can't be a UFO,\" said Mum. \"It might be a disease.\" Our neighbour looked over the wall and said that it could be the beginning of a volcano. He sounded quite excited.",
+    "note": "What did everybody **think**? Use *must, might, could, can't*."
+   },
+   {
+    "label": "Finding out",
+    "text": "That night, my brother and I hid behind the apple tree with a torch. At midnight, the back door opened. A dark shape came out, walked to the circle and began to turn, round and round and round.",
+    "note": "How did they try to **find out the truth**?"
+   },
+   {
+    "label": "The end",
+    "text": "I switched on the torch. It was Dad, in his pyjamas and his best shoes. He was red in the face. \"Your mother and I are going to a wedding,\" he said, \"and I can't dance.\"",
+    "note": "Finish with a **surprise**."
+   }
+  ]
+ },
+ "useful": [
+  "I couldn't believe what I saw.",
+  "It hadn't been there the day before.",
+  "\"It must be…,\" said…",
+  "\"It can't be…, because…\"",
+  "It might be…",
+  "That night,…",
+  "Suddenly,…",
+  "In the end,…"
+ ],
+ "think": [
+  "What strange thing is in the garden?",
+  "Who sees it? What does each person think?",
+  "How do they find out the truth?",
+  "What is the surprise at the end?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "What did you see?",
+   "starters": [
+    "I couldn't believe what I saw in the garden.",
+    "In the middle of…, there was…"
+   ]
+  },
+  {
+   "label": "The guesses",
+   "hint": "Everybody has a theory",
+   "starters": [
+    "\"It must be…,\" said…",
+    "\"It can't be…, because…\""
+   ]
+  },
+  {
+   "label": "Finding out",
+   "hint": "Action!",
+   "starters": [
+    "That night,…",
+    "We hid behind…"
+   ]
+  },
+  {
+   "label": "The end",
+   "hint": "A surprise",
+   "starters": [
+    "Suddenly,…",
+    "It was…!"
+   ]
+  }
+ ],
+ "checklist": [
+  "My story begins with the sentence from the task.",
+  "The people in my story make guesses with **must, might, could** or **can't**.",
+  "I used past tenses to tell the story.",
+  "The reader wants to know what happens next.",
+  "The end is surprising, but it makes sense."
+ ],
+ "improve": "Give one person in your story a silly theory and a funny action (for example: *He put on his bicycle helmet*)."
+}

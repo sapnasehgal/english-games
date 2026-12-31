@@ -1,0 +1,96 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "Please Add This Word",
+ "task": "Dictionaries often ask the public to suggest words. Write a **letter to the editors of a dictionary** and ask them to add **one word**: a word from your own language, a word that your family or your friends use, or one that you've just invented. **Define it** as a dictionary would, show **why English needs it** (what do people say now, and why isn't it good enough?), give **evidence that it's alive**, and answer **one objection** in advance.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "A Vacancy Between \"Lunch\" and \"Dinner\"",
+  "parts": [
+   {
+    "label": "The word",
+    "text": "Dear Editors, I am writing to report a hole in the English language, which I fell into last summer. I was sitting with an English friend in Valencia at a table that had been cleared an hour before. The coffee was cold, nobody had anywhere to go, and we were happy. \"What do you call this?\" I asked. He thought about it. \"Lunch?\" he said.",
+    "note": "Begin with **the moment** when the word was missing."
+   },
+   {
+    "label": "The definition",
+    "text": "It wasn't lunch. It was *sobremesa*. Allow me to propose an entry: \"**sobremesa**, *noun*: the time spent talking at the table after a meal, when nobody is eating any more and nobody wants to leave.\" It's usually found with the verb *make*, and rarely with a watch. I should point out that it isn't the same thing as \"sitting around.\" One can sit around alone. A sobremesa requires at least two people and some crumbs.",
+    "note": "Write **an entry**, just like a real one. What is it *not*?"
+   },
+   {
+    "label": "The evidence",
+    "text": "You'll want evidence, and quite rightly. My friend has been using the word in Leeds ever since. \"We sobremesa'd until six,\" he wrote last month, and I was so moved that I forgave him the verb. His sister has now caught it, and so has a dentist whom I've never met. I enclose eleven messages, two invitations and a photograph of a café in Bristol which has it on the menu, admittedly between the desserts.",
+    "note": "Prove that **it's alive**. Who uses it, where and how?"
+   },
+   {
+    "label": "The objection",
+    "text": "It may be objected that English speakers could simply say \"the bit after lunch.\" They could. They could also say \"the cold white stuff\" for snow. People tend not to do things for which they have no word, and I sometimes wonder whether the British leave the table so quickly because nobody has ever told them what they'd be staying for. The word costs nothing, it needs no translation, and it has lovely manners. All it asks for is a place to sit. Yours faithfully, Inés Vidal",
+    "note": "Answer **one objection**, and finish with what we'd gain."
+   }
+  ]
+ },
+ "useful": [
+  "I am writing to report a hole in…",
+  "Allow me to propose an entry:",
+  "I should point out that it isn't the same thing as…",
+  "You'll want evidence, and quite rightly.",
+  "…has been using the word ever since",
+  "I enclose…",
+  "It may be objected that…",
+  "People tend not to… for which they have no word.",
+  "All it asks for is…"
+ ],
+ "think": [
+  "Which word do you miss when you speak English? In which situation?",
+  "What do English speakers say instead, and what gets lost?",
+  "Who already uses your word? Has anybody turned it into a verb?",
+  "What would a grumpy editor say against it?"
+ ],
+ "plan": [
+  {
+   "label": "The word",
+   "hint": "When was it missing?",
+   "starters": [
+    "Dear Editors, I am writing to…",
+    "\"What do you call this?\"…"
+   ]
+  },
+  {
+   "label": "The definition",
+   "hint": "Like a real entry",
+   "starters": [
+    "Allow me to propose an entry:…",
+    "It isn't the same as…"
+   ]
+  },
+  {
+   "label": "The evidence",
+   "hint": "Who uses it?",
+   "starters": [
+    "You'll want evidence…",
+    "I enclose…"
+   ]
+  },
+  {
+   "label": "The objection",
+   "hint": "One objection + your answer",
+   "starters": [
+    "It may be objected that…",
+    "All it asks for is…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My definition is short, exact and could stand in a real dictionary.",
+  "I showed a situation in which English has no good word.",
+  "I gave believable examples of people who use it.",
+  "I took an objection seriously and answered it.",
+  "The tone is polite and slightly mad, but never silly."
+ ],
+ "improve": "Give your definition to somebody who doesn't know the word. Can they use it in a sentence straight away? If not, rewrite it."
+}

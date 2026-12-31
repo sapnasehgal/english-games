@@ -1,0 +1,146 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Two Hands, Please!",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Jiwoo, who is taking a friend home for dinner",
+  "script": "OK, Max, this is my house! Are you nervous? You shouldn't worry. My family is really nice. But I should tell you a few things first. You should take off your shoes here, at the door. Oh! You have a hole in your sock. That's OK, Grandpa has one, too! At the table, you shouldn't start before my grandma. She's the oldest, so we wait for her. And when she gives you something, you should take it with two hands. Like this, see? Should you eat everything? Well, you should try everything. But be careful with the red soup! It's really hot. And Max, you shouldn't call my grandma \"Hey, you.\" Just smile. Ready? Let's go in!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where should Max take off his shoes?",
+    "options": [
+     "at the door",
+     "at the table",
+     "in his room"
+    ],
+    "explain": "\"You should take off your shoes here, at the door.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who starts to eat first?",
+    "options": [
+     "the grandma",
+     "Max",
+     "Jiwoo"
+    ],
+    "explain": "\"You shouldn't start before my grandma. She's the oldest, so we wait for her.\""
+   },
+   {
+    "type": "tf",
+    "q": "Max should take things from the grandma with one hand.",
+    "answer": "false",
+    "explain": "\"You should take it with two hands.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What should Max be careful with?",
+    "options": [
+     "the red soup",
+     "the hot tea",
+     "the small table"
+    ],
+    "explain": "\"Be careful with the red soup! It's really hot.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "How to Be a Great Guest",
+  "paragraphs": [
+   "A Korean friend invites you to dinner at home. How exciting! What should a good guest do? Here is some help.",
+   "First, take off your shoes at the door. In Korea, people often sit on the floor, so the floor should be clean. It's a good idea to wear nice socks! You should bring a small present, too. Fruit or a cake is perfect. Give it with two hands. Two hands say, \"This is important to me.\"",
+   "At the table, the oldest person starts first, so you should wait. Then enjoy your food! There is usually rice, soup, and many small dishes in the middle of the table for everybody. Use your spoon for the soup and your chopsticks for most other things. You shouldn't put your chopsticks in your rice so that they stand up. It makes people think of a funeral.",
+   "Is it difficult? A little! But nobody is perfect, and Koreans know that. If you make a mistake, just smile and say sorry. And what should you say at the end? \"Thank you, it was delicious!\" That's good manners in every country."
+  ],
+  "glossary": [
+   {
+    "word": "guest",
+    "meaning": "a person who visits somebody's home",
+    "es": "invitado",
+    "ca": "convidat"
+   },
+   {
+    "word": "present",
+    "meaning": "something nice that you give somebody",
+    "es": "regalo",
+    "ca": "regal"
+   },
+   {
+    "word": "chopsticks",
+    "meaning": "two thin sticks that people use to eat",
+    "es": "palillos",
+    "ca": "bastonets"
+   },
+   {
+    "word": "funeral",
+    "meaning": "what people do together when somebody has died",
+    "es": "funeral",
+    "ca": "funeral"
+   },
+   {
+    "word": "manners",
+    "meaning": "being polite when you are with other people",
+    "es": "modales",
+    "ca": "modals"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why should the floor be clean?",
+    "options": [
+     "People often sit on it.",
+     "People eat from it.",
+     "People dance on it."
+    ],
+    "explain": "\"People often sit on the floor, so the floor should be clean.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is a good present?",
+    "options": [
+     "a cake",
+     "a pair of shoes",
+     "a spoon"
+    ],
+    "explain": "\"Fruit or a cake is perfect.\""
+   },
+   {
+    "type": "tf",
+    "q": "The oldest person eats last.",
+    "answer": "false",
+    "explain": "\"The oldest person starts first.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What should you use for the soup?",
+    "options": [
+     "a spoon",
+     "chopsticks",
+     "two hands"
+    ],
+    "explain": "\"Use your spoon for the soup.\""
+   },
+   {
+    "type": "tf",
+    "q": "You shouldn't leave your chopsticks standing in your rice.",
+    "answer": "true",
+    "explain": "\"You shouldn't put your chopsticks in your rice so that they stand up.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What should you do if you make a mistake?",
+    "options": [
+     "smile and say sorry",
+     "go home",
+     "ask for more rice"
+    ],
+    "explain": "\"If you make a mistake, just smile and say sorry.\""
+   }
+  ]
+ }
+}

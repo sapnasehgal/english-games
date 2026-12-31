@@ -1,0 +1,146 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 4,
+ "title": "The Doctor with Wings",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Desmond, who takes visitors to see birds near Kingston",
+  "script": "Shh! Stand still, everybody. Have you all got your cameras? Good. Now, who has got the bottle? Hold it up, please, and don't move. This bottle has got sugar and water in it. That's breakfast! Listen. Can you hear that sound? Zzzz! Here he comes! Look at him. He's got a black head, a bright green body and a red beak. And look at his tail! He's got two very long feathers, longer than his body. Where's his wife? She hasn't got a long tail. She thinks that it's silly. Oh! He's sitting on your finger, madam! Don't shout! You've got a doctor on your hand!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is in the bottle?",
+    "options": [
+     "sugar and water",
+     "milk",
+     "bird medicine"
+    ],
+    "explain": "\"This bottle has got sugar and water in it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What colour is the bird's body?",
+    "options": [
+     "green",
+     "black",
+     "red"
+    ],
+    "explain": "\"He's got a black head, a bright green body and a red beak.\""
+   },
+   {
+    "type": "tf",
+    "q": "The female bird has got a long tail, too.",
+    "answer": "false",
+    "explain": "\"She hasn't got a long tail.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where does the bird sit?",
+    "options": [
+     "on a woman's finger",
+     "on the bottle",
+     "on a camera"
+    ],
+    "explain": "\"He's sitting on your finger, madam!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Is There a Doctor in the Garden?",
+  "paragraphs": [
+   "Jamaica has got a very special doctor. He hasn't got a white coat, and he hasn't got a hospital. But he's got wings! He's the doctor bird, and he's the national bird of Jamaica. You can't find him in nature in any other country in the world.",
+   "The doctor bird is a kind of hummingbird. He's very small and very fast. The male has got shiny green feathers and two long black tail feathers. They are longer than his body! The female hasn't got a long tail, but she builds the nest. It's as small as a cup for a doll.",
+   "Why is he called a doctor? Nobody is sure. Some people say that he looks like the doctors of the past. They had tall black hats and long coats with two tails. Other people say that it's because of his beak. He puts it into a flower like a doctor with a needle.",
+   "What does this doctor eat? He drinks from flowers and eats insects. He's always hungry, so he hasn't got time for you. But if you've got red flowers in your garden, he'll visit you every day. And it's free!"
+  ],
+  "glossary": [
+   {
+    "word": "wings",
+    "meaning": "the parts of a bird that it uses to fly",
+    "es": "alas",
+    "ca": "ales"
+   },
+   {
+    "word": "feathers",
+    "meaning": "the soft, light things that cover a bird",
+    "es": "plumas",
+    "ca": "plomes"
+   },
+   {
+    "word": "nest",
+    "meaning": "a bird's home for its eggs",
+    "es": "nido",
+    "ca": "niu"
+   },
+   {
+    "word": "beak",
+    "meaning": "the hard mouth of a bird",
+    "es": "pico",
+    "ca": "bec"
+   },
+   {
+    "word": "needle",
+    "meaning": "a thin, sharp thing that a doctor uses",
+    "es": "aguja",
+    "ca": "agulla"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where does the doctor bird live?",
+    "options": [
+     "only in Jamaica",
+     "in many countries",
+     "in hospitals"
+    ],
+    "explain": "\"You can't find him in nature in any other country in the world.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is special about the male's tail?",
+    "options": [
+     "It has two very long feathers.",
+     "It is red.",
+     "It is very short."
+    ],
+    "explain": "The male has \"two long black tail feathers. They are longer than his body!\""
+   },
+   {
+    "type": "tf",
+    "q": "The male builds the nest.",
+    "answer": "false",
+    "explain": "\"The female hasn't got a long tail, but she builds the nest.\""
+   },
+   {
+    "type": "tf",
+    "q": "Everybody knows why he is called a doctor.",
+    "answer": "false",
+    "explain": "\"Why is he called a doctor? Nobody is sure.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did doctors have in the past?",
+    "options": [
+     "tall black hats",
+     "green coats",
+     "long feathers"
+    ],
+    "explain": "\"They had tall black hats and long coats with two tails.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the bird like in a garden?",
+    "options": [
+     "red flowers",
+     "a hospital",
+     "big trees"
+    ],
+    "explain": "\"If you've got red flowers in your garden, he'll visit you every day.\""
+   }
+  ]
+ }
+}

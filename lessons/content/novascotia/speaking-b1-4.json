@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Very Clever Animal",
+ "task": "Talk about **a clever animal**: one that you know, or one that you have seen in a video or read about. Say **what kind of animal it is**, **the cleverest thing it has done**, and **what you would like to ask it** (*I'd like to know…*). Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Paige",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Cat Who Knows What Day It Is",
+  "parts": [
+   {
+    "label": "The animal",
+    "text": "I'd like to tell you about my grandmother's cat. His name is Professor. He's fat, he's orange, and he's the cleverest animal I've ever met.",
+    "note": "**Who** is the animal? What is it like?"
+   },
+   {
+    "label": "The clever thing",
+    "text": "On Fridays, my grandmother buys fish. Nobody tells Professor, but every Friday at four, he sits by the front door and waits. On the other days, he sleeps until dinner. Last month, there was a holiday, and she went to the store on Thursday. He was already at the door!",
+    "note": "Tell **one story** that shows how clever it is."
+   },
+   {
+    "label": "My question",
+    "text": "So I'd really like to know how he does it. Can he count? Does he read her list? If he could talk, I'd ask him if he knows what I'm getting for my birthday. Thank you for listening.",
+    "note": "What would you like to **ask** it? Use an indirect question."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to tell you about…",
+  "It's the cleverest animal I've ever…",
+  "One day,…",
+  "Nobody told it, but…",
+  "I'd like to know how / why / if…",
+  "I wonder what…",
+  "If it could talk, I'd ask it…",
+  "Thank you for listening."
+ ],
+ "think": [
+  "Which animal will you talk about?",
+  "What is the cleverest thing it has done?",
+  "How did people react?",
+  "What would you like to ask it?"
+ ],
+ "cards": [
+  {
+   "label": "The animal",
+   "hint": "Who? What's it like?"
+  },
+  {
+   "label": "The clever thing",
+   "hint": "One story"
+  },
+  {
+   "label": "My question",
+   "hint": "I'd like to know…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I told a story that shows how clever the animal is.",
+  "I used an indirect question (for example: *I'd like to know how…*).",
+  "The word order in my question was correct.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Are some animals cleverer than people? In what way?",
+  "Is it fair to trick an animal?",
+  "What should you find out before you get a pet?",
+  "Which animal should be the official animal of your town?"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Thing I Lost (or Found)",
+ "task": "Talk about **something that you lost or found**. Say **what it was and why it mattered**, **what must have happened to it** (your theories!), and **how the story ended**. If there's no ending, tell us your best guess. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Rupert",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Glove That Came Back",
+  "parts": [
+   {
+    "label": "What I lost",
+    "text": "I'd like to tell you about a glove. Not a pair: one glove. My aunt had knitted it for me, and it had a small fox on the back. I lost it in January, somewhere between the school gate and my front door. That's four hundred metres. I walked them six times.",
+    "note": "**What** did you lose or find, and **why** did it matter?"
+   },
+   {
+    "label": "My theories",
+    "text": "At first, I thought that somebody must have picked it up. But who takes one glove? A dog might have run off with it. My sister said that I could have dropped it in the shop, but I can't have, because I'd paid with that hand. By February, I had eleven theories and one cold hand.",
+    "note": "What **must have** or **might have** happened? Give reasons."
+   },
+   {
+    "label": "The end",
+    "text": "Then, in April, when the snow had melted, I saw it. Somebody had put it on top of a fence post, and it was waving at me. It must have been there for weeks. I'd been looking at the ground the whole time. So that's my advice: when you lose something, look up. Thank you.",
+    "note": "How did it **end**? What did you learn?"
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to tell you about…",
+  "It mattered to me because…",
+  "Somebody must have…",
+  "It might have…",
+  "I can't have…, because…",
+  "I had … theories.",
+  "In the end, it turned out that…",
+  "My best guess is that…"
+ ],
+ "think": [
+  "What did you lose or find? Where and when?",
+  "Why was it important, funny or strange?",
+  "What might have happened to it? Which theory is the best?",
+  "How did it end? Would you do anything differently?"
+ ],
+ "cards": [
+  {
+   "label": "What I lost",
+   "hint": "Object + why it mattered"
+  },
+  {
+   "label": "My theories",
+   "hint": "must / might / can't have"
+  },
+  {
+   "label": "The end",
+   "hint": "Truth or best guess"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I said why the thing mattered to me.",
+  "I used **must have**, **might have** or **can't have**.",
+  "I told the end of the story, or my best guess.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you hand in a purse with a lot of money in it? What about an umbrella?",
+  "Which three things would you hate to lose? Why?",
+  "Look at the person next to you. What might they have done this morning before school or work?",
+  "Is it better to know the truth or to keep a good mystery?"
+ ]
+}

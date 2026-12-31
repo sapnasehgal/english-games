@@ -1,0 +1,143 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 4,
+ "title": "The Tree That Says Thank You",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Angus, whose family gave away a very big tree",
+  "script": "My grandmother planted that tree. Well, she always insisted on saying that she'd planted it. My grandfather said that a bird did. Anyway, two men from the government came up our driveway one September, and they walked around it for half an hour. They measured it, they looked at every branch, and then they apologized for bothering us. They said, \"It's perfect. Would you consider giving it to Boston?\" You have to understand that people here dream of being asked. My mother said yes before they'd finished speaking. On the day they cut it down, the whole school came, two hundred kids in blue and white hats. There was a piper. My grandmother was ninety-one, and we tried to talk her into watching from the car. She wasn't interested in watching from the car. She walked right up, put her hand on the trunk, and thanked it for growing. Then she looked at me and said, \"Your great-grandfather lost his house in 1917. Somebody from Boston gave him a coat. He never found out who.\" So that's why. That's the whole reason, really. It's for a coat.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do people disagree about in Angus's family?",
+    "options": [
+     "who planted the tree",
+     "who sold the tree",
+     "how old the tree was"
+    ],
+    "explain": "The grandmother said that she'd planted it. \"My grandfather said that a bird did.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Angus's mother needed time to think about the question.",
+    "answer": "false",
+    "explain": "\"My mother said yes before they'd finished speaking.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the grandmother do on the day?",
+    "options": [
+     "She went close and touched the tree.",
+     "She watched from the car.",
+     "She gave a speech to the children."
+    ],
+    "explain": "\"She walked right up, put her hand on the trunk, and thanked it for growing.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Angus mean by \"It's for a coat\"?",
+    "options": [
+     "The tree is a thank-you for one act of kindness.",
+     "His family was paid for the tree.",
+     "The tree keeps people warm."
+    ],
+    "explain": "\"Somebody from Boston gave him a coat. He never found out who.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "A Thank-You Fifteen Metres Tall",
+  "paragraphs": [
+   "Every November, a very large tree leaves Nova Scotia on a truck. It has been measured, photographed and sung to. Schoolchildren have waved goodbye to it. About two weeks later, in front of thousands of people, somebody switches on its lights in the middle of Boston. It is probably the biggest thank-you card in the world.",
+   "The story behind it is a sad one. On December 6, 1917, two ships collided in Halifax Harbour. One of them was full of explosives. Close to two thousand people were killed, and a large part of the city was destroyed. That same night, a train left Boston with doctors, nurses and medicine. A blizzard did its best to stop it, but the people on board succeeded in getting through, and on the morning of December 8, they reached Halifax. The local doctors had been working without rest since the explosion.",
+   "The visitors could have been forgiven for going home after a week. Instead, Boston carried on helping: more trains, ships full of building materials, glass for thousands of windows. In 1918, Halifax thanked the city for its kindness by sending a Christmas tree. After that, life went on, and the tradition was forgotten for more than half a century.",
+   "It came back in 1971, and since then, Nova Scotia has never missed a year. Finding the right tree isn't easy. Officials look for a spruce or a fir between 12 and 16 metres tall, with thick branches, good colour and an even shape. It usually stands on private land, and here is the lovely part: the owners don't get rich. Families are proud of having it chosen, and every year, people write in and hope that it will be theirs.",
+   "There are people who object to cutting down a healthy tree in order to look at it for a month. It's a fair point. But perhaps the tree isn't really about Christmas. Nobody in Halifax today remembers 1917, and nobody in Boston expects a present. The debt was paid long ago. Nova Scotians simply insist on saying it again, every winter, in lights: you came."
+  ],
+  "glossary": [
+   {
+    "word": "collided",
+    "meaning": "crashed into each other",
+    "es": "chocaron",
+    "ca": "van xocar"
+   },
+   {
+    "word": "blizzard",
+    "meaning": "a bad snowstorm with strong wind",
+    "es": "ventisca",
+    "ca": "torb, tempesta de neu"
+   },
+   {
+    "word": "spruce",
+    "meaning": "a tall, green tree that keeps its needles in winter",
+    "es": "pícea",
+    "ca": "pícea"
+   },
+   {
+    "word": "even",
+    "meaning": "regular, the same on every side",
+    "es": "uniforme, regular",
+    "ca": "uniforme, regular"
+   },
+   {
+    "word": "debt",
+    "meaning": "something that you owe to somebody",
+    "es": "deuda",
+    "ca": "deute"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer call the tree a \"card\"?",
+    "options": [
+     "It carries a message.",
+     "It is covered in writing.",
+     "It is sent by mail."
+    ],
+    "explain": "It is \"the biggest thank-you card in the world\": it says thank you."
+   },
+   {
+    "type": "tfng",
+    "q": "The train from Boston was slowed down by the weather.",
+    "answer": "true",
+    "explain": "\"A blizzard did its best to stop it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened after 1918?",
+    "options": [
+     "The tradition stopped for many years.",
+     "A tree was sent every year.",
+     "Boston sent a tree back."
+    ],
+    "explain": "\"The tradition was forgotten for more than half a century.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The chosen tree has to be more than fifty years old.",
+    "answer": "ng",
+    "explain": "The text gives the height, but it says nothing about the age."
+   },
+   {
+    "type": "tfng",
+    "q": "Owners get a lot of money for their tree.",
+    "answer": "false",
+    "explain": "\"The owners don't get rich.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's opinion of the tradition?",
+    "options": [
+     "It has a meaning that goes beyond Christmas.",
+     "It should stop, to protect the trees.",
+     "It matters only to people who remember 1917."
+    ],
+    "explain": "\"Perhaps the tree isn't really about Christmas.\""
+   }
+  ]
+ }
+}

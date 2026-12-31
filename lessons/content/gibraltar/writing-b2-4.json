@@ -1,0 +1,95 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Wedding That Went Wrong",
+ "task": "Write a **funny story** about **a wedding or another big celebration** where **everything goes wrong**, but it ends well. Who is there? What goes wrong first, and **what happens because of that**? Give the story **a happy or surprising end**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "The Bride Wore Boots",
+  "parts": [
+   {
+    "label": "The plan",
+    "text": "My cousin Isabel is the most organised person in the world. She planned her wedding for two years, and she had a list for everything. She even had a list of lists.",
+    "note": "Who are the people? What was **supposed** to happen?"
+   },
+   {
+    "label": "The first problem",
+    "text": "The trouble started at nine in the morning, when a goat got into the garden. Since nobody had put \"goat\" on a list, nobody knew what to do. It ate the flowers. Then it ate the list. Isabel shut herself in the bathroom so as not to scream in front of the guests.",
+    "note": "What goes wrong **first**?"
+   },
+   {
+    "label": "It gets worse",
+    "text": "Because of the rain, the road to the church had turned into a river, and the bus with the musicians got stuck. As her white shoes were already under water, the bride put on her father's rubber boots and walked. The guests followed her with umbrellas, singing, because somebody had to replace the band. The goat came, too.",
+    "note": "How does one problem **lead to the next**?"
+   },
+   {
+    "label": "The end",
+    "text": "They arrived an hour late and covered in mud. The groom looked at the boots, at the goat and at the singing crowd. \"That's the most beautiful thing I've ever seen,\" he said, and he meant it. Isabel has kept one thing from that day: a chewed corner of paper that says, \"Relax.\"",
+    "note": "How does it **end well**?"
+   }
+  ]
+ },
+ "useful": [
+  "… had planned everything.",
+  "The trouble started when…",
+  "Since nobody…,",
+  "Because of…,",
+  "so as not to…",
+  "As … was already…,",
+  "To make things worse,…",
+  "In the end,…"
+ ],
+ "think": [
+  "What kind of celebration is it? Who planned it?",
+  "What goes wrong first?",
+  "What happens because of that? And because of *that*?",
+  "How can it still end well?"
+ ],
+ "plan": [
+  {
+   "label": "The plan",
+   "hint": "People + what should happen",
+   "starters": [
+    "… is the most … person in the world.",
+    "Everything was ready:…"
+   ]
+  },
+  {
+   "label": "The first problem",
+   "hint": "Something small and silly",
+   "starters": [
+    "The trouble started when…",
+    "Since nobody…,"
+   ]
+  },
+  {
+   "label": "It gets worse",
+   "hint": "One thing leads to another",
+   "starters": [
+    "Because of…,",
+    "As…,"
+   ]
+  },
+  {
+   "label": "The end",
+   "hint": "Happy or surprising",
+   "starters": [
+    "In the end,…",
+    "\"…,\" said…"
+   ]
+  }
+ ],
+ "checklist": [
+  "Every problem causes the next one.",
+  "I used at least three of these: **because of, due to, as, since, so as not to**.",
+  "I used past tenses correctly.",
+  "There is a detail that makes the reader laugh.",
+  "The ending is happy or surprising."
+ ],
+ "improve": "Find a sentence that says that something was funny, chaotic or beautiful. Take that word out and **show** it instead."
+}

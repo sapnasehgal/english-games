@@ -1,0 +1,95 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Speech",
+ "title": "Please Don't Panic",
+ "task": "You are the **mayor, the head teacher or the spokesperson of a company**, and you have to announce something that **sounds completely mad but is actually a good idea** (five million mosquitoes, goats instead of lawnmowers, a day without chairs…). Write **the speech** that you'd give to a nervous crowd. **Break the news**, **take their worries seriously, one by one**, show **why it works**, and **ask them for something small**. Your listeners may laugh, but they mustn't feel laughed at.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "It's Only Eleven Goats",
+  "parts": [
+   {
+    "label": "The news",
+    "text": "Good evening, everybody, and thank you for coming out in the rain. I'd like to begin with the sentence that you've all read in the paper. Yes, from Monday, the parks department will be replacing its lawnmowers with goats. I'll wait a moment. Thank you. There are eleven of them.",
+    "note": "**Say it straight away**, in plain words. Leave a pause for the reaction."
+   },
+   {
+    "label": "Your worries",
+    "text": "Now, I've received two hundred and six letters, and I've read them all. Mrs Okafor asks whether they'll eat her roses. Admittedly, they would love to. That's why there'll be a fence, and a young man called Pete. Mr Lindqvist is worried about the smell, and I shan't pretend that there isn't one. Granted, a goat is not a bunch of flowers. That said, neither is a diesel engine, and it doesn't start at six on a Saturday morning. As for the question of who'll be chasing them when they escape: I will. It's in my contract. I've seen the drawing that somebody pinned to my door, and I'm having it framed.",
+    "note": "Name the fears **one by one**. Give a little, then turn: *Admittedly… That said…*"
+   },
+   {
+    "label": "Why it works",
+    "text": "But let me tell you why I'm so sure. The slope behind the hospital is so steep that we've lost two mowers there, and very nearly a gardener. Goats don't slip. They cost a third of the price, they don't mind weekends, and on the ward that looks out on the slope, patients have already asked to have their beds turned round. A nurse told me that a boy who hadn't said a word for a week had given all eleven of them names.",
+    "note": "Show **the benefits**: one fact, one number, one human story."
+   },
+   {
+    "label": "One small request",
+    "text": "I may well be wrong, of course. If so, you'll know where to find me: behind the hospital, running. All I ask is that you give it until June. Come and look. Bring your children, leave your sandwiches at home, and if you still want your lawnmowers back in the summer, I'll push the first one myself. Thank you, and please mind the step on your way out. One of them got in this afternoon.",
+    "note": "Admit that you might be wrong, and ask for **something small**. End on a smile."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to begin with the sentence that…",
+  "I'll wait a moment.",
+  "Admittedly,… That's why…",
+  "I shan't pretend that…",
+  "Granted,… That said,…",
+  "But let me tell you why…",
+  "I may well be wrong, of course.",
+  "All I ask is that…",
+  "If you still want…, I'll… myself."
+ ],
+ "think": [
+  "Which idea sounds mad but would really work in your town or school?",
+  "What are the three most reasonable objections? Who makes them?",
+  "Which human story proves your point better than a number?",
+  "What's the smallest thing that you could ask people to do?"
+ ],
+ "plan": [
+  {
+   "label": "The news",
+   "hint": "Straight away",
+   "starters": [
+    "I'd like to begin with…",
+    "Yes, from Monday,…"
+   ]
+  },
+  {
+   "label": "Your worries",
+   "hint": "One by one",
+   "starters": [
+    "… asks whether… Admittedly,…",
+    "That said,…"
+   ]
+  },
+  {
+   "label": "Why it works",
+   "hint": "Fact, number, story",
+   "starters": [
+    "But let me tell you why…"
+   ]
+  },
+  {
+   "label": "One small request",
+   "hint": "I might be wrong",
+   "starters": [
+    "I may well be wrong,…",
+    "All I ask is that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The news comes in the first few lines, without excuses.",
+  "I answered at least three worries with respect.",
+  "I accepted some points (*admittedly*, *granted*) before I turned them round.",
+  "I used one number and one human story.",
+  "It sounds like somebody speaking: short sentences, pauses, a smile."
+ ],
+ "improve": "Read your speech aloud, standing up. Wherever you run out of breath, cut the sentence in two."
+}

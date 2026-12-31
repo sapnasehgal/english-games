@@ -1,0 +1,135 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Could You Tell Me…?",
+ "topic": "indirect questions: Could you tell me how old she is?",
+ "explain": [
+  "Indirect questions are more **polite** than direct ones. Start with **Could you tell me…, Do you know…, Can I ask…, I'd like to know…**",
+  "After that, use **normal word order** (subject + verb): *How old **is she**?* → *Could you tell me how old **she is**?*",
+  "Don't use **do, does** or **did** in the second part: *Where does he live?* → *Do you know where he **lives**?*",
+  "For **yes / no** questions, use **if** or **whether**: *Is she friendly?* → *Can you tell me **if** she is friendly?*",
+  "Use a question mark only if the **first** part is a question: *Do you know what it costs?* but *I'd like to know what it costs.*"
+ ],
+ "examples": [
+  {
+   "en": "Could you tell me **where the station is**?",
+   "note": "not: where is the station"
+  },
+  {
+   "en": "Do you know **what time it opens**?",
+   "note": "no does: it opens"
+  },
+  {
+   "en": "Can I ask **if you have** a garden?",
+   "note": "a yes / no question: if"
+  },
+  {
+   "en": "I'd like to know **why he left**.",
+   "note": "no question mark, no did"
+  }
+ ],
+ "es": "En la pregunta indirecta, el orden es normal: *¿Me puede decir dónde está la estación?* = *Could you tell me where the station **is**?* (no *where is the station*). Y sin *do*: *¿Sabes dónde vive?* = *Do you know where he **lives**?*",
+ "ca": "En la pregunta indirecta, l'ordre és normal: *Em pot dir on és l'estació?* = *Could you tell me where the station **is**?* (no *where is the station*). I sense *do*: *Saps on viu?* = *Do you know where he **lives**?*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Could you tell me where ___?",
+   "options": [
+    "the washroom is",
+    "is the washroom",
+    "does the washroom"
+   ],
+   "explain": "Normal word order: subject + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "Do you know what time ___?",
+   "options": [
+    "the movie starts",
+    "does the movie start",
+    "starts the movie"
+   ],
+   "explain": "No *do / does* in the second part."
+  },
+  {
+   "type": "mcq",
+   "q": "Can you tell me ___ the dog is good with kids?",
+   "options": [
+    "if",
+    "that",
+    "does"
+   ],
+   "explain": "A yes / no question: use **if** or **whether**."
+  },
+  {
+   "type": "gap",
+   "q": "Can I ask how old your puppy ___?",
+   "answer": "is",
+   "explain": "Subject + verb: *how old your puppy **is***."
+  },
+  {
+   "type": "gap",
+   "q": "I'd like to know ___ you're free on Saturday or not.",
+   "answer": "whether",
+   "accept": [
+    "if"
+   ],
+   "explain": "A yes / no question: **whether** or **if**."
+  },
+  {
+   "type": "gap",
+   "q": "Do you know where she ___? (live)",
+   "answer": "lives",
+   "explain": "No *does* in the second part: *she **lives***."
+  },
+  {
+   "type": "fix",
+   "q": "Could you tell me how much does it cost?",
+   "answer": "Could you tell me how much it costs?",
+   "explain": "No *does*: *how much it **costs***."
+  },
+  {
+   "type": "fix",
+   "q": "Do you know where is my phone?",
+   "answer": "Do you know where my phone is?",
+   "explain": "Normal word order: *my phone **is***."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "know",
+    "if",
+    "this",
+    "seat",
+    "is",
+    "free"
+   ],
+   "answer": "Do you know if this seat is free",
+   "accept": [
+    "Do you know if this seat is free?"
+   ],
+   "explain": "**Do you know if** + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Could",
+    "you",
+    "tell",
+    "me",
+    "what",
+    "his",
+    "name",
+    "is"
+   ],
+   "answer": "Could you tell me what his name is",
+   "accept": [
+    "Could you tell me what his name is?"
+   ],
+   "explain": "Subject + verb at the end: *his name **is***."
+  }
+ ]
+}

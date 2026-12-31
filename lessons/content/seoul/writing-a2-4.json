@@ -1,0 +1,83 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "Before You Visit My Home",
+ "task": "A friend from another country is coming to **stay with your family** next week. Write an **email** with **good advice**. What **should** your friend know about your home and your family? What **should** they **bring**? What **shouldn't** they do?",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "Beware of the Parrot",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Jun, I can't wait to see you on Friday! Here is some advice about my family.",
+    "note": "Say **hello** and say why you are writing."
+   },
+   {
+    "label": "My advice",
+    "text": "You should bring warm pajamas, because our house is cold at night. You should call my grandpa \"Mr. Rossi,\" not \"Carlo.\" And you shouldn't say secrets in the kitchen. Our parrot repeats everything! At dinner, my mom always says, \"A little more?\" You should say, \"Yes, please!\" It makes her very happy.",
+    "note": "Give **three or four** pieces of advice. Use **should** and **shouldn't**."
+   },
+   {
+    "label": "End",
+    "text": "Should I meet you at the station? Write back soon! Love, Pia",
+    "note": "Ask **one question** and say goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "I can't wait to see you!",
+  "Here is some advice.",
+  "You should bring…",
+  "You should call…",
+  "You shouldn't…, because…",
+  "At dinner,…",
+  "Should I…?",
+  "Write back soon!"
+ ],
+ "think": [
+  "What should your friend bring?",
+  "What should your friend say or do when they meet your family?",
+  "What isn't a good idea at your home?",
+  "What is special or funny about your family?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + why you are writing",
+   "starters": [
+    "Hi …, I can't wait to…",
+    "Here is some advice about…"
+   ]
+  },
+  {
+   "label": "My advice",
+   "hint": "3 or 4 things",
+   "starters": [
+    "You should…",
+    "You shouldn't…, because…",
+    "At dinner,…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "A question + goodbye",
+   "starters": [
+    "Should I…?",
+    "Write back soon!"
+   ]
+  }
+ ],
+ "checklist": [
+  "I gave at least three pieces of advice.",
+  "I used **should** and **shouldn't**.",
+  "I didn't use *to* after **should**.",
+  "I gave a reason (*because…*).",
+  "I asked my friend a question."
+ ],
+ "improve": "Give a funny or surprising reason for one piece of advice (for example: *Our parrot repeats everything!*)."
+}

@@ -1,0 +1,150 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Great Hello Kitty Queue",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Kelvin, who studies queues",
+  "script": "I'm an engineer, and my subject is waiting. People laugh, but you've spent about two years of your life in queues, and somebody ought to think about it. Now, the first thing to know is that nobody minds how long a queue is. They mind whether it's fair. I once watched two hundred people stand for three hours in the heat for bubble tea, and they were delighted. They were taking photos! Then a man walked up and joined his girlfriend near the front. One man. Such was the fury that the shop had to close for ten minutes. So my advice to businesses is always the same. One line, not six. Tell people how long it'll take, and add ten per cent, so that they're pleasantly surprised. And put a mirror in the lift lobby. Honestly, that's my most successful invention. People had been complaining that the lifts were slow, to such an extent that the owner was ready to spend a million dollars. I put up a mirror. The complaints stopped overnight, because everybody was busy with their hair. The lifts are exactly as slow as before. My wife says that I've never really made anything faster. She's right. I've just made slow a bit more interesting.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do people in a queue care about most, according to Kelvin?",
+    "options": [
+     "being treated fairly",
+     "the length of the line",
+     "the price at the end"
+    ],
+    "explain": "\"Nobody minds how long a queue is. They mind whether it's fair.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does he tell businesses to add ten per cent?",
+    "options": [
+     "Then the wait seems shorter than expected.",
+     "Then fewer people will join the queue.",
+     "Then the staff have time for a break."
+    ],
+    "explain": "\"So that they're pleasantly surprised.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The owner of the building bought new lifts in the end.",
+    "answer": "false",
+    "explain": "A mirror was enough: \"The lifts are exactly as slow as before.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Kelvin's wife also works as an engineer.",
+    "answer": "ng",
+    "explain": "We only hear what she thinks of his work."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Great Hello Kitty Queue",
+  "paragraphs": [
+   "On the first day of the year 2000, when the rest of the world was relieved that its computers were still working, Singapore began to queue. The object of desire was made of white plush: Hello Kitty, the cartoon cat without a mouth, together with her boyfriend, Dear Daniel. A fast-food chain was selling the pair in wedding clothes, and a new set, in different costumes, was to appear every Thursday for several weeks. All you had to do was buy a meal and add a few dollars.",
+   "The company had more than a hundred restaurants on the island, and it had expected a success. What it got was a siege. By its own estimate, at least a quarter of a million people joined the queues at the very beginning. Such was the demand that whole families took turns, wrapped in blankets, outside restaurants that wouldn't open for another six hours. Some customers bought the meals, took the cats and left the food on the table. One collector reported that he was at the counter by three in the morning, and that he was paying five other people to queue for him elsewhere.",
+   "As the weeks went by, the mood changed. There were traffic jams at the drive-in counters and quarrels about who had been standing where. On 13 January, at one restaurant, the crowd leaned against a glass door to such an extent that it shattered. Seven people were hurt, and three of them were taken to hospital, though none of them had to stay. The company called in the police. Before long, the behaviour of people who wanted a toy cat was being discussed in parliament.",
+   "What had happened to a city that's famous for its orderly lines? Kitty herself can't be blamed. The answer lies in the arrangement. The cats were few, the date was fixed, and next week there'd be different ones, so that anybody who missed a Thursday had missed it for ever. On top of that, people had begun to sell complete sets for hundreds of dollars. So valuable did a place in the line become that it was no longer just a place in a line. It was a kind of investment, and it's hard to be polite to somebody who is standing on your investment.",
+   "Towards the end, the company did what it might have done at the beginning. It gave out vouchers: you paid, you got a piece of paper, you slept in your own bed, and you picked up your cats later. When Kitty returned to Singapore in the years that followed, she still drew crowds, but the queues were, by all accounts, rather well behaved.",
+   "Today, it's a story that Singaporeans tell with a mixture of embarrassment and pride. Many of the cats still exist. They sit in cupboards, in perfect condition, so much so that some have never been taken out of their bags. Ask their owners whether it was worth it, and you won't hear much about cats. You'll hear about the uncle who sang at four in the morning, and about the stranger with the blanket."
+  ],
+  "glossary": [
+   {
+    "word": "plush",
+    "meaning": "soft material for toys",
+    "es": "peluche",
+    "ca": "peluix"
+   },
+   {
+    "word": "siege",
+    "meaning": "a situation in which a place is surrounded",
+    "es": "asedio",
+    "ca": "setge"
+   },
+   {
+    "word": "quarrels",
+    "meaning": "angry arguments",
+    "es": "peleas, disputas",
+    "ca": "baralles, disputes"
+   },
+   {
+    "word": "shattered",
+    "meaning": "broke into many small pieces",
+    "es": "se hizo añicos",
+    "ca": "es va fer miques"
+   },
+   {
+    "word": "orderly",
+    "meaning": "calm and well organised",
+    "es": "ordenado",
+    "ca": "ordenat"
+   },
+   {
+    "word": "vouchers",
+    "meaning": "pieces of paper that you can exchange for something",
+    "es": "vales",
+    "ca": "vals"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did people come back week after week?",
+    "options": [
+     "The cats wore different costumes each time.",
+     "The price fell from week to week.",
+     "The meals were changed every Thursday."
+    ],
+    "explain": "\"A new set, in different costumes, was to appear every Thursday\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Everybody who queued wanted to eat the meal, too.",
+    "answer": "false",
+    "explain": "Some people \"took the cats and left the food on the table\"."
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, what was the main cause of the trouble?",
+    "options": [
+     "the way the sale was organised",
+     "the bad manners of the customers",
+     "the small size of the restaurants"
+    ],
+    "explain": "\"The answer lies in the arrangement.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The people who were hurt received money from the company.",
+    "answer": "ng",
+    "explain": "We only read that \"none of them had to stay\" in hospital."
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the vouchers help?",
+    "options": [
+     "Nobody had to fight for a place any more.",
+     "Nobody could buy more than one set.",
+     "Nobody could sell the cats at a profit."
+    ],
+    "explain": "\"You slept in your own bed, and you picked up your cats later.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the owners remember best today?",
+    "options": [
+     "the people they met in the line",
+     "the money they made with the cats",
+     "the injuries at the glass door"
+    ],
+    "explain": "They talk about \"the uncle who sang at four in the morning\" and \"the stranger with the blanket\"."
+   }
+  ]
+ }
+}

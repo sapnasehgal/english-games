@@ -1,0 +1,141 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 4,
+ "title": "Given That They Are Bored",
+ "topic": "Giving reasons and conditions: given that, assuming that, on the grounds that",
+ "explain": [
+  "**given (that)** = if you remember that, because we know that: ***Given that** an orca can kill almost anything, this isn't an attack.* Before a noun, no *that*: ***given** their size*.",
+  "**on the grounds that** + clause gives the official reason for a decision: *They called it a fad **on the grounds that** orcas had followed fashions before.* Before a noun: **on the grounds of**: *on the grounds of cost*.",
+  "**assuming (that) / supposing (that)** + clause = if we accept that this is true: ***Assuming that** the experts are right, it will stop.* The present tense is normal, even for the future.",
+  "**seeing that / seeing as** are the informal cousins: ***Seeing as** you're up, could you make some tea?*",
+  "**in view of / in the light of** + noun: ***In view of** the danger, sailors stay near the coast.* Not *in view of that it is dangerous*; say *in view of **the fact that** it's dangerous*."
+ ],
+ "examples": [
+  {
+   "en": "**Given that** it's raining, let's stay in.",
+   "note": "we know that it's raining"
+  },
+  {
+   "en": "She was refused entry **on the grounds that** she was too young.",
+   "note": "the official reason"
+  },
+  {
+   "en": "**Assuming that** nothing goes wrong, we land at six.",
+   "note": "present tense for the future"
+  },
+  {
+   "en": "**Given** the weather, it was a success.",
+   "note": "given + noun"
+  }
+ ],
+ "es": "**given that** = *dado que*; **given** + sustantivo = *teniendo en cuenta*. **on the grounds that** = *alegando que, basándose en que* (motivo oficial). **assuming that** = *suponiendo que*, con **presente**: *suponiendo que **venga*** = *assuming that he **comes***, sin *will*.",
+ "ca": "**given that** = *atès que*; **given** + substantiu = *tenint en compte*. **on the grounds that** = *al·legant que, basant-se en el fet que* (motiu oficial). **assuming that** = *suposant que*, amb **present**: *suposant que **vingui*** = *assuming that he **comes***, sense *will*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The request was refused on the ___ that it came too late.",
+   "options": [
+    "grounds",
+    "ground",
+    "reasons"
+   ],
+   "explain": "**on the grounds that**: always plural."
+  },
+  {
+   "type": "mcq",
+   "q": "Assuming that the ferry ___ on time, we'll be there by noon.",
+   "options": [
+    "leaves",
+    "will leave",
+    "would leave"
+   ],
+   "explain": "Present tense after **assuming that**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ her age, she's remarkably fit.",
+   "options": [
+    "Given",
+    "Given that",
+    "Assuming that"
+   ],
+   "explain": "**given** + noun, without *that*."
+  },
+  {
+   "type": "gap",
+   "q": "___ that nobody was hurt, the captain was very lucky. (one word)",
+   "answer": "Given",
+   "accept": [
+    "Seeing",
+    "Considering"
+   ],
+   "explain": "**Given that** = because we know that."
+  },
+  {
+   "type": "gap",
+   "q": "In view of the ___ that it's snowing, the match is off. (one word)",
+   "answer": "fact",
+   "explain": "**in view of the fact that** + clause."
+  },
+  {
+   "type": "gap",
+   "q": "___ as you're awake, you can feed the cat. (see)",
+   "answer": "Seeing",
+   "explain": "**Seeing as** is informal: because."
+  },
+  {
+   "type": "fix",
+   "q": "They closed the beach on the ground of safety.",
+   "answer": "They closed the beach on the grounds of safety.",
+   "explain": "**on the grounds of** + noun: plural."
+  },
+  {
+   "type": "fix",
+   "q": "In view of that it was dangerous, we turned back.",
+   "answer": "In view of the fact that it was dangerous, we turned back.",
+   "accept": [
+    "In view of the danger, we turned back.",
+    "Given that it was dangerous, we turned back."
+   ],
+   "explain": "**in view of** needs a noun: *the fact*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Assuming",
+    "that",
+    "they",
+    "are",
+    "bored,",
+    "they",
+    "will",
+    "soon",
+    "stop"
+   ],
+   "answer": "Assuming that they are bored, they will soon stop",
+   "accept": [
+    "Assuming that they are bored, they will soon stop."
+   ],
+   "explain": "Present tense after **assuming that**, then *will*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Given",
+    "the",
+    "price,",
+    "it",
+    "should",
+    "at",
+    "least",
+    "work"
+   ],
+   "answer": "Given the price, it should at least work",
+   "accept": [
+    "Given the price, it should at least work."
+   ],
+   "explain": "**given** + noun."
+  }
+ ]
+}

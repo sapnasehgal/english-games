@@ -1,0 +1,96 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Guide",
+ "title": "How Not to Poison Your Guests",
+ "task": "A website for people who've just moved into their first flat wants a **guide** with the title **How Not to…** Choose something that can go wrong when you have visitors (**cooking for them, putting them up for the night, introducing them to your family or your pet**). Give **clear, numbered or well-ordered advice**, **explain why**, warn readers about **the classic mistakes**, and make them **smile**. They should be able to use your guide tonight.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "How Not to Poison Your Guests",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "So you've invited people to dinner. Congratulations: you've done the difficult part. What remains is to get them home alive. This guide won't turn you into a chef, but if followed carefully, it will allow you to look your friends in the eye tomorrow.",
+    "note": "Who is it for, and **what will it do for them**? Two or three sentences."
+   },
+   {
+    "label": "Before they arrive",
+    "text": "Ask about allergies, and ask again. \"I'm fine with everything\" means nothing until somebody's face has swollen up. Choose a dish that you've cooked before, because guests are not a laboratory. Once chosen, it shouldn't be changed at five in the afternoon. And wash your hands before touching anything, after touching raw chicken and whenever in doubt.",
+    "note": "**Advice in order**, with a reason for each. Use short clauses: *once chosen, before touching…*"
+   },
+   {
+    "label": "While cooking",
+    "text": "Chicken is ready when the inside is white, not when you're hungry. Keep it away from the salad, which can't defend itself. Rice, though harmless when fresh, shouldn't stand on the cooker until midnight. If burned, food can often be saved: cut off the black part, call the rest \"smoky\" and move on. If green and not supposed to be, it can't. Never taste anything \"just to see whether it's still all right\". Your nose is cheaper to replace.",
+    "note": "The **classic mistakes**. Warn your readers, but don't frighten them."
+   },
+   {
+    "label": "If all else fails",
+    "text": "Every cook should have a plan B. Mine is a packet of spaghetti, a lemon and a good story. When served with confidence, spaghetti has never disappointed anybody, and what people remember, as a rule, isn't the food. I once dropped an entire fish behind the oven in front of my boss. We ate toast on the floor, laughing. She still talks about it. She also, I've noticed, always brings something to eat.",
+    "note": "Give them **a way out**, and end with a small story."
+   }
+  ]
+ },
+ "useful": [
+  "This guide won't turn you into…, but if followed carefully, it will…",
+  "Once chosen, it shouldn't be…",
+  "whenever in doubt",
+  "…, though harmless when fresh,…",
+  "If burned,…",
+  "Never… \"just to see whether…\"",
+  "Every cook should have a plan B.",
+  "When served with confidence,…",
+  "What people remember, as a rule, isn't…"
+ ],
+ "think": [
+  "What do people always get wrong the first time?",
+  "In which order should things be done?",
+  "What's the reason behind each piece of advice?",
+  "What can you still do when it has already gone wrong?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "For whom? What for?",
+   "starters": [
+    "So you've…",
+    "If followed carefully,…"
+   ]
+  },
+  {
+   "label": "Before they arrive",
+   "hint": "In order + reasons",
+   "starters": [
+    "Once…, …",
+    "Before …ing,…"
+   ]
+  },
+  {
+   "label": "While cooking",
+   "hint": "Classic mistakes",
+   "starters": [
+    "Never…",
+    "If burned,…"
+   ]
+  },
+  {
+   "label": "If all else fails",
+   "hint": "Plan B + a story",
+   "starters": [
+    "Every… should have a plan B.",
+    "I once…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My advice is in an order that makes sense.",
+  "I gave a reason for the most important points.",
+  "I used at least three short clauses (*once opened*, *if in doubt*, *when served*).",
+  "The information is correct, even where I'm joking.",
+  "Somebody could use my guide tonight."
+ ],
+ "improve": "Check every *when*, *once* and *if* without a subject: does it belong to the subject of the main clause? If the reader could be \"boiled\", rewrite it."
+}

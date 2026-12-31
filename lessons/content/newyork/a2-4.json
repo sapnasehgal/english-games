@@ -1,0 +1,145 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Who's Counting the Squirrels?",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Manny, who counted squirrels in Central Park",
+  "script": "Hey there! I'm Manny. In 2018, I had the best job in New York. I counted squirrels! It was early in the morning, and I was standing behind a tree with a pencil. A gray squirrel was sitting on a bench. He was eating a piece of pizza. I'm not kidding! I was writing \"eating\" on my paper when a second squirrel came. She was running really fast. She took the pizza, and he ran after her. Then a dog came, too! What was I doing? I was laughing so hard that I dropped my pencil. A lady asked me, \"Sir, are you OK?\" I said, \"Yes, ma'am. I'm working!\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was the first squirrel eating?",
+    "options": [
+     "pizza",
+     "a nut",
+     "a sandwich"
+    ],
+    "explain": "\"He was eating a piece of pizza.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was Manny doing when the second squirrel came?",
+    "options": [
+     "He was writing.",
+     "He was sleeping.",
+     "He was running."
+    ],
+    "explain": "\"I was writing \"eating\" on my paper when a second squirrel came.\""
+   },
+   {
+    "type": "tf",
+    "q": "The second squirrel was walking slowly.",
+    "answer": "false",
+    "explain": "\"She was running really fast.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did Manny drop his pencil?",
+    "options": [
+     "He was laughing.",
+     "He was cold.",
+     "The dog took it."
+    ],
+    "explain": "\"I was laughing so hard that I dropped my pencil.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "One, Two, Three… 2,373!",
+  "paragraphs": [
+   "How many squirrels live in Central Park? For a long time, nobody knew. Then, in October 2018, more than 300 volunteers went to the park to count them. They counted in the morning and in the evening, for 11 days.",
+   "It wasn't easy. Squirrels don't sit and wait! The volunteers wrote down the time, the place and the color of every squirrel. Most of them were gray, but some were black or a warm orange-brown. The volunteers also wrote down what each squirrel was doing. Many squirrels were looking for food. Some were climbing trees. Some were running after other squirrels. One was building a nest, and one was running away from a dog!",
+   "In the end, the volunteers saw squirrels 3,023 times. But sometimes two people saw the same squirrel, so the real number was smaller: about 2,373. You can still read their notes on the internet. So, if you were in the park that October and you were having lunch on the grass, be careful. Maybe a squirrel was watching you, and maybe somebody was watching the squirrel!"
+  ],
+  "glossary": [
+   {
+    "word": "volunteers",
+    "meaning": "people who work for no money because they want to help",
+    "es": "voluntarios",
+    "ca": "voluntaris"
+   },
+   {
+    "word": "climbing",
+    "meaning": "going up",
+    "es": "trepando",
+    "ca": "enfilant-se"
+   },
+   {
+    "word": "nest",
+    "meaning": "a home that birds and some small animals make",
+    "es": "nido",
+    "ca": "niu"
+   },
+   {
+    "word": "notes",
+    "meaning": "short things that you write to remember them",
+    "es": "notas",
+    "ca": "notes"
+   },
+   {
+    "word": "grass",
+    "meaning": "the green plants on the ground in a park",
+    "es": "césped",
+    "ca": "gespa"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When did the volunteers count the squirrels?",
+    "options": [
+     "in October",
+     "in the summer",
+     "in December"
+    ],
+    "explain": "\"In October 2018, more than 300 volunteers went to the park to count them.\""
+   },
+   {
+    "type": "tf",
+    "q": "They counted only in the morning.",
+    "answer": "false",
+    "explain": "\"They counted in the morning and in the evening.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What color were most of the squirrels?",
+    "options": [
+     "gray",
+     "black",
+     "white"
+    ],
+    "explain": "\"Most of them were gray.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What were many squirrels doing?",
+    "options": [
+     "looking for food",
+     "sleeping",
+     "playing with dogs"
+    ],
+    "explain": "\"Many squirrels were looking for food.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why was the real number smaller than 3,023?",
+    "options": [
+     "Two people sometimes saw the same squirrel.",
+     "Some squirrels left the park.",
+     "The volunteers forgot their notes."
+    ],
+    "explain": "\"Sometimes two people saw the same squirrel, so the real number was smaller.\""
+   },
+   {
+    "type": "tf",
+    "q": "You can read the volunteers' notes today.",
+    "answer": "true",
+    "explain": "\"You can still read their notes on the internet.\""
+   }
+  ]
+ }
+}

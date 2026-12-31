@@ -163,6 +163,46 @@
    ],
    "speaking-3": [
     "original"
+   ],
+   "read-4": [
+    {
+     "who": "National Parks Board (NParks)",
+     "title": "Visit Ubin",
+     "url": "https://pulau-ubin.nparks.gov.sg/visitubin/",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "National Heritage Board",
+     "title": "Pulau Ubin: Singapore's Kampong on the Frontier",
+     "url": "https://www.roots.gov.sg/stories-landing/stories/pulau-ubin-singapores-kampong-on-the-frontier/story",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "National Heritage Board",
+     "title": "Changi Point Ferry Terminal",
+     "url": "https://www.roots.gov.sg/places/places-landing/places/landmarks/changi-heritage-trail/changi-point-ferry-terminal",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: How",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/how",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: How is …? or What is … like?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/how-is-or-what-is-like",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
+    "original"
    ]
   },
   "B1": {
@@ -323,6 +363,40 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "National Heritage Board",
+     "title": "Toa Payoh Dragon Playground",
+     "url": "https://www.roots.gov.sg/places/places-landing/trails/landmarks/toa-payoh-heritage-trail/toa-payoh-dragon-playground",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "National Heritage Board",
+     "title": "Playground Paradise",
+     "url": "https://www.roots.gov.sg/stories-landing/stories/playground-paradise/story",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "National Heritage Board",
+     "title": "The Singapore Story through 60 Objects: Playground",
+     "url": "https://www.roots.gov.sg/en/stories-landing/stories/the-singapore-story-through-60-objects/self-government-and-independence/playground/story",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Adjectives: order",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-order",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   },
@@ -512,6 +586,34 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "SG101 (Ministry of Digital Development and Information)",
+     "title": "Singapore's Last Kampong: Lorong Buangkok",
+     "url": "https://www.sg101.gov.sg/resources/archives/singaporeslast-kampong-lorong-buangkok/",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Matter",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/matter",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: However, whatever, whichever, whenever, wherever, whoever",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/however-whatever-whichever-whenever-wherever-whoever",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   },
@@ -717,6 +819,60 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "National Library Board, Singapore Infopedia",
+     "title": "McDonald's Hello Kitty",
+     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_458_2005-01-11.html",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "SG101, Government of Singapore",
+     "title": "Nostalgia: Hello Kitty frenzy",
+     "url": "https://www.sg101.gov.sg/resources/archives/nostalgia-hello-kitty-frenzy/",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Deseret News",
+     "title": "‘Hello Kitty' frenzy leaves 7 injured",
+     "url": "https://www.deseret.com/2000/1/16/19485938/hello-kitty-frenzy-leaves-7-injured-br-crowd-presses-shatters-glass-door-at-mcdonald-s/",
+     "year": "2000",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Taipei Times",
+     "title": "Hello pandemonium as Kitty craze hits Singapore",
+     "url": "https://www.taipeitimes.com/News/front/archives/2000/01/19/0000020449",
+     "year": "2000",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Such or so",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Inversion",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: So",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/so",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   },
@@ -957,6 +1113,54 @@
     "original"
    ],
    "speaking-3": [
+    "original"
+   ],
+   "read-4": [
+    {
+     "who": "National Environment Agency, Singapore",
+     "title": "Project Wolbachia: Aedes mosquito suppression strategy",
+     "url": "https://www.nea.gov.sg/research/project-wolbachia-aedes-mosquito-suppression-strategy",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "National Environment Agency, Singapore",
+     "title": "New NEA facility to boost production of male Wolbachia-Aedes aegypti mosquitoes",
+     "url": "https://www.nea.gov.sg/media/news-and-advisory/new-nea-facility-to-boost-production-of-male-wolbachia-aedes-aegypti-mosquitoes-to-benefit-more-residents",
+     "year": "2019",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Mothership",
+     "title": "NEA to expand Project Wolbachia to 5 new areas by Oct. 2026",
+     "url": "https://mothership.sg/2026/03/project-wolbachia-expand-oct-2026/",
+     "year": "2026",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "grammar-4": [
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Conjunctions: contrasting",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Contrasts",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/contrasts",
+     "accessed": "31 December 2026"
+    },
+    {
+     "who": "Cambridge Dictionary",
+     "title": "English Grammar Today: Although or though?",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/although-or-though",
+     "accessed": "31 December 2026"
+    }
+   ],
+   "writing-4": [
+    "original"
+   ],
+   "speaking-4": [
     "original"
    ]
   }

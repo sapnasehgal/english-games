@@ -1,0 +1,79 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Silliest Trend I Ever Followed",
+ "task": "Give a mini talk about **the silliest trend that you've ever followed** (clothes, hair, a dance, a challenge, a word, a drink). Tell us **what it was and how it started**, **why you joined in**, and **how it ended**. What do you think about trends today? Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Imogen",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Winter of the One Glove",
+  "parts": [
+   {
+    "label": "What it was",
+    "text": "In Year Eight, we all wore one glove. Not two. One, always on the left hand, all winter long, indoors as well. If you'd asked us why, we'd have looked at you as if you'd asked why we wore shoes.",
+    "note": "Describe **the trend** so that we can see it."
+   },
+   {
+    "label": "Why I joined in",
+    "text": "I found out years later how it had started. A girl called Rowan, who was a bit of a legend, had lost her right glove on the bus. That was it. That was the whole idea. But given that she was Rowan, nobody thought, \"She's lost a glove.\" We thought, \"Ah. So that's how it's done.\" By Friday, there were twelve of us, and by Christmas, there were people buying two pairs, on the grounds that you needed a spare. Did I think that it looked good? I thought that my right hand was freezing. But I can still remember walking down that corridor with eleven other left hands, and I've rarely felt so warm.",
+    "note": "Be honest: **what did it give you**?"
+   },
+   {
+    "label": "How it ended",
+    "text": "It ended on a Monday. Our maths teacher, Mr Cole, came in wearing one glove. He didn't say anything. He just wrote on the board with it. By lunchtime, there wasn't a single glove in the building. So what do I think about trends today? I think that they're hardly ever about the thing itself. Nobody needs the glove. It's a way of saying, \"I'm with them.\" And that's fine, assuming that it's only your hand that gets cold.",
+    "note": "**Who or what killed it?** And what do you think about trends now?"
+   }
+  ]
+ },
+ "useful": [
+  "If you'd asked us why, we'd have…",
+  "I found out years later how it had started.",
+  "That was the whole idea.",
+  "Given that she was…,",
+  "…, on the grounds that…",
+  "Did I think that it looked good? I thought…",
+  "It ended on a…",
+  "They're hardly ever about the thing itself.",
+  "And that's fine, assuming that…"
+ ],
+ "think": [
+  "What did everybody in your class suddenly wear, say or do?",
+  "Who started it? Was it planned or an accident?",
+  "What would have happened if you hadn't joined in?",
+  "When did it stop, and why?"
+ ],
+ "cards": [
+  {
+   "label": "What it was",
+   "hint": "Paint the picture"
+  },
+  {
+   "label": "Why I joined in",
+   "hint": "What it gave me"
+  },
+  {
+   "label": "How it ended",
+   "hint": "And trends today?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described the trend so that everybody could imagine it.",
+  "I explained honestly why I joined in.",
+  "I said what I think about trends today.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why do trends usually die when adults join in?",
+  "Are animals that copy one another creating a culture?",
+  "Which trend of today will look silly in ten years?",
+  "Is it harder to start a trend or to ignore one?"
+ ]
+}

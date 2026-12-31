@@ -1,0 +1,96 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Report",
+ "title": "What We Know and What We Don't",
+ "task": "Something mysterious has happened **at your school or in your town**. (A statue has disappeared, all the clocks have stopped, there's a light in an empty house: invent it!) You've been asked to write a **report** for the city council. Separate carefully **what is certain**, **what witnesses say** and **what nobody knows**. Deal with **one popular theory**, and **recommend** what should be done next.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Report: The Piano on the School Roof",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "This report concerns the piano that was found on the roof of Maple Lane School on the morning of Monday, May 3. Its aim is to separate facts from rumours, of which there are now at least nine.",
+    "note": "Say **what the report is about** and what it wants to do."
+   },
+   {
+    "label": "What is certain",
+    "text": "The piano is brown, heavy and in tune. It belongs to the school and normally stands in the music room, two floors below. The door to the roof was locked, and the only key was in the caretaker's pocket, together with the caretaker, who was in Halifax. The lock had by no means been forced. There were no marks whatsoever on the stairs, which are, in addition, eleven centimetres narrower than the piano.",
+    "note": "Only **facts that can be checked**. Use strong negatives where they're justified."
+   },
+   {
+    "label": "What witnesses say",
+    "text": "Two neighbours claim to have heard music at around three in the morning. One describes it as jazz, while the other says that it was anything but jazz. A student in Grade 9 reports that she saw a helicopter. However, she was not in the least certain about the day. These statements are interesting but far from reliable, and nobody had written anything down before talking to the others.",
+    "note": "Report what people **claim**, and say how reliable they are."
+   },
+   {
+    "label": "Conclusion",
+    "text": "The most popular theory is that the graduating class was responsible. There is no evidence for this, apart from the fact that all twenty-six of them were smiling. At present, therefore, we do not know how the piano reached the roof. I recommend that the council should measure the windows, ask the airport about helicopters and, above all, refrain from punishing anybody until something has been proved. I would also suggest leaving the piano where it is until June. The acoustics are excellent.",
+    "note": "Test **one theory**, admit what you don't know, and recommend the next steps."
+   }
+  ]
+ },
+ "useful": [
+  "This report concerns…",
+  "Its aim is to separate facts from rumours.",
+  "There were no… whatsoever.",
+  "…had by no means been…",
+  "Two neighbours claim to have…",
+  "These statements are far from reliable.",
+  "There is no evidence for this, apart from…",
+  "At present, therefore, we do not know…",
+  "I recommend that the council should…"
+ ],
+ "think": [
+  "What exactly was found, or what has disappeared? When and where?",
+  "Which three facts could anybody check?",
+  "Who says that they saw or heard something, and how sure are they?",
+  "What does everybody believe, and why might it be wrong?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Subject + aim",
+   "starters": [
+    "This report concerns…",
+    "Its aim is to…"
+   ]
+  },
+  {
+   "label": "What is certain",
+   "hint": "Facts only",
+   "starters": [
+    "…was locked.",
+    "There were no… whatsoever."
+   ]
+  },
+  {
+   "label": "What witnesses say",
+   "hint": "Claims + how reliable",
+   "starters": [
+    "…claims to have…",
+    "However,…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "One theory + next steps",
+   "starters": [
+    "The most popular theory is…",
+    "I recommend that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I kept facts and claims in separate parts.",
+  "I used *claim to*, *report that* or *according to* for the witnesses.",
+  "I used at least two strong negatives (*no… whatsoever*, *by no means*, *anything but*).",
+  "I admitted what nobody knows.",
+  "My recommendations follow from the facts."
+ ],
+ "improve": "Look at your facts again. Is there one that you only *believe*? Move it to the part about witnesses."
+}

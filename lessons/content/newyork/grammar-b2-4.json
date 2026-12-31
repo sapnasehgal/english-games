@@ -1,0 +1,131 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 4,
+ "title": "It Did Arrive!",
+ "topic": "do, does and did for emphasis",
+ "explain": [
+  "Use **do / does / did + base verb** to make a positive sentence stronger: *I **do like** your idea. She **does know** the answer.*",
+  "In the past, use **did + base verb**: *They **did send** a cat!* (not *did sent*)",
+  "We often use it to **correct** somebody: *\"You didn't call me.\" \"I **did** call you!\"*",
+  "It's also useful for **contrast**, with *but*: *It was expensive, but it **did work**.*",
+  "With **be** and modal verbs (*can, will, should*), don't add *do*. Just say the verb more strongly: *It **is** true! I **can** swim!* With commands, ***Do** sit down* is warm and polite."
+ ],
+ "examples": [
+  {
+   "en": "I **do** hope you can come.",
+   "note": "= I really hope so"
+  },
+  {
+   "en": "He **does** work hard, but he forgets to eat.",
+   "note": "contrast with but"
+  },
+  {
+   "en": "We **did** lock the door. I remember it!",
+   "note": "correcting somebody: did + base verb"
+  },
+  {
+   "en": "**Do** try the cake!",
+   "note": "a warm, polite invitation"
+  }
+ ],
+ "es": "Para dar énfasis, el español usa *sí que*: *Sí que llegó* = *It **did** arrive*. *Sí que me gusta* = *I **do** like it*. Después de **did**, verbo en forma base: *did **send*** (no *did sent*).",
+ "ca": "Per donar èmfasi, el català fa servir *sí que*: *Sí que va arribar* = *It **did** arrive*. *Sí que m'agrada* = *I **do** like it*. Després de **did**, verb en forma base: *did **send*** (no *did sent*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "You're wrong. She ___ in Boston. I've been to her house!",
+   "options": [
+    "does live",
+    "do live",
+    "does lives"
+   ],
+   "explain": "**does** + base verb."
+  },
+  {
+   "type": "mcq",
+   "q": "I didn't win, but I ___ my best time ever.",
+   "options": [
+    "did run",
+    "did ran",
+    "do ran"
+   ],
+   "explain": "**did** + base verb: *did run*."
+  },
+  {
+   "type": "mcq",
+   "q": "The movie is long, but it ___ very funny.",
+   "options": [
+    "is",
+    "does be",
+    "do is"
+   ],
+   "explain": "With **be**, don't add *do*: *it **is** funny*."
+  },
+  {
+   "type": "gap",
+   "q": "\"You never clean your room!\" \"That's not true. I ___ clean it, every Saturday!\"",
+   "answer": "do",
+   "explain": "**do** + base verb = correcting somebody."
+  },
+  {
+   "type": "gap",
+   "q": "The plan was crazy, but it ___ work in the end.",
+   "answer": "did",
+   "explain": "Contrast in the past: **did** + base verb."
+  },
+  {
+   "type": "gap",
+   "q": "My brother doesn't eat fish, but he does ___ shrimp. (love)",
+   "answer": "love",
+   "explain": "After **does**, use the base verb."
+  },
+  {
+   "type": "fix",
+   "q": "I did told you about the meeting!",
+   "answer": "I did tell you about the meeting!",
+   "explain": "**did** + base verb: *tell*, not *told*."
+  },
+  {
+   "type": "fix",
+   "q": "She do speak Korean, but not very well.",
+   "answer": "She does speak Korean, but not very well.",
+   "explain": "*She* + **does** + base verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "old",
+    "system",
+    "did",
+    "work",
+    "very",
+    "well"
+   ],
+   "answer": "The old system did work very well",
+   "accept": [
+    "The old system did work very well."
+   ],
+   "explain": "**did** + base verb = it really worked."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "hope",
+    "that",
+    "the",
+    "cat",
+    "was",
+    "fine"
+   ],
+   "answer": "I do hope that the cat was fine",
+   "accept": [
+    "I do hope that the cat was fine."
+   ],
+   "explain": "**do** + base verb = I really hope so."
+  }
+ ]
+}

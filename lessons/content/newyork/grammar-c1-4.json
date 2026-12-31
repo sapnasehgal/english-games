@@ -1,0 +1,135 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Former and the Latter",
+ "topic": "Joining ideas together: this, such, the former, the latter, thus",
+ "explain": [
+  "**this** + noun sums up the whole idea before: *Two maps can look the same. **This problem** worried Lindberg.* A noun after *this* (*problem, idea, trick*) makes the link clear.",
+  "**such** + noun = of this kind: ***Such inventions** are known as copyright traps. No **such town** existed.*",
+  "**the former, the latter** = the first and the second of **two** things: *There were a map and a store. **The former** was drawn, **the latter** was built.* For three things or more, use *the first* and *the last*.",
+  "**one / ones** replace a noun: *They read it on a map, **one** that was given out at gas stations.*",
+  "**thus** and **as a result** show the consequence: ***Thus** an invention became real.* Both are more formal than *so*."
+ ],
+ "examples": [
+  {
+   "en": "I've read the report and the letter. **The latter** is much shorter.",
+   "note": "the letter"
+  },
+  {
+   "en": "The town was a fake. **This** surprised everybody.",
+   "note": "this = the whole fact before"
+  },
+  {
+   "en": "I've never heard of **such a** thing.",
+   "note": "such + a + singular noun"
+  },
+  {
+   "en": "There's **no such** place.",
+   "note": "no such, without a"
+  }
+ ],
+ "es": "**the former / the latter** = *el primero / el segundo* (*aquel / este*), solo para dos cosas. **such inventions** = *tales inventos, inventos así*. **no such town** = *ningún pueblo así* (¡sin *a*!). Y cuidado: para resumir una idea completa, el inglés usa **this**, no *it*: *Esto sorprendió a todos* = ***This** surprised everybody.*",
+ "ca": "**the former / the latter** = *el primer / el segon* (*aquell / aquest*), només per a dues coses. **such inventions** = *tals invents, invents així*. **no such town** = *cap poble així* (sense *a*!). I compte: per resumir una idea completa, l'anglès fa servir **this**, no *it*: *Això va sorprendre tothom* = ***This** surprised everybody.*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "We have a cat and a dog. ___ sleeps all day, and the dog barks at it.",
+   "options": [
+    "The former",
+    "The latter",
+    "Such"
+   ],
+   "explain": "The former = the first of the two: the cat."
+  },
+  {
+   "type": "mcq",
+   "q": "I looked for the street, but there was no ___ place.",
+   "options": [
+    "such",
+    "such a",
+    "this"
+   ],
+   "explain": "**no such** + noun, without *a*."
+  },
+  {
+   "type": "mcq",
+   "q": "The store closed in the end. ___ came as no surprise.",
+   "options": [
+    "This",
+    "Such",
+    "The former"
+   ],
+   "explain": "**This** sums up the whole sentence before it."
+  },
+  {
+   "type": "gap",
+   "q": "Tea or coffee? I like both, but the ___ keeps me awake, so I drink tea at night. (one word)",
+   "answer": "latter",
+   "explain": "The latter = the second of the two: coffee."
+  },
+  {
+   "type": "gap",
+   "q": "I've never heard ___ a strange story. (one word)",
+   "answer": "such",
+   "explain": "**such** + **a** + adjective + noun."
+  },
+  {
+   "type": "gap",
+   "q": "I need a new map, preferably ___ that shows the footpaths. (one word)",
+   "answer": "one",
+   "explain": "**one** replaces *a map*."
+  },
+  {
+   "type": "fix",
+   "q": "There are red, green and blue ones. The latter are the cheapest.",
+   "answer": "There are red, green and blue ones. The last are the cheapest.",
+   "accept": [
+    "There are red, green and blue ones. The blue ones are the cheapest."
+   ],
+   "explain": "**the latter** is only for two things."
+  },
+  {
+   "type": "fix",
+   "q": "There is no such a town in New York State.",
+   "answer": "There is no such town in New York State.",
+   "explain": "**no such** + noun, without *a*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Such",
+    "mistakes",
+    "are",
+    "harder",
+    "to",
+    "find",
+    "than",
+    "you",
+    "think"
+   ],
+   "answer": "Such mistakes are harder to find than you think",
+   "accept": [
+    "Such mistakes are harder to find than you think."
+   ],
+   "explain": "**Such mistakes** = mistakes of this kind."
+  },
+  {
+   "type": "order",
+   "words": [
+    "This",
+    "explains",
+    "why",
+    "nobody",
+    "noticed",
+    "the",
+    "trap"
+   ],
+   "answer": "This explains why nobody noticed the trap",
+   "accept": [
+    "This explains why nobody noticed the trap."
+   ],
+   "explain": "**This** + verb sums up what came before."
+  }
+ ]
+}

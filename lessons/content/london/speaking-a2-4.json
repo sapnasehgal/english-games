@@ -1,0 +1,77 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Day Without My Phone",
+ "task": "Imagine **a day without your phone** (or without the TV or the internet). Say **what you have to do** without it, **what you don't have to do**, and **if it's a good day or a bad day**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Callum",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Zero Messages",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hello! I'm Callum. Last Sunday, my phone was broken, so I had a day without it. It was very, very quiet!",
+    "note": "Say **when** or **why** you don't have your phone."
+   },
+   {
+    "label": "My day",
+    "text": "I had to ask a real person for the time. I had to look at a paper map, and I got lost! But I didn't have to answer forty messages from my cousin. He sends me photos of his lunch.",
+    "note": "Say **what you have to do** and **what you don't have to do**. One funny thing is great."
+   },
+   {
+    "label": "End",
+    "text": "In the end, it was a good day. I played cards with my grandma, and I lost. Next Sunday, I want to do it again. Thank you for listening!",
+    "note": "Was it **good or bad**? Say why."
+   }
+  ]
+ },
+ "useful": [
+  "Last Sunday,…",
+  "I had to…",
+  "I didn't have to…",
+  "Without my phone, I have to…",
+  "It was very quiet / boring / fun.",
+  "In the end, it was a … day because…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "Why don't you have your phone that day?",
+  "What do you have to do without it?",
+  "What don't you have to do?",
+  "Is it a good day or a bad day? Why?"
+ ],
+ "cards": [
+  {
+   "label": "Start",
+   "hint": "No phone! Why?"
+  },
+  {
+   "label": "My day",
+   "hint": "2 × have to, 1 × don't have to"
+  },
+  {
+   "label": "End",
+   "hint": "Good or bad day?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **have to** or **had to**.",
+  "I used **don't have to** or **didn't have to**.",
+  "I looked up from my cue cards (I didn't read).",
+  "I said if it was a good or a bad day."
+ ],
+ "discuss": [
+  "What do you have to do at home every week?",
+  "What do adults have to do that children don't have to do?",
+  "What did your grandparents have to do when they were young?",
+  "What new job would you give a phone box in your town?"
+ ]
+}

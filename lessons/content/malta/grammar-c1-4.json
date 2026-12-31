@@ -1,0 +1,134 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 4,
+ "title": "Not So Much Silver as Soup",
+ "topic": "Correcting the picture: rather than, as opposed to, not so much … as …",
+ "explain": [
+  "**rather than** = and not, instead of: *a name **rather than** a number.* The two sides have the same form: *He **served** rather than **gave** orders.* With verbs, both *rather than **give*** and *rather than **giving*** are possible at the beginning.",
+  "**as opposed to** + noun or **-ing** makes a clear contrast: *Silver, **as opposed to** wood, is easy to clean.*",
+  "**not so much … as …** = the second word is nearer the truth: *It's **not so much** cooking **as** sending a letter.*",
+  "**more … than …** compares two descriptions: *She was **more** surprised **than** angry.* Use *more*, even with short adjectives: *more sad than angry*, not *sadder than angry*.",
+  "**instead (of)**: *instead* alone goes at the end or the beginning; before a noun or **-ing**, it needs **of**: *They walked **instead of taking** the bus. They walked **instead**.*"
+ ],
+ "examples": [
+  {
+   "en": "I'd call it a mistake **rather than** a lie.",
+   "note": "= not a lie, but a mistake"
+  },
+  {
+   "en": "It was **not so much** the food **as** the smile.",
+   "note": "the smile mattered more"
+  },
+  {
+   "en": "Fresh soup, **as opposed to** soup from a tin, takes time.",
+   "note": "a clear contrast"
+  },
+  {
+   "en": "He was **more** tired **than** ill.",
+   "note": "two descriptions of one person"
+  }
+ ],
+ "es": "**rather than** = *en lugar de, más que*. **as opposed to** = *a diferencia de, frente a*. **not so much A as B** = *no tanto A como B*: ¡con **as**, no con *than* ni *how*! *No era tanto la comida como la sonrisa* = *It was **not so much** the food **as** the smile.*",
+ "ca": "**rather than** = *en lloc de, més que*. **as opposed to** = *a diferència de, enfront de*. **not so much A as B** = *no tant A com B*: amb **as**, no amb *than* ni *how*! *No era tant el menjar com el somriure* = *It was **not so much** the food **as** the smile.*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "It wasn't so much a hospital ___ a small town.",
+   "options": [
+    "as",
+    "than",
+    "but"
+   ],
+   "explain": "**not so much** … **as** …"
+  },
+  {
+   "type": "mcq",
+   "q": "They used silver ___ wood.",
+   "options": [
+    "rather than",
+    "rather that",
+    "opposed to"
+   ],
+   "explain": "**rather than** = and not."
+  },
+  {
+   "type": "mcq",
+   "q": "He was more ___ than angry.",
+   "options": [
+    "sad",
+    "sadder",
+    "sadly"
+   ],
+   "explain": "Two descriptions of one person: **more** + adjective + **than**."
+  },
+  {
+   "type": "gap",
+   "q": "Real flowers, as ___ to plastic ones, need water. (oppose)",
+   "answer": "opposed",
+   "explain": "**as opposed to** is a fixed phrase."
+  },
+  {
+   "type": "gap",
+   "q": "I'd describe her as shy ___ than unfriendly. (one word)",
+   "answer": "rather",
+   "explain": "shy **rather than** unfriendly."
+  },
+  {
+   "type": "gap",
+   "q": "Instead of ___ about it, he fetched a bucket. (complain)",
+   "answer": "complaining",
+   "explain": "**instead of** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "It was not so much the money than the time.",
+   "answer": "It was not so much the money as the time.",
+   "explain": "**not so much** … **as**, not *than*."
+  },
+  {
+   "type": "fix",
+   "q": "As opposed as his brother, he can cook.",
+   "answer": "As opposed to his brother, he can cook.",
+   "explain": "**as opposed to** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "not",
+    "so",
+    "much",
+    "a",
+    "meal",
+    "as",
+    "a",
+    "message"
+   ],
+   "answer": "It was not so much a meal as a message",
+   "accept": [
+    "It was not so much a meal as a message."
+   ],
+   "explain": "**not so much** … **as** …"
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "asked",
+    "questions",
+    "rather",
+    "than",
+    "giving",
+    "orders"
+   ],
+   "answer": "She asked questions rather than giving orders",
+   "accept": [
+    "She asked questions rather than giving orders.",
+    "She gave orders rather than asking questions."
+   ],
+   "explain": "**rather than** = instead of."
+  }
+ ]
+}

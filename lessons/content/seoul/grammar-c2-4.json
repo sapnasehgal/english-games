@@ -1,0 +1,136 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 4,
+ "title": "How to Make a Word",
+ "topic": "New words: nouns as verbs, blends, borrowed words, new endings",
+ "explain": [
+  "**Nouns become verbs** without any change: *to **google**, to **text**, to **friend** somebody, to **ghost** somebody.* The new verb is always regular: *googled, texted, ghosted*.",
+  "**Blends** glue two words together: *breakfast + lunch = **brunch**; hungry + angry = **hangry**; skin + kinship = **skinship**.* Usually, you take the beginning of the first and the end of the second.",
+  "**Prefixes and suffixes** still work: *to **unfriend**, to **regift**, **googleable**, **laptopless**, **K-drama**.* The ending *-ee* is the person to whom it's done: *an interviewer and an **interviewee***.",
+  "**Borrowed nouns** take an English plural: *two **mukbangs**, three **kimbaps***. Food is often uncountable: *some **kimchi***.",
+  "**In careful writing**, put a brand-new word in quotation marks (or italics) the first time, and explain it: *They call it \"**chimaek**,\" that is, chicken with beer.*"
+ ],
+ "examples": [
+  {
+   "en": "Stop **googling** your symptoms.",
+   "note": "to google: noun → verb"
+  },
+  {
+   "en": "I get **hangry** if lunch is late.",
+   "note": "hungry + angry"
+  },
+  {
+   "en": "She **unfriended** him last week.",
+   "note": "un- + friend (verb)"
+  },
+  {
+   "en": "The gift was **regifted** three times.",
+   "note": "re- + gift (verb)"
+  }
+ ],
+ "es": "El inglés convierte sustantivos en verbos sin cambiar nada: *te **escribo** un mensaje* = *I'll **text** you*. Los verbos nuevos son siempre regulares: *text, **texted***. Las palabras prestadas forman el plural con **-s**: *two **mukbangs***. Y ojo con los falsos ingleses: *footing* se dice **jogging**.",
+ "ca": "L'anglès converteix substantius en verbs sense canviar res: *t'**escric** un missatge* = *I'll **text** you*. Els verbs nous són sempre regulars: *text, **texted***. Les paraules manllevades fan el plural amb **-s**: *two **mukbangs***. I compte amb els falsos anglesos: *footing* es diu **jogging**.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "He never answered. He completely ___ me!",
+   "options": [
+    "ghosted",
+    "ghost",
+    "was ghosting of"
+   ],
+   "explain": "to **ghost** somebody: a noun that has become a regular verb."
+  },
+  {
+   "type": "mcq",
+   "q": "We got up late, so we had ___ at eleven.",
+   "options": [
+    "brunch",
+    "lunfast",
+    "breaklunch"
+   ],
+   "explain": "*breakfast* + *lunch* = **brunch**."
+  },
+  {
+   "type": "mcq",
+   "q": "The interviewer was nervous, and so was the ___.",
+   "options": [
+    "interviewee",
+    "interviewist",
+    "interviewed"
+   ],
+   "explain": "**-ee**: the person who is interviewed."
+  },
+  {
+   "type": "gap",
+   "q": "She ___ me the address an hour ago. (text)",
+   "answer": "texted",
+   "explain": "New verbs are regular: **texted**."
+  },
+  {
+   "type": "gap",
+   "q": "That present had been ___ at least twice. (gift, with a prefix)",
+   "answer": "regifted",
+   "accept": [
+    "re-gifted"
+   ],
+   "explain": "**re-** + gift + **-ed** = given again."
+  },
+  {
+   "type": "gap",
+   "q": "Hungry and angry at the same time? Then you're ___. (one word)",
+   "answer": "hangry",
+   "explain": "A blend: *hungry* + *angry* = **hangry**."
+  },
+  {
+   "type": "fix",
+   "q": "I googlified the restaurant before we went.",
+   "answer": "I googled the restaurant before we went.",
+   "explain": "The noun becomes a verb without an extra ending."
+  },
+  {
+   "type": "fix",
+   "q": "We watched two mukbang last night.",
+   "answer": "We watched two mukbangs last night.",
+   "explain": "Borrowed countable nouns take an English plural."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "has",
+    "ever",
+    "texted",
+    "so",
+    "fast",
+    "in",
+    "a",
+    "meeting"
+   ],
+   "answer": "Nobody has ever texted so fast in a meeting",
+   "accept": [
+    "Nobody has ever texted so fast in a meeting."
+   ],
+   "explain": "**text** as a regular verb: *has texted*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "unfriended",
+    "each",
+    "other",
+    "after",
+    "the",
+    "board",
+    "game"
+   ],
+   "answer": "They unfriended each other after the board game",
+   "accept": [
+    "They unfriended each other after the board game."
+   ],
+   "explain": "**un-** + the verb *friend*."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 4,
+ "title": "What Fell into the Water?",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Arlene, who answers the phone at a small observatory",
+  "script": "Good evening, you've reached the observatory, and no, it isn't a spaceship. I don't actually say that. But I'd like to! I've been answering this phone for nineteen years, and I'd say that eighty percent of the calls are the planet Venus. It's low, it's bright, and if you're driving, it follows you home. I had a gentleman last month who'd been chased by Venus all the way from Truro. Now, people assume that I laugh at them. Not in the least. They've looked up, which is more than most folks do. So I ask three questions. Which direction? How long? And, was it blinking? By the third question, we've usually got it: a plane, a satellite, once a barbecue. But I keep a green notebook in the drawer, and that's for the others. In nineteen years, there have been eleven. No explanation whatsoever. A nurse, two fishermen, a priest… careful people, sober people, and every one of them started with the same sentence: \"You're going to think I'm crazy.\" Do I think that they were visitors from another planet? By no means. But I don't write \"nothing\" in the green book, either. I write, \"Don't know.\" It took me about ten years to learn that. It's a perfectly good answer, and hardly anybody uses it.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What are most of the calls about?",
+    "options": [
+     "a planet that people have misunderstood",
+     "planes that fly too low",
+     "accidents on the road at night"
+    ],
+    "explain": "\"Eighty percent of the calls are the planet Venus.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Arlene secretly finds the callers ridiculous.",
+    "answer": "false",
+    "explain": "\"People assume that I laugh at them. Not in the least.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The eleven cases in the notebook were reported to the police.",
+    "answer": "ng",
+    "explain": "She only says that there's \"No explanation whatsoever\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What has Arlene learned in her job?",
+    "options": [
+     "It's fine to admit that you don't know.",
+     "Careful people never make mistakes.",
+     "Every case has an explanation in the end."
+    ],
+    "explain": "She writes \"Don't know\": \"It's a perfectly good answer, and hardly anybody uses it.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "What Fell into the Water?",
+  "paragraphs": [
+   "On the night of October 4, 1967, a seventeen-year-old named Laurie Wickens was driving home to the fishing village of Shag Harbour, near the southern tip of Nova Scotia, with four friends in the car. It was clear, and there was no moon. Over the water they saw four lights in a row, which went on and off, one after the other. Then the lights came down. Wickens found a phone booth and called the police. He was sure that a plane had crashed.",
+   "He was by no means the only one who had seen it. Other callers were reporting the same thing, and three police officers who drove to the shore could see for themselves that something was floating out there. Whatever it was, it glowed softly on the dark water. Several minutes later, it sank, or went out, or left. On this point, the reports are anything but clear.",
+   "What happened next was exactly what ought to happen. Two fishing boats went out at once to look for survivors, and a Coast Guard ship followed. They found a long trail of yellow foam on the calm sea. They found no survivors, no bodies and no wreckage whatsoever. A rescue centre checked whether any aircraft was missing. None was. Navy divers searched the sea floor for three days and came up with nothing at all.",
+   "It would be easy to say that people had imagined it. But the witnesses weren't in the least interested in flying saucers. They had reported an accident, and some of them had risked their boats in the dark to help. It was the officials who, once every ordinary explanation had failed, used the words \"unidentified flying object\" in their messages. The file is now kept in the national archives, and the case has never been solved.",
+   "Naturally, a gap like that doesn't stay empty for long. Over the years, it has been filled with a Soviet submarine, a secret weapon, a falling satellite and visitors from a long way off. Many years later, a researcher found former members of the navy who told him a much more exciting story than the one in the file. There is no hard evidence for any of these versions. That doesn't mean that they're impossible. It means that we have been told something, which is not the same as knowing it.",
+   "Shag Harbour has made its peace with the question. The village has a small museum and a festival, and you can buy the T-shirt. Laurie Wickens, who later became president of the local UFO society, was asked about that night fifty years afterwards. He claimed neither more nor less than he had at seventeen: \"All I know is that we saw something, and something came down.\" As answers go, it's far from satisfying. It may also be the most reliable sentence that anybody has ever said about the case."
+  ],
+  "glossary": [
+   {
+    "word": "glowed",
+    "meaning": "gave out a soft, steady light",
+    "es": "brillaba",
+    "ca": "brillava"
+   },
+   {
+    "word": "survivors",
+    "meaning": "people who are still alive after an accident",
+    "es": "supervivientes",
+    "ca": "supervivents"
+   },
+   {
+    "word": "foam",
+    "meaning": "a mass of small bubbles",
+    "es": "espuma",
+    "ca": "escuma"
+   },
+   {
+    "word": "wreckage",
+    "meaning": "the broken parts of a plane or ship after an accident",
+    "es": "restos",
+    "ca": "restes"
+   },
+   {
+    "word": "witnesses",
+    "meaning": "people who saw what happened",
+    "es": "testigos",
+    "ca": "testimonis"
+   },
+   {
+    "word": "reliable",
+    "meaning": "that you can trust",
+    "es": "fiable",
+    "ca": "fiable"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the first callers believe?",
+    "options": [
+     "that there had been an air accident",
+     "that they had seen a secret weapon",
+     "that a fishing boat was on fire"
+    ],
+    "explain": "\"He was sure that a plane had crashed.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The searchers found parts of a machine in the foam.",
+    "answer": "false",
+    "explain": "They found \"no wreckage whatsoever\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer take the witnesses seriously?",
+    "options": [
+     "They had nothing to gain and tried to help.",
+     "They all told exactly the same story.",
+     "They were trained to observe the sky."
+    ],
+    "explain": "\"They had reported an accident, and some of them had risked their boats in the dark to help.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The former members of the navy were paid for their stories.",
+    "answer": "ng",
+    "explain": "We only read that they told a \"much more exciting story than the one in the file\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Officials wrote about an unidentified flying object at the time.",
+    "answer": "true",
+    "explain": "It was \"the officials\" who used the words in their messages."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer admire Wickens's answer?",
+    "options": [
+     "He doesn't claim more than he saw.",
+     "He changed his mind when he grew older.",
+     "He makes fun of the tourists."
+    ],
+    "explain": "\"He claimed neither more nor less than he had at seventeen\"."
+   }
+  ]
+ }
+}

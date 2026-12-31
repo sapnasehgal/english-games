@@ -1,0 +1,147 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 4,
+ "title": "The Dragon in the Playground",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Grandma Rosie, who is showing her grandson her favourite playground",
+  "script": "Slow down, Ethan, I'm not seven any more! There he is. Isn't he handsome? I used to play here every afternoon. In those days, there was sand under the dragon, and I went home with half of it in my shoes. My mother was not pleased. Look at his big orange head! It's covered in hundreds of small tiles. We thought that if you sat on his nose and made a wish, it would come true. I wished for a pair of shiny red roller skates. What did I get? Long brown socks. Now, do you see those round metal rings in his body? That's where I met your grandfather. He was stuck in one of them, and he was shouting for his brother. I pulled him out by his feet. He says that I pushed him in first, but don't believe him. Off you go! I'll sit on that little wooden bench and look after your ice cream.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What was different when Rosie was a child?",
+    "options": [
+     "There was sand on the ground.",
+     "The dragon was smaller.",
+     "The dragon had no head."
+    ],
+    "explain": "\"In those days, there was sand under the dragon.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Rosie wish for?",
+    "options": [
+     "roller skates",
+     "socks",
+     "ice cream"
+    ],
+    "explain": "\"I wished for a pair of shiny red roller skates.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did she meet her husband?",
+    "options": [
+     "She helped him when he was stuck.",
+     "He gave her an ice cream.",
+     "They made a wish together."
+    ],
+    "explain": "\"He was stuck in one of them… I pulled him out by his feet.\""
+   },
+   {
+    "type": "tf",
+    "q": "Rosie and her husband tell the story in the same way.",
+    "answer": "false",
+    "explain": "\"He says that I pushed him in first, but don't believe him.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Dragon That Everybody Climbs On",
+  "paragraphs": [
+   "In the middle of a housing estate in Toa Payoh, a big orange dragon is waiting for children. He has a long body made of round metal rings, and his head is covered in small, shiny tiles. You can climb through his body, slide down his side or sit on his head and be the king of the world.",
+   "The dragon was born in 1979. In those years, Singapore was building thousands of new flats, and families needed places to play. The job of designing them went to Khor Ean Ghee. He was an interior designer, and nobody had ever taught him how to make a playground. Most playgrounds at that time looked the same everywhere: a slide, some swings, a seesaw. He wanted something that belonged to Singapore, so he started with a dragon.",
+   "It wasn't easy. An earlier dragon had a head made of metal, and it was difficult to build. The second idea was better: a head made of concrete and covered in tiles. After that, he designed playgrounds in the shape of a pelican, a dove and other things that children in Singapore knew.",
+   "Then times changed. Sand was replaced by soft rubber mats, and new playgrounds were made of colourful plastic. One by one, the old animals disappeared. Of the big dragons with the tiled heads, only a couple are left. When people heard that the building behind the dragon in Toa Payoh was going to be empty, they were worried about him. But he stayed.",
+   "These days, he is one of the most photographed dragons in the world. Couples have their wedding pictures taken in front of him. You can find him on bags, cups and T-shirts. But if you ask him, he'll probably tell you that he prefers wet, noisy, happy children with sand on their knees."
+  ],
+  "glossary": [
+   {
+    "word": "housing estate",
+    "meaning": "an area with many homes that were built at the same time",
+    "es": "urbanización, barrio de bloques",
+    "ca": "barri de blocs, polígon d'habitatges"
+   },
+   {
+    "word": "tiles",
+    "meaning": "small, flat, hard pieces used to cover walls or floors",
+    "es": "azulejos",
+    "ca": "rajoles"
+   },
+   {
+    "word": "seesaw",
+    "meaning": "a long board for two children: one goes up when the other goes down",
+    "es": "balancín",
+    "ca": "balancí"
+   },
+   {
+    "word": "concrete",
+    "meaning": "a hard, grey material used for building",
+    "es": "hormigón",
+    "ca": "formigó"
+   },
+   {
+    "word": "rubber",
+    "meaning": "a soft material that goes back to its shape, used for tyres",
+    "es": "caucho, goma",
+    "ca": "cautxú, goma"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Singapore need new playgrounds?",
+    "options": [
+     "Many families were moving into new flats.",
+     "The old ones were dangerous.",
+     "Tourists asked for them."
+    ],
+    "explain": "\"Singapore was building thousands of new flats, and families needed places to play.\""
+   },
+   {
+    "type": "tf",
+    "q": "Khor Ean Ghee had studied how to design playgrounds.",
+    "answer": "false",
+    "explain": "\"Nobody had ever taught him how to make a playground.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did he choose a dragon?",
+    "options": [
+     "He wanted something local.",
+     "It was the cheapest shape.",
+     "Children asked for it."
+    ],
+    "explain": "\"He wanted something that belonged to Singapore, so he started with a dragon.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was the problem with the first dragon's head?",
+    "options": [
+     "It was hard to make.",
+     "It was too small.",
+     "It frightened the children."
+    ],
+    "explain": "\"An earlier dragon had a head made of metal, and it was difficult to build.\""
+   },
+   {
+    "type": "tf",
+    "q": "There are still a lot of big dragons with tiled heads.",
+    "answer": "false",
+    "explain": "\"Only a couple are left.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer imagine that the dragon likes best?",
+    "options": [
+     "children who play on him",
+     "wedding photos",
+     "being on T-shirts"
+    ],
+    "explain": "\"He prefers wet, noisy, happy children with sand on their knees.\""
+   }
+  ]
+ }
+}

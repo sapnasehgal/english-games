@@ -1,0 +1,98 @@
+{
+ "place": "newyork",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Review",
+ "title": "An Invention That People Have Forgotten",
+ "task": "A magazine wants **reviews of old inventions**. Choose something that people **don't use much now**: a typewriter, a paper map, a cassette, a phone with a cord… Try it, or ask somebody who used it. Say **what it does**, **what is good** and **what is annoying** about it, and **who should try it**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Four Stars for the Alarm Clock with Bells",
+  "parts": [
+   {
+    "label": "What it is",
+    "text": "My great-uncle's alarm clock has two bells on top, a hammer between them, and no batteries. You wind it up with a key every night, and in the morning it tries to destroy your bedroom. I borrowed it for a week and left my phone in the kitchen.",
+    "note": "**Introduce** the invention and say how you tried it."
+   },
+   {
+    "label": "What I liked",
+    "text": "Let me be honest: it does work. Nobody can sleep through that noise, and there is no \"ten more minutes\" button. I also slept better, because an alarm clock never shows you a video of a raccoon at midnight. And it does look wonderful. My friends asked about it more than they have ever asked about me.",
+    "note": "Say what is **good**. Use *do / does / did* to make a point."
+   },
+   {
+    "label": "What I didn't like",
+    "text": "On the other hand, it ticks. It ticks so loudly that I put it in a drawer on the second night, and then in a drawer full of socks. It also loses about four minutes a day, so by Friday I was early for nothing and late for everything else.",
+    "note": "Say what is **annoying** or difficult. Give an example."
+   },
+   {
+    "label": "My verdict",
+    "text": "If you sleep lightly, stay away. But if your phone is the last thing you see at night and the first thing you see in the morning, I do recommend it. Four stars. I gave it back on Sunday, and I do miss it, but my neighbors don't.",
+    "note": "**Who** should try it? Give it **stars**."
+   }
+  ]
+ },
+ "useful": [
+  "I borrowed it for a week.",
+  "Let me be honest:",
+  "It does work, but…",
+  "What I liked best was…",
+  "On the other hand,…",
+  "It's so … that…",
+  "If you…, stay away.",
+  "I do recommend it to…",
+  "… stars out of five."
+ ],
+ "think": [
+  "Which old invention will you review? Have you used it, or do you know somebody who has?",
+  "How does it work?",
+  "What does it do better than modern things? What is annoying?",
+  "Who would love it? Who would hate it?"
+ ],
+ "plan": [
+  {
+   "label": "What it is",
+   "hint": "The invention + how you tried it",
+   "starters": [
+    "My … has an old…",
+    "You … it, and then it…"
+   ]
+  },
+  {
+   "label": "What I liked",
+   "hint": "Two good points",
+   "starters": [
+    "Let me be honest:…",
+    "It does…",
+    "What I liked best was…"
+   ]
+  },
+  {
+   "label": "What I didn't like",
+   "hint": "One or two problems",
+   "starters": [
+    "On the other hand,…",
+    "It's so … that…"
+   ]
+  },
+  {
+   "label": "My verdict",
+   "hint": "Who it's for + stars",
+   "starters": [
+    "If you…,",
+    "I do recommend it to…",
+    "… stars."
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader understands what the invention is and how it works.",
+  "I wrote about good points and bad points.",
+  "I used **do / does / did** for emphasis at least twice.",
+  "I gave a clear recommendation.",
+  "My review is fun to read."
+ ],
+ "improve": "Make one general opinion more exact (for example: *It's loud.* → *It's so loud that I put it in a drawer full of socks.*)."
+}

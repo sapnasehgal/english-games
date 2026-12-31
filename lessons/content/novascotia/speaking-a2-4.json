@@ -1,0 +1,77 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "If It Rains, We…",
+ "task": "Talk about **your perfect weekend plan**, and **what happens if the weather is bad**. Say **what you'll do if it's sunny**, **what you'll do if it rains**, and **which plan you really like more**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Wyatt",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Plan A and Plan B",
+  "parts": [
+   {
+    "label": "Plan A",
+    "text": "Hi, I'm Wyatt. This Saturday, I have two plans. If it's sunny, I'll go to the beach with my sister. We'll look for crabs, and she'll scream!",
+    "note": "What will you do **if the weather is good**?"
+   },
+   {
+    "label": "Plan B",
+    "text": "If it rains, we'll stay at home and make a tent in the living room. We'll use every blanket in the house. When my dad comes home, he'll ask, \"Where's my bed?\"",
+    "note": "What will you do **if the weather is bad**?"
+   },
+   {
+    "label": "My favourite",
+    "text": "I love the beach, but I think that Plan B is more fun. So I hope it rains! Thank you for listening.",
+    "note": "**Which plan** do you like more? Why?"
+   }
+  ]
+ },
+ "useful": [
+  "I have two plans.",
+  "If it's sunny, I'll…",
+  "If it rains, we'll…",
+  "When my dad comes home,…",
+  "I think that Plan … is better because…",
+  "I hope it…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "What do you want to do this weekend?",
+  "What will you do if it's sunny?",
+  "What will you do if it rains or snows?",
+  "Which plan do you like more?"
+ ],
+ "cards": [
+  {
+   "label": "Plan A",
+   "hint": "If it's sunny…"
+  },
+  {
+   "label": "Plan B",
+   "hint": "If it rains…"
+  },
+  {
+   "label": "My favourite",
+   "hint": "Which plan? Why?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I talked about two plans.",
+  "I used **if + present, will**.",
+  "I said which plan I like more.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What's your favourite kind of weather? Why?",
+  "What do people in your country say about the weather and animals?",
+  "What do you do when you can't go out?",
+  "What will you do if there's no school tomorrow?"
+ ]
+}

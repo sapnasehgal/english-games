@@ -1,0 +1,146 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 4,
+ "title": "The Dog That Tricks Ducks",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Everett, who has raised dogs in Nova Scotia for forty years",
+  "script": "Hello? Yes, this is Everett. You're calling about the puppy? Sure, ask me anything. Could you tell me first where you live? An apartment, OK. And do you know how much these dogs run? No? Well, the breed is called the Nova Scotia Duck Tolling Retriever, but we just say \"toller.\" It's the smallest of the retrievers, and it's got the biggest engine. If you throw a ball two hundred times, a toller will ask you for one more. You want to know if they're good with kids? They're wonderful with kids. But let me tell you what happened to my neighbour. He took his toller to the lake for a quiet picnic. The dog started chasing a stick, up and down, up and down. Ten minutes later, there were thirty ducks watching. They'd come to see the show! They ate the whole picnic. So, can I ask you something? Do you know what time you get up in the morning? Because with this dog, it's going to be five.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why is somebody calling Everett?",
+    "options": [
+     "to ask about a puppy",
+     "to ask for help with a lost dog",
+     "to ask about a picnic place"
+    ],
+    "explain": "\"You're calling about the puppy?\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Everett say about tollers?",
+    "options": [
+     "They have a lot of energy.",
+     "They are the biggest retrievers.",
+     "They don't like children."
+    ],
+    "explain": "\"If you throw a ball two hundred times, a toller will ask you for one more.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened at the picnic?",
+    "options": [
+     "The ducks ate the food.",
+     "The dog ran away.",
+     "The neighbour fell in the lake."
+    ],
+    "explain": "\"They ate the whole picnic.\""
+   },
+   {
+    "type": "tf",
+    "q": "Everett thinks that the owner will have to get up early.",
+    "answer": "true",
+    "explain": "\"Because with this dog, it's going to be five.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Come Closer, Little Duck",
+  "paragraphs": [
+   "Imagine that you are a duck. You are sitting safely in the middle of a lake when something red starts dancing on the beach. It runs. It jumps. It disappears behind a rock and comes back with a stick. Do you know what it is? No. Would you like to know? Of course you would. So you swim a little closer.",
+   "That is exactly what the dog wants. The Nova Scotia Duck Tolling Retriever has a very unusual talent: it makes ducks curious. The word \"toll\" is an old English word that means \"to attract\". In the past, a hunter hid near the water and threw a stick for the dog, again and again. The ducks came to look at the show, and that was often their last mistake.",
+   "Where did people get the idea? Probably from foxes. Foxes sometimes play on the beach in the same way, and it works for them, too. If you put a toller next to a fox, you'll understand: the dog has the same red coat, the same thick tail and the same quick feet. A French traveller wrote about dogs like this in the 17th century, but the toller that we know today comes from a small place in the southwest of Nova Scotia, in the early 1800s. For a long time, people just called it the Little River duck dog.",
+   "In 1995, the toller became the official dog of Nova Scotia. Most tollers have never met a hunter. They live with families, catch balls and win competitions. Experts say that they are very intelligent and easy to train. They also have a funny habit: when a toller has nothing to do, its face looks sad and worried. Don't believe it. Just ask where the ball is, and watch what happens."
+  ],
+  "glossary": [
+   {
+    "word": "curious",
+    "meaning": "wanting to know more about something",
+    "es": "curioso",
+    "ca": "curiós"
+   },
+   {
+    "word": "attract",
+    "meaning": "make somebody or something come closer",
+    "es": "atraer",
+    "ca": "atraure"
+   },
+   {
+    "word": "hunter",
+    "meaning": "a person who catches and kills wild animals",
+    "es": "cazador",
+    "ca": "caçador"
+   },
+   {
+    "word": "coat",
+    "meaning": "the hair of an animal",
+    "es": "pelaje",
+    "ca": "pelatge"
+   },
+   {
+    "word": "train",
+    "meaning": "teach an animal or a person to do something",
+    "es": "adiestrar, entrenar",
+    "ca": "ensinistrar, entrenar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the duck swim closer?",
+    "options": [
+     "It wants to know what the red thing is.",
+     "It is hungry.",
+     "It is afraid of the rock."
+    ],
+    "explain": "\"Would you like to know? Of course you would. So you swim a little closer.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"toll\" mean in the name of the dog?",
+    "options": [
+     "to attract",
+     "to swim",
+     "to run"
+    ],
+    "explain": "\"The word \"toll\" is an old English word that means \"to attract\".\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer talk about foxes?",
+    "options": [
+     "They use the same trick.",
+     "They are afraid of tollers.",
+     "They eat the hunters' ducks."
+    ],
+    "explain": "\"Foxes sometimes play on the beach in the same way, and it works for them, too.\""
+   },
+   {
+    "type": "tf",
+    "q": "The toller of today comes from France.",
+    "answer": "false",
+    "explain": "It \"comes from a small place in the southwest of Nova Scotia\"."
+   },
+   {
+    "type": "tf",
+    "q": "Most tollers still work with hunters.",
+    "answer": "false",
+    "explain": "\"Most tollers have never met a hunter.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What should you do when a toller looks sad?",
+    "options": [
+     "play with it",
+     "take it to a doctor",
+     "leave it alone"
+    ],
+    "explain": "\"Just ask where the ball is, and watch what happens.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "What Could It Be?",
+ "task": "Talk about **something strange that nobody can explain**: a noise in your house, a light in the sky, an old photo, a lost sock… Say **what it is**, **what it might be** (give at least two theories) and **what you really believe**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Amelie",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Piano at Four in the Morning",
+  "parts": [
+   {
+    "label": "The mystery",
+    "text": "Sometimes, in the middle of the night, our piano plays. It's only one note, always the same one, very low. Then it's quiet again. Everybody in my family has heard it.",
+    "note": "**What** is strange? When does it happen?"
+   },
+   {
+    "label": "The theories",
+    "text": "My dad says that it must be the cold, because the wood moves. My cousin thinks that it might be a ghost with a very small repertoire. It could be the cat, but our cat sleeps on my bed, and I've heard the piano while she was lying on my feet. So it can't be her.",
+    "note": "Give **two or more** theories. Use *must, might, could, can't*."
+   },
+   {
+    "label": "What I believe",
+    "text": "I think that there must be a mouse in the piano. Last week, I found half a biscuit on the keys. We could open the piano and look inside. But to be honest, nobody wants to. It's our mystery. Thank you.",
+    "note": "What do **you** believe? Why?"
+   }
+  ]
+ },
+ "useful": [
+  "Something strange happens in…",
+  "It must be…, because…",
+  "It might / could be…",
+  "It can't be…, because…",
+  "My … thinks that…",
+  "I really believe that…",
+  "Nobody knows why…",
+  "Thank you for listening."
+ ],
+ "think": [
+  "What is the mystery? When does it happen?",
+  "What do other people think?",
+  "Which theory is impossible? Why?",
+  "What do you believe?"
+ ],
+ "cards": [
+  {
+   "label": "The mystery",
+   "hint": "What? When? Where?"
+  },
+  {
+   "label": "The theories",
+   "hint": "must, might, can't"
+  },
+  {
+   "label": "What I believe",
+   "hint": "I think it must be…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I described the mystery clearly.",
+  "I gave at least two theories with **must, might, could** or **can't**.",
+  "I gave a reason for my own opinion.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why do people like mysteries?",
+  "What might archaeologists think about our time in 2,000 years? What will they find?",
+  "Is it better to know the answer or to keep the mystery?",
+  "Have you ever found something old in the ground or in your house?"
+ ]
+}

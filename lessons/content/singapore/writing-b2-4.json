@@ -1,0 +1,108 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Essay",
+ "title": "Old Streets, New Homes",
+ "task": "In your English class, you have talked about old neighbourhoods. Now your teacher has asked you to write an **essay**: **\"Some old neighbourhoods should be protected, even if the city needs new homes. Do you agree?\"** Write about **the people who live there**, **the need for homes**, and **your own idea**. Give reasons and examples.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "A Street Is More Than Its Houses",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "Cities need homes, and there is never enough space. As a result, streets with small old houses often disappear. In my opinion, some of them deserve protection, although not every old wall is worth saving.",
+    "note": "Introduce the topic and give **your opinion**."
+   },
+   {
+    "label": "The people",
+    "text": "First of all, an old neighbourhood is a network of people. In the street where my great-aunt lives, somebody notices whenever her curtains stay closed. If the residents were moved to different parts of the city, however comfortable the new flats were, that kind of care would be lost.",
+    "note": "Write about **the people** who live there. Give an example."
+   },
+   {
+    "label": "The need for homes",
+    "text": "On the other hand, families who can't find a flat won't be helped by pretty windows. No matter how charming a street is, forty houses take up space where four hundred people could live. Some old buildings are also cold, damp or even dangerous, and their residents may be glad to leave.",
+    "note": "Look at **the other side** fairly."
+   },
+   {
+    "label": "My own idea",
+    "text": "One solution would be to ask what is really worth keeping. Cities could protect a few complete streets, and build higher in places where there are only car parks and empty offices.",
+    "note": "Add **a third idea** of your own."
+   },
+   {
+    "label": "Conclusion",
+    "text": "To sum up, new homes are necessary, but they don't have to replace everything. Whoever plans the future of a street should talk first to the people who sweep it.",
+    "note": "Sum up and **finish strongly**."
+   }
+  ]
+ },
+ "useful": [
+  "In my opinion,…",
+  "First of all,…",
+  "On the other hand,…",
+  "No matter how … it is,…",
+  "However … it may be,…",
+  "It is true that…, but…",
+  "One solution would be to…",
+  "As a result,…",
+  "To sum up,…"
+ ],
+ "think": [
+  "Do you agree with the statement: completely, partly or not at all?",
+  "What do people lose when an old neighbourhood disappears?",
+  "Why does a city need new homes? Who suffers if there aren't any?",
+  "What is your own idea (rules, money, other places to build…)?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "Topic + opinion",
+   "starters": [
+    "Cities need…",
+    "In my opinion,…"
+   ]
+  },
+  {
+   "label": "The people",
+   "hint": "What would be lost?",
+   "starters": [
+    "First of all,…",
+    "Whenever…"
+   ]
+  },
+  {
+   "label": "The need for homes",
+   "hint": "The other side",
+   "starters": [
+    "On the other hand,…",
+    "No matter how…"
+   ]
+  },
+  {
+   "label": "My own idea",
+   "hint": "A third point",
+   "starters": [
+    "One solution would be to…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "Sum up",
+   "starters": [
+    "To sum up,…",
+    "Whoever…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My opinion is clear from the beginning.",
+  "I wrote about the people, the homes and one idea of my own.",
+  "I looked at the other side fairly.",
+  "I used **no matter how / what** or **whatever, however, whoever** at least twice.",
+  "Every paragraph has one main idea, and the style is formal enough for an essay."
+ ],
+ "improve": "Find a general sentence (*People like their neighbours*) and replace it with a small, real example (*Somebody notices whenever her curtains stay closed*)."
+}

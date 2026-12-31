@@ -1,0 +1,77 @@
+{
+ "place": "newyork",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "What Was Happening?",
+ "task": "Choose **one moment** that you remember well: a snowy day, a birthday, a big noise at night… Tell us **where you were**, **what everybody was doing** and **what happened then**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Tasha",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Night the Lights Went Out",
+  "parts": [
+   {
+    "label": "The moment",
+    "text": "Hi! I want to tell you about the night when all the lights went out on our street. It was eight o'clock, and it was raining.",
+    "note": "**When** and **where** was it?"
+   },
+   {
+    "label": "Everybody",
+    "text": "I was taking a shower, and I had shampoo in my eyes! My brother was playing a video game, and he was winning. My dad was making soup. Then, click! Everything was black.",
+    "note": "**What was everybody doing?** Use *was / were + -ing*."
+   },
+   {
+    "label": "What happened then",
+    "text": "We found one candle, and we ate the soup in the dark. Dad put sugar in it, not salt. It was horrible, but we laughed all night. Thanks for listening!",
+    "note": "**What happened** next? Use the past simple."
+   }
+  ]
+ },
+ "useful": [
+  "I want to tell you about the day when…",
+  "It was … o'clock.",
+  "I was …ing.",
+  "My mom / dad was …ing.",
+  "Then, suddenly,…",
+  "In the end,…",
+  "Thanks for listening!"
+ ],
+ "think": [
+  "Which moment do you want to talk about?",
+  "Where were you? What were you doing?",
+  "What were the other people doing?",
+  "What happened then?"
+ ],
+ "cards": [
+  {
+   "label": "The moment",
+   "hint": "When? Where?"
+  },
+  {
+   "label": "Everybody",
+   "hint": "3 people, 3 actions (-ing)"
+  },
+  {
+   "label": "What happened then",
+   "hint": "Then, suddenly…"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I said when and where it was.",
+  "I used **was / were + -ing** at least twice.",
+  "I said what happened then.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What were you doing at eight o'clock last night?",
+  "Do you like squirrels? Are there any in your town?",
+  "What would you like to count in your town?",
+  "What was the weather doing when you got up today?"
+ ]
+}

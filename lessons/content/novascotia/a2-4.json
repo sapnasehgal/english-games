@@ -1,0 +1,145 @@
+{
+ "place": "novascotia",
+ "level": "A2",
+ "lesson": 4,
+ "title": "The Animal Who Tells the Weather",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Holly, who works at a wildlife park in Nova Scotia",
+  "script": "Good morning, everybody! It's February 2, it's almost eight o'clock, and it's freezing! I hope you're all wearing hats. My name's Holly, and this little house is the home of Shubenacadie Sam. She's a groundhog, and she's very famous. In a minute, I'm going to open the door. If Sam sees her shadow, we'll have six more weeks of winter. If she doesn't see it, spring will come early! When she comes out, please don't shout. If it's too noisy, she goes back to bed. Oh, look! Here she is! Is that a shadow? Yes, it is! I'm sorry, everyone. Don't put your boots away. But if you're cold, there's hot chocolate next to the gate!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What will happen if Sam sees her shadow?",
+    "options": [
+     "Winter will be longer.",
+     "Spring will come early.",
+     "The park will close."
+    ],
+    "explain": "\"If Sam sees her shadow, we'll have six more weeks of winter.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do people have to be quiet?",
+    "options": [
+     "Sam doesn't like noise.",
+     "Sam is sleeping.",
+     "It's very early."
+    ],
+    "explain": "\"If it's too noisy, she goes back to bed.\""
+   },
+   {
+    "type": "tf",
+    "q": "Sam doesn't see her shadow today.",
+    "answer": "false",
+    "explain": "\"Is that a shadow? Yes, it is!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What can cold visitors have?",
+    "options": [
+     "hot chocolate",
+     "warm boots",
+     "a hat"
+    ],
+    "explain": "\"If you're cold, there's hot chocolate next to the gate!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "Is Sam Right?",
+  "paragraphs": [
+   "Every year on February 2, people in Nova Scotia ask the same question: is winter nearly over? They don't look at their phones. They ask a groundhog! A groundhog is a small, brown, furry animal. In winter, it sleeps for months in a hole under the ground. When spring comes, it wakes up.",
+   "Shubenacadie Sam lives in a wildlife park about an hour from Halifax. At eight in the morning, she comes out of her little house. If it's sunny, she sees her shadow, and that means six more weeks of winter. If it's cloudy, there is no shadow, and people say that spring is coming. Because of the time in Nova Scotia, Sam is the first groundhog in North America to give her answer!",
+   "Is Sam always right? No! She makes mistakes, but nobody is angry with her. Other animals have the same job. In 2025, a lobster called Lucy told people about the weather, too. She lives in Nova Scotia, of course. If you ask a scientist, you'll get a better answer. But if you want to have fun in February, ask Sam!"
+  ],
+  "glossary": [
+   {
+    "word": "shadow",
+    "meaning": "the dark shape that you make when the sun is behind you",
+    "es": "sombra",
+    "ca": "ombra"
+   },
+   {
+    "word": "furry",
+    "meaning": "with a lot of soft hair",
+    "es": "peludo",
+    "ca": "pelut"
+   },
+   {
+    "word": "hole",
+    "meaning": "an empty place in the ground",
+    "es": "agujero",
+    "ca": "forat"
+   },
+   {
+    "word": "wildlife",
+    "meaning": "animals and plants that live in nature",
+    "es": "fauna y flora silvestres",
+    "ca": "fauna i flora salvatges"
+   },
+   {
+    "word": "lobster",
+    "meaning": "a sea animal with a hard body and two big claws",
+    "es": "bogavante, langosta",
+    "ca": "llamàntol, llagosta"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does a groundhog do in winter?",
+    "options": [
+     "It sleeps.",
+     "It looks for food.",
+     "It swims."
+    ],
+    "explain": "\"In winter, it sleeps for months in a hole under the ground.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Sam see if it's sunny?",
+    "options": [
+     "her shadow",
+     "a lobster",
+     "some snow"
+    ],
+    "explain": "\"If it's sunny, she sees her shadow.\""
+   },
+   {
+    "type": "tf",
+    "q": "Sam is the first groundhog in North America to give her answer.",
+    "answer": "true",
+    "explain": "\"Sam is the first groundhog in North America to give her answer!\""
+   },
+   {
+    "type": "tf",
+    "q": "Sam is right every year.",
+    "answer": "false",
+    "explain": "\"Is Sam always right? No! She makes mistakes.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who is Lucy?",
+    "options": [
+     "a lobster",
+     "a scientist",
+     "a groundhog"
+    ],
+    "explain": "\"A lobster called Lucy told people about the weather, too.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who gives the best answer about the weather?",
+    "options": [
+     "a scientist",
+     "a groundhog",
+     "a lobster"
+    ],
+    "explain": "\"If you ask a scientist, you'll get a better answer.\""
+   }
+  ]
+ }
+}

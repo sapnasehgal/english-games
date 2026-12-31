@@ -1,0 +1,133 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 4,
+ "title": "How Far Is It?",
+ "topic": "questions with how: how long, how far, how often, how much, how many",
+ "explain": [
+  "**How long** asks about time: ***How long** does it take? – Ten minutes.*",
+  "**How far** asks about distance: ***How far** is the beach? – Two kilometres.*",
+  "**How often** asks how many times: ***How often** do the boats go? – Every hour. / Twice a week.*",
+  "**How much** asks about a price or an amount. **How many** asks for a number: ***How much** is it? **How many** people live there?*",
+  "You can use **how** with many adjectives: ***How deep** is the lake? **How old** are you? **How tall** is that tree?*"
+ ],
+ "examples": [
+  {
+   "en": "**How long** is the lesson? – 45 minutes.",
+   "note": "time"
+  },
+  {
+   "en": "**How far** is your school from here? – Not far!",
+   "note": "distance"
+  },
+  {
+   "en": "**How often** do you ride your bike? – Every day.",
+   "note": "how many times"
+  },
+  {
+   "en": "**How many** eggs do we need? – Six.",
+   "note": "a number"
+  }
+ ],
+ "es": "*¿Cuánto tarda?* = *How **long** does it take?* · *¿A qué distancia está?* = *How **far** is it?* · *¿Con qué frecuencia?* = *How **often**?* · *¿Cuántos?* = *How **many**?* · *¿Cuánto cuesta?* = *How **much** is it?*",
+ "ca": "*Quant triga?* = *How **long** does it take?* · *A quina distància és?* = *How **far** is it?* · *Amb quina freqüència?* = *How **often**?* · *Quants?* = *How **many**?* · *Quant costa?* = *How **much** is it?*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ does the boat take? – About ten minutes.",
+   "options": [
+    "How long",
+    "How far",
+    "How often"
+   ],
+   "explain": "*Ten minutes* is time: **How long**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ do you go swimming? – Twice a week.",
+   "options": [
+    "How often",
+    "How long",
+    "How many"
+   ],
+   "explain": "*Twice a week*: **How often**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ is it from here to the station? – One kilometre.",
+   "options": [
+    "How far",
+    "How long",
+    "How much"
+   ],
+   "explain": "*One kilometre* is a distance: **How far**."
+  },
+  {
+   "type": "gap",
+   "q": "How ___ brothers and sisters have you got? – Three.",
+   "answer": "many",
+   "explain": "A number of people: **How many**."
+  },
+  {
+   "type": "gap",
+   "q": "How ___ is this T-shirt? – Twelve dollars.",
+   "answer": "much",
+   "explain": "A price: **How much**."
+  },
+  {
+   "type": "gap",
+   "q": "How ___ is your cat? – She's six.",
+   "answer": "old",
+   "explain": "The answer is an age: **How old**."
+  },
+  {
+   "type": "fix",
+   "q": "How many time does it take?",
+   "answer": "How long does it take?",
+   "accept": [
+    "How much time does it take?"
+   ],
+   "explain": "For time, use **How long**."
+  },
+  {
+   "type": "fix",
+   "q": "How often you ride your bike?",
+   "answer": "How often do you ride your bike?",
+   "explain": "In questions, use **do** or **does**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "does",
+    "it",
+    "take",
+    "by",
+    "boat"
+   ],
+   "answer": "How long does it take by boat",
+   "accept": [
+    "How long does it take by boat?"
+   ],
+   "explain": "**How long** + does it take."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "far",
+    "is",
+    "your",
+    "house",
+    "from",
+    "here"
+   ],
+   "answer": "How far is your house from here",
+   "accept": [
+    "How far is your house from here?"
+   ],
+   "explain": "**How far** + is + subject."
+  }
+ ]
+}

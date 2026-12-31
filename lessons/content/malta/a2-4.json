@@ -1,0 +1,146 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Salt from the Sea",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Marija, who sells salt by the road on Gozo",
+  "script": "Good morning! Have you ever tried salt from Gozo? No? Then put out your hand. Go on, taste it! It's good, isn't it? I've sold salt here all my life. My mother sold it, and her father, too. Have I ever eaten chips without salt? Never! What about you, young man? Have you ever worked with a brush? This morning, I've already swept ten salt pans, and I've never been so hungry! Oh, please don't walk there! That's not a path. That's somebody's dinner! You can stand here and take a photo. A small bag is three euros. And the smile is free.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Where is Marija's salt from?",
+    "options": [
+     "Gozo",
+     "a supermarket",
+     "another country"
+    ],
+    "explain": "\"Have you ever tried salt from Gozo?\""
+   },
+   {
+    "type": "mcq",
+    "q": "What has she done this morning?",
+    "options": [
+     "She has swept ten salt pans.",
+     "She has eaten some chips.",
+     "She has taken photos."
+    ],
+    "explain": "\"This morning, I've already swept ten salt pans.\""
+   },
+   {
+    "type": "tf",
+    "q": "Visitors can walk on the salt pans.",
+    "answer": "false",
+    "explain": "\"Oh, please don't walk there! That's not a path.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How much is a small bag of salt?",
+    "options": [
+     "three euros",
+     "ten euros",
+     "It's free."
+    ],
+    "explain": "\"A small bag is three euros.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Family That Grows Salt",
+  "paragraphs": [
+   "Have you ever thought about the salt on your table? Where does it come from? On the north coast of Gozo, Malta's little sister island, you can see the answer.",
+   "Next to the sea, there are hundreds of small, square pools in the yellow rock. They look like a giant chess board! People cut them by hand, about 350 years ago. In summer, workers put sea water in the pools. Then the sun and the wind do their job. After some days, the water has gone, and the salt is still there. It's white and very, very salty!",
+   "One family has worked here since the 1860s. Parents have taught their children, again and again. They get up early, because it's too hot in the middle of the day. They sweep the salt with big brushes, make little white hills and carry it to a cave. Then they put it in bags and sell it by the road.",
+   "Rain can wash away days of work. But they have never stopped. So the next time you eat chips, say thank you to the sun, the wind and a family with brushes."
+  ],
+  "glossary": [
+   {
+    "word": "coast",
+    "meaning": "the land next to the sea",
+    "es": "costa",
+    "ca": "costa"
+   },
+   {
+    "word": "pools",
+    "meaning": "small areas of water",
+    "es": "charcas, pozas",
+    "ca": "basses"
+   },
+   {
+    "word": "sweep",
+    "meaning": "clean or move something with a brush",
+    "es": "barrer",
+    "ca": "escombrar"
+   },
+   {
+    "word": "cave",
+    "meaning": "a big hole in a rock",
+    "es": "cueva",
+    "ca": "cova"
+   },
+   {
+    "word": "salty",
+    "meaning": "tasting of salt",
+    "es": "salado",
+    "ca": "salat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What do the pools look like?",
+    "options": [
+     "a chess board",
+     "a white hill",
+     "a kitchen table"
+    ],
+    "explain": "\"They look like a giant chess board!\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happens to the sea water?",
+    "options": [
+     "The sun and the wind dry it.",
+     "People drink it.",
+     "It goes into bags."
+    ],
+    "explain": "\"Then the sun and the wind do their job. After some days, the water has gone.\""
+   },
+   {
+    "type": "tf",
+    "q": "The pools were made by machines.",
+    "answer": "false",
+    "explain": "\"People cut them by hand.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do the workers get up early?",
+    "options": [
+     "It's hot later in the day.",
+     "The cave closes at noon.",
+     "The road is busy."
+    ],
+    "explain": "\"They get up early, because it's too hot in the middle of the day.\""
+   },
+   {
+    "type": "tf",
+    "q": "Rain is good for the salt.",
+    "answer": "false",
+    "explain": "\"Rain can wash away days of work.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Where do they sell the salt?",
+    "options": [
+     "by the road",
+     "in the cave",
+     "in a big factory"
+    ],
+    "explain": "\"They put it in bags and sell it by the road.\""
+   }
+  ]
+ }
+}

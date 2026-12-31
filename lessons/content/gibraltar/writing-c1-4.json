@@ -1,0 +1,95 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "The Orcas Explain Themselves",
+ "task": "The newspapers have been full of reports about the orcas, but nobody has asked **them**. Write a **letter to the editor of a sailing magazine, signed by the orcas** (or by another group that's always being talked about: the monkeys on the Rock, the town's teenagers, the seagulls). **Correct a misunderstanding**, **explain what really happened**, **admit what you did wrong** and **suggest how both sides could live together**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Regarding Your Boats",
+  "parts": [
+   {
+    "label": "Why we're writing",
+    "text": "Dear Editor, We refer to the article \"Terror in the Strait\" in your May issue. We don't normally read magazines, but this one was floating. As we've been described in it as a gang, we feel that we should be given the chance to reply.",
+    "note": "**Which article or rumour** are you answering? Who are you?"
+   },
+   {
+    "label": "The misunderstanding",
+    "text": "According to your reporter, we act out of revenge, on the grounds that Grandmother was once hit by a boat. Grandmother has asked us to say that she can't remember any such thing, and that if she had wanted revenge, there would be no boats. The truth is less flattering. There are fifteen of us, the youngest is four, and there's nothing on in the strait on a Sunday afternoon. Given that you leave your toys in our living room with a handle on the back, what did you expect?",
+    "note": "Say **what people believe**, and why it's wrong. Then tell the plain truth."
+   },
+   {
+    "label": "What we regret",
+    "text": "Having said that, we've seen the photographs. It had never crossed our minds that anybody was still using the handle. When a boat stops moving, we assume that it has got tired, as jellyfish do. Nobody told us about insurance. We're particularly sorry about the gentleman in the yellow raincoat, who we thought was waving.",
+    "note": "**Admit something**, honestly. It makes everything else more believable."
+   },
+   {
+    "label": "Our proposal",
+    "text": "We should therefore like to suggest the following. You stay close to the shore, where it's too shallow to be interesting, and we'll try to find another hobby. Assuming that the tuna hold out, there's every chance that this will be over by the time the little ones are twelve. In our experience, nothing stays in fashion once the parents begin to understand it. We've already caught Uncle Salvador having a go. Yours faithfully, The Fifteen",
+    "note": "Make a **fair offer** to both sides. Finish with a smile."
+   }
+  ]
+ },
+ "useful": [
+  "We refer to the article…",
+  "We feel that we should be given the chance to reply.",
+  "…, on the grounds that…",
+  "The truth is less flattering.",
+  "Given that you…, what did you expect?",
+  "It had never crossed our minds that…",
+  "We're particularly sorry about…",
+  "We should therefore like to suggest the following.",
+  "Assuming that…, there's every chance that…"
+ ],
+ "think": [
+  "Which group is always being talked about and never asked?",
+  "What do people think, and what's the simple truth?",
+  "What would they honestly have to apologise for?",
+  "What could each side do to get on better?"
+ ],
+ "plan": [
+  {
+   "label": "Why we're writing",
+   "hint": "The article + who we are",
+   "starters": [
+    "We refer to the article…"
+   ]
+  },
+  {
+   "label": "The misunderstanding",
+   "hint": "Rumour and truth",
+   "starters": [
+    "According to…,",
+    "The truth is…"
+   ]
+  },
+  {
+   "label": "What we regret",
+   "hint": "An honest apology",
+   "starters": [
+    "Having said that,…",
+    "We're particularly sorry about…"
+   ]
+  },
+  {
+   "label": "Our proposal",
+   "hint": "Both sides",
+   "starters": [
+    "We should like to suggest…",
+    "Assuming that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "It's clear from the start who's writing, and why.",
+  "The letter sees the human world through other eyes.",
+  "I used *given that*, *assuming that* or *on the grounds that* at least twice.",
+  "The apology is honest and specific.",
+  "My proposal asks something of both sides."
+ ],
+ "improve": "Check your facts: which details are true, and which are part of the joke? A reader should be able to learn something real from your letter."
+}

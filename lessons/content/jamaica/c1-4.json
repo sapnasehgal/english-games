@@ -1,0 +1,146 @@
+{
+ "place": "jamaica",
+ "level": "C1",
+ "lesson": 4,
+ "title": "Wait Until It Smiles",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Clive, who has an ackee tree in his garden",
+  "script": "My daughter-in-law is from Manchester, and she's a wonderful woman, but the first time she came to stay, she nearly gave me a heart attack. I came out in the morning, and there she was, up the ladder, with a basket. \"I'm picking breakfast!\" she said. Every one of those fruits was shut tight, like a fist. I said, \"Come down, my love. Slowly.\" You see, the ackee tells you when it's ready. When ripe, it opens by itself, and it looks at you with three black eyes and a big yellow smile. Until then, it isn't food. It's a warning. My grandmother used to say that you should never wake a sleeping ackee. Well, she climbed down, and she wasn't pleased. She'd been looking forward to cooking for us. So I did what my grandmother did with me. I gave her a chair, I put it under the tree, and I told her to wait. She thought that I was joking! But once seated, she stayed. She sat there for three mornings with her coffee. And on the fourth, I heard a shout, and I ran out, and she was pointing. \"Clive! It's smiling at me!\" Best breakfast I ever had. She'd burned the onions, mind you.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was Clive so alarmed?",
+    "options": [
+     "The fruits weren't safe to eat yet.",
+     "The ladder wasn't safe to use.",
+     "The fruits were meant for the market."
+    ],
+    "explain": "They were \"shut tight, like a fist\", so they were still poisonous."
+   },
+   {
+    "type": "mcq",
+    "q": "What did Clive's grandmother mean by \"a sleeping ackee\"?",
+    "options": [
+     "one that hasn't opened yet",
+     "one that has fallen to the ground",
+     "one that has been picked at night"
+    ],
+    "explain": "An ackee is ready only when \"it opens by itself\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Clive's daughter-in-law understood at once why she had to come down.",
+    "answer": "false",
+    "explain": "She \"wasn't pleased\", and she thought that Clive was joking about the chair."
+   },
+   {
+    "type": "tfng",
+    "q": "Clive's daughter-in-law has planted an ackee tree in Manchester.",
+    "answer": "ng",
+    "explain": "We only hear about her visit to Jamaica."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Wait Until It Smiles",
+  "paragraphs": [
+   "Imagine that you had to design a national fruit. You'd probably choose something sweet and friendly that children could pick from the tree. Jamaica chose one that can kill you. The ackee is red and yellow, shaped a bit like a pear, and highly poisonous. Once open, it's delicious. If eaten too early, it can cause violent sickness and even death. Jamaicans have it for breakfast.",
+   "The trick is in the timing. An unripe ackee is closed, and it's full of a substance called hypoglycin, which stops the body from using its sugar. As the fruit ripens on the branch, the poison in the soft part disappears almost completely. Then the skin splits into three, and between the red parts you can see shiny black seeds and creamy yellow flesh. People say that the ackee is smiling. It isn't just a pretty phrase. It's a safety instruction, and one that a child of four can remember.",
+   "The rest is a matter of discipline. Only the yellow part is eaten. The seeds and the skin remain poisonous, even when ripe, and have to be thrown away, together with the thin red strip at the bottom. When boiled and then fried gently with salted fish, onions, tomatoes and peppers, the ackee looks so much like scrambled egg that visitors have been known to ask for ketchup. What you can't do is cheat. A fruit that has been forced open isn't a ripe fruit. Nor does cooking help: unless ripened on the tree, an ackee stays dangerous, however long you boil it.",
+   "Other countries have found all this rather alarming. For years, the United States didn't allow ackee into the country at all. Today, it's sold there in tins, but only if produced by a company that has been inspected and put on an official list. Jamaicans abroad pay a good deal of money for a tin, and will tell you, while opening it, that it isn't the same.",
+   "The most remarkable part of the story, though, is how the fruit got there. The ackee comes from West Africa, and so does its name. It was probably brought to Jamaica in the eighteenth century on a slave ship. Nobody knows who carried the seeds, or whether the ship's captain had any idea what they were. But the plant alone would have been useless, or worse. Somebody must have brought the knowledge as well: which part, which colour, how long to wait. People who had been robbed of everything else had kept that, and passed it on.",
+   "It's worth thinking about when you're sitting in front of a plate of something yellow in Kingston. We're used to food that's ready when we are. It's washed, wrapped and available at midnight. The ackee doesn't care about your plans. It can't be hurried, bribed or persuaded, and it has been teaching the same lesson to impatient people for more than two hundred years. Good things come to those who wait. In this case, so do the others, but they don't enjoy it."
+  ],
+  "glossary": [
+   {
+    "word": "poisonous",
+    "meaning": "that can make you ill or kill you",
+    "es": "venenoso",
+    "ca": "verinós"
+   },
+   {
+    "word": "unripe",
+    "meaning": "not ready to be eaten yet",
+    "es": "verde, sin madurar",
+    "ca": "verd, sense madurar"
+   },
+   {
+    "word": "splits",
+    "meaning": "breaks open",
+    "es": "se abre, se parte",
+    "ca": "s'obre, es parteix"
+   },
+   {
+    "word": "seeds",
+    "meaning": "the parts from which new plants grow",
+    "es": "semillas",
+    "ca": "llavors"
+   },
+   {
+    "word": "scrambled egg",
+    "meaning": "egg mixed and fried in a pan",
+    "es": "huevos revueltos",
+    "ca": "ous remenats"
+   },
+   {
+    "word": "bribed",
+    "meaning": "given money to do something wrong",
+    "es": "sobornar",
+    "ca": "subornar"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer call the smile \"a safety instruction\"?",
+    "options": [
+     "It shows when the fruit can be eaten.",
+     "It is printed on tins of ackee.",
+     "It frightens children away from the tree."
+    ],
+    "explain": "The skin opens when the poison \"disappears almost completely\"."
+   },
+   {
+    "type": "tfng",
+    "q": "You can make an unripe ackee safe by boiling it for a long time.",
+    "answer": "false",
+    "explain": "It \"stays dangerous, however long you boil it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "All parts of a ripe ackee can be eaten.",
+    "answer": "false",
+    "explain": "\"Only the yellow part is eaten.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Ackee is now more popular in the United States than in Jamaica.",
+    "answer": "ng",
+    "explain": "We only learn that it can be sold there under strict rules."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer find most remarkable?",
+    "options": [
+     "that the knowledge came, too",
+     "that the ship's captain took such a risk",
+     "that the fruit grows so well in Jamaica"
+    ],
+    "explain": "\"Somebody must have brought the knowledge as well\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"In this case, so do the others\"?",
+    "options": [
+     "Impatient people get something, too: the poison.",
+     "Patient people usually have to share.",
+     "Everybody gets breakfast in the end."
+    ],
+    "explain": "Those who don't wait also get what's coming to them, \"but they don't enjoy it\"."
+   }
+  ]
+ }
+}

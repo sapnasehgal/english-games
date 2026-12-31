@@ -1,0 +1,100 @@
+{
+ "place": "novascotia",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "Before We Take Her Home",
+ "task": "Your family would like to take home **a dog, a cat or another animal** from an animal shelter. You have seen a photo on the website. Write an **email** to the shelter. Say **who you are and why you are writing**, **describe your home** and ask **at least three polite questions** (*Could you tell me…, Do you know if…*).",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Dog with One Ear Up",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Dear Mrs. MacNeil, My name is Clara, and I live in Truro with my parents and my little brother. I saw a photo of Biscuit on your website, the brown dog with one ear up, and I can't stop thinking about her.",
+    "note": "Who are you, and **which animal** are you writing about?"
+   },
+   {
+    "label": "My home",
+    "text": "We have a small house with a garden, and there's a park at the end of the street. My dad works from home, so she would never be alone for long. We had a dog before, but he died last year.",
+    "note": "**Describe** your home and your family."
+   },
+   {
+    "label": "My questions",
+    "text": "I have a few questions. Could you tell me how old she is? Do you know if she likes cats? Our neighbour has three, and they think that our garden is theirs. I'd also like to know how much exercise she needs.",
+    "note": "Ask **three or more** polite questions."
+   },
+   {
+    "label": "End",
+    "text": "Could we visit her this weekend? Please tell me what time you open. Thank you very much for your help. Best wishes, Clara Boudreau",
+    "note": "Suggest **the next step** and finish politely."
+   }
+  ]
+ },
+ "useful": [
+  "Dear Mr. / Mrs. …,",
+  "I saw … on your website.",
+  "We live in…",
+  "I have a few questions.",
+  "Could you tell me…?",
+  "Do you know if…?",
+  "I'd also like to know…",
+  "Could we visit…?",
+  "Best wishes,"
+ ],
+ "think": [
+  "Which animal is it? What does it look like?",
+  "What is your home like? Who can look after the animal?",
+  "What do you need to know (age, food, exercise, children, noise)?",
+  "When would you like to visit?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Who you are + the animal",
+   "starters": [
+    "Dear …,",
+    "My name is…, and I live…",
+    "I saw…"
+   ]
+  },
+  {
+   "label": "My home",
+   "hint": "Home, family, time",
+   "starters": [
+    "We have…",
+    "There's … near our house.",
+    "My … works…, so…"
+   ]
+  },
+  {
+   "label": "My questions",
+   "hint": "Three or more polite questions",
+   "starters": [
+    "Could you tell me…?",
+    "Do you know if…?",
+    "I'd also like to know…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Next step + goodbye",
+   "starters": [
+    "Could we…?",
+    "Thank you very much for…",
+    "Best wishes,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said who I am and why I'm writing.",
+  "I described my home.",
+  "I asked at least three indirect questions.",
+  "The word order in my questions is correct (*how old she **is***).",
+  "I started and finished politely."
+ ],
+ "improve": "Give a reason for one of your questions (for example: *Do you know if she likes cats? Our neighbour has three.*)."
+}

@@ -1,0 +1,138 @@
+{
+ "place": "novascotia",
+ "level": "C1",
+ "lesson": 4,
+ "title": "No Evidence Whatsoever",
+ "topic": "Strong negatives: whatsoever, by no means, not in the least, anything but",
+ "explain": [
+  "**whatsoever / at all** come after *no* + noun, *none* or *nothing*: *They found **no** wreckage **whatsoever**. They found **nothing at all**.*",
+  "**by no means** = definitely not: *He was **by no means** the only one.* At the beginning of a sentence, the verb jumps forward: ***By no means was he** the only one.*",
+  "**not in the least / not the least bit** + adjective: *They were **not in the least** interested in flying saucers.* As a short answer: *\"Do you mind?\" \"**Not in the least**.\"*",
+  "**anything but** and **far from** + adjective = the opposite is true: *The reports are **anything but** clear. The answer is **far from** satisfying.*",
+  "**One strong negative is enough**: *no evidence whatsoever*, never *not no evidence*. And don't mix up *anything but* (= not at all) with *nothing but* (= only): *We found **nothing but** foam.*"
+ ],
+ "examples": [
+  {
+   "en": "I have **no** idea **whatsoever**.",
+   "note": "= really no idea"
+  },
+  {
+   "en": "The case is **by no means** closed.",
+   "note": "= definitely not closed"
+  },
+  {
+   "en": "The test was **anything but** easy.",
+   "note": "= very difficult"
+  },
+  {
+   "en": "She eats **nothing but** pasta.",
+   "note": "= only pasta"
+  }
+ ],
+ "es": "**no … whatsoever** = *ningún… en absoluto*. **by no means** = *de ninguna manera, ni mucho menos*. **not in the least** = *en lo más mínimo*. ¡Ojo!: **anything but** easy = *cualquier cosa menos fácil* (= muy difícil), pero **nothing but** pasta = *nada más que pasta* (= solo pasta).",
+ "ca": "**no … whatsoever** = *cap… en absolut*. **by no means** = *de cap manera, ni de bon tros*. **not in the least** = *gens ni mica*. Compte: **anything but** easy = *qualsevol cosa menys fàcil* (= molt difícil), però **nothing but** pasta = *res més que pasta* (= només pasta).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "There is no proof ___ that the story is true.",
+   "options": [
+    "whatsoever",
+    "by no means",
+    "in the least"
+   ],
+   "explain": "**no** + noun + **whatsoever**."
+  },
+  {
+   "type": "mcq",
+   "q": "The road was anything ___ safe.",
+   "options": [
+    "but",
+    "than",
+    "except of"
+   ],
+   "explain": "**anything but** safe = not safe at all."
+  },
+  {
+   "type": "mcq",
+   "q": "By no means ___ the only witness.",
+   "options": [
+    "was he",
+    "he was",
+    "he wasn't"
+   ],
+   "explain": "After a negative at the beginning, the verb comes before the subject."
+  },
+  {
+   "type": "gap",
+   "q": "\"Am I disturbing you?\" \"Not in the ___! Come in.\" (one word)",
+   "answer": "least",
+   "explain": "**Not in the least** = not at all."
+  },
+  {
+   "type": "gap",
+   "q": "The explanation is ___ from convincing. (one word)",
+   "answer": "far",
+   "explain": "**far from** + adjective = not at all."
+  },
+  {
+   "type": "gap",
+   "q": "He told us ___ but lies. We couldn't believe a word. (one word)",
+   "answer": "nothing",
+   "explain": "**nothing but** lies = only lies."
+  },
+  {
+   "type": "fix",
+   "q": "The divers didn't find nothing whatsoever.",
+   "answer": "The divers found nothing whatsoever.",
+   "accept": [
+    "The divers didn't find anything whatsoever.",
+    "The divers did not find anything whatsoever."
+   ],
+   "explain": "One negative is enough."
+  },
+  {
+   "type": "fix",
+   "q": "It was nothing but easy: I failed twice.",
+   "answer": "It was anything but easy: I failed twice.",
+   "explain": "**anything but** easy = very difficult; *nothing but* = only."
+  },
+  {
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "not",
+    "in",
+    "the",
+    "least",
+    "surprised",
+    "by",
+    "the",
+    "news"
+   ],
+   "answer": "She was not in the least surprised by the news",
+   "accept": [
+    "She was not in the least surprised by the news."
+   ],
+   "explain": "**not in the least** + adjective."
+  },
+  {
+   "type": "order",
+   "words": [
+    "There",
+    "was",
+    "no",
+    "sign",
+    "of",
+    "a",
+    "plane",
+    "whatsoever"
+   ],
+   "answer": "There was no sign of a plane whatsoever",
+   "accept": [
+    "There was no sign of a plane whatsoever."
+   ],
+   "explain": "**whatsoever** comes after the noun phrase with *no*."
+  }
+ ]
+}

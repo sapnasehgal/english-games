@@ -1,0 +1,150 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Town That Didn't Exist",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Vincent, a trivia host from Brooklyn",
+  "script": "I write quiz questions for a living. Tuesdays in a diner on Flatbush Avenue, Thursdays in a bowling alley. You'd think that's all fun, but let me tell you, people steal. I'd write forty questions on a Monday, and by Friday, some guy in Staten Island was reading them out loud with my commas. Now, how do you prove a thing like that? A fact's a fact. Nobody owns the capital of Mongolia. So I did what the old mapmakers used to do: I set a trap. I invented a composer. Leopold Grummond, born in Vienna, wrote one opera about a goose. Total nonsense. I put him in question twenty-three, I threw that question away before my own show, and I left the page where a certain somebody was going to find it. That Friday, there he was in Staten Island: \"Which composer wrote an opera about a goose?\" I got him! Beautiful. But here's the part that keeps me up at night. That was six years ago. Last month I'm at my niece's school, and a kid comes up to me, a sweet kid, and says, \"Mister, do you know Leopold Grummond? He's my favorite.\" She'd found him on some website. She'd drawn the goose! What was I supposed to say? So I told her the truth. And you know what she says? \"That's okay. I'll write the opera.\"",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Vincent invent a composer?",
+    "options": [
+     "to catch somebody who was copying him",
+     "to make his quiz more difficult",
+     "to amuse the children in his family"
+    ],
+    "explain": "\"I set a trap\", like \"the old mapmakers\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why couldn't he prove the theft with ordinary questions?",
+    "options": [
+     "Facts don't belong to anybody.",
+     "He hadn't kept his notes.",
+     "The other quiz wasn't public."
+    ],
+    "explain": "\"A fact's a fact. Nobody owns the capital of Mongolia.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The man in Staten Island apologized to Vincent.",
+    "answer": "ng",
+    "explain": "Vincent only says \"I got him!\" We don't hear what happened afterward."
+   },
+   {
+    "type": "mcq",
+    "q": "What keeps Vincent awake at night?",
+    "options": [
+     "Innocent people now believe his invention.",
+     "The thief may have found a new way to copy him.",
+     "He never finished the story about the goose."
+    ],
+    "explain": "A \"sweet kid\" had found the composer on a website and believed in him."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Town That Didn't Exist",
+  "paragraphs": [
+   "Every map has two kinds of enemies: people who don't use it, and people who copy it. The latter are harder to catch. If your map shows the correct position of every road and river, and so does your competitor's, who can say that one was copied from the other? This was the problem that faced Otto G. Lindberg, the head of a mapmaking company called General Drafting, when he and his assistant, Ernest Alpers, were preparing a road map of New York State almost a century ago.",
+   "Their solution was elegant. They picked a lonely crossroads in the Catskill Mountains, mixed up their initials, O-G-L and E-A, and gave the place a name: Agloe. No such town existed. If Agloe ever appeared on anybody else's map, it could mean only one thing. Such inventions are known as copyright traps, or paper towns.",
+   "A few years later, the trap snapped shut. A new map by Rand McNally, one of the biggest names in the business, showed a tiny place in the Catskills by the name of Agloe. Lindberg thought that he had them. The company's lawyers, however, stayed calm. This wasn't a copy, they said. Their people had looked at the official records of the county, and there really was an Agloe. There was even a store: the Agloe General Store.",
+   "And so there was. Somebody had opened it at that very crossroads. The owners hadn't stolen the name, nor had they made it up. They had simply read it on a map, one that was given out at gas stations and that General Drafting had drawn. The map had said that the place was called Agloe, and people tend to believe maps. Thus an invention had been read by strangers, who had turned it into wood, windows and a sign above the door. Lindberg had wanted to prove that a town was fake. The store proved that it was real. The former had only ink on his side. The latter had customers.",
+   "It didn't last. The store eventually closed, and today there's hardly anything to see. The name, on the other hand, was more stubborn. Long after the building had gone, and long after General Drafting itself had disappeared, Agloe could still be found on Google Maps, until it was removed in 2014. By then, it had already moved to a safer address: it plays an important part in John Green's novel *Paper Towns*, and its readers had started to go and look for it.",
+   "What makes this story so appealing? We like to think that maps describe the world. This is true most of the time. But a map is also a kind of promise, and now and then, somebody comes along and keeps it. That should make us a little more careful about what we put on paper, and a little more hopeful, too. Two men wrote down a town that didn't exist. All it needed was somebody who didn't know."
+  ],
+  "glossary": [
+   {
+    "word": "competitor",
+    "meaning": "a company that sells the same thing as you",
+    "es": "competidor",
+    "ca": "competidor"
+   },
+   {
+    "word": "crossroads",
+    "meaning": "a place where two roads meet",
+    "es": "cruce de caminos",
+    "ca": "cruïlla"
+   },
+   {
+    "word": "initials",
+    "meaning": "the first letters of your names",
+    "es": "iniciales",
+    "ca": "inicials"
+   },
+   {
+    "word": "snapped shut",
+    "meaning": "closed suddenly",
+    "es": "se cerró de golpe",
+    "ca": "es va tancar de cop"
+   },
+   {
+    "word": "stubborn",
+    "meaning": "refusing to give up or go away",
+    "es": "terco, tenaz",
+    "ca": "tossut, tenaç"
+   },
+   {
+    "word": "appealing",
+    "meaning": "attractive and interesting",
+    "es": "atractivo",
+    "ca": "atractiu"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was it hard to prove that a map had been copied?",
+    "options": [
+     "Correct maps of the same area look alike.",
+     "Mapmakers never signed their work.",
+     "Nobody checked maps for mistakes."
+    ],
+    "explain": "If two maps both show \"the correct position of every road and river\", nobody can say which is the copy."
+   },
+   {
+    "type": "tfng",
+    "q": "The name Agloe was made from the initials of two people.",
+    "answer": "true",
+    "explain": "They \"mixed up their initials, O-G-L and E-A\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was the lawyers' argument?",
+    "options": [
+     "There was an official trace of the place.",
+     "Everybody copied maps in those days.",
+     "Lindberg had copied the name himself."
+    ],
+    "explain": "Their people had looked at \"the official records of the county\", and there was a store."
+   },
+   {
+    "type": "tfng",
+    "q": "The owners of the store knew that Agloe was a trap.",
+    "answer": "ng",
+    "explain": "We read that \"They had simply read it on a map\". Nobody says whether they ever learned more."
+   },
+   {
+    "type": "tfng",
+    "q": "Agloe disappeared from Google Maps before the store closed.",
+    "answer": "false",
+    "explain": "It was there \"Long after the building had gone\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the last sentence suggest?",
+    "options": [
+     "Not knowing the truth can sometimes create something new.",
+     "People should check facts more carefully.",
+     "Mapmakers have too much power."
+    ],
+    "explain": "The town became real because of \"somebody who didn't know\"."
+   }
+  ]
+ }
+}

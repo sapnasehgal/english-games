@@ -1,0 +1,150 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 4,
+ "title": "The City That Breeds Mosquitoes on Purpose",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Shirin, who explains science to schoolchildren",
+  "script": "The hardest sentence in my job is \"Yes, but.\" I visit schools with a box of male mosquitoes, and I put my arm in. The children scream, the teacher goes white, and nothing happens, because the males don't bite. They live on nectar, like tiny vegetarians. So far, so good. Then a hand goes up. There's always one. \"What if you've made a mistake, and there's a girl in there?\" Now, the easy answer would be, \"Don't you worry about that.\" And I used to say it, until a boy of nine told me that his dentist says that, too. So now I say, \"Yes, that could happen. The machines are very good, but granted, they aren't perfect. That's why there's a second step.\" And I explain the second step. It takes me five more minutes, and I lose half the class to the window. But that one child nods. You see, people don't stop trusting you because you admit a weak spot. They stop trusting you when they find it themselves. That said, honesty has its price. Last month, a little girl listened to the whole thing, the yes and the but and the second step, and then she said, \"I understand everything. I still don't want them.\" And I thought: fair enough. That's an opinion, too.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did Shirin change the way she answers questions?",
+    "options": [
+     "A child had seen through her easy answer.",
+     "A teacher had complained about her.",
+     "A mosquito had bitten somebody."
+    ],
+    "explain": "The boy compared her answer with what \"his dentist says\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does she believe about trust?",
+    "options": [
+     "It survives if you admit weak points.",
+     "It depends on never making mistakes.",
+     "It is easier to win from children than from adults."
+    ],
+    "explain": "\"They stop trusting you when they find it themselves.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most of the children listen carefully to the explanation of the second step.",
+    "answer": "false",
+    "explain": "\"I lose half the class to the window.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How does she react to the little girl?",
+    "options": [
+     "She respects a view that she doesn't share.",
+     "She feels that her work was useless.",
+     "She tries to explain it again."
+    ],
+    "explain": "\"Fair enough. That's an opinion, too.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The City That Breeds Mosquitoes on Purpose",
+  "paragraphs": [
+   "Few cities hate mosquitoes as thoroughly as Singapore. Officers inspect flower pots. Leave water standing in a bucket, and you may have to pay a fine. It therefore takes a moment to digest the following piece of information: in a building on the island, the government has been breeding mosquitoes. Not a few, either. The aim was five million of them a week. They're raised with care, fed, counted, driven out to blocks of flats and set free.",
+   "Before you close the window, let me explain. The enemy is *Aedes aegypti*, a small striped mosquito which spreads dengue, a disease that can put a healthy adult in hospital. Only the females bite. The insects that are released are males, and they carry a bacterium called *Wolbachia*, which is common in nature and harmless to human beings. When such a male meets a wild female, everything goes as it usually does, except that her eggs never hatch. She will have wasted her youth on a charming stranger. Send in enough charming strangers, week after week, and there will soon be hardly any mosquitoes to charm.",
+   "Admittedly, it sounds mad. It's as if a town were to fight burglars by hiring thousands of extra ones, all of them very handsome and unable to open a door. And the objections are perfectly reasonable. Couldn't a few females slip through? They could. The insects are sorted by machine, and since no machine is perfect, any females that remain are made infertile with a low dose of X-rays. Won't there be more mosquitoes in my kitchen? For a while, yes: residents are told as much. Granted, a mosquito that doesn't bite is still a mosquito, and nobody has yet found a way of printing \"harmless\" on its wings.",
+   "That said, the numbers are hard to argue with. The first males were released in 2016. In a large study that ran from 2022 to 2024, the population of the dangerous species fell by 80 to 90 per cent in the areas where they'd been set free, and the risk of catching dengue was more than 70 per cent lower. By 2026, the project had reached over half of the households in the country.",
+   "It isn't a miracle. Other kinds of mosquito take no interest in the scheme and go on biting as before. The releases have to continue, for nature is patient, and one bucket is enough to begin again. And if you'd hoped to throw away the leaflet about flower pots, I'm sorry. The government was quick to point out that the males are there to help you, not to replace you.",
+   "What I like best about the whole affair, though, is neither the biology nor the statistics. It's the door-to-door work. Somebody had to stand on thousands of doorsteps and say to people who had been taught since kindergarten to kill every mosquito they saw: \"Good evening. We'd like to bring you some more.\" It would have been easier to say nothing and hope that nobody noticed. Instead, they brought boxes along and let people put an arm in. I can think of clever ideas that failed for want of that box. A good solution may well sound absurd. It's no use being right, however, if the only people who know it are the ones in the laboratory."
+  ],
+  "glossary": [
+   {
+    "word": "thoroughly",
+    "meaning": "completely, in every way",
+    "es": "a fondo, por completo",
+    "ca": "a fons, completament"
+   },
+   {
+    "word": "striped",
+    "meaning": "with lines of two colours",
+    "es": "a rayas",
+    "ca": "ratllat"
+   },
+   {
+    "word": "hatch",
+    "meaning": "break open so that a young animal comes out",
+    "es": "eclosionar",
+    "ca": "eclosionar"
+   },
+   {
+    "word": "burglars",
+    "meaning": "people who break into houses to steal",
+    "es": "ladrones",
+    "ca": "lladres"
+   },
+   {
+    "word": "infertile",
+    "meaning": "unable to have young",
+    "es": "estériles",
+    "ca": "estèrils"
+   },
+   {
+    "word": "for want of",
+    "meaning": "because they didn't have",
+    "es": "por falta de",
+    "ca": "per falta de"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is the effect of the males that are released?",
+    "options": [
+     "The females' eggs produce no young.",
+     "The females stop biting people.",
+     "The females leave the area."
+    ],
+    "explain": "\"Her eggs never hatch.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention burglars?",
+    "options": [
+     "to admit how strange the plan appears",
+     "to warn readers about open windows",
+     "to compare insects with criminals"
+    ],
+    "explain": "\"Admittedly, it sounds mad. It's as if a town were to fight burglars by hiring thousands of extra ones\"."
+   },
+   {
+    "type": "tfng",
+    "q": "All kinds of mosquito are disappearing from Singapore.",
+    "answer": "false",
+    "explain": "\"Other kinds of mosquito take no interest in the scheme\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Residents are warned that they may see more mosquitoes for some time.",
+    "answer": "true",
+    "explain": "\"For a while, yes: residents are told as much.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Several other countries have copied the project from Singapore.",
+    "answer": "ng",
+    "explain": "The text is only about Singapore."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's main point at the end?",
+    "options": [
+     "Good ideas have to be explained.",
+     "Scientists should work in secret until they succeed.",
+     "The simplest solutions are usually the best."
+    ],
+    "explain": "\"It's no use being right, however, if the only people who know it are the ones in the laboratory.\""
+   }
+  ]
+ }
+}

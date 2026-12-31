@@ -1,0 +1,78 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Best Present I Ever Gave",
+ "task": "Tell the class about **a present that you gave somebody**. It can be big, small, funny or free. Say **who it was for and why**, **how you chose it or made it**, and **what happened when you gave it to them**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Isla",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Grandad's Radio Show",
+  "parts": [
+   {
+    "label": "Who and why",
+    "text": "The best present I ever gave was for my grandad. He was turning eighty, and he always says, \"Don't buy me anything. I've got enough socks.\" So I knew that I couldn't give him socks.",
+    "note": "Say **who** the present was for and **why** it was difficult or important."
+   },
+   {
+    "label": "How I made it",
+    "text": "I made him a radio show. I asked everyone in our family to tell me a story about him, and I recorded them on my phone. My uncle told me about a goat and a wedding cake. I'd never heard that one before!",
+    "note": "Explain **how** you chose it or made it. Add a surprising detail."
+   },
+   {
+    "label": "What happened",
+    "text": "On his birthday, I gave it to him after lunch. He listened to the whole thing twice, and then he asked me to send it to all his friends. It didn't cost me a penny. Thank you for listening.",
+    "note": "What did they **say or do**?"
+   }
+  ]
+ },
+ "useful": [
+  "The best present I ever gave was for…",
+  "He / She always says…",
+  "I decided to make / give him…",
+  "I asked … to…",
+  "I gave it to her on…",
+  "When she opened it,…",
+  "It didn't cost me a penny.",
+  "Thank you for listening."
+ ],
+ "think": [
+  "Who was the present for? What is this person like?",
+  "Did you buy it, make it or find it?",
+  "What happened when you gave it to them?",
+  "Would you give the same present again?"
+ ],
+ "cards": [
+  {
+   "label": "Who and why",
+   "hint": "Person + reason"
+  },
+  {
+   "label": "How I made it",
+   "hint": "Buy, make or find?"
+  },
+  {
+   "label": "What happened",
+   "hint": "Their face, their words"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I said who the present was for and why.",
+  "I used *give* or *send* with two objects.",
+  "I said what happened when they got it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it easier to give presents or to get them?",
+  "What was the strangest present you ever got? What did you say?",
+  "Should you tell people how much a present cost?",
+  "If you were famous, what would you give a hospital?"
+ ]
+}

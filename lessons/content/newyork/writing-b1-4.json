@@ -1,0 +1,99 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "One Small Change",
+ "task": "Is there **one small thing** that your school (or your library or sports club) could change **to help animals, people or the planet**? Write an **email** to the principal or the person in charge. Explain **the problem**, **your idea** and **what it is for** (*to, in order to, so that*). Offer to **help**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Last Person Out",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Dear Ms. Okafor, My name is Leo, and I'm in ninth grade. I'm writing to suggest one small change at our school.",
+    "note": "Say **who** you are and **why** you are writing. Be polite."
+   },
+   {
+    "label": "The problem",
+    "text": "Last week, I went back to school at nine in the evening to get my gym bag. The building was empty, but every light on the third floor was on. It looked like a birthday cake.",
+    "note": "Describe the **problem**. What did you see?"
+   },
+   {
+    "label": "My idea",
+    "text": "Could we have a \"last person out\" in every class? The last person would turn off the lights so that the rooms are dark at night. We could put a small sign by the door in order not to forget. It would save money, and it would help the birds that fly over our town in the fall.",
+    "note": "Explain your **idea** and what it is **for**."
+   },
+   {
+    "label": "End",
+    "text": "I'd be happy to make the signs with two friends. We only need paper, tape, and ten minutes of your time. Would next Monday be possible? Thank you for reading my email. Sincerely, Leo Marin",
+    "note": "**Offer help**, ask a question and finish politely."
+   }
+  ]
+ },
+ "useful": [
+  "Dear Mr. / Ms. …,",
+  "I'm writing to suggest…",
+  "Last week, I noticed that…",
+  "Could we…?",
+  "… so that everybody can…",
+  "… in order to save…",
+  "… in order not to…",
+  "I'd be happy to help with…",
+  "Sincerely,"
+ ],
+ "think": [
+  "What small thing could change? Where have you seen the problem?",
+  "Who or what would your idea help?",
+  "What do people have to do?",
+  "How can you help?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Who you are and why you are writing",
+   "starters": [
+    "Dear …,",
+    "My name is…, and I'm…",
+    "I'm writing to suggest…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "What you saw",
+   "starters": [
+    "Last week, I noticed that…",
+    "Every day,…"
+   ]
+  },
+  {
+   "label": "My idea",
+   "hint": "What to do and what it is for",
+   "starters": [
+    "Could we…?",
+    "… so that…",
+    "… in order to…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Offer help + polite goodbye",
+   "starters": [
+    "I'd be happy to…",
+    "Would … be possible?",
+    "Sincerely,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I started and finished politely.",
+  "I described one clear problem.",
+  "I explained my idea so that anybody could understand it.",
+  "I used **to**, **in order to** or **so that** at least three times.",
+  "I offered to help."
+ ],
+ "improve": "Make your idea easier to accept: say how much time or money it needs (for example: *We only need ten minutes.*)."
+}

@@ -1,0 +1,154 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 4,
+ "title": "The Bomb That Didn't Go Off",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Rupert, who collects near misses",
+  "script": "I've got a podcast about things that didn't happen. It's called \"Nearly\". No, really, it's quite popular. Everybody does disasters, but nobody does the ones that were called off at the last second, and I find those far more frightening. The first episode was about my grandmother. In 1958, she missed a ferry because she'd gone back for her umbrella. Within the hour, the ferry had all but sunk. Everybody was rescued, but still. She told that story for sixty years, and she never went anywhere without that umbrella. It was as good as a member of the family. Then a listener who's a mathematician wrote to me, quite kindly. He said, \"Think of all the people who went back for an umbrella that day and caught a ferry that sank. They haven't got a story, because nobody asks them.\" And that rather spoiled my evening. You see, we only ever hear from the umbrellas that worked. So I rang my grandmother and told her. She listened, she's ninety-one, she's sharp as a tack. And she said, \"He's perfectly right, dear. It's only an umbrella.\" And then she said, \"Is it raining where you are?\" It wasn't. She made me take one anyway.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is Rupert's podcast about?",
+    "options": [
+     "disasters that were only just avoided",
+     "accidents that could have been prevented",
+     "strange objects that bring good luck"
+    ],
+    "explain": "He collects things that \"were called off at the last second\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What was the mathematician's point?",
+    "options": [
+     "We hear only the lucky stories.",
+     "The grandmother couldn't have remembered it correctly.",
+     "Accidents at sea are less common than people think."
+    ],
+    "explain": "\"We only ever hear from the umbrellas that worked.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Some people died when the ferry got into trouble.",
+    "answer": "false",
+    "explain": "\"Everybody was rescued\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the ending show about the grandmother?",
+    "options": [
+     "She keeps her habit although it isn't logical.",
+     "She hasn't understood the argument.",
+     "She is annoyed with the mathematician."
+    ],
+    "explain": "\"He's perfectly right, dear\", but \"She made me take one anyway.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Bomb That Didn't Go Off",
+  "paragraphs": [
+   "At twenty to five on the afternoon of 9 April 1942, about three hundred people were sitting in the parish church of Mosta, waiting for the evening service. That spring, Malta was being bombed all but daily. The church had walls as thick as a small house and one of the widest domes in Europe, and people felt as good as safe in it. Then there was a noise above them, and a bomb came through the roof.",
+   "It broke through the dome, struck the wall, fell to the floor and slid across it. Then it lay still. Three hundred people looked at it. It must have been the longest silence in the history of the island. And nothing happened. One woman, who was thirteen at the time, was asked about that Thursday when she was very old. She could still give the hour to the minute.",
+   "What on earth do you do with a moment like that, and whom do you thank? The practical part was dealt with by a team of soldiers, who made the bomb safe, carried it away and, as the story goes, dropped it into the sea. The rest was up to the people of Mosta, and they didn't have to think for long. A bomb had come within an inch of killing all of them, in a church, in the week after Easter, and not one of them had been hurt. They called it a miracle. They still do. A bomb of the same type stands in a side room of the church today, and people queue up to look at something that did nothing.",
+   "There are other explanations. Some bombs simply fail: a certain number of those that were dropped in that war never went off, and gardeners and builders keep finding them to this day. There's also a legend that this one had been packed with sand by workers in an occupied country, who had smuggled in a friendly note. It's a lovely story, and the note would be worth a fortune. Nobody has ever been able to produce it.",
+   "I used to think that you had to choose between these versions. Then I tried to imagine explaining the figures to somebody who had been there, let's say a girl who was sitting beside her mother in the third row. \"Do you know how many bombs of that kind failed to explode?\" I'd ask, rather cleverly. \"Plenty, I expect,\" she'd say, with great patience. \"And how many of them did it in front of my mother?\"",
+   "It isn't an argument that would satisfy a statistician. But it points at something that the statistics leave out. A probability is about bombs in general, and nobody has ever been in a church with a bomb in general. For those three hundred, it was this one, on this floor, and every day that came afterwards, every wedding, every quarrel, every bowl of soup, was a day that had very nearly not taken place. Call it luck, or chance, or a badly made fuse. Every child born to any of them since then has been part of the same arithmetic. They needed a word that was large enough for that, and they picked the largest they had."
+  ],
+  "glossary": [
+   {
+    "word": "parish",
+    "meaning": "an area that has its own church",
+    "es": "parroquia",
+    "ca": "parròquia"
+   },
+   {
+    "word": "dome",
+    "meaning": "a round roof",
+    "es": "cúpula",
+    "ca": "cúpula"
+   },
+   {
+    "word": "smuggled",
+    "meaning": "brought in secretly",
+    "es": "metido a escondidas",
+    "ca": "ficat d'amagat"
+   },
+   {
+    "word": "worth a fortune",
+    "meaning": "extremely valuable",
+    "es": "que vale una fortuna",
+    "ca": "que val una fortuna"
+   },
+   {
+    "word": "statistician",
+    "meaning": "an expert in statistics",
+    "es": "estadístico",
+    "ca": "estadístic"
+   },
+   {
+    "word": "fuse",
+    "meaning": "the part that makes a bomb explode",
+    "es": "espoleta",
+    "ca": "espoleta"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why did people feel protected in the church?",
+    "options": [
+     "The building was extraordinarily strong.",
+     "The enemy never attacked churches.",
+     "The town had not been bombed before."
+    ],
+    "explain": "It had \"walls as thick as a small house\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The bomb that visitors can see today is the original one.",
+    "answer": "false",
+    "explain": "It's \"a bomb of the same type\". The original was carried away."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the story about the sand?",
+    "options": [
+     "It is charming, but there is no proof.",
+     "It is probably the best explanation.",
+     "It was invented to attract tourists."
+    ],
+    "explain": "\"Nobody has ever been able to produce\" the note."
+   },
+   {
+    "type": "tfng",
+    "q": "The soldiers were rewarded for making the bomb safe.",
+    "answer": "ng",
+    "explain": "We only read that they \"made the bomb safe, carried it away\" and got rid of it."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the point of the girl's answer?",
+    "options": [
+     "what it meant to those who were there",
+     "how few bombs failed to explode",
+     "how little she trusts strangers"
+    ],
+    "explain": "\"And how many of them did it in front of my mother?\""
+   },
+   {
+    "type": "mcq",
+    "q": "What conclusion does the writer reach?",
+    "options": [
+     "The word \"miracle\" describes the size of the experience.",
+     "Statistics prove that it wasn't a miracle.",
+     "Nobody will ever know what really happened."
+    ],
+    "explain": "They needed \"a word that was large enough for that\"."
+   }
+  ]
+ }
+}

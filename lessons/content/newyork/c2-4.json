@@ -1,0 +1,155 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 4,
+ "title": "I Would Prefer Not To",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Maxine, who teaches people to say no",
+  "script": "I run a workshop in Midtown called \"Two Letters.\" That's it, that's the title. Two letters, N and O, a hundred and ninety bucks. And the room is always full, because New Yorkers have this reputation, right? Tough, loud, in your face. Honey, I've got lawyers in there who can shout at a taxi in three languages and can't tell their own mother that they're busy on Sunday. So the first exercise is easy. I walk up to somebody and I ask for their shoes. \"May I have your shoes?\" You wouldn't believe what happens. They laugh, they explain, they apologize. \"I'm so sorry, it's just that they were a gift, and it's raining…\" One guy actually started untying them! And I say, \"Stop. Did I ask you why?\" Because that's the thing about an explanation. It's a door with the key left in it. The minute you give me a reason, I can fix the reason. It's raining? I'll lend you my umbrella. But if you just smile and say, \"I'd rather not,\" what am I going to do? There's nothing to hold on to. My best student ever was a man of eighty-one. I asked him for his shoes, and he looked at me very kindly and he said, \"No, dear.\" And then he took the refund.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does Maxine find surprising about her students?",
+    "options": [
+     "Many seem tough but can't refuse a favor.",
+     "Most of them come from outside New York.",
+     "Few are willing to pay for the workshop."
+    ],
+    "explain": "They \"can shout at a taxi in three languages\" but not say no to their mother."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does she advise against giving reasons?",
+    "options": [
+     "Reasons can be argued away.",
+     "Reasons sound aggressive.",
+     "Reasons are usually lies."
+    ],
+    "explain": "\"The minute you give me a reason, I can fix the reason.\""
+   },
+   {
+    "type": "tfng",
+    "q": "One student gave Maxine his shoes.",
+    "answer": "false",
+    "explain": "He \"actually started untying them\", but she stopped him."
+   },
+   {
+    "type": "mcq",
+    "q": "Why is the ending funny?",
+    "options": [
+     "The old man says no to her course as well.",
+     "The old man had misunderstood the exercise.",
+     "The old man was a better teacher than Maxine."
+    ],
+    "explain": "He didn't need the workshop: \"And then he took the refund.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "I Would Prefer Not To",
+  "paragraphs": [
+   "The most dangerous employee in American literature never raises his voice. He doesn't steal, strike or come in late. He's hired to copy documents in a law office on Wall Street, and for two days he copies them, silently, by sunlight and by candlelight. On the third day, his employer asks him to help check a page. Herman Melville published *Bartleby, the Scrivener* in 1853, two years after *Moby-Dick*, and the moment that follows is quieter than any whale:",
+   "> Imagine my surprise, nay, my consternation, when without moving from his privacy, Bartleby in a singularly mild, firm voice, replied, \"I would prefer not to.\"",
+   "The lawyer, who tells the story, assumes that he has misheard. He asks again. He gets the same five words. What makes them so devastating? It can't be the refusal as such, for the lawyer has dealt with rebels before and knows precisely what to do with them. It's the manners.",
+   "> Had there been the least uneasiness, anger, impatience or impertinence in his manner; in other words, had there been any thing ordinarily human about him, doubtless I should have violently dismissed him from the premises.",
+   "But there's nothing of the kind. A plain \"I won't\" would be a declaration of war, and wars can be won. \"I would prefer not to\" merely describes a taste, as one might for tea without sugar, and how do you punish a taste? The lawyer tries to push him back onto familiar ground. Would he step round to the post office? He would prefer not to.",
+   "> \"You *will* not?\"",
+   "> \"I *prefer* not.\"",
+   "That tiny correction is the funniest line in the book, and the most precise. The lawyer is offering him a proper rebellion. Bartleby would prefer a different verb.",
+   "And then the verb begins to spread. It's a small office, and there are two other clerks, known as Turkey and Nippers: one is useless after lunch, the other before it. They're furious with the new man. Yet before long, the lawyer hears himself use the word \"prefer\" on \"all sorts of not exactly suitable occasions.\" Nippers uses it. Turkey uses it while he's explaining that he never uses it. Begged to be, at last, a little reasonable, Bartleby answers that at present he would prefer not to be a little reasonable. One polite sentence has gone through the firm like a cold in winter, and none of the people who have caught it can remember where they were standing at the time.",
+   "I won't tell you how it ends, except that it stops being funny. Generations of readers have wondered what is wrong with Bartleby, and have diagnosed him with everything from depression to capitalism. The book prefers not to say. But I sometimes think that we've been asking about the wrong man. Bartleby knows exactly what he doesn't want. It's the lawyer, comfortable, reasonable and rather kind, who discovers in the course of sixty pages how much of his world depended on nobody's ever having tried those five words. The whole machinery of the office, with its bells and its orders, turns out to have been running on \"Certainly, sir.\"",
+   "You can buy the sentence on mugs today, and on T-shirts, which people wear, I'm told, to work. It is a safe sort of protest, since nobody who's wearing it is actually refusing to do anything. Try saying it, though. Not angrily, not with an excuse, just once, in a mild, firm voice, and then stop talking. The silence that follows is more than a hundred and seventy years old, and nobody has ever known what to do with it."
+  ],
+  "glossary": [
+   {
+    "word": "consternation",
+    "meaning": "shock and worry",
+    "es": "consternación",
+    "ca": "consternació"
+   },
+   {
+    "word": "impertinence",
+    "meaning": "rude behavior, without respect",
+    "es": "impertinencia",
+    "ca": "impertinència"
+   },
+   {
+    "word": "premises",
+    "meaning": "the building and land that a business uses",
+    "es": "local, instalaciones",
+    "ca": "local, instal·lacions"
+   },
+   {
+    "word": "merely",
+    "meaning": "only, just",
+    "es": "meramente, solo",
+    "ca": "merament, només"
+   },
+   {
+    "word": "rebellion",
+    "meaning": "open refusal to obey",
+    "es": "rebelión",
+    "ca": "rebel·lió"
+   },
+   {
+    "word": "machinery",
+    "meaning": "the parts that make a system work",
+    "es": "maquinaria",
+    "ca": "maquinària"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why doesn't the lawyer dismiss Bartleby at once?",
+    "options": [
+     "His calm gives the lawyer nothing to react to.",
+     "His work is too good to lose.",
+     "The lawyer is afraid of a scandal."
+    ],
+    "explain": "\"Had there been the least uneasiness, anger, impatience\"…, the lawyer would have thrown him out."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer mean by \"The lawyer is offering him a proper rebellion\"?",
+    "options": [
+     "He wants Bartleby to refuse in a way that he can fight.",
+     "He secretly admires people who disobey.",
+     "He gives Bartleby a chance to leave the firm."
+    ],
+    "explain": "An open refusal would be \"a declaration of war, and wars can be won\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Turkey realizes that he has started to use the word \"prefer.\"",
+    "answer": "false",
+    "explain": "He uses it \"while he's explaining that he never uses it\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Melville explains why Bartleby behaves in this way.",
+    "answer": "false",
+    "explain": "\"The book prefers not to say.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Readers in 1853 found the story amusing.",
+    "answer": "ng",
+    "explain": "The text says nothing about how the story was received at the time."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the T-shirts?",
+    "options": [
+     "They are protest without any risk.",
+     "They introduce new readers to Melville.",
+     "They insult the memory of the author."
+    ],
+    "explain": "\"It is a safe sort of protest, since nobody who's wearing it is actually refusing to do anything.\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Diary",
+ "title": "My First Day as Somebody Famous",
+ "task": "You look exactly like somebody famous, or powerful, or simply missing. For one day, **you've been asked to take that person's place**, for a good reason. Write **the diary entry of that evening**. What did you have to **learn, wear and say**? When were you **nearly found out**? And what was it like **to be yourself again**? Let us hear a private voice: honest, tired, funny, a bit frightened.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Tuesday, Very Late",
+  "parts": [
+   {
+    "label": "Before",
+    "text": "Tuesday, very late. I am sitting on the bed in her socks. They forgot the socks. Everything else has been folded and taken away in a long grey box, like something at an undertaker's. This morning, I was a woman who repairs umbrellas. By nine, I was supposedly the Queen of a small but serious country, who has the flu, and who can't be seen to have it.",
+    "note": "Begin **in the evening**, with one odd detail. Then go back to the morning."
+   },
+   {
+    "label": "Learning the part",
+    "text": "They'd given me two hours. She never points, she never hurries, and she looks at people's left eye. (Try it. You'll feel like a lighthouse.) I had one sentence for all occasions, \"How very interesting, and have you come far?\", and I must have said it two hundred times. The terrible thing is that it works. A man who breeds pigs told me that nobody had ever really listened to him before. I was counting the steps to the car.",
+    "note": "What did you have to **learn**? Two or three absurd rules are enough."
+   },
+   {
+    "label": "Nearly found out",
+    "text": "The worst moment came at the children's hospital. A boy of about six looked at me for a long time and said, quite loudly, \"You're not her.\" Everything stopped. I could hear somebody's watch. I bent down, and I looked at his left eye, and I had nothing, no sentence, not even the pigs. So I whispered, \"No. But she'd have loved to come. Can you keep a secret?\" He thought it over. Then he bowed, the only real bow that I got all day, and said, \"How very interesting.\"",
+    "note": "**The moment of danger.** Slow down, and let us hear the silence."
+   },
+   {
+    "label": "Afterwards",
+    "text": "They drove me home by the back streets. I passed for nobody at all in the lift, which was lovely for one floor and rather lonely for the next four. Mr Tanner from the second asked whether I'd had a nice day. I looked at him, his left eye, and heard myself say, \"Have you come far?\" He told me. It took forty minutes. His wife left in March. I've lived above that man for eleven years. I shall have to give back the socks.",
+    "note": "What has **changed**? Don't explain it, let it happen in a small scene."
+   }
+  ]
+ },
+ "useful": [
+  "I am sitting on… in…",
+  "By nine, I was supposedly…",
+  "…, who can't be seen to…",
+  "Try it. You'll feel like…",
+  "The terrible thing is that it works.",
+  "Everything stopped. I could hear…",
+  "I had nothing, no sentence, not even…",
+  "I passed for nobody at all…",
+  "I heard myself say…"
+ ],
+ "think": [
+  "Whose place do you take, and why must nobody know?",
+  "Which habits of that person are the hardest to copy?",
+  "Who sees through you: a child, a dog, an old friend?",
+  "What do you take back with you into your own life?"
+ ],
+ "plan": [
+  {
+   "label": "Before",
+   "hint": "Tonight + one odd detail",
+   "starters": [
+    "I am sitting…",
+    "This morning, I was…"
+   ]
+  },
+  {
+   "label": "Learning the part",
+   "hint": "Absurd rules",
+   "starters": [
+    "They'd given me…",
+    "She never…"
+   ]
+  },
+  {
+   "label": "Nearly found out",
+   "hint": "Silence!",
+   "starters": [
+    "The worst moment came…",
+    "I could hear…"
+   ]
+  },
+  {
+   "label": "Afterwards",
+   "hint": "Something has changed",
+   "starters": [
+    "They drove me home…",
+    "I heard myself say…"
+   ]
+  }
+ ],
+ "checklist": [
+  "It sounds like a private diary: honest, with half sentences and asides.",
+  "The rules of the part are funny and exact.",
+  "In the dangerous moment, time slows down.",
+  "I used *pass for*, *supposedly* or *under the guise of*.",
+  "At the end, something in my own life has changed."
+ ],
+ "improve": "Find a place where you name a feeling (*I was nervous, I was sad*). Replace it with something that you heard, saw or did."
+}

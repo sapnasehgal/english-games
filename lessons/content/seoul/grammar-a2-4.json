@@ -1,0 +1,132 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 4,
+ "title": "You Should Try It!",
+ "topic": "should and shouldn't for advice",
+ "explain": [
+  "Use **should** to give advice or to say that something is a good idea: *You **should** try the soup.*",
+  "Use **shouldn't** when something isn't a good idea: *You **shouldn't** start before Grandma.*",
+  "After **should** and **shouldn't**, use the base verb. Don't add *to*: *You should **wait**.* (not *should to wait*)",
+  "**Should** is the same for everybody: *I should, he should, they should.* No *-s*, and no *do*!",
+  "Questions: ***Should** I bring something? What **should** I say?* Short answers: *Yes, you **should**. / No, you **shouldn't**.*"
+ ],
+ "examples": [
+  {
+   "en": "You **should** drink some water.",
+   "note": "good advice"
+  },
+  {
+   "en": "He **shouldn't** go to bed so late.",
+   "note": "it isn't a good idea"
+  },
+  {
+   "en": "What **should** I wear?",
+   "note": "asking for advice"
+  },
+  {
+   "en": "I think you **should** say sorry.",
+   "note": "I think makes your advice softer"
+  }
+ ],
+ "es": "**should** = *deberías*: *You **should** try it* = *Deberías probarlo*. **shouldn't** = *no deberías*. Sin *to* y sin *do*: *Should I go?* (no *Do I should go?*).",
+ "ca": "**should** = *hauries de*: *You **should** try it* = *Ho hauries de provar*. **shouldn't** = *no hauries de*. Sense *to* i sense *do*: *Should I go?* (no *Do I should go?*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "You look tired. You ___ go to bed.",
+   "options": [
+    "should",
+    "shouldn't",
+    "should to"
+   ],
+   "explain": "It's a good idea: **should** + base verb."
+  },
+  {
+   "type": "mcq",
+   "q": "What ___ for the party?",
+   "options": [
+    "should I bring",
+    "I should bring",
+    "do I should bring"
+   ],
+   "explain": "Question: **should** + subject + verb, without *do*."
+  },
+  {
+   "type": "mcq",
+   "q": "She should ___ a doctor.",
+   "options": [
+    "see",
+    "sees",
+    "to see"
+   ],
+   "explain": "After **should**, use the base verb."
+  },
+  {
+   "type": "gap",
+   "q": "It's very cold outside. You ___ wear a hat.",
+   "answer": "should",
+   "explain": "Good advice: **should**."
+  },
+  {
+   "type": "gap",
+   "q": "You ___ look at your phone at the table. It isn't polite.",
+   "answer": "shouldn't",
+   "accept": [
+    "should not"
+   ],
+   "explain": "It isn't a good idea: **shouldn't**."
+  },
+  {
+   "type": "gap",
+   "q": "Should I say something? Yes, you ___.",
+   "answer": "should",
+   "explain": "Short answer: Yes, you **should**."
+  },
+  {
+   "type": "fix",
+   "q": "You should to try this cake.",
+   "answer": "You should try this cake.",
+   "explain": "After **should**, don't use *to*."
+  },
+  {
+   "type": "fix",
+   "q": "He shoulds eat more fruit.",
+   "answer": "He should eat more fruit.",
+   "explain": "**should** never has an *-s*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "should",
+    "take",
+    "it",
+    "with",
+    "two",
+    "hands"
+   ],
+   "answer": "You should take it with two hands",
+   "accept": [
+    "You should take it with two hands."
+   ],
+   "explain": "**should** + base verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Should",
+    "we",
+    "wait",
+    "for",
+    "your",
+    "grandma"
+   ],
+   "answer": "Should we wait for your grandma",
+   "accept": [
+    "Should we wait for your grandma?"
+   ],
+   "explain": "**Should** + subject + base verb."
+  }
+ ]
+}

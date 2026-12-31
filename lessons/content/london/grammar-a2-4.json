@@ -1,0 +1,141 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 4,
+ "title": "You Don't Have to Pay!",
+ "topic": "have to, don't have to, had to",
+ "explain": [
+  "Use **have to** when something is necessary: *I **have to** clean the windows.* With *he, she, it*: ***has to***.",
+  "**Don't have to** = it isn't necessary, but you can if you want: *You **don't have to** pay. It's free!*",
+  "Careful! **Don't have to** and **mustn't** are different: *You **mustn't** eat in here* = it isn't allowed.",
+  "In questions and negatives, use **do / does**: ***Do** you **have to** go now? She **doesn't have to** work today.*",
+  "For the past, use **had to** and **didn't have to**: *We **had to** wait. We **didn't have to** pay.*"
+ ],
+ "examples": [
+  {
+   "en": "My dad **has to** get up at five.",
+   "note": "he / she / it: has to"
+  },
+  {
+   "en": "You **don't have to** bring food. We've got lots!",
+   "note": "it isn't necessary"
+  },
+  {
+   "en": "My grandma **had to** walk to school.",
+   "note": "the past of have to and has to"
+  },
+  {
+   "en": "**Did** you **have to** wait for a long time?",
+   "note": "a question about the past: did + have to"
+  }
+ ],
+ "es": "*Tengo que ir* = *I **have to** go*. *No tienes que pagar* (no hace falta) = *You **don't have to** pay*. Pero *no debes tocar* (está prohibido) = *You **mustn't** touch*.",
+ "ca": "*He d'anar-hi* = *I **have to** go*. *No cal que paguis* = *You **don't have to** pay*. Però *no ho has de tocar* (està prohibit) = *You **mustn't** touch*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "My sister ___ wear a uniform to school.",
+   "options": [
+    "has to",
+    "have to",
+    "having to"
+   ],
+   "explain": "With *he, she, it*: **has to**."
+  },
+  {
+   "type": "mcq",
+   "q": "The museum is free. You ___ pay.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "have to"
+   ],
+   "explain": "It isn't necessary: **don't have to**."
+  },
+  {
+   "type": "mcq",
+   "q": "Yesterday, we ___ walk home because there was no bus.",
+   "options": [
+    "had to",
+    "have to",
+    "must to"
+   ],
+   "explain": "For the past, use **had to**."
+  },
+  {
+   "type": "gap",
+   "q": "Tomorrow is Sunday, so I don't ___ to get up early.",
+   "answer": "have",
+   "explain": "**don't have to** = it isn't necessary."
+  },
+  {
+   "type": "gap",
+   "q": "What time ___ you have to be at school?",
+   "answer": "do",
+   "accept": [
+    "did"
+   ],
+   "explain": "Questions with *have to* need **do** or **does**."
+  },
+  {
+   "type": "gap",
+   "q": "My dad was ill last night, so I ___ to cook dinner.",
+   "answer": "had",
+   "explain": "The past of *have to* is **had to**."
+  },
+  {
+   "type": "fix",
+   "q": "She don't have to work on Saturdays.",
+   "answer": "She doesn't have to work on Saturdays.",
+   "accept": [
+    "She does not have to work on Saturdays."
+   ],
+   "explain": "With *he, she, it*: **doesn't have to**."
+  },
+  {
+   "type": "fix",
+   "q": "I must to go to the dentist.",
+   "answer": "I have to go to the dentist.",
+   "accept": [
+    "I must go to the dentist.",
+    "I've got to go to the dentist."
+   ],
+   "explain": "Say **have to go** or **must go**, never *must to*."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "don't",
+    "have",
+    "to",
+    "bring",
+    "any",
+    "money"
+   ],
+   "answer": "You don't have to bring any money",
+   "accept": [
+    "You don't have to bring any money."
+   ],
+   "explain": "**don't have to** + base verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Did",
+    "you",
+    "have",
+    "to",
+    "wait",
+    "in",
+    "the",
+    "rain"
+   ],
+   "answer": "Did you have to wait in the rain",
+   "accept": [
+    "Did you have to wait in the rain?"
+   ],
+   "explain": "**Did** + subject + **have to** + base verb."
+  }
+ ]
+}

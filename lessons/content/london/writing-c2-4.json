@@ -1,0 +1,95 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "To the Author of This Joke",
+ "task": "You are **the owner of a house, a shop, a school or a museum** that has been the victim of an enormous prank. (Berners Street, or something from today: you decide!) Write a **letter of complaint**, to be printed in the newspaper, **to the unknown person who did it**. Describe **what happened, hour by hour**, make clear **who really suffered**, and say **what you demand**. Stay perfectly polite. The more polite you are, the funnier (and sharper) it becomes.",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "To the Gentleman with Too Many Stamps",
+  "parts": [
+   {
+    "label": "The greeting",
+    "text": "Dear Sir or Madam, As you have been kind enough to write four hundred letters in my name, I feel that it's time I wrote one of my own. I am the head of a small public library in a small town. Until last Thursday, I believed that nothing could surprise me, let alone a camel.",
+    "note": "Address the unknown person **with perfect manners**. Drop one absurd detail."
+   },
+   {
+    "label": "What happened",
+    "text": "The first delivery came at eight: eleven sacks of potatoes. At nine, there were two brass bands, each of which had been told that the other would not be coming. By ten, we had a wedding cake, a dentist and a gentleman who had come to buy the roof. I won't bore you with the hours that followed, to say nothing of the camel, whose name was Doris, and who ate the letter S.",
+    "note": "Go through the day **hour by hour**. Mix big things with tiny ones."
+   },
+   {
+    "label": "Who paid for it",
+    "text": "You'll want to know whether it was funny. It was. I would be lying if I said otherwise, and the second brass band was really rather good. But allow me to introduce somebody whom you haven't met. Her name is Maureen, and she's in charge of our front desk. She signed for everything, apologised to everybody and carried eleven sacks of potatoes back into the street, all without raising her voice, because this is a library. You may think that you played a trick on an institution. Institutions don't have backs, sir. Maureen does.",
+    "note": "Admit that it was funny. Then turn the letter round: **who suffered?** Give that person a name."
+   },
+   {
+    "label": "What I demand",
+    "text": "I am therefore not going to call the police. I am going to ask you for something harder. We open at nine on Saturday. Kindly present yourself at the desk, without a false name, let alone a false beard, and spend one day behind it. You have a remarkable gift for organisation, and we have four thousand books to put back in order, beginning with S. Bring a coat, as the gentleman did, in fact, take part of the roof. Yours faithfully, The Librarian. P.S. Doris sends her regards. She may be there, too.",
+    "note": "Demand **something concrete** that fits the crime. End with a sting."
+   }
+  ]
+ },
+ "useful": [
+  "As you have been kind enough to…",
+  "I won't bore you with…, to say nothing of…",
+  "I would be lying if I said otherwise.",
+  "Allow me to introduce…",
+  "You may think that…",
+  "I am therefore not going to…",
+  "Kindly present yourself…",
+  "…without a false name, let alone…",
+  "Yours faithfully,"
+ ],
+ "think": [
+  "Which place is it, and what would be the most absurd thing to be delivered there?",
+  "In which order do things arrive, so that it gets worse and worse?",
+  "Who has to clean up, explain or apologise? What is that person's name?",
+  "Which punishment would fit the prank perfectly?"
+ ],
+ "plan": [
+  {
+   "label": "The greeting",
+   "hint": "Perfect manners",
+   "starters": [
+    "Dear Sir or Madam, As you have been kind enough to…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "Hour by hour",
+   "starters": [
+    "The first…came at…",
+    "By ten, we had…"
+   ]
+  },
+  {
+   "label": "Who paid for it",
+   "hint": "A person with a name",
+   "starters": [
+    "You'll want to know whether…",
+    "But allow me to introduce…"
+   ]
+  },
+  {
+   "label": "What I demand",
+   "hint": "It fits the crime",
+   "starters": [
+    "I am therefore not going to…",
+    "Kindly…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I never lost my temper on the page (and that's why it's funny).",
+  "The deliveries get more and more absurd.",
+  "One real person with a name suffered, and the reader feels it.",
+  "I used *let alone*, *not to mention* or *to say nothing of* correctly.",
+  "My demand is concrete, and it fits the prank."
+ ],
+ "improve": "Look for your angriest sentence. Rewrite it so that it sounds twice as polite and hurts twice as much."
+}

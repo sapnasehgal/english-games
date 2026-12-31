@@ -1,0 +1,137 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 4,
+ "title": "Such Was the Demand",
+ "topic": "Strong results: such was … that, so much so that, to such an extent that",
+ "explain": [
+  "**Such + be + noun + that**: ***Such was the demand that** whole families took turns.* (= The demand was so big that…) It's rather formal and very effective.",
+  "**So + adjective + verb + subject + that**: ***So valuable did** a place in the line **become that** people sold it.* With *so* at the beginning, the auxiliary comes before the subject.",
+  "**to such an extent that** (or *to the extent that*) follows a whole clause: *They leaned against the door **to such an extent that** it shattered.*",
+  "**so much so that** repeats an idea and goes one step further: *They're in perfect condition, **so much so that** some are still in their bags.*",
+  "**In everyday English**, say **so … that** or **such a … that**: *It was **such a** long queue **that** I went home.* Remember: *such a* + adjective + noun, *so* + adjective alone."
+ ],
+ "examples": [
+  {
+   "en": "**Such was** her surprise **that** she dropped the tray.",
+   "note": "formal, stronger than so surprised"
+  },
+  {
+   "en": "**So loud was** the music **that** nobody heard the bell.",
+   "note": "So + adjective + be + subject"
+  },
+  {
+   "en": "He loves cats, **so much so that** he owns eleven.",
+   "note": "one step further"
+  },
+  {
+   "en": "Prices rose **to such an extent that** nobody could pay.",
+   "note": "after a whole clause"
+  }
+ ],
+ "es": "**Such was the demand that…** = *Fue tal la demanda que…* **so much so that** = *tanto es así que*. **to such an extent that** = *hasta tal punto que*. Atención al orden: detrás de *So + adjetivo* al principio, el verbo va antes que el sujeto: ***So loud was the music** that…*",
+ "ca": "**Such was the demand that…** = *Va ser tal la demanda que…* **so much so that** = *tant és així que*. **to such an extent that** = *fins a tal punt que*. Atenció a l'ordre: darrere de *So + adjectiu* al principi, el verb va abans que el subjecte: ***So loud was the music** that…*",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "___ the excitement that nobody slept.",
+   "options": [
+    "Such was",
+    "So was",
+    "Such did"
+   ],
+   "explain": "**Such was** + noun + **that**."
+  },
+  {
+   "type": "mcq",
+   "q": "So quickly ___ that the shop was empty by nine.",
+   "options": [
+    "did they sell",
+    "they sold",
+    "sold they"
+   ],
+   "explain": "After *So* + adverb at the beginning: auxiliary + subject + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "The crowd grew to such an ___ that the police were called.",
+   "options": [
+    "extent",
+    "amount",
+    "size"
+   ],
+   "explain": "**to such an extent that** is a fixed phrase."
+  },
+  {
+   "type": "gap",
+   "q": "She adores that cat, so ___ so that it has its own chair. (one word)",
+   "answer": "much",
+   "explain": "**so much so that** goes one step further."
+  },
+  {
+   "type": "gap",
+   "q": "It was ___ a long queue that we gave up. (one word)",
+   "answer": "such",
+   "explain": "**such a** + adjective + noun + **that**."
+  },
+  {
+   "type": "gap",
+   "q": "So heavy ___ the rain that the match was stopped. (be)",
+   "answer": "was",
+   "explain": "**So** + adjective + **was** + subject."
+  },
+  {
+   "type": "fix",
+   "q": "Such the noise was that we couldn't talk.",
+   "answer": "Such was the noise that we couldn't talk.",
+   "explain": "**Such** + *was* + subject."
+  },
+  {
+   "type": "fix",
+   "q": "It was so popular toy that it sold out.",
+   "answer": "It was such a popular toy that it sold out.",
+   "explain": "With a noun: **such a** + adjective + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Such",
+    "was",
+    "the",
+    "demand",
+    "that",
+    "the",
+    "shop",
+    "closed",
+    "early"
+   ],
+   "answer": "Such was the demand that the shop closed early",
+   "accept": [
+    "Such was the demand that the shop closed early."
+   ],
+   "explain": "**Such was** + noun + **that**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "was",
+    "tired,",
+    "so",
+    "much",
+    "so",
+    "that",
+    "he",
+    "fell",
+    "asleep",
+    "standing",
+    "up"
+   ],
+   "answer": "He was tired, so much so that he fell asleep standing up",
+   "accept": [
+    "He was tired, so much so that he fell asleep standing up."
+   ],
+   "explain": "**so much so that** repeats *tired* and goes further."
+  }
+ ]
+}

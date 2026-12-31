@@ -1,0 +1,147 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Lights Out for the Birds",
+ "listening": {
+  "accent": "en-US",
+  "gender": "female",
+  "speaker": "Rosa, a volunteer who counts birds at night",
+  "script": "Hi, I'm Rosa, and once a year I stay up all night to count birds. I lie on my back on a roof in Lower Manhattan, so that I can look straight up. It's September 11, and two huge beams of light are shining into the sky, in memory of the people who died that day in 2001. They're beautiful, and it's a very quiet night. But birds fly south in September, and they can't resist the light. They fly into it, and then they go around and around, because they don't know how to get out. So we count them, in order to keep them safe. When there are too many, somebody makes a phone call, and the lights go off for about twenty minutes. That's enough time for the birds to find their way again. The first time I saw it, I held my breath. It got dark, and then I heard them, hundreds of tiny voices, flying away. I went home at six in the morning to get some sleep. And you know what I did first? I turned off the light in my kitchen.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does Rosa lie on her back?",
+    "options": [
+     "to look at the sky",
+     "to get some sleep",
+     "to stay warm"
+    ],
+    "explain": "\"I lie on my back… so that I can look straight up.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the problem for the birds?",
+    "options": [
+     "They can't find their way out of the light.",
+     "They crash into the volunteers.",
+     "They fly in the wrong month."
+    ],
+    "explain": "\"They go around and around, because they don't know how to get out.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happens when there are too many birds?",
+    "options": [
+     "The lights go off for a short time.",
+     "The volunteers go home.",
+     "The birds get food."
+    ],
+    "explain": "\"The lights go off for about twenty minutes.\""
+   },
+   {
+    "type": "tf",
+    "q": "Rosa changed something at home after that night.",
+    "answer": "true",
+    "explain": "\"I turned off the light in my kitchen.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "A Switch That Saves Birds",
+  "paragraphs": [
+   "New York never sleeps, and that's a problem if you are a bird. Every spring and fall, millions of birds fly over the city. Most of them travel at night, and they use the stars to find their way. But the city shines so brightly that they get confused, and they come down to a place full of glass.",
+   "In the morning, hungry and tired, they look for food. They see trees in a window, but the trees are only a reflection. Many birds fly straight into the glass. That is why the NYC Bird Alliance asks people to turn off the lights at night, especially from 11 p.m. to 6 a.m., in the months when birds are traveling.",
+   "On one night of the year, the birds need special help. Every September 11, the Tribute in Light remembers the people who died in the attacks of 2001. Eighty-eight strong lights make two tall beams in the sky. Nobody wants to stop this memorial, and nobody wants to hurt the birds. So the two sides sat down to find an answer together.",
+   "Since 2002, volunteers and scientists have watched the beams all night. Every twenty minutes, they count the birds in order to see if there is a problem. If there are more than a thousand, or if many of them are flying very low, the lights are switched off for fifteen or twenty minutes so that the birds can leave. In one year, this happened eight times.",
+   "It's a simple idea. The memorial still shines, the birds still travel, and a few people go to work the next day with very red eyes. You don't have to live in New York to help, either. Just look around your bedroom tonight. Which light doesn't need to be on?"
+  ],
+  "glossary": [
+   {
+    "word": "reflection",
+    "meaning": "what you see in a mirror or in glass",
+    "es": "reflejo",
+    "ca": "reflex"
+   },
+   {
+    "word": "beams",
+    "meaning": "long, straight lines of light",
+    "es": "haces de luz",
+    "ca": "feixos de llum"
+   },
+   {
+    "word": "memorial",
+    "meaning": "something that helps us to remember people who have died",
+    "es": "monumento conmemorativo",
+    "ca": "monument commemoratiu"
+   },
+   {
+    "word": "attacks",
+    "meaning": "violent acts against people or places",
+    "es": "atentados",
+    "ca": "atemptats"
+   },
+   {
+    "word": "volunteers",
+    "meaning": "people who help and don't get money for it",
+    "es": "voluntarios",
+    "ca": "voluntaris"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do many birds find their way at night?",
+    "options": [
+     "They use the stars.",
+     "They follow the river.",
+     "They listen to other birds."
+    ],
+    "explain": "\"They use the stars to find their way.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why do birds fly into windows?",
+    "options": [
+     "They see trees in the glass.",
+     "They want to get warm.",
+     "They are afraid of people."
+    ],
+    "explain": "\"They see trees in a window, but the trees are only a reflection.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Bird Alliance wants to stop the Tribute in Light.",
+    "answer": "false",
+    "explain": "\"Nobody wants to stop this memorial.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How often do the volunteers count?",
+    "options": [
+     "every twenty minutes",
+     "every hour",
+     "eight times a night"
+    ],
+    "explain": "\"Every twenty minutes, they count the birds.\""
+   },
+   {
+    "type": "tf",
+    "q": "In one year, the lights were switched off eight times.",
+    "answer": "true",
+    "explain": "\"In one year, this happened eight times.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What is the writer's message at the end?",
+    "options": [
+     "You can help, too.",
+     "Everybody should visit New York.",
+     "Cities should be completely dark."
+    ],
+    "explain": "\"You don't have to live in New York to help, either.\""
+   }
+  ]
+ }
+}

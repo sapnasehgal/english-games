@@ -1,0 +1,78 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Trick",
+ "task": "Tell a **true or invented story about a trick or a joke**: one that you played on somebody, one that somebody played on you, or one from a tale that you know. Say **who it was**, **what the trick was**, and **what happened in the end**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Jerome",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Talking Fridge",
+  "parts": [
+   {
+    "label": "Who and where",
+    "text": "My cousin Keisha is six, and she eats all the cheese. Last Easter, she was staying with us. By the first evening, the cheese had disappeared.",
+    "note": "**Who** is in the story? What had happened **before**?"
+   },
+   {
+    "label": "The trick",
+    "text": "So I hid my phone behind the milk and went into the living room with my dad's phone. When Keisha opened the fridge, she heard a deep voice. It said, \"Good evening. Is that you again?\" She had never met a talking fridge. She closed the door very slowly.",
+    "note": "**What was the trick?**"
+   },
+   {
+    "label": "The end",
+    "text": "Five minutes later, I heard her in the kitchen. She had opened the door again, and she was reading the fridge a story, because she thought that it was lonely. I had wanted to scare her, and in the end, I felt a bit silly. Thank you.",
+    "note": "What **happened** in the end?"
+   }
+  ]
+ },
+ "useful": [
+  "This happened when…",
+  "… had disappeared.",
+  "So I decided to…",
+  "She had never…",
+  "When she opened…,",
+  "I had wanted to…, but…",
+  "In the end,…",
+  "Thank you for listening."
+ ],
+ "think": [
+  "Who played the trick, and on whom?",
+  "What had happened before?",
+  "What was the trick? Did it work?",
+  "How did people feel in the end?"
+ ],
+ "cards": [
+  {
+   "label": "Who and where",
+   "hint": "What had happened before?"
+  },
+  {
+   "label": "The trick",
+   "hint": "What was the plan?"
+  },
+  {
+   "label": "The end",
+   "hint": "Did it work? Feelings?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I told the story in a clear order.",
+  "I used the past perfect (*had* + past participle) at least once.",
+  "I said how people felt in the end.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it OK to play a trick on somebody? When isn't it?",
+  "Do you know a story with a clever animal? Which one?",
+  "Why do people like it when a small character wins?",
+  "Who tells stories in your family?"
+ ]
+}

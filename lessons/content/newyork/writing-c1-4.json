@@ -1,0 +1,96 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Report",
+ "title": "Is It True? How I Checked a Surprising Fact",
+ "task": "Your school magazine is starting a column called **Is It True?** Choose **one surprising \"fact\" that people repeat** (about animals, food, your town, a famous person…) and write a **report** on **how you checked it**. Say **what people claim**, **where you looked and what each source said**, and **what you conclude**: true, false or not proven? Finish with **one piece of advice** for the readers.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Report: Do Carrots Help You See in the Dark?",
+  "parts": [
+   {
+    "label": "The claim",
+    "text": "This report examines a claim that almost everybody in our class has heard: that eating carrots helps you to see in the dark. When I asked twenty students, seventeen of them believed it. Not one could say where the information came from, except from a grandparent.",
+    "note": "State **the claim** and how common it is. No opinion yet."
+   },
+   {
+    "label": "How I checked it",
+    "text": "I used three kinds of sources. First, I asked our school nurse. She explained that carrots help the body to make vitamin A, and that people who don't get enough of this vitamin see badly at night. For those who do, however, a second carrot changes nothing. Next, I looked for the origin of the claim. According to *Smithsonian Magazine*, it became popular during World War II, when the British government told the public that its pilots ate a lot of carrots. Such stories sounded healthy, and they also drew attention away from a secret: the planes had radar. Finally, I carried out a small test of my own. My brother Miles and I tried to read a poster in our dark basement, before and after two weeks of carrots.",
+    "note": "Describe your **sources in order**. What did each one say? Use *this*, *such* and *the latter*."
+   },
+   {
+    "label": "What I found",
+    "text": "Miles ate three carrots a day, and I ate none. The former read four words before the test and four words after it. The latter read five, and then six, probably because I had started to remember the poster. Two people are not enough to prove anything, but this result agrees with what the nurse had said.",
+    "note": "Report **the result**, and be honest about its limits."
+   },
+   {
+    "label": "Conclusion",
+    "text": "The claim is mostly false. It has survived because it contains a grain of truth, and because it is useful to anybody who has to cook for children. I would recommend that readers ask one simple question before they repeat a surprising fact: \"Who found this out, and how?\" If the answer is \"everybody knows it,\" nobody has checked. Miles, by the way, no longer eats carrots.",
+    "note": "Give **a clear verdict** and one piece of advice."
+   }
+  ]
+ },
+ "useful": [
+  "This report examines a claim that…",
+  "Not one could say where…",
+  "I used three kinds of sources.",
+  "This suggests that…",
+  "Such research exists, and…",
+  "The former…, the latter…",
+  "This result agrees with…",
+  "The claim is false / true / not proven.",
+  "I would recommend that…"
+ ],
+ "think": [
+  "Which \"fact\" have you heard a hundred times without ever seeing any proof?",
+  "Who would really know the answer: a scientist, a museum, an old newspaper?",
+  "Could you test it yourself in a small, safe way?",
+  "Why do people enjoy repeating it, even if it isn't true?"
+ ],
+ "plan": [
+  {
+   "label": "The claim",
+   "hint": "What people say",
+   "starters": [
+    "This report examines…",
+    "Many people believe that…"
+   ]
+  },
+  {
+   "label": "How I checked it",
+   "hint": "Sources, in order",
+   "starters": [
+    "First, I…",
+    "Such research…"
+   ]
+  },
+  {
+   "label": "What I found",
+   "hint": "Result + limits",
+   "starters": [
+    "The former…, the latter…",
+    "This result…"
+   ]
+  },
+  {
+   "label": "Conclusion",
+   "hint": "Verdict + advice",
+   "starters": [
+    "The claim is…",
+    "I would recommend that…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I kept my opinion out of the first part.",
+  "I used at least two different kinds of sources.",
+  "I linked my ideas with *this*, *such*, *the former* or *the latter*.",
+  "I was honest about what I still don't know.",
+  "My advice is one question or step that readers can use tomorrow."
+ ],
+ "improve": "Look at every *this* in your report. If a reader could ask \"This what?\", add a noun: *this claim*, *this result*, *this mistake*."
+}

@@ -1,0 +1,133 @@
+{
+ "place": "jamaica",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Dear Reader, You May Laugh",
+ "topic": "Talking to the reader: questions, asides, false modesty",
+ "explain": [
+  "**Rhetorical questions** make the reader do the work: ***Who's being laughed at here? Did I regret it? Not for a moment.*** Answer them quickly, or leave them open on purpose.",
+  "**Asides** interrupt with a comment, between commas, dashes or brackets: ***dare I say it**, **if you please**, **so to speak**, **as you'll have guessed**, **needless to say***.",
+  "**False modesty**: ***I don't mind confessing that**… **I may be excused** for thinking… **I have reason to believe that**… **It is not for me to say**, but…* The polite phrase carries the sting.",
+  "**Direct address**: ***you may laugh**, **you'll have to forgive me**, **I'd rather you didn't tell anybody**.* **I'd rather you** + past tense.",
+  "**Understatement** (say less, mean more): ***not in the least** surprised, **a somewhat** difficult guest, **not entirely** sober.* One per paragraph is plenty."
+ ],
+ "examples": [
+  {
+   "en": "I was, **needless to say**, the last to know.",
+   "note": "= of course, as an aside"
+  },
+  {
+   "en": "**It's not for me to say**, but the cake was better than the wedding.",
+   "note": "false modesty"
+  },
+  {
+   "en": "Was I frightened? **Let's just say** that I ran.",
+   "note": "question + understatement"
+  },
+  {
+   "en": "My brother, **if you please**, had eaten all of them.",
+   "note": "= can you believe it?"
+  }
+ ],
+ "es": "Apartes útiles: **needless to say** = *huelga decir*; **so to speak** = *por así decirlo*; **dare I say it** = *me atrevería a decir*; **it's not for me to say, but…** = *no soy quién para decirlo, pero…* Y recuerda: *Prefiero que no se lo **digas** a nadie* = *I'd rather you **didn't tell** anybody* (pasado).",
+ "ca": "Incisos útils: **needless to say** = *no cal dir*; **so to speak** = *per dir-ho així*; **dare I say it** = *gosaria dir*; **it's not for me to say, but…** = *no soc ningú per dir-ho, però…* I recorda: *M'estimo més que no ho **diguis** a ningú* = *I'd rather you **didn't tell** anybody* (passat).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The dog, ___ to say, had eaten the evidence.",
+   "options": [
+    "needless",
+    "useless",
+    "no need"
+   ],
+   "explain": "**needless to say** = of course."
+  },
+  {
+   "type": "mcq",
+   "q": "I'd rather you ___ this to my mother.",
+   "options": [
+    "didn't mention",
+    "don't mention",
+    "not to mention"
+   ],
+   "explain": "**I'd rather you** + past tense."
+  },
+  {
+   "type": "mcq",
+   "q": "He was not ___ truthful: in fact, he'd invented the whole thing.",
+   "options": [
+    "entirely",
+    "in the least",
+    "at all"
+   ],
+   "explain": "**not entirely** truthful = understatement. *Not at all* would say it directly."
+  },
+  {
+   "type": "gap",
+   "q": "It's not ___ me to say, but the bride looked bored. (one word)",
+   "answer": "for",
+   "explain": "**it's not for me to say, but** introduces a criticism."
+  },
+  {
+   "type": "gap",
+   "q": "We were, so to ___, in the same boat. (one word)",
+   "answer": "speak",
+   "explain": "**so to speak** marks a figure of speech."
+  },
+  {
+   "type": "gap",
+   "q": "I don't mind ___ that I cried. (confess)",
+   "answer": "confessing",
+   "explain": "**don't mind** + **-ing**."
+  },
+  {
+   "type": "fix",
+   "q": "I'd rather you don't repeat that.",
+   "answer": "I'd rather you didn't repeat that.",
+   "explain": "**I'd rather you** + past tense."
+  },
+  {
+   "type": "fix",
+   "q": "Did I complain? Needless saying, I did.",
+   "answer": "Did I complain? Needless to say, I did.",
+   "explain": "**needless to say** is a fixed phrase."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "may",
+    "laugh,",
+    "but",
+    "I",
+    "was",
+    "quite",
+    "serious"
+   ],
+   "answer": "You may laugh, but I was quite serious",
+   "accept": [
+    "You may laugh, but I was quite serious."
+   ],
+   "explain": "**You may laugh** speaks directly to the reader."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "reason",
+    "to",
+    "believe",
+    "that",
+    "nobody",
+    "was",
+    "listening"
+   ],
+   "answer": "I have reason to believe that nobody was listening",
+   "accept": [
+    "I have reason to believe that nobody was listening."
+   ],
+   "explain": "**I have reason to believe that** sounds modest and is sharp."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 4,
+ "title": "No Matter What",
+ "topic": "no matter what / how / who; whatever, however, wherever, whoever, whenever",
+ "explain": [
+  "**No matter** + question word = it makes no difference: ***No matter what** I say, he laughs. **No matter how** hard I try, I can't do it.*",
+  "**whatever, whoever, wherever, whenever, whichever** can mean the same: ***Whatever** I say, he laughs.*",
+  "**However** + adjective or adverb = no matter how: ***However hard** I try, I can't remember it.* (Not *However I try hard*.)",
+  "For the future, use the **present** after these words: *No matter what **happens**, I'll be there.* (not *will happen*)",
+  "These words can also be a subject or an object: ***Whoever** finds it can keep it. Take **whichever** you like.*"
+ ],
+ "examples": [
+  {
+   "en": "**No matter where** you go, take a map.",
+   "note": "= it isn't important which place"
+  },
+  {
+   "en": "**However expensive** it is, we need a new roof.",
+   "note": "however + adjective"
+  },
+  {
+   "en": "**Whenever** it rained, the kitchen flooded.",
+   "note": "= every time"
+  },
+  {
+   "en": "**Whoever** told you that was joking.",
+   "note": "= the person who told you that"
+  }
+ ],
+ "es": "*Digas lo que digas* = ***whatever** you say / **no matter what** you say*. *Por mucho que lo intente* = ***however hard** I try*. *Pase lo que pase* = *whatever happens*. Sin subjuntivo y sin *will*: solo el presente.",
+ "ca": "*Diguis el que diguis* = ***whatever** you say / **no matter what** you say*. *Per més que ho intenti* = ***however hard** I try*. *Passi el que passi* = *whatever happens*. Sense subjuntiu i sense *will*: només el present.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "No matter ___ I call her, she's always busy.",
+   "options": [
+    "when",
+    "what",
+    "who"
+   ],
+   "explain": "= every time that I call: **no matter when**."
+  },
+  {
+   "type": "mcq",
+   "q": "___ tired he is, he always says good morning.",
+   "options": [
+    "However",
+    "Whatever",
+    "Whenever"
+   ],
+   "explain": "**However** + adjective."
+  },
+  {
+   "type": "mcq",
+   "q": "No matter what ___, don't open that door.",
+   "options": [
+    "happens",
+    "will happen",
+    "would happen"
+   ],
+   "explain": "For the future, use the present after **no matter what**."
+  },
+  {
+   "type": "gap",
+   "q": "No ___ how much it costs, I'm not going to sell it.",
+   "answer": "matter",
+   "explain": "**No matter how**…"
+  },
+  {
+   "type": "gap",
+   "q": "You can sit ___ you like. All the seats are free.",
+   "answer": "wherever",
+   "accept": [
+    "anywhere"
+   ],
+   "explain": "= in any place: **wherever**."
+  },
+  {
+   "type": "gap",
+   "q": "___ left the gate open has to catch the chickens!",
+   "answer": "Whoever",
+   "explain": "= the person who: **Whoever**."
+  },
+  {
+   "type": "fix",
+   "q": "However I try hard, I can't understand it.",
+   "answer": "However hard I try, I can't understand it.",
+   "explain": "**However** + adverb + subject + verb."
+  },
+  {
+   "type": "fix",
+   "q": "I'll love you no matter what you will do.",
+   "answer": "I'll love you no matter what you do.",
+   "explain": "Use the present after **no matter what**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "No",
+    "matter",
+    "how",
+    "hard",
+    "it",
+    "rains,",
+    "we're",
+    "going"
+   ],
+   "answer": "No matter how hard it rains, we're going",
+   "accept": [
+    "No matter how hard it rains, we're going."
+   ],
+   "explain": "**No matter how** + adverb + subject + verb."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Whatever",
+    "they",
+    "build",
+    "here,",
+    "I'll",
+    "miss",
+    "the",
+    "trees"
+   ],
+   "answer": "Whatever they build here, I'll miss the trees",
+   "accept": [
+    "Whatever they build here, I'll miss the trees."
+   ],
+   "explain": "**Whatever** + subject + verb."
+  }
+ ]
+}

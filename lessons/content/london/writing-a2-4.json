@@ -1,0 +1,85 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "A New Job for an Old Thing",
+ "task": "Find something **old that nobody needs** in your home, your school or your town: a bath, a bus, a shoe, a TV… Write an **email** to an English-speaking friend. Say **what it is**, **its new job** and **what you have to do** now. Use **have to**, **don't have to** and **had to**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Bath in the Garden",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Ellie, How are you? I've got funny news. Do you remember our old blue bath? Now it's in the garden!",
+    "note": "Say **hello** and tell your friend **what the old thing is**."
+   },
+   {
+    "label": "The new job",
+    "text": "It isn't a bath now. It's a bed for tomatoes! My uncle and I had to carry it, and it was very heavy. Every evening, I have to give the tomatoes water, but I don't have to buy them in the shop.",
+    "note": "What is its **new job**? Use **had to**, **have to** and **don't have to**."
+   },
+   {
+    "label": "End",
+    "text": "Come and see it soon! You don't have to bring soap. What old things have you got at home? Love, Marta",
+    "note": "Invite your friend and ask **a question**."
+   }
+  ]
+ },
+ "useful": [
+  "How are you?",
+  "I've got funny news.",
+  "It isn't a … now. It's a …!",
+  "We had to…",
+  "Every day, I have to…",
+  "I don't have to…",
+  "You don't have to bring…",
+  "Love, / See you soon,"
+ ],
+ "think": [
+  "What old thing have you chosen? Where is it?",
+  "What was its old job?",
+  "What is its new job?",
+  "What do you have to do now? What don't you have to do?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + the old thing",
+   "starters": [
+    "Hi …, How are you?",
+    "I've got funny news.",
+    "Do you remember our old…?"
+   ]
+  },
+  {
+   "label": "The new job",
+   "hint": "What it is now, and what you have to do",
+   "starters": [
+    "It isn't a … now. It's a…",
+    "We had to…",
+    "I have to…, but I don't have to…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Invite + question + goodbye",
+   "starters": [
+    "Come and see it…",
+    "What old things have you got…?",
+    "Love,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said hello and goodbye.",
+  "I said what the old thing is and its new job.",
+  "I used **have to** or **has to**.",
+  "I used **don't have to** or **had to**.",
+  "I asked my friend a question."
+ ],
+ "improve": "Add one funny detail (for example: *You don't have to bring soap!*)."
+}

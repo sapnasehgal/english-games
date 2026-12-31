@@ -1,0 +1,79 @@
+{
+ "place": "london",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "When Does a Joke Go Too Far?",
+ "task": "Discuss **when a joke goes too far**. Begin with **a prank or a joke that you know** (your own, or a famous one), explain **where you draw the line and why**, and deal with the answer that everybody gives: **\"It was only a joke!\"** Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Cressida",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Fish in the Curtain Rail",
+  "parts": [
+   {
+    "label": "The joke",
+    "text": "When my brother moved into his first flat, my cousins hid a fish in the curtain rail. For a week it was a mystery, for a month it was a nightmare, and he had the floor taken up before anybody told him. At family parties, it's still our most popular story. I've noticed, though, that there's one person who always goes to get the coffee when it starts.",
+    "note": "Tell **one joke**, quickly and well. Leave one small detail that bothers you."
+   },
+   {
+    "label": "Where the line is",
+    "text": "So where's the line? People usually say that it depends on whether anybody gets hurt, but I'm not sure that that's enough. Nobody was hurt by the fish. I'd suggest two other questions. The first is: can the victim end it? If you jump out from behind a door, it's over in a second. My brother didn't even know that it had begun. And the second question is: who's allowed to tell the story? A good prank gives the victim the best part. If he can't tell it himself, let alone laugh, then it wasn't a present. It was a bill.",
+    "note": "Offer **a test**, not just an opinion. Why isn't the usual answer enough?"
+   },
+   {
+    "label": "\"Only a joke\"",
+    "text": "And then there's the famous defence. \"It was only a joke.\" Listen to that \"only\". It moves the problem from the person who did it to the person who isn't laughing. Suddenly he's the one who has to explain himself, not to mention apologise for spoiling the fun. Now, I don't want to live in a world without fish in curtain rails. But last Christmas, I followed my brother into the kitchen and asked him. He thought about it, and then he said, \"The smell was fine. It was finding out that you'd all known.\" So that's my line, I suppose. You can hide a fish from somebody. Just make sure that he isn't the only one in the room who hasn't heard about it.",
+    "note": "Take the usual excuse **seriously**, then answer it. End with your line."
+   }
+  ]
+ },
+ "useful": [
+  "At family parties, it's still our most popular story.",
+  "People usually say that it depends on…",
+  "I'm not sure that that's enough.",
+  "I'd suggest two other questions.",
+  "…, let alone laugh",
+  "And then there's the famous defence.",
+  "Listen to that \"only\".",
+  "Now, I don't want to live in a world without…",
+  "So that's my line, I suppose."
+ ],
+ "think": [
+  "Which prank do people in your family or class still talk about? Who doesn't laugh?",
+  "What is the difference between laughing with somebody and laughing at somebody?",
+  "Does it matter how powerful the victim is?",
+  "What would you answer to \"It was only a joke\"?"
+ ],
+ "cards": [
+  {
+   "label": "The joke",
+   "hint": "What happened, quickly"
+  },
+  {
+   "label": "Where the line is",
+   "hint": "My test"
+  },
+  {
+   "label": "\"Only a joke\"",
+   "hint": "The excuse + my answer"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I told the joke quickly and kept most of the time for the discussion.",
+  "I offered a clear test for when a joke goes too far.",
+  "I answered the excuse \"It was only a joke\".",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it worse to play a prank on a stranger or on a friend?",
+  "Why do we enjoy videos of people who are being tricked?",
+  "Should companies be allowed to play jokes on their customers on the first of April?",
+  "Can a joke be brilliant and wrong at the same time?"
+ ]
+}

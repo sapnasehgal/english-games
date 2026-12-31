@@ -1,0 +1,95 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "You're Coming, Aren't You?",
+ "task": "You and a friend have planned something **a little bit scary** (a high tower, a roller coaster, singing on a stage, sleeping in a tent…). Now your friend is **nervous**. Write an **email**: **remind** your friend of the plan, **explain why it's safe or fun**, and say **what you'll do together** if it goes wrong. Use at least **three question tags**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Two Hands on the Bar",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Amir, Got your message! You haven't changed your mind, have you? You were the one who found the tickets, weren't you?",
+    "note": "Say **hello** and react to your friend's worry."
+   },
+   {
+    "label": "Why it's OK",
+    "text": "I know that the roller coaster looks horrible from the ground. But we've watched the video a hundred times, haven't we? They check every seat every morning, and my nine-year-old cousin has been on it. She came off laughing and ate a hot dog.",
+    "note": "Give **two reasons** why it's safe or fun."
+   },
+   {
+    "label": "My plan",
+    "text": "So here's my plan. First, we go on the slow boats. Then we get in the queue, and we don't look up. If you hate it, you can shout as loudly as you want, and I'll shout with you. Afterwards, I'll buy you an ice cream.",
+    "note": "What will you **do together**? What if it goes wrong?"
+   },
+   {
+    "label": "End",
+    "text": "The train leaves at 9.15 on Saturday. You'll be there, won't you? See you at the station, Kim",
+    "note": "Give the **details** and finish with a question tag."
+   }
+  ]
+ },
+ "useful": [
+  "You haven't changed your mind, have you?",
+  "It was your idea, wasn't it?",
+  "I know that it looks…, but…",
+  "We've…, haven't we?",
+  "So here's my plan.",
+  "If you hate it,…",
+  "I'll be next to you.",
+  "You'll be there, won't you?"
+ ],
+ "think": [
+  "What have you planned? Why is your friend nervous?",
+  "Why is it safe or fun? What can you say to help?",
+  "What will you do together before, during and after?",
+  "When and where will you meet?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + react",
+   "starters": [
+    "Hi …, Got your message!",
+    "You haven't…, have you?"
+   ]
+  },
+  {
+   "label": "Why it's OK",
+   "hint": "Two reasons",
+   "starters": [
+    "I know that…, but…",
+    "We've…, haven't we?"
+   ]
+  },
+  {
+   "label": "My plan",
+   "hint": "Step by step",
+   "starters": [
+    "First, we…",
+    "If you hate it,…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Details + tag",
+   "starters": [
+    "The train leaves at…",
+    "You'll be there, won't you?"
+   ]
+  }
+ ],
+ "checklist": [
+  "I sound friendly, and I don't laugh at my friend.",
+  "I gave at least two reasons.",
+  "I used at least three question tags.",
+  "Each tag matches its verb (positive → negative, negative → positive).",
+  "I gave the details (when and where)."
+ ],
+ "improve": "Read your email aloud. Would it make you braver? Add one sentence that would help **you**."
+}

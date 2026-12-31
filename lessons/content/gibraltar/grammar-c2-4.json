@@ -1,0 +1,140 @@
+{
+ "place": "gibraltar",
+ "level": "C2",
+ "lesson": 4,
+ "title": "Under the Guise of a General",
+ "topic": "Pretending: pass for, pose as, supposedly, under the guise of",
+ "explain": [
+  "**pass for** = be taken for, without necessarily trying: *He could **pass for** thirty.* **pose as** = pretend to be, on purpose: *He **posed as** a doctor to get in.*",
+  "**supposedly / allegedly** distance you from what is said: *people who **supposedly** had no interest.* **allegedly** is for accusations: *He **allegedly** stole the hat.* **so-called** goes before a noun: *his **so-called** friends*.",
+  "**under the guise of** + noun or **-ing** = hiding the real purpose: *They invited him **under the guise of** making films.*",
+  "**make out / make believe / put on** are everyday words: *She **made out** that she was ill. He **put on** an accent.* **put on an act** = behave falsely.",
+  "**as if / as though** + past for what isn't true: *He saluted **as though** he **were** the general.* **a would-be actor** = somebody who hopes to be one; **a mock** exam = not a real one."
+ ],
+ "examples": [
+  {
+   "en": "With that beard, he could **pass for** a professor.",
+   "note": "people would believe it"
+  },
+  {
+   "en": "Two thieves **posed as** cleaners.",
+   "note": "on purpose"
+  },
+  {
+   "en": "He's **supposedly** an expert.",
+   "note": "= people say so, but I have my doubts"
+  },
+  {
+   "en": "She read my diary **under the guise of** tidying up.",
+   "note": "the real purpose was hidden"
+  }
+ ],
+ "es": "**pass for** = *pasar por* (te confunden con otra persona). **pose as** = *hacerse pasar por* (a propósito; ¡*posar para una foto* es *pose **for** a photo*!). **supposedly** = *supuestamente*; **allegedly** = *presuntamente* (delitos). **under the guise of** = *con el pretexto de*.",
+ "ca": "**pass for** = *passar per* (et confonen amb una altra persona). **pose as** = *fer-se passar per* (expressament; *posar per a una foto* és *pose **for** a photo*!). **supposedly** = *suposadament*; **allegedly** = *presumptament* (delictes). **under the guise of** = *amb el pretext de*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The reporter got into the hotel by posing ___ a waiter.",
+   "options": [
+    "as",
+    "for",
+    "like"
+   ],
+   "explain": "**pose as** = pretend to be."
+  },
+  {
+   "type": "mcq",
+   "q": "She's fifty, but she could easily pass ___ thirty-five.",
+   "options": [
+    "for",
+    "as if",
+    "by"
+   ],
+   "explain": "**pass for** = be taken for."
+  },
+  {
+   "type": "mcq",
+   "q": "He asked a lot of questions under the ___ of being friendly.",
+   "options": [
+    "guise",
+    "disguise",
+    "mask"
+   ],
+   "explain": "**under the guise of** is the fixed phrase."
+  },
+  {
+   "type": "gap",
+   "q": "He bowed as though he ___ the king himself. (be)",
+   "answer": "were",
+   "accept": [
+    "was"
+   ],
+   "explain": "**as though** + past, because it isn't true."
+  },
+  {
+   "type": "gap",
+   "q": "My so-___ friends left without me. (one word)",
+   "answer": "called",
+   "explain": "**so-called** = they don't deserve the name."
+  },
+  {
+   "type": "gap",
+   "q": "The painting is ___ by a famous artist, but nobody has seen any proof. (suppose)",
+   "answer": "supposedly",
+   "explain": "**supposedly** = people say so."
+  },
+  {
+   "type": "fix",
+   "q": "He made himself pass as a doctor's for a week.",
+   "answer": "He posed as a doctor for a week.",
+   "accept": [
+    "He passed himself off as a doctor for a week."
+   ],
+   "explain": "**pose as** a doctor = pretend to be one."
+  },
+  {
+   "type": "fix",
+   "q": "She did out that she didn't know me.",
+   "answer": "She made out that she didn't know me.",
+   "explain": "**make out that** = pretend that."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "could",
+    "pass",
+    "for",
+    "a",
+    "general",
+    "in",
+    "that",
+    "hat"
+   ],
+   "answer": "He could pass for a general in that hat",
+   "accept": [
+    "He could pass for a general in that hat."
+   ],
+   "explain": "**pass for** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "visited",
+    "us",
+    "under",
+    "the",
+    "guise",
+    "of",
+    "selling",
+    "carpets"
+   ],
+   "answer": "They visited us under the guise of selling carpets",
+   "accept": [
+    "They visited us under the guise of selling carpets."
+   ],
+   "explain": "**under the guise of** + **-ing**."
+  }
+ ]
+}

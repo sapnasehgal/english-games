@@ -1,0 +1,148 @@
+{
+ "place": "jamaica",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Anansi and the Mango Tree",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Auntie Pearl, who tells stories to her family in the evening",
+  "script": "Come closer, children, and leave some space for the spider. Not a real one, Joshua, sit down! I mean Anansi. My grandmother told me about him, and she had heard the stories from her grandmother. They had come across the sea from West Africa, a long, long time ago, with people who had lost everything else. Nobody could take the stories away from them, you see. They kept them in their heads. So who is Anansi? He's a spider, and sometimes he's a man. He's small, he's lazy, and he's always hungry. But he's got a quick mind. He plays tricks on animals that are much bigger than he is, and very often he wins. My grandmother always finished in the same way. She said, \"Jack Mandora, me no choose none.\" That means: don't blame me for this story, I'm only telling it! So, is everybody comfortable? Joshua, had you finished your homework before you came down? No? Well, Anansi would be proud of you.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Who told Auntie Pearl the stories?",
+    "options": [
+     "her grandmother",
+     "her aunt",
+     "a teacher"
+    ],
+    "explain": "\"My grandmother told me about him.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did the stories come to Jamaica?",
+    "options": [
+     "People brought them in their memories.",
+     "Somebody printed them in a book.",
+     "A sailor sold them."
+    ],
+    "explain": "\"They kept them in their heads.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Auntie Pearl say about Anansi?",
+    "options": [
+     "He is small but clever.",
+     "He is strong and brave.",
+     "He is honest and works hard."
+    ],
+    "explain": "\"He's small, he's lazy, and he's always hungry. But he's got a quick mind.\""
+   },
+   {
+    "type": "tf",
+    "q": "Joshua has done his homework.",
+    "answer": "false",
+    "explain": "\"Joshua, had you finished your homework before you came down? No?\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Anansi and the Mango Tree",
+  "paragraphs": [
+   "One day, Anansi was hungry. He had eaten nothing since breakfast, and he had eaten breakfast twice. Then he saw Tiger, who was sitting under a tree full of ripe mangoes. \"Sell me one, my friend,\" said Anansi. \"No,\" said Tiger. He had counted them, and he wanted them all.",
+   "Anansi looked up at the blue sky and shook his head sadly. \"Haven't you heard? A terrible storm is coming, and there's a new law. Every man who has a tree must be tied to it, or the wind will carry him away.\" Tiger had never heard of this law, but he was afraid of storms. \"Tie me!\" he cried. \"Quickly!\"",
+   "Anansi tied him with a long, strong rope. Then he climbed the tree, ate the mangoes, and threw the stones at Tiger's head. When he had finished the last one, he went home. There was no storm.",
+   "Tiger called for help. Butterfly was too busy. Ant was too busy, too. At last, a family of termites, the little Duck-ants, heard him and bit through the rope. Tiger was so grateful that he made a promise: \"From today, every friend of the Duck-ants is a friend of mine!\"",
+   "But Anansi hadn't gone far. He had hidden in a cotton tree, and he had heard every word. That evening, he put on a big hat and knocked on Tiger's door. \"Good evening,\" he said. \"I'm Mr Duck-ant's brother.\" Tiger gave him tea, a good dinner and the best bed in the house.",
+   "It was a perfect plan. But in the morning, Anansi wanted to wash his face, and he took off his hat. Tiger looked at the top of his head. There was only one person in the country with a bald spot like that. Anansi was through the window before Tiger had put down his cup. And do you know where he lives now? Look up, in the corner of your ceiling."
+  ],
+  "glossary": [
+   {
+    "word": "ripe",
+    "meaning": "ready to eat",
+    "es": "maduros",
+    "ca": "madurs"
+   },
+   {
+    "word": "rope",
+    "meaning": "very strong, thick string",
+    "es": "cuerda",
+    "ca": "corda"
+   },
+   {
+    "word": "termites",
+    "meaning": "small insects that eat wood",
+    "es": "termitas",
+    "ca": "tèrmits"
+   },
+   {
+    "word": "grateful",
+    "meaning": "feeling that you want to thank somebody",
+    "es": "agradecido",
+    "ca": "agraït"
+   },
+   {
+    "word": "bald",
+    "meaning": "without hair",
+    "es": "calvo",
+    "ca": "calb"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why didn't Tiger sell a mango?",
+    "options": [
+     "He wanted to keep them all.",
+     "They weren't ready to eat.",
+     "He didn't know Anansi."
+    ],
+    "explain": "\"He had counted them, and he wanted them all.\""
+   },
+   {
+    "type": "tf",
+    "q": "There was really a new law about storms.",
+    "answer": "false",
+    "explain": "Anansi invented it. \"There was no storm.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who helped Tiger?",
+    "options": [
+     "the Duck-ants",
+     "Butterfly",
+     "Ant"
+    ],
+    "explain": "\"the little Duck-ants, heard him and bit through the rope.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did Anansi know about Tiger's promise?",
+    "options": [
+     "He was hiding in a tree and listening.",
+     "The Duck-ants told him.",
+     "Tiger wrote him a letter."
+    ],
+    "explain": "\"He had hidden in a cotton tree, and he had heard every word.\""
+   },
+   {
+    "type": "tf",
+    "q": "Tiger recognised Anansi because of his voice.",
+    "answer": "false",
+    "explain": "He saw the top of his head: \"There was only one person in the country with a bald spot like that.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the end of the story explain?",
+    "options": [
+     "why we find spiders on the ceiling",
+     "why tigers like mangoes",
+     "why termites eat wood"
+    ],
+    "explain": "\"Look up, in the corner of your ceiling.\" Anansi is a spider, and he's still hiding from Tiger."
+   }
+  ]
+ }
+}

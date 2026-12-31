@@ -1,0 +1,79 @@
+{
+ "place": "newyork",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Something Fake That Became Real",
+ "task": "Give a mini talk about **something invented that became real**: a made-up word, holiday, recipe or place, a joke that people took seriously, or something that your family pretended until it was true. Say **how it began**, **how it became real** and **what that tells us**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Rosemarie",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "Happy Bathrobe Day",
+  "parts": [
+   {
+    "label": "How it began",
+    "text": "In my family, November 9th is Bathrobe Day. If you've never heard of it, that's because my father made it up in the kitchen in Astoria when I was seven. It was raining, he'd forgotten to do the laundry, and we had nothing clean to wear. So he put on his most serious voice and said, \"Don't you kids know what today is?\"",
+    "note": "**Where and why** was it invented? Set the scene."
+   },
+   {
+    "label": "How it became real",
+    "text": "I went to school the next day and told everybody. The following year, two families on our block did it, too. Then the bakery put a teddy bear in a bathrobe in the window. By the time I was in high school, there was such a crowd in bathrobes on our corner that a bus driver stopped to ask if there'd been a fire. And here's my favorite part. A few years ago, a new neighbor explained Bathrobe Day to my father. She told him that it was an old tradition from Italy.",
+    "note": "**Step by step**: who believed it first, and who came next?"
+   },
+   {
+    "label": "What it tells us",
+    "text": "He didn't correct her. He just said, \"Is that so?\" And I've thought about it a lot, because at first I figured that it was a lie that got out of control. But every holiday must have started with somebody saying, \"Let's do that again next year.\" The lie was that it already existed. The rest was just people being nice to each other in slippers. So if there's something missing in your neighborhood, don't wait for it. Look serious, pick a date, and tell a seven-year-old.",
+    "note": "What does your story say about **how things become real**?"
+   }
+  ]
+ },
+ "useful": [
+  "If you've never heard of it, that's because…",
+  "…made it up",
+  "He put on his most serious voice and said…",
+  "By the following year,…",
+  "By the time I was…, there was such a…",
+  "And here's my favorite part.",
+  "Is that so?",
+  "At first I figured that…",
+  "Every… must have started with…"
+ ],
+ "think": [
+  "Has anybody in your family ever invented a word, a rule or a tradition?",
+  "Who was the first person who believed it?",
+  "At which moment did it stop being a joke?",
+  "Is it still fake, if everybody does it?"
+ ],
+ "cards": [
+  {
+   "label": "How it began",
+   "hint": "Where? Why?"
+  },
+  {
+   "label": "How it became real",
+   "hint": "Step by step"
+  },
+  {
+   "label": "What it tells us",
+   "hint": "So, what is real?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I explained why somebody invented it.",
+  "I showed step by step how other people joined in.",
+  "I said what my story tells us about real and fake.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Money works only because everybody believes in it. What else is like that?",
+  "Which invented holiday would your town need?",
+  "Is it all right to let somebody believe a harmless story?",
+  "How can you tell whether a surprising fact on the internet is true?"
+ ]
+}

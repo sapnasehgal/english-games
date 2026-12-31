@@ -1,0 +1,78 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Something I've Been Doing for Years",
+ "task": "Talk about **something that you've been doing for a long time**: a hobby, a sport, a family habit, a silly collection… Say **what it is and how long you've been doing it**, **how it started**, and **why you haven't stopped**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Soojin",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "One Photo of the Same Tree",
+  "parts": [
+   {
+    "label": "What and how long",
+    "text": "I've been taking photos of a tree since I was eight. It's always the same tree, and I take one photo every Sunday. So I've been doing it for six years, and I have more than three hundred pictures of one tree.",
+    "note": "**What** do you do? **How long** have you been doing it?"
+   },
+   {
+    "label": "How it started",
+    "text": "It started because I got a camera for my birthday, and I didn't know what to photograph. The tree is in front of our building, and it doesn't move, so it was easy! My brother has been laughing at me since then.",
+    "note": "**When** and **why** did you start?"
+   },
+   {
+    "label": "Why I go on",
+    "text": "Last winter, I put all the photos in one video. The leaves come and go, and in one picture you can see my grandfather waving. He's been waving every Sunday since then. That's why I won't stop. Thank you for listening.",
+    "note": "**Why** haven't you stopped?"
+   }
+  ]
+ },
+ "useful": [
+  "I've been …ing since I was…",
+  "I've been doing it for…",
+  "It started because…",
+  "At first,…",
+  "My family thinks that…",
+  "The best thing about it is…",
+  "I haven't stopped because…",
+  "Thank you for listening."
+ ],
+ "think": [
+  "What have you been doing for a long time?",
+  "When and why did you start?",
+  "Has it changed over the years? What do other people say?",
+  "Why haven't you stopped? Will you ever stop?"
+ ],
+ "cards": [
+  {
+   "label": "What and how long",
+   "hint": "for / since"
+  },
+  {
+   "label": "How it started",
+   "hint": "When? Why?"
+  },
+  {
+   "label": "Why I go on",
+   "hint": "The best thing about it"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I used **have been + -ing**.",
+  "I used **for** or **since** correctly.",
+  "I explained how it started and why I go on.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "How long have you been learning English? What has been the hardest part?",
+  "How do people get home late at night where you live?",
+  "Is it OK if a city uses information from people's phones? Why, or why not?",
+  "What have you been wanting to try for a long time?"
+ ]
+}

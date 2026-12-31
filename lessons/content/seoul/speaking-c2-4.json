@@ -1,0 +1,79 @@
+{
+ "place": "seoul",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "Who Decides What Counts as English?",
+ "task": "Discuss the question **\"Who decides what counts as English?\"** Teachers, dictionaries, native speakers, the internet, or you? Begin with **a word that somebody told you was wrong**, look at **both sides** (why rules help, and why they aren't enough), and give **your own answer**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Harin",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "My Mother's Handphone",
+  "parts": [
+   {
+    "label": "The wrong word",
+    "text": "When I was twelve, an exchange teacher put a red line through the word \"handphone.\" \"That isn't English,\" she wrote next to it, \"it's a cell phone.\" I took it home and showed it to my mother, who looked at the thing in her hand. \"But it's a phone,\" she said, \"and it's in my hand.\" I've been thinking about that conversation for fifteen years.",
+    "note": "Tell us about **one word** and the person who crossed it out."
+   },
+   {
+    "label": "Both sides",
+    "text": "Now, my teacher had a point. If I go to Chicago and ask for a handphone, I'll get a funny look. A language is a bit like a meeting place. It works only if most people turn up at the same spot. That's what rules are for. But who picked the spot? In Britain, that same object is a mobile, and nobody has ever put a red line through that. So the question wasn't really whether it was English. It was whose English. And there are far more people in the world who've learned English than people who were born into it. If all of us turned up at a different spot, that would be the spot.",
+    "note": "Give **both sides** a fair chance. A comparison will help you."
+   },
+   {
+    "label": "My answer",
+    "text": "So who decides? I'd say that nobody does, and everybody does, very slowly. A teacher can tell you what will be understood today, and you should listen, because you've got an exam on Thursday. A dictionary can tell you what was understood last year. But tomorrow is decided at bus stops, in kitchens and in group chats, by people who are in a hurry and take the nearest word. I looked up \"handphone\" the other day, by the way. It's in several dictionaries now, marked \"East Asian English.\" I took a picture of it, with my handphone, and sent it to my mother. She wrote back, \"I know.\"",
+    "note": "**Answer the question** in one sentence, then bring back your first example."
+   }
+  ]
+ },
+ "useful": [
+  "…put a red line through the word…",
+  "Now, my teacher had a point.",
+  "A language is a bit like…",
+  "But who picked the spot?",
+  "So the question wasn't really whether… It was…",
+  "I'd say that nobody does, and everybody does.",
+  "A dictionary can tell you…",
+  "But tomorrow is decided…",
+  "…by people who are in a hurry"
+ ],
+ "think": [
+  "Which word or phrase has somebody corrected, although everybody understood it?",
+  "When are strict rules really useful?",
+  "Does it matter that most people who speak English learned it as a second language?",
+  "Which mistake of today do you think will be correct in fifty years?"
+ ],
+ "cards": [
+  {
+   "label": "The wrong word",
+   "hint": "Who crossed it out?"
+  },
+  {
+   "label": "Both sides",
+   "hint": "Why rules? Whose rules?"
+  },
+  {
+   "label": "My answer",
+   "hint": "One clear sentence"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I started with a real example.",
+  "I gave both sides a fair chance.",
+  "I answered the question in one clear sentence.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should a dictionary ever take a word out again?",
+  "Are there words in your language that you'd like to protect from English?",
+  "Is it a mistake if everybody understands it?",
+  "Which word have you invented yourself, or with your friends?"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Letter",
+ "title": "A Thank-You That's a Little Late",
+ "task": "Write a **letter** to **somebody whom you never thanked properly**: a teacher, a bus driver, a neighbour, a doctor, a stranger… It can even be somebody from history. Explain **what they did**, **why you didn't thank them then**, **what it changed**, and **thank them now**. You don't have to send it (but you can!).",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Dear Driver of the Number 9",
+  "parts": [
+   {
+    "label": "Who and when",
+    "text": "Dear driver of the number 9 bus, You won't remember me. It was a Thursday in November, about four years ago, and I was the boy with the cello case that was taller than he was.",
+    "note": "Help the person to **remember** you. Where and when was it?"
+   },
+   {
+    "label": "What you did",
+    "text": "I was on my way to an audition, and I'd got on the wrong bus. When I realized it, I started crying, as quietly as I could. You didn't tell me off for not looking at the sign. You stopped, turned around in your seat, and asked where I needed to be. Then you apologized to the other passengers for making them late, and you drove me there. A whole bus, for one cello.",
+    "note": "**What exactly** did they do? Use small details."
+   },
+   {
+    "label": "Why I'm writing now",
+    "text": "I ran inside without saying thank you. I've felt bad about it ever since. I didn't get the place, by the way. I played terribly. But I kept thinking about you, and I decided that people who play badly are still worth stopping for. So I went on practising.",
+    "note": "Why **didn't** you say it then? What did it **change**?"
+   },
+   {
+    "label": "Thank you",
+    "text": "Thank you for turning that bus around. I'm playing in a concert on May 3, at seven. If you succeed in finding this letter, there's a seat for you in the front row. Yours sincerely, Tobias Reid",
+    "note": "**Say it now**, and finish in a memorable way."
+   }
+  ]
+ },
+ "useful": [
+  "You probably won't remember me.",
+  "It was about … years ago.",
+  "You didn't have to, but you insisted on…",
+  "I never thanked you for…",
+  "I've felt bad about it ever since.",
+  "Because of you,…",
+  "I'd like to apologize for not…",
+  "Thank you for…",
+  "Yours sincerely,"
+ ],
+ "think": [
+  "Whom would you like to thank? Where did you meet?",
+  "What did they do, exactly? What did they say?",
+  "Why didn't you thank them at the time?",
+  "How is your life a little different because of them?"
+ ],
+ "plan": [
+  {
+   "label": "Who and when",
+   "hint": "Help them to remember",
+   "starters": [
+    "You probably won't remember me.",
+    "It was…"
+   ]
+  },
+  {
+   "label": "What you did",
+   "hint": "The kind thing, with details",
+   "starters": [
+    "You didn't…",
+    "Then you…",
+    "You insisted on…"
+   ]
+  },
+  {
+   "label": "Why I'm writing now",
+   "hint": "Why so late? What changed?",
+   "starters": [
+    "I never thanked you for…",
+    "I've felt bad about…",
+    "So I…"
+   ]
+  },
+  {
+   "label": "Thank you",
+   "hint": "Say it + a memorable end",
+   "starters": [
+    "Thank you for…",
+    "If you ever…",
+    "Yours sincerely,"
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader can see the moment clearly.",
+  "I explained why I'm writing now.",
+  "I used at least three verbs with a preposition + **-ing** (*thank for, insist on, apologize for, succeed in…*).",
+  "The tone is warm and personal.",
+  "I began and ended the letter properly."
+ ],
+ "improve": "Find *Thank you for your help* or *You were kind* and say exactly what the person did (*Thank you for turning that bus around*)."
+}

@@ -1,0 +1,79 @@
+{
+ "place": "singapore",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "The Best Idea That Sounds Mad",
+ "task": "Present **an idea that sounds mad but might be brilliant**. It can be a real one that you've read about, or one of your own. Explain **what it is and why people laugh**, deal honestly with **the best argument against it**, and convince us that it **deserves a chance**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Rafiq",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The School Without a Bell",
+  "parts": [
+   {
+    "label": "The mad idea",
+    "text": "I'd like to abolish the bell. Not the lessons, not the teachers, just that noise. Eight times a day, for thirteen years, a machine tells you to stop thinking. When I suggested this to my old headmistress, she laughed so much that she had to put down her tea, and then the bell went, and she left in the middle of my sentence.",
+    "note": "What's the idea? Show us **why people laugh**."
+   },
+   {
+    "label": "The best argument against it",
+    "text": "Now, the best argument against it isn't \"We've always done it like this.\" That's not an argument, it's a habit. The best argument is this one: without a bell, some people will always be late, and the ones who suffer are the ones who are on time. And admittedly, that's a serious point. I was the kind of child who was always on time, and I'd have been furious. I also grant you that a bell is fair. It rings for everybody, whatever their marks are. That said, look at what else it does. It teaches you that somebody else is in charge of the clock. And then, at eighteen, we open the door, and we're surprised that you can't plan a Tuesday.",
+    "note": "Choose **the strongest objection**, not the weakest. Give it its due, then answer it."
+   },
+   {
+    "label": "Why it deserves a chance",
+    "text": "So here's what I'd propose. One school, one term, no bell. Just clocks, on every wall, big ones. A few schools have tried something like this, and what they report isn't chaos. It's that teachers finish their sentences. It may well fail. If it does, you've lost nothing, since you can switch the thing back on with one finger. But I keep thinking about that afternoon in the headmistress's office. She came back, you know, five minutes later. She stood in the door and said, \"I've just realised that I wanted to hear the end of that.\" Well, so did I. We'd both simply been trained.",
+    "note": "Make it **small and safe to try**. End with an image that brings your idea home."
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to abolish…",
+  "That's not an argument, it's a habit.",
+  "The best argument against it is this one:…",
+  "And admittedly, that's a serious point.",
+  "I also grant you that…",
+  "That said, look at…",
+  "So here's what I'd propose.",
+  "It may well fail. If it does,…",
+  "I keep thinking about…"
+ ],
+ "think": [
+  "Which rule or habit does nobody question, although it's rather strange?",
+  "What would a clever opponent say? What's right about it?",
+  "How could you test the idea cheaply, for a short time?",
+  "Which picture or scene would stay in people's minds?"
+ ],
+ "cards": [
+  {
+   "label": "The mad idea",
+   "hint": "Why people laugh"
+  },
+  {
+   "label": "The best argument against it",
+   "hint": "Give it its due"
+  },
+  {
+   "label": "Why it deserves a chance",
+   "hint": "Small + safe to try"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "I explained my idea in one or two clear sentences.",
+  "I chose the strongest argument against it and took it seriously.",
+  "I suggested a small, safe way to try it.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Which idea sounded mad a hundred years ago and is normal today?",
+  "Should a government explain everything it does, even if it frightens people?",
+  "Would you put your arm into a box of male mosquitoes? What would convince you?",
+  "Is it right to get rid of a whole species, if it makes people ill?"
+ ]
+}

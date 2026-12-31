@@ -1,0 +1,150 @@
+{
+ "place": "gibraltar",
+ "level": "C1",
+ "lesson": 4,
+ "title": "The Teenagers Who Break Boats",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Alec, who repairs rudders",
+  "script": "I've got a small boatyard, and I'll be honest with you: the orcas have been good for business. A rudder used to come in once a month. Then, all of a sudden, I had four in a week, and every one of them looked as if somebody had folded it. The owners all tell the story in the same way. First they're terrified, then they're furious, and then, usually when I've made the tea, they get out the phone and show me the video. And in the video, you can hear them! \"Look at that! Oh, look at him!\" They sound like children at the zoo. One lady told me that a young one had come up beside the boat with a piece of her rudder in its mouth and just looked at her. Like a dog with a stick. \"I know that I ought to be angry,\" she said, \"given that it cost me nine thousand pounds. But I think it wanted me to throw it.\" Now, I'm a practical man. If they carry on, I'll need a bigger workshop, and if they stop, I'll go back to fishing. I do have one theory, though. I've got twin boys of thirteen. They've broken a door, a window and my best saw. And nobody's ever asked me whether it was revenge.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do the boat owners' feelings change?",
+    "options": [
+     "Their fear turns into a kind of wonder.",
+     "Their curiosity turns into anger.",
+     "Their excitement turns into boredom."
+    ],
+    "explain": "First \"terrified\", then \"furious\", and then they show him the video with pride."
+   },
+   {
+    "type": "mcq",
+    "q": "What did the lady think that the young orca wanted?",
+    "options": [
+     "to play with her",
+     "to frighten her",
+     "to be fed by her"
+    ],
+    "explain": "\"I think it wanted me to throw it.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Alec hopes that the orcas will stop soon.",
+    "answer": "ng",
+    "explain": "He describes what he'd do in both cases, but he doesn't say what he hopes."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Alec mention his sons?",
+    "options": [
+     "to suggest that young ones break things without meaning harm",
+     "to complain about the price of new windows",
+     "to explain why he needs a bigger workshop"
+    ],
+    "explain": "They've broken a lot, \"And nobody's ever asked me whether it was revenge.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Teenagers Who Break Boats",
+  "paragraphs": [
+   "In May 2020, something began to push sailing boats around in the Strait of Gibraltar. The crews felt a bump, then another, and then the wheel started to turn by itself. When they looked over the side, they saw black and white backs. Orcas, also known as killer whales, were ramming the rudder, and they went on until it broke. Then they swam off, apparently satisfied. Since that spring, there have been more than seven hundred such encounters between Morocco and France, and several boats have sunk.",
+   "The internet had an explanation within hours. An old female, it was said, had once been injured by a boat, and now she was teaching the others to take revenge. It was a perfect story: it had a heroine, a crime and yachts. Millions of people were on the side of the whales. The only problem is that there's no evidence for it.",
+   "In 2024, a group of experts met in Madrid and went through everything that was known. They found that only about fifteen animals were responsible, most of them young. They noted that the whales approach slowly, take no interest in the people on board, and lose interest themselves as soon as the rudder is gone. Given that an adult orca can kill almost anything in the sea, this isn't what an attack looks like. The experts' report uses a different word: play. It even speaks of a \"fad\", on the grounds that orcas have been known to follow fashions before. In the 1980s, one population off the American coast spent a summer wearing dead salmon on their heads. Then they stopped.",
+   "Why boats, and why now? Nobody can be sure, but one part of the answer may be good news. For years, there was too little tuna in the strait, and the whales were busy finding their next meal. Since then, the fish have returned. Assuming that the experts are right, we're looking at a group of well-fed teenagers with a lot of free time on their hands. Or fins. It may have started with a single curious one that liked the bubbles behind a boat, then touched the thing that moved, and found that it moved back.",
+   "None of this is much comfort to a sailor at two in the morning. A game that ends with a helicopter isn't funny. But it matters what we call it, since the word decides what we do next. People who believe in revenge have suggested firecrackers and worse. The orcas of this region number about forty at most, and they're critically endangered. They can't afford a war, and in all probability, they don't know that anybody has declared one.",
+   "So the advice to sailors is to stay near the coast, keep moving if they can and, whatever they do, not to make it more exciting. Parents may recognise the method. As far as we know, no fashion in history has ever been ended by shouting. It ends, usually overnight, when everybody is doing it, or when somebody's mother is seen wearing the hat."
+  ],
+  "glossary": [
+   {
+    "word": "ramming",
+    "meaning": "hitting very hard on purpose",
+    "es": "embistiendo",
+    "ca": "envestint"
+   },
+   {
+    "word": "rudder",
+    "meaning": "the part at the back of a boat that steers it",
+    "es": "timón",
+    "ca": "timó"
+   },
+   {
+    "word": "encounters",
+    "meaning": "meetings, often unexpected",
+    "es": "encuentros",
+    "ca": "trobades"
+   },
+   {
+    "word": "evidence",
+    "meaning": "facts that show that something is true",
+    "es": "pruebas",
+    "ca": "proves"
+   },
+   {
+    "word": "fad",
+    "meaning": "a fashion that lasts only a short time",
+    "es": "moda pasajera",
+    "ca": "moda passatgera"
+   },
+   {
+    "word": "endangered",
+    "meaning": "in danger of dying out",
+    "es": "en peligro de extinción",
+    "ca": "en perill d'extinció"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer think of the story about revenge?",
+    "options": [
+     "It was popular because it was a good story.",
+     "It was confirmed by the experts in Madrid.",
+     "It was spread by the owners of the boats."
+    ],
+    "explain": "\"It was a perfect story\", but \"there's no evidence for it\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Which observation makes an attack unlikely?",
+    "options": [
+     "The whales ignore the people on the boats.",
+     "The whales always arrive in large groups.",
+     "The whales come only at night."
+    ],
+    "explain": "They \"take no interest in the people on board\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Orcas have copied one another's habits before.",
+    "answer": "true",
+    "explain": "In the 1980s, one population wore \"dead salmon on their heads\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The whales break the boats because they are hungry.",
+    "answer": "false",
+    "explain": "The tuna \"have returned\": the text speaks of \"well-fed teenagers\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The number of orcas in the region has grown since 2020.",
+    "answer": "ng",
+    "explain": "We learn that there are \"about forty at most\", but not whether the number has changed."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer say that \"it matters what we call it\"?",
+    "options": [
+     "A wrong word could lead people to harm the whales.",
+     "Scientists haven't agreed on a name yet.",
+     "Sailors need a word that everybody understands."
+    ],
+    "explain": "\"The word decides what we do next.\""
+   }
+  ]
+ }
+}

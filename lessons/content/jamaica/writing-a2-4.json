@@ -1,0 +1,83 @@
+{
+ "place": "jamaica",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "A New Animal",
+ "task": "Imagine that **a new animal** has come to live near your house. You can **invent** it! Write an **email** to a friend. Say **where you saw it**, **what it looks like** (*It's got…, It hasn't got…*), **what it eats or does**, and give it **a name**.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Sockodile",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Hi Tom, You won't believe this! There's a new animal in our garden. I saw it this morning behind the washing machine.",
+    "note": "Say **hello**. **Where** did you see it?"
+   },
+   {
+    "label": "The animal",
+    "text": "It's got a long green body and very short legs. It's got big ears, but it hasn't got any teeth. And listen to this: it eats socks! It has already eaten three. It only likes left socks, so now I've got one red foot and one blue foot.",
+    "note": "**What does it look like?** What does it eat or do?"
+   },
+   {
+    "label": "End",
+    "text": "I've called it the Sockodile. Have you got any old socks? Please bring them on Saturday! Love, Ivy",
+    "note": "Give it a **name** and ask your friend a question."
+   }
+  ]
+ },
+ "useful": [
+  "You won't believe this!",
+  "I saw it…",
+  "It's got a long / short…",
+  "It hasn't got any…",
+  "It's as big as a…",
+  "It eats…",
+  "I've called it…",
+  "Have you got…?"
+ ],
+ "think": [
+  "Where did you see the animal?",
+  "What has it got? (legs, ears, tail, colours)",
+  "What does it eat? What does it do all day?",
+  "What is a good name for it?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Hello + where?",
+   "starters": [
+    "Hi …, You won't believe this!",
+    "I saw…"
+   ]
+  },
+  {
+   "label": "The animal",
+   "hint": "What it's got + what it does",
+   "starters": [
+    "It's got…",
+    "It hasn't got…",
+    "It eats…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Name + question",
+   "starters": [
+    "I've called it…",
+    "Have you got…?"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said where I saw the animal.",
+  "I used **it's got** at least twice.",
+  "I used **it hasn't got**.",
+  "I said what it eats or does.",
+  "I asked my friend a question."
+ ],
+ "improve": "Compare your animal with something (for example: *It's as big as a banana*)."
+}

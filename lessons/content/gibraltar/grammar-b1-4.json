@@ -1,0 +1,130 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 4,
+ "title": "It's Safe, Isn't It?",
+ "topic": "question tags",
+ "explain": [
+  "A **question tag** is a short question at the end of a sentence. We use it to check something or to ask somebody to agree: *It's high, **isn't it?***",
+  "**Positive** sentence → **negative** tag. **Negative** sentence → **positive** tag: *You're ready, **aren't you?** You aren't afraid, **are you?***",
+  "Repeat the auxiliary verb (*be, have, can, will, should…*): *They've tested it, **haven't they?** We can go, **can't we?***",
+  "If there is no auxiliary, use **do, does** or **did**: *You like birds, **don't you?** She fell, **didn't she?***",
+  "Always use a pronoun in the tag: ***Zoe** is brave, isn't **she?*** Special: *I'm late, **aren't I?** Let's go, **shall we?***"
+ ],
+ "examples": [
+  {
+   "en": "It **isn't** dangerous, **is it**?",
+   "note": "negative → positive"
+  },
+  {
+   "en": "You **saw** the bird, **didn't you**?",
+   "note": "no auxiliary: did"
+  },
+  {
+   "en": "Your friends **will** come, **won't they**?",
+   "note": "will → won't"
+  },
+  {
+   "en": "**There's** a lift, **isn't there**?",
+   "note": "there stays in the tag"
+  }
+ ],
+ "es": "En español basta con *¿verdad?* o *¿no?*. En inglés, la coletilla cambia con el verbo: *It's high, **isn't it?** · You saw it, **didn't you?** · She can swim, **can't she?*** No digas *…, no?* al final.",
+ "ca": "En català n'hi ha prou amb *oi?* o *no?*. En anglès, la cua canvia amb el verb: *It's high, **isn't it?** · You saw it, **didn't you?** · She can swim, **can't she?*** No diguis *…, no?* al final.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "You're coming with us, ___?",
+   "options": [
+    "aren't you",
+    "are you",
+    "don't you"
+   ],
+   "explain": "Positive → negative: **aren't you**."
+  },
+  {
+   "type": "mcq",
+   "q": "She doesn't eat meat, ___?",
+   "options": [
+    "does she",
+    "doesn't she",
+    "is she"
+   ],
+   "explain": "Negative → positive: **does she**."
+  },
+  {
+   "type": "mcq",
+   "q": "They went home early, ___?",
+   "options": [
+    "didn't they",
+    "weren't they",
+    "don't they"
+   ],
+   "explain": "*went* is past simple: **didn't they**."
+  },
+  {
+   "type": "gap",
+   "q": "You haven't got a pen, ___ you?",
+   "answer": "have",
+   "explain": "Negative → positive: **have you**."
+  },
+  {
+   "type": "gap",
+   "q": "It was a lovely day, wasn't ___?",
+   "answer": "it",
+   "explain": "Use a pronoun: **wasn't it**."
+  },
+  {
+   "type": "gap",
+   "q": "We should call her, ___ we?",
+   "answer": "shouldn't",
+   "explain": "should → **shouldn't**."
+  },
+  {
+   "type": "fix",
+   "q": "You like chocolate, isn't it?",
+   "answer": "You like chocolate, don't you?",
+   "explain": "*like* has no auxiliary, so use **don't you**."
+  },
+  {
+   "type": "fix",
+   "q": "Your brother can drive, can't your brother?",
+   "answer": "Your brother can drive, can't he?",
+   "explain": "Use a pronoun in the tag."
+  },
+  {
+   "type": "order",
+   "words": [
+    "You",
+    "aren't",
+    "afraid",
+    "of",
+    "heights,",
+    "are",
+    "you"
+   ],
+   "answer": "You aren't afraid of heights, are you",
+   "accept": [
+    "You aren't afraid of heights, are you?"
+   ],
+   "explain": "Negative sentence → positive tag."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "opened",
+    "it",
+    "in",
+    "March,",
+    "didn't",
+    "they"
+   ],
+   "answer": "They opened it in March, didn't they",
+   "accept": [
+    "They opened it in March, didn't they?"
+   ],
+   "explain": "Past simple → **didn't they**."
+  }
+ ]
+}

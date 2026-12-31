@@ -1,0 +1,79 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "What Does Good Care Look Like?",
+ "task": "Give a mini talk about **good care**: a time when **somebody looked after you** (or when you looked after somebody: a person, an animal, even a plant). Tell us **what happened**, **what the person did that really helped** and **what you've learned about looking after others**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Matthias",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "Toast with the Corners Cut Off",
+  "parts": [
+   {
+    "label": "What happened",
+    "text": "When I was ten, I had the flu, a proper one, and my parents were both away for work. So my great-uncle came to look after me. He was a retired sailor, he'd never had children, and he looked at me in the way in which you'd look at a boat with a hole in it.",
+    "note": "**Who** needed care, and who gave it?"
+   },
+   {
+    "label": "What really helped",
+    "text": "Now, he didn't do any of the usual things. He didn't put his hand on my forehead or ask me every ten minutes how I felt. Rather than fussing, he sat down on the floor with his back against my bed and repaired a clock. All day. He was just there, breathing and swearing quietly. And every two hours, he brought me toast with the corners cut off. I asked him why, and he said, \"In a storm, corners hurt.\" I've no idea whether that makes sense. But I ate the toast.",
+    "note": "Look for **the small thing** that made the difference."
+   },
+   {
+    "label": "What I've learned",
+    "text": "I've thought about it since, because I work with old people now. And I think that good care isn't so much doing things as staying. Anybody can bring a pill. It's more difficult to sit on the floor and mend a clock. When somebody on my ward has a bad day, I don't ask, \"How are we feeling?\" I take some work with me, I sit down, and I'm quiet. Sooner or later, they start to talk. And if they're hungry, I cut off the corners. Nobody has ever asked me why.",
+    "note": "What's **your definition** of good care? Where do you use it today?"
+   }
+  ]
+ },
+ "useful": [
+  "…a proper one",
+  "He looked at me in the way in which you'd…",
+  "He didn't do any of the usual things.",
+  "Rather than fussing, he…",
+  "And every two hours,…",
+  "I've no idea whether that makes sense, but…",
+  "Good care isn't so much… as…",
+  "Anybody can… It's more difficult to…",
+  "Sooner or later,…"
+ ],
+ "think": [
+  "Who looked after you when you were ill, sad or far from home?",
+  "What did they do that nobody had told them to do?",
+  "What do people do that's meant to help, but doesn't?",
+  "Whom or what do you look after? What have you learned?"
+ ],
+ "cards": [
+  {
+   "label": "What happened",
+   "hint": "Who? When?"
+  },
+  {
+   "label": "What really helped",
+   "hint": "One small thing"
+  },
+  {
+   "label": "What I've learned",
+   "hint": "My definition of good care"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I described one real situation.",
+  "I found the small thing that made the difference.",
+  "I said what good care means to me.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Should rich people do the simplest jobs one day a week, like the knights?",
+  "Could a robot look after people well? What would be missing?",
+  "Is it harder to look after somebody or to let somebody look after you?",
+  "What makes a hospital, a school or a café feel friendly?"
+ ]
+}

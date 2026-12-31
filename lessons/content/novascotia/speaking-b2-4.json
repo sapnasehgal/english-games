@@ -1,0 +1,78 @@
+{
+ "place": "novascotia",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Somebody I Never Thanked",
+ "task": "Tell us about **somebody who helped you and never got a proper thank-you**. Say **who it was and what they did**, **why you never thanked them**, and **what you'd say to them today**. Choose something that you're happy to share. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Bridget",
+  "accent": "en-US",
+  "gender": "female",
+  "title": "The Man with the Ladder",
+  "parts": [
+   {
+    "label": "What they did",
+    "text": "When I was nine, my kite got stuck in the tallest tree in the park. I'd made it myself out of my mother's best tablecloth, and she didn't know. A man was painting the fence nearby. I didn't ask him for help. He just put down his brush, carried his ladder over and climbed up. It took him twenty minutes.",
+    "note": "**Who** was it? What did they do for you?"
+   },
+   {
+    "label": "Why I said nothing",
+    "text": "He came down with leaves in his hair and the kite in his hand. And I grabbed it and ran, because it was getting dark and I was afraid of being caught with the tablecloth. I heard him laughing behind me.",
+    "note": "**Why** didn't you thank them?"
+   },
+   {
+    "label": "What I'd say now",
+    "text": "I'd like to apologize for running away. And I'd thank him for not asking any questions, because that was the kindest part. My mother found out, by the way. It had green paint on it. These days, when I see a kid in trouble, I try to help without making a speech. Thank you.",
+    "note": "What would you **say today**? What do you do differently?"
+   }
+  ]
+ },
+ "useful": [
+  "When I was…,",
+  "I didn't ask him for help.",
+  "She insisted on…",
+  "I never thanked them for…",
+  "I was afraid of…",
+  "I'd like to apologize for…",
+  "The kindest part was…",
+  "These days, I try to…"
+ ],
+ "think": [
+  "Who helped you? What was the situation?",
+  "What did they do, exactly?",
+  "Why didn't you say thank you?",
+  "What would you say if you met them tomorrow?"
+ ],
+ "cards": [
+  {
+   "label": "What they did",
+   "hint": "Who, where, what?"
+  },
+  {
+   "label": "Why I said nothing",
+   "hint": "Shy? Afraid? In a hurry?"
+  },
+  {
+   "label": "What I'd say now",
+   "hint": "Thank you for …ing"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained what the person did.",
+  "I used a verb + preposition + **-ing** at least twice.",
+  "I said what I'd tell them today.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Is it ever too late to say thank you?",
+  "Do people in your country say thank you a lot? When do they not say it?",
+  "Is a big tree a good present? What would you send to a city?",
+  "How do you feel when somebody forgets to thank you?"
+ ]
+}

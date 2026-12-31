@@ -1,0 +1,146 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 4,
+ "title": "The Quiet Island",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Mr Lim, who drives a small boat to Pulau Ubin",
+  "script": "Hello, hello! Are you going to Pulau Ubin? Good! When do we leave? When we have twelve people. How many are you? Four? Then we need eight more. Sit down, sit down! How long does it take? Only ten minutes. How much is it? Four dollars each. And your bicycle is two dollars more, but your teddy bear is free! How often do I go? All day, from morning to evening. My father had this boat before me, so I know every wave. Oh, look, here comes a school group. Now we are thirty-two! OK, twelve in my boat, please. Hold your hats. Let's go!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "When does the boat leave?",
+    "options": [
+     "when there are twelve people",
+     "every ten minutes",
+     "at twelve o'clock"
+    ],
+    "explain": "\"When do we leave? When we have twelve people.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How long does it take to get to the island?",
+    "options": [
+     "ten minutes",
+     "twelve minutes",
+     "one hour"
+    ],
+    "explain": "\"How long does it take? Only ten minutes.\""
+   },
+   {
+    "type": "tf",
+    "q": "It costs two dollars more to take a bicycle.",
+    "answer": "true",
+    "explain": "\"Your bicycle is two dollars more.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who had the boat before Mr Lim?",
+    "options": [
+     "his father",
+     "a school",
+     "his brother"
+    ],
+    "explain": "\"My father had this boat before me.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "Ten Minutes from the City",
+  "paragraphs": [
+   "Singapore is famous for its tall buildings and busy streets. But take a small boat for ten minutes, and you are in a different world. The island is called Pulau Ubin. There are no tall buildings here, and no traffic lights!",
+   "How do people get around? Most visitors rent a bicycle. They ride past old wooden houses, tall trees and quiet lakes. How deep are the lakes? Very deep! They were once big holes where workers cut stone. Later, the holes filled with water.",
+   "How many people live on Ubin? In the 1970s, there were more than two thousand. Today, there are only a few. Their life isn't always easy. They don't get water or electricity from the city, so they use wells and their own machines. But they have something that people in the city don't have: silence.",
+   "How often do the boats go? They leave when they are full, so nobody looks at a clock. How far is it from the city? Only a few kilometres. But for many visitors, it feels like fifty years!"
+  ],
+  "glossary": [
+   {
+    "word": "traffic lights",
+    "meaning": "red, yellow and green lights on a street",
+    "es": "semáforo",
+    "ca": "semàfor"
+   },
+   {
+    "word": "rent",
+    "meaning": "pay to use something for a short time",
+    "es": "alquilar",
+    "ca": "llogar"
+   },
+   {
+    "word": "deep",
+    "meaning": "going a long way down",
+    "es": "profundo",
+    "ca": "profund"
+   },
+   {
+    "word": "wells",
+    "meaning": "deep holes in the ground with water in them",
+    "es": "pozos",
+    "ca": "pous"
+   },
+   {
+    "word": "silence",
+    "meaning": "when there is no noise",
+    "es": "silencio",
+    "ca": "silenci"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do most visitors get around the island?",
+    "options": [
+     "by bicycle",
+     "by bus",
+     "on foot"
+    ],
+    "explain": "\"Most visitors rent a bicycle.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What were the lakes before?",
+    "options": [
+     "holes where people cut stone",
+     "swimming pools",
+     "rice fields"
+    ],
+    "explain": "\"They were once big holes where workers cut stone.\""
+   },
+   {
+    "type": "tf",
+    "q": "More people live on Ubin now than in the 1970s.",
+    "answer": "false",
+    "explain": "\"In the 1970s, there were more than two thousand. Today, there are only a few.\""
+   },
+   {
+    "type": "tf",
+    "q": "The people on the island get their water from the city.",
+    "answer": "false",
+    "explain": "\"They don't get water or electricity from the city.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When do the boats leave?",
+    "options": [
+     "when they are full",
+     "every hour",
+     "early in the morning"
+    ],
+    "explain": "\"They leave when they are full.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer like about the island?",
+    "options": [
+     "It is quiet.",
+     "It is modern.",
+     "It is cheap."
+    ],
+    "explain": "\"They have something that people in the city don't have: silence.\""
+   }
+  ]
+ }
+}

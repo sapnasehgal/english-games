@@ -1,0 +1,77 @@
+{
+ "place": "seoul",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "Good Manners at My House",
+ "task": "Every home has its own rules! Tell us about **good manners at your house**. Say **what guests should do**, **what they shouldn't do** and **which rule is the funniest or the most important**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  30,
+  60
+ ],
+ "model": {
+  "speaker": "Mateo",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "Don't Sit in That Chair!",
+  "parts": [
+   {
+    "label": "Do",
+    "text": "Welcome to my house! First, you should say hello to everybody, and we are nine people. You should also say hello to the dog. He's waiting for it.",
+    "note": "What **should** guests do?"
+   },
+   {
+    "label": "Don't",
+    "text": "You shouldn't sit in the green chair. It's my grandfather's chair, and he always knows. And you shouldn't ask my sister about her exam.",
+    "note": "What **shouldn't** they do?"
+   },
+   {
+    "label": "The best rule",
+    "text": "The most important rule is this one: when my dad sings in the kitchen, you should sing with him. It's horrible, but it's fun! Thank you for listening.",
+    "note": "Which rule is the **funniest** or the most **important**?"
+   }
+  ]
+ },
+ "useful": [
+  "Welcome to my house!",
+  "First, you should…",
+  "You should also…",
+  "You shouldn't…, because…",
+  "The most important rule is…",
+  "The funniest rule is…",
+  "Thank you for listening!"
+ ],
+ "think": [
+  "What should guests do when they come in?",
+  "What should they do at the table?",
+  "What shouldn't they do?",
+  "Which rule is funny or very important?"
+ ],
+ "cards": [
+  {
+   "label": "Do",
+   "hint": "2 things guests should do"
+  },
+  {
+   "label": "Don't",
+   "hint": "1 or 2 things"
+  },
+  {
+   "label": "The best rule",
+   "hint": "Funny or important"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 30 seconds.",
+  "I used **should** at least twice.",
+  "I used **shouldn't**.",
+  "I said which rule is the funniest or the most important.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What should a visitor to your country know?",
+  "Do you take off your shoes at home? Why, or why not?",
+  "What are bad manners at the table in your country?",
+  "Should people use their phones at dinner?"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "place": "gibraltar",
+ "level": "B2",
+ "lesson": 4,
+ "title": "Because of a Monkey",
+ "topic": "because of, due to, as, since, so as not to",
+ "explain": [
+  "**because** + subject + verb, but **because of** + noun: *We were late **because it rained** / **because of the rain**.*",
+  "**due to** + noun is more formal. You often see it on signs and in the news: *The flight was cancelled **due to** fog.*",
+  "**as** and **since** can also mean *because*. The listener often knows the reason already: ***Since** you're here, you can help me.*",
+  "**so as not to** (formal: **in order not to**) + verb = to avoid something: *He whispered **so as not to wake** her.* (not *for not wake*)",
+  "Don't use a verb straight after **because of** or **due to**. Use a noun, an **-ing** form or **the fact that**: *…**due to the fact that** he was British.*"
+ ],
+ "examples": [
+  {
+   "en": "**Because of** the wind, the boats stayed in the harbour.",
+   "note": "because of + noun"
+  },
+  {
+   "en": "**As** nobody answered, I went home.",
+   "note": "as = because"
+  },
+  {
+   "en": "The museum is closed **due to** repairs.",
+   "note": "formal, on signs"
+  },
+  {
+   "en": "She took off her shoes **so as not to make** a noise.",
+   "note": "to avoid a noise"
+  }
+ ],
+ "es": "*a causa de / debido a* = *because of, due to* + nombre. *Como / Ya que* (al principio) = ***As** / **Since***: *Como era tarde…* = *As it was late…* (no *How it was late*). *para no despertarla* = ***so as not to** wake her* (no *for not wake*).",
+ "ca": "*a causa de / degut a* = *because of, due to* + nom. *Com que* = ***As** / **Since***: *Com que era tard…* = *As it was late…* (no *How it was late*). *per no despertar-la* = ***so as not to** wake her* (no *for not wake*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The match was cancelled ___ the snow.",
+   "options": [
+    "because of",
+    "because",
+    "since"
+   ],
+   "explain": "**because of** + noun."
+  },
+  {
+   "type": "mcq",
+   "q": "___ it was my birthday, I didn't have to wash up.",
+   "options": [
+    "Since",
+    "Due to",
+    "Because of"
+   ],
+   "explain": "**Since** + subject + verb = because."
+  },
+  {
+   "type": "mcq",
+   "q": "We spoke quietly so as ___ the baby.",
+   "options": [
+    "not to wake",
+    "to not waking",
+    "don't wake"
+   ],
+   "explain": "**so as not to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "The road is closed ___ to an accident.",
+   "answer": "due",
+   "explain": "**due to** + noun."
+  },
+  {
+   "type": "gap",
+   "q": "___ of you, I found my passport. Thank you!",
+   "answer": "Because",
+   "explain": "**Because of** + pronoun."
+  },
+  {
+   "type": "gap",
+   "q": "I wrote it down so as not ___ forget it.",
+   "answer": "to",
+   "explain": "**so as not to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "How it was late, we took a taxi.",
+   "answer": "As it was late, we took a taxi.",
+   "accept": [
+    "Since it was late, we took a taxi.",
+    "Because it was late, we took a taxi."
+   ],
+   "explain": "To give a reason at the beginning, use **As** or **Since**."
+  },
+  {
+   "type": "fix",
+   "q": "We stayed at home because of it was raining.",
+   "answer": "We stayed at home because it was raining.",
+   "accept": [
+    "We stayed at home because of the rain."
+   ],
+   "explain": "**because** + subject + verb, but **because of** + noun."
+  },
+  {
+   "type": "order",
+   "words": [
+    "As",
+    "we",
+    "had",
+    "no",
+    "money,",
+    "we",
+    "walked",
+    "home"
+   ],
+   "answer": "As we had no money, we walked home",
+   "accept": [
+    "As we had no money, we walked home."
+   ],
+   "explain": "**As** + subject + verb = because."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "left",
+    "early",
+    "so",
+    "as",
+    "not",
+    "to",
+    "miss",
+    "the",
+    "train"
+   ],
+   "answer": "He left early so as not to miss the train",
+   "accept": [
+    "He left early so as not to miss the train."
+   ],
+   "explain": "**so as not to** + verb."
+  }
+ ]
+}

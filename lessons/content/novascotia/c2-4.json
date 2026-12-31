@@ -1,0 +1,156 @@
+{
+ "place": "novascotia",
+ "level": "C2",
+ "lesson": 4,
+ "title": "The Goat That Ate the Map",
+ "listening": {
+  "accent": "en-US",
+  "gender": "male",
+  "speaker": "Wendell, who delivers sailboats",
+  "script": "People buy a boat in Florida and live in Halifax, and somebody has to bring it up the coast. That's me. Alone, mostly, because I've tried company. The first fellow talked his way onto the boat by telling me that he'd sailed since he was a boy. By the second night, he'd eaten his way through six days of food and wept his way through the rest. I put him off in Virginia. After that, I took my cousin's dog. Everybody said, \"A dog, Wendell, what could be better?\" I'll tell you what could be better: a dog that knows a boat isn't a tree. So now I go by myself, and people always ask whether it's lonely. The truth is that it's crowded. You start with the radio, then you're chatting to the kettle, and by the fourth day you're having a proper argument with the autopilot, and losing. I sang my way across the Bay of Fundy once in thick fog, all the hymns I knew, so that anyone out there would hear me coming. When it lifted, there was a lobster boat right alongside. The skipper had turned his engine off. He said, \"Don't stop, bud. We were just getting to the good one.\" Best audience I ever had. I still don't know how long they'd been there.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How did Wendell's first companion get the job?",
+    "options": [
+     "by making himself sound experienced",
+     "by offering to cook on board",
+     "by paying for his part of the trip"
+    ],
+    "explain": "He \"talked his way onto the boat by telling me that he'd sailed since he was a boy\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The dog fell into the water.",
+    "answer": "ng",
+    "explain": "We only learn that the dog didn't know that \"a boat isn't a tree\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does Wendell mean by \"it's crowded\"?",
+    "options": [
+     "He ends up talking to the things around him.",
+     "There is very little space on a small boat.",
+     "He keeps meeting other boats on the way."
+    ],
+    "explain": "First the kettle, then \"a proper argument with the autopilot\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why had the lobster boat stopped its engine?",
+    "options": [
+     "The crew were enjoying the singing.",
+     "The crew needed help in the fog.",
+     "The crew were afraid of an accident."
+    ],
+    "explain": "\"Don't stop, bud. We were just getting to the good one.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-US",
+  "title": "The Goat That Ate the Map",
+  "paragraphs": [
+   "In April 1895, a sea captain who had lost his last ship and couldn't find another sailed out of Boston in an old boat that he had rebuilt with his own hands. He was fifty-one, he had been born on a cold mountain in Nova Scotia, and he had left school at ten. More than three years and forty-six thousand miles later, Joshua Slocum came back. He was the first person who had ever sailed around the world alone. Then he sat down and wrote a book about it, and that may have been the greater miracle, because it's funny.",
+   "Slocum had dealt with storms, fever and real pirates, whom he had escaped off the coast of Morocco. None of this prepared him for the island of St. Helena, where a kind American, in what the captain calls \"an evil moment,\" gave him a goat.",
+   "> He urged that the animal, besides being useful, would be as companionable as a dog. I soon found that my sailing-companion, this sort of dog with horns, had to be tied up entirely.",
+   "The goat had other plans. It chewed its way through one rope after another, and then it began on the contents of the ship:",
+   "> He was the worst pirate I met on the whole voyage. He began depredations by eating my chart of the West Indies, in the cabin, one day, while I was about my work for'ard, thinking that the critter was securely tied on deck by the pumps. Alas! there was not a rope in the sloop proof against that goat's awful teeth![1]",
+   "Notice who gets the big words. Depredations are what armies commit. A storm, in this book, is usually mentioned in passing, as one might mention a neighbour, whereas a goat in a cabin is given the language of the Old Testament. Slocum calls him \"this incarnation of evil.\" It's the oldest trick in comedy, small things in enormous clothes, and it works all the better because the man who's performing it is standing on his own deck, a thousand miles from anybody who could laugh.",
+   "> Next the goat devoured my straw hat, and so when I arrived in port I had nothing to wear ashore on my head. This last unkind stroke decided his fate.",
+   "The goat was put ashore on Ascension Island. He more or less arranged it himself: he jumped into the first boat that came alongside, and refused to leave it. The captain had been outwitted at last. But the best joke was still to come, and it took a month. Nearing the Caribbean at night, without the map that was now part of a goat, Slocum saw white flashes ahead, as regular as breaking waves. A coral reef! He fought his way clear of it for hours, talking to his boat, waiting for the crash. Finally, a bigger wave lifted him up, and he saw what he had been running away from. It was the beam of the lighthouse on Trinidad, thirty miles off.",
+   "Somebody less honest would have left that page out. Slocum put in every detail, including the wish to nail the goat's skin to the deck. That's what makes him such good company, more than a century later. He sailed his way around the planet, but he knew that he'd been made a fool of by a lamp, a hat and a goat, and he seems to have found it at least as remarkable as the rest."
+  ],
+  "footnotes": [
+   "[1] From Joshua Slocum, Sailing Alone Around the World (1900). \"For'ard\" (forward) means at the front of the boat, \"critter\" is an informal word for an animal, and a \"sloop\" is a sailing boat with one mast. \"Proof against\" means strong enough to resist."
+  ],
+  "glossary": [
+   {
+    "word": "companionable",
+    "meaning": "friendly, good to be with",
+    "es": "sociable, buena compañía",
+    "ca": "sociable, bona companyia"
+   },
+   {
+    "word": "chart",
+    "meaning": "a map of the sea",
+    "es": "carta de navegación",
+    "ca": "carta de navegació"
+   },
+   {
+    "word": "in passing",
+    "meaning": "quickly, while talking about something else",
+    "es": "de pasada",
+    "ca": "de passada"
+   },
+   {
+    "word": "devoured",
+    "meaning": "ate quickly and completely",
+    "es": "devoró",
+    "ca": "va devorar"
+   },
+   {
+    "word": "outwitted",
+    "meaning": "beaten by somebody cleverer",
+    "es": "vencido en astucia",
+    "ca": "vençut en astúcia"
+   },
+   {
+    "word": "reef",
+    "meaning": "a line of rocks or coral near the surface of the sea",
+    "es": "arrecife",
+    "ca": "escull"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer consider \"the greater miracle\"?",
+    "options": [
+     "that Slocum could write such an amusing book",
+     "that Slocum survived the storms",
+     "that Slocum rebuilt an old boat"
+    ],
+    "explain": "\"That may have been the greater miracle, because it's funny.\""
+   },
+   {
+    "type": "mcq",
+    "q": "According to the writer, how does Slocum's humour work?",
+    "options": [
+     "He describes trivial things in grand language.",
+     "He exaggerates the dangers of the sea.",
+     "He makes fun of the people he met."
+    ],
+    "explain": "\"It's the oldest trick in comedy, small things in enormous clothes\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Slocum punished the goat by leaving him on St. Helena.",
+    "answer": "false",
+    "explain": "The goat came from St. Helena and \"was put ashore on Ascension Island\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The missing map had something to do with the mistake near Trinidad.",
+    "answer": "true",
+    "explain": "He was sailing \"without the map that was now part of a goat\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Slocum later bought another goat.",
+    "answer": "ng",
+    "explain": "The text says nothing about other goats."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does the writer trust Slocum?",
+    "options": [
+     "He tells us about his most embarrassing moments.",
+     "He gives exact dates and distances.",
+     "His story was confirmed by other captains."
+    ],
+    "explain": "\"Somebody less honest would have left that page out.\""
+   }
+  ]
+ }
+}

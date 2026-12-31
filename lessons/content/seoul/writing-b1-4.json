@@ -1,0 +1,95 @@
+{
+ "place": "seoul",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "A Better Way to Get Around",
+ "task": "Your town's website wants **articles** from young people: **\"How can we make it easier to get around?\"** Write about **one problem** that has been bothering people **for a long time** (a dangerous crossing, no night bus, no bike lane…) and **your idea** for a solution. Who would it help?",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Give Us the Snail Bus!",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Have you ever tried to get up Castle Hill with a shopping bag? My grandmother has been doing it twice a week for forty years.",
+    "note": "Get your readers' **attention**: a question, a number or a person."
+   },
+   {
+    "label": "The problem",
+    "text": "The bus stops at the bottom, and then there are 212 steps. People have been complaining about it since I was in kindergarten. In winter, the steps are icy, so some of our neighbors just stay at home.",
+    "note": "Explain the **problem**. How long has it been going on? Who has it?"
+   },
+   {
+    "label": "My idea",
+    "text": "My idea is simple: a small electric bus that goes up and down the hill every fifteen minutes. We could call it the Snail, because it doesn't have to be fast. We could ask people when they need it, so it wouldn't drive around empty.",
+    "note": "Describe **your idea** and how it would work."
+   },
+   {
+    "label": "End",
+    "text": "The Snail would help older people, parents with babies, and tired students. I've been drawing pictures of it all week. All we need now is a yes!",
+    "note": "**Who** would it help? Finish with a strong last sentence."
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever tried to…?",
+  "People have been complaining about it for / since…",
+  "The problem is that…",
+  "My idea is simple:",
+  "We could…",
+  "It would help…",
+  "It doesn't have to be…",
+  "All we need now is…"
+ ],
+ "think": [
+  "What makes it hard to get around in your town?",
+  "How long has this been a problem? Who has been waiting for a change?",
+  "What is your idea? How would it work?",
+  "Who would it help, and how?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Get their attention",
+   "starters": [
+    "Have you ever tried to…?",
+    "Every day,…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "What, who, how long",
+   "starters": [
+    "People have been … for…",
+    "The problem is that…"
+   ]
+  },
+  {
+   "label": "My idea",
+   "hint": "How it would work",
+   "starters": [
+    "My idea is simple:…",
+    "We could…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Who it would help + a strong ending",
+   "starters": [
+    "It would help…",
+    "All we need now is…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article has a title and an interesting start.",
+  "I explained one problem clearly.",
+  "I used **have / has been + -ing** at least twice.",
+  "I used **for** and **since** correctly.",
+  "I explained my idea and who it would help."
+ ],
+ "improve": "Give your idea a name that people will remember (for example: *the Snail Bus*)."
+}

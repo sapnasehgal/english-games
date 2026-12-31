@@ -1,0 +1,99 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "The Best Presents Don't Cost Much",
+ "task": "Your school magazine wants **articles** with the title **\"The best presents don't cost much\"**. Write about **a present that somebody gave you, or that you gave somebody**, and that cost little or nothing. Say **what it was**, **why it was special** and **what makes a good present**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "The Best Presents Don't Cost Much",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Have you ever got a present that cost nothing? I have, and I still use it every week.",
+    "note": "Start with a **question** or a surprise."
+   },
+   {
+    "label": "The present",
+    "text": "When I was eleven, I broke my leg and had to stay in bed all summer. My cousin Bruno had no money, but he brought me an envelope. Inside, there were ten small cards. On each one, he had written a promise: \"I'll read you a chapter\", \"I'll teach you a card trick\", \"I'll lend you my dog for an afternoon\".",
+    "note": "Describe the present. Use *give, bring, lend, teach* + **person + thing**."
+   },
+   {
+    "label": "Why it was special",
+    "text": "He kept every promise. The dog was the best one, of course, although she ate my sandwich. Nobody else had given me something that I could look forward to.",
+    "note": "Say **why** it was better than something expensive."
+   },
+   {
+    "label": "End",
+    "text": "In my opinion, a good present shows people that you've thought about them. So don't buy your best friend another candle. Give them a promise, and then keep it!",
+    "note": "What makes a **good present**? Give your readers some advice."
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever got a present that…?",
+  "When I was…,",
+  "She gave / brought me…",
+  "He gave it to me because…",
+  "It cost nothing, but…",
+  "Nobody else had…",
+  "In my opinion, a good present…",
+  "So don't buy your friends…",
+  "Give them…"
+ ],
+ "think": [
+  "Which present do you remember best? Who gave it to whom?",
+  "What did it look like? How much did it cost?",
+  "Why was it special? What happened next?",
+  "What makes a good present?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "A question or a surprise",
+   "starters": [
+    "Have you ever…?",
+    "The best present I ever got was…"
+   ]
+  },
+  {
+   "label": "The present",
+   "hint": "Who, what, when",
+   "starters": [
+    "When I was…,",
+    "… gave me…",
+    "Inside, there was…"
+   ]
+  },
+  {
+   "label": "Why it was special",
+   "hint": "What was better than money?",
+   "starters": [
+    "It was special because…",
+    "I still…",
+    "Nobody else had…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Your opinion + advice",
+   "starters": [
+    "In my opinion, a good present…",
+    "So don't…",
+    "Give them…"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article starts in an interesting way.",
+  "I described one present with clear details.",
+  "I used two objects correctly (for example: *gave me a card* or *gave a card to me*).",
+  "I explained why it was special.",
+  "I finished with my opinion or some advice."
+ ],
+ "improve": "Find one sentence with *give* and try a stronger verb: *lend, bring, offer, promise, teach*."
+}

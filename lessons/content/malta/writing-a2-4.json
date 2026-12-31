@@ -1,0 +1,83 @@
+{
+ "place": "malta",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The First Time I Tried…",
+ "task": "Have you ever tried **something new**: a strange food, a sport, a dance, a job at home? Write a **short story** about it. **What** did you try? **Where** were you? **What happened**, and **how did you feel**? Your story can be true or invented.",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "The Snails",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Have you ever eaten snails? I have! It was in France, last summer, at my uncle's house.",
+    "note": "**What** did you try? **Where** and **when**?"
+   },
+   {
+    "label": "What happened",
+    "text": "My uncle put a big plate on the table. My sister screamed and ran into the garden. I closed my eyes and put one in my mouth. It was hot, soft and full of garlic. I opened one eye. Then I took another one, and another one!",
+    "note": "**What happened?** Use the past simple."
+   },
+   {
+    "label": "End",
+    "text": "Now I love snails, but my sister has never tried them. She says, \"They carry their house. Leave them alone!\"",
+    "note": "**How** did you feel? Do you still do it now?"
+   }
+  ]
+ },
+ "useful": [
+  "Have you ever…?",
+  "It was last…",
+  "At first, I was…",
+  "Then I…",
+  "It was too / very…",
+  "I've never…",
+  "Now I…",
+  "I'll never forget it!"
+ ],
+ "think": [
+  "What did you try for the first time?",
+  "Where were you? Who was with you?",
+  "What happened?",
+  "Do you want to do it again?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "What, where, when",
+   "starters": [
+    "Have you ever…?",
+    "It was…"
+   ]
+  },
+  {
+   "label": "What happened",
+   "hint": "The story",
+   "starters": [
+    "First,…",
+    "Then…",
+    "Suddenly,…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "How did you feel?",
+   "starters": [
+    "Now I…",
+    "I've never…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said what I tried, where and when.",
+  "I used the past simple for the story.",
+  "I used the present perfect with **ever** or **never**.",
+  "I said how I felt.",
+  "My story has a title."
+ ],
+ "improve": "Add what another person said or did (for example: *My sister screamed and ran into the garden*)."
+}

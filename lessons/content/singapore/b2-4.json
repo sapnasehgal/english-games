@@ -1,0 +1,143 @@
+{
+ "place": "singapore",
+ "level": "B2",
+ "lesson": 4,
+ "title": "The Last Village",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Farid, who grew up in a village in the middle of a modern city",
+  "script": "People always lower their voices when I tell them where I grew up, as if somebody had died. \"A village? In Singapore? With chickens?\" Yes, with chickens. And let me be honest: whenever it rained hard, we had water in the living room. Whatever my grandmother cooked, the ants found it first. In August, our tin roof turned the bedroom into an oven. So no, it wasn't paradise. But I'll tell you what I miss. I miss not having a key. Nobody locked anything. If I was hungry, I walked into whichever kitchen smelled best. Once, when I was about ten, I ate three dinners in one evening, and by the time I got home, all three neighbours had already told my mother. I live on the eighteenth floor now. It's clean, it's cool, and I've got a wonderful view. However hard I try, though, I can't remember the name of the man next door. We say hello in the lift. I think he has a dog.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How do people react when Farid says where he grew up?",
+    "options": [
+     "They seem to feel sorry about it.",
+     "They laugh at him.",
+     "They want to visit it at once."
+    ],
+    "explain": "\"People always lower their voices… as if somebody had died.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does he mention the rain, the ants and the roof?",
+    "options": [
+     "to show that village life had problems",
+     "to explain why he hated his home",
+     "to make fun of his grandmother"
+    ],
+    "explain": "\"So no, it wasn't paradise.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Farid's mother knew about the three dinners before he came home.",
+    "answer": "true",
+    "explain": "\"By the time I got home, all three neighbours had already told my mother.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does his life today lack?",
+    "options": [
+     "contact with his neighbours",
+     "comfort",
+     "space"
+    ],
+    "explain": "\"I can't remember the name of the man next door.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Woman Who Won't Sell",
+  "paragraphs": [
+   "Take a bus to the northeast of Singapore, walk past the tall blocks of flats, and turn down a path that doesn't look like much. Suddenly there is no concrete under your feet. There are wooden houses with zinc roofs, banana trees and chickens that belong to somebody, although it's hard to say to whom. This is Kampong Lorong Buangkok, the last village on Singapore's mainland.",
+   "\"Kampong\" is the Malay word for village. Not so long ago, there were hundreds of them. Then the country grew at an astonishing speed, and most people moved into modern flats with lifts, clean water and proper kitchens. Few of them wanted to go back. Kampongs flooded easily, and fires could destroy a whole village in an afternoon. The changes made life safer and healthier, whatever people may say about the good old days.",
+   "So how has this one survived? The answer has a name: Sng Mui Hong. Her father bought the land in 1956, and before he died, he asked her to look after it. She has kept her promise. About thirty families live there, Chinese and Malay, and their rent is almost a joke: from under five dollars a month to around thirty. Some have been known to pay with fruit. In 2007, the land was valued at 33 million dollars. Wherever you go in Singapore, you will not find a landlady quite like her.",
+   "Life there follows its own rules. Gates stand open. The street signs still show postcodes with four numbers, which the rest of the country gave up decades ago. No matter how busy the roads outside are, you can hear the leaves.",
+   "Nobody knows how long it can last. In 2014, plans for a road and schools in the area caused an outcry, and officials answered that nothing would be built in the near future. Some people would like to turn the village into a museum. But a museum has opening hours, and nobody hangs up their washing in it. No matter what happens to the land one day, the real question will be harder than any building plan: can you save a way of life by saving the houses?"
+  ],
+  "glossary": [
+   {
+    "word": "zinc",
+    "meaning": "a grey-blue metal, often used for roofs",
+    "es": "zinc",
+    "ca": "zinc"
+   },
+   {
+    "word": "mainland",
+    "meaning": "the main part of a country, not the small islands around it",
+    "es": "tierra firme, isla principal",
+    "ca": "terra ferma, illa principal"
+   },
+   {
+    "word": "survived",
+    "meaning": "went on existing in spite of difficulties",
+    "es": "sobrevivido",
+    "ca": "sobreviscut"
+   },
+   {
+    "word": "landlady",
+    "meaning": "a woman who owns a home and rents it to others",
+    "es": "casera, propietaria",
+    "ca": "mestressa, propietària"
+   },
+   {
+    "word": "outcry",
+    "meaning": "a strong public protest",
+    "es": "protesta, clamor",
+    "ca": "protesta, clam"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer say about the move into modern flats?",
+    "options": [
+     "It improved people's lives.",
+     "It was a mistake.",
+     "It made everybody rich."
+    ],
+    "explain": "\"The changes made life safer and healthier.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Most people who moved into flats wanted to return to their village.",
+    "answer": "false",
+    "explain": "\"Few of them wanted to go back.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why does Sng Mui Hong keep the village?",
+    "options": [
+     "She made a promise to her father.",
+     "She is waiting for a better price.",
+     "The government pays her to do it."
+    ],
+    "explain": "\"Before he died, he asked her to look after it. She has kept her promise.\""
+   },
+   {
+    "type": "tfng",
+    "q": "Sng Mui Hong has refused several offers from hotel companies.",
+    "answer": "ng",
+    "explain": "The text gives the value of the land, but it says nothing about hotel companies."
+   },
+   {
+    "type": "tfng",
+    "q": "The postcodes on the signs are different from those in the rest of Singapore.",
+    "answer": "true",
+    "explain": "They have \"four numbers, which the rest of the country gave up decades ago\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer doubt?",
+    "options": [
+     "that a museum could keep the village alive",
+     "that the land is valuable",
+     "that the villagers are happy"
+    ],
+    "explain": "\"A museum has opening hours, and nobody hangs up their washing in it.\""
+   }
+  ]
+ }
+}

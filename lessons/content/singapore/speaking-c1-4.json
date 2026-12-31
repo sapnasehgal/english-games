@@ -1,0 +1,79 @@
+{
+ "place": "singapore",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "The Craziest Thing I've Ever Queued For",
+ "task": "Give a mini talk about **the craziest thing that you've ever queued or waited for** (a ticket, a toy, a rollercoaster, a sandwich, a signature…). Tell us **what it was and why you wanted it so much**, **what happened in the queue**, and **whether it was worth it**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  120,
+  180
+ ],
+ "model": {
+  "speaker": "Priscilla",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "Five Hours for a Doughnut",
+  "parts": [
+   {
+    "label": "What and why",
+    "text": "I once queued for five hours for a doughnut. I don't even like doughnuts. But a new shop had opened in my town, the first hundred customers were promised a golden ticket, and nobody knew what the ticket was for. Such was the mystery that my cousin and I got up at four in the morning.",
+    "note": "**What** were you waiting for? **Why** did it seem so important?"
+   },
+   {
+    "label": "In the queue",
+    "text": "At first, nobody spoke. By six o'clock, we knew everybody's name. There was a nurse who'd come straight from work, a man with a parrot, and two sisters who hadn't talked to each other for a year and had met there by accident. It got cold, to such an extent that the parrot stopped swearing. Somebody passed round soup. And the sisters, who were numbers thirty and thirty-one, had nowhere else to look, so in the end, they looked at each other.",
+    "note": "Bring the queue to life: **two or three people**, one small drama."
+   },
+   {
+    "label": "Was it worth it?",
+    "text": "At nine, the doors opened. We got our golden ticket. It said, \"Congratulations! Ten per cent off your next doughnut.\" There was a silence. Then the man with the parrot started to laugh, and it went down the whole line like a wave. So was it worth it? The doughnut was dry. But we still meet, numbers eighteen to forty, once a year, in a café with plenty of free tables. The sisters come together. And I've come to believe that a queue is just a party that nobody has noticed yet.",
+    "note": "**Yes or no?** What did you really get out of it?"
+   }
+  ]
+ },
+ "useful": [
+  "I once queued for… for…",
+  "Such was the mystery that…",
+  "At first, nobody spoke. By six o'clock,…",
+  "There was a… who'd come straight from…",
+  "It got cold, to such an extent that…",
+  "Somebody passed round…",
+  "So was it worth it?",
+  "What I really got was…",
+  "I've come to believe that…"
+ ],
+ "think": [
+  "What was the longest that you've ever waited for something?",
+  "Who was standing next to you? What did you talk about?",
+  "Was there a moment when you wanted to give up?",
+  "What did you get in the end, and was it what you'd expected?"
+ ],
+ "cards": [
+  {
+   "label": "What and why",
+   "hint": "Why did I want it?"
+  },
+  {
+   "label": "In the queue",
+   "hint": "People + a small drama"
+  },
+  {
+   "label": "Was it worth it?",
+   "hint": "What I really got"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least two minutes.",
+  "I explained why I wanted it so much.",
+  "I described at least two people in the queue.",
+  "I answered the question \"Was it worth it?\"",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Why do people want something more when there isn't enough of it?",
+  "Is it fair to pay somebody to stand in a queue for you?",
+  "Which things should never be sold on a \"first come, first served\" basis?",
+  "How do people queue in your country? What happens if somebody pushes in?"
+ ]
+}

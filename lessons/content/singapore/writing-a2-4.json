@@ -1,0 +1,85 @@
+{
+ "place": "singapore",
+ "level": "A2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "Questions, Questions!",
+ "task": "You want to visit **a quiet place** with your family: an island, a farm, a mountain hut… Write a short **email** to the owner. Say **who you are** and **when you want to come**, and ask **at least four questions** with **How** (*How far…? How long…? How much…?*).",
+ "words": [
+  60,
+  90
+ ],
+ "model": {
+  "title": "A Weekend on Goat Farm",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Dear Mr Hill, My name is Isla. We want to stay on your farm on 12 and 13 May. There are five of us, and we love goats!",
+    "note": "Say **who you are** and **when** you want to come."
+   },
+   {
+    "label": "My questions",
+    "text": "I have some questions. How far is the farm from the bus stop? How many goats do you have? How often do you feed them? How much is one night for five people? My little brother also wants to know: how loud are goats at night?",
+    "note": "Ask **four or more** questions with **How**."
+   },
+   {
+    "label": "End",
+    "text": "Thank you for your help. I hope to see you soon! Best wishes, Isla Grant",
+    "note": "Say **thank you** and goodbye."
+   }
+  ]
+ },
+ "useful": [
+  "Dear …,",
+  "My name is…",
+  "We want to come on…",
+  "How far is…?",
+  "How long does it take to…?",
+  "How much is…?",
+  "How often…?",
+  "Thank you for your help.",
+  "Best wishes,"
+ ],
+ "think": [
+  "What quiet place do you want to visit?",
+  "Who is coming with you, and when?",
+  "What do you need to know about the journey and the price?",
+  "What funny or unusual question can you ask?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Who + when",
+   "starters": [
+    "Dear …,",
+    "My name is…",
+    "We want to come on…"
+   ]
+  },
+  {
+   "label": "My questions",
+   "hint": "4 questions with How",
+   "starters": [
+    "How far is…?",
+    "How much is…?",
+    "How often…?"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Thanks + goodbye",
+   "starters": [
+    "Thank you for your help.",
+    "Best wishes,"
+   ]
+  }
+ ],
+ "checklist": [
+  "I said who I am and when I want to come.",
+  "I asked at least four questions with **How**.",
+  "I used **do**, **does**, **is** or **are** in my questions.",
+  "I put a question mark (?) after every question.",
+  "I said thank you and goodbye."
+ ],
+ "improve": "Add one question that makes the owner smile (for example: *How loud are goats at night?*)."
+}

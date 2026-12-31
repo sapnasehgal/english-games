@@ -1,0 +1,133 @@
+{
+ "place": "london",
+ "level": "C1",
+ "lesson": 4,
+ "title": "Only to Find an Empty Platform",
+ "topic": "Results with to: only to find, never to return, so kind as to",
+ "explain": [
+  "**only to** + verb = and then came a disappointing surprise: *She arrived at Embankment **only to find** that he wasn't there.*",
+  "**never to** + verb = and it never happened again: *He left the stage in his forties, **never to return**.*",
+  "**so** + adjective + **as to** + verb = so … that this happens: *Don't be **so** proud **as to** refuse help.* With a noun: *in **such** a hurry **as to** miss it.*",
+  "**kind enough to / so kind as to** + verb thanks people or asks them politely: *They were **kind enough to** put it on a CD. Would you be **so kind as to** help me?*",
+  "**Two forms to remember**: *not* goes before *to* (*so quiet as **not to** wake anybody*), and for something done to the subject, use **to be** + participle: *only **to be told** that it was closed.*"
+ ],
+ "examples": [
+  {
+   "en": "I ran all the way to the station, **only to see** the train leave.",
+   "note": "bad surprise at the end"
+  },
+  {
+   "en": "The ring fell into the river, **never to be seen** again.",
+   "note": "passive: nobody saw it again"
+  },
+  {
+   "en": "Would you be **so kind as to** open the window?",
+   "note": "very polite, a little formal"
+  },
+  {
+   "en": "Nobody could be **so silly as to** believe that.",
+   "note": "= so silly that he or she believes it"
+  }
+ ],
+ "es": "**only to find** = *y entonces descubrió (con disgusto)*: *Llegué corriendo, solo para ver cómo se iba el tren.* **never to return** = *para no volver jamás*. **so kind as to** = *tan amable de*: *¿Sería tan amable de…?* = *Would you be **so kind as to**…?* No olvides **as**: no se dice *so kind to*.",
+ "ca": "**only to find** = *i llavors va descobrir (amb disgust)*: *Vaig arribar corrent, només per veure com marxava el tren.* **never to return** = *per no tornar mai més*. **so kind as to** = *tan amable de*: *Seria tan amable de…?* = *Would you be **so kind as to**…?* No oblidis **as**: no es diu *so kind to*.",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "I climbed up to the fifth floor, only ___ that the office had moved.",
+   "options": [
+    "to discover",
+    "discovering",
+    "discovered"
+   ],
+   "explain": "**only to** + verb for a disappointing result."
+  },
+  {
+   "type": "mcq",
+   "q": "Would you be so kind ___ this letter for me?",
+   "options": [
+    "as to post",
+    "to post",
+    "for posting"
+   ],
+   "explain": "**so** + adjective + **as to** + verb."
+  },
+  {
+   "type": "mcq",
+   "q": "The dog ran into the fog, never ___ again.",
+   "options": [
+    "to be seen",
+    "to see",
+    "being seen"
+   ],
+   "explain": "Nobody saw the dog: passive, **to be** + participle."
+  },
+  {
+   "type": "gap",
+   "q": "They were kind ___ to give her a copy of the recording. (one word)",
+   "answer": "enough",
+   "explain": "adjective + **enough** + **to** + verb."
+  },
+  {
+   "type": "gap",
+   "q": "I hurried home, only to be ___ that dinner had been cancelled. (tell)",
+   "answer": "told",
+   "explain": "**to be** + past participle: *tell, told, **told***."
+  },
+  {
+   "type": "gap",
+   "q": "He isn't so foolish ___ to try that twice. (one word)",
+   "answer": "as",
+   "explain": "**so** foolish **as to** try."
+  },
+  {
+   "type": "fix",
+   "q": "She arrived at the station, only for find that he wasn't there.",
+   "answer": "She arrived at the station, only to find that he wasn't there.",
+   "explain": "**only to** + verb."
+  },
+  {
+   "type": "fix",
+   "q": "We whispered so as to not wake the baby.",
+   "answer": "We whispered so as not to wake the baby.",
+   "explain": "In careful writing, **not** comes before **to**."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Nobody",
+    "would",
+    "be",
+    "so",
+    "rude",
+    "as",
+    "to",
+    "laugh"
+   ],
+   "answer": "Nobody would be so rude as to laugh",
+   "accept": [
+    "Nobody would be so rude as to laugh."
+   ],
+   "explain": "**so rude as to** laugh = so rude that he or she laughs."
+  },
+  {
+   "type": "order",
+   "words": [
+    "He",
+    "left",
+    "the",
+    "village",
+    "at",
+    "sixteen,",
+    "never",
+    "to",
+    "return"
+   ],
+   "answer": "He left the village at sixteen, never to return",
+   "accept": [
+    "He left the village at sixteen, never to return."
+   ],
+   "explain": "**never to return** = and he never came back."
+  }
+ ]
+}

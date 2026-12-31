@@ -1,0 +1,147 @@
+{
+ "place": "gibraltar",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Walking on Air",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Dev, who has promised to walk on a glass floor with his friend",
+  "script": "You go first, Zoe. No? We said that we'd do it together, didn't we? OK, OK. It's only glass. Thick glass. They've tested it, haven't they? Five elephants could stand here, that's what the sign says. How did they get the elephants up here? No, I know that they didn't really do it, I'm just talking because I'm nervous. You aren't looking down, are you? Don't look down! I looked down. Oh, there's a bird. There's a bird under my shoes, Zoe. Birds shouldn't be under your shoes, should they? Right. Let's walk to the end, take one photo, and go back slowly, like normal people. Wait, who's that? A monkey! It's sitting on the wall, eating somebody's crisps, and it's looking at me as if I were an idiot. It isn't afraid at all, is it? Fine. If a monkey can do it, I can do it. Zoe? Zoe, why are you already at the end?",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How does Dev feel?",
+    "options": [
+     "nervous",
+     "bored",
+     "angry"
+    ],
+    "explain": "\"I'm just talking because I'm nervous.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does Dev see under his shoes?",
+    "options": [
+     "a bird",
+     "a monkey",
+     "an elephant"
+    ],
+    "explain": "\"There's a bird under my shoes, Zoe.\""
+   },
+   {
+    "type": "tf",
+    "q": "Five elephants really stood on the glass.",
+    "answer": "false",
+    "explain": "\"I know that they didn't really do it.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What makes Dev feel braver?",
+    "options": [
+     "a monkey that isn't afraid",
+     "a photo of Zoe",
+     "a sign on the wall"
+    ],
+    "explain": "\"If a monkey can do it, I can do it.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "340 Metres of Nothing",
+  "paragraphs": [
+   "You aren't afraid of heights, are you? Good. Then come to the top of the Rock of Gibraltar and take a step forward. Under your shoes, there is a sheet of glass. Under the glass, there is nothing: only air, a few birds and, 340 metres below, the sea.",
+   "This is the Skywalk. It sticks out from the cliff like a tongue, and it's higher above the sea than the top of the Shard, the tallest building in London. From here, you can see two seas and two continents, if you remember to look up.",
+   "During the Second World War, soldiers stood in the same place, looking for enemy planes. The Skywalk was built on what they left behind. It wasn't an easy job. Everything had to be carried up narrow roads, and the wind on the Rock can be terrible. That's why the walkway can stand up to winds of more than 150 kilometres an hour.",
+   "It opened in March 2018, and it needed a brave person to cut the ribbon, didn't it? The organisers invited Mark Hamill, the actor who plays Luke Skywalker in *Star Wars*. He didn't use scissors. He used a lightsaber, of course, and he told the crowd that the Force was strong with the Skywalk.",
+   "Is it safe? The glass has four layers and is more than four centimetres thick. It could carry 340 people, or five Asian elephants, but only 50 visitors may stand on it at the same time. So your head knows that nothing can happen. Your knees, however, haven't read the information board. Most people take the first step very slowly. Then they laugh. And then they take a photo of their own feet."
+  ],
+  "glossary": [
+   {
+    "word": "cliff",
+    "meaning": "a high, steep wall of rock",
+    "es": "acantilado",
+    "ca": "penya-segat"
+   },
+   {
+    "word": "continents",
+    "meaning": "very large areas of land, for example Africa",
+    "es": "continentes",
+    "ca": "continents"
+   },
+   {
+    "word": "ribbon",
+    "meaning": "a long, narrow piece of material that you cut to open something new",
+    "es": "cinta",
+    "ca": "cinta"
+   },
+   {
+    "word": "scissors",
+    "meaning": "a tool with two blades for cutting paper",
+    "es": "tijeras",
+    "ca": "tisores"
+   },
+   {
+    "word": "layers",
+    "meaning": "sheets of something that lie on top of each other",
+    "es": "capas",
+    "ca": "capes"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What does the writer compare the Skywalk with?",
+    "options": [
+     "a tongue",
+     "a bird",
+     "a bridge"
+    ],
+    "explain": "\"It sticks out from the cliff like a tongue.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was in this place before?",
+    "options": [
+     "a wartime lookout",
+     "a hotel",
+     "a lighthouse"
+    ],
+    "explain": "\"During the Second World War, soldiers stood in the same place, looking for enemy planes.\""
+   },
+   {
+    "type": "tf",
+    "q": "Mark Hamill cut the ribbon with a pair of scissors.",
+    "answer": "false",
+    "explain": "\"He didn't use scissors. He used a lightsaber, of course.\""
+   },
+   {
+    "type": "tf",
+    "q": "The Skywalk can stand very strong winds.",
+    "answer": "true",
+    "explain": "\"The walkway can stand up to winds of more than 150 kilometres an hour.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How many visitors may be on the glass at the same time?",
+    "options": [
+     "50",
+     "340",
+     "150"
+    ],
+    "explain": "\"Only 50 visitors may stand on it at the same time.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the sentence about knees mean?",
+    "options": [
+     "You feel afraid although you know it's safe.",
+     "You should read the information first.",
+     "Your legs hurt after the long walk."
+    ],
+    "explain": "Your head knows that it's safe, but your knees \"haven't read the information board\": your body is still afraid."
+   }
+  ]
+ }
+}

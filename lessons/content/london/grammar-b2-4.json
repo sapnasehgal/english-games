@@ -1,0 +1,133 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 4,
+ "title": "She Must Have Left It on the Bus",
+ "topic": "guesses about the past: must have, might have, could have, can't have",
+ "explain": [
+  "**must have + past participle** = I'm almost sure that it happened: *She **must have left** it on the bus.*",
+  "**might / may / could have + past participle** = perhaps it happened: *It **might have belonged** to a shop.*",
+  "**can't have / couldn't have + past participle** = I'm almost sure that it didn't happen: *He **can't have walked** away without noticing.* (not *mustn't have*)",
+  "For something that was in progress, use **have been + -ing**: *She **must have been sleeping** when the train stopped.*",
+  "In speech, **have** sounds like *of*. Never write it: *must **have**, might **have*** (not *must of*)."
+ ],
+ "examples": [
+  {
+   "en": "There's nobody here. They **must have gone** home.",
+   "note": "I'm almost sure"
+  },
+  {
+   "en": "I can't find my keys. I **might have left** them in the car.",
+   "note": "perhaps"
+  },
+  {
+   "en": "That **can't have been** Tom. He's in Peru!",
+   "note": "it's impossible"
+  },
+  {
+   "en": "You look terrible. You **must have been working** all night.",
+   "note": "an activity that was in progress"
+  }
+ ],
+ "es": "*Debe de haberlo olvidado* = *She **must have forgotten** it*. *Puede que lo haya perdido* = *He **might have lost** it*. *No puede haber sido él* = *It **can't have been** him* (no *mustn't have been*).",
+ "ca": "*Se'l deu haver oblidat* = *She **must have forgotten** it*. *Potser l'ha perdut* = *He **might have lost** it*. *No pot haver estat ell* = *It **can't have been** him* (no *mustn't have been*).",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "The ground is wet. It ___ during the night.",
+   "options": [
+    "must have rained",
+    "must rain",
+    "can't have rained"
+   ],
+   "explain": "I can see the result, so I'm almost sure: **must have** + past participle."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ the email. She answered every question in it!",
+   "options": [
+    "must have read",
+    "can't have read",
+    "must read"
+   ],
+   "explain": "She answered the questions, so I'm almost sure: **must have read**."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ the bus. I saw him get on it.",
+   "options": [
+    "can't have missed",
+    "mustn't have missed",
+    "must have missed"
+   ],
+   "explain": "It's impossible: **can't have**, never *mustn't have*."
+  },
+  {
+   "type": "gap",
+   "q": "I'm not sure where my umbrella is. I might ___ left it at school.",
+   "answer": "have",
+   "explain": "**might have** + past participle. Never *might of*."
+  },
+  {
+   "type": "gap",
+   "q": "You were in Paris on Monday, so I can't have ___ you in London. (see)",
+   "answer": "seen",
+   "explain": "**can't have** + past participle: *see, saw, **seen***."
+  },
+  {
+   "type": "gap",
+   "q": "They didn't hear the bell. They must have ___ listening to music.",
+   "answer": "been",
+   "explain": "In progress: **must have been** + -ing."
+  },
+  {
+   "type": "fix",
+   "q": "She must forgot her bag.",
+   "answer": "She must have forgotten her bag.",
+   "accept": [
+    "She must have forgot her bag."
+   ],
+   "explain": "**must have** + past participle."
+  },
+  {
+   "type": "fix",
+   "q": "It mustn't have been easy. He did it in ten seconds!",
+   "answer": "It must have been easy. He did it in ten seconds!",
+   "explain": "He was very fast, so I'm almost sure that it **was** easy."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Somebody",
+    "must",
+    "have",
+    "taken",
+    "it",
+    "by",
+    "mistake"
+   ],
+   "answer": "Somebody must have taken it by mistake",
+   "accept": [
+    "Somebody must have taken it by mistake."
+   ],
+   "explain": "**must have** + past participle."
+  },
+  {
+   "type": "order",
+   "words": [
+    "They",
+    "can't",
+    "have",
+    "known",
+    "about",
+    "the",
+    "party"
+   ],
+   "answer": "They can't have known about the party",
+   "accept": [
+    "They can't have known about the party."
+   ],
+   "explain": "**can't have** + past participle."
+  }
+ ]
+}

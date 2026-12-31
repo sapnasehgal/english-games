@@ -1,0 +1,96 @@
+{
+ "place": "singapore",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Article",
+ "title": "The Playground That My Town Needs",
+ "task": "Your town is going to build **a new playground**, and it should be **different from all the others**. Write an **article** for the town's website. Choose **an animal, an object or a legend from your region**, **describe the playground** (size, colours, materials) and explain **why children will love it**.",
+ "words": [
+  120,
+  160
+ ],
+ "model": {
+  "title": "Climb into the Giant Boot!",
+  "parts": [
+   {
+    "label": "Start",
+    "text": "Swings, a slide, a seesaw. Can you guess which town I'm talking about? No, because it's every town! It's time for something that belongs to us.",
+    "note": "Get your readers' **attention**. What's wrong with normal playgrounds?"
+   },
+   {
+    "label": "My idea",
+    "text": "People have been making shoes in our town for two hundred years. So let's build a giant old brown boot! It will be six metres tall, and it will be made of strong wood and concrete.",
+    "note": "What **shape** will it have? What does it have to do with your town?"
+   },
+   {
+    "label": "What you can do there",
+    "text": "Children will climb up the long red rope laces and slide out through a hole in the toe. Inside, there will be a small round room with tiny windows. It can be used for hiding, reading or telling scary stories.",
+    "note": "**Describe** it with adjectives in the right order. What can children do?"
+   },
+   {
+    "label": "End",
+    "text": "Visitors will take photos, and grandparents will tell stories about the shoe factory. And nobody will ever ask again, \"Which town is this?\" So, shall we put our foot down and build it?",
+    "note": "**Why** is it a good idea? Finish with a strong sentence."
+   }
+  ]
+ },
+ "useful": [
+  "It's time for something different.",
+  "Let's build a…",
+  "It will be … metres tall.",
+  "It will be made of…",
+  "It will be covered in…",
+  "Children will be able to…",
+  "It can be used for…",
+  "Everybody will…"
+ ],
+ "think": [
+  "What is your town or region famous for (an animal, a food, a job, a legend)?",
+  "What shape will the playground have? How big is it?",
+  "What colours and materials will you use?",
+  "What will children do there? What will adults like about it?"
+ ],
+ "plan": [
+  {
+   "label": "Start",
+   "hint": "Get their attention",
+   "starters": [
+    "Swings, a slide,…",
+    "It's time for…"
+   ]
+  },
+  {
+   "label": "My idea",
+   "hint": "The shape + why",
+   "starters": [
+    "Our town is famous for…",
+    "So let's build…"
+   ]
+  },
+  {
+   "label": "What you can do there",
+   "hint": "Describe it",
+   "starters": [
+    "Children will…",
+    "It will be made of…",
+    "It can be used for…"
+   ]
+  },
+  {
+   "label": "End",
+   "hint": "Why it's a good idea",
+   "starters": [
+    "Everybody will…",
+    "So, shall we…?"
+   ]
+  }
+ ],
+ "checklist": [
+  "My article has a title and an interesting start.",
+  "The idea has something to do with my town or region.",
+  "I used two adjectives together at least three times, in the right order.",
+  "I used **made of**, **covered in** or **used for**.",
+  "I explained why children will love it."
+ ],
+ "improve": "Find one noun without an adjective and give it two, in the right order (for example: *a room* → *a small round room*)."
+}

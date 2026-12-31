@@ -1,0 +1,149 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 4,
+ "title": "Lost: One Pair of False Teeth",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Bernadette, who works with lost property",
+  "script": "People always ask me about the false teeth. How can you lose your teeth on a bus and not notice? Well, I've had years to think about it. My theory is that he must have taken them out to eat something sticky, a toffee, perhaps, and wrapped them in a tissue. He can't have been going to a job interview, let's put it that way. Every object in here is the last page of a story, and I have to guess the rest. Take this one: a wedding dress. You'd think that somebody would ring us in tears, wouldn't you? Nobody did. She might have been on her way to the dry cleaner's. Or she might have changed her mind at the last stop, and good luck to her! But the ones I remember are the small things. Last spring, a man came in for a plastic dinosaur with one leg. He'd crossed the whole city for it. I told him, \"We could have posted it, you know.\" And he said, \"I couldn't have slept.\" It wasn't his, of course. It was his son's. At least, that's what he said.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is Bernadette's theory about the teeth?",
+    "options": [
+     "The owner took them out to eat.",
+     "The owner had bought a new pair.",
+     "The owner lost them in a fight."
+    ],
+    "explain": "\"He must have taken them out to eat something sticky.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was strange about the wedding dress?",
+    "options": [
+     "Nobody asked about it.",
+     "It had never been finished.",
+     "Two people wanted it."
+    ],
+    "explain": "\"You'd think that somebody would ring us in tears… Nobody did.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The man with the dinosaur asked her to post it to him.",
+    "answer": "false",
+    "explain": "He came himself, and Bernadette said, \"We could have posted it, you know.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does she suggest with \"At least, that's what he said\"?",
+    "options": [
+     "The dinosaur may have been the father's.",
+     "The man may have been a thief.",
+     "The boy may have been too shy to come."
+    ],
+    "explain": "He said, \"I couldn't have slept\", so perhaps he loved the toy himself."
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Biggest Lost Property Office in Europe",
+  "paragraphs": [
+   "Somewhere in east London, next to a bus garage, there is a building full of things that shouldn't be there. A puffer fish. A wedding dress. A beekeeper's suit with honey still on it. Welcome to the Lost Property Office of Transport for London, the largest of its kind in Europe.",
+   "It opened in 1933, and for most of its life it was in Baker Street, just a few doors from the home of an imaginary detective called Sherlock Holmes. He would have loved it. Every year, more than 200,000 objects are found on the city's trains, buses and taxis and brought here, and each one is a small mystery. Some are easy to solve: a phone rings, and its owner is on the other end. Others are not. How does a person get off a train without a false leg? They can't have walked away without noticing. It might have been a spare one. It might have belonged to a shop. Nobody knows.",
+   "The shelves are also a kind of history book. In the early years, they were full of umbrellas and bowler hats. Now there are phones, e-cigarettes and headphones. A list from 1900, long before the office existed, already shows what passengers were leaving behind. There is even a report from April 1966 about a tapir on the Underground. His name, it turned out, was Horace. (Then again, it was April. It might have been a joke.)",
+   "Not everything finds its way home. After about three months, objects that nobody has claimed are usually given to charity, sold or recycled. But the happy endings are the reason why the staff love their job. One little girl had lost her teddy bear on the Jubilee line. Her family sent a photograph and a description, somebody searched the shelves, and there he was. He had travelled as far as St John's Wood without her.",
+   "Perhaps the best letter in the archive is from 2002. The writer had looked everywhere for something important: their \"umph\", or energy. They might have lost it on the Underground, they explained, and they would be grateful to have it back. History doesn't tell us if anybody found it. If you do, please hand it in."
+  ],
+  "glossary": [
+   {
+    "word": "spare",
+    "meaning": "extra, kept in case you need it",
+    "es": "de repuesto",
+    "ca": "de recanvi"
+   },
+   {
+    "word": "bowler hats",
+    "meaning": "hard, round, black hats that businessmen used to wear",
+    "es": "bombines",
+    "ca": "barrets fort"
+   },
+   {
+    "word": "tapir",
+    "meaning": "a large animal, a bit like a pig, with a long nose",
+    "es": "tapir",
+    "ca": "tapir"
+   },
+   {
+    "word": "claimed",
+    "meaning": "asked for as your own property",
+    "es": "reclamado",
+    "ca": "reclamat"
+   },
+   {
+    "word": "archive",
+    "meaning": "a collection of old documents",
+    "es": "archivo",
+    "ca": "arxiu"
+   },
+   {
+    "word": "hand it in",
+    "meaning": "give it to the people in charge",
+    "es": "entrégalo",
+    "ca": "entrega-ho"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why does the writer mention Sherlock Holmes?",
+    "options": [
+     "The office was in his street, and lost objects are mysteries.",
+     "He once left something on a train.",
+     "The office helped the police."
+    ],
+    "explain": "It was \"just a few doors from the home of an imaginary detective\", and \"each one is a small mystery\"."
+   },
+   {
+    "type": "tfng",
+    "q": "The owner of the false leg came back for it.",
+    "answer": "ng",
+    "explain": "The text only says how it might have got there: \"Nobody knows.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What do the shelves tell us about history?",
+    "options": [
+     "People carry different things now.",
+     "People lose fewer things now.",
+     "People used to be more honest."
+    ],
+    "explain": "First there were \"umbrellas and bowler hats\", now \"phones, e-cigarettes and headphones\"."
+   },
+   {
+    "type": "tfng",
+    "q": "Unclaimed objects are kept for ever.",
+    "answer": "false",
+    "explain": "\"After about three months, objects that nobody has claimed are usually given to charity, sold or recycled.\""
+   },
+   {
+    "type": "tfng",
+    "q": "The family helped the office to find the teddy bear.",
+    "answer": "true",
+    "explain": "\"Her family sent a photograph and a description.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What had the writer of the letter really lost?",
+    "options": [
+     "their energy",
+     "their umbrella",
+     "their memory"
+    ],
+    "explain": "\"Something important: their \"umph\", or energy.\""
+   }
+  ]
+ }
+}

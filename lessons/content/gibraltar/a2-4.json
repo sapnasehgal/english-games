@@ -1,0 +1,146 @@
+{
+ "place": "gibraltar",
+ "level": "A2",
+ "lesson": 4,
+ "title": "The Family in the Lighthouse",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Rosario, who lived next to a lighthouse when she was a girl",
+  "script": "Good morning, class! Do you see that tall white and red tower? That's my old garden! I lived next to it from 1968 to 1979. My father was a lighthouse keeper. He worked at night, and he slept from nine to three. So for eleven years, we all walked on our toes! Was I afraid of the sea? Only once. It was in winter, about fifty years ago. The wind was so strong that our washing flew away. Two days later, my mother found my red pyjamas on a rock. Did my dad ever fall asleep at work? No, never! But he fell asleep at my wedding.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "How long did Rosario live next to the lighthouse?",
+    "options": [
+     "eleven years",
+     "nine years",
+     "fifty years"
+    ],
+    "explain": "\"From 1968 to 1979.\" \"So for eleven years, we all walked on our toes!\""
+   },
+   {
+    "type": "mcq",
+    "q": "Why did the family have to be quiet?",
+    "options": [
+     "Her father slept in the day.",
+     "The school was next door.",
+     "The baby was ill."
+    ],
+    "explain": "\"He worked at night, and he slept from nine to three.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did her mother find on a rock?",
+    "options": [
+     "red pyjamas",
+     "a red boat",
+     "her father's hat"
+    ],
+    "explain": "\"My mother found my red pyjamas on a rock.\""
+   },
+   {
+    "type": "tf",
+    "q": "Rosario's father often fell asleep at work.",
+    "answer": "false",
+    "explain": "\"Did my dad ever fall asleep at work? No, never!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "A Light at the End of Europe",
+  "paragraphs": [
+   "Go to the south of Gibraltar, to Europa Point. In front of you, there is only the sea and, on a clear day, Africa. Behind you, there is a tall white tower with a red stripe. It's a lighthouse, and it has a birthday on 1 August.",
+   "The light was switched on for the first time in 1841. More than two thousand people came to watch! In those days, it was an oil lamp. Ships saw it and knew: careful, here is the Rock!",
+   "For more than 150 years, keepers looked after the light. They lived in small houses next to the tower with their wives and children. A machine turned the light, and somebody had to wind it by hand, like an old clock. Nobody could forget it, not even at Christmas.",
+   "In 1994, the lighthouse became automatic. The last families moved out a year later. Today, a computer watches the light from a town in England, more than 1,700 kilometres away! The light still shines every night, from sunset to sunrise. And if you listen to the wind, you can almost hear somebody say, \"Shh! Dad's asleep!\""
+  ],
+  "glossary": [
+   {
+    "word": "lighthouse",
+    "meaning": "a tall building with a strong light that helps ships",
+    "es": "faro",
+    "ca": "far"
+   },
+   {
+    "word": "stripe",
+    "meaning": "a long, thin area of colour",
+    "es": "franja",
+    "ca": "franja"
+   },
+   {
+    "word": "keepers",
+    "meaning": "people who look after a place or an animal",
+    "es": "guardianes, fareros",
+    "ca": "guardians, faroners"
+   },
+   {
+    "word": "wind",
+    "meaning": "turn something again and again to make a machine work",
+    "es": "dar cuerda a",
+    "ca": "donar corda a"
+   },
+   {
+    "word": "sunset",
+    "meaning": "the time when the sun goes down",
+    "es": "puesta de sol",
+    "ca": "posta de sol"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What can you see from Europa Point on a clear day?",
+    "options": [
+     "Africa",
+     "England",
+     "a red ship"
+    ],
+    "explain": "\"In front of you, there is only the sea and, on a clear day, Africa.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What happened in 1841?",
+    "options": [
+     "The light was switched on.",
+     "The keepers went home.",
+     "A ship hit the Rock."
+    ],
+    "explain": "\"The light was switched on for the first time in 1841.\""
+   },
+   {
+    "type": "tf",
+    "q": "The keepers' families lived in another town.",
+    "answer": "false",
+    "explain": "\"They lived in small houses next to the tower with their wives and children.\""
+   },
+   {
+    "type": "tf",
+    "q": "The lighthouse became automatic in 1994.",
+    "answer": "true",
+    "explain": "\"In 1994, the lighthouse became automatic.\""
+   },
+   {
+    "type": "mcq",
+    "q": "Who or what watches the light today?",
+    "options": [
+     "a computer in England",
+     "a family in the tower",
+     "nobody"
+    ],
+    "explain": "\"Today, a computer watches the light from a town in England.\""
+   },
+   {
+    "type": "mcq",
+    "q": "When does the light shine?",
+    "options": [
+     "every night",
+     "only in winter",
+     "all day"
+    ],
+    "explain": "\"The light still shines every night, from sunset to sunrise.\""
+   }
+  ]
+ }
+}

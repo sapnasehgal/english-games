@@ -1,0 +1,145 @@
+{
+ "place": "london",
+ "level": "A2",
+ "lesson": 4,
+ "title": "Phone Boxes with a New Job",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "female",
+  "speaker": "Dawn, who looks after a phone box",
+  "script": "Hello! You're looking at our phone box, aren't you? Come in! Well, one of you can come in. It's very small. You can't make a call here now, because there isn't a phone. This is our village library! You don't have to pay, and you don't have to have a card. Just take a book and bring one back. When I was young, we had to stand here in the rain and wait. My brother talked to his girlfriend for an hour every Friday! Now I come here every morning, because I have to clean the windows. Last week, I found a cat on the cookery books. She didn't want a book. She only wanted to sleep!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What is in the phone box now?",
+    "options": [
+     "books",
+     "a phone",
+     "a shop"
+    ],
+    "explain": "\"This is our village library!\""
+   },
+   {
+    "type": "tf",
+    "q": "You have to pay for the books.",
+    "answer": "false",
+    "explain": "\"You don't have to pay.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Dawn have to do when she was young?",
+    "options": [
+     "wait in the rain",
+     "clean the windows",
+     "buy a card"
+    ],
+    "explain": "\"We had to stand here in the rain and wait.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did the cat want?",
+    "options": [
+     "to sleep",
+     "to eat",
+     "to go home"
+    ],
+    "explain": "\"She only wanted to sleep!\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Little Red Boxes",
+  "paragraphs": [
+   "Think of London, and you probably see a red bus and a red phone box. In the past, not every family had a phone at home. If you wanted to call a friend, you often had to go to a phone box. You had to have coins, too!",
+   "Today, most people have a mobile phone, so they don't have to look for a phone box. What can you do with a box that nobody needs? In 2008, the phone company BT had an idea. A village or a town can \"adopt\" its old red box. It only has to pay one pound! BT switches the phone off, and the people choose a new job for the box.",
+   "More than 6,600 boxes have a new job now. Some are tiny libraries. Others have a defibrillator, a machine that can help when a person's heart stops. And in Warley, a village in the north of England, the phone box is a museum. It opened in 2016. Do you want to go with your whole class? Then you have to wait outside: there is only room for two people!"
+  ],
+  "glossary": [
+   {
+    "word": "coins",
+    "meaning": "small, round, metal money",
+    "es": "monedas",
+    "ca": "monedes"
+   },
+   {
+    "word": "adopt",
+    "meaning": "take something and look after it",
+    "es": "adoptar",
+    "ca": "adoptar"
+   },
+   {
+    "word": "tiny",
+    "meaning": "very, very small",
+    "es": "diminuto",
+    "ca": "diminut"
+   },
+   {
+    "word": "defibrillator",
+    "meaning": "a machine that can start a person's heart again",
+    "es": "desfibrilador",
+    "ca": "desfibril·lador"
+   },
+   {
+    "word": "museum",
+    "meaning": "a place where you can look at old or interesting things",
+    "es": "museo",
+    "ca": "museu"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did people have to have for a phone box?",
+    "options": [
+     "coins",
+     "a card",
+     "a key"
+    ],
+    "explain": "\"You had to have coins, too!\""
+   },
+   {
+    "type": "tf",
+    "q": "In the past, every family had a phone at home.",
+    "answer": "false",
+    "explain": "\"Not every family had a phone at home.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How much does a village have to pay for its old red box?",
+    "options": [
+     "£1",
+     "£100",
+     "nothing"
+    ],
+    "explain": "\"It only has to pay one pound!\""
+   },
+   {
+    "type": "tf",
+    "q": "The people in the village can choose the new job for the box.",
+    "answer": "true",
+    "explain": "\"The people choose a new job for the box.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does a defibrillator help?",
+    "options": [
+     "a person's heart",
+     "a person's phone",
+     "a person's eyes"
+    ],
+    "explain": "It is \"a machine that can help when a person's heart stops\"."
+   },
+   {
+    "type": "mcq",
+    "q": "Why does a class have to wait outside in Warley?",
+    "options": [
+     "The museum is too small.",
+     "The museum is closed.",
+     "The museum is too expensive."
+    ],
+    "explain": "\"There is only room for two people!\""
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "place": "malta",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Long turn (discussion)",
+ "title": "Luck, Miracle or Chance?",
+ "task": "Discuss **luck, miracles and chance**. Tell us about **a time when something very nearly went wrong** (or right), look at it **in at least two different ways**, and say **which word you would choose, and why it matters**. Respect people who see it differently. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  180,
+  240
+ ],
+ "model": {
+  "speaker": "Bettina",
+  "accent": "en-GB",
+  "gender": "female",
+  "title": "The Man Who Asked for the Time",
+  "parts": [
+   {
+    "label": "The near miss",
+    "text": "Two years ago, a man stopped me in the street and asked me for the time. I looked at my watch, I said, \"Ten past four,\" and a flowerpot landed on the pavement in front of me. It wasn't even a small one. If I hadn't stopped, I'd have been within an inch of being famous. When I looked up, the man was gone. He'd caught his bus.",
+    "note": "Tell **one short story**. Make us feel how near it was."
+   },
+   {
+    "label": "Two ways to see it",
+    "text": "Now, you can look at that in two ways. My brother teaches physics, and he said, \"How many times has somebody asked you for the time?\" Dozens, I suppose. \"And how many flowerpots?\" One. So it was bound to happen to somebody, he said, and people whom it doesn't happen to don't go around telling everybody. He's right. My mother, on the other hand, lit a candle. She didn't argue. She just said, \"Someone was looking after you.\" And the odd thing is that I found both of them comforting. His version says that the world isn't out to get me. Hers says that I'm not alone in it.",
+    "note": "Give **two views**, and be fair to both. What does each of them offer?"
+   },
+   {
+    "label": "The word I'd choose",
+    "text": "So which word would I choose? I've thought about it, and I don't like \"luck\", because it sounds as if I'd won something, and as if somebody else had lost. I can't honestly say \"miracle\", although I'd never take it away from my mother. I think that I'd say \"present\". You don't earn it, you can't explain it, and the only sensible thing to do is to say thank you and use it. I've made one change, by the way. I still wear a watch, although I've got a phone. And at about ten past four, I sometimes stop people in the street and ask them for the time. You never know.",
+    "note": "Choose **your word** and defend it. What do you do differently now?"
+   }
+  ]
+ },
+ "useful": [
+  "…was within an inch of…",
+  "You can look at that in two ways.",
+  "It was bound to happen to somebody.",
+  "…, on the other hand,…",
+  "And the odd thing is that…",
+  "His version says that…, hers says that…",
+  "I can't honestly say…, although…",
+  "The only sensible thing to do is…",
+  "You never know."
+ ],
+ "think": [
+  "When did something very nearly go wrong in your life or in your family?",
+  "How would a scientist explain it? How would your grandmother?",
+  "Do people who have been lucky behave differently afterwards?",
+  "Is there a word in your language for this feeling?"
+ ],
+ "cards": [
+  {
+   "label": "The near miss",
+   "hint": "What nearly happened"
+  },
+  {
+   "label": "Two ways to see it",
+   "hint": "Be fair to both"
+  },
+  {
+   "label": "The word I'd choose",
+   "hint": "Why? What changed?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least three minutes.",
+  "My story was short, and people could feel how near it was.",
+  "I explained two different views with respect.",
+  "I chose a word and gave my reasons.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Do you have a lucky object? Does it work if you don't believe in it?",
+  "Why do we remember the times when we were lucky and forget all the others?",
+  "Can people make their own luck?",
+  "Should you argue with somebody who believes in a miracle?"
+ ]
+}

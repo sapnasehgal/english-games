@@ -1,0 +1,153 @@
+{
+ "place": "london",
+ "level": "B1",
+ "lesson": 4,
+ "title": "Peter Pan's Best Present",
+ "listening": {
+  "accent": "en-GB",
+  "gender": "male",
+  "speaker": "Colin, who plays Captain Hook in a theatre",
+  "script": "Good evening! I'm Colin, and every winter I'm Captain Hook. The children shout at me for two hours, and I love it. Now, I'm going to tell you something that most people in the audience don't know. In 1929, the writer of *Peter Pan*, J. M. Barrie, gave his story to a children's hospital here in London, Great Ormond Street. I don't mean that he gave them a book. He gave them the rights! So every time we put on the play, we have to pay the hospital something. When I heard that, I felt much better about being the bad guy. And my favourite part is this: Barrie asked the hospital not to tell anybody how much money it was. They've kept the secret ever since. Last year, a little girl waited for me at the stage door. She gave me a plaster for my hook, and she said, \"You can go to Peter's hospital now.\" I couldn't speak. And Captain Hook always has something to say!",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What didn't Colin's audience know?",
+    "options": [
+     "The hospital gets money from the play.",
+     "Captain Hook was a real man.",
+     "The writer worked in a hospital."
+    ],
+    "explain": "\"Every time we put on the play, we have to pay the hospital something.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What did Barrie ask the hospital to do?",
+    "options": [
+     "keep a secret",
+     "buy a theatre",
+     "write a new story"
+    ],
+    "explain": "He \"asked the hospital not to tell anybody how much money it was\"."
+   },
+   {
+    "type": "mcq",
+    "q": "What did the little girl give Colin?",
+    "options": [
+     "a plaster",
+     "a hook",
+     "a ticket"
+    ],
+    "explain": "\"She gave me a plaster for my hook.\""
+   },
+   {
+    "type": "tf",
+    "q": "Colin hates it when the children shout at him.",
+    "answer": "false",
+    "explain": "\"The children shout at me for two hours, and I love it.\""
+   }
+  ]
+ },
+ "reading": {
+  "accent": "en-GB",
+  "title": "The Present That Never Stops",
+  "paragraphs": [
+   "What do you give a hospital that needs money? Most people would send it a cheque. One famous writer had a better idea.",
+   "In 1929, Great Ormond Street Hospital, a children's hospital in London, wanted to buy some land and build a new wing. It asked J. M. Barrie, the author of *Peter Pan*, to join a committee and help. Barrie wasn't interested in committees. He said no, but he added that he hoped to find another way to help. Two months later, the hospital heard the news: he had given it all the rights to *Peter Pan*.",
+   "This was much more than a kind word. When a theatre put on the play, or a shop sold the book, the hospital received some of the money. Barrie explained his present with a joke. Peter Pan, he said, had once been a patient there, \"and it was he who put me up to the little thing I did\".",
+   "Usually, a writer's rights end some years after their death. That could have been the end of the story, but in 1988, a special law gave the hospital the right to receive money from *Peter Pan* in the UK for ever. Peter never grows up, and his present never grows old.",
+   "So how much has the hospital earned? Nobody will tell you. Barrie asked it to keep the amount secret, and it has kept its promise for almost a century. Perhaps he didn't want people to talk about the money. Or perhaps he knew that a present is more interesting when there's still something inside the box."
+  ],
+  "glossary": [
+   {
+    "word": "cheque",
+    "meaning": "a piece of paper that you sign to pay somebody",
+    "es": "cheque",
+    "ca": "xec"
+   },
+   {
+    "word": "wing",
+    "meaning": "a part of a large building",
+    "es": "ala (de un edificio)",
+    "ca": "ala (d'un edifici)"
+   },
+   {
+    "word": "committee",
+    "meaning": "a small group of people who meet to plan something",
+    "es": "comité",
+    "ca": "comitè"
+   },
+   {
+    "word": "rights",
+    "meaning": "the legal power to use a story and to earn money from it",
+    "es": "derechos",
+    "ca": "drets"
+   },
+   {
+    "word": "patient",
+    "meaning": "a person who is ill and gets help from a doctor",
+    "es": "paciente",
+    "ca": "pacient"
+   },
+   {
+    "word": "amount",
+    "meaning": "how much of something there is",
+    "es": "cantidad",
+    "ca": "quantitat"
+   }
+  ],
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the hospital ask Barrie to do?",
+    "options": [
+     "join a committee",
+     "write a play",
+     "visit the children"
+    ],
+    "explain": "It \"asked J. M. Barrie, the author of Peter Pan, to join a committee and help\"."
+   },
+   {
+    "type": "tf",
+    "q": "Barrie said yes to the hospital's first idea.",
+    "answer": "false",
+    "explain": "\"He said no, but he added that he hoped to find another way to help.\""
+   },
+   {
+    "type": "mcq",
+    "q": "How did his present help the hospital?",
+    "options": [
+     "It got money from plays and books.",
+     "It got a new theatre.",
+     "It got free books for the patients."
+    ],
+    "explain": "\"When a theatre put on the play, or a shop sold the book, the hospital received some of the money.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What was the joke in Barrie's explanation?",
+    "options": [
+     "Peter Pan gave him the idea.",
+     "Peter Pan was his doctor.",
+     "Peter Pan paid for the hospital."
+    ],
+    "explain": "\"It was he who put me up to the little thing I did.\""
+   },
+   {
+    "type": "tf",
+    "q": "Because of a law, the hospital can receive money from the story in the UK for ever.",
+    "answer": "true",
+    "explain": "\"A special law gave the hospital the right to receive money from Peter Pan in the UK for ever.\""
+   },
+   {
+    "type": "mcq",
+    "q": "What does the writer think about the secret?",
+    "options": [
+     "It makes the present more interesting.",
+     "It's time to tell everybody.",
+     "Barrie was ashamed of the money."
+    ],
+    "explain": "\"A present is more interesting when there's still something inside the box.\""
+   }
+  ]
+ }
+}

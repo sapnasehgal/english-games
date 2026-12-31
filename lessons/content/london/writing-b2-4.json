@@ -1,0 +1,97 @@
+{
+ "place": "london",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Story",
+ "title": "The Owner of a Very Strange Object",
+ "task": "Somebody has found **a very strange object** on a train, a bus or a park bench. Write a **story** about it. Say **who finds it and where**, let the characters **guess who the owner is** (*must have, might have, can't have*), and finish with **the truth, or a surprise**.",
+ "words": [
+  180,
+  230
+ ],
+ "model": {
+  "title": "Left Boot, Gold Laces",
+  "parts": [
+   {
+    "label": "The object",
+    "text": "The boot was sitting on the back seat of the number 12, as if it had paid for a ticket. It was a left boot, enormous, bright green, with laces as thick as rope. My brother Ali looked under the seat for the other one. Nothing.",
+    "note": "Start with the **object**. Where is it? What does it look like?"
+   },
+   {
+    "label": "The guesses",
+    "text": "\"A clown must have left it here,\" he said. \"It can't have been a clown,\" I told him. \"It's been repaired three times. Somebody loves this boot.\" The driver thought that it might have fallen out of a theatre van. A woman with a parrot was sure that a giant had been walking home and had got tired. We all looked at her, and then, for a moment, out of the window.",
+    "note": "Let two or three people **guess**: *must have, might have, can't have*. Give reasons."
+   },
+   {
+    "label": "The search",
+    "text": "We got off at the last stop and carried it to the lost property office. The man behind the desk didn't even look surprised. \"Green? Left?\" he asked. \"She rang this morning.\"",
+    "note": "What do they **do** with the object?"
+   },
+   {
+    "label": "The truth",
+    "text": "She came at four o'clock, a tiny old lady with a watering can. The boot was a flowerpot. She'd been taking it to her sister's, and she must have fallen asleep. \"The right one's at home,\" she said, \"with strawberries in it.\" Then she gave us a tomato each. I'm still not sure about the woman with the parrot.",
+    "note": "Tell us **who the owner is**, and why the object was there."
+   }
+  ]
+ },
+ "useful": [
+  "It was sitting on the…, as if…",
+  "Somebody must have left it here.",
+  "It might have fallen out of…",
+  "It can't have been…, because…",
+  "\"…,\" said the driver.",
+  "We decided to…",
+  "The owner turned out to be…",
+  "She must have fallen asleep."
+ ],
+ "think": [
+  "What is the object? Why is it strange?",
+  "Who finds it, and where?",
+  "What do people guess? Which guess is the funniest?",
+  "Who is the real owner? What is the true story?"
+ ],
+ "plan": [
+  {
+   "label": "The object",
+   "hint": "Where it is and what it looks like",
+   "starters": [
+    "The … was sitting on…",
+    "It was…, with…"
+   ]
+  },
+  {
+   "label": "The guesses",
+   "hint": "Two or three theories",
+   "starters": [
+    "\"… must have left it here,\" said…",
+    "\"It can't have been…\"",
+    "… thought that it might have…"
+   ]
+  },
+  {
+   "label": "The search",
+   "hint": "What they do next",
+   "starters": [
+    "We decided to…",
+    "The man behind the desk…"
+   ]
+  },
+  {
+   "label": "The truth",
+   "hint": "The owner + a last surprise",
+   "starters": [
+    "The owner turned out to be…",
+    "She'd been…",
+    "I'm still not sure about…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The reader can see the object clearly.",
+  "I used **must have** and **might have / could have** + past participle.",
+  "I used **can't have** at least once, with a reason.",
+  "Somebody speaks in my story.",
+  "The end explains the mystery or surprises the reader."
+ ],
+ "improve": "Check every *must have / might have*: is the next verb a past participle (*left, fallen, taken*)?"
+}

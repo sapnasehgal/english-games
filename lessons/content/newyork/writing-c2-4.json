@@ -1,0 +1,96 @@
+{
+ "place": "newyork",
+ "level": "C2",
+ "lesson": 4,
+ "genre": "Email",
+ "title": "Five Polite Ways to Say No to a Terrible Idea",
+ "task": "Your boss, your principal, your best friend or the mayor has had **a terrible idea** and wants **you** to carry it out, preferably tomorrow. Write an **email** in which you **say no without ever writing the word \"no.\"** Use **at least five different ways of refusing**, from very soft to very clear. Stay polite and friendly, and make sure that nobody could possibly mistake your answer for a yes. **Offer something better at the end.**",
+ "words": [
+  300,
+  380
+ ],
+ "model": {
+  "title": "Re: The Office Llama",
+  "parts": [
+   {
+    "label": "The thank-you",
+    "text": "Dear Mr. Abernathy, Thank you for your email of 11:47 last night, and for thinking of me first. A llama in the open-plan office is certainly an idea that I had never come across before, and I can see how much energy you've put into it, above all in the drawing.",
+    "note": "Thank the person, and **repeat the idea** in calm words. That's where the comedy starts."
+   },
+   {
+    "label": "The soft no",
+    "text": "Much as I'd love to be the one who collects her from the airport on Thursday, I'm afraid that my license doesn't cover livestock. As for sharing my desk, I'd rather not commit myself at this stage, as I already share it with a printer. And while I was touched to read that you see me as \"a natural llama person,\" I'm not sure that I'm in a position to accept the title.",
+    "note": "Refuse **three things softly**, each in a different way. Give a silly but logical reason."
+   },
+   {
+    "label": "The clear no",
+    "text": "Far be it from me to question the research, but the article that you attached says that llamas calm people down in open fields. We're on the thirty-first floor. The article also mentions spitting. I have spoken with Legal, who would prefer not to, and with Mrs. Ortega from the cleaning staff, who put it in rather fewer words. I will therefore not be signing the contract with Happy Hooves, Inc., today or at a later date.",
+    "note": "Now the facts, and **one sentence that nobody can misunderstand**."
+   },
+   {
+    "label": "A better idea",
+    "text": "And yet the problem that you want to solve is a real one. People are tired, the coffee is terrible, and nobody has laughed on this floor since the elevator incident. So may I suggest something smaller? A long table by the window, where nobody is allowed to talk about work between twelve and one. It costs four hundred dollars, it doesn't need hay, and I'd be delighted to organize it. If you still miss the llama after a month, we could always hang up the drawing. It really is very good. Best regards, Dolores Finch, Accounts",
+    "note": "Take **the real problem** seriously and offer something that you'd say yes to."
+   }
+  ]
+ },
+ "useful": [
+  "Thank you for thinking of me first.",
+  "…is certainly an idea that I had never come across before",
+  "Much as I'd love to…, I'm afraid that…",
+  "I'd rather not commit myself at this stage.",
+  "I'm not sure that I'm in a position to…",
+  "Far be it from me to question…, but…",
+  "…, who would prefer not to",
+  "I will therefore not be…",
+  "So may I suggest something smaller?"
+ ],
+ "think": [
+  "Who has had the idea, and why does that person love it?",
+  "What are the five worst things that could happen if you said yes?",
+  "What is the real problem behind the terrible idea?",
+  "What would you gladly do instead?"
+ ],
+ "plan": [
+  {
+   "label": "The thank-you",
+   "hint": "Repeat the idea calmly",
+   "starters": [
+    "Thank you for…",
+    "…is certainly an idea that…"
+   ]
+  },
+  {
+   "label": "The soft no",
+   "hint": "Three soft refusals",
+   "starters": [
+    "Much as I'd love to…",
+    "I'd rather not…"
+   ]
+  },
+  {
+   "label": "The clear no",
+   "hint": "Facts + one clear sentence",
+   "starters": [
+    "Far be it from me to…, but…",
+    "I will therefore not be…"
+   ]
+  },
+  {
+   "label": "A better idea",
+   "hint": "The real problem",
+   "starters": [
+    "And yet the problem…",
+    "So may I suggest…"
+   ]
+  }
+ ],
+ "checklist": [
+  "The word *no* isn't in my email.",
+  "I refused in at least five different ways.",
+  "One sentence is so clear that nobody could misunderstand it.",
+  "I stayed friendly, even when the idea was absurd.",
+  "I offered something better that solves the real problem."
+ ],
+ "improve": "Put your refusals in order, from the softest to the clearest. Are two of them the same kind? Replace one with a phrase that you've never used before."
+}

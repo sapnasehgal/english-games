@@ -1,0 +1,78 @@
+{
+ "place": "newyork",
+ "level": "B1",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Small Thing That Helps",
+ "task": "Talk about **a small thing that you do (or could do) to help** a person, an animal or the planet. Say **what it is**, **why you do it** (*to…, so that…*) and **what happens because of it**. Small is good! Don't read: look at your cue cards and talk!",
+ "seconds": [
+  60,
+  90
+ ],
+ "model": {
+  "speaker": "Darnell",
+  "accent": "en-US",
+  "gender": "male",
+  "title": "The Eleven O'Clock Text",
+  "parts": [
+   {
+    "label": "What I do",
+    "text": "I'd like to talk about something really small. Every night at eleven, I send my grandma one text. It's always a question, like \"What was your first pet?\" It takes me about twenty seconds.",
+    "note": "Say **what** you do, **when** and **how long** it takes."
+   },
+   {
+    "label": "Why I do it",
+    "text": "I started doing it to help her feel less lonely, because she lives by herself. I ask a question so that she has something fun to think about in the morning. She types with one finger, so I have to be patient.",
+    "note": "**Why** do you do it? Use *to* and *so that*."
+   },
+   {
+    "label": "What happens",
+    "text": "Now I have almost two hundred answers. I know that her first pet was a duck and that she once danced on a train. I thought that I was helping her, but I think she's helping me. Thanks for listening.",
+    "note": "What has **changed**? How do you feel about it?"
+   }
+  ]
+ },
+ "useful": [
+  "I'd like to talk about something small.",
+  "Every day / week, I…",
+  "It only takes…",
+  "I started doing it to…",
+  "I do it so that…",
+  "Because of this,…",
+  "I thought…, but…",
+  "Thanks for listening."
+ ],
+ "think": [
+  "What small thing do you do, or could you do?",
+  "Who or what does it help?",
+  "Why did you start? (*to…, so that…*)",
+  "What is different now?"
+ ],
+ "cards": [
+  {
+   "label": "What I do",
+   "hint": "What? When? How long?"
+  },
+  {
+   "label": "Why I do it",
+   "hint": "to… / so that…"
+  },
+  {
+   "label": "What happens",
+   "hint": "What is different now?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least one minute.",
+  "I explained clearly what I do.",
+  "I used **to + verb** to say why.",
+  "I used **so that** at least once.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "What could your town do to help birds or other animals?",
+  "Is it easy to sleep where you live? Is it dark and quiet?",
+  "Do small changes really help, or do we need big ones?",
+  "What do you do to help at home?"
+ ]
+}

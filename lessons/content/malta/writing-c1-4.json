@@ -1,0 +1,95 @@
+{
+ "place": "malta",
+ "level": "C1",
+ "lesson": 4,
+ "genre": "Proposal",
+ "title": "How to Make a Hospital Stay Less Boring",
+ "task": "The hospital in your town has a small amount of money for **one idea that makes life better for patients** (children, old people, or everybody). It isn't looking for new machines but for **something human**. Write a **proposal**. Describe **the problem**, present **your idea and how it would work**, explain **the costs and possible difficulties**, and finish with **the benefits**.",
+ "words": [
+  250,
+  320
+ ],
+ "model": {
+  "title": "Proposal: The Window Radio",
+  "parts": [
+   {
+    "label": "Introduction",
+    "text": "This proposal suggests a way of making long hospital stays less lonely for patients who cannot leave their beds. It is based on eleven days that I spent on Ward 6 last autumn with a broken leg and a very dull ceiling.",
+    "note": "**What** do you propose, and **why you**?"
+   },
+   {
+    "label": "The problem",
+    "text": "Patients on that ward are well looked after. What they lack is not so much entertainment as news. There is a television, but it reports on wars and elections, as opposed to the things that a person in bed really misses: whether the bakery has changed its opening hours, what the weather smells like, who won the argument at the bus stop. After a week, one begins to feel that the town is getting on perfectly well without one.",
+    "note": "Describe the problem **precisely**. What exactly is missing?"
+   },
+   {
+    "label": "The idea",
+    "text": "I propose a radio programme of ten minutes a day, made by pupils of the local schools and played in the wards at five o'clock. Rather than reading out the headlines, the pupils would simply report what they had seen on the way to school. Patients could send in questions (\"Is the heron still on the bridge?\"), and these would be answered the next day. The equipment already exists. Our school would need a microphone and somebody to press the button. The main difficulty is privacy, so no patient would ever be named on air.",
+    "note": "Explain **how it works**, step by step. Name one difficulty and solve it."
+   },
+   {
+    "label": "Benefits",
+    "text": "The costs would be below two hundred euros. In return, patients would have something to look forward to, and something to talk about other than their operations. The pupils, for their part, would learn to look around them. I believe that this would do more good than a second television. When I was on Ward 6, a cleaner told me every morning what colour the sea was. I have forgotten the names of all my tablets, but not that.",
+    "note": "Sum up **what everybody gains**. A small, true detail is your best argument."
+   }
+  ]
+ },
+ "useful": [
+  "This proposal suggests a way of…",
+  "It is based on…",
+  "What they lack is not so much… as…",
+  "…, as opposed to…",
+  "I propose…",
+  "Rather than…, the pupils would…",
+  "The main difficulty is…, so…",
+  "In return, patients would…",
+  "I believe that this would do more good than…"
+ ],
+ "think": [
+  "What is the worst hour of the day for somebody in hospital?",
+  "What do patients miss that no machine can give them?",
+  "Who could help, and what would it cost?",
+  "What could go wrong, and how would you prevent it?"
+ ],
+ "plan": [
+  {
+   "label": "Introduction",
+   "hint": "What + why me",
+   "starters": [
+    "This proposal suggests…",
+    "It is based on…"
+   ]
+  },
+  {
+   "label": "The problem",
+   "hint": "What is missing?",
+   "starters": [
+    "What they lack is not so much… as…"
+   ]
+  },
+  {
+   "label": "The idea",
+   "hint": "How it works",
+   "starters": [
+    "I propose…",
+    "The main difficulty is…"
+   ]
+  },
+  {
+   "label": "Benefits",
+   "hint": "Costs + gains",
+   "starters": [
+    "The costs would be…",
+    "In return,…"
+   ]
+  }
+ ],
+ "checklist": [
+  "I described one clear problem.",
+  "A stranger could start with my idea tomorrow.",
+  "I named a difficulty and solved it.",
+  "I used *rather than*, *as opposed to* or *not so much… as…* at least twice.",
+  "The benefits are concrete."
+ ],
+ "improve": "Cross out every sentence that could stand in any proposal (\"This is a great idea for everyone\"). Put a detail in its place."
+}

@@ -1,0 +1,78 @@
+{
+ "place": "malta",
+ "level": "B2",
+ "lesson": 4,
+ "genre": "Mini talk",
+ "title": "A Strange Deal",
+ "task": "Talk about **an unusual deal**: one that you have made with a friend, a brother or sister, or your parents, or one that you'd like to make. Explain **what the deal was**, **what the conditions were**, and **whether it was fair**. Don't read: look at your cue cards and talk!",
+ "seconds": [
+  90,
+  120
+ ],
+ "model": {
+  "speaker": "Oscar",
+  "accent": "en-GB",
+  "gender": "male",
+  "title": "The Bedroom Treaty",
+  "parts": [
+   {
+    "label": "The deal",
+    "text": "When I was twelve, I shared a room with my brother Hugo. There was one window, and we both wanted the bed next to it. We fought about it for months, until our grandmother made us sign a contract. She called it the Bedroom Treaty, and it hung on the wall in a frame.",
+    "note": "**Who** made the deal? **What** was it about?"
+   },
+   {
+    "label": "The conditions",
+    "text": "I got the window, provided that I opened it every morning, even if it was snowing. Hugo got the bigger wardrobe, on condition that nothing alive was kept in it. That sounds strange, but you haven't met Hugo. And every first of January, we had to swap, unless we both agreed not to.",
+    "note": "What were the **conditions** for each side?"
+   },
+   {
+    "label": "Was it fair?",
+    "text": "Was it fair? I thought so. Then I found out that he had been charging his friends to look at the treaty. But we never fought about the bed again. We fought about the money. I think a good deal is one where both people believe that they've won. Thank you.",
+    "note": "Was it **fair**? What did you learn?"
+   }
+  ]
+ },
+ "useful": [
+  "We made a deal:",
+  "I could…, provided that…",
+  "on condition that…",
+  "as long as…",
+  "even if…",
+  "In return,…",
+  "It was / wasn't fair, because…",
+  "A good deal is one where…"
+ ],
+ "think": [
+  "What was the deal about? Who made it?",
+  "What did each person get?",
+  "What were the conditions?",
+  "Was it fair? Did it work?"
+ ],
+ "cards": [
+  {
+   "label": "The deal",
+   "hint": "Who? What about?"
+  },
+  {
+   "label": "The conditions",
+   "hint": "provided that / as long as"
+  },
+  {
+   "label": "Was it fair?",
+   "hint": "What happened then?"
+  }
+ ],
+ "checklist": [
+  "I spoke for at least 90 seconds.",
+  "I explained the deal and its conditions clearly.",
+  "I used at least two of these: **provided that, as long as, on condition that, even if**.",
+  "I said whether the deal was fair and why.",
+  "I looked up from my cue cards (I didn't read)."
+ ],
+ "discuss": [
+  "Would you accept a free house if you had to move to a place that you'd never seen?",
+  "What makes a deal fair?",
+  "What would be a good yearly \"rent\" for your town?",
+  "Does it matter if a famous story isn't completely true?"
+ ]
+}
