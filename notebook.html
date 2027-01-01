@@ -80,6 +80,30 @@
   .none .btn { margin-top: 16px; }
   .teacher { margin: 14px 0 0; padding: 11px 16px; border-radius: 14px; background: #E8F7FC; color: var(--deep-sea); font-weight: 700; line-height: 1.5; }
 
+  /* ---------- Add a word ---------- */
+  .adder { margin: 0 0 18px; padding: 18px 20px; border-radius: var(--radius-sm, 16px); background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+  .adder h2 { margin: 0 0 4px; color: var(--deep-sea); font-size: 21px; }
+  .adder > p { margin: 0 0 12px; color: var(--muted); font-weight: 700; line-height: 1.5; }
+  .adder form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
+  .adder label { display: grid; gap: 5px; color: var(--deep-sea); font-weight: 800; font-size: 15px; }
+  .adder label small { color: var(--muted); font-weight: 700; }
+  .adder .full { grid-column: 1 / -1; }
+  .adder input { width: 100%; min-width: 0; box-sizing: border-box; height: 48px; padding: 0 14px; border: 2px solid #CBE5EF; border-radius: 14px; background: #fff; color: var(--ink); font: 700 17px var(--font); }
+  .adder input:focus { outline: 3px solid rgba(27, 187, 226, .35); border-color: var(--cove-blue); }
+  .adder .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+  .adder .who { padding-bottom: 4px; } .adder .who b { color: var(--deep-sea); }
+  .adder .who small { margin-left: 5px; opacity: .8; }
+  #addMsg { color: #006E50; font-weight: 800; } #addMsg.no { color: #A85100; }
+  .given { margin: 18px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--rule, #DCEDF4); }
+  .given li { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 14px; padding: 11px 0; border-bottom: 1px solid var(--rule, #DCEDF4); line-height: 1.45; }
+  .given li > div { flex: 1 1 260px; min-width: 0; overflow-wrap: anywhere; } .given strong { color: var(--deep-sea); font: 600 18px/1.3 var(--font-display); }
+  .given small { display: block; color: var(--muted); font-weight: 700; }
+  .mini { min-height: 32px; padding: 0 12px; border: 0; border-radius: 99px; background: var(--cove-mist); color: var(--deep-sea); font: 800 13px var(--font); }
+  .edit { display: flex; gap: 8px; margin-top: 8px; }
+  .note { margin: 7px 0 0; padding: 7px 12px; border-radius: 12px; background: #E8F7FC; color: var(--deep-sea); font-size: 15px; line-height: 1.45; }
+  .mean, .ex, .note { overflow-wrap: anywhere; }
+  .lesson > h2 .pen { width: 30px; text-align: center; }
+
   /* ---------- The quiz page ---------- */
   .qtop { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--muted); font-weight: 800; }
   .dots { display: flex; gap: 6px; margin: 10px 0 0; }
@@ -122,6 +146,7 @@
   .no-points { padding: 14px 16px; border-radius: var(--radius-sm); background: var(--cove-mist); color: var(--deep-sea); font-weight: 700; line-height: 1.5; }
 
   @media (max-width: 720px) {
+    .adder form { grid-template-columns: 1fr; }
     .strip { grid-template-columns: 1fr; } .go .btn { width: 100%; }
     .res { grid-template-columns: 1fr; }
   }
@@ -157,6 +182,19 @@
       <div class="segmented" id="levels" role="group" aria-label="Level"></div>
     </div>
     <p class="teacher" id="teacherNote" hidden></p>
+    <p id="addRow" hidden style="margin:0 0 16px"><button class="btn ghost" id="addBtn" type="button" aria-expanded="false" aria-controls="adder">➕ Add a word</button></p>
+    <section class="adder" id="adder" aria-labelledby="addTitle" hidden>
+      <h2 id="addTitle">Add a word</h2>
+      <p id="addIntro"></p>
+      <form id="addForm" autocomplete="off">
+        <div class="full who" id="whoBox" hidden></div>
+        <label>Word<input id="aWord" maxlength="40" autocapitalize="off"></label>
+        <label>Meaning<input id="aMeaning" maxlength="200"></label>
+        <label class="full"><span>Example sentence <small>(if you like)</small></span><input id="aExample" maxlength="180"></label>
+        <div class="full row"><button class="btn primary" id="addSave" type="submit">Save the word</button><button class="btn ghost" id="addClose" type="button">Close</button><span id="addMsg" role="status"></span></div>
+      </form>
+      <div id="given"></div>
+    </section>
     <section class="strip" id="strip" aria-label="Your progress" hidden>
       <div>
         <div class="meter" id="meter" aria-hidden="true"></div>
@@ -179,8 +217,9 @@
 <script src="shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261226c"></script>
-<script src="shared/vocab.js?v=20261225a"></script>
+<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/nickname-filter.js?v=20261218a"></script>
+<script src="shared/vocab.js?v=20270101a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -198,6 +237,8 @@ const shells = (s) => `<span class="shells${s >= V.KNOWN ? ' known' : ''}" aria-
 const sayBtn = (w) => `<button type="button" class="say" data-say="${esc(w.key)}" aria-label="Listen to: ${esc(w.word)}">${ICON}</button>`;
 const sentence = (w) => (w.example ? `${esc(w.example.before)}<b>${esc(w.example.hit)}</b>${esc(w.example.after)}` : '');
 
+const HAND = { own: { icon: '✏️', name: 'My own words' }, teacher: { icon: '🧑‍🏫', name: 'From my teacher' } };   // words added by hand
+
 /* ---------- Which words ---------- */
 function mine() { return level && list.filter((w) => (show.status === 'all' || V.status(w) === show.status) && (show.city === 'all' || w.from.some((f) => f.place === show.city))); }
 
@@ -208,6 +249,7 @@ async function openLevel(l) {
   if (!teacher) Cove.level.set(l);
   history.replaceState(null, '', '?level=' + l);
   document.querySelectorAll('#levels button').forEach((b) => { b.classList.toggle('active', b.dataset.level === l); b.setAttribute('aria-pressed', b.dataset.level === l); });
+  closeAdder();
   const got = await V.words(l, { all: teacher });
   if (turn !== opened) return;   // another level was chosen meanwhile
   list = got;
@@ -229,13 +271,14 @@ function render(turnPage) {
   if (!list.length) {
     paper.innerHTML = list.failed
       ? `<p class="none"><b>Your words could not load</b>Please check your internet connection and open this page again.</p>`
-      : `<p class="none"><b>No ${level} words yet</b>Finish a Listen &amp; read lesson at ${level}, and its new words will be waiting for you here.<br><a class="btn primary" href="index.html#exploreTitle">Choose a lesson</a></p>`;
+      : `<p class="none"><b>No ${level} words yet</b>Finish a Listen &amp; read lesson at ${level}, and its new words will be waiting for you here. You can also add your own words with the button above.<br><a class="btn primary" href="index.html#exploreTitle">Choose a lesson</a></p>`;
     return;
   }
   const cities = Cove.PLACES.filter((p) => list.some((w) => w.from.some((f) => f.place === p.id)));
+  const extra = Object.entries(HAND).filter(([k]) => list.some((w) => w.from.some((f) => f.place === k)));
   paper.innerHTML = `<div class="tools">
       ${(teacher ? [] : [['all', 'All', list.length], ['new', 'New', n.new], ['learning', 'Learning', n.learning], ['known', 'Known', n.known]]).map(([k, t, c]) => `<button type="button" class="chip" data-status="${k}" aria-pressed="${show.status === k}"${c || k === show.status ? '' : ' disabled'}>${t} ${c}</button>`).join('')}
-      ${cities.length > 1 ? `<select class="chip" id="city" aria-label="City"><option value="all">All cities</option>${cities.map((p) => `<option value="${p.id}"${show.city === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('')}</select>` : ''}
+      ${cities.length + extra.length > 1 ? `<select class="chip" id="city" aria-label="City"><option value="all">All words</option>${extra.map(([k, v]) => `<option value="${k}"${show.city === k ? ' selected' : ''}>${v.name}</option>`).join('')}${cities.map((p) => `<option value="${p.id}"${show.city === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('')}</select>` : ''}
       <span class="gap"></span>
       <button type="button" class="chip" id="coverBtn" aria-pressed="${show.cover}">Hide meanings</button>
       <button type="button" class="chip" id="trBtn" aria-pressed="${show.tr}" title="Show or hide the translations">Spanish · Catalan</button>
@@ -258,16 +301,121 @@ function rows() {
   const box = $('rows');
   box.className = show.cover ? 'cover' : '';
   box.innerHTML = order.map(({ f, words }) => {
-    const p = place(f.place);
-    return `<section class="lesson"><h2>${flag(f.place)}<a href="lessons/index.html?place=${f.place}&level=${level}${Cove.lessonQuery(f.n)}">${esc(p.name)}</a><small>${Cove.lessonsFor(f.place) > 1 ? `Lesson ${f.n} · ` : ''}${esc(f.title)}</small>${f.date === today && !teacher ? '<span class="fresh">New today</span>' : ''}</h2>
+    const p = place(f.place), by = HAND[f.place], fresh = (by ? words.some((w) => w.from.some((x) => x.place === f.place && x.date === today)) : f.date === today) && !teacher ? '<span class="fresh">New today</span>' : '';
+    return `<section class="lesson"><h2>${by ? `<span class="pen" aria-hidden="true">${by.icon}</span>${by.name}${fresh}</h2>` : `${flag(f.place)}<a href="lessons/index.html?place=${f.place}&level=${level}${Cove.lessonQuery(f.n)}">${esc(p.name)}</a><small>${Cove.lessonsFor(f.place) > 1 ? `Lesson ${f.n} · ` : ''}${esc(f.title)}</small>${fresh}</h2>`}
       ${words.map((w) => { const s = V.strength(w), st = V.status(w); return `<div class="w"><div class="left"><div class="word"><span>${esc(w.word)}</span>${sayBtn(w)}</div>${teacher ? '' : `<div class="how">${shells(s)}${STATUS[st]}</div>`}</div>
-        <div class="right"><p class="mean">${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : ''}${show.tr ? `<p class="tr"><span lang="es"><i>${Cove.langTag('es')}</i>${esc(w.es)}</span><span lang="ca"><i>${Cove.langTag('ca')}</i>${esc(w.ca)}</span></p>` : ''}</div></div>`; }).join('')}</section>`;
+        <div class="right"><p class="mean">${esc(w.meaning)}</p>${w.example ? `<p class="ex">${sentence(w)}</p>` : w.hand && w.hand.x ? `<p class="ex">${esc(w.hand.x)}</p>` : ''}${(w.notes || []).map((h) => `<p class="note"><b>${h.by === 'own' ? 'My note' : 'From my teacher'}:</b> ${esc(h.meaning)}${h.x ? ` <i>${esc(h.x)}</i>` : ''}</p>${editBtns(h)}`).join('')}${w.hand ? editBtns(w.hand) : ''}${show.tr && w.es ? `<p class="tr"><span lang="es"><i>${Cove.langTag('es')}</i>${esc(w.es)}</span><span lang="ca"><i>${Cove.langTag('ca')}</i>${esc(w.ca)}</span></p>` : ''}</div></div>`; }).join('')}</section>`;
   }).join('') || `<p class="none"><b>No words here</b>Choose another list above.</p>`;
   if (show.cover) box.querySelectorAll('.right').forEach((r) => { r.tabIndex = 0; const look = () => r.classList.add('peek'); r.addEventListener('click', look); r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); look(); } }); });
   const n = words.length, enough = n >= V.MIN_WORDS;
   $('quizBtn').disabled = !enough;
   $('quizBtn').textContent = words.length < list.length && enough ? `Quiz me on these ${n}` : 'Quiz me';
   $('quizNote').textContent = !enough ? `Choose at least ${V.MIN_WORDS} words for a quiz.` : teacher ? 'Preview: teachers get no points.' : 'Get 80% right to win points.';
+}
+
+/* ---------- Add a word: students to their own notebook, the teacher to the notebooks of the chosen students ---------- */
+const editBtns = (h) => (h.by === 'own' ? `<div class="edit"><button type="button" class="mini" data-change="${esc(h.id)}">Change</button><button type="button" class="mini" data-remove="${esc(h.id)}">Remove</button></div>` : '');
+let editing = null, students = [], given = [], chosen = new Set();
+const say = (text, no) => { $('addMsg').textContent = text; $('addMsg').className = no ? 'no' : ''; };
+function fillAdder(h) {
+  editing = h || null;
+  $('aWord').value = h ? h.word : ''; $('aMeaning').value = h ? h.meaning : ''; $('aExample').value = h ? h.x || '' : '';
+  $('addTitle').textContent = h ? 'Change this word' : teacher ? 'Add a word for your students' : 'Add a word';
+  $('addSave').textContent = h ? 'Save the change' : 'Save the word';
+  $('addClose').textContent = h ? 'Cancel' : 'Close';
+}
+function openAdder(h) {
+  fillAdder(h); say('');
+  if (!teacher) $('addIntro').textContent = `A new word from class, a film or a book? It goes into your ${level} words, and it will come up in your quizzes, too.`;
+  $('adder').hidden = false; $('addBtn').setAttribute('aria-expanded', 'true');
+  if (h) $('adder').scrollIntoView({ block: 'center', behavior: 'smooth' });
+  $('aWord').focus({ preventScroll: !!h });
+}
+function closeAdder() { if (teacher) return; $('adder').hidden = true; $('addBtn').setAttribute('aria-expanded', 'false'); editing = null; }
+$('addBtn').addEventListener('click', () => { Cove.sound.play('tap'); $('adder').hidden ? openAdder() : closeAdder(); });
+$('addClose').addEventListener('click', () => { if (teacher) { fillAdder(); say(''); showGiven(); } else closeAdder(); });
+async function refreshList() { const y = scrollY; list = await V.words(level, { all: teacher }); render(); window.scrollTo(0, y); }
+
+$('addForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const clean = (id) => $(id).value.replace(/\s+/g, ' ').trim(), w = { word: clean('aWord'), meaning: clean('aMeaning'), example: clean('aExample') };
+  if (teacher) return saveForStudents(w);
+  const changed = !!editing, known = !changed && list.find((x) => !x.hand && x.word.toLowerCase() === w.word.toLowerCase());
+  const r = V.saveOwn({ id: editing && editing.id, level, ...w });
+  if (!r.ok) { say(r.reason, true); return; }
+  Cove.sound.play('good');
+  if (quiz) quiz = null;
+  await refreshList();
+  if (changed) { closeAdder(); return; }
+  fillAdder(); $('aWord').focus({ preventScroll: true });
+  say(known ? `“${w.word}” is a lesson word already, so your meaning is next to it as a note.` : `“${w.word}” is in your notebook. Add another one?`);
+  if (await r.saved === 'device') say(`“${w.word}” is saved on this device. It goes into your account next time you are online.`);
+});
+$('paper').addEventListener('click', async (e) => {
+  const c = e.target.closest('[data-change]'), x = e.target.closest('[data-remove]');
+  if (!c && !x) return;
+  const h = V.hand(level).find((o) => o.by === 'own' && o.id === (c || x).dataset[c ? 'change' : 'remove']);
+  if (!h) return;
+  if (c) { openAdder(h); return; }
+  if (!confirm(`Remove “${h.word}” from your notebook?`)) return;
+  closeAdder(); V.removeOwn(h.id); await refreshList();
+});
+
+// The teacher: choose students, add a word, see and change what was added
+async function startTeacherAdder() {
+  const want = new URLSearchParams(location.search).get('for');
+  $('adder').hidden = false; $('addClose').hidden = true; fillAdder();
+  $('addIntro').textContent = 'Did a new word come up in class? Choose the students, write the word, and it is in their notebooks the next time they open them.';
+  try {
+    const got = await Cove.Auth.getAddedWords();
+    if (got.missing) { $('addForm').hidden = true; $('addIntro').innerHTML = 'For Dr. Sapna: you can add words for your students here after <b>update 23</b> (023_added_words.sql) is run in Supabase.'; return; }
+    given = got.list; students = await Cove.Auth.notebookStudents();
+  } catch (e) { $('addForm').hidden = true; $('addIntro').textContent = 'Your students could not load. Please check your internet connection and open this page again.'; return; }
+  let last = []; try { last = JSON.parse(localStorage.getItem('cove-vocab-for')) || []; } catch (e) { /* nobody yet */ }
+  chosen = new Set((want ? [want] : last).filter((id) => students.some((s) => s.id === id)));
+  showWho(); showGiven();
+  if (want) $('adder').scrollIntoView({ block: 'start' });
+}
+function showWho() {
+  const all = students.length && chosen.size === students.length;
+  $('whoBox').hidden = false;
+  $('whoBox').innerHTML = students.length ? `<div class="row"><b>For:</b>${students.length > 1 ? `<button type="button" class="chip" id="whoAll" aria-pressed="${!!all}">Everyone</button>` : ''}${students.map((s) => `<button type="button" class="chip" data-who="${esc(s.id)}" aria-pressed="${chosen.has(s.id)}">${esc(s.nickname)}<small>${esc(s.level || '')}</small></button>`).join('')}</div>` : '<b>No students yet.</b> They appear here when they have filled in their profile.';
+  const go = () => { localStorage.setItem('cove-vocab-for', JSON.stringify([...chosen])); Cove.sound.play('tap'); showWho(); showGiven(); };
+  if ($('whoAll')) $('whoAll').addEventListener('click', () => { chosen = new Set(all ? [] : students.map((s) => s.id)); go(); });
+  $('whoBox').querySelectorAll('[data-who]').forEach((b) => b.addEventListener('click', () => { const id = b.dataset.who; chosen.has(id) ? chosen.delete(id) : chosen.add(id); go(); }));
+}
+let groups = [];
+function showGiven() {
+  const names = new Map(students.map((s) => [s.id, s.nickname])), by = new Map();
+  given.filter((g) => chosen.has(g.user_id)).forEach((g) => { const k = [g.word, g.meaning, g.example || ''].join('\n'); if (!by.has(k)) by.set(k, { word: g.word, meaning: g.meaning, x: g.example || '', ids: [], who: [], t: new Date(g.created_at).getTime() }); by.get(k).ids.push(g.id); by.get(k).who.push(names.get(g.user_id)); });
+  const own = students.filter((s) => chosen.has(s.id)).flatMap((s) => Object.values(s.own).filter((w) => w && !w.gone && w.w).map((w) => ({ word: w.w, meaning: w.m, x: w.x || '', own: s.nickname, t: w.t || 0 })));
+  groups = [...by.values(), ...own].sort((a, b) => b.t - a.t).slice(0, 100);
+  $('given').innerHTML = !chosen.size ? '' : groups.length ? `<ul class="given">${groups.map((g, i) => `<li><div><strong>${esc(g.word)}</strong> = ${esc(g.meaning)}${g.x ? `<br><i>${esc(g.x)}</i>` : ''}<small>${g.own ? `added by ${esc(g.own)}` : `from you, for ${esc(g.who.join(', '))}`}</small></div>${g.own ? '' : `<button type="button" class="mini" data-g="${i}" data-do="change">Change</button><button type="button" class="mini" data-g="${i}" data-do="remove">Remove</button>`}</li>`).join('')}</ul>` : '<p class="none" style="padding:16px 0 0">No added words yet for the students you have chosen.</p>';
+}
+$('given').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-g]'); if (!b) return;
+  const g = groups[+b.dataset.g];
+  if (b.dataset.do === 'change') { fillAdder(g); $('addClose').hidden = false; say(''); $('adder').scrollIntoView({ block: 'start', behavior: 'smooth' }); $('aWord').focus({ preventScroll: true }); return; }
+  if (!confirm(`Remove “${g.word}” from the notebook of ${g.who.join(', ')}?`)) return;
+  b.disabled = true;
+  try { await Cove.Auth.removeWords(g.ids); given = given.filter((x) => !g.ids.includes(x.id)); if (editing === g) fillAdder(); say(`“${g.word}” is removed.`); showGiven(); }
+  catch (err) { b.disabled = false; say('That did not work. Please check your internet connection and try again.', true); }
+});
+async function saveForStudents(w) {
+  if (!w.word || !w.meaning) { say('Write the word and its meaning first.', true); return; }
+  if (!editing && !chosen.size) { say('Choose at least one student first.', true); return; }
+  const row = { word: w.word, meaning: w.meaning, example: w.example || null };
+  const has = new Set(given.filter((g) => g.word.toLowerCase() === w.word.toLowerCase()).map((g) => g.user_id)), to = students.filter((s) => chosen.has(s.id) && !has.has(s.id));
+  if (!editing && !to.length) { say(`They already have “${w.word}”. Use “Change” in the list below.`, true); return; }
+  $('addSave').disabled = true;
+  try {
+    if (editing) await Cove.Auth.changeWords(editing.ids, row);
+    else await Cove.Auth.addWords(to.map((s) => ({ user_id: s.id, level: LV.includes(s.level) ? s.level : 'A2', ...row })));
+    say(editing ? 'The change is saved.' : `“${w.word}” is now in the notebook of ${to.map((s) => s.nickname).join(', ')}.${to.length < chosen.size ? ' The others had it already.' : ''}`);
+    Cove.sound.play('good'); fillAdder(); $('addClose').hidden = true;
+    given = (await Cove.Auth.getAddedWords()).list; showGiven(); $('aWord').focus({ preventScroll: true });
+  } catch (err) { say('That was not saved. Please check your internet connection and try again.', true); }
+  $('addSave').disabled = false;
 }
 
 document.addEventListener('click', (e) => {
@@ -407,12 +555,13 @@ async function start() {
     $('intro').innerHTML = 'Every new word from every Listen &amp; read lesson. Students see only the words from lessons they have finished.';
     const got = await Cove.Auth.getVocab().catch(() => ({}));
     if (got.missing) { $('teacherNote').hidden = false; $('teacherNote').innerHTML = 'For Dr. Sapna: students\' notebooks are saved only on their own device until <b>update 17</b> (017_vocabulary_notebook.sql) is run in Supabase.'; }
-  } else await V.sync();
+    startTeacherAdder();
+  } else { await V.sync(); $('addRow').hidden = false; }
   $('levels').innerHTML = LV.map((l) => `<button type="button" data-level="${l}" aria-pressed="false">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { Cove.sound.play('tap'); openLevel(b.dataset.level); }));
   const max = teacher ? 'C2' : Cove.level.max() || Cove.level.get();
   const can = LV.slice(0, LV.indexOf(max) + 1), want = (new URLSearchParams(location.search).get('level') || '').toUpperCase();
-  const has = can.filter((l) => V.doneLessons(l).length);
+  const has = can.filter((l) => V.doneLessons(l).length || V.hand(l).length);
   openLevel(can.includes(want) ? want : teacher ? 'A2' : has.includes(Cove.level.get()) ? Cove.level.get() : has[has.length - 1] || max);
 }
 window.addEventListener('cove-auth', start);

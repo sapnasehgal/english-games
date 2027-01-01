@@ -14,6 +14,10 @@
  *
  * Saved as { uid, lessons: { "london|A2|1": date }, words: { "A2|capital": { r, w, s, d } } }
  *   r / w = right / wrong answers so far, s = strength 0–3 (3 = known), d = last practised.
+ * Words added by hand (Jan 1, 2027, Dr. Sapna): own = { "<id>": { l, w, m, x, d, t, gone } } = level, word, meaning, example,
+ *   day, time of the last change; a removed word stays as { t, gone: 1 } so that it doesn't come back from another device.
+ *   Words from the teacher are in the table vocab_added (update 23) and never in this copy. Games use lesson words only.
+ *   Cove.Vocab.saveOwn({ id?, level, word, meaning, example }) / removeOwn(id) / hand(level)
  * On the device: localStorage "cove-vocab". In the account: table vocab_notebooks (update 17).
  */
 (function (global) {
@@ -24,20 +28,23 @@
 
   const auth = () => (Cove.Auth && Cove.Auth.state) || {};
   const uid = () => (auth().user && auth().user.id) || null;
-  const empty = () => ({ uid: uid(), lessons: {}, words: {} });
+  const empty = () => ({ uid: uid(), lessons: {}, words: {}, own: {} });
+  const MAX_OWN = 500;
+  let gifts = [];   // the teacher's words for this student
 
   function read() {
     let d = null;
     try { d = JSON.parse(localStorage.getItem(KEY)); } catch (e) { /* start again */ }
     if (!d || typeof d !== "object" || d.uid !== uid()) return empty();   // another student used this device
-    d.lessons = d.lessons || {}; d.words = d.words || {};
+    d.lessons = d.lessons || {}; d.words = d.words || {}; d.own = d.own || {};
     return d;
   }
   function write(d) { d.uid = uid(); try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) { /* full or blocked: the account copy still works */ } }
 
   // Two copies (this device + the account) become one: nothing learned on either is lost
   function merge(a, b) {
-    const out = { uid: uid(), lessons: Object.assign({}, a.lessons || {}), words: Object.assign({}, a.words || {}) };
+    const out = { uid: uid(), lessons: Object.assign({}, a.lessons || {}), words: Object.assign({}, a.words || {}), own: Object.assign({}, a.own || {}) };
+    Object.entries(b.own || {}).forEach(([k, w]) => { if (!out.own[k] || (w.t || 0) > (out.own[k].t || 0)) out.own[k] = w; });
     Object.entries(b.lessons || {}).forEach(([k, d]) => { if (!out.lessons[k] || d < out.lessons[k]) out.lessons[k] = d; });
     Object.entries(b.words || {}).forEach(([k, w]) => {
       const o = out.words[k];
@@ -46,16 +53,17 @@
     });
     return out;
   }
-  const same = (a, b) => JSON.stringify([a.lessons, a.words]) === JSON.stringify([b.lessons || {}, b.words || {}]);
+  const same = (a, b) => JSON.stringify([a.lessons, a.words, a.own]) === JSON.stringify([b.lessons || {}, b.words || {}, b.own || {}]);
 
   async function sync() {
     if (!uid() || auth().isTeacher || !Cove.Auth.getVocab) return "none";
+    if (Cove.Auth.getAddedWords) await Cove.Auth.getAddedWords().then((g) => { gifts = g.list || []; }, () => {});
     try {
       const got = await Cove.Auth.getVocab();
       if (got.missing) return "device";   // update 17 not run yet
       const all = merge(read(), got.data || {});
       write(all);
-      if (!got.data || !same(all, got.data)) await Cove.Auth.saveVocab({ lessons: all.lessons, words: all.words });
+      if (!got.data || !same(all, got.data)) await Cove.Auth.saveVocab({ lessons: all.lessons, words: all.words, own: all.own });
       return "account";
     } catch (e) { return "device"; }
   }
@@ -142,6 +150,32 @@
     return null;
   }
 
+  /* ---------- Words added by hand: by the student, or by the teacher ---------- */
+  function hand(level) {
+    const own = Object.entries(read().own).filter(([, w]) => !w.gone && w.l === level)
+      .map(([id, w]) => ({ by: "own", id, word: w.w, meaning: w.m, x: w.x || "", date: w.d || "", t: w.t || 0 }));
+    const given = gifts.filter((g) => g.level === level)
+      .map((g) => ({ by: "teacher", id: g.id, word: g.word, meaning: g.meaning, x: g.example || "", date: Cove.localDate(new Date(g.created_at)), t: new Date(g.created_at).getTime() }));
+    return own.concat(given).sort((a, b) => b.t - a.t);
+  }
+  const tidy = (t) => String(t || "").replace(/\s+/g, " ").trim();
+  // Saves a new word (no id) or a changed one. Answers { ok } or { ok: false, reason }
+  function saveOwn({ id, level, word, meaning, example: x }) {
+    word = tidy(word); meaning = tidy(meaning); x = tidy(x);
+    if (!word || !meaning) return { ok: false, reason: "Write the word and its meaning first." };
+    if (word.length > 40 || meaning.length > 200 || x.length > 180) return { ok: false, reason: "That is a little too long. Please make it shorter." };
+    const check = global.checkText ? global.checkText([word, meaning, x].join(" \n "), 500) : { ok: true };
+    if (!check.ok) return check;
+    const d = read(), alive = Object.entries(d.own).filter(([, w]) => !w.gone);
+    if (alive.some(([k, w]) => k !== id && w.l === level && w.w.toLowerCase() === word.toLowerCase())) return { ok: false, reason: "You have already added this word." };
+    if (!id && alive.length >= MAX_OWN) return { ok: false, reason: "You have " + MAX_OWN + " words of your own. Remove one first." };
+    const old = id && d.own[id];
+    d.own[id || "w" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)] = { l: level, w: word, m: meaning, x, d: (old && old.d) || Cove.localDate(), t: Date.now() };
+    write(d);
+    return { ok: true, saved: sync() };
+  }
+  function removeOwn(id) { const d = read(); if (!d.own[id]) return Promise.resolve("none"); d.own[id] = { t: Date.now(), gone: 1 }; write(d); return sync(); }
+
   async function words(level, { all = false } = {}) {
     const lessons = all ? allLessons(level) : doneLessons(level);
     const loaded = await Promise.all(lessons.map((l) => loadLesson(l).then((d) => ({ l, d }), () => null)));
@@ -154,6 +188,11 @@
         if (map.has(key)) { map.get(key).from.push(from); return; }   // the same word in two lessons = one entry
         map.set(key, { key, level, word: g.word, meaning: g.meaning, es: g.es, ca: g.ca, from: [from], example: example(g.word, R.paragraphs || []), lang: R.accent || "en-GB", gender: R.gender, p: saved[key] || null });
       });
+    });
+    if (!all) hand(level).forEach((h) => {
+      const key = level + "|" + h.word.toLowerCase(), from = { place: h.by, n: 1, title: "", date: h.date };
+      if (map.has(key)) { const w = map.get(key); w.from.push(from); (w.notes = w.notes || []).push(h); return; }   // also a lesson word: one entry with a note
+      map.set(key, { key, level, word: h.word, meaning: h.meaning, es: "", ca: "", from: [from], hand: h, example: h.x ? example(h.word, [h.x]) : null, lang: "en-GB", gender: "female", p: saved[key] || null });
     });
     const list = [...map.values()];
     list.failed = loaded.filter((x) => !x).length;
@@ -179,7 +218,7 @@
   async function forGame({ level, key, count, not = [], rng = null, fits = () => true }) {
     if (rng) return Cove.Room.shuffle(usable(await freeWords(level), not, fits), rng).slice(0, count);
     let own = [];
-    try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!auth().isTeacher }), 2500)) || []).map((w) => ({ ...w, place: w.from[0].place })), not, fits); } catch (e) { /* the free lessons below */ }
+    try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!auth().isTeacher }), 2500)) || []).filter((w) => !w.hand).map((w) => ({ ...w, place: w.from[0].place })), not, fits); } catch (e) { /* the free lessons below */ }
     own = Cove.freshOrder(key, own).slice(0, count);
     if (own.length === count) return own;
     try { return own.concat(Cove.freshOrder(key, usable((await soon(freeWords(level), 2500)) || [], not.concat(own.map((w) => w.word)), fits))).slice(0, count); } catch (e) { return own; }   // slow internet: the game starts without them
@@ -268,5 +307,5 @@
     return Promise.resolve("none");
   }
 
-  Cove.Vocab = { KEY, KNOWN, PASS, QUIZ_SIZE, MIN_WORDS, addLesson, doneLessons, allLessons, words, forGame, strength, status, makeQuiz, checkSpelling, record, sync, _test: { example, sentences, merge, close, others, kind, question, canType, CLOSE } };
+  Cove.Vocab = { KEY, KNOWN, PASS, QUIZ_SIZE, MIN_WORDS, addLesson, doneLessons, allLessons, words, hand, saveOwn, removeOwn, forGame, strength, status, makeQuiz, checkSpelling, record, sync, _test: { example, sentences, merge, close, others, kind, question, canType, CLOSE } };
 })(typeof window !== "undefined" ? window : globalThis);

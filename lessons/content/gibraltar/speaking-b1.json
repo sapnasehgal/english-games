@@ -8,9 +8,9 @@
   "speaker": "Daniel", "accent": "en-GB", "gender": "male",
   "title": "My Grandmother's Words",
   "parts": [
-   { "label": "Introduction", "text": "When I was sixteen, I was very nervous about my first job, as a ferry guide here in Gibraltar.", "note": "Explain the **situation**." },
+   { "label": "Introduction", "text": "When I was sixteen, I was very nervous about my first job, as a guide on a dolphin boat here in Gibraltar.", "note": "Explain the **situation**." },
    { "label": "The advice", "text": "My grandmother told me that everyone felt nervous at the beginning. She said that the passengers weren't there to judge me; they just wanted to enjoy their trip. She told me I should smile and tell them one story I really loved.", "note": "**Reported speech**: *told me that…, said that…, should*." },
-   { "label": "What happened", "text": "On my first day, my hands were shaking, but I remembered her words. I told the passengers about the monkeys, and they laughed. After that, I felt much better.", "note": "What **happened** next." },
+   { "label": "What happened", "text": "On my first day, my hands were shaking, but I remembered her words. I told the passengers a funny story about a dolphin, and they laughed. After that, I felt much better.", "note": "What **happened** next." },
    { "label": "Ending", "text": "She said it was just a small piece of advice, but I still use it every day. Thanks for listening!", "note": "Why it **still matters**." }
   ]
  },

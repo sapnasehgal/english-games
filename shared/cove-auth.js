@@ -559,6 +559,36 @@
     return true;
   }
 
+  // Words that the teacher adds to students' notebooks (update 23). missing = the update has not been run yet
+  const noAdded = (error) => /vocab_added|schema cache|does not exist/i.test(error.message || "");
+  async function getAddedWords() {   // a student gets only their own; the teacher gets everybody's
+    if (!supabase || !state.user) return { list: [] };
+    let q = supabase.from("vocab_added").select("*");
+    if (!state.isTeacher) q = q.eq("user_id", state.user.id);
+    const { data, error } = await withTimeout(q.order("created_at", { ascending: false }).limit(1000), 10000);
+    if (error) { if (noAdded(error)) return { missing: true, list: [] }; throw error; }
+    return { list: data || [] };
+  }
+  async function addWords(rows) {
+    const { error } = await withTimeout(supabase.from("vocab_added").insert(rows), 12000);
+    if (error) throw error;
+  }
+  async function changeWords(ids, row) {
+    const { error } = await withTimeout(supabase.from("vocab_added").update(row).in("id", ids), 12000);
+    if (error) throw error;
+  }
+  async function removeWords(ids) {
+    const { error } = await withTimeout(supabase.from("vocab_added").delete().in("id", ids), 12000);
+    if (error) throw error;
+  }
+  // Teacher: the students, and the words that they have added themselves
+  async function notebookStudents() {
+    const [p, n] = await withTimeout(Promise.all([supabase.from("profiles").select("id, nickname, level"), supabase.from("vocab_notebooks").select("user_id, data")]), 12000);
+    if (p.error) throw p.error;
+    const own = new Map((n.data || []).map((r) => [r.user_id, (r.data && r.data.own) || {}]));
+    return (p.data || []).filter((x) => x.id !== state.user.id).map((x) => ({ ...x, own: own.get(x.id) || {} })).sort((a, b) => String(a.nickname).localeCompare(String(b.nickname)));
+  }
+
   // ---------- Speaking ----------
   // Permission form for speaking recordings (consent.html; tables in migrations 004 + 005).
   // Returns null (no form), or { approved, signed_at, signed_by, … }.
@@ -745,6 +775,7 @@
     savePostcard,
     getVocab,
     saveVocab,
+    getAddedWords, addWords, changeWords, removeWords, notebookStudents,
     hasSpeakingConsent,
     getSpeakingConsent, sendStatus,
     submitConsent,

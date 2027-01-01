@@ -120,7 +120,7 @@
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20261226c"></script>
+<script src="shared/cove-auth.js?v=20270101a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -452,6 +452,7 @@ function moreHTML(s) {
   }).join("");
   return `<div class="stampgrid">${placesHTML}</div>
     <div class="cardrow" data-cards="${s.id}"></div>
+    ${p ? `<p style="margin:10px 0 0"><a class="btn ghost small" href="notebook.html?for=${s.id}">📒 Add a word to the vocabulary notebook</a></p>` : ""}
     ${stageTalks(s.id).length ? `<p style="margin:10px 0 0">🎭 <b>Own talks on The Cove Stage:</b> ${stageTalks(s.id).map((x) => `${x.place_id === "stage:cove" ? "opening show" : Cove.poemPlace(x.place_id.slice(6)) ? "own poem, " + esc(place(Cove.poemPlace(x.place_id.slice(6))).name) : esc(place(x.place_id.slice(6)).name)} ${x.level} (${day(x.earned_on + "T12:00")})`).join(" · ")}</p>` : ""}
     ${accessHTML(s.id)}
     ${p ? `<div class="row" style="margin-top:12px"><label for="nick-${s.id}"><b>Nickname</b></label><input id="nick-${s.id}" value="${esc(p.nickname)}" maxlength="16"><button class="btn small" type="button" data-nick="${s.id}">Rename</button><span id="nickmsg-${s.id}"></span></div>
