@@ -636,9 +636,9 @@
   <script src="shared/world-map.js?v=20261217a"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
   <script src="shared/supabase-config.js"></script>
-  <script src="shared/cove-kit.js?v=20261226e"></script>
-  <script src="shared/passport.js?v=20261231a"></script>
-  <script src="shared/cove-auth.js?v=20270101a"></script>
+  <script src="shared/cove-kit.js?v=20270102b"></script>
+  <script src="shared/passport.js?v=20270102b"></script>
+  <script src="shared/cove-auth.js?v=20270102c"></script>
   <script>
     /* ---------- Level + sound + login ---------- */
     const levelButtons = [...document.querySelectorAll(".level-button")];
@@ -679,9 +679,11 @@
       const headerAvatar = document.getElementById("headerAvatar");
       const logoutButton = document.getElementById("logoutButton");
       // Teachers: a Teacher button instead of the passport
-      const teacher = isLoggedIn() && Cove.Auth && Cove.Auth.state.isTeacher;
+      const teacher = isLoggedIn() && Cove.Auth && Cove.Auth.state.isStaff, tutor = teacher && Cove.Auth.state.isTutor;
       document.querySelector(".passport-button").hidden = !!teacher;
       document.getElementById("teacherLink").hidden = !teacher;
+      document.getElementById("teacherLink").setAttribute("aria-label", tutor ? "Tutor page" : "Teacher page");
+      document.querySelector("#teacherLink .bar-word").textContent = tutor ? "\u00a0Tutor" : "\u00a0Teacher";
       if (isLoggedIn()) {
         const profile = currentProfile() || {};
         name.textContent = profile.nickname || "My profile";
@@ -707,7 +709,7 @@
     }
     // Where to go after logging in (only pages of this site)
     let nextPage = null;
-    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile|cinema)\.html$|^stage\.html(\?[\w=&-]*)?$/.test(value) ? value : null);
+    const safeNext = (value) => (value && /^(games|lessons)\/[\w\-/.?=&%]*$|^(passport|leaderboard|profile|cinema|teacher)\.html$|^(stage|my-tutor)\.html(\?[\w=&-]*)?$/.test(value) ? value : null);
     function openLogin(next) {
       nextPage = safeNext(next);
       document.getElementById("loginMessage").textContent = nextPage ? "Please log in to play." : "";

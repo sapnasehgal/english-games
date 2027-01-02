@@ -119,6 +119,7 @@
       this.game = game;
       this.level = level;
       this.speedWindowMs = speedWindowMs;
+      if (Cove.Use) Cove.Use.game(game, level);   // the numbers for the Teacher page (cove-numbers.js)
       this.counts = counts; // false for Pass & Play (not saved to progress)
       this.total = 0;
       this.streak = 0;
@@ -148,6 +149,7 @@
     /** Ends the round. Returns a breakdown for the results screen. */
     // extras: e.g. [["1st place", 50]] for multiplayer; completed: false if the round was cut short
     finish({ perfect = false, extras = [], completed = true } = {}) {
+      if (Cove.Use) Cove.Use.gameOver(this.game);
       const rows = [
         ["Correct answers", this.parts.answers],
         ["Speed bonus", this.parts.speed],

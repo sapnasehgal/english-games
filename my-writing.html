@@ -67,7 +67,7 @@
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">My work<small>Your writing, your talks and Dr. Sapna's feedback</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">My work<small>Your writing, your talks and your feedback</small></span></a>
   <div class="cove-actions"><button class="btn ghost icon-btn" id="sound" type="button"></button><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
@@ -78,7 +78,7 @@
     <div class="howcards">
       <h3>How cards work</h3>
       <ul>
-        <li><span class="ic">📝</span><span id="cardHow"><b>Cards are for writing.</b> When Dr. Sapna says your writing is your final draft and you send your final copy, you unlock that city's card.</span></li>
+        <li><span class="ic">📝</span><span id="cardHow"><b>Cards are for writing.</b> When your writing is marked as your final draft and you send your final copy, you unlock that city's card.</span></li>
         <li><span class="ic">✨</span><span><b>Every card is a surprise:</b> <span class="r c">★ Common</span>, <span class="r r2">★★ Rare</span> or <span class="r l">★★★ Legendary</span>. Tap it to turn it over and find out!</span></li>
         <li><span class="ic">🌍</span><span><b>Collect all 8 cities.</b> You can win more than one card for a city: your rarest card goes in your collection.</span></li>
         <li><span class="ic">🤝</span><span><b>Compare with your friends.</b> Who has a Legendary card? Open a card and press <b>Share</b> to show your family, too.</span></li>
@@ -91,11 +91,12 @@
   <div id="talks" class="list"><div class="empty">Loading your talks…</div></div>
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
+<script src="shared/cove-numbers.js?v=20270102b"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
@@ -108,8 +109,10 @@ const placeName = (id) => { const p = (Cove.PLACES || []).find((x) => x.id === i
 const day = (d) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
 /* ---------- Writing drafts ----------
-   Draft 1 → Dr. Sapna corrects it (tracked changes) and writes tips → "send back" (write Draft 2…)
+   Draft 1 → Dr. Sapna, or the student's tutor (update 24), corrects it (tracked changes) and writes tips → "send back" (write Draft 2…)
    or "final draft" (write the final copy). Each draft is a new row with the same first_id. */
+const reader = () => Cove.Auth.corrector() || "Dr. Sapna";            // who is going to correct it
+const by = (r) => r.reviewed_by || "Dr. Sapna";                     // who has corrected it
 const statusOf = (r) => r.status || ((r.feedback || "").trim() ? "returned" : "submitted");
 const draftName = (r) => statusOf(r) === "final" ? "Final copy" : "Draft " + (r.draft || 1);
 const words = (t) => (t.trim().match(/\S+/g) || []).length;
@@ -120,7 +123,7 @@ function pieces(rows) {
     .sort((a, b) => new Date(b[b.length - 1].created_at) - new Date(a[a.length - 1].created_at));
 }
 const BADGE = {
-  submitted: (r) => `<span class="badge wait">⏳ ${draftName(r)} sent! Dr. Sapna is going to correct it</span>`,
+  submitted: (r) => `<span class="badge wait">⏳ ${draftName(r)} sent! ${esc(reader())} is going to correct it</span>`,
   returned: (r) => `<span class="badge new">✏️ Your turn: write Draft ${(r.draft || 1) + 1}</span>`,
   approved: () => '<span class="badge go">🎉 Final draft! Send your final copy</span>',
   final: () => '<span class="badge done">🏁 Finished</span>',
@@ -128,13 +131,14 @@ const BADGE = {
 function correctionsHTML(r) {
   const n = Cove.diffCount(r.text, r.corrected_text), k = (r.comments || []).length;
   const what = [n ? `${n} correction${n === 1 ? "" : "s"}` : "", k ? `${k} comment${k === 1 ? "" : "s"}` : ""].filter(Boolean).join(", ");
-  return (what ? `<p class="label">✏️ Dr. Sapna's corrections and comments (${what})</p>${n ? Cove.diffKeyHTML : ""}` : `<p class="label">Your text</p>`) +
+  return (what ? `<p class="label">✏️ ${esc(by(r))}'s corrections and comments (${what})</p>${n ? Cove.diffKeyHTML : ""}` : `<p class="label">Your text</p>`) +
     Cove.markedHTML(r.text, r.corrected_text, r.comments) +
     ((r.feedback || "").trim() ? `<div class="fb"><b>💡 Tips for writing your next draft</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}${r.feedback_at ? `<span class="when">${day(r.feedback_at)}</span>` : ""}</div>` : "");
 }
 /* ---------- Finish it yourself (update 19) ----------
-   Students without Dr. Sapna's feedback check Draft 1 with a list for their level, write a better version, and that is the final copy. */
-const alone = () => !!(Cove.Auth.state.user && Cove.Auth.state.access && Cove.Auth.state.access.feedback === false);
+   Students without Dr. Sapna's feedback and without a tutor check Draft 1 with a list for their level, write a better version, and that is the final copy. */
+const noTalks = () => !!(Cove.Auth.state.user && Cove.Auth.state.access && !Cove.Auth.talkReader());   // nobody listens to talks: no feedback from Dr. Sapna, and no tutor whose family said yes to talks (update 26)
+const alone = () => noTalks() && !Cove.Auth.corrector();
 const SELF_LIST = {
   A2: ["Every sentence starts with a capital letter and ends with . ! or ?", "Names, cities, days and months have a capital letter, and so does “I”.", "He, she, it: the verb has an -s in the present (she plays).", "When I talk about the past, the verb is in the past (went, saw, played).", "I joined two short sentences with “and”, “but”, “because” or “so”."],
   B1: ["Every paragraph has one main idea.", "I looked at every verb: is it in the right tense?", "I checked the small words: a, an, the, in, on, at, to.", "I used linking words, for example “first”, “however” or “because of”.", "I found a word that I use too often, and I changed it."],
@@ -166,12 +170,12 @@ function pieceHTML(t, i) {
   else if (st === "submitted") body = `<div class="text">${esc(r.text)}</div><div class="fb none">📬 <b>You don't need to do anything now.</b> When your corrections are here, you'll see “Your turn” on this piece.</div>`;
   else if (st === "final" && !POSTCARD_LEVELS.includes(first.level)) {
     const c = CARDS.find((x) => x.id === first.id);
-    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
+    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 ${esc(by(r))}</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
       (c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 Your reward: the ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn primary" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "") + wallBoxHTML(r);
   }
   else if (st === "final") {
     const card = newestCard(first.id);
-    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 Dr. Sapna</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
+    body = `<p class="label">🏁 Your final copy</p><div class="text">${esc(r.text)}</div>` + ((r.feedback || "").trim() ? `<div class="fb"><b>💬 ${esc(by(r))}</b><br>${esc(r.feedback).replace(/\n/g, "<br>")}</div>` : "") +
       `<div class="postcard">${card ? Cove.Postcard.img(card.svg, "My postcard") : ""}<div><p>${card ? "💌 Your postcard from " + esc(placeName(r.place_id)) + "!" : "🎨 Your reward for finishing: a postcard to colour in!"}</p>
         <button class="btn ${card ? "ghost" : "primary"}" type="button" data-postcard="${first.id}" data-place="${esc(r.place_id)}" data-level="${esc(r.level)}">${card ? "🎨 Colour it some more" : "🎨 Colour your postcard"}</button></div></div>` +
       ((c) => c ? `<div class="postcard"><button class="cv-slot" type="button" data-card="${c.id}" style="width:150px">${Cove.Cards.svg(c)}</button><div><p>🃏 And your ${esc(c.place.name)} card (${Cove.Cards.RARITY[c.rarity].name})!</p><button class="btn" type="button" data-card="${c.id}">✨ View my card</button></div></div>` : "")(CARDS.find((x) => x.id === first.id)) + wallBoxHTML(r);
@@ -180,8 +184,8 @@ function pieceHTML(t, i) {
     const final = st === "approved";
     body = correctionsHTML(r) + `<div class="next" data-first="${first.id}">
       <p>${final
-        ? "<b>🎉 Dr. Sapna says this is your final draft!</b> Make the last corrections (the green words and the crossed-out words), check everything once more, then send your final copy."
-        : `<b>Now write Draft ${(r.draft || 1) + 1}.</b> Your last draft is in the box. Make Dr. Sapna's corrections yourself (put in the green words, take out the crossed-out words) and use her tips to make it even better.`}</p>
+        ? "<b>🎉 This is your final draft!</b> Make the last corrections (the green words and the crossed-out words), check everything once more, then send your final copy."
+        : `<b>Now write Draft ${(r.draft || 1) + 1}.</b> Your last draft is in the box. Make ${esc(by(r))}'s corrections yourself (put in the green words, take out the crossed-out words) and use the tips to make it even better.`}</p>
       <button class="btn primary" type="button" data-open>${final ? "🏁 Write my final copy" : `✏️ Write Draft ${(r.draft || 1) + 1}`}</button>
       <div class="editor" hidden>
         <textarea aria-label="${final ? "Your final copy" : "Your next draft"}"></textarea>
@@ -329,7 +333,8 @@ async function render() {
     try { SHARE_ALLOWED = await A.story("my_share_allowed"); } catch (e) { SHARE_ALLOWED = null; /* update 15 not run yet */ }
     try { REMOTE = {}; (await A.getMyPostcards()).forEach((c) => { REMOTE[c.piece_id] = { svg: c.svg, time: c.updated_at }; }); } catch (e) { /* update 8 not run yet, or offline */ }
     const ps = pieces(rows);
-    if (!alone()) $("heroText").textContent = "Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!";
+    if (!alone()) $("heroText").textContent = A.state.access.tutor ? `Your writing is saved here. When ${reader()} reads it, you'll see the corrections and tips. Then you write your next draft, until it's marked as your final draft!`
+      : "Your writing and the talks you sent are saved here. When Dr. Sapna reads your writing, you'll see her corrections and tips. Then you write your next draft, until she says it's your final draft!";
     if (alone()) {
       $("heroText").textContent = "Your writing is saved here. Check every piece with the list, make it better and finish it: then you win that city's card!";
       $("cardHow").innerHTML = "<b>Cards are for writing.</b> Check your writing with the list, make it better and send your final copy: that unlocks that city's card.";
@@ -359,11 +364,11 @@ async function render() {
         <div class="inside">
           ${t.url ? `<audio controls preload="none" src="${esc(t.url)}"></audio>` : '<p class="meta">This recording is no longer available.</p>'}
           ${t.feedback
-            ? `<div class="fb"><b>💬 Dr. Sapna's feedback</b><br>${esc(t.feedback).replace(/\n/g, "<br>")}${t.feedback_at ? `<span class="when">${day(t.feedback_at)}</span>` : ""}</div>`
-            : '<div class="fb none">Dr. Sapna hasn\'t listened to this one yet. Check back soon!</div>'}
+            ? `<div class="fb"><b>💬 Feedback from ${esc(by(t))}</b><br>${esc(t.feedback).replace(/\n/g, "<br>")}${t.feedback_at ? `<span class="when">${day(t.feedback_at)}</span>` : ""}</div>`
+            : `<div class="fb none">${esc(A.state.access.talks_tutor || "Dr. Sapna")} hasn't listened to this one yet. Check back soon!</div>`}
         </div>
       </details>`).join("")
-      : alone() ? '<div class="empty"><b>Your talks stay on your device</b>In every 🎤 Speaking activity, and on 🎭 <a href="stage.html">The Cove Stage</a>, you can record yourself and listen back. Your talks in the lessons count for your stamps.</div>'
+      : noTalks() ? '<div class="empty"><b>Your talks stay on your device</b>In every 🎤 Speaking activity, and on 🎭 <a href="stage.html">The Cove Stage</a>, you can record yourself and listen back. Your talks in the lessons count for your stamps.</div>'
       : '<div class="empty"><b>No talks sent yet</b>Finish a 🎤 Speaking activity, or give your own talk on 🎭 <a href="stage.html">The Cove Stage</a>, and send it. It will appear here. (Sending needs a <a href="consent.html">permission form</a>.)</div>';
   } catch (e) {
     $("talks").innerHTML = '<div class="empty"><b>No talks to show</b>If you sent a talk, check your internet and try again in a moment.</div>';

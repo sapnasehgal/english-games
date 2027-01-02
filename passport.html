@@ -147,12 +147,12 @@
 
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
 <script>
 // Logged in: stamps from A2 up to the profile level. Not logged in: every level.
 function studentLevel() {
@@ -201,7 +201,7 @@ const status = document.getElementById('passportStatus');
 }
 // Advanced Explorer cover + visa (first B2 / C1 / C2 stamp). Confetti the first time on this device.
 function renderTier() {
-  const tier = (Cove.Auth?.state.isTeacher) ? null : Cove.passport.tier();
+  const tier = (Cove.Auth?.state.isStaff) ? null : Cove.passport.tier();
   const T = Cove.PASSPORT_TIERS[tier];
   const cover = document.querySelector('.cover'), visa = document.getElementById('visa');
   cover.classList.toggle('tier', !!T);

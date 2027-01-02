@@ -190,13 +190,14 @@
 
 <div class="gloss-pop" id="glossPop" hidden role="tooltip"></div>
 
-<script src="../shared/cove-kit.js?v=20261226e"></script>
+<script src="../shared/cove-kit.js?v=20270102b"></script>
 <script src="../shared/cove-speech.js"></script>
-<script src="../shared/passport.js?v=20261231a"></script>
+<script src="../shared/passport.js?v=20270102b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20270101a"></script>
-<script src="../shared/vocab.js?v=20270101a"></script>
+<script src="../shared/cove-auth.js?v=20270102c"></script>
+<script src="../shared/cove-numbers.js?v=20270102b"></script>
+<script src="../shared/vocab.js?v=20270102a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -257,6 +258,7 @@ async function load() {
     ['listenPart', 'readPart', 'resultPart'].forEach((id) => ($(id).hidden = true));
     return;
   }
+  if (Cove.Use) Cove.Use.start({ kind: 'read', item: placeId, level, lesson: LN });
   listenScore = readScore = null; plays = 0;
   $('title').textContent = lesson.title;
   $('sub').textContent = LN > 1 ? `${place.name}, ${place.country} · 📘 Lesson ${LN} · Level ${level} · points and ✓ ticks` : `${place.name}, ${place.country} · Level ${level} · ${earned ? `Stamp earned (${earned.pct}%)` : `Stamp: ${Cove.passport.required(place.id).map((k) => Cove.ACTIVITY_NAMES[k] + (Cove.passport.done(place.id, level)[k] ? ' ✓' : '')).join(' + ')}`}`;
@@ -459,7 +461,7 @@ $('checkRead').addEventListener('click', () => {
 function notebookHTML() {
   const list = lesson.reading.glossary, n = list.length;
   const auth = Cove.Auth && Cove.Auth.state;
-  if (!Cove.Vocab || !n || (auth && auth.isTeacher)) return '';
+  if (!Cove.Vocab || !n || (auth && auth.isStaff)) return '';
   if (!auth || !auth.user) return `<p class="nb-note">📒 Students with a login keep the ${n} new words from this text in their own <b>vocabulary notebook</b>, with quizzes to learn them.</p>`;
   const r = Cove.Vocab.addLesson(place.id, level, LN, list);
   return `<p class="nb-note">📒 ${r.added ? `<b>${n} new words</b> from this text are now in your vocabulary notebook.` : `The ${n} new words from this text are in your vocabulary notebook.`} <a href="../notebook.html?level=${level}">Learn them →</a></p>`;

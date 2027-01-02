@@ -173,12 +173,13 @@
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
+<script src="shared/cove-numbers.js?v=20270102b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -201,7 +202,7 @@ let data = null, current = null;
 // Highest level of each country stamp the student holds (kept forever, upgrades add higher levels)
 function stampTops() {
   const auth = Cove.Auth && Cove.Auth.state;
-  const teacher = !!(auth && auth.isTeacher);
+  const teacher = !!(auth && auth.isStaff);
   // Level not known yet (new phone, slow connection) = C2, as on the map and the passport
   const target = Cove.level.max() || 'C2';
   const tops = {};

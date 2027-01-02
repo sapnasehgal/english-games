@@ -281,13 +281,14 @@
 
 <footer class="cove-footer">© 2026 Sapna Sehgal · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/avatar-maker.js?v=20261225b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
+<script src="shared/cove-numbers.js?v=20270102b"></script>
 <script>
 /* THE COVE STAGE (Dec 25, 2026, Dr. Sapna's idea): the same setup as The Cove Cinema, for short talks that are funny or uplifting (B1 and up).
    Theatre ticket ("pass" in the code) = a finished Speaking activity at that place and level (Cove.stage in shared/passport.js); the opening shows are open to everybody from their level on.
@@ -307,7 +308,7 @@ const place = (id) => (id === 'cove' ? { id, name: 'Opening show' } : Cove.poemP
 $('ukFlag').innerHTML = flag('london') + 'UK: <b>theatre</b>'; $('usFlag').innerHTML = flag('newyork') + 'US: <b>theater</b>';
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const min = (s) => (s.text ? 15 : LV.indexOf(s.level) >= 3 ? 45 : 30), target = (s) => (s.text ? 150 : 60), longest = (s) => (s.text ? 180 : 120);   // seconds of an own talk; s.text = a poem: three minutes, as at a poetry slam
-const teacher = () => !!(Cove.Auth && Cove.Auth.state.isTeacher);
+const teacher = () => !!(Cove.Auth && Cove.Auth.state.isStaff);
 const targetLevel = () => Cove.level.max() || 'C2';   // not known yet (new phone, slow connection) = C2, as on the map
 
 /* The audience: the Cove's animals from behind */
@@ -515,8 +516,9 @@ async function loadPoems() {
 }
 const TIPS = `<details class="nerves"><summary>🦋 Butterflies in your stomach? Stella's three tips</summary><ul><li>Breathe out slowly, twice. It helps your body to calm down.</li><li>Learn your first sentence by heart. After that, it gets easier.</li><li>Made a mistake? Smile and go on. The audience almost never notices.</li></ul></details>`;
 const mayRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
-const getsFeedback = () => { const a = Cove.Auth.state; return !!a.user && !a.isTeacher && !(a.access && a.access.feedback === false); };
-const micNote = () => `If you allow the microphone, you can listen back. The recording stays on this device${getsFeedback() ? ', unless you send it to Dr. Sapna.' : ': nobody else can hear it.'}`;
+const getsFeedback = () => { const a = Cove.Auth.state; return !!a.user && !a.isStaff && !!Cove.Auth.talkReader(); };
+const listener = () => esc(Cove.Auth.talkReader() || 'Dr. Sapna');   // Dr. Sapna, or the student's tutor (update 26)
+const micNote = () => `If you allow the microphone, you can listen back. The recording stays on this device${getsFeedback() ? ', unless you send it to ' + listener() + '.' : ': nobody else can hear it.'}`;
 function openMic() {
   const verses = show.text.split(/\n\s*\n/).filter((v) => v.trim()), lines = show.text.split('\n').filter((l) => l.trim()).length;
   return `<section class="turn"><h2>🎤 Open mic: ${esc(show.title)}</h2><p class="task">This is your poem, and the stage is yours. Read it slowly. Look up at the end of a line, and use your hands!</p>
@@ -638,19 +640,19 @@ function stopTalk() {
   };
   if (rec && rec.state !== 'inactive') { rec.onstop = end; rec.stop(); } else end();
 }
-const SEND = '📮 Send to Dr. Sapna for feedback';
-const takesHTML = (send) => (takes.length ? `<div class="takes">${takes.map((t, i) => `<div class="take">🎧 ${show.text ? 'Poem' : 'Talk'} ${takes.length - i} · ${mmss(t.seconds)} <audio controls src="${t.url}"></audio>${t.sent ? '<b>✅ Sent</b>' : send && canSend(t) ? `<button class="btn ghost" type="button" data-send="${i}">${SEND}</button>` : ''}</div>`).join('')}</div>` : '');
+const SEND = () => `📮 Send to ${listener()} for feedback`;
+const takesHTML = (send) => (takes.length ? `<div class="takes">${takes.map((t, i) => `<div class="take">🎧 ${show.text ? 'Poem' : 'Talk'} ${takes.length - i} · ${mmss(t.seconds)} <audio controls src="${t.url}"></audio>${t.sent ? '<b>✅ Sent</b>' : send && canSend(t) ? `<button class="btn ghost" type="button" data-send="${i}">${SEND()}</button>` : ''}</div>`).join('')}</div>` : '');
 /* "Can't we give them the option to practice and record for feedback?" (Dr. Sapna, Dec 25): the student listens back, chooses the best talk and sends it.
    One talk per topic and visit, so that she can really listen to all of them. */
 const backTo = () => 'stage.html?' + (show.text ? `poem=${show.level}&place=${show.from}` : `place=${show.place}&level=${show.level}`);
-const teacherSend = () => `🧑‍🏫 <b>Teacher view:</b> after a talk, students with an approved permission form see this button next to every recording. What they send arrives on your Teacher page, under 🎤 Talks.<div class="row"><button class="btn ghost" type="button" disabled>${SEND}</button></div>`;
+const teacherSend = () => Cove.Auth.state.isTutor ? `🧑‍🏫 <b>Tutor view:</b> if a family said yes to talks on the page My tutor, and the permission form allows recordings, the student sees the button “Send to (your name) for feedback” after a talk. What they send arrives on your Tutor page, under 🎤 Talks.` : `🧑‍🏫 <b>Teacher view:</b> after a talk, students with an approved permission form see this button next to every recording. What they send arrives on your Teacher page, under 🎤 Talks.<div class="row"><button class="btn ghost" type="button" disabled>${SEND()}</button></div>`;
 async function sendHint() {
   const box = $('sendHint'); if (!box) return;
   if (teacher()) { box.innerHTML = teacherSend(); box.hidden = false; return; }
   const may = await Cove.Auth.sendStatus({ counts: '', back: backTo() }), alone = Cove.Auth.canSignAlone();
   if ($('sendHint') !== box) return;
-  const text = may.ok ? `📮 <b>Would you like feedback?</b> Speak for at least ${min(show)} seconds, and you'll see the button “Send to Dr. Sapna for feedback” next to your recording. Try it as often as you like, and send her your best one.`
-    : may.why === 'form' ? `📮 <b>Would you like feedback from Dr. Sapna?</b> Then you need a permission form first: <a href="${may.form}">${alone ? 'open the form' : 'get a parent or guardian and open the form'}</a>. You can give your talk without it, too.`
+  const text = may.ok ? `📮 <b>Would you like feedback?</b> Speak for at least ${min(show)} seconds, and you'll see the button “Send to ${listener()} for feedback” next to your recording. Try it as often as you like, and send your best one.`
+    : may.why === 'form' ? `📮 <b>Would you like feedback from ${listener()}?</b> Then you need a permission form first: <a href="${may.form}">${alone ? 'open the form' : 'get a parent or guardian and open the form'}</a>. You can give your talk without it, too.`
     : may.why === 'waiting' || may.why === 'no' ? may.html : '';   // "off" = a member without feedback: no promise
   box.innerHTML = text; box.hidden = !text;
 }
@@ -666,20 +668,20 @@ async function offerSend() {
   if (!may.ok) { box.innerHTML = may.html; return; }
   const draw = (text) => {
     $('takesBox').innerHTML = takesHTML(true);
-    box.innerHTML = text || (takes.some(canSend) ? `📮 <b>Would you like feedback from Dr. Sapna?</b> Try it as often as you like, listen back, and send her your best ${what}. Only you and Dr. Sapna can listen to it.`
-      : takes.some((t) => sent[sentKey(t)]) ? DONE : `📮 You can send a recording to Dr. Sapna for feedback, but this time nothing was recorded. Allow the microphone and try again!`);
+    box.innerHTML = text || (takes.some(canSend) ? `📮 <b>Would you like feedback from ${listener()}?</b> Try it as often as you like, listen back, and send your best ${what}. ${Cove.Auth.talksPrivate()}`
+      : takes.some((t) => sent[sentKey(t)]) ? DONE() : `📮 You can send a recording to ${listener()} for feedback, but this time nothing was recorded. Allow the microphone and try again!`);
     $('takesBox').querySelectorAll('[data-send]').forEach((b) => b.addEventListener('click', async () => {
       const t = takes[+b.dataset.send]; $('takesBox').querySelectorAll('[data-send]').forEach((x) => { x.disabled = true; }); b.textContent = 'Sending…';
       try {
         await Cove.Auth.saveSpeaking({ place: here.text ? here.from : here.place, level: here.level, blob: t.blob, seconds: t.seconds, notes: { stage: here.text ? 'poem' : here.id, title: t.title, cards: t.cards, ...(here.text ? { poem: here.text.slice(0, 4000) } : {}) } });
         t.sent = true; sent[[here.id, t.topic].join('/')] = true; Cove.sound.play('good');
-        if ($('sendBox') === box) draw(DONE);
+        if ($('sendBox') === box) draw(DONE());
       } catch (e) { if ($('sendBox') === box) draw(`😕 We couldn't send it just now. Check your internet and try again.`); }
     }));
   };
   draw();
 }
-const DONE = '✅ <b>Sent!</b> Dr. Sapna\'s feedback will appear on your <a href="my-writing.html">My work</a> page.';
+const DONE = () => `✅ <b>Sent!</b> The feedback from ${listener()} will appear on your <a href="my-writing.html">My work</a> page.`;
 function bravo(seconds) {
   const T = teacher(), won = Cove.stage.giveTalk(show.place, show.level);
   const score = new Cove.Score({ game: 'stage-talk', level: Cove.level.max() || Cove.level.get() }).finish({ extras: [[show.text ? 'Your own poem' : 'Your own talk', 30]] });

@@ -56,7 +56,7 @@
   const same = (a, b) => JSON.stringify([a.lessons, a.words, a.own]) === JSON.stringify([b.lessons || {}, b.words || {}, b.own || {}]);
 
   async function sync() {
-    if (!uid() || auth().isTeacher || !Cove.Auth.getVocab) return "none";
+    if (!uid() || auth().isStaff || !Cove.Auth.getVocab) return "none";
     if (Cove.Auth.getAddedWords) await Cove.Auth.getAddedWords().then((g) => { gifts = g.list || []; }, () => {});
     try {
       const got = await Cove.Auth.getVocab();
@@ -69,7 +69,7 @@
   }
 
   function addLesson(place, level, n, glossary) {
-    if (!uid() || auth().isTeacher) return null;
+    if (!uid() || auth().isStaff) return null;
     const before = new Set(doneLessons(level).map((l) => l.id));
     const id = [place, level, n || 1].join("|");
     const d = read();
@@ -218,7 +218,7 @@
   async function forGame({ level, key, count, not = [], rng = null, fits = () => true }) {
     if (rng) return Cove.Room.shuffle(usable(await freeWords(level), not, fits), rng).slice(0, count);
     let own = [];
-    try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!auth().isTeacher }), 2500)) || []).filter((w) => !w.hand).map((w) => ({ ...w, place: w.from[0].place })), not, fits); } catch (e) { /* the free lessons below */ }
+    try { own = usable(((await soon(Cove.Vocab.words(level, { all: !!auth().isStaff }), 2500)) || []).filter((w) => !w.hand).map((w) => ({ ...w, place: w.from[0].place })), not, fits); } catch (e) { /* the free lessons below */ }
     own = Cove.freshOrder(key, own).slice(0, count);
     if (own.length === count) return own;
     try { return own.concat(Cove.freshOrder(key, usable((await soon(freeWords(level), 2500)) || [], not.concat(own.map((w) => w.word)), fits))).slice(0, count); } catch (e) { return own; }   // slow internet: the game starts without them
@@ -303,7 +303,7 @@
       const o = d.words[key] || { r: 0, w: 0, s: 0 };
       d.words[key] = { r: (o.r || 0) + x.r, w: (o.w || 0) + x.w, s: Math.max(0, Math.min(KNOWN, (o.s || 0) + (x.w ? -1 : 1))), d: Cove.localDate() };
     });
-    if (uid() && !auth().isTeacher) { write(d); return sync(); }
+    if (uid() && !auth().isStaff) { write(d); return sync(); }
     return Promise.resolve("none");
   }
 

@@ -98,18 +98,19 @@
 <div class="overlay" id="permBox" data-no-reopen role="dialog" aria-modal="true" aria-labelledby="permTitle">
   <div class="dialog">
     <h2 id="permTitle">👪 Saving your talks needs permission</h2>
-    <p>You can practise and listen to yourself right away. To <b>send</b> a talk to Dr. Sapna for feedback, <span id="permWho">a parent or guardian needs to sign a short permission form first</span>. It takes 2 minutes.</p>
+    <p>You can practise and listen to yourself right away. To <b>send</b> a talk to <span id="permReader">Dr. Sapna</span> for feedback, <span id="permWho">a parent or guardian needs to sign a short permission form first</span>. It takes 2 minutes.</p>
     <div class="actions"><a class="btn primary big" id="permGo" href="#">👪 Get a parent</a><button class="btn ghost big" type="button" id="permLater">Do this later</button></div>
   </div>
 </div>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="../shared/cove-kit.js?v=20261226e"></script>
-<script src="../shared/passport.js?v=20261231a"></script>
+<script src="../shared/cove-kit.js?v=20270102b"></script>
+<script src="../shared/passport.js?v=20270102b"></script>
 <script src="../shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20270101a"></script>
+<script src="../shared/cove-auth.js?v=20270102c"></script>
+<script src="../shared/cove-numbers.js?v=20270102b"></script>
 <script>
 /* Speaking activity. Content: content/<place>/speaking-<level>.json
    Five steps: 1 Listen (a model talk) · 2 Think (your own ideas) · 3 Cue cards (keywords only,
@@ -175,6 +176,7 @@ async function load() {
     $('title').textContent = `${place.name} speaking`; $('sub').textContent = level; $('steps').innerHTML = ''; showMissing(e); return;
   }
   work = loadLocal() || freshWork();
+  if (Cove.Use) Cove.Use.start({ kind: 'speaking', item: placeId, level, lesson: LN });
   const [min, max] = data.seconds;
   $('title').textContent = data.title;
   $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.genre} · ${mmss(min)}–${mmss(max)} minutes`;
@@ -403,7 +405,7 @@ async function finish() {
   $('finishBox').innerHTML = `<div class="feedback good">🎉 Well done! You planned, practised and gave your talk. Every time you speak, it gets easier!</div>
     <div class="send-box" id="sendBox">Checking…</div>${stampHTML}${pointsHTML}
     <div class="row"><button class="btn ghost" type="button" id="againBtn">🎤 Give the talk again</button><a class="btn ghost" href="writing.html?place=${placeId}&level=${level}${LQ}">📝 Writing</a>${Cove.Auth?.state.user ? `<a class="btn ghost" href="../my-writing.html">📬 My work${Cove.Auth.state.access?.feedback === false ? '' : ' &amp; feedback'}</a>` : ''}</div>`;
-  $('againBtn').onclick = () => go(4);
+  $('againBtn').onclick = () => { if (Cove.Use) Cove.Use.start({ kind: 'speaking', item: placeId, level, lesson: LN }); go(4); };
   renderSend();
 }
 async function renderSend() {
@@ -411,13 +413,13 @@ async function renderSend() {
   const take = takes.find((t) => t.blob), A = Cove.Auth;
   const may = await A.sendStatus({ counts: LN > 1 ? 'Your practice still counts: you have your points and your ✓!' : 'Your practice still counts for your stamp!', back: consentBack() });   // the same rule as on The Cove Stage
   if (!may.ok) { box.innerHTML = may.html; return; }
-  if (!take) { box.innerHTML = '📮 You can send a recording to Dr. Sapna for feedback. Your last talk wasn\'t recorded: go back to Step 4, allow the microphone, and record it.'; return; }
-  box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to Dr. Sapna for feedback?</b> Only you and Dr. Sapna can listen to it.<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;
+  if (!take) { box.innerHTML = `📮 You can send a recording to ${esc(A.talkReader())} for feedback. Your last talk wasn't recorded: go back to Step 4, allow the microphone, and record it.`; return; }
+  box.innerHTML = `📮 <b>Send your latest talk (${mmss(take.seconds)}) to ${esc(A.talkReader())} for feedback?</b> ${A.talksPrivate()}<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="sendBtn">Send my talk</button></div>`;
   $('sendBtn').onclick = async () => {
     $('sendBtn').disabled = true; $('sendBtn').textContent = 'Sending…';
     try {
       await A.saveSpeaking({ place: placeId, level, blob: take.blob, seconds: take.seconds, notes: { ...(LN > 1 ? { lesson: LN } : {}), cards: work.cards, checks: work.checks, reflect: work.reflect } });
-      box.innerHTML = '✅ Sent! Dr. Sapna\'s feedback will appear on your <a href="../my-writing.html">My work</a> page.';
+      box.innerHTML = `✅ Sent! The feedback from ${esc(A.talkReader())} will appear on your <a href="../my-writing.html">My work</a> page.`;
       take.sent = true;
     } catch (e) {
       $('sendBtn').disabled = false; $('sendBtn').textContent = 'Try sending again';
@@ -431,11 +433,11 @@ const consentBack = () => `lessons/speaking.html?place=${placeId}&level=${level}
 const consentURL = () => `../consent.html?back=${encodeURIComponent(consentBack())}`;
 async function askPermission() {
   const A = Cove.Auth;
-  if (!A?.state.user || A.state.access?.feedback === false || sessionStorage.getItem('cove-consent-later')) return;
+  if (!A?.state.user || !A.talkReader() || sessionStorage.getItem('cove-consent-later')) return;
   let c;
   try { c = await A.getSpeakingConsent(); } catch (e) { return; }   // e.g. update 5 not run yet: don't nag
   if (c) return;
-  $('permGo').href = consentURL();
+  $('permGo').href = consentURL(); $('permReader').textContent = A.talkReader();
   if (A.canSignAlone()) {   // old enough (the age is different in each country: see cove-auth.js)
     $('permTitle').textContent = '📝 Sending your talks needs permission';
     $('permWho').textContent = 'you need to fill in a short permission form first (you\'re old enough to sign it yourself)';
@@ -444,7 +446,7 @@ async function askPermission() {
   $('permLater').onclick = () => {
     sessionStorage.setItem('cove-consent-later', '1');
     $('permBox').classList.remove('open');
-    toast('No problem! Remember: to send your talks to Dr. Sapna, you need the permission form.');
+    toast('No problem! Remember: to send your talks to ' + A.talkReader() + ', you need the permission form.');
   };
   $('permBox').classList.add('open');
 }

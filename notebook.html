@@ -211,15 +211,16 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/characters.js?v=20261224a"></script>
 <script src="shared/cove-speech.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
+<script src="shared/cove-numbers.js?v=20270102b"></script>
 <script src="shared/nickname-filter.js?v=20261218a"></script>
-<script src="shared/vocab.js?v=20270101a"></script>
+<script src="shared/vocab.js?v=20270102a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -549,13 +550,13 @@ async function start() {
   if (started || !Cove.Auth.state.user) return;
   started = true;
   const s = Cove.Auth.state;
-  teacher = !!s.isTeacher;
+  teacher = !!s.isStaff;   // a tutor sees every level, too, but adds no words
   if (teacher) {
     $('pageTitle').textContent = 'Vocabulary notebook';
     $('intro').innerHTML = 'Every new word from every Listen &amp; read lesson. Students see only the words from lessons they have finished.';
-    const got = await Cove.Auth.getVocab().catch(() => ({}));
+    const got = s.isTutor ? {} : await Cove.Auth.getVocab().catch(() => ({}));
     if (got.missing) { $('teacherNote').hidden = false; $('teacherNote').innerHTML = 'For Dr. Sapna: students\' notebooks are saved only on their own device until <b>update 17</b> (017_vocabulary_notebook.sql) is run in Supabase.'; }
-    startTeacherAdder();
+    if (s.isTeacher) startTeacherAdder();
   } else { await V.sync(); $('addRow').hidden = false; }
   $('levels').innerHTML = LV.map((l) => `<button type="button" data-level="${l}" aria-pressed="false">${l}</button>`).join('');
   $('levels').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { Cove.sound.play('tap'); openLevel(b.dataset.level); }));

@@ -20,7 +20,9 @@
     });
   }
 
-  const state = { user: null, profile: null, ready: false };
+  // isTeacher = Dr. Sapna (table "teachers"). isTutor = a tutor (update 24): sees only students whose family said yes, and has no teacher rights.
+  // isStaff = one of them: every level, no passport, no points. Use isTeacher only for what is really just for Dr. Sapna.
+  const state = { user: null, profile: null, ready: false, isTeacher: false, isTutor: false, get isStaff() { return !!(this.isTeacher || this.isTutor); } };
 
   // Where the site's root folder is (works from games/x/, lessons/ and the root)
   const ROOT = (function () {
@@ -33,11 +35,12 @@
   const CACHE_KEY = "cove-profile-cache";
   function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
   function writeCache(profile) {
-    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, last_place: profile.last_place || null, teacher: !!state.isTeacher, access: state.access }));
+    if (profile) localStorage.setItem(CACHE_KEY, JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar || {}, level: profile.level, last_place: profile.last_place || null, teacher: !!state.isTeacher, tutor: !!state.isTutor, access: state.access }));
     else localStorage.removeItem(CACHE_KEY);
   }
   // Teachers (update 6): every level everywhere, no passport, not on the leaderboards
   state.isTeacher = !!(readCache() || {}).teacher;
+  state.isTutor = !!(readCache() || {}).tutor;
   // What this account may open (update 19): member = all lessons and games, feedback = gets Dr. Sapna's corrections.
   // Before update 19 is run, every account is "my student": everything open, with feedback.
   const MY_STUDENT = { member: true, feedback: true, plan: "student", until: null };
@@ -50,7 +53,7 @@
     if (!global.document || !document.head) return;
     const order = ["A2", "B1", "B2", "C1", "C2"];
     const p = state.profile || (state.ready && !state.user ? null : readCache());
-    const max = p && !state.isTeacher && p.level;
+    const max = p && !state.isStaff && p.level;
     const above = max ? order.slice(order.indexOf(max) + 1) : [];
     let tag = document.getElementById("coveLevelLimit");
     if (!tag) { tag = document.createElement("style"); tag.id = "coveLevelLimit"; document.head.appendChild(tag); }
@@ -115,6 +118,7 @@
     if (teacher) state.isTeacher = !teacher.error && teacher.data === true;
     if (access && !access.error && access.data && "member" in access.data) state.access = access.data;
     else if (access && access.error && /my_access|schema cache/i.test(access.error.message || "")) state.access = MY_STUDENT;   // update 19 isn't there yet
+    state.isTutor = !state.isTeacher && !!state.access.is_tutor;
     // USA, 12 or younger (update 20): the account waits until Dr. Sapna has confirmed the parent's permission.
     // Nobody stays logged in and nothing is saved (the database refuses it too). The free games and lessons work without a login.
     if (state.access.waiting && !state.isTeacher) {
@@ -166,7 +170,7 @@
   async function signOut() {
     state.user = null;
     state.profile = null;
-    state.isTeacher = false;
+    state.isTeacher = state.isTutor = false;
     state.access = MY_STUDENT;
     writeCache(null);
     localStorage.removeItem("cove-passport"); // the next student on this device starts with an empty passport
@@ -222,9 +226,9 @@
       document.head.appendChild(css);
     }
     const items = [["👤", "My profile", "profile.html"]];
-    if (state.isTeacher) items.push(["🧑‍🏫", "Teacher page", "teacher.html"]);
+    if (state.isStaff) items.push(["🧑‍🏫", state.isTutor ? "Tutor page" : "Teacher page", "teacher.html"]);
     else items.push(["📬", "My work", "my-writing.html"]);
-    items.push(["📒", state.isTeacher ? "Vocabulary" : "My vocabulary", "notebook.html"]);
+    items.push(["📒", state.isStaff ? "Vocabulary" : "My vocabulary", "notebook.html"]);
     items.push(["🎟️", "The Cove Cinema", "cinema.html"]);
     items.push(["🎭", "The Cove Stage", "stage.html"]);
     items.push(["🌍", "Meet Other Players", "players.html"]);
@@ -290,13 +294,13 @@
     const passportLink = hasPassportLink ? "" : '<a class="btn ghost pass-link" href="' + ROOT + 'passport.html" title="My passport" aria-label="My passport">🛂<span class="pass-word"> Passport</span></a>';
     async function draw() {
       // Teachers don't collect stamps: they get the Teacher page (with the stamp gallery) instead
-      const passportHTML = state.isTeacher && state.user ? "" : passportLink;
-      actions.querySelectorAll('a[href$="passport.html"]').forEach((a) => { a.hidden = !!(state.isTeacher && state.user); });
+      const passportHTML = state.isStaff && state.user ? "" : passportLink;
+      actions.querySelectorAll('a[href$="passport.html"]').forEach((a) => { a.hidden = !!(state.isStaff && state.user); });
       const profile = state.profile || (state.user ? readCache() : null);
       if (state.user || (!state.ready && readCache())) {
         const shown = profile || readCache() || {};
         await avatarReady();
-        const teacherHTML = state.isTeacher && !/\/teacher\.html$/.test(location.pathname) ? '<a class="btn ghost pass-link" href="' + ROOT + 'teacher.html" title="Teacher page">🧑‍🏫<span class="pass-word"> Teacher</span></a>' : "";
+        const role = state.isTutor ? "Tutor" : "Teacher", teacherHTML = state.isStaff && !/\/teacher\.html$/.test(location.pathname) ? '<a class="btn ghost pass-link" href="' + ROOT + 'teacher.html" title="' + role + ' page">🧑‍🏫<span class="pass-word"> ' + role + '</span></a>' : "";
         box.innerHTML = teacherHTML + passportHTML +
           '<button class="btn ghost me" type="button" title="My profile and my work" aria-haspopup="menu" aria-expanded="false">' +
           '<span class="me-face">' + avatarHTML(shown.avatar) + '</span><span class="me-name">' + esc(shown.nickname || "My profile") + '</span><span class="cove-caret" aria-hidden="true">▾</span></button>' +
@@ -405,7 +409,7 @@
   }
 
   async function saveLeaderboard(level, points) {
-    if (!supabase || !state.user || !points || state.isTeacher) return; // teachers stay off the leaderboards
+    if (!supabase || !state.user || !points || state.isStaff) return; // teachers stay off the leaderboards
     const d = new Date(); d.setHours(0, 0, 0, 0);
     d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
     const week = Cove.localDate(d);
@@ -531,6 +535,16 @@
     return data;
   }
 
+  // Who corrects this student's writing: the tutor (update 24), Dr. Sapna, or nobody ("")
+  function corrector() { const a = state.access || {}; return a.tutor || (a.feedback === false ? "" : "Dr. Sapna"); }
+  const safe = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  // The sentence next to every "Send" button for talks
+  const talksPrivate = () => (state.access || {}).talks_tutor ? `Only you, ${safe(state.access.talks_tutor)} and Dr. Sapna can listen to it.` : "Only you and Dr. Sapna can listen to it.";
+  // Who listens to this student's talks (update 26)? The tutor if the family said yes to talks, otherwise Dr. Sapna; "" = nobody
+  function talkReader() { const a = state.access || {}; return a.talks_tutor || (a.feedback === false ? "" : "Dr. Sapna"); }
+  // Tutor accounts (update 24): every action goes through a database function (see 024_tutor_accounts.sql)
+  const tutorsMissing = (error) => /schema cache|does not exist|PGRST202/i.test((error && (error.code + " " + error.message)) || "");   // the update has not been run yet
+
   // Reward postcards (update 8): saved to the account so students can carry on from any device
   async function getMyPostcards() {
     if (!supabase || !state.user) return [];
@@ -642,7 +656,7 @@
   // has signed the permission form and Dr. Sapna has approved it. The database checks it too (update 20: needs_us_form).
   function usChild(p) { p = p || state.profile; return !!p && p.lives_in === "US" && isAtLeast(p, 13) === false; }
   async function needsUsForm() {
-    if (state.isTeacher || !usChild()) return false;
+    if (state.isStaff || !usChild()) return false;
     const form = await getSpeakingConsent();
     return !(form && form.approved);
   }
@@ -659,10 +673,10 @@
   async function sendStatus({ counts, back }) {
     const no = (html, why) => ({ ok: false, html, why, form }), form = `${/\/lessons\//.test(global.location.pathname) ? "../" : ""}consent.html?back=${encodeURIComponent(back)}`;
     if (!state.user) return no("🔒 <b>Want feedback on your speaking?</b> Log in, and ask your teacher about sending recordings.", "login");
-    if (state.access && state.access.feedback === false) return no(`🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. ${counts}`, "off");
+    if (!talkReader()) return no(`🎧 <b>Your talk stays on this device.</b> Listen to it once more: what went well, and what would you change? Then give the talk again. ${counts}`, "off");
     let c = null;
     try { c = await getSpeakingConsent(); } catch (e) { c = null; }
-    if (!c) { const alone = canSignAlone(); return no(`📮 <b>Sending your talk to Dr. Sapna</b> needs a permission form${alone ? ". You're old enough to sign it yourself" : " from a parent or guardian"}. ${counts}<div class="row" style="margin-top:8px"><a class="btn primary" href="${form}">${alone ? "📝 Open the form" : "👪 Get a parent"}</a></div>`, "form"); }
+    if (!c) { const alone = canSignAlone(); return no(`📮 <b>Sending your talk to ${safe(talkReader())}</b> needs a permission form${alone ? ". You're old enough to sign it yourself" : " from a parent or guardian"}. ${counts}<div class="row" style="margin-top:8px"><a class="btn primary" href="${form}">${alone ? "📝 Open the form" : "👪 Get a parent"}</a></div>`, "form"); }
     if (c.recordings === false) return no(`📮 <b>Your permission form says no recordings</b>, so your talks stay on this device. ${canSignAlone() ? "You" : "A parent or guardian"} can change this on the <a href="${form}">permission form</a>. ${counts}`, "no");
     if (!c.approved) return no(`⏳ <b>Your permission form is waiting for Dr. Sapna.</b> Once she switches it on, you can send your talks. ${counts}`, "waiting");
     return { ok: true };
@@ -684,7 +698,7 @@
   async function getMySpeaking(limit = 50) {
     if (!supabase || !state.user) return [];
     const { data, error } = await withTimeout(supabase.from("speaking_submissions")
-      .select("id, created_at, place_id, level, seconds, audio_path, feedback, feedback_at, notes")
+      .select("*")
       .eq("user_id", state.user.id).order("created_at", { ascending: false }).limit(limit), 12000);
     if (error) throw error;
     const rows = data || [];
@@ -771,7 +785,7 @@
     getMyWriting,
     saveWritingDraft,
     getMyPostcards,
-    story,
+    story, corrector, talkReader, talksPrivate, tutorsMissing,
     savePostcard,
     getVocab,
     saveVocab,
@@ -809,7 +823,7 @@
     const game = (p.match(/\/games\/([^/]+)\//) || [])[1];
     if (game) return FREE.games.includes(game);
     if (/\/lessons\//.test(p)) return FREE.places.includes(url.searchParams.get("place") || "london") && freeLesson(url.searchParams.get("lesson"));
-    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html|\/join\.html|\/videos\.html)$/.test(p);
+    return /(\/|\/index\.html|\/profile\.html|\/characters\.html|\/privacy\.html|\/consent\.html|\/level-test\.html|\/parents\.html|\/stories\.html|\/join\.html|\/videos\.html|\/my-tutor\.html)$/.test(p);
   };
   // ---------- Lesson and game files (the lock, Dec 25) ----------
   // Free files are always ordinary files of the website. The members' files are too, until the site moves to its own address:
@@ -890,14 +904,14 @@
   // Still on the temporary password? Go to the profile page to choose a new one.
   if (global.document) {
     global.addEventListener("cove-auth", () => {
-      if (state.user && state.isTeacher && /\/passport\.html$/.test(global.location.pathname)) { global.location.replace(ROOT + "stamps.html"); return; }
+      if (state.user && state.isStaff && /\/passport\.html$/.test(global.location.pathname)) { global.location.replace(ROOT + (state.isTutor ? "teacher.html" : "stamps.html")); return; }
       if (state.user && state.mustSetPassword && !/\/profile\.html$/.test(global.location.pathname)) {
         global.location.replace(ROOT + "profile.html");
         return;
       }
       // Birthday (update 14) and where they live (update 18) are required for students: ask once the columns exist
       const p = state.profile;
-      if (state.user && p && !state.isTeacher && (("birth_year" in p && !p.birth_year) || ("lives_in" in p && !p.lives_in)) && !/\/(profile|privacy|consent)\.html$/.test(global.location.pathname)) {
+      if (state.user && p && !state.isStaff && (("birth_year" in p && !p.birth_year) || ("lives_in" in p && !p.lives_in)) && !/\/(profile|privacy|consent|my-tutor)\.html$/.test(global.location.pathname)) {
         global.location.replace(ROOT + "profile.html?birthday=1");
       }
     });

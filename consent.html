@@ -58,24 +58,24 @@
   </article>
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/privacy-contact.js?v=20261225a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
 <script>
 /* Permission form (two parts since update 14):
-   🎤 recordings: the student may send voice recordings to Dr. Sapna (speaking_consent.recordings)
+   🎤 recordings: the student may send voice recordings to Dr. Sapna, and to a tutor if the family also said yes to talks on my-tutor.html (speaking_consent.recordings)
    ✍️ Story Swap: finished stories may go on the Story Wall: 'none' / 'students' / 'public' (speaking_consent.story_share)
    Signing adds a row (approved = false); Dr. Sapna checks it and approves it on the Teacher page.
    Changing the answers sends it back to her. Withdrawing deletes the form and the recordings.
    Three languages: when a text changes, change all three AND the date of FORM_VERSION. */
-const FORM_VERSION = "2026-12-26";   // saved with the language that the family read, e.g. "2026-12-25 es"
+const FORM_VERSION = "2027-01-02";   // saved with the language that the family read, e.g. "2026-12-25 es"
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const params = new URLSearchParams(location.search);
-const back = /^(lessons\/speaking\.html\?[\w=&-]*|stage\.html\?[\w=&-]*|my-writing\.html|profile\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
+const back = /^(lessons\/speaking\.html\?[\w=&-]*|stage\.html\?[\w=&-]*|my-writing\.html|profile\.html|my-tutor\.html)$/.test(params.get("back") || "") ? params.get("back") : null;
 const RELS = ["Mother", "Father", "Legal guardian", "Other carer with parental responsibility"];   // saved in English for Dr. Sapna
 const dot = (s) => (s.endsWith(".") ? s : s + ".");   // "Anna T." already ends with a full stop
 const caDe = (s) => (/^[aeiouhàèéíòóú]/i.test(s) ? "d'" : "de ") + s;   // Catalan: "d'Anna", "de Pol"
@@ -87,8 +87,8 @@ const TEXT = {
     rec: "🎤 Voice recordings", stories: "✍️ Stories and writing", wall: "✍️ Stories and writing on the Story Wall", part: (n) => `Part ${n} · `,
     recFacts: [
       "🎤 In Speaking activities and on The Cove Stage, students give short talks (3 minutes at most) and can record them. <b>Voice only</b>: no video, no photos.",
-      "📮 With your permission, they can <b>send</b> a recording to Dr. Sapna, so she can listen and write feedback.",
-      "🔒 Only the student and Dr. Sapna can listen to it. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.",
+      "📮 With your permission, they can <b>send</b> a recording to Dr. Sapna or to their English tutor, and get written feedback.",
+      "🔒 Only the student and Dr. Sapna can listen to it. If you connect an English tutor and say yes to talks on the page “My tutor”, this tutor can listen, too. Recordings are <b>never public</b>, never shared with other students, and never used for adverts or to train AI.",
       "🗓️ Recordings are <b>deleted at the end of each school year</b> at the latest.",
       "✅ Without permission, students can still practise and record for themselves: those recordings stay on their device and are never uploaded."],
     storyFacts: [
@@ -99,7 +99,7 @@ const TEXT = {
       "🙋 Even with your permission, the student decides for each piece whether to share it, and can take it off again at any time. Without permission, students can still write and play Story Swap: their work just stays private."],
     usLast: "🙋 Even with your permission, the student decides for each piece whether to share it, and can take it off again at any time. <b>In the USA, for children aged 12 or younger:</b> Story Swap and the list of players (Meet Other Players) open only with this form, whatever you answer in this part. Without the form, your child can still write, and only Dr. Sapna can read it.",
     share: {
-      none: "No: keep everything private (only Dr. Sapna, and the Story Swap partner, can read it)",
+      none: "No: keep everything private (only Dr. Sapna and the Story Swap partner can read it, and your English tutor can read the writing if you connect one)",
       students: "Yes, for logged-in students only (other Teaching Cove students can read it on the Story Wall)",
       public: "Yes, public (anyone can read it on the Story Wall, and The Teaching Cove may show it to promote the games)" },
     shareSmall: "For example on The Teaching Cove's website or social media. Always under the nickname only.",
@@ -109,13 +109,13 @@ const TEXT = {
     ok: "✅ <b>Thank you: Dr. Sapna has checked this form.</b>", signed: (name, d) => `Signed by ${name} on ${d}`,
     wait: "⏳ <b>Thank you! The form is waiting for Dr. Sapna.</b> She will check it (she may contact your family) and then switch it on.",
     waitUS: " For children aged 12 or younger in the USA, the law asks her to check that a parent or guardian signed, so she'll contact you: a short video call is enough.",
-    ansRec: "🎤 <b>Voice recordings:</b> ", ansYes: (s) => `Yes, ${s} may send recordings to Dr. Sapna`, ansNo: "No recordings", ansWall: "✍️ <b>Stories and writing on the Story Wall:</b> ",
+    ansRec: "🎤 <b>Voice recordings:</b> ", ansYes: (s) => `Yes, ${s} may send recordings for feedback`, ansNo: "No recordings", ansWall: "✍️ <b>Stories and writing on the Story Wall:</b> ",
     back: "← Back", map: "Back to the map", change: "✏️ Change my answers", withdraw: "Withdraw permission", cancelForm: "Cancel this form",
-    askWithdraw: "Withdraw permission? This deletes the form and ALL recordings this student has sent. (Dr. Sapna's written feedback on them is deleted, too.) Stories already on the Story Wall are taken off.",
+    askWithdraw: "Withdraw permission? This deletes the form and ALL recordings this student has sent. (The written feedback on them is deleted, too.) Stories already on the Story Wall are taken off.",
     withdrawFailed: "Sorry, that didn't work. Please try again, or ask Dr. Sapna to delete them.",
     alone: (n) => `✅ <b>You're ${n} or older, so you can fill in this form yourself.</b> A parent or guardian can do it, too.`,
     parent: "👪 <b>Student: please give this device to your parent or guardian.</b>", ifOlder: (n) => ` If you are ${n} or older, you can fill it in yourself.`,
-    recYes: (s) => `Yes, ${s} may send voice recordings to Dr. Sapna for feedback`, recNo: "No recordings", recDelete: "Recordings already sent will be deleted.",
+    recYes: (s) => `Yes, ${s} may send voice recordings for feedback`, recNo: "No recordings", recDelete: "Recordings already sent will be deleted.",
     who: "Who is filling in this form?", whoP: "I'm a parent or guardian", whoPs: (s) => `of ${s}`, whoS: "I'm the student", whoSs: (n) => `and I'm ${n} or older`,
     rule: "A parent or guardian needs to sign for students aged 13 or younger in Spain, Canada and the USA, and for students aged 15 or younger in other countries.",
     fullName: "Your full name", rel: "Relationship to the student", choose: "Choose…", rels: RELS,
@@ -133,8 +133,8 @@ const TEXT = {
     rec: "🎤 Grabaciones de voz", stories: "✍️ Historias y redacciones", wall: "✍️ Historias y redacciones en Story Wall", part: (n) => `Parte ${n} · `,
     recFacts: [
       "🎤 En las actividades orales y en The Cove Stage, los alumnos hacen presentaciones cortas (de 3 minutos como máximo) y pueden grabarlas. <b>Solo la voz</b>: sin vídeo y sin fotos.",
-      "📮 Con tu permiso, pueden <b>enviar</b> una grabación a la Dra. Sapna para que la escuche y les dé consejos por escrito.",
-      "🔒 Solo el alumno y la Dra. Sapna pueden escucharla. Las grabaciones <b>nunca son públicas</b>, nunca se comparten con otros alumnos y nunca se usan para anuncios ni para entrenar inteligencia artificial.",
+      "📮 Con tu permiso, pueden <b>enviar</b> una grabación a la Dra. Sapna o a su profesor particular de inglés, y recibir consejos por escrito.",
+      "🔒 Solo el alumno y la Dra. Sapna pueden escucharla. Si conectas con un profesor particular de inglés y dices que sí a las presentaciones orales en la página «My tutor», ese profesor también puede. Las grabaciones <b>nunca son públicas</b>, nunca se comparten con otros alumnos y nunca se usan para anuncios ni para entrenar inteligencia artificial.",
       "🗓️ Las grabaciones <b>se borran al final de cada curso escolar</b>, como muy tarde.",
       "✅ Sin permiso, los alumnos pueden practicar y grabarse igualmente: esas grabaciones se quedan en su dispositivo y no se envían nunca."],
     storyFacts: [
@@ -145,7 +145,7 @@ const TEXT = {
       "🙋 Aunque des permiso, el alumno decide con cada texto si quiere compartirlo, y puede retirarlo cuando quiera. Sin permiso, los alumnos pueden escribir y jugar a Story Swap igualmente: sus textos se quedan en privado."],
     usLast: "🙋 Aunque des permiso, el alumno decide con cada texto si quiere compartirlo, y puede retirarlo cuando quiera. <b>En Estados Unidos, para los niños de 12 años o menos:</b> Story Swap y la lista de jugadores (Meet Other Players) solo se abren con este formulario, respondas lo que respondas en esta parte. Sin el formulario, tu hijo o tu hija puede escribir igualmente, y solo lo lee la Dra. Sapna.",
     share: {
-      none: "No: que todo siga en privado (solo pueden leerlo la Dra. Sapna y el compañero de Story Swap)",
+      none: "No: que todo siga en privado (solo pueden leerlo la Dra. Sapna y el compañero de Story Swap, y las redacciones también tu profesor particular de inglés, si lo conectas)",
       students: "Sí, solo para alumnos con la sesión iniciada (otros alumnos de The Teaching Cove pueden leerlo en Story Wall)",
       public: "Sí, público (cualquiera puede leerlo en Story Wall, y The Teaching Cove puede enseñarlo para dar a conocer los juegos)" },
     shareSmall: "Por ejemplo, en la web o en las redes sociales de The Teaching Cove. Siempre solo con el apodo.",
@@ -155,13 +155,13 @@ const TEXT = {
     ok: "✅ <b>Gracias: la Dra. Sapna ya ha revisado este formulario.</b>", signed: (name, d) => `Firmado por ${name} el ${d}`,
     wait: "⏳ <b>¡Gracias! El formulario está pendiente de que lo revise la Dra. Sapna.</b> Lo revisará (puede que se ponga en contacto con la familia) y después lo activará.",
     waitUS: " Para los niños de 12 años o menos que viven en Estados Unidos, la ley le pide comprobar que ha firmado la madre, el padre o el tutor legal, así que se pondrá en contacto contigo: basta con una videollamada corta.",
-    ansRec: "🎤 <b>Grabaciones de voz:</b> ", ansYes: (s) => `Sí, ${s} puede enviar grabaciones a la Dra. Sapna`, ansNo: "Sin grabaciones", ansWall: "✍️ <b>Historias y redacciones en Story Wall:</b> ",
+    ansRec: "🎤 <b>Grabaciones de voz:</b> ", ansYes: (s) => `Sí, ${s} puede enviar grabaciones`, ansNo: "Sin grabaciones", ansWall: "✍️ <b>Historias y redacciones en Story Wall:</b> ",
     back: "← Volver", map: "Volver al mapa", change: "✏️ Cambiar mis respuestas", withdraw: "Retirar el permiso", cancelForm: "Cancelar este formulario",
-    askWithdraw: "¿Retirar el permiso? Se borrarán el formulario y TODAS las grabaciones que ha enviado este alumno. (También se borran los comentarios escritos de la Dra. Sapna sobre ellas.) Las historias que ya están en Story Wall se retiran.",
+    askWithdraw: "¿Retirar el permiso? Se borrarán el formulario y TODAS las grabaciones que ha enviado este alumno. (También se borran los comentarios escritos sobre ellas.) Las historias que ya están en Story Wall se retiran.",
     withdrawFailed: "Lo sentimos, no ha funcionado. Inténtalo otra vez, o pide a la Dra. Sapna que las borre.",
     alone: (n) => `✅ <b>Tienes ${n} años o más, así que puedes rellenar este formulario por tu cuenta.</b> También puede hacerlo tu madre, tu padre o tu tutor legal.`,
     parent: "👪 <b>Alumno: dale este dispositivo a tu madre, a tu padre o a tu tutor legal, por favor.</b>", ifOlder: (n) => ` Si tienes ${n} años o más, puedes rellenarlo por tu cuenta.`,
-    recYes: (s) => `Sí, ${s} puede enviar grabaciones de voz a la Dra. Sapna para que le dé consejos`, recNo: "Sin grabaciones", recDelete: "Las grabaciones que ya se han enviado se borrarán.",
+    recYes: (s) => `Sí, ${s} puede enviar grabaciones de voz para recibir consejos`, recNo: "Sin grabaciones", recDelete: "Las grabaciones que ya se han enviado se borrarán.",
     who: "¿Quién rellena este formulario?", whoP: "Soy la madre, el padre o el tutor legal", whoPs: (s) => `de ${s}`, whoS: "Soy el alumno o la alumna", whoSs: (n) => `y tengo ${n} años o más`,
     rule: "Para los alumnos de 13 años o menos en España, Canadá y Estados Unidos, y de 15 años o menos en otros países, tiene que firmar su madre, su padre o su tutor legal.",
     fullName: "Tu nombre y apellidos", rel: "Relación con el alumno", choose: "Elige…", rels: ["Madre", "Padre", "Tutor o tutora legal", "Otra persona con la patria potestad"],
@@ -179,8 +179,8 @@ const TEXT = {
     rec: "🎤 Enregistraments de veu", stories: "✍️ Històries i redaccions", wall: "✍️ Històries i redaccions a Story Wall", part: (n) => `Part ${n} · `,
     recFacts: [
       "🎤 A les activitats orals i a The Cove Stage, els alumnes fan presentacions curtes (de 3 minuts com a màxim) i les poden enregistrar. <b>Només la veu</b>: sense vídeo i sense fotos.",
-      "📮 Amb el teu permís, poden <b>enviar</b> un enregistrament a la Dra. Sapna perquè l'escolti i els doni consells per escrit.",
-      "🔒 Només l'alumne i la Dra. Sapna el poden escoltar. Els enregistraments <b>no són mai públics</b>, no es comparteixen mai amb altres alumnes i no es fan servir mai per a anuncis ni per entrenar intel·ligència artificial.",
+      "📮 Amb el teu permís, poden <b>enviar</b> un enregistrament a la Dra. Sapna o al seu professor particular d'anglès, i rebre consells per escrit.",
+      "🔒 Només l'alumne i la Dra. Sapna el poden escoltar. Si connectes amb un professor particular d'anglès i dius que sí a les presentacions orals a la pàgina «My tutor», aquest professor també pot. Els enregistraments <b>no són mai públics</b>, no es comparteixen mai amb altres alumnes i no es fan servir mai per a anuncis ni per entrenar intel·ligència artificial.",
       "🗓️ Els enregistraments <b>s'esborren al final de cada curs escolar</b>, com a molt tard.",
       "✅ Sense permís, els alumnes poden practicar i enregistrar-se igualment: aquests enregistraments es queden al seu dispositiu i no s'envien mai."],
     storyFacts: [
@@ -191,7 +191,7 @@ const TEXT = {
       "🙋 Encara que donis permís, l'alumne decideix amb cada text si el vol compartir, i el pot retirar quan vulgui. Sense permís, els alumnes poden escriure i jugar a Story Swap igualment: els seus textos es queden en privat."],
     usLast: "🙋 Encara que donis permís, l'alumne decideix amb cada text si el vol compartir, i el pot retirar quan vulgui. <b>Als Estats Units, per als nens i nenes de 12 anys o menys:</b> Story Swap i la llista de jugadors (Meet Other Players) només s'obren amb aquest formulari, responguis el que responguis en aquesta part. Sense el formulari, el teu fill o la teva filla pot escriure igualment, i només ho llegeix la Dra. Sapna.",
     share: {
-      none: "No: que tot continuï en privat (només ho poden llegir la Dra. Sapna i el company de Story Swap)",
+      none: "No: que tot continuï en privat (només ho poden llegir la Dra. Sapna i el company de Story Swap, i les redaccions també el teu professor particular d'anglès, si el connectes)",
       students: "Sí, només per a alumnes amb la sessió iniciada (altres alumnes de The Teaching Cove ho poden llegir a Story Wall)",
       public: "Sí, públic (qualsevol persona ho pot llegir a Story Wall, i The Teaching Cove ho pot ensenyar per donar a conèixer els jocs)" },
     shareSmall: "Per exemple, al web o a les xarxes socials de The Teaching Cove. Sempre només amb el sobrenom.",
@@ -201,13 +201,13 @@ const TEXT = {
     ok: "✅ <b>Gràcies: la Dra. Sapna ja ha revisat aquest formulari.</b>", signed: (name, d) => `Signat per ${name} el ${d}`,
     wait: "⏳ <b>Gràcies! El formulari està pendent que la Dra. Sapna el revisi.</b> El revisarà (potser es posarà en contacte amb la família) i després l'activarà.",
     waitUS: " Per als nens i nenes de 12 anys o menys que viuen als Estats Units, la llei li demana que comprovi que ha signat la mare, el pare o el tutor legal, així que es posarà en contacte amb tu: n'hi ha prou amb una videotrucada curta.",
-    ansRec: "🎤 <b>Enregistraments de veu:</b> ", ansYes: (s) => `Sí, ${s} pot enviar enregistraments a la Dra. Sapna`, ansNo: "Sense enregistraments", ansWall: "✍️ <b>Històries i redaccions a Story Wall:</b> ",
+    ansRec: "🎤 <b>Enregistraments de veu:</b> ", ansYes: (s) => `Sí, ${s} pot enviar enregistraments`, ansNo: "Sense enregistraments", ansWall: "✍️ <b>Històries i redaccions a Story Wall:</b> ",
     back: "← Torna", map: "Torna al mapa", change: "✏️ Canvia les meves respostes", withdraw: "Retira el permís", cancelForm: "Cancel·la aquest formulari",
-    askWithdraw: "Vols retirar el permís? S'esborraran el formulari i TOTS els enregistraments que ha enviat aquest alumne. (També s'esborren els comentaris escrits de la Dra. Sapna sobre aquests enregistraments.) Les històries que ja són a Story Wall es retiren.",
+    askWithdraw: "Vols retirar el permís? S'esborraran el formulari i TOTS els enregistraments que ha enviat aquest alumne. (També s'esborren els comentaris escrits sobre aquests enregistraments.) Les històries que ja són a Story Wall es retiren.",
     withdrawFailed: "Ho sentim, no ha funcionat. Torna-ho a provar, o demana a la Dra. Sapna que els esborri.",
     alone: (n) => `✅ <b>Tens ${n} anys o més, així que pots omplir aquest formulari pel teu compte.</b> També ho pot fer la teva mare, el teu pare o el teu tutor legal.`,
     parent: "👪 <b>Alumne: dona aquest dispositiu a la teva mare, al teu pare o al teu tutor legal, si us plau.</b>", ifOlder: (n) => ` Si tens ${n} anys o més, el pots omplir pel teu compte.`,
-    recYes: (s) => `Sí, ${s} pot enviar enregistraments de veu a la Dra. Sapna perquè li doni consells`, recNo: "Sense enregistraments", recDelete: "Els enregistraments que ja s'han enviat s'esborraran.",
+    recYes: (s) => `Sí, ${s} pot enviar enregistraments de veu per rebre consells`, recNo: "Sense enregistraments", recDelete: "Els enregistraments que ja s'han enviat s'esborraran.",
     who: "Qui omple aquest formulari?", whoP: "Soc la mare, el pare o el tutor legal", whoPs: caDe, whoS: "Soc l'alumne o l'alumna", whoSs: (n) => `i tinc ${n} anys o més`,
     rule: "Per als alumnes de 13 anys o menys a Espanya, al Canadà i als Estats Units, i de 15 anys o menys en altres països, ha de signar la seva mare, el seu pare o el seu tutor legal.",
     fullName: "El teu nom i cognoms", rel: "Relació amb l'alumne", choose: "Tria…", rels: ["Mare", "Pare", "Tutor o tutora legal", "Una altra persona amb la potestat parental"],
@@ -221,7 +221,7 @@ const TEXT = {
   },
 };
 let lang = "en", T = TEXT.en;
-let busy = false, changing = false;
+let busy = false, changing = false, tutorTalks = false;
 let loaded = null;   // the form from the database: { user, c }. A change of language doesn't ask for it again
 let msgNow = null;   // the message under the button, as a function, so that it changes language too
 const list = (a) => `<ul class="facts">${a.map((x) => `<li>${x}</li>`).join("")}</ul>`;
@@ -252,6 +252,7 @@ async function render() {
   if (!loaded || loaded.user !== A.state.user.id) {
     busy = true;
     try { loaded = { user: A.state.user.id, c: await A.getSpeakingConsent() }; } catch (e) { loaded = null; }
+    tutorTalks = false; if (loaded && A.state.access && A.state.access.feedback === false) try { tutorTalks = !!((await A.story("my_tutor")) || {}).talks; } catch (e) { /* before update 24 */ }
     busy = false;
   }
   if (!loaded) { doc.innerHTML = `<h1>${T.h1}</h1><div class="status none">${T.failed}</div>`; return; }
@@ -265,7 +266,7 @@ async function render() {
   const storyFacts = usUnder13 ? [...T.storyFacts.slice(0, -1), T.usLast] : T.storyFacts;
   const twoParts = !c || "story_share" in c;   // before update 14 the form only had the recordings part
   // Without Dr. Sapna's feedback (update 19) a student can't send talks: only the part about stories and writing
-  const talks = !twoParts || !A.state.access || A.state.access.feedback !== false || !!(c && c.recordings !== false);
+  const talks = !twoParts || !A.state.access || A.state.access.feedback !== false || tutorTalks || !!(c && c.recordings !== false);   // tutorTalks: the family said yes to talks for a tutor, perhaps still waiting (update 26)
   if (c && !changing) {
     const rec = c.recordings !== false, share = c.story_share || "none", signed = c.signed_at ? `<br><small>${T.signed(esc(c.signer_name || ""), day(c.signed_at))}</small>` : "";
     doc.innerHTML = `<h1>${T.h1for(student)}</h1>

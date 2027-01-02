@@ -11,7 +11,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5.1.0/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fredoka@5.1.0/index.css">
 <style>
-  /* The teacher page: students, writing, talks, permission forms, backups. Teachers only (table "teachers", update 6). */
+  /* The teacher page: students, writing, talks, permission forms, backups. Teachers only (table "teachers", update 6).
+     A tutor (update 24) opens the same page and sees only Students, Writing and Talks (update 26: only if the family said yes to talks), with data from tutor_home(): see "Tutors" in the script. */
   .wrap { position: relative; z-index: 1; width: min(1100px, calc(100% - 24px)); margin: 22px auto; }
   h1, h2, h3 { font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", sans-serif; font-weight: 600; color: var(--deep-sea); }
   .hero { padding: 22px 26px; border-radius: 26px; background: linear-gradient(135deg, #075384, #0b6f9f); color: #fff; box-shadow: var(--shadow-lg); }
@@ -34,6 +35,8 @@
   td { padding: 10px 8px; border-bottom: 1px solid #EEF3F5; vertical-align: top; }
   .scroll { overflow-x: auto; }
   .who b { color: var(--deep-sea); }
+  .tutor-in { flex: 1 1 200px; max-width: 320px; min-width: 0; padding: 10px 14px; border: 2px solid var(--cove-foam); border-radius: 12px; font: inherit; font-size: 15px; background: #fff; }
+  .face { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 50%; overflow: hidden; background: #EAF8FC; border: 2px solid var(--cove-foam); } .face svg { width: 120%; height: auto; margin: -8% 0 0 -10%; display: block; }
   .who small { display: block; color: var(--muted); }
   .tag { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 900; white-space: nowrap; }
   .tag.wait { background: #FFD84D; color: #5a4300; }
@@ -103,24 +106,24 @@
 </head>
 <body>
 <header class="cove-header">
-  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name">Teacher<small>Students, work and feedback</small></span></a>
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name" id="pageName">Teacher<small>Students, work and feedback</small></span></a>
   <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
 </header>
 <main class="cove-stage"><div class="wrap">
-  <section class="hero"><h1>🧑‍🏫 Teacher page</h1><p id="heroLine">Checking your teacher login…</p></section>
+  <section class="hero"><h1 id="heroTitle">🧑‍🏫 Teacher page</h1><p id="heroLine">Checking your teacher login…</p></section>
   <div id="app"></div>
 </div></main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="shared/cove-kit.js?v=20261226e"></script>
-<script src="shared/passport.js?v=20261231a"></script>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
 <script src="shared/nickname-filter.js"></script>
 <script src="shared/cove-diff.js?v=20261216b"></script>
 <script src="shared/cove-postcard.js?v=20261218b"></script>
 <script src="shared/cove-cards.js?v=20261224e"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="shared/supabase-config.js"></script>
-<script src="shared/cove-auth.js?v=20270101a"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -132,8 +135,8 @@ const day = (d) => d ? new Date(d).toLocaleDateString("en-US", { month: "short",
 const when = (d) => d ? new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) : "";
 const ago = (d) => { if (!d) return "never"; const days = Math.floor((Date.now() - new Date(d)) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 31 ? days + " days ago" : day(d); };
 
-const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {}, waiting: [] };
-const UI = { tab: ({ "#writing": "writing", "#talks": "speaking", "#forms": "consent", "#stories": "stories" })[location.hash] || "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null };
+const D = { students: [], byId: {}, writing: [], speaking: [], consent: [], stamps: [], acts: [], swaps: [], turns: [], swapsMissing: false, access: {}, accessMissing: true, signups: {}, waiting: [], tutors: [], tutorsMissing: false, games: [], home: null, numbers: null };
+const UI = { tab: ({ "#writing": "writing", "#talks": "speaking", "#forms": "consent", "#stories": "stories", "#tutors": "tutors", "#numbers": "numbers" })[location.hash] || "students", wFilter: "todo", sFilter: "todo", student: "", place: "", levels: null, group: "all" };
 // The levels this teacher teaches (ticked on their profile page) are shown first; chips switch levels on and off
 const showLevel = (l) => !l || (UI.levels || LEVELS).includes(l);
 function levelChipsHTML() {
@@ -148,6 +151,15 @@ function bindLevelChips(again) {
   });
   $("panel").querySelectorAll("[data-showlv]").forEach((b) => b.onclick = () => { UI.levels = LEVELS.filter((l) => showLevel(l) || b.dataset.showlv.split(",").includes(l)); again(); });
 }
+// Three groups (update 24): everybody, the students without a tutor, the students with one
+const GROUPS = [["all", "All"], ["mine", "Mine"], ["tutor", "With a tutor"]];
+const inGroup = (id) => UI.group === "all" || (UI.group === "tutor") === !!tutorFor(id);
+function groupChipsHTML() {
+  if (D.tutorsMissing) return "";
+  const ids = D.students.map((s) => s.id), n = { all: ids.length, tutor: ids.filter((id) => tutorFor(id)).length }; n.mine = n.all - n.tutor;
+  return `<div class="bar" role="group" aria-label="Whose students?"><span class="muted" style="font-weight:800">Show:</span>${GROUPS.map(([k, t]) => `<button class="chip ${UI.group === k ? "on" : ""}" data-gr="${k}" type="button" aria-pressed="${UI.group === k}">${t} (${n[k]})</button>`).join("")}</div>`;
+}
+function bindGroupChips(again) { $("panel").querySelectorAll("[data-gr]").forEach((b) => b.onclick = () => { UI.group = b.dataset.gr; again(); }); }
 // Work that waits at a level that is switched off: say so (the number on the tab counts every level). levels = the level of each of these pieces
 function hiddenLevelsHTML(levels) {
   const off = LEVELS.filter((l) => levels.includes(l)), names = off.length > 1 ? off.slice(0, -1).join(", ") + " and " + off[off.length - 1] : off[0];
@@ -164,6 +176,7 @@ if (Cove.Auth.state.ready) maybeStart(); // the login check may already be done
 async function start() {
   const { data, error } = await db().rpc("is_teacher");
   if (error) return gate(`<h2>One step first</h2><p>The teacher page needs <b>update 6</b> in Supabase (the teachers list).</p><p class="muted">Supabase → SQL Editor → New query → paste <b>supabase/migrations/006_teacher.sql</b> (with your login email on the last line) → Run. Then reload this page.</p>`);
+  if (!data && Cove.Auth.state.isTutor) return startTutor();   // update 24
   if (!data) return gate(`<h2>This page is for teachers</h2><p class="muted">You're logged in, but this account isn't on the teachers list.</p><p><a class="btn" href="index.html">Back to the map</a></p>`);
   $("heroLine").textContent = "Loading your students…";
   UI.levels = (Cove.Auth.state.teachLevels || LEVELS).slice();
@@ -176,7 +189,7 @@ function gate(html) { $("heroLine").textContent = "Teachers only"; $("app").inne
 async function loadAll() {
   const q = (p) => p.then((r) => r, (e) => ({ error: e }));
   q(db().rpc("tidy_signups"));   // deletes sign-ups whose email was never confirmed, after a week (update 19)
-  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns, access, signups, waiting] = await Promise.all([
+  const [emails, profiles, writing, speaking, consent, stamps, acts, swaps, turns, access, signups, waiting, tutors] = await Promise.all([
     q(db().rpc("teacher_students")),
     q(db().from("profiles").select("*")),
     q(db().from("writing_submissions").select("*").order("created_at", { ascending: false }).limit(1000)),
@@ -189,6 +202,7 @@ async function loadAll() {
     q(db().from("student_access").select("*")),
     q(db().from("signups").select("*")),
     q(db().rpc("teacher_waiting")),   // update 20
+    q(db().rpc("teacher_tutors")),    // update 24
   ]);
   const me = Cove.Auth.state.user.id;
   const byId = {};
@@ -197,6 +211,9 @@ async function loadAll() {
   delete byId[me];
   D.waiting = Array.isArray(waiting.data) ? waiting.data : [];
   D.waiting.forEach((w) => delete byId[w.user_id]);   // not students yet: they have their own box
+  D.tutorsMissing = !!tutors.error; // before update 24
+  D.tutors = Array.isArray(tutors.data) ? tutors.data : [];
+  D.tutors.filter((t) => t.active).forEach((t) => delete byId[t.user_id]);   // they have their own tab
   D.byId = byId;
   D.students = Object.values(byId).sort((a, b) => nameOf(a).localeCompare(nameOf(b)));
   D.writing = writing.data || [];
@@ -228,8 +245,18 @@ const last = (t) => t[t.length - 1];
 const accessOf = (id) => D.access[id] || { plan: "student", until: null, feedback: true };
 const passEnded = (a) => a.plan === "member" && !!a.until && a.until < Cove.localDate();
 const fbOn = (id) => { const a = accessOf(id); return !!a.feedback && !passEnded(a); };
-const waits = (t) => statusOf(last(t)) === "submitted" && fbOn(last(t).user_id);   // a piece of writing that waits for you
-const todo = (k) => k === "writing" && draftsOn() ? pieces().filter(waits).length : D[k].filter((r) => !(r.feedback || "").trim() && fbOn(r.user_id)).length;
+// A student with a tutor (update 24): the writing waits for the tutor, not for you. Talks come to you, unless the family said yes to talks for the tutor (update 26: tutorHears).
+const tutorFor = (id) => {
+  if (TUTOR()) return null;
+  const t = D.tutors.find((x) => x.active && x.agreed_at && x.links.some((l) => l.student_id === id && l.status === "active"));
+  return t && !(usUnder13(student(id).profile) && !D.consent.some((c) => c.user_id === id && c.approved)) ? t : null;
+};
+// The tutor who marks this talk: as tutor_hears() in the database
+const tutorHears = (r) => { const t = tutorFor(r.user_id); return t && t.links.some((l) => l.student_id === r.user_id && l.status === "active" && l.talks && new Date(r.created_at) >= new Date(l.started_at)) && D.consent.some((c) => c.user_id === r.user_id && c.approved && c.recordings !== false) ? t : null; };
+const needsFb = (kind, r) => !(r.feedback || "").trim() && (TUTOR() || (fbOn(r.user_id) && !(kind === "speaking" && tutorHears(r))));
+const waits = (t) => statusOf(last(t)) === "submitted" && (TUTOR() || (fbOn(last(t).user_id) && !tutorFor(last(t).user_id)));   // a piece of writing that waits for you
+const TUTOR = () => !!Cove.Auth.state.isTutor && !Cove.Auth.state.isTeacher;
+const todo = (k) => k === "writing" && draftsOn() ? pieces().filter(waits).length : D[k].filter((r) => needsFb(k, r)).length;
 // Collector cards: one for every finished piece, the same as on the student's My work page
 const cardsOf = (id) => draftsOn() ? pieces().filter((t) => t[0].user_id === id && statusOf(last(t)) === "final").map((t) => Cove.Cards.fromPiece(t[0], last(t), (student(id).profile || {}).nickname)) : [];
 function nameOf(s) {
@@ -242,22 +269,24 @@ function nameOf(s) {
 const student = (id) => D.byId[id] || { id };
 function whoHTML(id) {
   const s = student(id), p = s.profile;
+  if (TUTOR()) return `<span class="who"><b>${esc(nameOf(s))}</b><small>${esc((p || {}).level || "")}</small></span>`;
   return `<span class="who"><b>${esc(nameOf(s))}</b><small>${p ? "“" + esc(p.nickname) + "” · " + esc(p.level) : "no profile yet"}${s.email ? " · " + esc(s.email) : ""}</small></span>`;
 }
 
 /* ---------- Layout ---------- */
 const TABS = [
   ["students", "👩‍🎓 Students"], ["writing", "📝 Writing"], ["speaking", "🎤 Talks"],
-  ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps & Cards"],
+  ["stories", "✍️ Story Swap & Wall"], ["consent", "👪 Permission forms"], ["tutors", "🤝 Tutors"], ["numbers", "📊 Numbers"], ["backup", "💾 Backups & clean-up"], ["stamps", "🛂 Stamps & Cards"],
 ];
 function render() {
-  const counts = { students: toOpen(), writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
+  if (TUTOR()) return renderTutor();
+  const counts = { tutors: tutorForms().length, students: toOpen(), writing: todo("writing"), speaking: todo("speaking"), consent: D.consent.filter((c) => !c.approved).length, stories: D.turns.filter((t) => t.reported && t.hidden).length + D.swaps.filter((w) => w.wall && w.wall_status === "pending").length + D.writing.filter((w) => w.status === "final" && ["students", "public"].includes(w.share) && w.wall_status === "pending").length };
   $("app").innerHTML = `<nav class="tabs">${TABS.map(([k, label]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${counts[k] ? `<span class="count">${counts[k]}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
   $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => {
     if (b.dataset.tab === "stamps") { location.href = "stamps.html"; return; }
     UI.tab = b.dataset.tab; render();
   });
-  ({ students: renderStudents, writing: () => renderWork("writing"), speaking: () => renderWork("speaking"), consent: renderConsent, backup: renderBackup, stories: renderStories })[UI.tab]();
+  ({ students: renderStudents, writing: () => renderWork("writing"), speaking: () => renderWork("speaking"), consent: renderConsent, tutors: renderTutors, numbers: renderNumbers, backup: renderBackup, stories: renderStories })[UI.tab]();
 }
 
 /* ---------- Students ---------- */
@@ -358,19 +387,19 @@ function bindWaiting() {
 }
 function renderStudents() {
   const consentOf = (id) => D.consent.find((c) => c.user_id === id);
-  const shown = D.students.filter((s) => showLevel(s.profile && s.profile.level));
+  const shown = D.students.filter((s) => showLevel(s.profile && s.profile.level) && inGroup(s.id));
   const rows = shown.map((s) => {
     const p = s.profile;
     const w = D.writing.filter((x) => x.user_id === s.id), t = D.speaking.filter((x) => x.user_id === s.id);
     const c = consentOf(s.id);
-    const on = fbOn(s.id), wTodo = !on ? 0 : w.filter((x) => draftsOn() ? statusOf(x) === "submitted" : !(x.feedback || "").trim()).length, tTodo = !on ? 0 : t.filter((x) => !(x.feedback || "").trim()).length;
+    const on = fbOn(s.id), tu = tutorFor(s.id), wTodo = !on || tu ? 0 : w.filter((x) => draftsOn() ? statusOf(x) === "submitted" : !(x.feedback || "").trim()).length, tTodo = !on ? 0 : t.filter((x) => !(x.feedback || "").trim()).length;
     return `<tr>
       <td>${whoHTML(s.id)}</td>
       <td>${p ? `<select data-level="${s.id}" aria-label="Level">${LEVELS.map((l) => `<option${l === p.level ? " selected" : ""}>${l}</option>`).join("")}</select>` : '<span class="tag none">—</span>'}</td>
       <td>${ageHTML(p)}</td>
       <td>${D.signups[s.id] && !s.last_sign_in_at ? '<span class="tag wait" title="This family signed up, but has not clicked the link in the email yet. After a week without a click, the account is deleted.">email not confirmed</span>' : ago(p && p.last_active_at || s.last_sign_in_at)}</td>
       <td style="white-space:nowrap">🛂 ${stampCount(s.id)} · 🃏 ${cardsOf(s.id).length}</td>
-      <td>${w.length}${wTodo ? ` <span class="tag wait">${wTodo} new</span>` : ""}</td>
+      <td>${w.length}${tu ? ` <span class="tag none" title="This tutor corrects the writing">🤝 ${esc(tu.name)}</span>` : ""}${wTodo ? ` <span class="tag wait">${wTodo} new</span>` : ""}</td>
       <td>${t.length}${tTodo ? ` <span class="tag wait">${tTodo} new</span>` : ""}</td>
       ${D.accessMissing ? "" : `<td><label class="switch"><input type="checkbox" data-fb="${s.id}" ${accessOf(s.id).feedback ? "checked" : ""}><i aria-hidden="true"></i><span>${accessOf(s.id).feedback ? "on" : "off"}</span></label></td>`}
       <td>${c ? (c.approved ? '<span class="tag ok">✓ approved</span>' : '<span class="tag wait">to check</span>') : '<span class="tag none">no form</span>'}</td>
@@ -380,9 +409,9 @@ function renderStudents() {
   }).join("");
   $("panel").innerHTML = `${waitingHTML()}<h2>Students</h2>
     <p class="muted">Change a level here and the student sees it next time they open a page. Students without a profile have logged in but not filled in their profile yet (or never logged in).${D.accessMissing ? "" : " <b>Gets my feedback</b> off: the student checks the writing with a list and finishes it alone, and sends you no talks. You can still read and comment on everything."}</p>
-    <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
-    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th>${D.accessMissing ? "" : "<th>Gets my feedback</th>"}<th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? "No students at these levels. Tap a level above to show it." : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
-  bindLevelChips(renderStudents);
+    <div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>${groupChipsHTML()}
+    ${shown.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Age</th><th>Last active</th><th>Stamps & cards</th><th>Writing</th><th>Talks</th>${D.accessMissing ? "" : "<th>Gets my feedback</th>"}<th>Permission form</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty">${D.students.length ? (UI.group === "tutor" && !D.students.some((s) => inGroup(s.id)) ? "No student has a tutor yet." : "No students here. Tap a level or a group above to show more.") : "No students yet. Add them in Supabase → Authentication → Add user."}</div>`}`;
+  bindLevelChips(renderStudents); bindGroupChips(renderStudents);
   bindWaiting();
   $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
     const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less";
@@ -466,6 +495,235 @@ function showCards(box) {
 }
 function flash(el, text) { const s = document.createElement("span"); s.className = "saved"; s.textContent = " " + text; el.after(s); setTimeout(() => s.remove(), 1800); }
 
+/* ---------- Numbers (update 25) ----------
+   How students really use the site: shared/cove-numbers.js measures, teacher_numbers() adds it up. Only Dr. Sapna sees this tab. */
+const OUR_MIN = { read: 11, grammar: 7, writing: 39, speaking: 15 };   // the minutes behind the hours on the parent page: change both together
+const ENOUGH = 5;   // fewer students than this = too early to say
+const USE_NAME = { lessons: "📘 Lessons", poem: "📜 Poems", game: "🎮 Games", stage: "🎭 The Cove Stage", cinema: "🎬 The Cove Cinema", notebook: "📒 Vocabulary notebook", "my-work": "📬 My work (next drafts, Story Swap)" };
+const middle = (a) => { if (!a.length) return null; const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const mins = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round(sec % 3600 / 60)} min` : sec > 0 && sec < 60 ? "under 1 min" : `${Math.round(sec / 60)} min`;
+const daysSince = (d) => Math.round((new Date(Cove.localDate() + "T12:00") - new Date(d + "T12:00")) / 864e5);
+const howMany = (n) => `${n} student${n === 1 ? "" : "s"}`;
+// How fast somebody goes through the lessons of their level, and for how many weeks there is something new
+function paceOf(id) {
+  const lv = ((student(id).profile) || {}).level; if (!lv) return null;
+  const free = accessOf(id).plan === "free" || passEnded(accessOf(id)), open = (Cove.PLACES || []).filter((p) => !free || ["london", "newyork"].includes(p.id)).reduce((n, p) => n + 4 * Math.min(free ? 2 : 9, (Cove.LESSON_COUNT || {})[p.id] || 1), 0);
+  const mine = D.acts.filter((a) => { const [k, n] = String(a.activity).split("-"); return a.user_id === id && a.level === lv && OUR_MIN[k] && Number(n || 1) <= ((Cove.LESSON_COUNT || {})[a.place_id] || 1); });
+  const ago = mine.map((a) => daysSince(a.done_on)), month = ago.filter((d) => d < 28).length, weeks = ago.length ? Math.min(4, Math.max(1, (Math.max(...ago) + 1) / 7)) : 4, pace = month / weeks, left = Math.max(0, open - mine.length);
+  return { done: mine.length, open, left, pace, weeksLeft: !left ? 0 : pace ? left / pace : null };
+}
+async function renderNumbers() {
+  if (!D.numbers) {
+    $("panel").innerHTML = "<h2>📊 Numbers</h2><p>Loading…</p>";
+    const { data, error } = await db().rpc("teacher_numbers"); if (UI.tab !== "numbers") return;
+    if (error) { $("panel").innerHTML = /schema cache|teacher_numbers/.test(error.message) ? `<h2>📊 Numbers</h2><p>This tab needs <b>update 25</b> in Supabase first.</p><p class="muted">Supabase → SQL Editor → + New query → paste <b>025_numbers.sql</b> → Run. Then reload this page.</p>` : `<h2>📊 Numbers</h2><p class="oops">We couldn't load the numbers. Please reload the page.</p>`; return; }
+    D.numbers = data;
+  }
+  const N = D.numbers, seen = (x) => D.byId[x.user_id] && inGroup(x.user_id), acts = N.acts.filter((a) => seen(a) && a.lesson !== 9 && showLevel(a.level)), people = D.students.filter((s) => s.profile && inGroup(s.id) && showLevel(s.profile.level)), lvls = LEVELS.filter(showLevel);
+  const few = (n) => n < ENOUGH ? `<span class="tag none">too early to say</span>` : null, name = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };
+  const num = (v, n) => v === null ? '<span class="muted">–</span>' : `${v}<small class="muted" title="${howMany(n)}"> (${n})</small>`;
+  const first = (k, l) => acts.filter((a) => a.kind === k && (!l || a.level === l) && a.finished && a.to_finish >= 30), people1 = (r) => new Set(r.map((a) => a.user_id)).size;
+  // 1. one number for each student first (their own middle), so that a very keen student doesn't count ten times
+  const perStudent = (rows, f) => Object.values(rows.reduce((o, a) => { (o[a.user_id] = o[a.user_id] || []).push(f(a)); return o; }, {})).map(middle);
+  const time = (rows) => { const m = middle(perStudent(rows, (a) => a.to_finish / 60)); return m === null ? null : Math.round(m); };
+  const times = Object.keys(OUR_MIN).map((k) => { const all = first(k), t = time(all), n = people1(all), r = t / OUR_MIN[k]; return `<tr><td>${name[k]}</td><td>${OUR_MIN[k]} min</td><td><b>${t === null ? "–" : t + " min"}</b></td>${lvls.map((l) => { const x = first(k, l); return `<td>${num(time(x), people1(x))}</td>`; }).join("")}<td>${few(n) || (r > 1.3 ? '<span class="tag wait">longer than we say</span>' : r < 0.7 ? '<span class="tag wait">shorter than we say</span>' : '<span class="tag ok">about right</span>')}</td></tr>`; }).join("");
+  const scores = ["read", "grammar"].map((k) => `<tr><td>${name[k]}</td>${lvls.map((l) => { const x = acts.filter((a) => a.kind === k && a.level === l && a.first_score !== null), m = middle(perStudent(x, (a) => a.first_score)), n = people1(x); return `<td>${m === null ? '<span class="muted">–</span>' : `<b>${Math.round(m)}%</b> <small class="muted">(${n})</small><br>${few(n) || (m < 60 ? '<span class="tag wait">too hard?</span>' : m > 95 ? '<span class="tag wait">too easy?</span>' : '<span class="tag ok">good</span>')}`}</td>`; }).join("")}</tr>`).join("");
+  // 3. started at least three days ago, more than 30 seconds, and not finished
+  const stop = Object.values(acts.reduce((o, a) => { const k = [a.kind, a.item, a.lesson, a.level].join(), x = o[k] = o[k] || { a, all: 0, open: 0 }; if (!a.finished && (a.seconds < 30 || daysSince(a.last_day) < 3)) return o; x.all++; if (!a.finished) x.open++; return o; }, {})).filter((x) => x.open).sort((x, y) => y.open - x.open || y.open / y.all - x.open / x.all);
+  const byStudent = Object.fromEntries(N.students.map((s) => [s.user_id, s])), off = new Set(N.off);
+  const rows = people.map((s) => ({ s, u: byStudent[s.id], p: paceOf(s.id) })).sort((a, b) => ((b.u || {}).seconds7 || 0) - ((a.u || {}).seconds7 || 0)), soon = rows.filter((r) => r.p && r.p.weeksLeft !== null && r.p.weeksLeft < 4);
+  const old = N.students.filter((x) => seen(x) && showLevel((student(x.user_id).profile || {}).level)), back = (d) => { const o = old.filter((x) => daysSince(x.first_day) >= d); return [o.filter((x) => daysSince(x.first_day) - daysSince(x.last_day) >= d).length, o.length]; };
+  const uses = Object.entries(N.uses.filter((u) => seen(u) && showLevel(u.level)).reduce((o, u) => { const k = u.poem ? "poem" : OUR_MIN[u.kind] ? "lessons" : u.kind === "game" ? u.item : u.kind, x = o[k] = o[k] || { sec: 0, who: new Set() }; x.sec += u.seconds; x.who.add(u.user_id); return o; }, {})).sort((a, b) => b[1].sec - a[1].sec), top = uses.length ? uses[0][1].sec || 1 : 1;
+  $("panel").innerHTML = `<h2>📊 Numbers</h2>
+    <p class="muted">How students really use the site${N.since ? `, since ${day(N.since + "T12:00")}` : ""}. Only you see this. A page that is only left open doesn't count. The small numbers in brackets say how many students are behind a result. With fewer than ${ENOUGH}, it's too early to say anything.</p>
+    <div class="bar">${levelChipsHTML()}</div>${groupChipsHTML()}
+    ${!N.since ? '<div class="empty">No numbers yet. They start when the first student opens an activity.</div>' : `
+    <h3>1. Are the times right that we promise families?</h3><p class="muted">Minutes until an activity is finished for the first time. The student in the middle counts, not the average.</p>
+    <div class="scroll"><table><thead><tr><th>Activity</th><th>We say</th><th>Really</th>${lvls.map((l) => `<th>${l}</th>`).join("")}<th></th></tr></thead><tbody>${times}</tbody></table></div>
+    <h3>2. Is the level right?</h3><p class="muted">First scores, before they try again. Under 60% is probably too hard, over 95% too easy.</p>
+    <div class="scroll"><table><thead><tr><th>Activity</th>${lvls.map((l) => `<th>${l}</th>`).join("")}</tr></thead><tbody>${scores}</tbody></table></div>
+    <h3>3. Started, but not finished</h3><p class="muted">Three days or more without finishing.</p>
+    ${stop.length ? `<ul style="margin:4px 0;padding-left:20px;line-height:1.8">${stop.slice(0, 10).map((x) => `<li>${esc(place(x.a.item).name)} ${x.a.level} · ${name[x.a.kind]} · ${Cove.lessonName(x.a.lesson)}: <b>${x.open} of ${x.all}</b> didn't finish</li>`).join("")}</ul>${stop.length > 10 ? `<p class="muted">and ${stop.length - 10} more</p>` : ""}` : '<p>Nothing at the moment. 👍</p>'}
+    <h3>4. Do they come back?</h3><p>${[28, 56].map((d) => { const [b, o] = back(d); return `After ${d / 7} weeks: ${o ? `<b>${b} of ${o}</b> still play` : '<span class="muted">nobody has been here that long yet</span>'}`; }).join("<br>")}</p>
+    <h3>5. What do they choose?</h3><div>${uses.map(([k, x]) => `<div style="display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;margin:7px 0"><span style="flex:0 1 260px">${esc(USE_NAME[k] || "🎮 " + (GAMES[k] || k))}</span><span style="flex:1 1 280px;display:flex;align-items:center;gap:8px"><i style="display:block;flex:none;height:14px;border-radius:7px;background:var(--cove-blue,#1BBBE2);width:${Math.max(2, Math.round(50 * x.sec / top))}%"></i><small>${mins(x.sec)} · ${howMany(x.who.size)}</small></span></div>`).join("")}</div>`}
+    <h3>${N.since ? "6. " : ""}Each student</h3>${soon.length ? `<p class="tips">⏳ In less than four weeks, they'll have finished everything at their level: <b>${soon.map((r) => esc(nameOf(r.s))).join(", ")}</b></p>` : ""}
+    ${rows.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Last 7 days</th><th>Days, last 4 weeks</th><th>Finished at this level</th><th>Activities a week</th><th>New things for</th><th>Measure</th></tr></thead><tbody>${rows.map(({ s, u, p }) => `<tr><td><b>${esc(nameOf(s))}</b></td><td>${esc(s.profile.level)}</td><td>${u ? mins(u.seconds7) : "–"}</td><td>${u ? u.days28 : "–"}</td><td>${p.done} of ${p.open}</td><td>${p.pace ? (Math.round(p.pace * 10) / 10) : "–"}</td><td>${!p.left ? '<span class="tag wait">all done</span>' : p.weeksLeft === null ? "–" : p.weeksLeft < 1.5 ? '<span class="tag wait">1 week</span>' : p.weeksLeft > 52 ? "over a year" : `${Math.round(p.weeksLeft)} weeks`}</td><td><label class="switch"><input type="checkbox" data-measure="${s.id}" ${off.has(s.id) ? "" : "checked"}><i aria-hidden="true"></i><span>${off.has(s.id) ? "off" : "on"}</span></label></td></tr>`).join("")}</tbody></table></div>` : '<div class="empty">No students here. Tap a level or a group above to show more.</div>'}
+    <p class="muted">Switch <b>Measure</b> off if a family asks for it, or for your own test accounts: what was measured is deleted at once. Children aged 12 or younger in the USA are measured only after you've approved their permission form. Everything is deleted after one year.</p>`;
+  bindLevelChips(renderNumbers); bindGroupChips(renderNumbers);
+  $("panel").querySelectorAll("[data-measure]").forEach((box) => box.onchange = async () => {
+    const id = box.dataset.measure, stopIt = !box.checked;
+    if (stopIt && !confirm(`Stop measuring for ${nameOf(student(id))}?\n\nThe minutes and first scores that were measured are deleted. Stamps, points and writing stay.`)) { box.checked = true; return; }
+    box.disabled = true; const { error } = await db().rpc("teacher_numbers_off", { p_user: id, p_off: stopIt });
+    if (error) { box.disabled = false; box.checked = !box.checked; alert("That didn't work: " + error.message); return; }
+    D.numbers = null; renderNumbers();
+  });
+}
+
+/* ---------- Tutors (update 24) ----------
+   Dr. Sapna's tab: make a tutor, check parents' permissions, end connections.
+   Further down: what a tutor sees on this page. A tutor has no rights on any table: everything comes from tutor_home() and goes back with tutor_review() and tutor_talk_feedback(). */
+const tutorForms = () => D.tutors.flatMap((t) => t.active ? t.links.filter((l) => l.status === "waiting").map((l) => ({ ...l, tutor: t })) : []);
+const signerHTML = (l) => l.signed_by === "parent" ? `<b>${esc(l.signer_name)}</b> (${esc((l.relationship || "parent or guardian").toLowerCase())})` : `<b>${esc(l.signer_name)}</b> (the student)`;
+function renderTutors() {
+  if (D.tutorsMissing) { $("panel").innerHTML = `<h2>🤝 Tutors</h2><p>Tutor accounts need <b>update 24</b> in Supabase first.</p><p class="muted">Supabase → SQL Editor → + New query → paste <b>024_tutor_accounts.sql</b> → Run. Then reload this page.</p>`; return; }
+  const forms = tutorForms(), blocked = (l) => usUnder13(student(l.student_id).profile) && !D.consent.some((c) => c.user_id === l.student_id && c.approved);
+  $("panel").innerHTML = `<h2>🤝 Tutors</h2>
+    <p class="muted">A tutor sees only students whose family has said yes: nickname, avatar, level, progress and writing. Talks only if the family also said yes to talks (🎤), and only the ones sent after that. Never emails, real names, birthdays or permission forms. You can read every correction under 📝 Writing and 🎤 Talks.</p>
+    ${forms.length ? `<h3>👪 Permissions to check (${forms.length})</h3>${forms.map((l) => { const p = student(l.student_id).profile; return `<div class="card" style="padding:14px 16px">
+      <p style="margin:0;line-height:1.6">${signerHTML(l)} said on ${day(l.signed_at)}: the tutor <b>${esc(l.tutor.name)}</b> may see the work of</p><p style="margin:6px 0">${whoHTML(l.student_id)}</p><p style="margin:0">Age: ${ageHTML(p)}</p>${"talks" in l ? `<p style="margin:6px 0 0">🎤 Listen to talks: <b>${l.talks ? "yes" : "no"}</b></p>` : ""}
+      <p class="muted" style="margin:8px 0 0">Was it really a parent or guardian who signed? If you're not sure, ask the family or the tutor first.</p>
+      <div class="row">${blocked(l) ? '<span class="oops">This child is 12 or younger and lives in the USA: first approve the permission form (👪 Permission forms).</span>' : `<button class="btn primary small" type="button" data-tl="${l.id}" data-ok="1">✓ All right: connect them</button>`}<button class="btn ghost small" type="button" data-tl="${l.id}" data-ok="0">No</button></div></div>`; }).join("")}` : ""}
+    <h3>${D.tutors.length ? "Your tutors" : "No tutors yet"}</h3>
+    ${D.tutors.map((t) => { const now = t.links.filter((l) => l.status === "active"), past = t.links.filter((l) => ["ended", "refused"].includes(l.status)); return `<details class="card" ${t.active && now.length ? "open" : ""}><summary><h3>${esc(t.name)}</h3><span class="muted" style="font-size:13px;font-weight:800">${esc(t.email)}</span>${!t.active ? '<span class="tag none">switched off</span>' : t.agreed_at ? `<span class="tag ok">${now.length} student${now.length === 1 ? "" : "s"}</span>` : '<span class="tag wait">hasn\'t accepted the agreement yet</span>'}</summary><div class="inside">
+      ${now.map((l) => `<div class="row">${whoHTML(l.student_id)}<span class="muted" style="font-size:13px">since ${day(l.started_at)} · permission from ${signerHTML(l)}${l.talks ? " · 🎤 talks, too" : ""}</span><button class="btn ghost small" type="button" data-tl="${l.id}" data-ok="0" data-end>End this</button></div>`).join("") || '<p class="muted">No students at the moment.</p>'}
+      ${past.length ? `<details class="notes"><summary>Earlier (${past.length})</summary><ul>${past.map((l) => `<li>${esc(nameOf(student(l.student_id)))}: ${l.status === "refused" ? "you said no" : "ended by " + ({ family: "the family", tutor: "the tutor", teacher: "you" }[l.ended_by] || "")} on ${day(l.ended_at)}</li>`).join("")}</ul></details>` : ""}
+      <p class="muted" style="font-size:13px;margin:10px 0 0">${t.agreed_at ? `Accepted the agreement (${esc(t.agreed_version)}) on ${day(t.agreed_at)}.` : ""}</p>
+      <div class="row"><label for="tn-${t.user_id}"><b>Name for families</b></label><input class="tutor-in" id="tn-${t.user_id}" value="${esc(t.name)}" maxlength="60"><button class="btn small" type="button" data-tname="${t.user_id}">Save</button><button class="btn ghost small" type="button" data-tswitch="${t.user_id}">${t.active ? "Switch this tutor off" : "Switch on again"}</button><span data-tmsg></span></div></div></details>`; }).join("")}
+    <div class="box" style="margin-top:16px"><h3>Make a tutor</h3>
+      <ol style="margin:6px 0 10px;padding-left:20px;line-height:1.6"><li>In Supabase: Authentication → Users → Add user → Create new user. Give every tutor a different first password and tick Auto Confirm.</li><li>Here: write the same email, and the name that families will see.</li><li>Send the tutor the site's address, the email and the first password.</li></ol>
+      <div class="row"><input class="tutor-in" id="ntMail" type="email" placeholder="tutor's login email" aria-label="Tutor's login email" maxlength="200"><input class="tutor-in" id="ntName" placeholder="name for families, e.g. Ana Ruiz" aria-label="Name for families" maxlength="60"><button class="btn primary small" type="button" id="ntBtn">Make this a tutor account</button></div><p id="ntMsg" role="status" style="margin:8px 0 0"></p></div>`;
+  const say = (el, cls, text) => { el.className = cls; el.textContent = text; };
+  const again = async (q) => { const { error } = await q; if (!error) { await loadAll(); render(); } return error; };
+  $("panel").querySelectorAll("[data-tl]").forEach((b) => b.onclick = async () => {
+    if ("end" in b.dataset && !confirm("End this connection?\n\nFrom now on, the tutor can't see this student any more.")) return;
+    b.disabled = true;
+    const e = await again(db().rpc("teacher_tutor_answer", { p_link: Number(b.dataset.tl), p_ok: b.dataset.ok === "1" }));
+    if (e) { b.disabled = false; alert("That didn't work: " + e.message); }
+  });
+  const set = (t, name, active) => again(db().rpc("teacher_set_tutor", { p_email: t.email, p_name: name, p_active: active }));
+  const of = (id) => D.tutors.find((t) => t.user_id === id);
+  $("panel").querySelectorAll("[data-tname]").forEach((b) => b.onclick = async () => { const t = of(b.dataset.tname), e = await set(t, $("tn-" + t.user_id).value, t.active); if (e) say(b.parentElement.querySelector("[data-tmsg]"), "oops", e.message); });
+  $("panel").querySelectorAll("[data-tswitch]").forEach((b) => b.onclick = async () => {
+    const t = of(b.dataset.tswitch);
+    if (t.active && !confirm(`Switch ${t.name} off?\n\nAll their students are disconnected at once. If you switch this tutor on again later, every family has to say yes again.`)) return;
+    const e = await set(t, t.name, !t.active); if (e) say(b.parentElement.querySelector("[data-tmsg]"), "oops", e.message);
+  });
+  $("ntBtn").onclick = async () => {
+    const mail = $("ntMail").value.trim(), name = $("ntName").value.trim(), msg = $("ntMsg");
+    if (!mail || name.length < 2) { say(msg, "oops", "Write the email and the name first."); return; }
+    $("ntBtn").disabled = true; const e = await again(db().rpc("teacher_set_tutor", { p_email: mail, p_name: name, p_active: true }));
+    if (e) { $("ntBtn").disabled = false; say(msg, "oops", e.message); } else say($("ntMsg"), "saved", `${name} is a tutor now ✓`);
+  };
+}
+
+/* What the tutor sees */
+const AGREEMENT = "2027-01-02";   // change the date when the text changes
+const RULES = [
+  "<b>Only for teaching.</b> I use what I see here only to teach this student. I don't copy it, record it, publish it or pass it on, and I don't put it into other services, for example AI tools.",
+  "<b>My login is only for me.</b> I don't share it, and I log out on computers that other people use.",
+  "<b>I say and write only things about their English.</b> I don't ask students for contact details or private information here, and I don't send them private messages in my corrections.",
+  "<b>I say so on the same day</b> if I'm worried about a child, if somebody else has used my login, or if I see something that I shouldn't. I write to Dr. Sapna.",
+  "<b>When the lessons end, I end the connection here,</b> in the same week.",
+  "<b>I follow the law where I work</b> about personal data and about working with children. In Spain, for example, that includes the certificate for people who work with minors.",
+  "<b>Dr. Sapna can read my corrections,</b> and she can end a connection or close my account.",
+];
+async function startTutor() {
+  document.title = "Tutor · The Teaching Cove";
+  $("pageName").innerHTML = "Tutor<small>Your students, their writing and talks</small>"; $("heroTitle").textContent = "🧑‍🏫 Tutor page"; $("heroLine").textContent = "Loading your students…";
+  UI.levels = (Cove.Auth.state.teachLevels || LEVELS).slice();
+  if (!["students", "writing", "speaking"].includes(UI.tab)) UI.tab = "students";
+  await Cove.Auth.avatarReady();
+  if (await loadTutor()) render();
+}
+async function loadTutor() {
+  let got; try { got = await db().rpc("tutor_home"); } catch (e) { got = { error: e }; }
+  const h = got.data;
+  if (got.error || !h) { $("heroLine").textContent = ""; $("app").innerHTML = '<div class="panel gate" style="margin-top:18px"><h2>We couldn\'t load your students</h2><p class="muted">Please check your internet and reload this page. If it still doesn\'t work, write to Dr. Sapna.</p></div>'; return false; }
+  D.home = h;
+  if (!h.agreed) { agreementBox(h); return false; }
+  D.byId = Object.fromEntries(h.students.map((p) => [p.id, { id: p.id, since: p.since, talks: !!p.talks, profile: p }]));
+  D.students = Object.values(D.byId); D.writing = h.writing; D.speaking = h.talks || []; D.stamps = h.stamps; D.acts = h.acts; D.games = h.games;
+  heroTutor();
+  return true;
+}
+const heroTutor = () => { const n = D.students.length, w = todo("writing"), k = todo("speaking"); $("heroLine").textContent = `Hello, ${D.home.name}! ${n} student${n === 1 ? "" : "s"} · ${w} piece${w === 1 ? "" : "s"} of writing${D.home.talks ? ` and ${k} talk${k === 1 ? "" : "s"}` : ""} waiting for you`; };
+function agreementBox(h) {
+  $("heroLine").textContent = `Welcome, ${h.name}! One step first.`;
+  $("app").innerHTML = `<section class="panel" style="margin-top:18px"><h2>Before you start</h2>
+    <p>You're going to see the work of real students, and many of them are children. Their families trust you and The Teaching Cove. Please read this and tick every line.</p>
+    <div style="display:grid;gap:8px">${RULES.map((t) => `<label class="box" style="display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer;line-height:1.5"><input type="checkbox" class="rule" style="width:20px;height:20px;flex:0 0 20px;margin-top:2px"><span>${t}</span></label>`).join("")}</div>
+    <p class="muted">More about students' data: <a href="privacy.html" target="_blank">privacy notice</a>. Questions: <a href="mailto:info@drsapnaconsulting.com">info@drsapnaconsulting.com</a>.</p>
+    <div class="row"><button class="btn primary" type="button" id="agreeBtn">I agree</button><span id="agreeMsg" role="status"></span></div></section>`;
+  $("agreeBtn").onclick = async () => {
+    const msg = $("agreeMsg"); msg.className = "oops";
+    if ([...document.querySelectorAll(".rule")].some((x) => !x.checked)) { msg.textContent = "Please tick every line first."; return; }
+    $("agreeBtn").disabled = true;
+    const { error } = await db().rpc("tutor_agree", { p_version: AGREEMENT });
+    if (error) { $("agreeBtn").disabled = false; msg.textContent = "That didn't work: " + error.message; return; }
+    if (await loadTutor()) render();
+  };
+}
+function renderTutor() {
+  const w = todo("writing"); heroTutor();
+  $("app").innerHTML = `<nav class="tabs">${[["students", "👩‍🎓 My students", 0], ["writing", "📝 Writing", w], ...(D.home.talks ? [["speaking", "🎤 Talks", todo("speaking")]] : [])].map(([k, label, c]) => `<button type="button" data-tab="${k}" class="${UI.tab === k ? "on" : ""}">${label}${c ? `<span class="count">${c}</span>` : ""}</button>`).join("")}</nav><section class="panel" id="panel"></section>`;
+  $("app").querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => { UI.tab = b.dataset.tab; render(); });
+  if (UI.tab === "writing") renderWriting(); else if (UI.tab === "speaking") renderWork("speaking"); else renderMyStudents();
+}
+const niceCode = (c) => c.slice(0, 4) + "-" + c.slice(4);
+const INVITE = {
+  en: (c, l) => `Hello! For our English lessons I use The Teaching Cove, a website with short lessons and games. If you agree, I can see the progress there, correct the writing and, if you want, give feedback on short talks.\n\n1. Log in on the site with the student's account.\n2. Open this link: ${l}\n3. The code is ${c}. On the page you can read exactly what I will see. Then you say yes or no.\n\nFor younger students, a parent or guardian has to do this. You can end it at any time on the same page.`,
+  es: (c, l) => `¡Hola! En nuestras clases de inglés uso The Teaching Cove, una web con lecciones cortas y juegos. Si os parece bien, allí puedo ver el progreso, corregir las redacciones y, si queréis, dar consejos sobre las presentaciones orales.\n\n1. Entrad en la web con la cuenta del alumno.\n2. Abrid este enlace: ${l}\n3. El código es ${c}. En la página podéis leer exactamente qué voy a ver. Después decís que sí o que no.\n\nSi el alumno es menor, lo tiene que hacer su madre, su padre o su tutor legal. Se puede terminar en cualquier momento en la misma página.`,
+  ca: (c, l) => `Hola! A les nostres classes d'anglès faig servir The Teaching Cove, un web amb lliçons curtes i jocs. Si us sembla bé, allà puc veure el progrés, corregir les redaccions i, si voleu, donar consells sobre les presentacions orals.\n\n1. Entreu al web amb el compte de l'alumne.\n2. Obriu aquest enllaç: ${l}\n3. El codi és ${c}. A la pàgina podeu llegir exactament què veuré. Després dieu que sí o que no.\n\nSi l'alumne és menor, ho ha de fer la seva mare, el seu pare o el seu tutor legal. Es pot acabar en qualsevol moment a la mateixa pàgina.`,
+};
+let inviteLang = "en";
+const inviteText = () => INVITE[inviteLang](niceCode(D.home.code), `${Cove.SITE_URL}my-tutor.html?code=${D.home.code}&lang=${inviteLang}`);
+function inviteHTML() {
+  return `<div class="box"><h3>➕ Connect with a student</h3>
+    <p style="margin:0 0 8px;line-height:1.5">Your code: <b style="font-size:22px;letter-spacing:.06em;color:var(--deep-sea)" id="myCode">${niceCode(D.home.code)}</b><br><span class="muted">It works for all your students. They need their own login on the site. The family types the code, reads what you'll see, and says yes.</span></p>
+    ${D.home.waiting ? `<p class="tips" style="margin:0 0 8px">⏳ ${D.home.waiting === 1 ? "One permission is" : D.home.waiting + " permissions are"} waiting for Dr. Sapna's OK. Then the student appears here.</p>` : ""}
+    <details><summary style="cursor:pointer;font-weight:800;color:var(--deep-sea)">✉️ A message for the family</summary>
+      <div class="row">${[["en", "English"], ["es", "Español"], ["ca", "Català"]].map(([k, t]) => `<button class="chip ${inviteLang === k ? "on" : ""}" type="button" data-il="${k}" aria-pressed="${inviteLang === k}">${t}</button>`).join("")}</div>
+      <div class="text" id="inviteText" style="margin-top:8px">${esc(inviteText())}</div>
+      <div class="row"><button class="btn small" type="button" id="inviteCopy">📋 Copy</button><a class="btn ghost small" id="inviteWa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(inviteText())}">WhatsApp</a></div></details>
+    <button class="linkish" type="button" id="newCode">Make a new code</button><span id="codeMsg" role="status"></span></div>`;
+}
+function bindInvite() {
+  $("panel").querySelectorAll("[data-il]").forEach((b) => b.onclick = () => {
+    inviteLang = b.dataset.il; $("inviteText").textContent = inviteText(); $("inviteWa").href = "https://wa.me/?text=" + encodeURIComponent(inviteText());
+    $("panel").querySelectorAll("[data-il]").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+  });
+  $("inviteCopy").onclick = async () => { try { await navigator.clipboard.writeText(inviteText()); flash($("inviteCopy"), "Copied ✓"); } catch (e) { flash($("inviteCopy"), "Please select the text and copy it."); } };
+  $("newCode").onclick = async () => {
+    if (!confirm("Make a new code?\n\nThe old code stops working. Your students stay connected.")) return;
+    const { data, error } = await db().rpc("tutor_change_code");
+    if (error) { $("codeMsg").className = "oops"; $("codeMsg").textContent = " " + error.message; return; }
+    D.home.code = data; render();
+  };
+}
+const ACT = { read: "🎧 Listen & read", grammar: "✏️ Grammar", writing: "📝 Writing", speaking: "🎤 Speaking" };
+const GAMES = { "tide-pools": "Tess's Tide Pools", "sandcastle-rescue": "Henry's Sandcastle Rescue", "city-race": "Sadie's Big City Race", "splash-dash": "Finn's Splash Dash", "lighthouse-mystery": "The Lighthouse Mystery", "sound-stage": "Cove Sound Stage", "deli-dash": "Stella's Deli Dash", "colour-change": "Cody's Colour Change", vocabulary: "Vocabulary quiz" };
+const actName = (a) => { const [k, n] = String(a).split("-"); return (ACT[k] || k) + (n ? " · " + Cove.lessonName(Number(n)) : " · Lesson 1"); };
+function tutorMoreHTML(s) {
+  const grid = (Cove.PLACES || []).map((pl) => `<div><b>${esc(pl.name)}</b>${LEVELS.map((l) => `<span class="lv${D.stamps.some((x) => x.user_id === s.id && x.place_id === pl.id && x.level === l) ? " got" : ""}">${l}</span>`).join("")}</div>`).join("");
+  const acts = D.acts.filter((a) => a.user_id === s.id), games = D.games.filter((g) => g.user_id === s.id && GAMES[g.game_id]);
+  const list = (items, none) => items.length ? `<ul style="margin:4px 0 0;padding-left:20px;line-height:1.7">${items.join("")}</ul>` : `<p class="muted" style="margin:4px 0 0">${none}</p>`;
+  return `<div class="stampgrid">${grid}</div><div class="cardrow" data-cards="${s.id}"></div>
+    <div class="boxes" style="margin-top:12px"><div class="box"><h3>Finished activities${acts.length > 15 ? " (the latest 15)" : ""}</h3>${list(acts.slice(0, 15).map((a) => `<li>${esc(place(a.place_id).name)} ${esc(a.level)} · ${actName(a.activity)}${/^(read|grammar)/.test(a.activity) ? ` · <b>${a.pct}%</b>` : ""} <span class="muted">${day(a.done_on + "T12:00")}</span></li>`), "Nothing finished yet.")}</div>
+    <div class="box"><h3>Games</h3>${list(games.map((g) => `<li>${esc(GAMES[g.game_id])} ${esc(g.level)} · ${g.rounds} round${g.rounds === 1 ? "" : "s"}, best ${g.best_score} points</li>`), "No games yet.")}</div></div>
+    <p class="muted" style="margin:12px 0 0;font-size:13px">Connected since ${day(s.since)}. To change the level, the student opens My profile. <button class="linkish" type="button" data-tend="${s.id}">Our lessons have ended: end this connection</button></p>`;
+}
+function renderMyStudents() {
+  const shown = D.students.filter((s) => showLevel(s.profile.level));
+  $("panel").innerHTML = `<h2>👩‍🎓 My students</h2>
+    ${D.students.length ? `<div class="bar">${levelChipsHTML()}<span class="muted">Showing ${shown.length} of ${D.students.length}</span></div>
+    <div class="scroll"><table><thead><tr><th>Student</th><th>Level</th><th>Last active</th><th>Stamps &amp; cards</th><th>Writing</th>${D.home.talks ? "<th>Talks</th>" : ""}<th></th></tr></thead><tbody>${shown.map((s) => { const k = D.speaking.filter((r) => r.user_id === s.id), kw = k.filter((r) => needsFb("speaking", r)).length, n = pieces().filter((t) => t[0].user_id === s.id), w = n.filter(waits).length; return `<tr>
+      <td><span class="who" style="display:flex;align-items:center;gap:10px"><span class="face" aria-hidden="true">${Cove.Auth.avatarHTML(s.profile.avatar)}</span><b>${esc(nameOf(s))}</b></span></td><td>${esc(s.profile.level)}</td><td>${ago(s.profile.last_active_at)}</td><td style="white-space:nowrap">🛂 ${stampCount(s.id)} · 🃏 ${cardsOf(s.id).length}</td>
+      <td>${n.length}${w ? ` <button class="tag wait" type="button" style="border:0;cursor:pointer;font-family:inherit" data-work="${s.id}">${w} waiting for you</button>` : ""}</td>${D.home.talks ? `<td>${s.talks ? k.length : '<span class="muted" title="The family said no to talks">not shared</span>'}${kw ? ` <button class="tag wait" type="button" style="border:0;cursor:pointer;font-family:inherit" data-work="${s.id}" data-kind="speaking">${kw} waiting for you</button>` : ""}</td>` : ""}<td><button class="btn ghost small" type="button" data-open="${s.id}">More</button></td></tr>
+      <tr id="more-${s.id}" hidden><td colspan="7">${tutorMoreHTML(s)}</td></tr>`; }).join("")}</tbody></table></div>${shown.length ? "" : '<div class="empty">No students at these levels. Tap a level above to show it.</div>'}` : '<div class="empty">No students yet. Send your code to a family to start.</div>'}
+    <div style="margin-top:16px">${inviteHTML()}</div>
+    <p class="muted" style="margin:14px 0 0"><a href="index.html">Open the map</a> to choose a lesson: you can open every level.</p>`;
+  if (D.students.length) bindLevelChips(renderMyStudents);
+  bindInvite();
+  $("panel").querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { const r = $("more-" + b.dataset.open); r.hidden = !r.hidden; b.textContent = r.hidden ? "More" : "Less"; if (!r.hidden) showCards(r.querySelector("[data-cards]")); });
+  $("panel").querySelectorAll("[data-work]").forEach((b) => b.onclick = () => { UI.tab = b.dataset.kind || "writing"; UI[b.dataset.kind ? "sFilter" : "wFilter"] = "todo"; UI.student = b.dataset.work; render(); });
+  $("panel").querySelectorAll("[data-tend]").forEach((b) => b.onclick = async () => {
+    if (!confirm(`End the connection with ${nameOf(student(b.dataset.tend))}?\n\nYou won't see this student's work any more. To connect again, the family has to say yes again.`)) return;
+    const { error } = await db().rpc("tutor_end", { p_student: b.dataset.tend });
+    if (error) { alert("That didn't work: " + error.message); return; }
+    UI.student = ""; if (await loadTutor()) render();
+  });
+}
+
 /* ---------- Writing and talks ---------- */
 const lessonCache = {};
 // Lesson 2+ (Dec 23): the lesson number is saved in Draft 1's notes.lesson
@@ -481,13 +739,13 @@ function renderWork(kind) {
   const isW = kind === "writing";
   const fKey = isW ? "wFilter" : "sFilter";
   const all = D[kind];
-  const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || (!(r.feedback || "").trim() && fbOn(r.user_id))) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
-  const hid = all.filter((r) => !showLevel(r.level) && !(r.feedback || "").trim() && fbOn(r.user_id) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place)).map((r) => r.level);
+  const list = all.filter((r) => showLevel(r.level) && (UI[fKey] === "all" || needsFb(kind, r)) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place));
+  const hid = all.filter((r) => !showLevel(r.level) && needsFb(kind, r) && (!UI.student || r.user_id === UI.student) && (!UI.place || r.place_id === UI.place)).map((r) => r.level);
   const ids = [...new Set(all.map((r) => r.user_id))];
   const placesUsed = [...new Set(all.map((r) => r.place_id))];
-  $("panel").innerHTML = `<h2>${isW ? "📝 Writing" : "🎤 Talks"}</h2>
+  $("panel").innerHTML = `<h2>${isW ? "📝 Writing" : "🎤 Talks"}</h2>${TUTOR() ? '<p class="muted" style="margin:-4px 0 14px">Short recordings from Speaking activities and The Cove Stage. You hear only what a student sends after the family has said yes to talks. Start with something they did well, then one or two things to improve.</p>' : ""}
     <div class="bar">
-      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((r) => showLevel(r.level) && !(r.feedback || "").trim() && fbOn(r.user_id)).length})</button>
+      <button class="chip ${UI[fKey] === "todo" ? "on" : ""}" data-f="todo" type="button">Needs feedback (${all.filter((r) => showLevel(r.level) && needsFb(kind, r)).length})</button>
       <button class="chip ${UI[fKey] === "all" ? "on" : ""}" data-f="all" type="button">All (${all.filter((r) => showLevel(r.level)).length})</button>
       <select id="fStudent" aria-label="Student"><option value="">All students</option>${ids.map((id) => `<option value="${id}"${UI.student === id ? " selected" : ""}>${esc(nameOf(student(id)))}</option>`).join("")}</select>
       ${levelChipsHTML()}
@@ -503,11 +761,11 @@ function renderWork(kind) {
 }
 function cardHTML(kind, r) {
   const isW = kind === "writing";
-  const has = (r.feedback || "").trim();
+  const has = (r.feedback || "").trim(), tu = !isW && !TUTOR() && tutorHears(r);
   return `<details class="card" data-id="${r.id}">
     <summary><h3>${!isW && (r.notes || {}).stage ? `🎭 The Cove Stage: ${esc(r.notes.title || "own talk")} · ${r.notes.stage === "poem" ? "own poem" : r.place_id === "cove" ? "opening show" : esc(placeName(r.place_id))} · ${esc(r.level)}` : `${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag(kind, r)}`}</h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${isW ? r.word_count + " words" : Math.floor(r.seconds / 60) + ":" + String(r.seconds % 60).padStart(2, "0") + " min"}</span>
-      ${has ? '<span class="tag ok">✓ feedback given</span>' : '<span class="tag wait">needs feedback</span>'}</summary>
+      ${has ? `<span class="tag ok">✓ feedback given${byHTML(r)}</span>` : tu ? `<span class="tag none">🤝 waits for ${esc(tu.name)}</span>` : '<span class="tag wait">needs feedback</span>'}</summary>
     <div class="inside">
       ${isW ? `<div class="text">${esc(r.text)}</div>` : `<div class="audio-slot muted">Loading the recording…</div>`}
       <details class="notes"><summary>Their notes (${isW ? "ideas, plan, checklist" : "cue cards, checklist"})</summary><div class="notes-body muted">Loading…</div></details>
@@ -552,23 +810,25 @@ async function openCard(kind, d) {
   d.querySelector(".notes-body").innerHTML = items.length ? `<dl>${items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : "No notes saved.";
   if (kind === "speaking") {
     const slot = d.querySelector(".audio-slot");
-    const { data, error } = await db().storage.from("speaking").createSignedUrl(r.audio_path, 3600);
-    slot.innerHTML = error || !data ? "🗑️ This recording has been deleted (or couldn't be found)." : `<audio controls preload="metadata" src="${esc(data.signedUrl)}"></audio>`;
+    const { data, error } = await db().storage.from("speaking").createSignedUrl(r.audio_path, TUTOR() ? 900 : 3600);
+    slot.innerHTML = error || !data ? "🗑️ This recording has been deleted (or couldn't be found)." : `<audio controls ${TUTOR() ? 'controlslist="nodownload"' : ""} preload="metadata" src="${esc(data.signedUrl)}"></audio>`;
   }
 }
 async function saveFeedback(kind, b) {
   const id = b.dataset.save, box = b.closest(".fbbox"), msg = box.querySelector(".fbmsg"), text = box.querySelector("textarea").value.trim();
   b.disabled = true; msg.innerHTML = '<span class="muted">Saving…</span>';
-  const { data, error } = await db().from(kind === "writing" ? "writing_submissions" : "speaking_submissions").update({ feedback: text || null }).eq("id", id).select("feedback, feedback_at").single();
+  const { data, error } = TUTOR() ? await db().rpc("tutor_talk_feedback", { p_id: Number(id), p_feedback: text })
+    : await db().from(kind === "writing" ? "writing_submissions" : "speaking_submissions").update({ feedback: text || null }).eq("id", id).select("*").single();
   b.disabled = false;
   if (error) { msg.innerHTML = `<span class="oops">Couldn't save: ${esc(error.message)}</span>`; return; }
   const r = D[kind].find((x) => String(x.id) === String(id));
-  Object.assign(r, data);
+  Object.assign(r, { feedback: data.feedback, feedback_at: data.feedback_at, reviewed_by: data.reviewed_by || null });
   msg.innerHTML = `<span class="saved">Saved ✓ ${text ? "The student can read it now." : "(feedback removed)"}</span>`;
   const tag = b.closest("details.card").querySelector("summary .tag");
   tag.className = "tag " + (text ? "ok" : "wait"); tag.textContent = text ? "✓ feedback given" : "needs feedback";
   const c = document.querySelector(`[data-tab="${kind}"] .count`);
   if (c) { const n = todo(kind); c.textContent = n; if (!n) c.remove(); }
+  if (TUTOR()) heroTutor();
 }
 
 
@@ -610,20 +870,22 @@ function renderWriting() {
   $("panel").querySelectorAll("[data-act]").forEach((b) => b.onclick = () => saveDraftFeedback(b));
   $("panel").querySelectorAll("[data-comment]").forEach((b) => { b.onmousedown = (e) => e.preventDefault(); b.onclick = () => openComposer(b.dataset.comment); });
 }
+// Who corrected it: nothing if it was the person who is looking
+const byHTML = (r) => TUTOR() ? (r.reviewed_by ? "" : " by Dr. Sapna") : r.reviewed_by ? ` by ${esc(r.reviewed_by)}` : "";
 function oldDraftHTML(r) {
   return `<details class="old"><summary>${draftName(r)} · ${when(r.created_at)} · ${r.word_count} words${Cove.diffCount(r.text, r.corrected_text) ? ` · ${Cove.diffCount(r.text, r.corrected_text)} corrections` : ""}</summary>
     ${r.corrected_text ? Cove.diffKeyHTML : ""}${Cove.markedHTML(r.text, r.corrected_text, r.comments)}
-    ${(r.feedback || "").trim() ? `<div class="tips"><b>💡 Your tips</b>\n${esc(r.feedback)}</div>` : ""}</details>`;
+    ${(r.feedback || "").trim() ? `<div class="tips"><b>💡 Tips${byHTML(r)}</b>\n${esc(r.feedback)}</div>` : ""}</details>`;
 }
 function pieceHTML(t) {
-  const r = last(t), st = statusOf(r), n = r.draft || 1;
+  const r = last(t), st = statusOf(r), n = r.draft || 1, tu = tutorFor(r.user_id);
   const fixed = r.corrected_text != null ? r.corrected_text : r.text;
   const changes = Cove.diffCount(r.text, r.corrected_text);
   const body = st === "final"
     ? `<div class="text">${esc(r.text)}</div><div class="pc-slot" data-piece="${t[0].id}" data-user="${r.user_id}" data-level="${esc(t[0].level)}"></div>
        <div class="fbbox"><label for="tips-${r.id}">💬 A last comment (optional)</label>
          <textarea class="tips-box" id="tips-${r.id}" maxlength="10000" placeholder="Well done! What did they improve most?">${esc(r.feedback || "")}</textarea>
-         <div class="row"><button class="btn small" type="button" data-act="final" data-id="${r.id}">Save comment</button><span class="fbmsg">${r.feedback_at ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div></div>`
+         <div class="row"><button class="btn small" type="button" data-act="final" data-id="${r.id}">Save comment</button><span class="fbmsg">${r.feedback_at ? `<span class="muted">Last saved ${when(r.feedback_at)}${byHTML(r)}</span>` : ""}</span></div></div>`
     : `<div class="tc-wrap">
         <div><label for="tc-${r.id}">✏️ Correct the text <span class="tc-n">(type straight into it)</span></label>
           <textarea class="tc-edit" id="tc-${r.id}" data-id="${r.id}" maxlength="20000">${esc(fixed)}</textarea>
@@ -641,14 +903,15 @@ function pieceHTML(t) {
           <button class="btn small" type="button" data-act="returned" data-id="${r.id}">↩ Send back for Draft ${n + 1}</button>
           <button class="btn small" type="button" data-act="approved" data-id="${r.id}" style="background:#17714A">✓ Mark as Final Draft</button>
           <button class="btn ghost small" type="button" data-act="save" data-id="${r.id}">Save without sending</button>
-          <span class="fbmsg">${r.feedback_at && st !== "submitted" ? `<span class="muted">Last saved ${when(r.feedback_at)}</span>` : ""}</span></div>
+          <span class="fbmsg">${r.feedback_at && st !== "submitted" ? `<span class="muted">Last saved ${when(r.feedback_at)}${byHTML(r)}</span>` : ""}</span></div>
         <p class="muted" style="font-size:13px;margin:6px 0 0"><b>Send back</b>: the student reads your changes and tips, then writes Draft ${n + 1}. <b>Final Draft</b>: the student makes your last corrections and submits the final copy.</p></div>`;
   return `<details class="card" data-id="${r.id}">
     <summary><h3>${esc(placeName(r.place_id))} · ${esc(r.level)}${lessonTag("writing", r)} <span class="draftno">${draftName(r)}</span></h3>${whoHTML(r.user_id)}
       <span class="muted" style="font-size:13px;font-weight:800">${when(r.created_at)} · ${r.word_count} words</span>
-      ${["submitted", "returned"].includes(st) && !fbOn(r.user_id) ? '<span class="tag none">finishes it alone</span>' : DRAFT_TAG[st](n)}</summary>
+      ${st === "submitted" && tu ? `<span class="tag none">🤝 waits for ${esc(tu.name)}</span>` : ["submitted", "returned"].includes(st) && !fbOn(r.user_id) && !tu && !TUTOR() ? '<span class="tag none">finishes it alone</span>' : DRAFT_TAG[st](n)}</summary>
     <div class="inside">
-      ${["submitted", "returned"].includes(st) && !fbOn(r.user_id) ? '<p class="muted" style="margin:0 0 10px">This student finishes the writing without you: “Gets my feedback” is off. If you correct it or add a tip and press “Send back”, they see it on My work before they finish.</p>' : ""}
+      ${tu && st !== "final" ? `<p class="muted" style="margin:0 0 10px">🤝 This student's tutor, ${esc(tu.name)}, corrects the writing. You can read everything here. If you correct it yourself, the student sees your name.</p>` : ""}
+      ${["submitted", "returned"].includes(st) && !fbOn(r.user_id) && !tu && !TUTOR() ? '<p class="muted" style="margin:0 0 10px">This student finishes the writing without you: “Gets my feedback” is off. If you correct it or add a tip and press “Send back”, they see it on My work before they finish.</p>' : ""}
       ${t.length > 1 ? `<p class="muted" style="font-weight:800;margin:0 0 6px">Earlier drafts</p>${t.slice(0, -1).map(oldDraftHTML).join("")}` : ""}
       ${body}
       <details class="notes"><summary>Their notes from Draft 1 (ideas, plan, checklist)</summary><div class="notes-body muted">Loading…</div></details>
@@ -747,7 +1010,9 @@ async function saveDraftFeedback(b) {
   msg.innerHTML = '<span class="muted">Saving…</span>';
   const change = { feedback: tips, corrected_text: corrected, status };
   if ("comments" in r) change.comments = CMT[r.id] && CMT[r.id].length ? CMT[r.id] : null;
-  const { data, error } = await db().from("writing_submissions").update(change).eq("id", r.id).select("*").single();
+  const { data, error } = TUTOR()
+    ? await db().rpc("tutor_review", { p_id: r.id, p_status: status, p_feedback: tips, p_corrected: corrected, p_comments: change.comments || null })
+    : await db().from("writing_submissions").update(change).eq("id", r.id).select("*").single();
   card.querySelectorAll("[data-act]").forEach((x) => x.disabled = false);
   if (error) { msg.innerHTML = `<span class="oops">Couldn't save: ${esc(error.message)}</span>`; return; }
   Object.assign(r, data);
@@ -764,7 +1029,7 @@ async function loadPostcard(slot) {
   const p = (student(slot.dataset.user).profile || {});
   const card = t ? Cove.Cards.fromPiece(t[0], last(t), p.nickname) : null;
   const cardHTML = card ? `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🃏 Their reward card: ${Cove.Cards.RARITY[card.rarity].name}</p><div style="width:170px">${Cove.Cards.svg(card)}</div>` : "";
-  if (!["A2", "B1"].includes(slot.dataset.level)) { slot.innerHTML = cardHTML; return; }
+  if (TUTOR() || !["A2", "B1"].includes(slot.dataset.level)) { slot.innerHTML = cardHTML; return; }
   const { data, error } = await db().from("postcards").select("svg, updated_at").eq("piece_id", slot.dataset.piece).eq("user_id", slot.dataset.user).maybeSingle();
   if (error || !data) { slot.innerHTML = '<p class="muted" style="font-size:13px">🎨 No postcard coloured yet (or it is only on the student\'s device).</p>' + cardHTML; return; }
   slot.innerHTML = `<p style="font-weight:900;color:var(--deep-sea);margin:12px 0 6px">🎨 Their reward postcard <span class="muted" style="font-weight:700;font-size:13px">· ${when(data.updated_at)}</span></p>${Cove.Postcard.img(data.svg, "Postcard")}` + cardHTML;
@@ -908,6 +1173,7 @@ function renderBackup() {
           <button class="btn small" type="button" data-csv="speaking">Talks</button>
           <button class="btn small" type="button" data-csv="stamps">Stamps</button>
           <button class="btn small" type="button" data-csv="consent">Permission forms</button>
+          ${D.tutorsMissing ? "" : '<button class="btn small" type="button" data-csv="tutors">Tutors</button>'}
         </div></div>
       ${D.accessMissing ? "" : `<div class="box"><h3>👪 Sign-up page</h3>
         <p class="muted">On <a href="join.html" target="_blank">join.html</a>, families make a free account themselves, with a parent's permission for younger students. The accounts that you make in Supabase stay your own students.</p>
@@ -1012,6 +1278,7 @@ function downloadCSV(kind) {
     speaking: [["date", "name", "nickname", "email", "place", "level", "seconds", "file", "feedback", "feedback_date", "notes"], D.speaking.map((r) => [r.created_at, nm(r.user_id), nick(r.user_id), mail(r.user_id), placeName(r.place_id), r.level, r.seconds, r.audio_path, r.feedback || "", r.feedback_at || "", JSON.stringify(r.notes || {})])],
     stamps: [["name", "nickname", "place", "level", "score", "earned_on"], D.stamps.map((r) => [nm(r.user_id), nick(r.user_id), placeName(r.place_id), r.level, r.pct, r.earned_on])],
     consent: [["name", "nickname", "approved", "signed_by", "signer_name", "relationship", "signature", "signed_at", "given_on", "form_version", "note"], D.consent.map((c) => [nm(c.user_id), nick(c.user_id), c.approved ? "yes" : "no", c.signed_by || "", c.signer_name || "", c.relationship || "", c.signature || "", c.signed_at || "", c.given_on || "", c.form_version || "", c.note || ""])],
+    tutors: [["tutor", "tutor_email", "student", "nickname", "status", "signed_by", "signer_name", "relationship", "signed_at", "form_version", "started_at", "ended_at", "ended_by"], D.tutors.flatMap((t) => t.links.map((l) => [t.name, t.email, nm(l.student_id), nick(l.student_id), l.status, l.signed_by, l.signer_name, l.relationship || "", l.signed_at, l.form_version, l.started_at || "", l.ended_at || "", l.ended_by || ""]))],
   };
   const [head, rows] = sets[kind];
   const cell = (v) => { const s = String(v ?? ""); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };

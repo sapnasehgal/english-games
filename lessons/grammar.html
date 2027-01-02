@@ -83,11 +83,12 @@
 </main>
 <footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
 
-<script src="../shared/cove-kit.js?v=20261226e"></script>
-<script src="../shared/passport.js?v=20261231a"></script>
+<script src="../shared/cove-kit.js?v=20270102b"></script>
+<script src="../shared/passport.js?v=20270102b"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
 <script src="../shared/supabase-config.js"></script>
-<script src="../shared/cove-auth.js?v=20270101a"></script>
+<script src="../shared/cove-auth.js?v=20270102c"></script>
+<script src="../shared/cove-numbers.js?v=20270102b"></script>
 <script>
 /* Grammar activity. Content: content/<place>/grammar-<level>.json
    Question types: mcq (first option is correct), gap (type the missing word(s)),
@@ -132,6 +133,7 @@ async function load() {
   } catch (e) {
     $('title').textContent = `${place.name} grammar`; $('sub').textContent = level; showMissing(e); return;
   }
+  if (Cove.Use) Cove.Use.start({ kind: 'grammar', item: placeId, level, lesson: LN });
   $('title').textContent = data.title;
   $('sub').textContent = `${LN > 1 ? '📘 Lesson ' + LN + ' · ' : ''}${level} · ${data.topic}`;
   $('topic').textContent = data.topic;
@@ -144,6 +146,7 @@ async function load() {
 }
 
 function start() {
+  if (Cove.Use) Cove.Use.start({ kind: 'grammar', item: placeId, level, lesson: LN });   // also after “Try again”
   qi = 0; right = 0;
   score = new Cove.Score({ game: 'grammar-' + placeId + SUF, level, speedWindowMs: 20000 });
   $('learnPart').hidden = true; $('resultPart').hidden = true; $('practisePart').hidden = false;

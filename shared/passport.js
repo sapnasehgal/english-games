@@ -122,7 +122,7 @@
   Cove.stageMark = (id, level) => {
     const s = Cove.stage, a = Cove.Auth, inside = !!(a && (a.state.user || a.cachedProfile()));
     if (!s.has(id, level)) return null;
-    if (teacherHere() || (a && a.state.isTeacher)) return { state: "teacher", mark: "", note: "Teachers can open every show" };
+    if (teacherHere() || (a && a.state.isStaff)) return { state: "teacher", mark: "", note: "Teachers can open every show" };
     if (!inside) return { state: "login", mark: " 🔒", note: "The Cove Stage is for students with a login" };
     return s.talk(id, level) ? { state: "done", mark: " ✓", note: "You have given your talk here" }
       : s.pass(id, level) ? { state: "pass", mark: " 🎫", note: `Your ${Cove.theatre(id)} ticket is ready!` } : { state: "no", mark: "", note: `Finish Speaking, and you get your ${Cove.theatre(id)} ticket` };
@@ -172,7 +172,7 @@
     },
     giveTalk(id, level) {   // returns the prizes that are new
       const before = this.prizes().length, auth = Cove.Auth;
-      if (!this.has(id, level) || (auth && auth.state.isTeacher)) return [];
+      if (!this.has(id, level) || (auth && auth.state.isStaff)) return [];
       if (!this.talk(id, level)) {
         Cove.passport.stamp("stage:" + id, level, 100);
         if (auth && auth.state.user && auth.saveStamp) auth.saveStamp("stage:" + id, level, 100).catch(() => {});
@@ -218,7 +218,7 @@
       p["country:" + id] = country;
       localStorage.setItem(KEY, JSON.stringify(p));
       const auth = Cove.Auth;
-      if (auth && auth.state && auth.state.user && auth.saveStamp && !auth.state.isTeacher)
+      if (auth && auth.state && auth.state.user && auth.saveStamp && !auth.state.isStaff)
         added.forEach((level) => auth.saveStamp("country:" + id, level, 100, country[level].date).catch(() => {}));
     },
     // The best country stamp so far: { date, top, levels: "A2–B2", times } or null
@@ -253,6 +253,7 @@
       return result;
     },
     record(id, level, activity, pct) {
+      if (Cove.Use) Cove.Use.activity(level, activity, pct);   // the numbers for the Teacher page
       const base = String(activity).split("-")[0];
       const passed = base === "writing" || base === "speaking" || pct >= PASS;
       if (base !== activity) {   // Lesson 2+: points and ✓ ticks, no stamp

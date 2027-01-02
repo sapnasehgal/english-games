@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075384">
+<title>My tutor · The Teaching Cove</title>
+<link rel="stylesheet" href="shared/brand/brand.css">
+<link rel="stylesheet" href="shared/cove-game.css">
+<style>
+  .doc { position: relative; z-index: 1; width: min(760px, calc(100% - 28px)); margin: 28px auto; padding: clamp(20px, 4vw, 38px); border-radius: 26px; background: rgba(255,255,255,.97); box-shadow: var(--shadow-lg); line-height: 1.6; }
+  .langs { display: flex; width: fit-content; margin: 0 0 18px; padding: 3px; border-radius: 999px; background: var(--cove-mist); }
+  .langs button { border: 0; background: none; border-radius: 999px; min-height: 40px; padding: 0 16px; font: inherit; font-weight: 900; font-size: 15px; color: #3c6a84; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--deep-sea); color: #fff; }
+  .doc h1 { margin: 0 0 6px; color: var(--deep-sea); font-size: clamp(26px, 4vw, 34px); }
+  .doc h2 { margin: 22px 0 6px; color: var(--deep-sea); font-size: 20px; }
+  .doc a { color: var(--deep-sea); font-weight: 800; }
+  .hello { padding: 14px 16px; border-radius: 16px; background: #FFF8EA; border: 2px solid #F1DDBA; color: #5B4325; font-weight: 700; }
+  .facts { padding: 4px 18px 10px; border-radius: 16px; background: #EAF8FC; border: 2px solid var(--cove-foam); }
+  .facts li { margin: 6px 0; }
+  .who { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; margin-top: 8px; }
+  .who label { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--cove-foam); background: #fff; font-weight: 800; cursor: pointer; }
+  .who label:has(input:checked) { border-color: var(--cove-blue); background: #EAF8FC; }
+  .who small { display: block; color: var(--muted); font-weight: 700; }
+  .field { margin-top: 14px; }
+  .field label { display: block; margin-bottom: 6px; color: var(--deep-sea); font-weight: 900; }
+  .field input, .field select { width: 100%; border: 2px solid var(--cove-foam); border-radius: 12px; padding: 11px 13px; font: inherit; font-size: 16px; }
+  .field input:focus, .field select:focus { border-color: var(--cove-blue); outline: none; }
+  .sig { font-family: "Segoe Script", "Bradley Hand", "Snell Roundhand", cursive; font-size: 22px !important; }
+  .check { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; margin-top: 8px; border-radius: 12px; background: #F4FBFD; font-weight: 700; }
+  .check input { width: 20px; height: 20px; margin-top: 3px; flex: 0 0 20px; }
+  .msg { min-height: 1.4em; color: #9A5A1A; font-weight: 800; }
+  .status { padding: 18px; border-radius: 18px; font-weight: 700; }
+  .status.wait { background: #FFF6E0; border: 2px solid #F4D58D; }
+  .status.ok { background: #E3F6EF; border: 2px solid #9ADBC0; color: #0C6B50; }
+  .status.none { background: #F4FBFD; border: 2px solid var(--cove-foam); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+  .part { margin-top: 22px; padding: 4px 18px 16px; border-radius: 20px; border: 2px solid var(--cove-foam); background: #FCFEFF; }
+  .part h2 { margin-top: 14px; }
+  .choice { display: flex; gap: 10px; align-items: flex-start; padding: 11px 13px; margin-top: 8px; border-radius: 14px; border: 2px solid var(--cove-foam); background: #fff; font-weight: 700; cursor: pointer; }
+  .choice:has(input:checked) { border-color: var(--cove-blue); background: #EAF8FC; }
+  .choice input { width: 20px; height: 20px; margin-top: 3px; flex: 0 0 20px; }
+  .choice small { display: block; color: var(--muted); font-weight: 700; }
+  .answers { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .answers li { padding: 8px 12px; border-radius: 12px; background: #fff; border: 1px solid var(--cove-foam); }
+  @media (max-width: 600px) { .who { grid-template-columns: 1fr; } }
+  .code { max-width: 260px; text-transform: uppercase; letter-spacing: .12em; font-size: 22px !important; font-weight: 900; }
+  .yesno { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; margin-top: 14px; }
+  .yesno > div { padding: 4px 18px 12px; border-radius: 16px; border: 2px solid var(--cove-foam); background: #EAF8FC; }
+  .yesno > .closed { background: #FFF8EA; border-color: #F1DDBA; }
+  .yesno h2 { font-size: 17px; margin: 12px 0 4px; } .yesno ul { margin: 0; padding-left: 20px; }
+  @media (max-width: 600px) { .yesno { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="cove-header">
+  <a class="cove-brand" href="index.html"><img src="shared/brand/teaching-cove-logo.jpg" alt="The Teaching Cove"><span class="divider"></span><span class="game-name"><span id="hName">My tutor</span><small id="hSmall">For parents, guardians and older students</small></span></a>
+  <div class="cove-actions"><a class="btn" href="index.html">Map</a></div>
+</header>
+<main class="cove-stage">
+  <article class="doc">
+    <div class="langs" role="group" aria-label="Language · Idioma · Llengua"><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="es" lang="es">Español</button><button type="button" data-set="ca" lang="ca">Català</button></div>
+    <div id="doc"><p>Loading…</p></div>
+  </article>
+</main>
+<footer class="cove-footer">© 2026 <strong>Sapna Sehgal</strong> · The Teaching Cove</footer>
+<script src="shared/cove-kit.js?v=20270102b"></script>
+<script src="shared/passport.js?v=20270102b"></script>
+<script src="shared/privacy-contact.js?v=20261225a"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
+<script src="shared/supabase-config.js"></script>
+<script src="shared/cove-auth.js?v=20270102c"></script>
+<script>
+/* "My tutor" (Jan 2, 2027; database update 24): a family gives an English tutor access to the student's progress and writing.
+   Code from the tutor → who it is and what they will see → a parent or guardian (or a student who is old enough) says yes.
+   Talks (update 26): a question of its own, never answered beforehand; a yes counts from now on, and the permission form must allow recordings, too.
+   A parent's signature waits for Dr. Sapna's OK (Teacher page → Tutors). The database checks everything again (tutor_accept).
+   Three languages: when a text changes, change all three AND the date of FORM_VERSION.
+   In Spanish and Catalan never write only "tutor": there it means a guardian or a class teacher. */
+const FORM_VERSION = "2027-01-02";   // saved with the language that the family read, e.g. "2027-01-02 es"
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const RELS = ["Mother", "Father", "Legal guardian", "Other carer with parental responsibility"];   // saved in English for Dr. Sapna
+const KEY = "cove-tutor-code", clean = (c) => String(c || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
+{ const c = clean(new URLSearchParams(location.search).get("code")); if (c.length === 8) localStorage.setItem(KEY, c); }   // it's still there after the login
+const caDe = (s) => (/^[aeiouàèéíòóúh]/i.test(s) ? "d'" : "de ") + s;
+const HIDE_TALKS = "talks";   // this line of the list depends on the answer about talks: see factsHTML
+const TEXT = {
+  en: {
+    title: "My tutor · The Teaching Cove", name: "My tutor", small: "For parents, guardians and older students", date: "en-US",
+    h1: "My English tutor", intro: "Do you have English lessons with a tutor? With your permission, the tutor can follow the student's work on The Teaching Cove and correct the writing.",
+    seeH: "👀 The tutor can see", see: ["the nickname and the avatar", "the level, and when the student last played", "finished activities with their results, points, stamps and cards", "<b>the student's writing</b>, with the notes and all drafts, also texts from before today"],
+    hideH: "🔒 The tutor can't see", hide: ["the email, the real name, the birthday or the country", HIDE_TALKS, "the permission forms", "Story Swap stories (except those on the Story Wall)"],
+    more: ["✏️ The tutor corrects the writing and sends tips. Dr. Sapna, who runs the site, can read the writing and the corrections, too.", "📜 The tutor has agreed to use this information only for teaching, and to keep it private.", "↩️ You can <b>end this at any time</b> on this page. From that moment, the tutor can't see anything here any more. The corrections stay in the student's account."],
+    seeTalks: "<b>the talks that the student sends for feedback from now on</b> (voice recordings)", hideMaybe: "voice recordings, unless you say yes to talks below", hideTalks: "voice recordings",
+    talksH: "🎤 Talks: one more question", talksQ: (t) => `In Speaking activities, students can record a short talk (voice only) and press Send. May ${t} listen to these talks and give feedback?`, talksY: (t) => `Yes, ${t} may listen to the talks that the student sends from now on`, talksN: (t) => `No, ${t} only sees the writing`, talksSmall: "Talks from before today stay closed. We also need the permission form with a yes to recordings. Nothing is ever sent by itself.", eTalks: "Please answer the question about talks.",
+    talksOn: (t) => `🎤 ${t} may listen to the talks that the student sends.`, talksOff: (t) => `🎤 ${t} can't listen to talks. To change this, end the connection and use the code again.`, talksForm: "One more step for talks: the permission form has to say yes to recordings.", talksFormB: "Open the permission form", talksStop: "No more talks for the tutor", askTalks: (t) => `Stop this? ${t} can't listen to any talks any more. The writing stays as it is.`,
+    end: (c) => `All the details: <a href="privacy.html?lang=en" target="_blank">privacy notice</a>. If you have questions, ${c}.`,
+    loginFirst: "🔑 <b>First log in with the student's account</b>, so that the permission is saved in the right place.", login: "Log in",
+    staff: "This page is for students and their families.", missing: "This page opens soon.", failed: "We couldn't load this just now. Please check your internet and try again in a moment.",
+    codeL: "The code from your tutor", codeB: "Continue", noCode: "We don't know this code. Please check it with your tutor.", short: "The code has 8 letters and numbers.",
+    birthday: "🎂 <b>One step first:</b> please add the birthday (month and year) and the country on the profile. They tell us who may give permission.", birthdayB: "Open the profile",
+    usForm: "👪 <b>One step first:</b> for children aged 12 or younger in the USA, a parent or guardian fills in the permission form, and Dr. Sapna checks it. After that, you can use the code here.", usFormB: "Open the permission form",
+    found: (t) => `🧑‍🏫 This code belongs to <b>${t}</b>.`, right: "Is that your tutor? If not, please don't continue.", other: "Use a different code",
+    alone: (n) => `✅ <b>You're ${n} or older, so you can decide this yourself.</b> A parent or guardian can do it, too.`, parent: "👪 <b>Student: please give this device to your parent or guardian.</b>",
+    who: "Who gives permission?", whoP: "I'm a parent or guardian", whoPs: (s) => `of ${s}`, whoS: "I'm the student", whoSs: (n) => `and I'm ${n} or older`,
+    fullName: "Your full name", rel: "Relationship to the student", choose: "Choose…", rels: RELS,
+    ticks: "Please tick to agree", tick1: (t) => `${t} may see the information above and correct the writing. For talks, my answer above counts.`, tickP: (s) => `I am the parent or legal guardian of ${s}.`, tickS: (n) => `I am the student named on this account, and I am ${n} years old or older.`, tick3: "I understand that I can end this at any time on this page.",
+    yes: (t) => `Yes, connect with ${t}`, no: "No, thank you",
+    eName: "Please write your first name and surname.", eRel: "Please choose your relationship to the student.", eTicks: "Please tick all three boxes.", eSave: "Sorry, that didn't work. Please check your internet and try again.",
+    ok: (t) => `✅ <b>${t} is connected.</b> Your writing now goes to ${t}.`, wait: (t) => `⏳ <b>Thank you!</b> Dr. Sapna checks the permission first. Then ${t} can see the work. Until then, nobody sees anything new.`,
+    signed: (n, d) => `Permission from ${n} on ${d}`, stop: "End this connection", askStop: (t) => `End this connection? ${t} can't see the student's work any more. To connect again, you need the code.`, work: "📬 My work", map: "Back to the map", ended: "✅ The connection has ended.",
+  },
+  es: {
+    title: "Mi profesor particular · The Teaching Cove", name: "Mi profesor particular", small: "Para madres, padres, tutores legales y alumnos mayores", date: "es-ES",
+    h1: "Mi profesor o profesora particular", intro: "¿Das clases de inglés con un profesor o una profesora particular? Con tu permiso, puede seguir el trabajo del alumno en The Teaching Cove y corregir sus redacciones.",
+    seeH: "👀 El profesor particular puede ver", see: ["el apodo y el avatar", "el nivel y cuándo jugó el alumno por última vez", "las actividades terminadas con sus resultados, los puntos, los sellos y las cartas", "<b>las redacciones del alumno</b>, con las notas y todos los borradores, también las anteriores a hoy"],
+    hideH: "🔒 No puede ver", hide: ["el correo, el nombre real, la fecha de nacimiento ni el país", HIDE_TALKS, "los formularios de permisos", "las historias de Story Swap (menos las que están en Story Wall)"],
+    more: ["✏️ El profesor particular corrige las redacciones y da consejos. La Dra. Sapna, que lleva la web, también puede leer las redacciones y las correcciones.", "📜 El profesor particular se ha comprometido a usar estos datos solo para enseñar y a no compartirlos.", "↩️ Puedes <b>terminarlo en cualquier momento</b> en esta página. Desde ese momento, el profesor particular ya no puede ver nada aquí. Las correcciones se quedan en la cuenta del alumno."],
+    seeTalks: "<b>las presentaciones orales que el alumno envíe a partir de ahora</b> (grabaciones de voz)", hideMaybe: "las grabaciones de voz, si no dices que sí a las presentaciones orales más abajo", hideTalks: "las grabaciones de voz",
+    talksH: "🎤 Presentaciones orales: una pregunta más", talksQ: (t) => `En las actividades orales, los alumnos pueden grabar una presentación corta (solo la voz) y pulsar Send. ¿Puede ${t} escuchar estas presentaciones y dar consejos?`, talksY: (t) => `Sí, ${t} puede escuchar las presentaciones que el alumno envíe a partir de ahora`, talksN: (t) => `No, ${t} solo ve las redacciones`, talksSmall: "Las presentaciones anteriores a hoy siguen cerradas. También hace falta el formulario de permisos con un «sí» a las grabaciones. Nada se envía nunca solo.", eTalks: "Contesta la pregunta sobre las presentaciones orales, por favor.",
+    talksOn: (t) => `🎤 ${t} puede escuchar las presentaciones orales que envía el alumno.`, talksOff: (t) => `🎤 ${t} no puede escuchar las presentaciones orales. Para cambiarlo, termina la conexión y usa el código otra vez.`, talksForm: "Falta un paso para las presentaciones orales: el formulario de permisos tiene que decir que sí a las grabaciones.", talksFormB: "Abrir el formulario de permisos", talksStop: "No compartir más presentaciones orales", askTalks: (t) => `¿Dejar de compartirlas? ${t} ya no podrá escuchar ninguna presentación. Las redacciones siguen igual.`,
+    end: (c) => `Toda la información: <a href="privacy.html?lang=es" target="_blank">aviso de privacidad</a>. Si tienes preguntas, ${c}.`,
+    loginFirst: "🔑 <b>Primero hay que entrar con la cuenta del alumno</b>, para que el permiso se guarde en el sitio correcto.", login: "Entrar",
+    staff: "Esta página es para los alumnos y sus familias.", missing: "Esta página se abrirá pronto.", failed: "No hemos podido cargar la página. Comprueba tu conexión a internet y vuelve a intentarlo en un momento.",
+    codeL: "El código de tu profesor particular", codeB: "Continuar", noCode: "No conocemos este código. Compruébalo con tu profesor particular, por favor.", short: "El código tiene 8 letras y números.",
+    birthday: "🎂 <b>Antes, un paso:</b> añade en el perfil la fecha de nacimiento (mes y año) y el país, por favor. Así sabemos quién puede dar el permiso.", birthdayB: "Abrir el perfil",
+    usForm: "👪 <b>Antes, un paso:</b> para los niños de 12 años o menos en Estados Unidos, la madre, el padre o el tutor legal rellena el formulario de permisos, y la Dra. Sapna lo revisa. Después podrás usar el código aquí.", usFormB: "Abrir el formulario de permisos",
+    found: (t) => `🧑‍🏫 Este código es de <b>${t}</b>.`, right: "¿Es tu profesor o profesora particular? Si no, no continúes, por favor.", other: "Usar otro código",
+    alone: (n) => `✅ <b>Tienes ${n} años o más, así que puedes decidirlo por tu cuenta.</b> También puede hacerlo tu madre, tu padre o tu tutor legal.`, parent: "👪 <b>Alumno: dale este dispositivo a tu madre, a tu padre o a tu tutor legal, por favor.</b>",
+    who: "¿Quién da el permiso?", whoP: "Soy la madre, el padre o el tutor legal", whoPs: (s) => `de ${s}`, whoS: "Soy el alumno o la alumna", whoSs: (n) => `y tengo ${n} años o más`,
+    fullName: "Tu nombre y apellidos", rel: "Relación con el alumno", choose: "Elige…", rels: ["Madre", "Padre", "Tutor o tutora legal", "Otra persona con la patria potestad"],
+    ticks: "Marca las casillas si estás de acuerdo", tick1: (t) => `${t} puede ver los datos de arriba y corregir las redacciones. Para las presentaciones orales vale mi respuesta de arriba.`, tickP: (s) => `Soy la madre, el padre o el tutor legal de ${s}.`, tickS: (n) => `Soy el alumno o la alumna de esta cuenta, y tengo ${n} años o más.`, tick3: "Sé que puedo terminarlo en cualquier momento en esta página.",
+    yes: (t) => `Sí, conectar con ${t}`, no: "No, gracias",
+    eName: "Escribe tu nombre y tus apellidos, por favor.", eRel: "Elige tu relación con el alumno, por favor.", eTicks: "Marca las tres casillas, por favor.", eSave: "Lo sentimos, no ha funcionado. Comprueba tu conexión a internet y vuelve a intentarlo.",
+    ok: (t) => `✅ <b>La conexión con ${t} está activa.</b> A partir de ahora recibe tus redacciones.`, wait: (t) => `⏳ <b>¡Gracias!</b> Primero la Dra. Sapna revisa el permiso. Después, ${t} podrá ver el trabajo. Hasta entonces, nadie ve nada nuevo.`,
+    signed: (n, d) => `Permiso de ${n}, ${d}`, stop: "Terminar esta conexión", askStop: (t) => `¿Terminar esta conexión? ${t} ya no podrá ver el trabajo del alumno. Para volver a conectar, hace falta el código.`, work: "📬 Mis trabajos (My work)", map: "Volver al mapa", ended: "✅ La conexión ha terminado.",
+  },
+  ca: {
+    title: "El meu professor particular · The Teaching Cove", name: "El meu professor particular", small: "Per a mares, pares, tutors legals i alumnes més grans", date: "ca-ES",
+    h1: "El meu professor o professora particular", intro: "Fas classes d'anglès amb un professor o una professora particular? Amb el teu permís, pot seguir la feina de l'alumne a The Teaching Cove i corregir-ne les redaccions.",
+    seeH: "👀 El professor particular pot veure", see: ["el sobrenom i l'avatar", "el nivell i quan va jugar l'alumne per última vegada", "les activitats acabades amb els resultats, els punts, els segells i les cartes", "<b>les redaccions de l'alumne</b>, amb les notes i tots els esborranys, també les anteriors a avui"],
+    hideH: "🔒 No pot veure", hide: ["el correu, el nom real, la data de naixement ni el país", HIDE_TALKS, "els formularis de permisos", "les històries de Story Swap (tret de les que són a Story Wall)"],
+    more: ["✏️ El professor particular corregeix les redaccions i dona consells. La Dra. Sapna, que porta el web, també pot llegir les redaccions i les correccions.", "📜 El professor particular s'ha compromès a fer servir aquestes dades només per ensenyar i a no compartir-les.", "↩️ Ho pots <b>acabar en qualsevol moment</b> en aquesta pàgina. Des d'aquell moment, el professor particular ja no hi pot veure res. Les correccions es queden al compte de l'alumne."],
+    seeTalks: "<b>les presentacions orals que l'alumne enviï a partir d'ara</b> (enregistraments de veu)", hideMaybe: "els enregistraments de veu, si no dius que sí a les presentacions orals més avall", hideTalks: "els enregistraments de veu",
+    talksH: "🎤 Presentacions orals: una pregunta més", talksQ: (t) => `A les activitats orals, els alumnes poden enregistrar una presentació curta (només la veu) i prémer Send. Pot ${t} escoltar aquestes presentacions i donar consells?`, talksY: (t) => `Sí, ${t} pot escoltar les presentacions que l'alumne enviï a partir d'ara`, talksN: (t) => `No, ${t} només veu les redaccions`, talksSmall: "Les presentacions anteriors a avui continuen tancades. També cal el formulari de permisos amb un «sí» als enregistraments. Res no s'envia mai sol.", eTalks: "Respon la pregunta sobre les presentacions orals, si us plau.",
+    talksOn: (t) => `🎤 ${t} pot escoltar les presentacions orals que envia l'alumne.`, talksOff: (t) => `🎤 ${t} no pot escoltar les presentacions orals. Per canviar-ho, acaba la connexió i torna a fer servir el codi.`, talksForm: "Falta un pas per a les presentacions orals: el formulari de permisos ha de dir que sí als enregistraments.", talksFormB: "Obre el formulari de permisos", talksStop: "No compartir més presentacions orals", askTalks: (t) => `Vols deixar de compartir-les? ${t} ja no podrà escoltar cap presentació. Les redaccions continuen igual.`,
+    end: (c) => `Tota la informació: <a href="privacy.html?lang=ca" target="_blank">avís de privacitat</a>. Si tens preguntes, ${c}.`,
+    loginFirst: "🔑 <b>Primer cal entrar amb el compte de l'alumne</b>, perquè el permís es desi al lloc correcte.", login: "Entra",
+    staff: "Aquesta pàgina és per als alumnes i les seves famílies.", missing: "Aquesta pàgina s'obrirà aviat.", failed: "No hem pogut carregar la pàgina. Comprova la teva connexió a internet i torna-ho a provar d'aquí a un moment.",
+    codeL: "El codi del teu professor particular", codeB: "Continua", noCode: "No coneixem aquest codi. Comprova'l amb el teu professor particular, si us plau.", short: "El codi té 8 lletres i números.",
+    birthday: "🎂 <b>Abans, un pas:</b> afegeix al perfil la data de naixement (mes i any) i el país, si us plau. Així sabem qui pot donar el permís.", birthdayB: "Obre el perfil",
+    usForm: "👪 <b>Abans, un pas:</b> per als nens i nenes de 12 anys o menys als Estats Units, la mare, el pare o el tutor legal omple el formulari de permisos, i la Dra. Sapna el revisa. Després podràs fer servir el codi aquí.", usFormB: "Obre el formulari de permisos",
+    found: (t) => `🧑‍🏫 Aquest codi és de <b>${t}</b>.`, right: "És el teu professor o la teva professora particular? Si no ho és, no continuïs, si us plau.", other: "Fes servir un altre codi",
+    alone: (n) => `✅ <b>Tens ${n} anys o més, així que ho pots decidir pel teu compte.</b> També ho pot fer la teva mare, el teu pare o el teu tutor legal.`, parent: "👪 <b>Alumne: dona aquest dispositiu a la teva mare, al teu pare o al teu tutor legal, si us plau.</b>",
+    who: "Qui dona el permís?", whoP: "Soc la mare, el pare o el tutor legal", whoPs: caDe, whoS: "Soc l'alumne o l'alumna", whoSs: (n) => `i tinc ${n} anys o més`,
+    fullName: "El teu nom i cognoms", rel: "Relació amb l'alumne", choose: "Tria…", rels: ["Mare", "Pare", "Tutor o tutora legal", "Una altra persona amb la potestat parental"],
+    ticks: "Marca les caselles si hi estàs d'acord", tick1: (t) => `${t} pot veure les dades de dalt i corregir les redaccions. Per a les presentacions orals val la meva resposta de dalt.`, tickP: (s) => `Soc la mare, el pare o el tutor legal ${caDe(s)}.`, tickS: (n) => `Soc l'alumne o l'alumna d'aquest compte, i tinc ${n} anys o més.`, tick3: "Sé que ho puc acabar en qualsevol moment en aquesta pàgina.",
+    yes: (t) => `Sí, connecta amb ${t}`, no: "No, gràcies",
+    eName: "Escriu el teu nom i els teus cognoms, si us plau.", eRel: "Tria la teva relació amb l'alumne, si us plau.", eTicks: "Marca les tres caselles, si us plau.", eSave: "Ho sentim, no ha funcionat. Comprova la teva connexió a internet i torna-ho a provar.",
+    ok: (t) => `✅ <b>La connexió amb ${t} està activa.</b> A partir d'ara rep les teves redaccions.`, wait: (t) => `⏳ <b>Gràcies!</b> Primer la Dra. Sapna revisa el permís. Després, ${t} podrà veure la feina. Fins llavors, ningú no veu res de nou.`,
+    signed: (n, d) => `Permís de ${n}, ${d}`, stop: "Acaba aquesta connexió", askStop: (t) => `Vols acabar aquesta connexió? ${t} ja no podrà veure la feina de l'alumne. Per tornar a connectar, cal el codi.`, work: "📬 La meva feina (My work)", map: "Torna al mapa", ended: "✅ La connexió s'ha acabat.",
+  },
+};
+let needForm = false;   // a yes to talks, but the permission form doesn't allow recordings yet
+let lang = "en", T = TEXT.en, mine, found = null, busy = false, usForm = false, msgNow = null, endedNow = false;   // mine: undefined = not loaded, null = no tutor
+const say = (f) => { msgNow = f; const m = $("msg"); if (m) m.textContent = f ? f(T) : ""; };
+const list = (a) => `<ul>${a.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+// talks: true / false = answered, undefined = the question is still open
+const factsHTML = (talks) => `<div class="yesno"><div><h2>${T.seeH}</h2>${list(talks ? [...T.see, T.seeTalks] : T.see)}</div><div class="closed"><h2>${T.hideH}</h2>${list(T.hide.map((x) => x !== HIDE_TALKS ? x : talks ? "" : talks === false ? T.hideTalks : T.hideMaybe).filter(Boolean))}</div></div><ul class="facts" style="margin-top:14px;padding-left:34px">${T.more.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+const pick = (n) => (document.querySelector(`input[name="${n}"]:checked`) || {}).value;
+function typed() { return $("form") ? { who: pick("who"), name: $("name").value, rel: $("rel").value, talks: pick("talks"), ticks: [...document.querySelectorAll(".agree")].map((x) => x.checked) } : null; }
+
+async function render() {
+  const A = Cove.Auth, doc = $("doc"), END = `<p>${T.end(Cove.contactLine(lang).replace(/<\/a>.*$/, "</a>"))}</p>`;
+  if (!A || !A.state.checked || busy) return;
+  const head = `<h1>${T.h1}</h1>`, box = (cls, html) => `<div class="status ${cls}" style="margin-top:16px">${html}</div>`;
+  if (!A.state.user) {
+    mine = undefined;
+    const c = localStorage.getItem(KEY), next = "my-tutor.html?" + (c ? "code=" + c + "&" : "") + "lang=" + lang;
+    doc.innerHTML = `${head}<p>${T.intro}</p>${box("none", `${T.loginFirst}<div class="row"><a class="btn primary" href="index.html?login=1&next=${encodeURIComponent(next)}">${T.login}</a></div>`)}${factsHTML()}${END}`;
+    return;
+  }
+  if (A.state.isStaff) { doc.innerHTML = `${head}${box("none", T.staff)}`; return; }
+  if (mine === undefined) {
+    busy = true;
+    try { mine = (await A.story("my_tutor")) || null; if (mine && !mine.name) mine = null; } catch (e) { mine = { error: A.tutorsMissing(e) ? "missing" : "failed" }; }
+    needForm = false; if (mine && mine.talks) try { const c = await A.getSpeakingConsent(); needForm = !c || c.recordings === false; } catch (e) { /* the next page asks again */ }
+    busy = false;
+  }
+  if (mine && mine.error) { doc.innerHTML = `${head}${box("none", T[mine.error])}`; if (mine.error === "failed") mine = undefined; return; }
+  if (mine) {   // connected, or waiting for Dr. Sapna
+    const t = esc(mine.name), d = new Date(mine.signed_at).toLocaleDateString(T.date, { month: "long", day: "numeric", year: "numeric" });
+    doc.innerHTML = `${head}${box(mine.status === "active" ? "ok" : "wait", `${mine.status === "active" ? T.ok(t) : T.wait(t)}${"talks" in mine ? `<br>${(mine.talks ? T.talksOn : T.talksOff)(t)}` : ""}<br><small>${T.signed(esc(mine.signer_name), d)}</small>`)}${needForm ? box("wait", `${T.talksForm}<div class="row"><a class="btn primary" href="consent.html?back=my-tutor.html&lang=${lang}">${T.talksFormB}</a></div>`) : ""}${factsHTML(!!mine.talks)}${END}
+      <div class="row"><a class="btn primary" href="my-writing.html">${T.work}</a>${mine.talks ? `<button class="btn ghost" type="button" id="noTalks">${T.talksStop}</button>` : ""}<button class="btn ghost" type="button" id="stop">${T.stop}</button></div><p class="msg" id="msg"></p>`;
+    say(msgNow);
+    if ($("noTalks")) $("noTalks").onclick = async () => {
+      if (!confirm(T.askTalks(mine.name))) return;
+      $("noTalks").disabled = true;
+      try { await A.story("tutor_no_talks"); mine = undefined; say(null); await A.refresh(); render(); }
+      catch (e) { $("noTalks").disabled = false; say((x) => x.eSave); }
+    };
+    $("stop").onclick = async () => {
+      if (!confirm(T.askStop(mine.name))) return;
+      $("stop").disabled = true;
+      try { await A.story("tutor_stop"); mine = null; found = null; endedNow = true; localStorage.removeItem(KEY); say(null); await A.refresh(); render(); }
+      catch (e) { $("stop").disabled = false; say((x) => x.eSave); }
+    };
+    return;
+  }
+  const p = A.state.profile || {}, alone = A.canSignAlone(p), age = A.signAge(p), plain = [p.first_name, p.surname_initial ? p.surname_initial + "." : ""].filter(Boolean).join(" ") || p.nickname || "", kid = esc(plain);
+  const ended = endedNow ? box("ok", T.ended) : "";
+  if (alone === null || !p.lives_in) { doc.innerHTML = `${head}${ended}<p>${T.intro}</p>${box("wait", `${T.birthday}<div class="row"><a class="btn primary" href="profile.html?birthday=1">${T.birthdayB}</a></div>`)}${factsHTML()}${END}`; return; }
+  if (!found) {
+    const before = $("code") ? $("code").value : localStorage.getItem(KEY) || "";
+    doc.innerHTML = `${head}${ended}<p>${T.intro}</p>
+      <form id="codeForm" autocomplete="off"><div class="field"><label for="code">${T.codeL}</label><input id="code" class="code" maxlength="12" autocapitalize="characters" spellcheck="false" placeholder="ABCD-2345"></div>
+      <div class="row"><button class="btn primary" type="submit" id="codeBtn">${T.codeB}</button></div><p class="msg" id="msg" role="status"></p></form>${factsHTML()}${END}`;
+    $("code").value = before; say(msgNow);
+    $("codeForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const c = clean($("code").value); if (c.length !== 8) { say((x) => x.short); return; }
+      $("codeBtn").disabled = true; say(null);
+      try {
+        const name = await A.story("tutor_check", { p_code: c });
+        if (!name || typeof name !== "string") { $("codeBtn").disabled = false; say((x) => x.noCode); return; }
+        localStorage.setItem(KEY, c); found = { code: c, name }; endedNow = false;
+        try { usForm = await A.needsUsForm(); } catch (err) { usForm = false; }   // the database checks it, too
+        render(); scrollTo(0, 0);
+      } catch (err) { $("codeBtn").disabled = false; say((x) => x.eSave); }
+    };
+    return;
+  }
+  const t = esc(found.name), before = typed();
+  const top = `${head}<div class="hello">${T.found(t)}<br>${T.right} <a href="#" id="other">${T.other}</a></div>`;
+  const other = () => { $("other").onclick = (e) => { e.preventDefault(); found = null; localStorage.removeItem(KEY); say(null); render(); }; };
+  if (usForm) { doc.innerHTML = `${top}${box("wait", `${T.usForm}<div class="row"><a class="btn primary" href="consent.html?back=my-tutor.html&lang=${lang}">${T.usFormB}</a></div>`)}${factsHTML()}${END}`; other(); return; }
+  doc.innerHTML = `${top}${factsHTML()}
+    <form id="form" autocomplete="off"><p style="margin-top:20px">${alone ? T.alone(age) : T.parent}</p>
+    <h2>${T.who}</h2><div class="who"><label><input type="radio" name="who" value="parent" ${alone ? "" : "checked"}><span>${T.whoP}<small>${T.whoPs(kid)}</small></span></label>
+      ${alone ? `<label><input type="radio" name="who" value="student" checked><span>${T.whoS}<small>${T.whoSs(age)}</small></span></label>` : ""}</div>
+    <div class="field"><label for="name">${T.fullName}</label><input id="name" maxlength="120"></div>
+    <div class="field" id="relField"><label for="rel">${T.rel}</label><select id="rel"><option value="">${T.choose}</option>${RELS.map((r, i) => `<option value="${r}">${T.rels[i]}</option>`).join("")}</select></div>
+    <div class="part" id="talksPart"><h2>${T.talksH}</h2><p>${T.talksQ(t)}</p><label class="choice"><input type="radio" name="talks" value="yes"><span>${T.talksY(t)}</span></label><label class="choice"><input type="radio" name="talks" value="no"><span>${T.talksN(t)}</span></label><p class="muted" style="margin:10px 0 0">${T.talksSmall}</p></div>
+    <h2>${T.ticks}</h2><label class="check"><input type="checkbox" class="agree"> <span>${T.tick1(t)}</span></label><label class="check"><input type="checkbox" class="agree"> <span id="agreeWho"></span></label><label class="check"><input type="checkbox" class="agree"> <span>${T.tick3}</span></label>
+    <div class="row"><button class="btn primary big" type="submit" id="send">${T.yes(t)}</button><a class="btn ghost" href="index.html" id="noBtn">${T.no}</a></div><p class="msg" id="msg" role="status"></p></form>${END}`;
+  other(); $("noBtn").onclick = () => localStorage.removeItem(KEY);
+  if (before) { const r = before.who && document.querySelector(`input[name="who"][value="${before.who}"]`); if (r) r.checked = true; const k = before.talks && document.querySelector(`input[name="talks"][value="${before.talks}"]`); if (k) k.checked = true; $("name").value = before.name; $("rel").value = before.rel; document.querySelectorAll(".agree").forEach((x, i) => { x.checked = !!before.ticks[i]; }); }
+  const showWho = () => { const parent = pick("who") === "parent"; $("relField").hidden = !parent; $("agreeWho").textContent = parent ? T.tickP(plain.replace(/\.$/, "")) : T.tickS(age); };
+  document.querySelectorAll('input[name="who"]').forEach((r) => r.onchange = showWho); showWho(); say(msgNow);
+  $("form").onsubmit = async (e) => {
+    e.preventDefault();
+    const name = $("name").value.trim(), parent = pick("who") === "parent";
+    if (name.split(/\s+/).length < 2) { say((x) => x.eName); return; }
+    if (parent && !$("rel").value) { say((x) => x.eRel); return; }
+    if (!pick("talks")) { say((x) => x.eTalks); return; }
+    if (![...document.querySelectorAll(".agree")].every((x) => x.checked)) { say((x) => x.eTicks); return; }
+    $("send").disabled = true; say(null);
+    try {
+      mine = await A.story("tutor_accept", { p_code: found.code, p_signed_by: pick("who"), p_signer_name: name, p_relationship: parent ? $("rel").value : null, p_form_version: `${FORM_VERSION} ${lang}`, p_talks: pick("talks") === "yes" });
+      if (mine && mine.talks) try { const c = await A.getSpeakingConsent(); needForm = !c || c.recordings === false; } catch (err) { needForm = false; } else needForm = false;
+      found = null; localStorage.removeItem(KEY); $("form").remove(); Cove.sound.play("win");
+      await A.refresh(); render(); scrollTo(0, 0);
+    } catch (err) {
+      const why = String((err && err.message) || "");
+      if (/needs_form/.test(why)) { usForm = true; render(); return; }
+      if (/has_tutor/.test(why)) { mine = undefined; render(); return; }
+      if (/no_code/.test(why)) { found = null; say((x) => x.noCode); render(); return; }
+      $("send").disabled = false; say((x) => x.eSave);
+    }
+  };
+}
+Cove.familyLang((l) => { lang = l; T = TEXT[l]; document.title = T.title; $("hName").textContent = T.name; $("hSmall").textContent = T.small; render(); });
+window.addEventListener("cove-auth", () => { if (!Cove.Auth.state.user) { found = null; } render(); });
+render();
+</script>
+</body>
+</html>
